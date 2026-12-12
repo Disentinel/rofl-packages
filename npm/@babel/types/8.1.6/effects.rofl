@@ -1,0 +1,948 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of @babel/types 8.1.6 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "@babel/types", "AnyTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "AnyTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "ArgumentPlaceholder", stderr). api_effect(typescript, "@babel/types", "ArgumentPlaceholder", stderr).
+api_effect(javascript, "@babel/types", "ArrayExpression", stderr). api_effect(typescript, "@babel/types", "ArrayExpression", stderr).
+api_effect(javascript, "@babel/types", "ArrayPattern", stderr). api_effect(typescript, "@babel/types", "ArrayPattern", stderr).
+api_effect(javascript, "@babel/types", "ArrayTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "ArrayTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "ArrowFunctionExpression", stderr). api_effect(typescript, "@babel/types", "ArrowFunctionExpression", stderr).
+api_effect(javascript, "@babel/types", "AssignmentExpression", stderr). api_effect(typescript, "@babel/types", "AssignmentExpression", stderr).
+api_effect(javascript, "@babel/types", "AssignmentPattern", stderr). api_effect(typescript, "@babel/types", "AssignmentPattern", stderr).
+api_effect(javascript, "@babel/types", "AwaitExpression", stderr). api_effect(typescript, "@babel/types", "AwaitExpression", stderr).
+api_effect(javascript, "@babel/types", "BigIntLiteral", stderr). api_effect(typescript, "@babel/types", "BigIntLiteral", stderr).
+api_effect(javascript, "@babel/types", "BigIntLiteralTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "BigIntLiteralTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "BinaryExpression", stderr). api_effect(typescript, "@babel/types", "BinaryExpression", stderr).
+api_effect(javascript, "@babel/types", "BindExpression", stderr). api_effect(typescript, "@babel/types", "BindExpression", stderr).
+api_effect(javascript, "@babel/types", "BlockStatement", stderr). api_effect(typescript, "@babel/types", "BlockStatement", stderr).
+api_effect(javascript, "@babel/types", "BooleanLiteral", stderr). api_effect(typescript, "@babel/types", "BooleanLiteral", stderr).
+api_effect(javascript, "@babel/types", "BooleanLiteralTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "BooleanLiteralTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "BooleanTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "BooleanTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "BreakStatement", stderr). api_effect(typescript, "@babel/types", "BreakStatement", stderr).
+api_effect(javascript, "@babel/types", "CallExpression", stderr). api_effect(typescript, "@babel/types", "CallExpression", stderr).
+api_effect(javascript, "@babel/types", "CatchClause", stderr). api_effect(typescript, "@babel/types", "CatchClause", stderr).
+api_effect(javascript, "@babel/types", "ClassAccessorProperty", stderr). api_effect(typescript, "@babel/types", "ClassAccessorProperty", stderr).
+api_effect(javascript, "@babel/types", "ClassBody", stderr). api_effect(typescript, "@babel/types", "ClassBody", stderr).
+api_effect(javascript, "@babel/types", "ClassDeclaration", stderr). api_effect(typescript, "@babel/types", "ClassDeclaration", stderr).
+api_effect(javascript, "@babel/types", "ClassExpression", stderr). api_effect(typescript, "@babel/types", "ClassExpression", stderr).
+api_effect(javascript, "@babel/types", "ClassImplements", stderr). api_effect(typescript, "@babel/types", "ClassImplements", stderr).
+api_effect(javascript, "@babel/types", "ClassMethod", stderr). api_effect(typescript, "@babel/types", "ClassMethod", stderr).
+api_effect(javascript, "@babel/types", "ClassPrivateMethod", stderr). api_effect(typescript, "@babel/types", "ClassPrivateMethod", stderr).
+api_effect(javascript, "@babel/types", "ClassPrivateProperty", stderr). api_effect(typescript, "@babel/types", "ClassPrivateProperty", stderr).
+api_effect(javascript, "@babel/types", "ClassProperty", stderr). api_effect(typescript, "@babel/types", "ClassProperty", stderr).
+api_effect(javascript, "@babel/types", "ConditionalExpression", stderr). api_effect(typescript, "@babel/types", "ConditionalExpression", stderr).
+api_effect(javascript, "@babel/types", "ContinueStatement", stderr). api_effect(typescript, "@babel/types", "ContinueStatement", stderr).
+api_effect(javascript, "@babel/types", "DebuggerStatement", stderr). api_effect(typescript, "@babel/types", "DebuggerStatement", stderr).
+api_effect(javascript, "@babel/types", "DeclareClass", stderr). api_effect(typescript, "@babel/types", "DeclareClass", stderr).
+api_effect(javascript, "@babel/types", "DeclareExportAllDeclaration", stderr). api_effect(typescript, "@babel/types", "DeclareExportAllDeclaration", stderr).
+api_effect(javascript, "@babel/types", "DeclareExportDeclaration", stderr). api_effect(typescript, "@babel/types", "DeclareExportDeclaration", stderr).
+api_effect(javascript, "@babel/types", "DeclareFunction", stderr). api_effect(typescript, "@babel/types", "DeclareFunction", stderr).
+api_effect(javascript, "@babel/types", "DeclareInterface", stderr). api_effect(typescript, "@babel/types", "DeclareInterface", stderr).
+api_effect(javascript, "@babel/types", "DeclareModule", stderr). api_effect(typescript, "@babel/types", "DeclareModule", stderr).
+api_effect(javascript, "@babel/types", "DeclareModuleExports", stderr). api_effect(typescript, "@babel/types", "DeclareModuleExports", stderr).
+api_effect(javascript, "@babel/types", "DeclareOpaqueType", stderr). api_effect(typescript, "@babel/types", "DeclareOpaqueType", stderr).
+api_effect(javascript, "@babel/types", "DeclareTypeAlias", stderr). api_effect(typescript, "@babel/types", "DeclareTypeAlias", stderr).
+api_effect(javascript, "@babel/types", "DeclareVariable", stderr). api_effect(typescript, "@babel/types", "DeclareVariable", stderr).
+api_effect(javascript, "@babel/types", "DeclaredPredicate", stderr). api_effect(typescript, "@babel/types", "DeclaredPredicate", stderr).
+api_effect(javascript, "@babel/types", "Decorator", stderr). api_effect(typescript, "@babel/types", "Decorator", stderr).
+api_effect(javascript, "@babel/types", "Directive", stderr). api_effect(typescript, "@babel/types", "Directive", stderr).
+api_effect(javascript, "@babel/types", "DirectiveLiteral", stderr). api_effect(typescript, "@babel/types", "DirectiveLiteral", stderr).
+api_effect(javascript, "@babel/types", "DoExpression", stderr). api_effect(typescript, "@babel/types", "DoExpression", stderr).
+api_effect(javascript, "@babel/types", "DoWhileStatement", stderr). api_effect(typescript, "@babel/types", "DoWhileStatement", stderr).
+api_effect(javascript, "@babel/types", "EmptyStatement", stderr). api_effect(typescript, "@babel/types", "EmptyStatement", stderr).
+api_effect(javascript, "@babel/types", "EmptyTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "EmptyTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "EnumBooleanBody", stderr). api_effect(typescript, "@babel/types", "EnumBooleanBody", stderr).
+api_effect(javascript, "@babel/types", "EnumBooleanMember", stderr). api_effect(typescript, "@babel/types", "EnumBooleanMember", stderr).
+api_effect(javascript, "@babel/types", "EnumDeclaration", stderr). api_effect(typescript, "@babel/types", "EnumDeclaration", stderr).
+api_effect(javascript, "@babel/types", "EnumDefaultedMember", stderr). api_effect(typescript, "@babel/types", "EnumDefaultedMember", stderr).
+api_effect(javascript, "@babel/types", "EnumNumberBody", stderr). api_effect(typescript, "@babel/types", "EnumNumberBody", stderr).
+api_effect(javascript, "@babel/types", "EnumNumberMember", stderr). api_effect(typescript, "@babel/types", "EnumNumberMember", stderr).
+api_effect(javascript, "@babel/types", "EnumStringBody", stderr). api_effect(typescript, "@babel/types", "EnumStringBody", stderr).
+api_effect(javascript, "@babel/types", "EnumStringMember", stderr). api_effect(typescript, "@babel/types", "EnumStringMember", stderr).
+api_effect(javascript, "@babel/types", "EnumSymbolBody", stderr). api_effect(typescript, "@babel/types", "EnumSymbolBody", stderr).
+api_effect(javascript, "@babel/types", "ExistsTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "ExistsTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "ExportAllDeclaration", stderr). api_effect(typescript, "@babel/types", "ExportAllDeclaration", stderr).
+api_effect(javascript, "@babel/types", "ExportDefaultDeclaration", stderr). api_effect(typescript, "@babel/types", "ExportDefaultDeclaration", stderr).
+api_effect(javascript, "@babel/types", "ExportDefaultSpecifier", stderr). api_effect(typescript, "@babel/types", "ExportDefaultSpecifier", stderr).
+api_effect(javascript, "@babel/types", "ExportNamedDeclaration", stderr). api_effect(typescript, "@babel/types", "ExportNamedDeclaration", stderr).
+api_effect(javascript, "@babel/types", "ExportNamespaceSpecifier", stderr). api_effect(typescript, "@babel/types", "ExportNamespaceSpecifier", stderr).
+api_effect(javascript, "@babel/types", "ExportSpecifier", stderr). api_effect(typescript, "@babel/types", "ExportSpecifier", stderr).
+api_effect(javascript, "@babel/types", "ExpressionStatement", stderr). api_effect(typescript, "@babel/types", "ExpressionStatement", stderr).
+api_effect(javascript, "@babel/types", "File", stderr). api_effect(typescript, "@babel/types", "File", stderr).
+api_effect(javascript, "@babel/types", "ForInStatement", stderr). api_effect(typescript, "@babel/types", "ForInStatement", stderr).
+api_effect(javascript, "@babel/types", "ForOfStatement", stderr). api_effect(typescript, "@babel/types", "ForOfStatement", stderr).
+api_effect(javascript, "@babel/types", "ForStatement", stderr). api_effect(typescript, "@babel/types", "ForStatement", stderr).
+api_effect(javascript, "@babel/types", "FunctionDeclaration", stderr). api_effect(typescript, "@babel/types", "FunctionDeclaration", stderr).
+api_effect(javascript, "@babel/types", "FunctionExpression", stderr). api_effect(typescript, "@babel/types", "FunctionExpression", stderr).
+api_effect(javascript, "@babel/types", "FunctionTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "FunctionTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "FunctionTypeParam", stderr). api_effect(typescript, "@babel/types", "FunctionTypeParam", stderr).
+api_effect(javascript, "@babel/types", "GenericTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "GenericTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "Identifier", stderr). api_effect(typescript, "@babel/types", "Identifier", stderr).
+api_effect(javascript, "@babel/types", "IfStatement", stderr). api_effect(typescript, "@babel/types", "IfStatement", stderr).
+api_effect(javascript, "@babel/types", "Import", stderr). api_effect(typescript, "@babel/types", "Import", stderr).
+api_effect(javascript, "@babel/types", "ImportAttribute", stderr). api_effect(typescript, "@babel/types", "ImportAttribute", stderr).
+api_effect(javascript, "@babel/types", "ImportDeclaration", stderr). api_effect(typescript, "@babel/types", "ImportDeclaration", stderr).
+api_effect(javascript, "@babel/types", "ImportDefaultSpecifier", stderr). api_effect(typescript, "@babel/types", "ImportDefaultSpecifier", stderr).
+api_effect(javascript, "@babel/types", "ImportExpression", stderr). api_effect(typescript, "@babel/types", "ImportExpression", stderr).
+api_effect(javascript, "@babel/types", "ImportNamespaceSpecifier", stderr). api_effect(typescript, "@babel/types", "ImportNamespaceSpecifier", stderr).
+api_effect(javascript, "@babel/types", "ImportSpecifier", stderr). api_effect(typescript, "@babel/types", "ImportSpecifier", stderr).
+api_effect(javascript, "@babel/types", "IndexedAccessType", stderr). api_effect(typescript, "@babel/types", "IndexedAccessType", stderr).
+api_effect(javascript, "@babel/types", "InferredPredicate", stderr). api_effect(typescript, "@babel/types", "InferredPredicate", stderr).
+api_effect(javascript, "@babel/types", "InterfaceDeclaration", stderr). api_effect(typescript, "@babel/types", "InterfaceDeclaration", stderr).
+api_effect(javascript, "@babel/types", "InterfaceExtends", stderr). api_effect(typescript, "@babel/types", "InterfaceExtends", stderr).
+api_effect(javascript, "@babel/types", "InterfaceTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "InterfaceTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "InterpreterDirective", stderr). api_effect(typescript, "@babel/types", "InterpreterDirective", stderr).
+api_effect(javascript, "@babel/types", "IntersectionTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "IntersectionTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "JSXAttribute", stderr). api_effect(typescript, "@babel/types", "JSXAttribute", stderr).
+api_effect(javascript, "@babel/types", "JSXClosingElement", stderr). api_effect(typescript, "@babel/types", "JSXClosingElement", stderr).
+api_effect(javascript, "@babel/types", "JSXClosingFragment", stderr). api_effect(typescript, "@babel/types", "JSXClosingFragment", stderr).
+api_effect(javascript, "@babel/types", "JSXElement", stderr). api_effect(typescript, "@babel/types", "JSXElement", stderr).
+api_effect(javascript, "@babel/types", "JSXEmptyExpression", stderr). api_effect(typescript, "@babel/types", "JSXEmptyExpression", stderr).
+api_effect(javascript, "@babel/types", "JSXExpressionContainer", stderr). api_effect(typescript, "@babel/types", "JSXExpressionContainer", stderr).
+api_effect(javascript, "@babel/types", "JSXFragment", stderr). api_effect(typescript, "@babel/types", "JSXFragment", stderr).
+api_effect(javascript, "@babel/types", "JSXIdentifier", stderr). api_effect(typescript, "@babel/types", "JSXIdentifier", stderr).
+api_effect(javascript, "@babel/types", "JSXMemberExpression", stderr). api_effect(typescript, "@babel/types", "JSXMemberExpression", stderr).
+api_effect(javascript, "@babel/types", "JSXNamespacedName", stderr). api_effect(typescript, "@babel/types", "JSXNamespacedName", stderr).
+api_effect(javascript, "@babel/types", "JSXOpeningElement", stderr). api_effect(typescript, "@babel/types", "JSXOpeningElement", stderr).
+api_effect(javascript, "@babel/types", "JSXOpeningFragment", stderr). api_effect(typescript, "@babel/types", "JSXOpeningFragment", stderr).
+api_effect(javascript, "@babel/types", "JSXSpreadAttribute", stderr). api_effect(typescript, "@babel/types", "JSXSpreadAttribute", stderr).
+api_effect(javascript, "@babel/types", "JSXSpreadChild", stderr). api_effect(typescript, "@babel/types", "JSXSpreadChild", stderr).
+api_effect(javascript, "@babel/types", "JSXText", stderr). api_effect(typescript, "@babel/types", "JSXText", stderr).
+api_effect(javascript, "@babel/types", "LabeledStatement", stderr). api_effect(typescript, "@babel/types", "LabeledStatement", stderr).
+api_effect(javascript, "@babel/types", "LogicalExpression", stderr). api_effect(typescript, "@babel/types", "LogicalExpression", stderr).
+api_effect(javascript, "@babel/types", "MemberExpression", stderr). api_effect(typescript, "@babel/types", "MemberExpression", stderr).
+api_effect(javascript, "@babel/types", "MetaProperty", stderr). api_effect(typescript, "@babel/types", "MetaProperty", stderr).
+api_effect(javascript, "@babel/types", "MixedTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "MixedTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "ModuleExpression", stderr). api_effect(typescript, "@babel/types", "ModuleExpression", stderr).
+api_effect(javascript, "@babel/types", "NewExpression", stderr). api_effect(typescript, "@babel/types", "NewExpression", stderr).
+api_effect(javascript, "@babel/types", "NullLiteral", stderr). api_effect(typescript, "@babel/types", "NullLiteral", stderr).
+api_effect(javascript, "@babel/types", "NullLiteralTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "NullLiteralTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "NullableTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "NullableTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "NumberLiteralTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "NumberLiteralTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "NumberTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "NumberTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "NumericLiteral", stderr). api_effect(typescript, "@babel/types", "NumericLiteral", stderr).
+api_effect(javascript, "@babel/types", "ObjectExpression", stderr). api_effect(typescript, "@babel/types", "ObjectExpression", stderr).
+api_effect(javascript, "@babel/types", "ObjectMethod", stderr). api_effect(typescript, "@babel/types", "ObjectMethod", stderr).
+api_effect(javascript, "@babel/types", "ObjectPattern", stderr). api_effect(typescript, "@babel/types", "ObjectPattern", stderr).
+api_effect(javascript, "@babel/types", "ObjectProperty", stderr). api_effect(typescript, "@babel/types", "ObjectProperty", stderr).
+api_effect(javascript, "@babel/types", "ObjectTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "ObjectTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "ObjectTypeCallProperty", stderr). api_effect(typescript, "@babel/types", "ObjectTypeCallProperty", stderr).
+api_effect(javascript, "@babel/types", "ObjectTypeIndexer", stderr). api_effect(typescript, "@babel/types", "ObjectTypeIndexer", stderr).
+api_effect(javascript, "@babel/types", "ObjectTypeInternalSlot", stderr). api_effect(typescript, "@babel/types", "ObjectTypeInternalSlot", stderr).
+api_effect(javascript, "@babel/types", "ObjectTypeProperty", stderr). api_effect(typescript, "@babel/types", "ObjectTypeProperty", stderr).
+api_effect(javascript, "@babel/types", "ObjectTypeSpreadProperty", stderr). api_effect(typescript, "@babel/types", "ObjectTypeSpreadProperty", stderr).
+api_effect(javascript, "@babel/types", "OpaqueType", stderr). api_effect(typescript, "@babel/types", "OpaqueType", stderr).
+api_effect(javascript, "@babel/types", "OptionalCallExpression", stderr). api_effect(typescript, "@babel/types", "OptionalCallExpression", stderr).
+api_effect(javascript, "@babel/types", "OptionalIndexedAccessType", stderr). api_effect(typescript, "@babel/types", "OptionalIndexedAccessType", stderr).
+api_effect(javascript, "@babel/types", "OptionalMemberExpression", stderr). api_effect(typescript, "@babel/types", "OptionalMemberExpression", stderr).
+api_effect(javascript, "@babel/types", "ParenthesizedExpression", stderr). api_effect(typescript, "@babel/types", "ParenthesizedExpression", stderr).
+api_effect(javascript, "@babel/types", "Placeholder", stderr). api_effect(typescript, "@babel/types", "Placeholder", stderr).
+api_effect(javascript, "@babel/types", "PrivateName", stderr). api_effect(typescript, "@babel/types", "PrivateName", stderr).
+api_effect(javascript, "@babel/types", "Program", stderr). api_effect(typescript, "@babel/types", "Program", stderr).
+api_effect(javascript, "@babel/types", "QualifiedTypeIdentifier", stderr). api_effect(typescript, "@babel/types", "QualifiedTypeIdentifier", stderr).
+api_effect(javascript, "@babel/types", "RegExpLiteral", stderr). api_effect(typescript, "@babel/types", "RegExpLiteral", stderr).
+api_effect(javascript, "@babel/types", "RestElement", stderr). api_effect(typescript, "@babel/types", "RestElement", stderr).
+api_effect(javascript, "@babel/types", "ReturnStatement", stderr). api_effect(typescript, "@babel/types", "ReturnStatement", stderr).
+api_effect(javascript, "@babel/types", "SequenceExpression", stderr). api_effect(typescript, "@babel/types", "SequenceExpression", stderr).
+api_effect(javascript, "@babel/types", "SpreadElement", stderr). api_effect(typescript, "@babel/types", "SpreadElement", stderr).
+api_effect(javascript, "@babel/types", "StaticBlock", stderr). api_effect(typescript, "@babel/types", "StaticBlock", stderr).
+api_effect(javascript, "@babel/types", "StringLiteral", stderr). api_effect(typescript, "@babel/types", "StringLiteral", stderr).
+api_effect(javascript, "@babel/types", "StringLiteralTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "StringLiteralTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "StringTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "StringTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "StructBody", stderr). api_effect(typescript, "@babel/types", "StructBody", stderr).
+api_effect(javascript, "@babel/types", "StructDeclaration", stderr). api_effect(typescript, "@babel/types", "StructDeclaration", stderr).
+api_effect(javascript, "@babel/types", "Super", stderr). api_effect(typescript, "@babel/types", "Super", stderr).
+api_effect(javascript, "@babel/types", "SwitchCase", stderr). api_effect(typescript, "@babel/types", "SwitchCase", stderr).
+api_effect(javascript, "@babel/types", "SwitchStatement", stderr). api_effect(typescript, "@babel/types", "SwitchStatement", stderr).
+api_effect(javascript, "@babel/types", "SymbolTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "SymbolTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "TSAnyKeyword", stderr). api_effect(typescript, "@babel/types", "TSAnyKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSArrayType", stderr). api_effect(typescript, "@babel/types", "TSArrayType", stderr).
+api_effect(javascript, "@babel/types", "TSAsExpression", stderr). api_effect(typescript, "@babel/types", "TSAsExpression", stderr).
+api_effect(javascript, "@babel/types", "TSBigIntKeyword", stderr). api_effect(typescript, "@babel/types", "TSBigIntKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSBooleanKeyword", stderr). api_effect(typescript, "@babel/types", "TSBooleanKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSCallSignatureDeclaration", stderr). api_effect(typescript, "@babel/types", "TSCallSignatureDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSClassImplements", stderr). api_effect(typescript, "@babel/types", "TSClassImplements", stderr).
+api_effect(javascript, "@babel/types", "TSConditionalType", stderr). api_effect(typescript, "@babel/types", "TSConditionalType", stderr).
+api_effect(javascript, "@babel/types", "TSConstructSignatureDeclaration", stderr). api_effect(typescript, "@babel/types", "TSConstructSignatureDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSConstructorType", stderr). api_effect(typescript, "@babel/types", "TSConstructorType", stderr).
+api_effect(javascript, "@babel/types", "TSDeclareFunction", stderr). api_effect(typescript, "@babel/types", "TSDeclareFunction", stderr).
+api_effect(javascript, "@babel/types", "TSDeclareMethod", stderr). api_effect(typescript, "@babel/types", "TSDeclareMethod", stderr).
+api_effect(javascript, "@babel/types", "TSEnumBody", stderr). api_effect(typescript, "@babel/types", "TSEnumBody", stderr).
+api_effect(javascript, "@babel/types", "TSEnumDeclaration", stderr). api_effect(typescript, "@babel/types", "TSEnumDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSEnumMember", stderr). api_effect(typescript, "@babel/types", "TSEnumMember", stderr).
+api_effect(javascript, "@babel/types", "TSExportAssignment", stderr). api_effect(typescript, "@babel/types", "TSExportAssignment", stderr).
+api_effect(javascript, "@babel/types", "TSExternalModuleReference", stderr). api_effect(typescript, "@babel/types", "TSExternalModuleReference", stderr).
+api_effect(javascript, "@babel/types", "TSFunctionType", stderr). api_effect(typescript, "@babel/types", "TSFunctionType", stderr).
+api_effect(javascript, "@babel/types", "TSImportEqualsDeclaration", stderr). api_effect(typescript, "@babel/types", "TSImportEqualsDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSImportType", stderr). api_effect(typescript, "@babel/types", "TSImportType", stderr).
+api_effect(javascript, "@babel/types", "TSIndexSignature", stderr). api_effect(typescript, "@babel/types", "TSIndexSignature", stderr).
+api_effect(javascript, "@babel/types", "TSIndexedAccessType", stderr). api_effect(typescript, "@babel/types", "TSIndexedAccessType", stderr).
+api_effect(javascript, "@babel/types", "TSInferType", stderr). api_effect(typescript, "@babel/types", "TSInferType", stderr).
+api_effect(javascript, "@babel/types", "TSInstantiationExpression", stderr). api_effect(typescript, "@babel/types", "TSInstantiationExpression", stderr).
+api_effect(javascript, "@babel/types", "TSInterfaceBody", stderr). api_effect(typescript, "@babel/types", "TSInterfaceBody", stderr).
+api_effect(javascript, "@babel/types", "TSInterfaceDeclaration", stderr). api_effect(typescript, "@babel/types", "TSInterfaceDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSInterfaceHeritage", stderr). api_effect(typescript, "@babel/types", "TSInterfaceHeritage", stderr).
+api_effect(javascript, "@babel/types", "TSIntersectionType", stderr). api_effect(typescript, "@babel/types", "TSIntersectionType", stderr).
+api_effect(javascript, "@babel/types", "TSIntrinsicKeyword", stderr). api_effect(typescript, "@babel/types", "TSIntrinsicKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSLiteralType", stderr). api_effect(typescript, "@babel/types", "TSLiteralType", stderr).
+api_effect(javascript, "@babel/types", "TSMappedType", stderr). api_effect(typescript, "@babel/types", "TSMappedType", stderr).
+api_effect(javascript, "@babel/types", "TSMethodSignature", stderr). api_effect(typescript, "@babel/types", "TSMethodSignature", stderr).
+api_effect(javascript, "@babel/types", "TSModuleBlock", stderr). api_effect(typescript, "@babel/types", "TSModuleBlock", stderr).
+api_effect(javascript, "@babel/types", "TSModuleDeclaration", stderr). api_effect(typescript, "@babel/types", "TSModuleDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSNamedTupleMember", stderr). api_effect(typescript, "@babel/types", "TSNamedTupleMember", stderr).
+api_effect(javascript, "@babel/types", "TSNamespaceExportDeclaration", stderr). api_effect(typescript, "@babel/types", "TSNamespaceExportDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSNeverKeyword", stderr). api_effect(typescript, "@babel/types", "TSNeverKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSNonNullExpression", stderr). api_effect(typescript, "@babel/types", "TSNonNullExpression", stderr).
+api_effect(javascript, "@babel/types", "TSNullKeyword", stderr). api_effect(typescript, "@babel/types", "TSNullKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSNumberKeyword", stderr). api_effect(typescript, "@babel/types", "TSNumberKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSObjectKeyword", stderr). api_effect(typescript, "@babel/types", "TSObjectKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSOptionalType", stderr). api_effect(typescript, "@babel/types", "TSOptionalType", stderr).
+api_effect(javascript, "@babel/types", "TSParameterProperty", stderr). api_effect(typescript, "@babel/types", "TSParameterProperty", stderr).
+api_effect(javascript, "@babel/types", "TSParenthesizedType", stderr). api_effect(typescript, "@babel/types", "TSParenthesizedType", stderr).
+api_effect(javascript, "@babel/types", "TSPropertySignature", stderr). api_effect(typescript, "@babel/types", "TSPropertySignature", stderr).
+api_effect(javascript, "@babel/types", "TSQualifiedName", stderr). api_effect(typescript, "@babel/types", "TSQualifiedName", stderr).
+api_effect(javascript, "@babel/types", "TSRestType", stderr). api_effect(typescript, "@babel/types", "TSRestType", stderr).
+api_effect(javascript, "@babel/types", "TSSatisfiesExpression", stderr). api_effect(typescript, "@babel/types", "TSSatisfiesExpression", stderr).
+api_effect(javascript, "@babel/types", "TSStringKeyword", stderr). api_effect(typescript, "@babel/types", "TSStringKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSSymbolKeyword", stderr). api_effect(typescript, "@babel/types", "TSSymbolKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSTemplateLiteralType", stderr). api_effect(typescript, "@babel/types", "TSTemplateLiteralType", stderr).
+api_effect(javascript, "@babel/types", "TSThisType", stderr). api_effect(typescript, "@babel/types", "TSThisType", stderr).
+api_effect(javascript, "@babel/types", "TSTupleType", stderr). api_effect(typescript, "@babel/types", "TSTupleType", stderr).
+api_effect(javascript, "@babel/types", "TSTypeAliasDeclaration", stderr). api_effect(typescript, "@babel/types", "TSTypeAliasDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "TSTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "TSTypeAssertion", stderr). api_effect(typescript, "@babel/types", "TSTypeAssertion", stderr).
+api_effect(javascript, "@babel/types", "TSTypeLiteral", stderr). api_effect(typescript, "@babel/types", "TSTypeLiteral", stderr).
+api_effect(javascript, "@babel/types", "TSTypeOperator", stderr). api_effect(typescript, "@babel/types", "TSTypeOperator", stderr).
+api_effect(javascript, "@babel/types", "TSTypeParameter", stderr). api_effect(typescript, "@babel/types", "TSTypeParameter", stderr).
+api_effect(javascript, "@babel/types", "TSTypeParameterDeclaration", stderr). api_effect(typescript, "@babel/types", "TSTypeParameterDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TSTypeParameterInstantiation", stderr). api_effect(typescript, "@babel/types", "TSTypeParameterInstantiation", stderr).
+api_effect(javascript, "@babel/types", "TSTypePredicate", stderr). api_effect(typescript, "@babel/types", "TSTypePredicate", stderr).
+api_effect(javascript, "@babel/types", "TSTypeQuery", stderr). api_effect(typescript, "@babel/types", "TSTypeQuery", stderr).
+api_effect(javascript, "@babel/types", "TSTypeReference", stderr). api_effect(typescript, "@babel/types", "TSTypeReference", stderr).
+api_effect(javascript, "@babel/types", "TSUndefinedKeyword", stderr). api_effect(typescript, "@babel/types", "TSUndefinedKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSUnionType", stderr). api_effect(typescript, "@babel/types", "TSUnionType", stderr).
+api_effect(javascript, "@babel/types", "TSUnknownKeyword", stderr). api_effect(typescript, "@babel/types", "TSUnknownKeyword", stderr).
+api_effect(javascript, "@babel/types", "TSVoidKeyword", stderr). api_effect(typescript, "@babel/types", "TSVoidKeyword", stderr).
+api_effect(javascript, "@babel/types", "TaggedTemplateExpression", stderr). api_effect(typescript, "@babel/types", "TaggedTemplateExpression", stderr).
+api_effect(javascript, "@babel/types", "TemplateElement", stderr). api_effect(typescript, "@babel/types", "TemplateElement", stderr).
+api_effect(javascript, "@babel/types", "TemplateLiteral", stderr). api_effect(typescript, "@babel/types", "TemplateLiteral", stderr).
+api_effect(javascript, "@babel/types", "ThisExpression", stderr). api_effect(typescript, "@babel/types", "ThisExpression", stderr).
+api_effect(javascript, "@babel/types", "ThisTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "ThisTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "ThrowStatement", stderr). api_effect(typescript, "@babel/types", "ThrowStatement", stderr).
+api_effect(javascript, "@babel/types", "TopicReference", stderr). api_effect(typescript, "@babel/types", "TopicReference", stderr).
+api_effect(javascript, "@babel/types", "TryStatement", stderr). api_effect(typescript, "@babel/types", "TryStatement", stderr).
+api_effect(javascript, "@babel/types", "TupleTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "TupleTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "TypeAlias", stderr). api_effect(typescript, "@babel/types", "TypeAlias", stderr).
+api_effect(javascript, "@babel/types", "TypeAnnotation", stderr). api_effect(typescript, "@babel/types", "TypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "TypeCastExpression", stderr). api_effect(typescript, "@babel/types", "TypeCastExpression", stderr).
+api_effect(javascript, "@babel/types", "TypeParameter", stderr). api_effect(typescript, "@babel/types", "TypeParameter", stderr).
+api_effect(javascript, "@babel/types", "TypeParameterDeclaration", stderr). api_effect(typescript, "@babel/types", "TypeParameterDeclaration", stderr).
+api_effect(javascript, "@babel/types", "TypeParameterInstantiation", stderr). api_effect(typescript, "@babel/types", "TypeParameterInstantiation", stderr).
+api_effect(javascript, "@babel/types", "TypeofTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "TypeofTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "UnaryExpression", stderr). api_effect(typescript, "@babel/types", "UnaryExpression", stderr).
+api_effect(javascript, "@babel/types", "UnionTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "UnionTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "UpdateExpression", stderr). api_effect(typescript, "@babel/types", "UpdateExpression", stderr).
+api_effect(javascript, "@babel/types", "V8IntrinsicIdentifier", stderr). api_effect(typescript, "@babel/types", "V8IntrinsicIdentifier", stderr).
+api_effect(javascript, "@babel/types", "VariableDeclaration", stderr). api_effect(typescript, "@babel/types", "VariableDeclaration", stderr).
+api_effect(javascript, "@babel/types", "VariableDeclarator", stderr). api_effect(typescript, "@babel/types", "VariableDeclarator", stderr).
+api_effect(javascript, "@babel/types", "Variance", stderr). api_effect(typescript, "@babel/types", "Variance", stderr).
+api_effect(javascript, "@babel/types", "VoidPattern", stderr). api_effect(typescript, "@babel/types", "VoidPattern", stderr).
+api_effect(javascript, "@babel/types", "VoidTypeAnnotation", stderr). api_effect(typescript, "@babel/types", "VoidTypeAnnotation", stderr).
+api_effect(javascript, "@babel/types", "WhileStatement", stderr). api_effect(typescript, "@babel/types", "WhileStatement", stderr).
+api_effect(javascript, "@babel/types", "WithStatement", stderr). api_effect(typescript, "@babel/types", "WithStatement", stderr).
+api_effect(javascript, "@babel/types", "YieldExpression", stderr). api_effect(typescript, "@babel/types", "YieldExpression", stderr).
+api_effect(javascript, "@babel/types", "__internal__deprecationWarning", stderr). api_effect(typescript, "@babel/types", "__internal__deprecationWarning", stderr).
+api_effect(javascript, "@babel/types", "assertModuleDeclaration", stderr). api_effect(typescript, "@babel/types", "assertModuleDeclaration", stderr).
+api_effect(javascript, "@babel/types", "assertNumberLiteral", stderr). api_effect(typescript, "@babel/types", "assertNumberLiteral", stderr).
+api_effect(javascript, "@babel/types", "assertRegexLiteral", stderr). api_effect(typescript, "@babel/types", "assertRegexLiteral", stderr).
+api_effect(javascript, "@babel/types", "assertRestProperty", stderr). api_effect(typescript, "@babel/types", "assertRestProperty", stderr).
+api_effect(javascript, "@babel/types", "assertSpreadProperty", stderr). api_effect(typescript, "@babel/types", "assertSpreadProperty", stderr).
+api_effect(javascript, "@babel/types", "isModuleDeclaration", stderr). api_effect(typescript, "@babel/types", "isModuleDeclaration", stderr).
+api_effect(javascript, "@babel/types", "isNumberLiteral", stderr). api_effect(typescript, "@babel/types", "isNumberLiteral", stderr).
+api_effect(javascript, "@babel/types", "isRegexLiteral", stderr). api_effect(typescript, "@babel/types", "isRegexLiteral", stderr).
+api_effect(javascript, "@babel/types", "isRestProperty", stderr). api_effect(typescript, "@babel/types", "isRestProperty", stderr).
+api_effect(javascript, "@babel/types", "isSpreadProperty", stderr). api_effect(typescript, "@babel/types", "isSpreadProperty", stderr).
+api_effect(javascript, "@babel/types", "numberLiteral", stderr). api_effect(typescript, "@babel/types", "numberLiteral", stderr).
+api_effect(javascript, "@babel/types", "regexLiteral", stderr). api_effect(typescript, "@babel/types", "regexLiteral", stderr).
+api_effect(javascript, "@babel/types", "restProperty", stderr). api_effect(typescript, "@babel/types", "restProperty", stderr).
+api_effect(javascript, "@babel/types", "spreadProperty", stderr). api_effect(typescript, "@babel/types", "spreadProperty", stderr).
+api_none(javascript, "@babel/types", "addComment"). api_none(typescript, "@babel/types", "addComment").
+api_none(javascript, "@babel/types", "addComments"). api_none(typescript, "@babel/types", "addComments").
+api_none(javascript, "@babel/types", "anyTypeAnnotation"). api_none(typescript, "@babel/types", "anyTypeAnnotation").
+api_none(javascript, "@babel/types", "argumentPlaceholder"). api_none(typescript, "@babel/types", "argumentPlaceholder").
+api_none(javascript, "@babel/types", "assertAccessor"). api_none(typescript, "@babel/types", "assertAccessor").
+api_none(javascript, "@babel/types", "assertAnyTypeAnnotation"). api_none(typescript, "@babel/types", "assertAnyTypeAnnotation").
+api_none(javascript, "@babel/types", "assertArgumentPlaceholder"). api_none(typescript, "@babel/types", "assertArgumentPlaceholder").
+api_none(javascript, "@babel/types", "assertArrayExpression"). api_none(typescript, "@babel/types", "assertArrayExpression").
+api_none(javascript, "@babel/types", "assertArrayPattern"). api_none(typescript, "@babel/types", "assertArrayPattern").
+api_none(javascript, "@babel/types", "assertArrayTypeAnnotation"). api_none(typescript, "@babel/types", "assertArrayTypeAnnotation").
+api_none(javascript, "@babel/types", "assertArrowFunctionExpression"). api_none(typescript, "@babel/types", "assertArrowFunctionExpression").
+api_none(javascript, "@babel/types", "assertAssignmentExpression"). api_none(typescript, "@babel/types", "assertAssignmentExpression").
+api_none(javascript, "@babel/types", "assertAssignmentPattern"). api_none(typescript, "@babel/types", "assertAssignmentPattern").
+api_none(javascript, "@babel/types", "assertAwaitExpression"). api_none(typescript, "@babel/types", "assertAwaitExpression").
+api_none(javascript, "@babel/types", "assertBigIntLiteral"). api_none(typescript, "@babel/types", "assertBigIntLiteral").
+api_none(javascript, "@babel/types", "assertBigIntLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "assertBigIntLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "assertBinary"). api_none(typescript, "@babel/types", "assertBinary").
+api_none(javascript, "@babel/types", "assertBinaryExpression"). api_none(typescript, "@babel/types", "assertBinaryExpression").
+api_none(javascript, "@babel/types", "assertBindExpression"). api_none(typescript, "@babel/types", "assertBindExpression").
+api_none(javascript, "@babel/types", "assertBlock"). api_none(typescript, "@babel/types", "assertBlock").
+api_none(javascript, "@babel/types", "assertBlockParent"). api_none(typescript, "@babel/types", "assertBlockParent").
+api_none(javascript, "@babel/types", "assertBlockStatement"). api_none(typescript, "@babel/types", "assertBlockStatement").
+api_none(javascript, "@babel/types", "assertBooleanLiteral"). api_none(typescript, "@babel/types", "assertBooleanLiteral").
+api_none(javascript, "@babel/types", "assertBooleanLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "assertBooleanLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "assertBooleanTypeAnnotation"). api_none(typescript, "@babel/types", "assertBooleanTypeAnnotation").
+api_none(javascript, "@babel/types", "assertBreakStatement"). api_none(typescript, "@babel/types", "assertBreakStatement").
+api_none(javascript, "@babel/types", "assertCallExpression"). api_none(typescript, "@babel/types", "assertCallExpression").
+api_none(javascript, "@babel/types", "assertCatchClause"). api_none(typescript, "@babel/types", "assertCatchClause").
+api_none(javascript, "@babel/types", "assertClass"). api_none(typescript, "@babel/types", "assertClass").
+api_none(javascript, "@babel/types", "assertClassAccessorProperty"). api_none(typescript, "@babel/types", "assertClassAccessorProperty").
+api_none(javascript, "@babel/types", "assertClassBody"). api_none(typescript, "@babel/types", "assertClassBody").
+api_none(javascript, "@babel/types", "assertClassDeclaration"). api_none(typescript, "@babel/types", "assertClassDeclaration").
+api_none(javascript, "@babel/types", "assertClassExpression"). api_none(typescript, "@babel/types", "assertClassExpression").
+api_none(javascript, "@babel/types", "assertClassImplements"). api_none(typescript, "@babel/types", "assertClassImplements").
+api_none(javascript, "@babel/types", "assertClassMethod"). api_none(typescript, "@babel/types", "assertClassMethod").
+api_none(javascript, "@babel/types", "assertClassPrivateMethod"). api_none(typescript, "@babel/types", "assertClassPrivateMethod").
+api_none(javascript, "@babel/types", "assertClassPrivateProperty"). api_none(typescript, "@babel/types", "assertClassPrivateProperty").
+api_none(javascript, "@babel/types", "assertClassProperty"). api_none(typescript, "@babel/types", "assertClassProperty").
+api_none(javascript, "@babel/types", "assertCompletionStatement"). api_none(typescript, "@babel/types", "assertCompletionStatement").
+api_none(javascript, "@babel/types", "assertConditional"). api_none(typescript, "@babel/types", "assertConditional").
+api_none(javascript, "@babel/types", "assertConditionalExpression"). api_none(typescript, "@babel/types", "assertConditionalExpression").
+api_none(javascript, "@babel/types", "assertContinueStatement"). api_none(typescript, "@babel/types", "assertContinueStatement").
+api_none(javascript, "@babel/types", "assertDebuggerStatement"). api_none(typescript, "@babel/types", "assertDebuggerStatement").
+api_none(javascript, "@babel/types", "assertDeclaration"). api_none(typescript, "@babel/types", "assertDeclaration").
+api_none(javascript, "@babel/types", "assertDeclareClass"). api_none(typescript, "@babel/types", "assertDeclareClass").
+api_none(javascript, "@babel/types", "assertDeclareExportAllDeclaration"). api_none(typescript, "@babel/types", "assertDeclareExportAllDeclaration").
+api_none(javascript, "@babel/types", "assertDeclareExportDeclaration"). api_none(typescript, "@babel/types", "assertDeclareExportDeclaration").
+api_none(javascript, "@babel/types", "assertDeclareFunction"). api_none(typescript, "@babel/types", "assertDeclareFunction").
+api_none(javascript, "@babel/types", "assertDeclareInterface"). api_none(typescript, "@babel/types", "assertDeclareInterface").
+api_none(javascript, "@babel/types", "assertDeclareModule"). api_none(typescript, "@babel/types", "assertDeclareModule").
+api_none(javascript, "@babel/types", "assertDeclareModuleExports"). api_none(typescript, "@babel/types", "assertDeclareModuleExports").
+api_none(javascript, "@babel/types", "assertDeclareOpaqueType"). api_none(typescript, "@babel/types", "assertDeclareOpaqueType").
+api_none(javascript, "@babel/types", "assertDeclareTypeAlias"). api_none(typescript, "@babel/types", "assertDeclareTypeAlias").
+api_none(javascript, "@babel/types", "assertDeclareVariable"). api_none(typescript, "@babel/types", "assertDeclareVariable").
+api_none(javascript, "@babel/types", "assertDeclaredPredicate"). api_none(typescript, "@babel/types", "assertDeclaredPredicate").
+api_none(javascript, "@babel/types", "assertDecorator"). api_none(typescript, "@babel/types", "assertDecorator").
+api_none(javascript, "@babel/types", "assertDirective"). api_none(typescript, "@babel/types", "assertDirective").
+api_none(javascript, "@babel/types", "assertDirectiveLiteral"). api_none(typescript, "@babel/types", "assertDirectiveLiteral").
+api_none(javascript, "@babel/types", "assertDoExpression"). api_none(typescript, "@babel/types", "assertDoExpression").
+api_none(javascript, "@babel/types", "assertDoWhileStatement"). api_none(typescript, "@babel/types", "assertDoWhileStatement").
+api_none(javascript, "@babel/types", "assertEmptyStatement"). api_none(typescript, "@babel/types", "assertEmptyStatement").
+api_none(javascript, "@babel/types", "assertEmptyTypeAnnotation"). api_none(typescript, "@babel/types", "assertEmptyTypeAnnotation").
+api_none(javascript, "@babel/types", "assertEnumBody"). api_none(typescript, "@babel/types", "assertEnumBody").
+api_none(javascript, "@babel/types", "assertEnumBooleanBody"). api_none(typescript, "@babel/types", "assertEnumBooleanBody").
+api_none(javascript, "@babel/types", "assertEnumBooleanMember"). api_none(typescript, "@babel/types", "assertEnumBooleanMember").
+api_none(javascript, "@babel/types", "assertEnumDeclaration"). api_none(typescript, "@babel/types", "assertEnumDeclaration").
+api_none(javascript, "@babel/types", "assertEnumDefaultedMember"). api_none(typescript, "@babel/types", "assertEnumDefaultedMember").
+api_none(javascript, "@babel/types", "assertEnumMember"). api_none(typescript, "@babel/types", "assertEnumMember").
+api_none(javascript, "@babel/types", "assertEnumNumberBody"). api_none(typescript, "@babel/types", "assertEnumNumberBody").
+api_none(javascript, "@babel/types", "assertEnumNumberMember"). api_none(typescript, "@babel/types", "assertEnumNumberMember").
+api_none(javascript, "@babel/types", "assertEnumStringBody"). api_none(typescript, "@babel/types", "assertEnumStringBody").
+api_none(javascript, "@babel/types", "assertEnumStringMember"). api_none(typescript, "@babel/types", "assertEnumStringMember").
+api_none(javascript, "@babel/types", "assertEnumSymbolBody"). api_none(typescript, "@babel/types", "assertEnumSymbolBody").
+api_none(javascript, "@babel/types", "assertExistsTypeAnnotation"). api_none(typescript, "@babel/types", "assertExistsTypeAnnotation").
+api_none(javascript, "@babel/types", "assertExportAllDeclaration"). api_none(typescript, "@babel/types", "assertExportAllDeclaration").
+api_none(javascript, "@babel/types", "assertExportDeclaration"). api_none(typescript, "@babel/types", "assertExportDeclaration").
+api_none(javascript, "@babel/types", "assertExportDefaultDeclaration"). api_none(typescript, "@babel/types", "assertExportDefaultDeclaration").
+api_none(javascript, "@babel/types", "assertExportDefaultSpecifier"). api_none(typescript, "@babel/types", "assertExportDefaultSpecifier").
+api_none(javascript, "@babel/types", "assertExportNamedDeclaration"). api_none(typescript, "@babel/types", "assertExportNamedDeclaration").
+api_none(javascript, "@babel/types", "assertExportNamespaceSpecifier"). api_none(typescript, "@babel/types", "assertExportNamespaceSpecifier").
+api_none(javascript, "@babel/types", "assertExportSpecifier"). api_none(typescript, "@babel/types", "assertExportSpecifier").
+api_none(javascript, "@babel/types", "assertExpression"). api_none(typescript, "@babel/types", "assertExpression").
+api_none(javascript, "@babel/types", "assertExpressionStatement"). api_none(typescript, "@babel/types", "assertExpressionStatement").
+api_none(javascript, "@babel/types", "assertExpressionWrapper"). api_none(typescript, "@babel/types", "assertExpressionWrapper").
+api_none(javascript, "@babel/types", "assertFile"). api_none(typescript, "@babel/types", "assertFile").
+api_none(javascript, "@babel/types", "assertFlow"). api_none(typescript, "@babel/types", "assertFlow").
+api_none(javascript, "@babel/types", "assertFlowBaseAnnotation"). api_none(typescript, "@babel/types", "assertFlowBaseAnnotation").
+api_none(javascript, "@babel/types", "assertFlowDeclaration"). api_none(typescript, "@babel/types", "assertFlowDeclaration").
+api_none(javascript, "@babel/types", "assertFlowPredicate"). api_none(typescript, "@babel/types", "assertFlowPredicate").
+api_none(javascript, "@babel/types", "assertFlowType"). api_none(typescript, "@babel/types", "assertFlowType").
+api_none(javascript, "@babel/types", "assertFor"). api_none(typescript, "@babel/types", "assertFor").
+api_none(javascript, "@babel/types", "assertForInStatement"). api_none(typescript, "@babel/types", "assertForInStatement").
+api_none(javascript, "@babel/types", "assertForOfStatement"). api_none(typescript, "@babel/types", "assertForOfStatement").
+api_none(javascript, "@babel/types", "assertForStatement"). api_none(typescript, "@babel/types", "assertForStatement").
+api_none(javascript, "@babel/types", "assertForXStatement"). api_none(typescript, "@babel/types", "assertForXStatement").
+api_none(javascript, "@babel/types", "assertFunction"). api_none(typescript, "@babel/types", "assertFunction").
+api_none(javascript, "@babel/types", "assertFunctionDeclaration"). api_none(typescript, "@babel/types", "assertFunctionDeclaration").
+api_none(javascript, "@babel/types", "assertFunctionExpression"). api_none(typescript, "@babel/types", "assertFunctionExpression").
+api_none(javascript, "@babel/types", "assertFunctionParameter"). api_none(typescript, "@babel/types", "assertFunctionParameter").
+api_none(javascript, "@babel/types", "assertFunctionParent"). api_none(typescript, "@babel/types", "assertFunctionParent").
+api_none(javascript, "@babel/types", "assertFunctionTypeAnnotation"). api_none(typescript, "@babel/types", "assertFunctionTypeAnnotation").
+api_none(javascript, "@babel/types", "assertFunctionTypeParam"). api_none(typescript, "@babel/types", "assertFunctionTypeParam").
+api_none(javascript, "@babel/types", "assertGenericTypeAnnotation"). api_none(typescript, "@babel/types", "assertGenericTypeAnnotation").
+api_none(javascript, "@babel/types", "assertIdentifier"). api_none(typescript, "@babel/types", "assertIdentifier").
+api_none(javascript, "@babel/types", "assertIfStatement"). api_none(typescript, "@babel/types", "assertIfStatement").
+api_none(javascript, "@babel/types", "assertImmutable"). api_none(typescript, "@babel/types", "assertImmutable").
+api_none(javascript, "@babel/types", "assertImport"). api_none(typescript, "@babel/types", "assertImport").
+api_none(javascript, "@babel/types", "assertImportAttribute"). api_none(typescript, "@babel/types", "assertImportAttribute").
+api_none(javascript, "@babel/types", "assertImportDeclaration"). api_none(typescript, "@babel/types", "assertImportDeclaration").
+api_none(javascript, "@babel/types", "assertImportDefaultSpecifier"). api_none(typescript, "@babel/types", "assertImportDefaultSpecifier").
+api_none(javascript, "@babel/types", "assertImportExpression"). api_none(typescript, "@babel/types", "assertImportExpression").
+api_none(javascript, "@babel/types", "assertImportNamespaceSpecifier"). api_none(typescript, "@babel/types", "assertImportNamespaceSpecifier").
+api_none(javascript, "@babel/types", "assertImportOrExportDeclaration"). api_none(typescript, "@babel/types", "assertImportOrExportDeclaration").
+api_none(javascript, "@babel/types", "assertImportSpecifier"). api_none(typescript, "@babel/types", "assertImportSpecifier").
+api_none(javascript, "@babel/types", "assertIndexedAccessType"). api_none(typescript, "@babel/types", "assertIndexedAccessType").
+api_none(javascript, "@babel/types", "assertInferredPredicate"). api_none(typescript, "@babel/types", "assertInferredPredicate").
+api_none(javascript, "@babel/types", "assertInterfaceDeclaration"). api_none(typescript, "@babel/types", "assertInterfaceDeclaration").
+api_none(javascript, "@babel/types", "assertInterfaceExtends"). api_none(typescript, "@babel/types", "assertInterfaceExtends").
+api_none(javascript, "@babel/types", "assertInterfaceTypeAnnotation"). api_none(typescript, "@babel/types", "assertInterfaceTypeAnnotation").
+api_none(javascript, "@babel/types", "assertInterpreterDirective"). api_none(typescript, "@babel/types", "assertInterpreterDirective").
+api_none(javascript, "@babel/types", "assertIntersectionTypeAnnotation"). api_none(typescript, "@babel/types", "assertIntersectionTypeAnnotation").
+api_none(javascript, "@babel/types", "assertJSX"). api_none(typescript, "@babel/types", "assertJSX").
+api_none(javascript, "@babel/types", "assertJSXAttribute"). api_none(typescript, "@babel/types", "assertJSXAttribute").
+api_none(javascript, "@babel/types", "assertJSXClosingElement"). api_none(typescript, "@babel/types", "assertJSXClosingElement").
+api_none(javascript, "@babel/types", "assertJSXClosingFragment"). api_none(typescript, "@babel/types", "assertJSXClosingFragment").
+api_none(javascript, "@babel/types", "assertJSXElement"). api_none(typescript, "@babel/types", "assertJSXElement").
+api_none(javascript, "@babel/types", "assertJSXEmptyExpression"). api_none(typescript, "@babel/types", "assertJSXEmptyExpression").
+api_none(javascript, "@babel/types", "assertJSXExpressionContainer"). api_none(typescript, "@babel/types", "assertJSXExpressionContainer").
+api_none(javascript, "@babel/types", "assertJSXFragment"). api_none(typescript, "@babel/types", "assertJSXFragment").
+api_none(javascript, "@babel/types", "assertJSXIdentifier"). api_none(typescript, "@babel/types", "assertJSXIdentifier").
+api_none(javascript, "@babel/types", "assertJSXMemberExpression"). api_none(typescript, "@babel/types", "assertJSXMemberExpression").
+api_none(javascript, "@babel/types", "assertJSXNamespacedName"). api_none(typescript, "@babel/types", "assertJSXNamespacedName").
+api_none(javascript, "@babel/types", "assertJSXOpeningElement"). api_none(typescript, "@babel/types", "assertJSXOpeningElement").
+api_none(javascript, "@babel/types", "assertJSXOpeningFragment"). api_none(typescript, "@babel/types", "assertJSXOpeningFragment").
+api_none(javascript, "@babel/types", "assertJSXSpreadAttribute"). api_none(typescript, "@babel/types", "assertJSXSpreadAttribute").
+api_none(javascript, "@babel/types", "assertJSXSpreadChild"). api_none(typescript, "@babel/types", "assertJSXSpreadChild").
+api_none(javascript, "@babel/types", "assertJSXText"). api_none(typescript, "@babel/types", "assertJSXText").
+api_none(javascript, "@babel/types", "assertLVal"). api_none(typescript, "@babel/types", "assertLVal").
+api_none(javascript, "@babel/types", "assertLabeledStatement"). api_none(typescript, "@babel/types", "assertLabeledStatement").
+api_none(javascript, "@babel/types", "assertLiteral"). api_none(typescript, "@babel/types", "assertLiteral").
+api_none(javascript, "@babel/types", "assertLogicalExpression"). api_none(typescript, "@babel/types", "assertLogicalExpression").
+api_none(javascript, "@babel/types", "assertLoop"). api_none(typescript, "@babel/types", "assertLoop").
+api_none(javascript, "@babel/types", "assertMemberExpression"). api_none(typescript, "@babel/types", "assertMemberExpression").
+api_none(javascript, "@babel/types", "assertMetaProperty"). api_none(typescript, "@babel/types", "assertMetaProperty").
+api_none(javascript, "@babel/types", "assertMethod"). api_none(typescript, "@babel/types", "assertMethod").
+api_none(javascript, "@babel/types", "assertMiscellaneous"). api_none(typescript, "@babel/types", "assertMiscellaneous").
+api_none(javascript, "@babel/types", "assertMixedTypeAnnotation"). api_none(typescript, "@babel/types", "assertMixedTypeAnnotation").
+api_none(javascript, "@babel/types", "assertModuleExpression"). api_none(typescript, "@babel/types", "assertModuleExpression").
+api_none(javascript, "@babel/types", "assertModuleSpecifier"). api_none(typescript, "@babel/types", "assertModuleSpecifier").
+api_none(javascript, "@babel/types", "assertNewExpression"). api_none(typescript, "@babel/types", "assertNewExpression").
+api_none(javascript, "@babel/types", "assertNode"). api_none(typescript, "@babel/types", "assertNode").
+api_none(javascript, "@babel/types", "assertNullLiteral"). api_none(typescript, "@babel/types", "assertNullLiteral").
+api_none(javascript, "@babel/types", "assertNullLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "assertNullLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "assertNullableTypeAnnotation"). api_none(typescript, "@babel/types", "assertNullableTypeAnnotation").
+api_none(javascript, "@babel/types", "assertNumberLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "assertNumberLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "assertNumberTypeAnnotation"). api_none(typescript, "@babel/types", "assertNumberTypeAnnotation").
+api_none(javascript, "@babel/types", "assertNumericLiteral"). api_none(typescript, "@babel/types", "assertNumericLiteral").
+api_none(javascript, "@babel/types", "assertObjectExpression"). api_none(typescript, "@babel/types", "assertObjectExpression").
+api_none(javascript, "@babel/types", "assertObjectMember"). api_none(typescript, "@babel/types", "assertObjectMember").
+api_none(javascript, "@babel/types", "assertObjectMethod"). api_none(typescript, "@babel/types", "assertObjectMethod").
+api_none(javascript, "@babel/types", "assertObjectPattern"). api_none(typescript, "@babel/types", "assertObjectPattern").
+api_none(javascript, "@babel/types", "assertObjectProperty"). api_none(typescript, "@babel/types", "assertObjectProperty").
+api_none(javascript, "@babel/types", "assertObjectTypeAnnotation"). api_none(typescript, "@babel/types", "assertObjectTypeAnnotation").
+api_none(javascript, "@babel/types", "assertObjectTypeCallProperty"). api_none(typescript, "@babel/types", "assertObjectTypeCallProperty").
+api_none(javascript, "@babel/types", "assertObjectTypeIndexer"). api_none(typescript, "@babel/types", "assertObjectTypeIndexer").
+api_none(javascript, "@babel/types", "assertObjectTypeInternalSlot"). api_none(typescript, "@babel/types", "assertObjectTypeInternalSlot").
+api_none(javascript, "@babel/types", "assertObjectTypeProperty"). api_none(typescript, "@babel/types", "assertObjectTypeProperty").
+api_none(javascript, "@babel/types", "assertObjectTypeSpreadProperty"). api_none(typescript, "@babel/types", "assertObjectTypeSpreadProperty").
+api_none(javascript, "@babel/types", "assertOpaqueType"). api_none(typescript, "@babel/types", "assertOpaqueType").
+api_none(javascript, "@babel/types", "assertOptionalCallExpression"). api_none(typescript, "@babel/types", "assertOptionalCallExpression").
+api_none(javascript, "@babel/types", "assertOptionalIndexedAccessType"). api_none(typescript, "@babel/types", "assertOptionalIndexedAccessType").
+api_none(javascript, "@babel/types", "assertOptionalMemberExpression"). api_none(typescript, "@babel/types", "assertOptionalMemberExpression").
+api_none(javascript, "@babel/types", "assertParenthesizedExpression"). api_none(typescript, "@babel/types", "assertParenthesizedExpression").
+api_none(javascript, "@babel/types", "assertPattern"). api_none(typescript, "@babel/types", "assertPattern").
+api_none(javascript, "@babel/types", "assertPatternLike"). api_none(typescript, "@babel/types", "assertPatternLike").
+api_none(javascript, "@babel/types", "assertPlaceholder"). api_none(typescript, "@babel/types", "assertPlaceholder").
+api_none(javascript, "@babel/types", "assertPrivate"). api_none(typescript, "@babel/types", "assertPrivate").
+api_none(javascript, "@babel/types", "assertPrivateName"). api_none(typescript, "@babel/types", "assertPrivateName").
+api_none(javascript, "@babel/types", "assertProgram"). api_none(typescript, "@babel/types", "assertProgram").
+api_none(javascript, "@babel/types", "assertProperty"). api_none(typescript, "@babel/types", "assertProperty").
+api_none(javascript, "@babel/types", "assertPureish"). api_none(typescript, "@babel/types", "assertPureish").
+api_none(javascript, "@babel/types", "assertQualifiedTypeIdentifier"). api_none(typescript, "@babel/types", "assertQualifiedTypeIdentifier").
+api_none(javascript, "@babel/types", "assertRegExpLiteral"). api_none(typescript, "@babel/types", "assertRegExpLiteral").
+api_none(javascript, "@babel/types", "assertRestElement"). api_none(typescript, "@babel/types", "assertRestElement").
+api_none(javascript, "@babel/types", "assertReturnStatement"). api_none(typescript, "@babel/types", "assertReturnStatement").
+api_none(javascript, "@babel/types", "assertScopable"). api_none(typescript, "@babel/types", "assertScopable").
+api_none(javascript, "@babel/types", "assertSequenceExpression"). api_none(typescript, "@babel/types", "assertSequenceExpression").
+api_none(javascript, "@babel/types", "assertSpreadElement"). api_none(typescript, "@babel/types", "assertSpreadElement").
+api_none(javascript, "@babel/types", "assertStandardized"). api_none(typescript, "@babel/types", "assertStandardized").
+api_none(javascript, "@babel/types", "assertStatement"). api_none(typescript, "@babel/types", "assertStatement").
+api_none(javascript, "@babel/types", "assertStaticBlock"). api_none(typescript, "@babel/types", "assertStaticBlock").
+api_none(javascript, "@babel/types", "assertStringLiteral"). api_none(typescript, "@babel/types", "assertStringLiteral").
+api_none(javascript, "@babel/types", "assertStringLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "assertStringLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "assertStringTypeAnnotation"). api_none(typescript, "@babel/types", "assertStringTypeAnnotation").
+api_none(javascript, "@babel/types", "assertStructBody"). api_none(typescript, "@babel/types", "assertStructBody").
+api_none(javascript, "@babel/types", "assertStructDeclaration"). api_none(typescript, "@babel/types", "assertStructDeclaration").
+api_none(javascript, "@babel/types", "assertSuper"). api_none(typescript, "@babel/types", "assertSuper").
+api_none(javascript, "@babel/types", "assertSwitchCase"). api_none(typescript, "@babel/types", "assertSwitchCase").
+api_none(javascript, "@babel/types", "assertSwitchStatement"). api_none(typescript, "@babel/types", "assertSwitchStatement").
+api_none(javascript, "@babel/types", "assertSymbolTypeAnnotation"). api_none(typescript, "@babel/types", "assertSymbolTypeAnnotation").
+api_none(javascript, "@babel/types", "assertTSAnyKeyword"). api_none(typescript, "@babel/types", "assertTSAnyKeyword").
+api_none(javascript, "@babel/types", "assertTSArrayType"). api_none(typescript, "@babel/types", "assertTSArrayType").
+api_none(javascript, "@babel/types", "assertTSAsExpression"). api_none(typescript, "@babel/types", "assertTSAsExpression").
+api_none(javascript, "@babel/types", "assertTSBaseType"). api_none(typescript, "@babel/types", "assertTSBaseType").
+api_none(javascript, "@babel/types", "assertTSBigIntKeyword"). api_none(typescript, "@babel/types", "assertTSBigIntKeyword").
+api_none(javascript, "@babel/types", "assertTSBooleanKeyword"). api_none(typescript, "@babel/types", "assertTSBooleanKeyword").
+api_none(javascript, "@babel/types", "assertTSCallSignatureDeclaration"). api_none(typescript, "@babel/types", "assertTSCallSignatureDeclaration").
+api_none(javascript, "@babel/types", "assertTSClassImplements"). api_none(typescript, "@babel/types", "assertTSClassImplements").
+api_none(javascript, "@babel/types", "assertTSConditionalType"). api_none(typescript, "@babel/types", "assertTSConditionalType").
+api_none(javascript, "@babel/types", "assertTSConstructSignatureDeclaration"). api_none(typescript, "@babel/types", "assertTSConstructSignatureDeclaration").
+api_none(javascript, "@babel/types", "assertTSConstructorType"). api_none(typescript, "@babel/types", "assertTSConstructorType").
+api_none(javascript, "@babel/types", "assertTSDeclareFunction"). api_none(typescript, "@babel/types", "assertTSDeclareFunction").
+api_none(javascript, "@babel/types", "assertTSDeclareMethod"). api_none(typescript, "@babel/types", "assertTSDeclareMethod").
+api_none(javascript, "@babel/types", "assertTSEntityName"). api_none(typescript, "@babel/types", "assertTSEntityName").
+api_none(javascript, "@babel/types", "assertTSEnumBody"). api_none(typescript, "@babel/types", "assertTSEnumBody").
+api_none(javascript, "@babel/types", "assertTSEnumDeclaration"). api_none(typescript, "@babel/types", "assertTSEnumDeclaration").
+api_none(javascript, "@babel/types", "assertTSEnumMember"). api_none(typescript, "@babel/types", "assertTSEnumMember").
+api_none(javascript, "@babel/types", "assertTSExportAssignment"). api_none(typescript, "@babel/types", "assertTSExportAssignment").
+api_none(javascript, "@babel/types", "assertTSExternalModuleReference"). api_none(typescript, "@babel/types", "assertTSExternalModuleReference").
+api_none(javascript, "@babel/types", "assertTSFunctionType"). api_none(typescript, "@babel/types", "assertTSFunctionType").
+api_none(javascript, "@babel/types", "assertTSImportEqualsDeclaration"). api_none(typescript, "@babel/types", "assertTSImportEqualsDeclaration").
+api_none(javascript, "@babel/types", "assertTSImportType"). api_none(typescript, "@babel/types", "assertTSImportType").
+api_none(javascript, "@babel/types", "assertTSIndexSignature"). api_none(typescript, "@babel/types", "assertTSIndexSignature").
+api_none(javascript, "@babel/types", "assertTSIndexedAccessType"). api_none(typescript, "@babel/types", "assertTSIndexedAccessType").
+api_none(javascript, "@babel/types", "assertTSInferType"). api_none(typescript, "@babel/types", "assertTSInferType").
+api_none(javascript, "@babel/types", "assertTSInstantiationExpression"). api_none(typescript, "@babel/types", "assertTSInstantiationExpression").
+api_none(javascript, "@babel/types", "assertTSInterfaceBody"). api_none(typescript, "@babel/types", "assertTSInterfaceBody").
+api_none(javascript, "@babel/types", "assertTSInterfaceDeclaration"). api_none(typescript, "@babel/types", "assertTSInterfaceDeclaration").
+api_none(javascript, "@babel/types", "assertTSInterfaceHeritage"). api_none(typescript, "@babel/types", "assertTSInterfaceHeritage").
+api_none(javascript, "@babel/types", "assertTSIntersectionType"). api_none(typescript, "@babel/types", "assertTSIntersectionType").
+api_none(javascript, "@babel/types", "assertTSIntrinsicKeyword"). api_none(typescript, "@babel/types", "assertTSIntrinsicKeyword").
+api_none(javascript, "@babel/types", "assertTSLiteralType"). api_none(typescript, "@babel/types", "assertTSLiteralType").
+api_none(javascript, "@babel/types", "assertTSMappedType"). api_none(typescript, "@babel/types", "assertTSMappedType").
+api_none(javascript, "@babel/types", "assertTSMethodSignature"). api_none(typescript, "@babel/types", "assertTSMethodSignature").
+api_none(javascript, "@babel/types", "assertTSModuleBlock"). api_none(typescript, "@babel/types", "assertTSModuleBlock").
+api_none(javascript, "@babel/types", "assertTSModuleDeclaration"). api_none(typescript, "@babel/types", "assertTSModuleDeclaration").
+api_none(javascript, "@babel/types", "assertTSNamedTupleMember"). api_none(typescript, "@babel/types", "assertTSNamedTupleMember").
+api_none(javascript, "@babel/types", "assertTSNamespaceExportDeclaration"). api_none(typescript, "@babel/types", "assertTSNamespaceExportDeclaration").
+api_none(javascript, "@babel/types", "assertTSNeverKeyword"). api_none(typescript, "@babel/types", "assertTSNeverKeyword").
+api_none(javascript, "@babel/types", "assertTSNonNullExpression"). api_none(typescript, "@babel/types", "assertTSNonNullExpression").
+api_none(javascript, "@babel/types", "assertTSNullKeyword"). api_none(typescript, "@babel/types", "assertTSNullKeyword").
+api_none(javascript, "@babel/types", "assertTSNumberKeyword"). api_none(typescript, "@babel/types", "assertTSNumberKeyword").
+api_none(javascript, "@babel/types", "assertTSObjectKeyword"). api_none(typescript, "@babel/types", "assertTSObjectKeyword").
+api_none(javascript, "@babel/types", "assertTSOptionalType"). api_none(typescript, "@babel/types", "assertTSOptionalType").
+api_none(javascript, "@babel/types", "assertTSParameterProperty"). api_none(typescript, "@babel/types", "assertTSParameterProperty").
+api_none(javascript, "@babel/types", "assertTSParenthesizedType"). api_none(typescript, "@babel/types", "assertTSParenthesizedType").
+api_none(javascript, "@babel/types", "assertTSPropertySignature"). api_none(typescript, "@babel/types", "assertTSPropertySignature").
+api_none(javascript, "@babel/types", "assertTSQualifiedName"). api_none(typescript, "@babel/types", "assertTSQualifiedName").
+api_none(javascript, "@babel/types", "assertTSRestType"). api_none(typescript, "@babel/types", "assertTSRestType").
+api_none(javascript, "@babel/types", "assertTSSatisfiesExpression"). api_none(typescript, "@babel/types", "assertTSSatisfiesExpression").
+api_none(javascript, "@babel/types", "assertTSStringKeyword"). api_none(typescript, "@babel/types", "assertTSStringKeyword").
+api_none(javascript, "@babel/types", "assertTSSymbolKeyword"). api_none(typescript, "@babel/types", "assertTSSymbolKeyword").
+api_none(javascript, "@babel/types", "assertTSTemplateLiteralType"). api_none(typescript, "@babel/types", "assertTSTemplateLiteralType").
+api_none(javascript, "@babel/types", "assertTSThisType"). api_none(typescript, "@babel/types", "assertTSThisType").
+api_none(javascript, "@babel/types", "assertTSTupleType"). api_none(typescript, "@babel/types", "assertTSTupleType").
+api_none(javascript, "@babel/types", "assertTSType"). api_none(typescript, "@babel/types", "assertTSType").
+api_none(javascript, "@babel/types", "assertTSTypeAliasDeclaration"). api_none(typescript, "@babel/types", "assertTSTypeAliasDeclaration").
+api_none(javascript, "@babel/types", "assertTSTypeAnnotation"). api_none(typescript, "@babel/types", "assertTSTypeAnnotation").
+api_none(javascript, "@babel/types", "assertTSTypeAssertion"). api_none(typescript, "@babel/types", "assertTSTypeAssertion").
+api_none(javascript, "@babel/types", "assertTSTypeElement"). api_none(typescript, "@babel/types", "assertTSTypeElement").
+api_none(javascript, "@babel/types", "assertTSTypeLiteral"). api_none(typescript, "@babel/types", "assertTSTypeLiteral").
+api_none(javascript, "@babel/types", "assertTSTypeOperator"). api_none(typescript, "@babel/types", "assertTSTypeOperator").
+api_none(javascript, "@babel/types", "assertTSTypeParameter"). api_none(typescript, "@babel/types", "assertTSTypeParameter").
+api_none(javascript, "@babel/types", "assertTSTypeParameterDeclaration"). api_none(typescript, "@babel/types", "assertTSTypeParameterDeclaration").
+api_none(javascript, "@babel/types", "assertTSTypeParameterInstantiation"). api_none(typescript, "@babel/types", "assertTSTypeParameterInstantiation").
+api_none(javascript, "@babel/types", "assertTSTypePredicate"). api_none(typescript, "@babel/types", "assertTSTypePredicate").
+api_none(javascript, "@babel/types", "assertTSTypeQuery"). api_none(typescript, "@babel/types", "assertTSTypeQuery").
+api_none(javascript, "@babel/types", "assertTSTypeReference"). api_none(typescript, "@babel/types", "assertTSTypeReference").
+api_none(javascript, "@babel/types", "assertTSUndefinedKeyword"). api_none(typescript, "@babel/types", "assertTSUndefinedKeyword").
+api_none(javascript, "@babel/types", "assertTSUnionType"). api_none(typescript, "@babel/types", "assertTSUnionType").
+api_none(javascript, "@babel/types", "assertTSUnknownKeyword"). api_none(typescript, "@babel/types", "assertTSUnknownKeyword").
+api_none(javascript, "@babel/types", "assertTSVoidKeyword"). api_none(typescript, "@babel/types", "assertTSVoidKeyword").
+api_none(javascript, "@babel/types", "assertTaggedTemplateExpression"). api_none(typescript, "@babel/types", "assertTaggedTemplateExpression").
+api_none(javascript, "@babel/types", "assertTemplateElement"). api_none(typescript, "@babel/types", "assertTemplateElement").
+api_none(javascript, "@babel/types", "assertTemplateLiteral"). api_none(typescript, "@babel/types", "assertTemplateLiteral").
+api_none(javascript, "@babel/types", "assertTerminatorless"). api_none(typescript, "@babel/types", "assertTerminatorless").
+api_none(javascript, "@babel/types", "assertThisExpression"). api_none(typescript, "@babel/types", "assertThisExpression").
+api_none(javascript, "@babel/types", "assertThisTypeAnnotation"). api_none(typescript, "@babel/types", "assertThisTypeAnnotation").
+api_none(javascript, "@babel/types", "assertThrowStatement"). api_none(typescript, "@babel/types", "assertThrowStatement").
+api_none(javascript, "@babel/types", "assertTopicReference"). api_none(typescript, "@babel/types", "assertTopicReference").
+api_none(javascript, "@babel/types", "assertTryStatement"). api_none(typescript, "@babel/types", "assertTryStatement").
+api_none(javascript, "@babel/types", "assertTupleTypeAnnotation"). api_none(typescript, "@babel/types", "assertTupleTypeAnnotation").
+api_none(javascript, "@babel/types", "assertTypeAlias"). api_none(typescript, "@babel/types", "assertTypeAlias").
+api_none(javascript, "@babel/types", "assertTypeAnnotation"). api_none(typescript, "@babel/types", "assertTypeAnnotation").
+api_none(javascript, "@babel/types", "assertTypeCastExpression"). api_none(typescript, "@babel/types", "assertTypeCastExpression").
+api_none(javascript, "@babel/types", "assertTypeParameter"). api_none(typescript, "@babel/types", "assertTypeParameter").
+api_none(javascript, "@babel/types", "assertTypeParameterDeclaration"). api_none(typescript, "@babel/types", "assertTypeParameterDeclaration").
+api_none(javascript, "@babel/types", "assertTypeParameterInstantiation"). api_none(typescript, "@babel/types", "assertTypeParameterInstantiation").
+api_none(javascript, "@babel/types", "assertTypeScript"). api_none(typescript, "@babel/types", "assertTypeScript").
+api_none(javascript, "@babel/types", "assertTypeofTypeAnnotation"). api_none(typescript, "@babel/types", "assertTypeofTypeAnnotation").
+api_none(javascript, "@babel/types", "assertUnaryExpression"). api_none(typescript, "@babel/types", "assertUnaryExpression").
+api_none(javascript, "@babel/types", "assertUnaryLike"). api_none(typescript, "@babel/types", "assertUnaryLike").
+api_none(javascript, "@babel/types", "assertUnionTypeAnnotation"). api_none(typescript, "@babel/types", "assertUnionTypeAnnotation").
+api_none(javascript, "@babel/types", "assertUpdateExpression"). api_none(typescript, "@babel/types", "assertUpdateExpression").
+api_none(javascript, "@babel/types", "assertUserWhitespacable"). api_none(typescript, "@babel/types", "assertUserWhitespacable").
+api_none(javascript, "@babel/types", "assertV8IntrinsicIdentifier"). api_none(typescript, "@babel/types", "assertV8IntrinsicIdentifier").
+api_none(javascript, "@babel/types", "assertVariableDeclaration"). api_none(typescript, "@babel/types", "assertVariableDeclaration").
+api_none(javascript, "@babel/types", "assertVariableDeclarator"). api_none(typescript, "@babel/types", "assertVariableDeclarator").
+api_none(javascript, "@babel/types", "assertVariance"). api_none(typescript, "@babel/types", "assertVariance").
+api_none(javascript, "@babel/types", "assertVoidPattern"). api_none(typescript, "@babel/types", "assertVoidPattern").
+api_none(javascript, "@babel/types", "assertVoidTypeAnnotation"). api_none(typescript, "@babel/types", "assertVoidTypeAnnotation").
+api_none(javascript, "@babel/types", "assertWhile"). api_none(typescript, "@babel/types", "assertWhile").
+api_none(javascript, "@babel/types", "assertWhileStatement"). api_none(typescript, "@babel/types", "assertWhileStatement").
+api_none(javascript, "@babel/types", "assertWithStatement"). api_none(typescript, "@babel/types", "assertWithStatement").
+api_none(javascript, "@babel/types", "assertYieldExpression"). api_none(typescript, "@babel/types", "assertYieldExpression").
+api_none(javascript, "@babel/types", "booleanTypeAnnotation"). api_none(typescript, "@babel/types", "booleanTypeAnnotation").
+api_none(javascript, "@babel/types", "buildMatchMemberExpression"). api_none(typescript, "@babel/types", "buildMatchMemberExpression").
+api_none(javascript, "@babel/types", "clone"). api_none(typescript, "@babel/types", "clone").
+api_none(javascript, "@babel/types", "cloneDeep"). api_none(typescript, "@babel/types", "cloneDeep").
+api_none(javascript, "@babel/types", "cloneDeepWithoutLoc"). api_none(typescript, "@babel/types", "cloneDeepWithoutLoc").
+api_none(javascript, "@babel/types", "cloneNode"). api_none(typescript, "@babel/types", "cloneNode").
+api_none(javascript, "@babel/types", "cloneWithoutLoc"). api_none(typescript, "@babel/types", "cloneWithoutLoc").
+api_none(javascript, "@babel/types", "debuggerStatement"). api_none(typescript, "@babel/types", "debuggerStatement").
+api_none(javascript, "@babel/types", "emptyStatement"). api_none(typescript, "@babel/types", "emptyStatement").
+api_none(javascript, "@babel/types", "emptyTypeAnnotation"). api_none(typescript, "@babel/types", "emptyTypeAnnotation").
+api_none(javascript, "@babel/types", "existsTypeAnnotation"). api_none(typescript, "@babel/types", "existsTypeAnnotation").
+api_none(javascript, "@babel/types", "getAssignmentIdentifiers"). api_none(typescript, "@babel/types", "getAssignmentIdentifiers").
+api_none(javascript, "@babel/types", "getBindingIdentifiers"). api_none(typescript, "@babel/types", "getBindingIdentifiers").
+api_none(javascript, "@babel/types", "getFunctionName"). api_none(typescript, "@babel/types", "getFunctionName").
+api_none(javascript, "@babel/types", "getOuterBindingIdentifiers"). api_none(typescript, "@babel/types", "getOuterBindingIdentifiers").
+api_none(javascript, "@babel/types", "import"). api_none(typescript, "@babel/types", "import").
+api_none(javascript, "@babel/types", "inferredPredicate"). api_none(typescript, "@babel/types", "inferredPredicate").
+api_none(javascript, "@babel/types", "inheritInnerComments"). api_none(typescript, "@babel/types", "inheritInnerComments").
+api_none(javascript, "@babel/types", "inheritLeadingComments"). api_none(typescript, "@babel/types", "inheritLeadingComments").
+api_none(javascript, "@babel/types", "inheritTrailingComments"). api_none(typescript, "@babel/types", "inheritTrailingComments").
+api_none(javascript, "@babel/types", "inherits"). api_none(typescript, "@babel/types", "inherits").
+api_none(javascript, "@babel/types", "inheritsComments"). api_none(typescript, "@babel/types", "inheritsComments").
+api_none(javascript, "@babel/types", "is"). api_none(typescript, "@babel/types", "is").
+api_none(javascript, "@babel/types", "isAccessor"). api_none(typescript, "@babel/types", "isAccessor").
+api_none(javascript, "@babel/types", "isAnyTypeAnnotation"). api_none(typescript, "@babel/types", "isAnyTypeAnnotation").
+api_none(javascript, "@babel/types", "isArgumentPlaceholder"). api_none(typescript, "@babel/types", "isArgumentPlaceholder").
+api_none(javascript, "@babel/types", "isArrayExpression"). api_none(typescript, "@babel/types", "isArrayExpression").
+api_none(javascript, "@babel/types", "isArrayPattern"). api_none(typescript, "@babel/types", "isArrayPattern").
+api_none(javascript, "@babel/types", "isArrayTypeAnnotation"). api_none(typescript, "@babel/types", "isArrayTypeAnnotation").
+api_none(javascript, "@babel/types", "isArrowFunctionExpression"). api_none(typescript, "@babel/types", "isArrowFunctionExpression").
+api_none(javascript, "@babel/types", "isAssignmentExpression"). api_none(typescript, "@babel/types", "isAssignmentExpression").
+api_none(javascript, "@babel/types", "isAssignmentPattern"). api_none(typescript, "@babel/types", "isAssignmentPattern").
+api_none(javascript, "@babel/types", "isAwaitExpression"). api_none(typescript, "@babel/types", "isAwaitExpression").
+api_none(javascript, "@babel/types", "isBigIntLiteral"). api_none(typescript, "@babel/types", "isBigIntLiteral").
+api_none(javascript, "@babel/types", "isBigIntLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "isBigIntLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "isBinary"). api_none(typescript, "@babel/types", "isBinary").
+api_none(javascript, "@babel/types", "isBinaryExpression"). api_none(typescript, "@babel/types", "isBinaryExpression").
+api_none(javascript, "@babel/types", "isBindExpression"). api_none(typescript, "@babel/types", "isBindExpression").
+api_none(javascript, "@babel/types", "isBinding"). api_none(typescript, "@babel/types", "isBinding").
+api_none(javascript, "@babel/types", "isBlock"). api_none(typescript, "@babel/types", "isBlock").
+api_none(javascript, "@babel/types", "isBlockParent"). api_none(typescript, "@babel/types", "isBlockParent").
+api_none(javascript, "@babel/types", "isBlockScoped"). api_none(typescript, "@babel/types", "isBlockScoped").
+api_none(javascript, "@babel/types", "isBlockStatement"). api_none(typescript, "@babel/types", "isBlockStatement").
+api_none(javascript, "@babel/types", "isBooleanLiteral"). api_none(typescript, "@babel/types", "isBooleanLiteral").
+api_none(javascript, "@babel/types", "isBooleanLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "isBooleanLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "isBooleanTypeAnnotation"). api_none(typescript, "@babel/types", "isBooleanTypeAnnotation").
+api_none(javascript, "@babel/types", "isBreakStatement"). api_none(typescript, "@babel/types", "isBreakStatement").
+api_none(javascript, "@babel/types", "isCallExpression"). api_none(typescript, "@babel/types", "isCallExpression").
+api_none(javascript, "@babel/types", "isCatchClause"). api_none(typescript, "@babel/types", "isCatchClause").
+api_none(javascript, "@babel/types", "isClass"). api_none(typescript, "@babel/types", "isClass").
+api_none(javascript, "@babel/types", "isClassAccessorProperty"). api_none(typescript, "@babel/types", "isClassAccessorProperty").
+api_none(javascript, "@babel/types", "isClassBody"). api_none(typescript, "@babel/types", "isClassBody").
+api_none(javascript, "@babel/types", "isClassDeclaration"). api_none(typescript, "@babel/types", "isClassDeclaration").
+api_none(javascript, "@babel/types", "isClassExpression"). api_none(typescript, "@babel/types", "isClassExpression").
+api_none(javascript, "@babel/types", "isClassImplements"). api_none(typescript, "@babel/types", "isClassImplements").
+api_none(javascript, "@babel/types", "isClassMethod"). api_none(typescript, "@babel/types", "isClassMethod").
+api_none(javascript, "@babel/types", "isClassPrivateMethod"). api_none(typescript, "@babel/types", "isClassPrivateMethod").
+api_none(javascript, "@babel/types", "isClassPrivateProperty"). api_none(typescript, "@babel/types", "isClassPrivateProperty").
+api_none(javascript, "@babel/types", "isClassProperty"). api_none(typescript, "@babel/types", "isClassProperty").
+api_none(javascript, "@babel/types", "isCompletionStatement"). api_none(typescript, "@babel/types", "isCompletionStatement").
+api_none(javascript, "@babel/types", "isConditional"). api_none(typescript, "@babel/types", "isConditional").
+api_none(javascript, "@babel/types", "isConditionalExpression"). api_none(typescript, "@babel/types", "isConditionalExpression").
+api_none(javascript, "@babel/types", "isContinueStatement"). api_none(typescript, "@babel/types", "isContinueStatement").
+api_none(javascript, "@babel/types", "isDebuggerStatement"). api_none(typescript, "@babel/types", "isDebuggerStatement").
+api_none(javascript, "@babel/types", "isDeclaration"). api_none(typescript, "@babel/types", "isDeclaration").
+api_none(javascript, "@babel/types", "isDeclareClass"). api_none(typescript, "@babel/types", "isDeclareClass").
+api_none(javascript, "@babel/types", "isDeclareExportAllDeclaration"). api_none(typescript, "@babel/types", "isDeclareExportAllDeclaration").
+api_none(javascript, "@babel/types", "isDeclareExportDeclaration"). api_none(typescript, "@babel/types", "isDeclareExportDeclaration").
+api_none(javascript, "@babel/types", "isDeclareFunction"). api_none(typescript, "@babel/types", "isDeclareFunction").
+api_none(javascript, "@babel/types", "isDeclareInterface"). api_none(typescript, "@babel/types", "isDeclareInterface").
+api_none(javascript, "@babel/types", "isDeclareModule"). api_none(typescript, "@babel/types", "isDeclareModule").
+api_none(javascript, "@babel/types", "isDeclareModuleExports"). api_none(typescript, "@babel/types", "isDeclareModuleExports").
+api_none(javascript, "@babel/types", "isDeclareOpaqueType"). api_none(typescript, "@babel/types", "isDeclareOpaqueType").
+api_none(javascript, "@babel/types", "isDeclareTypeAlias"). api_none(typescript, "@babel/types", "isDeclareTypeAlias").
+api_none(javascript, "@babel/types", "isDeclareVariable"). api_none(typescript, "@babel/types", "isDeclareVariable").
+api_none(javascript, "@babel/types", "isDeclaredPredicate"). api_none(typescript, "@babel/types", "isDeclaredPredicate").
+api_none(javascript, "@babel/types", "isDecorator"). api_none(typescript, "@babel/types", "isDecorator").
+api_none(javascript, "@babel/types", "isDirective"). api_none(typescript, "@babel/types", "isDirective").
+api_none(javascript, "@babel/types", "isDirectiveLiteral"). api_none(typescript, "@babel/types", "isDirectiveLiteral").
+api_none(javascript, "@babel/types", "isDoExpression"). api_none(typescript, "@babel/types", "isDoExpression").
+api_none(javascript, "@babel/types", "isDoWhileStatement"). api_none(typescript, "@babel/types", "isDoWhileStatement").
+api_none(javascript, "@babel/types", "isEmptyStatement"). api_none(typescript, "@babel/types", "isEmptyStatement").
+api_none(javascript, "@babel/types", "isEmptyTypeAnnotation"). api_none(typescript, "@babel/types", "isEmptyTypeAnnotation").
+api_none(javascript, "@babel/types", "isEnumBody"). api_none(typescript, "@babel/types", "isEnumBody").
+api_none(javascript, "@babel/types", "isEnumBooleanBody"). api_none(typescript, "@babel/types", "isEnumBooleanBody").
+api_none(javascript, "@babel/types", "isEnumBooleanMember"). api_none(typescript, "@babel/types", "isEnumBooleanMember").
+api_none(javascript, "@babel/types", "isEnumDeclaration"). api_none(typescript, "@babel/types", "isEnumDeclaration").
+api_none(javascript, "@babel/types", "isEnumDefaultedMember"). api_none(typescript, "@babel/types", "isEnumDefaultedMember").
+api_none(javascript, "@babel/types", "isEnumMember"). api_none(typescript, "@babel/types", "isEnumMember").
+api_none(javascript, "@babel/types", "isEnumNumberBody"). api_none(typescript, "@babel/types", "isEnumNumberBody").
+api_none(javascript, "@babel/types", "isEnumNumberMember"). api_none(typescript, "@babel/types", "isEnumNumberMember").
+api_none(javascript, "@babel/types", "isEnumStringBody"). api_none(typescript, "@babel/types", "isEnumStringBody").
+api_none(javascript, "@babel/types", "isEnumStringMember"). api_none(typescript, "@babel/types", "isEnumStringMember").
+api_none(javascript, "@babel/types", "isEnumSymbolBody"). api_none(typescript, "@babel/types", "isEnumSymbolBody").
+api_none(javascript, "@babel/types", "isExistsTypeAnnotation"). api_none(typescript, "@babel/types", "isExistsTypeAnnotation").
+api_none(javascript, "@babel/types", "isExportAllDeclaration"). api_none(typescript, "@babel/types", "isExportAllDeclaration").
+api_none(javascript, "@babel/types", "isExportDeclaration"). api_none(typescript, "@babel/types", "isExportDeclaration").
+api_none(javascript, "@babel/types", "isExportDefaultDeclaration"). api_none(typescript, "@babel/types", "isExportDefaultDeclaration").
+api_none(javascript, "@babel/types", "isExportDefaultSpecifier"). api_none(typescript, "@babel/types", "isExportDefaultSpecifier").
+api_none(javascript, "@babel/types", "isExportNamedDeclaration"). api_none(typescript, "@babel/types", "isExportNamedDeclaration").
+api_none(javascript, "@babel/types", "isExportNamespaceSpecifier"). api_none(typescript, "@babel/types", "isExportNamespaceSpecifier").
+api_none(javascript, "@babel/types", "isExportSpecifier"). api_none(typescript, "@babel/types", "isExportSpecifier").
+api_none(javascript, "@babel/types", "isExpression"). api_none(typescript, "@babel/types", "isExpression").
+api_none(javascript, "@babel/types", "isExpressionStatement"). api_none(typescript, "@babel/types", "isExpressionStatement").
+api_none(javascript, "@babel/types", "isExpressionWrapper"). api_none(typescript, "@babel/types", "isExpressionWrapper").
+api_none(javascript, "@babel/types", "isFile"). api_none(typescript, "@babel/types", "isFile").
+api_none(javascript, "@babel/types", "isFlow"). api_none(typescript, "@babel/types", "isFlow").
+api_none(javascript, "@babel/types", "isFlowBaseAnnotation"). api_none(typescript, "@babel/types", "isFlowBaseAnnotation").
+api_none(javascript, "@babel/types", "isFlowDeclaration"). api_none(typescript, "@babel/types", "isFlowDeclaration").
+api_none(javascript, "@babel/types", "isFlowPredicate"). api_none(typescript, "@babel/types", "isFlowPredicate").
+api_none(javascript, "@babel/types", "isFlowType"). api_none(typescript, "@babel/types", "isFlowType").
+api_none(javascript, "@babel/types", "isFor"). api_none(typescript, "@babel/types", "isFor").
+api_none(javascript, "@babel/types", "isForInStatement"). api_none(typescript, "@babel/types", "isForInStatement").
+api_none(javascript, "@babel/types", "isForOfStatement"). api_none(typescript, "@babel/types", "isForOfStatement").
+api_none(javascript, "@babel/types", "isForStatement"). api_none(typescript, "@babel/types", "isForStatement").
+api_none(javascript, "@babel/types", "isForXStatement"). api_none(typescript, "@babel/types", "isForXStatement").
+api_none(javascript, "@babel/types", "isFunction"). api_none(typescript, "@babel/types", "isFunction").
+api_none(javascript, "@babel/types", "isFunctionDeclaration"). api_none(typescript, "@babel/types", "isFunctionDeclaration").
+api_none(javascript, "@babel/types", "isFunctionExpression"). api_none(typescript, "@babel/types", "isFunctionExpression").
+api_none(javascript, "@babel/types", "isFunctionParameter"). api_none(typescript, "@babel/types", "isFunctionParameter").
+api_none(javascript, "@babel/types", "isFunctionParent"). api_none(typescript, "@babel/types", "isFunctionParent").
+api_none(javascript, "@babel/types", "isFunctionTypeAnnotation"). api_none(typescript, "@babel/types", "isFunctionTypeAnnotation").
+api_none(javascript, "@babel/types", "isFunctionTypeParam"). api_none(typescript, "@babel/types", "isFunctionTypeParam").
+api_none(javascript, "@babel/types", "isGenericTypeAnnotation"). api_none(typescript, "@babel/types", "isGenericTypeAnnotation").
+api_none(javascript, "@babel/types", "isIdentifier"). api_none(typescript, "@babel/types", "isIdentifier").
+api_none(javascript, "@babel/types", "isIfStatement"). api_none(typescript, "@babel/types", "isIfStatement").
+api_none(javascript, "@babel/types", "isImmutable"). api_none(typescript, "@babel/types", "isImmutable").
+api_none(javascript, "@babel/types", "isImport"). api_none(typescript, "@babel/types", "isImport").
+api_none(javascript, "@babel/types", "isImportAttribute"). api_none(typescript, "@babel/types", "isImportAttribute").
+api_none(javascript, "@babel/types", "isImportDeclaration"). api_none(typescript, "@babel/types", "isImportDeclaration").
+api_none(javascript, "@babel/types", "isImportDefaultSpecifier"). api_none(typescript, "@babel/types", "isImportDefaultSpecifier").
+api_none(javascript, "@babel/types", "isImportExpression"). api_none(typescript, "@babel/types", "isImportExpression").
+api_none(javascript, "@babel/types", "isImportNamespaceSpecifier"). api_none(typescript, "@babel/types", "isImportNamespaceSpecifier").
+api_none(javascript, "@babel/types", "isImportOrExportDeclaration"). api_none(typescript, "@babel/types", "isImportOrExportDeclaration").
+api_none(javascript, "@babel/types", "isImportSpecifier"). api_none(typescript, "@babel/types", "isImportSpecifier").
+api_none(javascript, "@babel/types", "isIndexedAccessType"). api_none(typescript, "@babel/types", "isIndexedAccessType").
+api_none(javascript, "@babel/types", "isInferredPredicate"). api_none(typescript, "@babel/types", "isInferredPredicate").
+api_none(javascript, "@babel/types", "isInterfaceDeclaration"). api_none(typescript, "@babel/types", "isInterfaceDeclaration").
+api_none(javascript, "@babel/types", "isInterfaceExtends"). api_none(typescript, "@babel/types", "isInterfaceExtends").
+api_none(javascript, "@babel/types", "isInterfaceTypeAnnotation"). api_none(typescript, "@babel/types", "isInterfaceTypeAnnotation").
+api_none(javascript, "@babel/types", "isInterpreterDirective"). api_none(typescript, "@babel/types", "isInterpreterDirective").
+api_none(javascript, "@babel/types", "isIntersectionTypeAnnotation"). api_none(typescript, "@babel/types", "isIntersectionTypeAnnotation").
+api_none(javascript, "@babel/types", "isJSX"). api_none(typescript, "@babel/types", "isJSX").
+api_none(javascript, "@babel/types", "isJSXAttribute"). api_none(typescript, "@babel/types", "isJSXAttribute").
+api_none(javascript, "@babel/types", "isJSXClosingElement"). api_none(typescript, "@babel/types", "isJSXClosingElement").
+api_none(javascript, "@babel/types", "isJSXClosingFragment"). api_none(typescript, "@babel/types", "isJSXClosingFragment").
+api_none(javascript, "@babel/types", "isJSXElement"). api_none(typescript, "@babel/types", "isJSXElement").
+api_none(javascript, "@babel/types", "isJSXEmptyExpression"). api_none(typescript, "@babel/types", "isJSXEmptyExpression").
+api_none(javascript, "@babel/types", "isJSXExpressionContainer"). api_none(typescript, "@babel/types", "isJSXExpressionContainer").
+api_none(javascript, "@babel/types", "isJSXFragment"). api_none(typescript, "@babel/types", "isJSXFragment").
+api_none(javascript, "@babel/types", "isJSXIdentifier"). api_none(typescript, "@babel/types", "isJSXIdentifier").
+api_none(javascript, "@babel/types", "isJSXMemberExpression"). api_none(typescript, "@babel/types", "isJSXMemberExpression").
+api_none(javascript, "@babel/types", "isJSXNamespacedName"). api_none(typescript, "@babel/types", "isJSXNamespacedName").
+api_none(javascript, "@babel/types", "isJSXOpeningElement"). api_none(typescript, "@babel/types", "isJSXOpeningElement").
+api_none(javascript, "@babel/types", "isJSXOpeningFragment"). api_none(typescript, "@babel/types", "isJSXOpeningFragment").
+api_none(javascript, "@babel/types", "isJSXSpreadAttribute"). api_none(typescript, "@babel/types", "isJSXSpreadAttribute").
+api_none(javascript, "@babel/types", "isJSXSpreadChild"). api_none(typescript, "@babel/types", "isJSXSpreadChild").
+api_none(javascript, "@babel/types", "isJSXText"). api_none(typescript, "@babel/types", "isJSXText").
+api_none(javascript, "@babel/types", "isLVal"). api_none(typescript, "@babel/types", "isLVal").
+api_none(javascript, "@babel/types", "isLabeledStatement"). api_none(typescript, "@babel/types", "isLabeledStatement").
+api_none(javascript, "@babel/types", "isLet"). api_none(typescript, "@babel/types", "isLet").
+api_none(javascript, "@babel/types", "isLiteral"). api_none(typescript, "@babel/types", "isLiteral").
+api_none(javascript, "@babel/types", "isLogicalExpression"). api_none(typescript, "@babel/types", "isLogicalExpression").
+api_none(javascript, "@babel/types", "isLoop"). api_none(typescript, "@babel/types", "isLoop").
+api_none(javascript, "@babel/types", "isMemberExpression"). api_none(typescript, "@babel/types", "isMemberExpression").
+api_none(javascript, "@babel/types", "isMetaProperty"). api_none(typescript, "@babel/types", "isMetaProperty").
+api_none(javascript, "@babel/types", "isMethod"). api_none(typescript, "@babel/types", "isMethod").
+api_none(javascript, "@babel/types", "isMiscellaneous"). api_none(typescript, "@babel/types", "isMiscellaneous").
+api_none(javascript, "@babel/types", "isMixedTypeAnnotation"). api_none(typescript, "@babel/types", "isMixedTypeAnnotation").
+api_none(javascript, "@babel/types", "isModuleExpression"). api_none(typescript, "@babel/types", "isModuleExpression").
+api_none(javascript, "@babel/types", "isModuleSpecifier"). api_none(typescript, "@babel/types", "isModuleSpecifier").
+api_none(javascript, "@babel/types", "isNewExpression"). api_none(typescript, "@babel/types", "isNewExpression").
+api_none(javascript, "@babel/types", "isNode"). api_none(typescript, "@babel/types", "isNode").
+api_none(javascript, "@babel/types", "isNodesEquivalent"). api_none(typescript, "@babel/types", "isNodesEquivalent").
+api_none(javascript, "@babel/types", "isNullLiteral"). api_none(typescript, "@babel/types", "isNullLiteral").
+api_none(javascript, "@babel/types", "isNullLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "isNullLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "isNullableTypeAnnotation"). api_none(typescript, "@babel/types", "isNullableTypeAnnotation").
+api_none(javascript, "@babel/types", "isNumberLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "isNumberLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "isNumberTypeAnnotation"). api_none(typescript, "@babel/types", "isNumberTypeAnnotation").
+api_none(javascript, "@babel/types", "isNumericLiteral"). api_none(typescript, "@babel/types", "isNumericLiteral").
+api_none(javascript, "@babel/types", "isObjectExpression"). api_none(typescript, "@babel/types", "isObjectExpression").
+api_none(javascript, "@babel/types", "isObjectMember"). api_none(typescript, "@babel/types", "isObjectMember").
+api_none(javascript, "@babel/types", "isObjectMethod"). api_none(typescript, "@babel/types", "isObjectMethod").
+api_none(javascript, "@babel/types", "isObjectPattern"). api_none(typescript, "@babel/types", "isObjectPattern").
+api_none(javascript, "@babel/types", "isObjectProperty"). api_none(typescript, "@babel/types", "isObjectProperty").
+api_none(javascript, "@babel/types", "isObjectTypeAnnotation"). api_none(typescript, "@babel/types", "isObjectTypeAnnotation").
+api_none(javascript, "@babel/types", "isObjectTypeCallProperty"). api_none(typescript, "@babel/types", "isObjectTypeCallProperty").
+api_none(javascript, "@babel/types", "isObjectTypeIndexer"). api_none(typescript, "@babel/types", "isObjectTypeIndexer").
+api_none(javascript, "@babel/types", "isObjectTypeInternalSlot"). api_none(typescript, "@babel/types", "isObjectTypeInternalSlot").
+api_none(javascript, "@babel/types", "isObjectTypeProperty"). api_none(typescript, "@babel/types", "isObjectTypeProperty").
+api_none(javascript, "@babel/types", "isObjectTypeSpreadProperty"). api_none(typescript, "@babel/types", "isObjectTypeSpreadProperty").
+api_none(javascript, "@babel/types", "isOpaqueType"). api_none(typescript, "@babel/types", "isOpaqueType").
+api_none(javascript, "@babel/types", "isOptionalCallExpression"). api_none(typescript, "@babel/types", "isOptionalCallExpression").
+api_none(javascript, "@babel/types", "isOptionalIndexedAccessType"). api_none(typescript, "@babel/types", "isOptionalIndexedAccessType").
+api_none(javascript, "@babel/types", "isOptionalMemberExpression"). api_none(typescript, "@babel/types", "isOptionalMemberExpression").
+api_none(javascript, "@babel/types", "isParenthesizedExpression"). api_none(typescript, "@babel/types", "isParenthesizedExpression").
+api_none(javascript, "@babel/types", "isPattern"). api_none(typescript, "@babel/types", "isPattern").
+api_none(javascript, "@babel/types", "isPatternLike"). api_none(typescript, "@babel/types", "isPatternLike").
+api_none(javascript, "@babel/types", "isPlaceholder"). api_none(typescript, "@babel/types", "isPlaceholder").
+api_none(javascript, "@babel/types", "isPlaceholderType"). api_none(typescript, "@babel/types", "isPlaceholderType").
+api_none(javascript, "@babel/types", "isPrivate"). api_none(typescript, "@babel/types", "isPrivate").
+api_none(javascript, "@babel/types", "isPrivateName"). api_none(typescript, "@babel/types", "isPrivateName").
+api_none(javascript, "@babel/types", "isProgram"). api_none(typescript, "@babel/types", "isProgram").
+api_none(javascript, "@babel/types", "isProperty"). api_none(typescript, "@babel/types", "isProperty").
+api_none(javascript, "@babel/types", "isPureish"). api_none(typescript, "@babel/types", "isPureish").
+api_none(javascript, "@babel/types", "isQualifiedTypeIdentifier"). api_none(typescript, "@babel/types", "isQualifiedTypeIdentifier").
+api_none(javascript, "@babel/types", "isReferenced"). api_none(typescript, "@babel/types", "isReferenced").
+api_none(javascript, "@babel/types", "isRegExpLiteral"). api_none(typescript, "@babel/types", "isRegExpLiteral").
+api_none(javascript, "@babel/types", "isRestElement"). api_none(typescript, "@babel/types", "isRestElement").
+api_none(javascript, "@babel/types", "isReturnStatement"). api_none(typescript, "@babel/types", "isReturnStatement").
+api_none(javascript, "@babel/types", "isScopable"). api_none(typescript, "@babel/types", "isScopable").
+api_none(javascript, "@babel/types", "isScope"). api_none(typescript, "@babel/types", "isScope").
+api_none(javascript, "@babel/types", "isSequenceExpression"). api_none(typescript, "@babel/types", "isSequenceExpression").
+api_none(javascript, "@babel/types", "isSpecifierDefault"). api_none(typescript, "@babel/types", "isSpecifierDefault").
+api_none(javascript, "@babel/types", "isSpreadElement"). api_none(typescript, "@babel/types", "isSpreadElement").
+api_none(javascript, "@babel/types", "isStandardized"). api_none(typescript, "@babel/types", "isStandardized").
+api_none(javascript, "@babel/types", "isStatement"). api_none(typescript, "@babel/types", "isStatement").
+api_none(javascript, "@babel/types", "isStaticBlock"). api_none(typescript, "@babel/types", "isStaticBlock").
+api_none(javascript, "@babel/types", "isStringLiteral"). api_none(typescript, "@babel/types", "isStringLiteral").
+api_none(javascript, "@babel/types", "isStringLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "isStringLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "isStringTypeAnnotation"). api_none(typescript, "@babel/types", "isStringTypeAnnotation").
+api_none(javascript, "@babel/types", "isStructBody"). api_none(typescript, "@babel/types", "isStructBody").
+api_none(javascript, "@babel/types", "isStructDeclaration"). api_none(typescript, "@babel/types", "isStructDeclaration").
+api_none(javascript, "@babel/types", "isSuper"). api_none(typescript, "@babel/types", "isSuper").
+api_none(javascript, "@babel/types", "isSwitchCase"). api_none(typescript, "@babel/types", "isSwitchCase").
+api_none(javascript, "@babel/types", "isSwitchStatement"). api_none(typescript, "@babel/types", "isSwitchStatement").
+api_none(javascript, "@babel/types", "isSymbolTypeAnnotation"). api_none(typescript, "@babel/types", "isSymbolTypeAnnotation").
+api_none(javascript, "@babel/types", "isTSAnyKeyword"). api_none(typescript, "@babel/types", "isTSAnyKeyword").
+api_none(javascript, "@babel/types", "isTSArrayType"). api_none(typescript, "@babel/types", "isTSArrayType").
+api_none(javascript, "@babel/types", "isTSAsExpression"). api_none(typescript, "@babel/types", "isTSAsExpression").
+api_none(javascript, "@babel/types", "isTSBaseType"). api_none(typescript, "@babel/types", "isTSBaseType").
+api_none(javascript, "@babel/types", "isTSBigIntKeyword"). api_none(typescript, "@babel/types", "isTSBigIntKeyword").
+api_none(javascript, "@babel/types", "isTSBooleanKeyword"). api_none(typescript, "@babel/types", "isTSBooleanKeyword").
+api_none(javascript, "@babel/types", "isTSCallSignatureDeclaration"). api_none(typescript, "@babel/types", "isTSCallSignatureDeclaration").
+api_none(javascript, "@babel/types", "isTSClassImplements"). api_none(typescript, "@babel/types", "isTSClassImplements").
+api_none(javascript, "@babel/types", "isTSConditionalType"). api_none(typescript, "@babel/types", "isTSConditionalType").
+api_none(javascript, "@babel/types", "isTSConstructSignatureDeclaration"). api_none(typescript, "@babel/types", "isTSConstructSignatureDeclaration").
+api_none(javascript, "@babel/types", "isTSConstructorType"). api_none(typescript, "@babel/types", "isTSConstructorType").
+api_none(javascript, "@babel/types", "isTSDeclareFunction"). api_none(typescript, "@babel/types", "isTSDeclareFunction").
+api_none(javascript, "@babel/types", "isTSDeclareMethod"). api_none(typescript, "@babel/types", "isTSDeclareMethod").
+api_none(javascript, "@babel/types", "isTSEntityName"). api_none(typescript, "@babel/types", "isTSEntityName").
+api_none(javascript, "@babel/types", "isTSEnumBody"). api_none(typescript, "@babel/types", "isTSEnumBody").
+api_none(javascript, "@babel/types", "isTSEnumDeclaration"). api_none(typescript, "@babel/types", "isTSEnumDeclaration").
+api_none(javascript, "@babel/types", "isTSEnumMember"). api_none(typescript, "@babel/types", "isTSEnumMember").
+api_none(javascript, "@babel/types", "isTSExportAssignment"). api_none(typescript, "@babel/types", "isTSExportAssignment").
+api_none(javascript, "@babel/types", "isTSExternalModuleReference"). api_none(typescript, "@babel/types", "isTSExternalModuleReference").
+api_none(javascript, "@babel/types", "isTSFunctionType"). api_none(typescript, "@babel/types", "isTSFunctionType").
+api_none(javascript, "@babel/types", "isTSImportEqualsDeclaration"). api_none(typescript, "@babel/types", "isTSImportEqualsDeclaration").
+api_none(javascript, "@babel/types", "isTSImportType"). api_none(typescript, "@babel/types", "isTSImportType").
+api_none(javascript, "@babel/types", "isTSIndexSignature"). api_none(typescript, "@babel/types", "isTSIndexSignature").
+api_none(javascript, "@babel/types", "isTSIndexedAccessType"). api_none(typescript, "@babel/types", "isTSIndexedAccessType").
+api_none(javascript, "@babel/types", "isTSInferType"). api_none(typescript, "@babel/types", "isTSInferType").
+api_none(javascript, "@babel/types", "isTSInstantiationExpression"). api_none(typescript, "@babel/types", "isTSInstantiationExpression").
+api_none(javascript, "@babel/types", "isTSInterfaceBody"). api_none(typescript, "@babel/types", "isTSInterfaceBody").
+api_none(javascript, "@babel/types", "isTSInterfaceDeclaration"). api_none(typescript, "@babel/types", "isTSInterfaceDeclaration").
+api_none(javascript, "@babel/types", "isTSInterfaceHeritage"). api_none(typescript, "@babel/types", "isTSInterfaceHeritage").
+api_none(javascript, "@babel/types", "isTSIntersectionType"). api_none(typescript, "@babel/types", "isTSIntersectionType").
+api_none(javascript, "@babel/types", "isTSIntrinsicKeyword"). api_none(typescript, "@babel/types", "isTSIntrinsicKeyword").
+api_none(javascript, "@babel/types", "isTSLiteralType"). api_none(typescript, "@babel/types", "isTSLiteralType").
+api_none(javascript, "@babel/types", "isTSMappedType"). api_none(typescript, "@babel/types", "isTSMappedType").
+api_none(javascript, "@babel/types", "isTSMethodSignature"). api_none(typescript, "@babel/types", "isTSMethodSignature").
+api_none(javascript, "@babel/types", "isTSModuleBlock"). api_none(typescript, "@babel/types", "isTSModuleBlock").
+api_none(javascript, "@babel/types", "isTSModuleDeclaration"). api_none(typescript, "@babel/types", "isTSModuleDeclaration").
+api_none(javascript, "@babel/types", "isTSNamedTupleMember"). api_none(typescript, "@babel/types", "isTSNamedTupleMember").
+api_none(javascript, "@babel/types", "isTSNamespaceExportDeclaration"). api_none(typescript, "@babel/types", "isTSNamespaceExportDeclaration").
+api_none(javascript, "@babel/types", "isTSNeverKeyword"). api_none(typescript, "@babel/types", "isTSNeverKeyword").
+api_none(javascript, "@babel/types", "isTSNonNullExpression"). api_none(typescript, "@babel/types", "isTSNonNullExpression").
+api_none(javascript, "@babel/types", "isTSNullKeyword"). api_none(typescript, "@babel/types", "isTSNullKeyword").
+api_none(javascript, "@babel/types", "isTSNumberKeyword"). api_none(typescript, "@babel/types", "isTSNumberKeyword").
+api_none(javascript, "@babel/types", "isTSObjectKeyword"). api_none(typescript, "@babel/types", "isTSObjectKeyword").
+api_none(javascript, "@babel/types", "isTSOptionalType"). api_none(typescript, "@babel/types", "isTSOptionalType").
+api_none(javascript, "@babel/types", "isTSParameterProperty"). api_none(typescript, "@babel/types", "isTSParameterProperty").
+api_none(javascript, "@babel/types", "isTSParenthesizedType"). api_none(typescript, "@babel/types", "isTSParenthesizedType").
+api_none(javascript, "@babel/types", "isTSPropertySignature"). api_none(typescript, "@babel/types", "isTSPropertySignature").
+api_none(javascript, "@babel/types", "isTSQualifiedName"). api_none(typescript, "@babel/types", "isTSQualifiedName").
+api_none(javascript, "@babel/types", "isTSRestType"). api_none(typescript, "@babel/types", "isTSRestType").
+api_none(javascript, "@babel/types", "isTSSatisfiesExpression"). api_none(typescript, "@babel/types", "isTSSatisfiesExpression").
+api_none(javascript, "@babel/types", "isTSStringKeyword"). api_none(typescript, "@babel/types", "isTSStringKeyword").
+api_none(javascript, "@babel/types", "isTSSymbolKeyword"). api_none(typescript, "@babel/types", "isTSSymbolKeyword").
+api_none(javascript, "@babel/types", "isTSTemplateLiteralType"). api_none(typescript, "@babel/types", "isTSTemplateLiteralType").
+api_none(javascript, "@babel/types", "isTSThisType"). api_none(typescript, "@babel/types", "isTSThisType").
+api_none(javascript, "@babel/types", "isTSTupleType"). api_none(typescript, "@babel/types", "isTSTupleType").
+api_none(javascript, "@babel/types", "isTSType"). api_none(typescript, "@babel/types", "isTSType").
+api_none(javascript, "@babel/types", "isTSTypeAliasDeclaration"). api_none(typescript, "@babel/types", "isTSTypeAliasDeclaration").
+api_none(javascript, "@babel/types", "isTSTypeAnnotation"). api_none(typescript, "@babel/types", "isTSTypeAnnotation").
+api_none(javascript, "@babel/types", "isTSTypeAssertion"). api_none(typescript, "@babel/types", "isTSTypeAssertion").
+api_none(javascript, "@babel/types", "isTSTypeElement"). api_none(typescript, "@babel/types", "isTSTypeElement").
+api_none(javascript, "@babel/types", "isTSTypeLiteral"). api_none(typescript, "@babel/types", "isTSTypeLiteral").
+api_none(javascript, "@babel/types", "isTSTypeOperator"). api_none(typescript, "@babel/types", "isTSTypeOperator").
+api_none(javascript, "@babel/types", "isTSTypeParameter"). api_none(typescript, "@babel/types", "isTSTypeParameter").
+api_none(javascript, "@babel/types", "isTSTypeParameterDeclaration"). api_none(typescript, "@babel/types", "isTSTypeParameterDeclaration").
+api_none(javascript, "@babel/types", "isTSTypeParameterInstantiation"). api_none(typescript, "@babel/types", "isTSTypeParameterInstantiation").
+api_none(javascript, "@babel/types", "isTSTypePredicate"). api_none(typescript, "@babel/types", "isTSTypePredicate").
+api_none(javascript, "@babel/types", "isTSTypeQuery"). api_none(typescript, "@babel/types", "isTSTypeQuery").
+api_none(javascript, "@babel/types", "isTSTypeReference"). api_none(typescript, "@babel/types", "isTSTypeReference").
+api_none(javascript, "@babel/types", "isTSUndefinedKeyword"). api_none(typescript, "@babel/types", "isTSUndefinedKeyword").
+api_none(javascript, "@babel/types", "isTSUnionType"). api_none(typescript, "@babel/types", "isTSUnionType").
+api_none(javascript, "@babel/types", "isTSUnknownKeyword"). api_none(typescript, "@babel/types", "isTSUnknownKeyword").
+api_none(javascript, "@babel/types", "isTSVoidKeyword"). api_none(typescript, "@babel/types", "isTSVoidKeyword").
+api_none(javascript, "@babel/types", "isTaggedTemplateExpression"). api_none(typescript, "@babel/types", "isTaggedTemplateExpression").
+api_none(javascript, "@babel/types", "isTemplateElement"). api_none(typescript, "@babel/types", "isTemplateElement").
+api_none(javascript, "@babel/types", "isTemplateLiteral"). api_none(typescript, "@babel/types", "isTemplateLiteral").
+api_none(javascript, "@babel/types", "isTerminatorless"). api_none(typescript, "@babel/types", "isTerminatorless").
+api_none(javascript, "@babel/types", "isThisExpression"). api_none(typescript, "@babel/types", "isThisExpression").
+api_none(javascript, "@babel/types", "isThisTypeAnnotation"). api_none(typescript, "@babel/types", "isThisTypeAnnotation").
+api_none(javascript, "@babel/types", "isThrowStatement"). api_none(typescript, "@babel/types", "isThrowStatement").
+api_none(javascript, "@babel/types", "isTopicReference"). api_none(typescript, "@babel/types", "isTopicReference").
+api_none(javascript, "@babel/types", "isTryStatement"). api_none(typescript, "@babel/types", "isTryStatement").
+api_none(javascript, "@babel/types", "isTupleTypeAnnotation"). api_none(typescript, "@babel/types", "isTupleTypeAnnotation").
+api_none(javascript, "@babel/types", "isType"). api_none(typescript, "@babel/types", "isType").
+api_none(javascript, "@babel/types", "isTypeAlias"). api_none(typescript, "@babel/types", "isTypeAlias").
+api_none(javascript, "@babel/types", "isTypeAnnotation"). api_none(typescript, "@babel/types", "isTypeAnnotation").
+api_none(javascript, "@babel/types", "isTypeCastExpression"). api_none(typescript, "@babel/types", "isTypeCastExpression").
+api_none(javascript, "@babel/types", "isTypeParameter"). api_none(typescript, "@babel/types", "isTypeParameter").
+api_none(javascript, "@babel/types", "isTypeParameterDeclaration"). api_none(typescript, "@babel/types", "isTypeParameterDeclaration").
+api_none(javascript, "@babel/types", "isTypeParameterInstantiation"). api_none(typescript, "@babel/types", "isTypeParameterInstantiation").
+api_none(javascript, "@babel/types", "isTypeScript"). api_none(typescript, "@babel/types", "isTypeScript").
+api_none(javascript, "@babel/types", "isTypeofTypeAnnotation"). api_none(typescript, "@babel/types", "isTypeofTypeAnnotation").
+api_none(javascript, "@babel/types", "isUnaryExpression"). api_none(typescript, "@babel/types", "isUnaryExpression").
+api_none(javascript, "@babel/types", "isUnaryLike"). api_none(typescript, "@babel/types", "isUnaryLike").
+api_none(javascript, "@babel/types", "isUnionTypeAnnotation"). api_none(typescript, "@babel/types", "isUnionTypeAnnotation").
+api_none(javascript, "@babel/types", "isUpdateExpression"). api_none(typescript, "@babel/types", "isUpdateExpression").
+api_none(javascript, "@babel/types", "isUserWhitespacable"). api_none(typescript, "@babel/types", "isUserWhitespacable").
+api_none(javascript, "@babel/types", "isV8IntrinsicIdentifier"). api_none(typescript, "@babel/types", "isV8IntrinsicIdentifier").
+api_none(javascript, "@babel/types", "isVar"). api_none(typescript, "@babel/types", "isVar").
+api_none(javascript, "@babel/types", "isVariableDeclaration"). api_none(typescript, "@babel/types", "isVariableDeclaration").
+api_none(javascript, "@babel/types", "isVariableDeclarator"). api_none(typescript, "@babel/types", "isVariableDeclarator").
+api_none(javascript, "@babel/types", "isVariance"). api_none(typescript, "@babel/types", "isVariance").
+api_none(javascript, "@babel/types", "isVoidPattern"). api_none(typescript, "@babel/types", "isVoidPattern").
+api_none(javascript, "@babel/types", "isVoidTypeAnnotation"). api_none(typescript, "@babel/types", "isVoidTypeAnnotation").
+api_none(javascript, "@babel/types", "isWhile"). api_none(typescript, "@babel/types", "isWhile").
+api_none(javascript, "@babel/types", "isWhileStatement"). api_none(typescript, "@babel/types", "isWhileStatement").
+api_none(javascript, "@babel/types", "isWithStatement"). api_none(typescript, "@babel/types", "isWithStatement").
+api_none(javascript, "@babel/types", "isYieldExpression"). api_none(typescript, "@babel/types", "isYieldExpression").
+api_none(javascript, "@babel/types", "jsxClosingFragment"). api_none(typescript, "@babel/types", "jsxClosingFragment").
+api_none(javascript, "@babel/types", "jsxEmptyExpression"). api_none(typescript, "@babel/types", "jsxEmptyExpression").
+api_none(javascript, "@babel/types", "jsxOpeningFragment"). api_none(typescript, "@babel/types", "jsxOpeningFragment").
+api_none(javascript, "@babel/types", "matchesPattern"). api_none(typescript, "@babel/types", "matchesPattern").
+api_none(javascript, "@babel/types", "mixedTypeAnnotation"). api_none(typescript, "@babel/types", "mixedTypeAnnotation").
+api_none(javascript, "@babel/types", "nullLiteral"). api_none(typescript, "@babel/types", "nullLiteral").
+api_none(javascript, "@babel/types", "nullLiteralTypeAnnotation"). api_none(typescript, "@babel/types", "nullLiteralTypeAnnotation").
+api_none(javascript, "@babel/types", "numberTypeAnnotation"). api_none(typescript, "@babel/types", "numberTypeAnnotation").
+api_none(javascript, "@babel/types", "removeComments"). api_none(typescript, "@babel/types", "removeComments").
+api_none(javascript, "@babel/types", "removeProperties"). api_none(typescript, "@babel/types", "removeProperties").
+api_none(javascript, "@babel/types", "removePropertiesDeep"). api_none(typescript, "@babel/types", "removePropertiesDeep").
+api_none(javascript, "@babel/types", "removeTypeDuplicates"). api_none(typescript, "@babel/types", "removeTypeDuplicates").
+api_none(javascript, "@babel/types", "shallowEqual"). api_none(typescript, "@babel/types", "shallowEqual").
+api_none(javascript, "@babel/types", "stringTypeAnnotation"). api_none(typescript, "@babel/types", "stringTypeAnnotation").
+api_none(javascript, "@babel/types", "super"). api_none(typescript, "@babel/types", "super").
+api_none(javascript, "@babel/types", "symbolTypeAnnotation"). api_none(typescript, "@babel/types", "symbolTypeAnnotation").
+api_none(javascript, "@babel/types", "thisExpression"). api_none(typescript, "@babel/types", "thisExpression").
+api_none(javascript, "@babel/types", "thisTypeAnnotation"). api_none(typescript, "@babel/types", "thisTypeAnnotation").
+api_none(javascript, "@babel/types", "toExpression"). api_none(typescript, "@babel/types", "toExpression").
+api_none(javascript, "@babel/types", "toKeyAlias"). api_none(typescript, "@babel/types", "toKeyAlias").
+api_none(javascript, "@babel/types", "topicReference"). api_none(typescript, "@babel/types", "topicReference").
+api_none(javascript, "@babel/types", "traverse"). api_none(typescript, "@babel/types", "traverse").
+api_none(javascript, "@babel/types", "traverseFast"). api_none(typescript, "@babel/types", "traverseFast").
+api_none(javascript, "@babel/types", "tsAnyKeyword"). api_none(typescript, "@babel/types", "tsAnyKeyword").
+api_none(javascript, "@babel/types", "tsBigIntKeyword"). api_none(typescript, "@babel/types", "tsBigIntKeyword").
+api_none(javascript, "@babel/types", "tsBooleanKeyword"). api_none(typescript, "@babel/types", "tsBooleanKeyword").
+api_none(javascript, "@babel/types", "tsIntrinsicKeyword"). api_none(typescript, "@babel/types", "tsIntrinsicKeyword").
+api_none(javascript, "@babel/types", "tsNeverKeyword"). api_none(typescript, "@babel/types", "tsNeverKeyword").
+api_none(javascript, "@babel/types", "tsNullKeyword"). api_none(typescript, "@babel/types", "tsNullKeyword").
+api_none(javascript, "@babel/types", "tsNumberKeyword"). api_none(typescript, "@babel/types", "tsNumberKeyword").
+api_none(javascript, "@babel/types", "tsObjectKeyword"). api_none(typescript, "@babel/types", "tsObjectKeyword").
+api_none(javascript, "@babel/types", "tsStringKeyword"). api_none(typescript, "@babel/types", "tsStringKeyword").
+api_none(javascript, "@babel/types", "tsSymbolKeyword"). api_none(typescript, "@babel/types", "tsSymbolKeyword").
+api_none(javascript, "@babel/types", "tsThisType"). api_none(typescript, "@babel/types", "tsThisType").
+api_none(javascript, "@babel/types", "tsUndefinedKeyword"). api_none(typescript, "@babel/types", "tsUndefinedKeyword").
+api_none(javascript, "@babel/types", "tsUnknownKeyword"). api_none(typescript, "@babel/types", "tsUnknownKeyword").
+api_none(javascript, "@babel/types", "tsVoidKeyword"). api_none(typescript, "@babel/types", "tsVoidKeyword").
+api_none(javascript, "@babel/types", "voidPattern"). api_none(typescript, "@babel/types", "voidPattern").
+api_none(javascript, "@babel/types", "voidTypeAnnotation"). api_none(typescript, "@babel/types", "voidTypeAnnotation").

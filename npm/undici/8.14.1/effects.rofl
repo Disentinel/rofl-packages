@@ -1,0 +1,137 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of undici 8.14.1 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "undici", "Client", stderr). api_effect(typescript, "undici", "Client", stderr).
+api_effect(javascript, "undici", "EventSource", clock). api_effect(typescript, "undici", "EventSource", clock).
+api_effect(javascript, "undici", "EventSource", random). api_effect(typescript, "undici", "EventSource", random).
+api_effect(javascript, "undici", "EventSource", stderr). api_effect(typescript, "undici", "EventSource", stderr).
+api_effect(javascript, "undici", "H2CClient", stderr). api_effect(typescript, "undici", "H2CClient", stderr).
+api_effect(javascript, "undici", "MockClient", stderr). api_effect(typescript, "undici", "MockClient", stderr).
+api_effect(javascript, "undici", "Request", random). api_effect(typescript, "undici", "Request", random).
+api_effect(javascript, "undici", "Request", stderr). api_effect(typescript, "undici", "Request", stderr).
+api_effect(javascript, "undici", "Response", random). api_effect(typescript, "undici", "Response", random).
+api_effect(javascript, "undici", "SnapshotAgent", stderr). api_effect(typescript, "undici", "SnapshotAgent", stderr).
+api_effect(javascript, "undici", "Socks5ProxyAgent", stderr). api_effect(typescript, "undici", "Socks5ProxyAgent", stderr).
+api_effect(javascript, "undici", "WebSocket", clock). api_effect(typescript, "undici", "WebSocket", clock).
+api_effect(javascript, "undici", "WebSocket", random). api_effect(typescript, "undici", "WebSocket", random).
+api_effect(javascript, "undici", "WebSocketStream", clock). api_effect(typescript, "undici", "WebSocketStream", clock).
+api_effect(javascript, "undici", "WebSocketStream", random). api_effect(typescript, "undici", "WebSocketStream", random).
+api_effect(javascript, "undici", "WebSocketStream", stderr). api_effect(typescript, "undici", "WebSocketStream", stderr).
+api_effect(javascript, "undici", "fetch", clock). api_effect(typescript, "undici", "fetch", clock).
+api_effect(javascript, "undici", "fetch", random). api_effect(typescript, "undici", "fetch", random).
+api_effect(javascript, "undici", "fetch", stderr). api_effect(typescript, "undici", "fetch", stderr).
+api_effect(javascript, "undici.RedirectHandler", "onResponseStart", clock). api_effect(typescript, "undici.RedirectHandler", "onResponseStart", clock).
+api_effect(javascript, "undici.Request", "clone", random). api_effect(typescript, "undici.Request", "clone", random).
+api_effect(javascript, "undici.Request", "clone", stderr). api_effect(typescript, "undici.Request", "clone", stderr).
+api_effect(javascript, "undici.Response", "clone", random). api_effect(typescript, "undici.Response", "clone", random).
+api_effect(javascript, "undici.Response", "error", random). api_effect(typescript, "undici.Response", "error", random).
+api_effect(javascript, "undici.Response", "json", random). api_effect(typescript, "undici.Response", "json", random).
+api_effect(javascript, "undici.Response", "redirect", random). api_effect(typescript, "undici.Response", "redirect", random).
+api_effect(javascript, "undici.Socks5ProxyAgent", "createSocks5Connection", sleep). api_effect(typescript, "undici.Socks5ProxyAgent", "createSocks5Connection", sleep).
+api_none(javascript, "undici", "Agent"). api_none(typescript, "undici", "Agent").
+api_none(javascript, "undici", "Dispatcher"). api_none(typescript, "undici", "Dispatcher").
+api_none(javascript, "undici", "Dispatcher1Wrapper"). api_none(typescript, "undici", "Dispatcher1Wrapper").
+api_none(javascript, "undici", "FormData"). api_none(typescript, "undici", "FormData").
+api_none(javascript, "undici", "MockAgent"). api_none(typescript, "undici", "MockAgent").
+api_none(javascript, "undici", "MockCallHistory"). api_none(typescript, "undici", "MockCallHistory").
+api_none(javascript, "undici", "RetryAgent"). api_none(typescript, "undici", "RetryAgent").
+api_none(javascript, "undici", "getGlobalDispatcher"). api_none(typescript, "undici", "getGlobalDispatcher").
+api_none(javascript, "undici", "getGlobalOrigin"). api_none(typescript, "undici", "getGlobalOrigin").
+api_none(javascript, "undici", "install"). api_none(typescript, "undici", "install").
+api_none(javascript, "undici", "setGlobalDispatcher"). api_none(typescript, "undici", "setGlobalDispatcher").
+api_none(javascript, "undici", "setGlobalOrigin"). api_none(typescript, "undici", "setGlobalOrigin").
+api_none(javascript, "undici.BalancedPool", "_updateBalancedPoolStats"). api_none(typescript, "undici.BalancedPool", "_updateBalancedPoolStats").
+api_none(javascript, "undici.BalancedPool", "getUpstream"). api_none(typescript, "undici.BalancedPool", "getUpstream").
+api_none(javascript, "undici.BalancedPool", "removeUpstream"). api_none(typescript, "undici.BalancedPool", "removeUpstream").
+api_none(javascript, "undici.BalancedPool", "upstreams"). api_none(typescript, "undici.BalancedPool", "upstreams").
+api_none(javascript, "undici.Client", "pipelining"). api_none(typescript, "undici.Client", "pipelining").
+api_none(javascript, "undici.Client", "stats"). api_none(typescript, "undici.Client", "stats").
+api_none(javascript, "undici.CloseEvent", "code"). api_none(typescript, "undici.CloseEvent", "code").
+api_none(javascript, "undici.CloseEvent", "reason"). api_none(typescript, "undici.CloseEvent", "reason").
+api_none(javascript, "undici.CloseEvent", "wasClean"). api_none(typescript, "undici.CloseEvent", "wasClean").
+api_none(javascript, "undici.Dispatcher", "close"). api_none(typescript, "undici.Dispatcher", "close").
+api_none(javascript, "undici.Dispatcher", "destroy"). api_none(typescript, "undici.Dispatcher", "destroy").
+api_none(javascript, "undici.Dispatcher", "dispatch"). api_none(typescript, "undici.Dispatcher", "dispatch").
+api_none(javascript, "undici.Dispatcher1Wrapper", "eventSourceOptions"). api_none(typescript, "undici.Dispatcher1Wrapper", "eventSourceOptions").
+api_none(javascript, "undici.Dispatcher1Wrapper", "webSocketOptions"). api_none(typescript, "undici.Dispatcher1Wrapper", "webSocketOptions").
+api_none(javascript, "undici.Dispatcher1Wrapper", "wrapHandler"). api_none(typescript, "undici.Dispatcher1Wrapper", "wrapHandler").
+api_none(javascript, "undici.ErrorEvent", "colno"). api_none(typescript, "undici.ErrorEvent", "colno").
+api_none(javascript, "undici.ErrorEvent", "error"). api_none(typescript, "undici.ErrorEvent", "error").
+api_none(javascript, "undici.ErrorEvent", "filename"). api_none(typescript, "undici.ErrorEvent", "filename").
+api_none(javascript, "undici.ErrorEvent", "lineno"). api_none(typescript, "undici.ErrorEvent", "lineno").
+api_none(javascript, "undici.ErrorEvent", "message"). api_none(typescript, "undici.ErrorEvent", "message").
+api_none(javascript, "undici.EventSource", "onerror"). api_none(typescript, "undici.EventSource", "onerror").
+api_none(javascript, "undici.EventSource", "onmessage"). api_none(typescript, "undici.EventSource", "onmessage").
+api_none(javascript, "undici.EventSource", "onopen"). api_none(typescript, "undici.EventSource", "onopen").
+api_none(javascript, "undici.EventSource", "readyState"). api_none(typescript, "undici.EventSource", "readyState").
+api_none(javascript, "undici.EventSource", "url"). api_none(typescript, "undici.EventSource", "url").
+api_none(javascript, "undici.EventSource", "withCredentials"). api_none(typescript, "undici.EventSource", "withCredentials").
+api_none(javascript, "undici.Headers", "getSetCookie"). api_none(typescript, "undici.Headers", "getSetCookie").
+api_none(javascript, "undici.MessageEvent", "data"). api_none(typescript, "undici.MessageEvent", "data").
+api_none(javascript, "undici.MessageEvent", "lastEventId"). api_none(typescript, "undici.MessageEvent", "lastEventId").
+api_none(javascript, "undici.MessageEvent", "origin"). api_none(typescript, "undici.MessageEvent", "origin").
+api_none(javascript, "undici.MessageEvent", "ports"). api_none(typescript, "undici.MessageEvent", "ports").
+api_none(javascript, "undici.MessageEvent", "source"). api_none(typescript, "undici.MessageEvent", "source").
+api_none(javascript, "undici.MockAgent", "activate"). api_none(typescript, "undici.MockAgent", "activate").
+api_none(javascript, "undici.MockAgent", "deactivate"). api_none(typescript, "undici.MockAgent", "deactivate").
+api_none(javascript, "undici.MockAgent", "disableCallHistory"). api_none(typescript, "undici.MockAgent", "disableCallHistory").
+api_none(javascript, "undici.MockAgent", "disableNetConnect"). api_none(typescript, "undici.MockAgent", "disableNetConnect").
+api_none(javascript, "undici.MockAgent", "enableCallHistory"). api_none(typescript, "undici.MockAgent", "enableCallHistory").
+api_none(javascript, "undici.MockAgent", "eventSourceOptions"). api_none(typescript, "undici.MockAgent", "eventSourceOptions").
+api_none(javascript, "undici.MockAgent", "get"). api_none(typescript, "undici.MockAgent", "get").
+api_none(javascript, "undici.MockAgent", "getCallHistory"). api_none(typescript, "undici.MockAgent", "getCallHistory").
+api_none(javascript, "undici.MockAgent", "isMockActive"). api_none(typescript, "undici.MockAgent", "isMockActive").
+api_none(javascript, "undici.MockAgent", "webSocketOptions"). api_none(typescript, "undici.MockAgent", "webSocketOptions").
+api_none(javascript, "undici.MockCallHistory", "calls"). api_none(typescript, "undici.MockCallHistory", "calls").
+api_none(javascript, "undici.MockCallHistory", "clear"). api_none(typescript, "undici.MockCallHistory", "clear").
+api_none(javascript, "undici.MockCallHistory", "firstCall"). api_none(typescript, "undici.MockCallHistory", "firstCall").
+api_none(javascript, "undici.MockCallHistory", "lastCall"). api_none(typescript, "undici.MockCallHistory", "lastCall").
+api_none(javascript, "undici.MockCallHistory", "nthCall"). api_none(typescript, "undici.MockCallHistory", "nthCall").
+api_none(javascript, "undici.MockCallHistoryLog", "toMap"). api_none(typescript, "undici.MockCallHistoryLog", "toMap").
+api_none(javascript, "undici.MockClient", "cleanMocks"). api_none(typescript, "undici.MockClient", "cleanMocks").
+api_none(javascript, "undici.MockPool", "cleanMocks"). api_none(typescript, "undici.MockPool", "cleanMocks").
+api_none(javascript, "undici.RedirectHandler", "buildDispatch"). api_none(typescript, "undici.RedirectHandler", "buildDispatch").
+api_none(javascript, "undici.Request", "body"). api_none(typescript, "undici.Request", "body").
+api_none(javascript, "undici.Request", "cache"). api_none(typescript, "undici.Request", "cache").
+api_none(javascript, "undici.Request", "credentials"). api_none(typescript, "undici.Request", "credentials").
+api_none(javascript, "undici.Request", "destination"). api_none(typescript, "undici.Request", "destination").
+api_none(javascript, "undici.Request", "duplex"). api_none(typescript, "undici.Request", "duplex").
+api_none(javascript, "undici.Request", "headers"). api_none(typescript, "undici.Request", "headers").
+api_none(javascript, "undici.Request", "integrity"). api_none(typescript, "undici.Request", "integrity").
+api_none(javascript, "undici.Request", "isHistoryNavigation"). api_none(typescript, "undici.Request", "isHistoryNavigation").
+api_none(javascript, "undici.Request", "isReloadNavigation"). api_none(typescript, "undici.Request", "isReloadNavigation").
+api_none(javascript, "undici.Request", "keepalive"). api_none(typescript, "undici.Request", "keepalive").
+api_none(javascript, "undici.Request", "method"). api_none(typescript, "undici.Request", "method").
+api_none(javascript, "undici.Request", "mode"). api_none(typescript, "undici.Request", "mode").
+api_none(javascript, "undici.Request", "redirect"). api_none(typescript, "undici.Request", "redirect").
+api_none(javascript, "undici.Request", "referrerPolicy"). api_none(typescript, "undici.Request", "referrerPolicy").
+api_none(javascript, "undici.Request", "signal"). api_none(typescript, "undici.Request", "signal").
+api_none(javascript, "undici.Request", "url"). api_none(typescript, "undici.Request", "url").
+api_none(javascript, "undici.Response", "body"). api_none(typescript, "undici.Response", "body").
+api_none(javascript, "undici.Response", "headers"). api_none(typescript, "undici.Response", "headers").
+api_none(javascript, "undici.Response", "ok"). api_none(typescript, "undici.Response", "ok").
+api_none(javascript, "undici.Response", "redirected"). api_none(typescript, "undici.Response", "redirected").
+api_none(javascript, "undici.Response", "status"). api_none(typescript, "undici.Response", "status").
+api_none(javascript, "undici.Response", "statusText"). api_none(typescript, "undici.Response", "statusText").
+api_none(javascript, "undici.Response", "type"). api_none(typescript, "undici.Response", "type").
+api_none(javascript, "undici.Response", "url"). api_none(typescript, "undici.Response", "url").
+api_none(javascript, "undici.RetryAgent", "eventSourceOptions"). api_none(typescript, "undici.RetryAgent", "eventSourceOptions").
+api_none(javascript, "undici.RetryAgent", "webSocketOptions"). api_none(typescript, "undici.RetryAgent", "webSocketOptions").
+api_none(javascript, "undici.SnapshotAgent", "getMode"). api_none(typescript, "undici.SnapshotAgent", "getMode").
+api_none(javascript, "undici.SnapshotAgent", "getRecorder"). api_none(typescript, "undici.SnapshotAgent", "getRecorder").
+api_none(javascript, "undici.WebSocket", "binaryType"). api_none(typescript, "undici.WebSocket", "binaryType").
+api_none(javascript, "undici.WebSocket", "bufferedAmount"). api_none(typescript, "undici.WebSocket", "bufferedAmount").
+api_none(javascript, "undici.WebSocket", "extensions"). api_none(typescript, "undici.WebSocket", "extensions").
+api_none(javascript, "undici.WebSocket", "onclose"). api_none(typescript, "undici.WebSocket", "onclose").
+api_none(javascript, "undici.WebSocket", "onerror"). api_none(typescript, "undici.WebSocket", "onerror").
+api_none(javascript, "undici.WebSocket", "onmessage"). api_none(typescript, "undici.WebSocket", "onmessage").
+api_none(javascript, "undici.WebSocket", "onopen"). api_none(typescript, "undici.WebSocket", "onopen").
+api_none(javascript, "undici.WebSocket", "protocol"). api_none(typescript, "undici.WebSocket", "protocol").
+api_none(javascript, "undici.WebSocket", "readyState"). api_none(typescript, "undici.WebSocket", "readyState").
+api_none(javascript, "undici.WebSocket", "url"). api_none(typescript, "undici.WebSocket", "url").
+api_none(javascript, "undici.WebSocketError", "closeCode"). api_none(typescript, "undici.WebSocketError", "closeCode").
+api_none(javascript, "undici.WebSocketError", "reason"). api_none(typescript, "undici.WebSocketError", "reason").
+api_none(javascript, "undici.WebSocketStream", "closed"). api_none(typescript, "undici.WebSocketStream", "closed").
+api_none(javascript, "undici.WebSocketStream", "opened"). api_none(typescript, "undici.WebSocketStream", "opened").

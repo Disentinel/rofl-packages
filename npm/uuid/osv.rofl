@@ -1,0 +1,11 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "uuid", "14.0.3", 1, 20261212).
+advisory(npm, "uuid", "GHSA-w5hq-g745-h8pq", moderate, "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided").
+advisory_alias("GHSA-w5hq-g745-h8pq", "CVE-2026-41907").
+advisory_alias("GHSA-w5hq-g745-h8pq", "CVE-2026-41988").
+advisory_range("GHSA-w5hq-g745-h8pq", "uuid", "0", "11.1.1").
+advisory_range("GHSA-w5hq-g745-h8pq", "uuid", "12.0.0", "12.0.1").
+advisory_range("GHSA-w5hq-g745-h8pq", "uuid", "13.0.0", "13.0.1").

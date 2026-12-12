@@ -1,0 +1,11 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of yargs-parser 22.0.0 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "yargs-parser", "", disk_read). api_effect(typescript, "yargs-parser", "", disk_read).
+api_effect(javascript, "yargs-parser", "detailed", disk_read). api_effect(typescript, "yargs-parser", "detailed", disk_read).
+api_effect(javascript, "yargs-parser.module", "exports", disk_read). api_effect(typescript, "yargs-parser.module", "exports", disk_read).
+api_none(javascript, "yargs-parser", "camelCase"). api_none(typescript, "yargs-parser", "camelCase").
+api_none(javascript, "yargs-parser", "decamelize"). api_none(typescript, "yargs-parser", "decamelize").
+api_none(javascript, "yargs-parser", "looksLikeNumber"). api_none(typescript, "yargs-parser", "looksLikeNumber").

@@ -1,0 +1,24 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "nanoid", "6.0.2", 5, 20261212).
+advisory(npm, "nanoid", "GHSA-28wg-ghj8-5hjv", high, "nanoid: non-secure generators can loop indefinitely with negative size").
+advisory_alias("GHSA-28wg-ghj8-5hjv", "CVE-2026-67214").
+advisory_range("GHSA-28wg-ghj8-5hjv", "nanoid", "0", "3.3.16").
+advisory_range("GHSA-28wg-ghj8-5hjv", "nanoid", "4.0.0", "5.1.16").
+advisory(npm, "nanoid", "GHSA-2v37-7h3g-55p8", high, "nanoid: custom generators can loop indefinitely when size is zero").
+advisory_alias("GHSA-2v37-7h3g-55p8", "CVE-2026-67213").
+advisory_range("GHSA-2v37-7h3g-55p8", "nanoid", "0", "3.3.18").
+advisory_range("GHSA-2v37-7h3g-55p8", "nanoid", "4.0.0", "5.1.6").
+advisory(npm, "nanoid", "GHSA-mwcw-c2x4-8c55", moderate, "Predictable results in nanoid generation when given non-integer values").
+advisory_alias("GHSA-mwcw-c2x4-8c55", "CVE-2024-55565").
+advisory_range("GHSA-mwcw-c2x4-8c55", "nanoid", "4.0.0", "5.0.9").
+advisory_range("GHSA-mwcw-c2x4-8c55", "nanoid", "0", "3.3.8").
+advisory(npm, "nanoid", "GHSA-qrpm-p2h7-hrv2", moderate, "Exposure of Sensitive Information to an Unauthorized Actor in nanoid").
+advisory_alias("GHSA-qrpm-p2h7-hrv2", "CVE-2021-23566").
+advisory_range("GHSA-qrpm-p2h7-hrv2", "nanoid", "3.0.0", "3.1.31").
+advisory(npm, "nanoid", "GHSA-xwg4-73v4-xw9w", high, "nanoid: Integer Overflow or Wraparound").
+advisory_alias("GHSA-xwg4-73v4-xw9w", "CVE-2026-73086").
+advisory_range("GHSA-xwg4-73v4-xw9w", "nanoid", "0", "3.3.12").
+advisory_range("GHSA-xwg4-73v4-xw9w", "nanoid", "4.0.0", "5.1.11").

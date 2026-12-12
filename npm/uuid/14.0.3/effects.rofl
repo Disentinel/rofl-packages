@@ -1,0 +1,18 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of uuid 14.0.3 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "uuid", "v1", clock). api_effect(typescript, "uuid", "v1", clock).
+api_effect(javascript, "uuid", "v1", random). api_effect(typescript, "uuid", "v1", random).
+api_effect(javascript, "uuid", "v4", random). api_effect(typescript, "uuid", "v4", random).
+api_effect(javascript, "uuid", "v6", clock). api_effect(typescript, "uuid", "v6", clock).
+api_effect(javascript, "uuid", "v6", random). api_effect(typescript, "uuid", "v6", random).
+api_effect(javascript, "uuid", "v7", clock). api_effect(typescript, "uuid", "v7", clock).
+api_effect(javascript, "uuid", "v7", random). api_effect(typescript, "uuid", "v7", random).
+api_none(javascript, "uuid", "parse"). api_none(typescript, "uuid", "parse").
+api_none(javascript, "uuid", "stringify"). api_none(typescript, "uuid", "stringify").
+api_none(javascript, "uuid", "v1ToV6"). api_none(typescript, "uuid", "v1ToV6").
+api_none(javascript, "uuid", "v6ToV1"). api_none(typescript, "uuid", "v6ToV1").
+api_none(javascript, "uuid", "validate"). api_none(typescript, "uuid", "validate").
+api_none(javascript, "uuid", "version"). api_none(typescript, "uuid", "version").

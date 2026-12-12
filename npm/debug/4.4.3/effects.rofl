@@ -1,0 +1,11 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of debug 4.4.3 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "debug", "destroy", stderr). api_effect(typescript, "debug", "destroy", stderr).
+api_effect(javascript, "debug", "formatArgs", clock). api_effect(typescript, "debug", "formatArgs", clock).
+api_none(javascript, "debug", "coerce"). api_none(typescript, "debug", "coerce").
+api_none(javascript, "debug", "enabled"). api_none(typescript, "debug", "enabled").
+api_none(javascript, "debug", "init"). api_none(typescript, "debug", "init").
+api_none(javascript, "debug", "selectColor"). api_none(typescript, "debug", "selectColor").

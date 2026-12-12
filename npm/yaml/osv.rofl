@@ -1,0 +1,12 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "yaml", "2.9.1", 2, 20261212).
+advisory(npm, "yaml", "GHSA-48c2-rrv3-qjmp", moderate, "yaml is vulnerable to Stack Overflow via deeply nested YAML collections").
+advisory_alias("GHSA-48c2-rrv3-qjmp", "CVE-2026-33532").
+advisory_range("GHSA-48c2-rrv3-qjmp", "yaml", "2.0.0", "2.8.3").
+advisory_range("GHSA-48c2-rrv3-qjmp", "yaml", "1.0.0", "1.10.3").
+advisory(npm, "yaml", "GHSA-f9xv-q969-pqx4", high, "Uncaught Exception in yaml").
+advisory_alias("GHSA-f9xv-q969-pqx4", "CVE-2023-2251").
+advisory_range("GHSA-f9xv-q969-pqx4", "yaml", "2.0.0-5", "2.2.2").

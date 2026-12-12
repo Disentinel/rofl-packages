@@ -1,0 +1,9 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "esbuild", "0.28.2", 2, 20261212).
+advisory(npm, "esbuild", "GHSA-67mh-4wv8-2f99", moderate, "esbuild enables any website to send any requests to the development server and read the response").
+advisory_range("GHSA-67mh-4wv8-2f99", "esbuild", "0", "0.25.0").
+advisory(npm, "esbuild", "GHSA-g7r4-m6w7-qqqr", low, "esbuild allows arbitrary file read when running the development server on Windows").
+advisory_range("GHSA-g7r4-m6w7-qqqr", "esbuild", "0.27.3", "0.28.1").

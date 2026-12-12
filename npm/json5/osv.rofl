@@ -1,0 +1,9 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "json5", "2.2.3", 1, 20261212).
+advisory(npm, "json5", "GHSA-9c47-m6qq-7p4h", high, "Prototype Pollution in JSON5 via Parse Method").
+advisory_alias("GHSA-9c47-m6qq-7p4h", "CVE-2022-46175").
+advisory_range("GHSA-9c47-m6qq-7p4h", "json5", "2.0.0", "2.2.2").
+advisory_range("GHSA-9c47-m6qq-7p4h", "json5", "0", "1.0.2").

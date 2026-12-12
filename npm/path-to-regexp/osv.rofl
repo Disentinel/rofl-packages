@@ -1,0 +1,28 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "path-to-regexp", "9.0.1", 5, 20261212).
+advisory(npm, "path-to-regexp", "GHSA-27v5-c462-wpq7", moderate, "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple wildcards").
+advisory_alias("GHSA-27v5-c462-wpq7", "CVE-2026-4923").
+advisory_range("GHSA-27v5-c462-wpq7", "path-to-regexp", "8.0.0", "8.4.0").
+advisory(npm, "path-to-regexp", "GHSA-37ch-88jc-xwx2", high, "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters").
+advisory_alias("GHSA-37ch-88jc-xwx2", "CVE-2024-45296").
+advisory_alias("GHSA-37ch-88jc-xwx2", "CVE-2026-4867").
+advisory_alias("GHSA-37ch-88jc-xwx2", "GHSA-9wv6-86v2-598j").
+advisory_range("GHSA-37ch-88jc-xwx2", "path-to-regexp", "0", "0.1.13").
+advisory(npm, "path-to-regexp", "GHSA-9wv6-86v2-598j", high, "path-to-regexp outputs backtracking regular expressions").
+advisory_alias("GHSA-9wv6-86v2-598j", "CVE-2024-45296").
+advisory_alias("GHSA-9wv6-86v2-598j", "CVE-2026-4867").
+advisory_alias("GHSA-9wv6-86v2-598j", "GHSA-37ch-88jc-xwx2").
+advisory_range("GHSA-9wv6-86v2-598j", "path-to-regexp", "0.2.0", "1.9.0").
+advisory_range("GHSA-9wv6-86v2-598j", "path-to-regexp", "0", "0.1.10").
+advisory_range("GHSA-9wv6-86v2-598j", "path-to-regexp", "7.0.0", "8.0.0").
+advisory_range("GHSA-9wv6-86v2-598j", "path-to-regexp", "2.0.0", "3.3.0").
+advisory_range("GHSA-9wv6-86v2-598j", "path-to-regexp", "4.0.0", "6.3.0").
+advisory(npm, "path-to-regexp", "GHSA-j3q9-mxjg-w52f", high, "path-to-regexp vulnerable to Denial of Service via sequential optional groups").
+advisory_alias("GHSA-j3q9-mxjg-w52f", "CVE-2026-4926").
+advisory_range("GHSA-j3q9-mxjg-w52f", "path-to-regexp", "8.0.0", "8.4.0").
+advisory(npm, "path-to-regexp", "GHSA-rhx6-c78j-4q9w", high, "path-to-regexp contains a ReDoS").
+advisory_alias("GHSA-rhx6-c78j-4q9w", "CVE-2024-52798").
+advisory_range("GHSA-rhx6-c78j-4q9w", "path-to-regexp", "0", "0.1.12").

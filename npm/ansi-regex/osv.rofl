@@ -1,0 +1,13 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "ansi-regex", "6.6.0", 2, 20261212).
+advisory(npm, "ansi-regex", "GHSA-93q8-gq69-wqmw", high, "Inefficient Regular Expression Complexity in chalk/ansi-regex").
+advisory_alias("GHSA-93q8-gq69-wqmw", "CVE-2021-3807").
+advisory_range("GHSA-93q8-gq69-wqmw", "ansi-regex", "6.0.0", "6.0.1").
+advisory_range("GHSA-93q8-gq69-wqmw", "ansi-regex", "5.0.0", "5.0.1").
+advisory_range("GHSA-93q8-gq69-wqmw", "ansi-regex", "4.0.0", "4.1.1").
+advisory_range("GHSA-93q8-gq69-wqmw", "ansi-regex", "3.0.0", "3.0.1").
+advisory(npm, "ansi-regex", "MAL-2025-46966", unrated, "Malicious code in ansi-regex (npm)").
+advisory_alias("MAL-2025-46966", "GHSA-jvhh-2m83-6w29").

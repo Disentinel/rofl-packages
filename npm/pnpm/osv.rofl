@@ -1,0 +1,119 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "pnpm", "12.29.0", 32, 20261212).
+advisory(npm, "pnpm", "GHSA-2phv-j68v-wwqx", high, "pnpm vulnerable to Command Injection via environment variable substitution").
+advisory_alias("GHSA-2phv-j68v-wwqx", "CVE-2025-69262").
+advisory_range("GHSA-2phv-j68v-wwqx", "pnpm", "6.25.0", "10.27.0").
+advisory(npm, "pnpm", "GHSA-2rx9-3g3h-c2jv", high, "pnpm: pacquet trust-lockfile install can create dependency symlinks outside the project").
+advisory_range("GHSA-2rx9-3g3h-c2jv", "pnpm", "12.0.0-alpha.0", "12.0.0-alpha.5").
+advisory(npm, "pnpm", "GHSA-379q-355j-w6rj", high, "pnpm v10+ Bypass \"Dependency lifecycle scripts execution disabled by default\"").
+advisory_alias("GHSA-379q-355j-w6rj", "CVE-2025-69264").
+advisory_range("GHSA-379q-355j-w6rj", "pnpm", "10.0.0", "10.26.0").
+advisory(npm, "pnpm", "GHSA-3qhv-2rgh-x77r", moderate, "pnpm: Repository config can expand victim environment secrets into registry requests before scripts run").
+advisory_alias("GHSA-3qhv-2rgh-x77r", "CVE-2026-55180").
+advisory_range("GHSA-3qhv-2rgh-x77r", "pnpm", "0", "10.34.2").
+advisory_range("GHSA-3qhv-2rgh-x77r", "pnpm", "11.0.0", "11.5.3").
+advisory(npm, "pnpm", "GHSA-4gxm-v5v7-fqc4", moderate, "pnpm: Reserved bin name deletes PNPM_HOME during global remove").
+advisory_alias("GHSA-4gxm-v5v7-fqc4", "CVE-2026-55699").
+advisory_range("GHSA-4gxm-v5v7-fqc4", "pnpm", "0", "10.34.2").
+advisory_range("GHSA-4gxm-v5v7-fqc4", "pnpm", "11.0.0", "11.5.3").
+advisory(npm, "pnpm", "GHSA-54hh-g5mx-jqcp", moderate, "pnpm: Unsafe default behavior breaks integrity check").
+advisory_alias("GHSA-54hh-g5mx-jqcp", "CVE-2026-50573").
+advisory_range("GHSA-54hh-g5mx-jqcp", "pnpm", "0", "10.34.0").
+advisory_range("GHSA-54hh-g5mx-jqcp", "pnpm", "11.0.0", "11.4.0").
+advisory(npm, "pnpm", "GHSA-5r98-f33j-g8h7", high, "pnpm incorrectly parses tar archives relative to specification").
+advisory_alias("GHSA-5r98-f33j-g8h7", "CVE-2023-37478").
+advisory_range("GHSA-5r98-f33j-g8h7", "pnpm", "0", "7.33.4").
+advisory_range("GHSA-5r98-f33j-g8h7", "pnpm", "8.0.0", "8.6.8").
+advisory(npm, "pnpm", "GHSA-5wx6-mg75-v57r", high, "pnpm: Manifest identity spoof satisfies allowBuilds and runs attacker lifecycle").
+advisory_alias("GHSA-5wx6-mg75-v57r", "CVE-2026-55487").
+advisory_range("GHSA-5wx6-mg75-v57r", "pnpm", "0", "10.34.2").
+advisory_range("GHSA-5wx6-mg75-v57r", "pnpm", "11.0.0", "11.5.3").
+advisory(npm, "pnpm", "GHSA-6pfh-p556-v868", moderate, "pnpm: Binary ZIP extraction allows arbitrary file write via path traversal (Zip Slip)").
+advisory_alias("GHSA-6pfh-p556-v868", "CVE-2026-23888").
+advisory_range("GHSA-6pfh-p556-v868", "pnpm", "0", "10.28.1").
+advisory(npm, "pnpm", "GHSA-6x96-7vc8-cm3p", moderate, "pnpm has Windows-specific tarball Path Traversal").
+advisory_alias("GHSA-6x96-7vc8-cm3p", "CVE-2026-23889").
+advisory_range("GHSA-6x96-7vc8-cm3p", "pnpm", "0", "10.28.1").
+advisory(npm, "pnpm", "GHSA-72r4-9c5j-mj57", high, "pnpm: `patch-remove` could delete project-selected files outside the patches directory").
+advisory_alias("GHSA-72r4-9c5j-mj57", "CVE-2026-59194").
+advisory_range("GHSA-72r4-9c5j-mj57", "pnpm", "0", "10.34.4").
+advisory_range("GHSA-72r4-9c5j-mj57", "pnpm", "11.0.0", "11.7.0").
+advisory(npm, "pnpm", "GHSA-7vhp-vf5g-r2fw", high, "pnpm Has Lockfile Integrity Bypass that Allows Remote Dynamic Dependencies").
+advisory_alias("GHSA-7vhp-vf5g-r2fw", "CVE-2025-69263").
+advisory_range("GHSA-7vhp-vf5g-r2fw", "pnpm", "0", "10.26.0").
+advisory(npm, "pnpm", "GHSA-8cc4-rfj6-fhg4", moderate, "pnpm uses the md5 path shortening function causes packet paths to coincide, which causes indirect packet overwriting").
+advisory_alias("GHSA-8cc4-rfj6-fhg4", "CVE-2024-47829").
+advisory_range("GHSA-8cc4-rfj6-fhg4", "pnpm", "0", "10.0.0").
+advisory(npm, "pnpm", "GHSA-9m87-6fj3-c5xh", high, "Untrusted Search Path in PNPM").
+advisory_alias("GHSA-9m87-6fj3-c5xh", "CVE-2022-26183").
+advisory_range("GHSA-9m87-6fj3-c5xh", "pnpm", "0", "6.15.1").
+advisory(npm, "pnpm", "GHSA-c59q-g84q-2gj5", high, "pnpm: Virtual store linker path traversal via unvalidated depPath name in lockfileToDepGraph").
+advisory_alias("GHSA-c59q-g84q-2gj5", "CVE-2026-82392").
+advisory_range("GHSA-c59q-g84q-2gj5", "pnpm", "0", "10.34.5").
+advisory_range("GHSA-c59q-g84q-2gj5", "pnpm", "11.0.0", "11.11.0").
+advisory(npm, "pnpm", "GHSA-cjhr-43r9-cfmw", moderate, "pnpm binds unscoped user-level npm auth credentials to a repository-selected registry").
+advisory_alias("GHSA-cjhr-43r9-cfmw", "CVE-2026-50017").
+advisory_range("GHSA-cjhr-43r9-cfmw", "pnpm", "0", "10.34.0").
+advisory_range("GHSA-cjhr-43r9-cfmw", "pnpm", "11.0.0", "11.4.0").
+advisory(npm, "pnpm", "GHSA-fr4h-3cph-29xv", high, "pnpm: Hoisted install imports lockfile alias outside node_modules").
+advisory_alias("GHSA-fr4h-3cph-29xv", "CVE-2026-59196").
+advisory_range("GHSA-fr4h-3cph-29xv", "pnpm", "0", "10.34.4").
+advisory_range("GHSA-fr4h-3cph-29xv", "pnpm", "11.0.0", "11.7.0").
+advisory(npm, "pnpm", "GHSA-gj8w-mvpf-x27x", high, "pnpm: Repository-controlled configDependencies can select a pacquet native install engine").
+advisory_alias("GHSA-gj8w-mvpf-x27x", "CVE-2026-55697").
+advisory_range("GHSA-gj8w-mvpf-x27x", "pnpm", "0", "10.34.2").
+advisory_range("GHSA-gj8w-mvpf-x27x", "pnpm", "11.0.0", "11.5.3").
+advisory(npm, "pnpm", "GHSA-hg3w-7f8c-63hp", moderate, "pnpm: Tarball hash of GitHub git dependencies is not stored in lockfile").
+advisory_alias("GHSA-hg3w-7f8c-63hp", "CVE-2026-48995").
+advisory_range("GHSA-hg3w-7f8c-63hp", "pnpm", "0", "10.33.4").
+advisory_range("GHSA-hg3w-7f8c-63hp", "pnpm", "11.0.0", "11.0.7").
+advisory(npm, "pnpm", "GHSA-hwx4-2j3j-g496", high, "pnpm: Transitive dependency alias path traversal allows project path override via symlink replacement").
+advisory_alias("GHSA-hwx4-2j3j-g496", "CVE-2026-50016").
+advisory_range("GHSA-hwx4-2j3j-g496", "pnpm", "0", "10.34.0").
+advisory_range("GHSA-hwx4-2j3j-g496", "pnpm", "11.0.0", "11.4.0").
+advisory(npm, "pnpm", "GHSA-m733-5w8f-5ggw", moderate, "pnpm has symlink traversal in file:/git dependencies").
+advisory_alias("GHSA-m733-5w8f-5ggw", "CVE-2026-24056").
+advisory_range("GHSA-m733-5w8f-5ggw", "pnpm", "0", "10.28.2").
+advisory(npm, "pnpm", "GHSA-p4xf-rf54-rj3x", moderate, "pnpm: Git Fetch Argument Injection via Lockfile resolution.commit").
+advisory_alias("GHSA-p4xf-rf54-rj3x", "CVE-2026-50014").
+advisory_range("GHSA-p4xf-rf54-rj3x", "pnpm", "0", "10.34.0").
+advisory_range("GHSA-p4xf-rf54-rj3x", "pnpm", "11.0.0", "11.4.0").
+advisory(npm, "pnpm", "GHSA-q6j5-fjx5-2mc3", moderate, "pnpm Has an Integrity Check Bypass via Missing Lockfile Integrity Field").
+advisory_alias("GHSA-q6j5-fjx5-2mc3", "CVE-2026-50021").
+advisory_range("GHSA-q6j5-fjx5-2mc3", "pnpm", "11.0.0", "11.4.0").
+advisory_range("GHSA-q6j5-fjx5-2mc3", "pnpm", "0", "10.34.1").
+advisory(npm, "pnpm", "GHSA-qrv3-253h-g69c", high, "pnpm: Path traversal in configDependencies env lockfile allows symlink creation outside node_modules/.pnpm-config").
+advisory_alias("GHSA-qrv3-253h-g69c", "CVE-2026-59195").
+advisory_range("GHSA-qrv3-253h-g69c", "pnpm", "0", "10.34.4").
+advisory_range("GHSA-qrv3-253h-g69c", "pnpm", "11.0.0", "11.8.0").
+advisory(npm, "pnpm", "GHSA-rxhj-4m44-96r4", high, "pnpm Vulnerable to Arbitrary File Write/Delete via Malicious Patch File (Path Traversal)").
+advisory_alias("GHSA-rxhj-4m44-96r4", "CVE-2026-50015").
+advisory_range("GHSA-rxhj-4m44-96r4", "pnpm", "0", "10.34.0").
+advisory_range("GHSA-rxhj-4m44-96r4", "pnpm", "11.0.0", "11.4.0").
+advisory(npm, "pnpm", "GHSA-v23m-ccfg-pq9h", high, "pnpm: `stage download` writes outside its destination directory via manifest name/version traversal").
+advisory_alias("GHSA-v23m-ccfg-pq9h", "CVE-2026-55700").
+advisory_range("GHSA-v23m-ccfg-pq9h", "pnpm", "11.3.0", "11.5.3").
+advisory(npm, "pnpm", "GHSA-v253-rj99-jwpq", moderate, "pnpm has Path Traversal via arbitrary file permission modification ").
+advisory_alias("GHSA-v253-rj99-jwpq", "CVE-2026-24131").
+advisory_range("GHSA-v253-rj99-jwpq", "pnpm", "0", "10.28.2").
+advisory(npm, "pnpm", "GHSA-vm32-9rqf-rh3r", moderate, "pnpm no-script global cache poisoning via overrides / `ignore-scripts` evasion").
+advisory_alias("GHSA-vm32-9rqf-rh3r", "CVE-2024-53866").
+advisory_range("GHSA-vm32-9rqf-rh3r", "pnpm", "0", "9.15.0").
+advisory(npm, "pnpm", "GHSA-vq4v-j7r6-jq4m", high, "pnpm: A tarball dependency's manifest `name` escapes node_modules → arbitrary file write/overwrite on install").
+advisory_alias("GHSA-vq4v-j7r6-jq4m", "CVE-2026-82393").
+advisory_range("GHSA-vq4v-j7r6-jq4m", "pnpm", "0", "10.34.5").
+advisory_range("GHSA-vq4v-j7r6-jq4m", "pnpm", "11.0.0", "11.11.0").
+advisory(npm, "pnpm", "GHSA-vx52-2968-3vc6", high, "pnpm: Environment secrets exfiltrated via env-placeholder expansion in proxy settings read from an untrusted pnpm-workspace.yaml").
+advisory_alias("GHSA-vx52-2968-3vc6", "CVE-2026-101043").
+advisory_range("GHSA-vx52-2968-3vc6", "pnpm", "11.0.0", "11.11.0").
+advisory_range("GHSA-vx52-2968-3vc6", "pnpm", "10.7.0", "10.34.5").
+advisory(npm, "pnpm", "GHSA-w466-c33r-3gjp", high, "pnpm: Project env lockfile can short-circuit package-manager resolution and execute lockfile-selected pnpm bytes").
+advisory_alias("GHSA-w466-c33r-3gjp", "CVE-2026-55698").
+advisory_range("GHSA-w466-c33r-3gjp", "pnpm", "0", "10.34.2").
+advisory_range("GHSA-w466-c33r-3gjp", "pnpm", "11.0.0", "11.5.3").
+advisory(npm, "pnpm", "GHSA-xpqm-wm3m-f34h", moderate, "pnpm scoped bin name Path Traversal allows arbitrary file creation outside node_modules/.bin").
+advisory_alias("GHSA-xpqm-wm3m-f34h", "CVE-2026-23890").
+advisory_range("GHSA-xpqm-wm3m-f34h", "pnpm", "0", "10.28.1").

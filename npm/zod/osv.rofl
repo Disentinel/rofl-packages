@@ -1,0 +1,11 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "zod", "4.6.7", 2, 20261212).
+advisory(npm, "zod", "GHSA-m95q-7qp3-xv42", moderate, "Zod denial of service vulnerability").
+advisory_alias("GHSA-m95q-7qp3-xv42", "CVE-2023-4316").
+advisory_range("GHSA-m95q-7qp3-xv42", "zod", "0", "3.22.3").
+advisory(npm, "zod", "GHSA-mrhx-c7xc-m3w5", high, "Zod can exhaust memory while validating oversized constrained collections").
+advisory_alias("GHSA-mrhx-c7xc-m3w5", "CVE-2023-54404").
+advisory_range("GHSA-mrhx-c7xc-m3w5", "zod", "0", "4.6.6").

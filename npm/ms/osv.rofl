@@ -1,0 +1,11 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "ms", "2.1.3", 2, 20261212).
+advisory(npm, "ms", "GHSA-3fx5-fwvr-xrjg", high, "Regular Expression Denial of Service in ms").
+advisory_alias("GHSA-3fx5-fwvr-xrjg", "CVE-2015-8315").
+advisory_range("GHSA-3fx5-fwvr-xrjg", "ms", "0", "0.7.1").
+advisory(npm, "ms", "GHSA-w9mr-4mfr-499f", moderate, "Vercel ms Inefficient Regular Expression Complexity vulnerability").
+advisory_alias("GHSA-w9mr-4mfr-499f", "CVE-2017-20162").
+advisory_range("GHSA-w9mr-4mfr-499f", "ms", "0", "2.0.0").

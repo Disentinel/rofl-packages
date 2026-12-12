@@ -1,0 +1,12 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "ajv", "8.20.0", 2, 20261212).
+advisory(npm, "ajv", "GHSA-2g4f-4pwh-qvx6", moderate, "ajv has ReDoS when using `$data` option").
+advisory_alias("GHSA-2g4f-4pwh-qvx6", "CVE-2025-69873").
+advisory_range("GHSA-2g4f-4pwh-qvx6", "ajv", "7.0.0-alpha.0", "8.18.0").
+advisory_range("GHSA-2g4f-4pwh-qvx6", "ajv", "0", "6.14.0").
+advisory(npm, "ajv", "GHSA-v88g-cgmw-v5xw", moderate, "Prototype Pollution in Ajv").
+advisory_alias("GHSA-v88g-cgmw-v5xw", "CVE-2020-15366").
+advisory_range("GHSA-v88g-cgmw-v5xw", "ajv", "0", "6.12.3").

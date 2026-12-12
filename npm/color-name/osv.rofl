@@ -1,0 +1,14 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "color-name", "2.1.1", 2, 20261212).
+advisory(npm, "color-name", "GHSA-5fvm-p68v-5wmh", high, "color-name@2.0.1 contains malware after npm account takeover").
+advisory_alias("GHSA-5fvm-p68v-5wmh", "CVE-2025-59145").
+advisory_alias("GHSA-5fvm-p68v-5wmh", "GHSA-m99c-cfww-cxqx").
+advisory_alias("GHSA-5fvm-p68v-5wmh", "MAL-2025-46972").
+advisory_range("GHSA-5fvm-p68v-5wmh", "color-name", "2.0.1", "2.0.2").
+advisory(npm, "color-name", "MAL-2025-46972", unrated, "Malicious code in color-name (npm)").
+advisory_alias("MAL-2025-46972", "CVE-2025-59145").
+advisory_alias("MAL-2025-46972", "GHSA-5fvm-p68v-5wmh").
+advisory_alias("MAL-2025-46972", "GHSA-m99c-cfww-cxqx").

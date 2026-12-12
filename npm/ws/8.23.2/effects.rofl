@@ -1,0 +1,46 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of ws 8.23.2 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "ws", "Server", net_listen). api_effect(typescript, "ws", "Server", net_listen).
+api_effect(javascript, "ws", "WebSocketServer", net_listen). api_effect(typescript, "ws", "WebSocketServer", net_listen).
+api_effect(javascript, "ws", "close", sleep). api_effect(typescript, "ws", "close", sleep).
+api_effect(javascript, "ws.WebSocket", "close", sleep). api_effect(typescript, "ws.WebSocket", "close", sleep).
+api_none(javascript, "ws", "PerMessageDeflate"). api_none(typescript, "ws", "PerMessageDeflate").
+api_none(javascript, "ws", "Receiver"). api_none(typescript, "ws", "Receiver").
+api_none(javascript, "ws", "Sender"). api_none(typescript, "ws", "Sender").
+api_none(javascript, "ws", "binaryType"). api_none(typescript, "ws", "binaryType").
+api_none(javascript, "ws", "bufferedAmount"). api_none(typescript, "ws", "bufferedAmount").
+api_none(javascript, "ws", "createWebSocketStream"). api_none(typescript, "ws", "createWebSocketStream").
+api_none(javascript, "ws", "extensions"). api_none(typescript, "ws", "extensions").
+api_none(javascript, "ws", "isPaused"). api_none(typescript, "ws", "isPaused").
+api_none(javascript, "ws", "onclose"). api_none(typescript, "ws", "onclose").
+api_none(javascript, "ws", "onerror"). api_none(typescript, "ws", "onerror").
+api_none(javascript, "ws", "onmessage"). api_none(typescript, "ws", "onmessage").
+api_none(javascript, "ws", "onopen"). api_none(typescript, "ws", "onopen").
+api_none(javascript, "ws", "protocol"). api_none(typescript, "ws", "protocol").
+api_none(javascript, "ws", "readyState"). api_none(typescript, "ws", "readyState").
+api_none(javascript, "ws", "setSocket"). api_none(typescript, "ws", "setSocket").
+api_none(javascript, "ws", "url"). api_none(typescript, "ws", "url").
+api_none(javascript, "ws.PerMessageDeflate", "accept"). api_none(typescript, "ws.PerMessageDeflate", "accept").
+api_none(javascript, "ws.PerMessageDeflate", "acceptAsClient"). api_none(typescript, "ws.PerMessageDeflate", "acceptAsClient").
+api_none(javascript, "ws.PerMessageDeflate", "acceptAsServer"). api_none(typescript, "ws.PerMessageDeflate", "acceptAsServer").
+api_none(javascript, "ws.PerMessageDeflate", "extensionName"). api_none(typescript, "ws.PerMessageDeflate", "extensionName").
+api_none(javascript, "ws.PerMessageDeflate", "normalizeParams"). api_none(typescript, "ws.PerMessageDeflate", "normalizeParams").
+api_none(javascript, "ws.PerMessageDeflate", "offer"). api_none(typescript, "ws.PerMessageDeflate", "offer").
+api_none(javascript, "ws.Sender", "sendFrame"). api_none(typescript, "ws.Sender", "sendFrame").
+api_none(javascript, "ws.Server", "shouldHandle"). api_none(typescript, "ws.Server", "shouldHandle").
+api_none(javascript, "ws.WebSocket", "binaryType"). api_none(typescript, "ws.WebSocket", "binaryType").
+api_none(javascript, "ws.WebSocket", "bufferedAmount"). api_none(typescript, "ws.WebSocket", "bufferedAmount").
+api_none(javascript, "ws.WebSocket", "extensions"). api_none(typescript, "ws.WebSocket", "extensions").
+api_none(javascript, "ws.WebSocket", "isPaused"). api_none(typescript, "ws.WebSocket", "isPaused").
+api_none(javascript, "ws.WebSocket", "onclose"). api_none(typescript, "ws.WebSocket", "onclose").
+api_none(javascript, "ws.WebSocket", "onerror"). api_none(typescript, "ws.WebSocket", "onerror").
+api_none(javascript, "ws.WebSocket", "onmessage"). api_none(typescript, "ws.WebSocket", "onmessage").
+api_none(javascript, "ws.WebSocket", "onopen"). api_none(typescript, "ws.WebSocket", "onopen").
+api_none(javascript, "ws.WebSocket", "protocol"). api_none(typescript, "ws.WebSocket", "protocol").
+api_none(javascript, "ws.WebSocket", "readyState"). api_none(typescript, "ws.WebSocket", "readyState").
+api_none(javascript, "ws.WebSocket", "setSocket"). api_none(typescript, "ws.WebSocket", "setSocket").
+api_none(javascript, "ws.WebSocket", "url"). api_none(typescript, "ws.WebSocket", "url").
+api_none(javascript, "ws.WebSocketServer", "shouldHandle"). api_none(typescript, "ws.WebSocketServer", "shouldHandle").

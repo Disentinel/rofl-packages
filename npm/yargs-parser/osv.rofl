@@ -1,0 +1,12 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "yargs-parser", "22.0.0", 1, 20261212).
+advisory(npm, "yargs-parser", "GHSA-p9pc-299p-vxgp", moderate, "yargs-parser Vulnerable to Prototype Pollution").
+advisory_alias("GHSA-p9pc-299p-vxgp", "CVE-2020-7608").
+advisory_alias("GHSA-p9pc-299p-vxgp", "SNYK-JS-YARGSPARSER-560381").
+advisory_range("GHSA-p9pc-299p-vxgp", "yargs-parser", "6.0.0", "13.1.2").
+advisory_range("GHSA-p9pc-299p-vxgp", "yargs-parser", "14.0.0", "15.0.1").
+advisory_range("GHSA-p9pc-299p-vxgp", "yargs-parser", "16.0.0", "18.1.1").
+advisory_range("GHSA-p9pc-299p-vxgp", "yargs-parser", "0", "5.0.1").

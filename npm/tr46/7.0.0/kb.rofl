@@ -1,0 +1,22 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. How far the JS model read tr46 7.0.0:
+-- pkg_derived(npm, Name, Version, Entry, Members, Closed, Day); pkg_depends: what its package.json depends on;
+-- pkg_derived_with: the rows of other packages it
+-- was read with; pkg_open(npm, Name, Version, Member, Root, Key): the outside call no row says that keeps the
+-- member open; pkg_unplaced(npm, Name, Version, Member, File, Line): a call the model could not place;
+-- pkg_load_effect: what loading the entry does; pkg_no_entry: no JS entry (types or a binary only).
+pkg_derived(npm, "tr46", "7.0.0", "index.js", 2, 0, 20261212).
+pkg_depends(npm, "tr46", "7.0.0", "punycode").
+pkg_member(npm, "tr46", "7.0.0", "toASCII").
+pkg_member(npm, "tr46", "7.0.0", "toUnicode").
+pkg_open(npm, "tr46", "7.0.0", "toASCII", "punycode/", "decode").
+pkg_open(npm, "tr46", "7.0.0", "toASCII", "punycode/.decode", "endsWith").
+pkg_open(npm, "tr46", "7.0.0", "toASCII", "punycode/.decode", "includes").
+pkg_open(npm, "tr46", "7.0.0", "toASCII", "punycode/.decode", "normalize").
+pkg_open(npm, "tr46", "7.0.0", "toASCII", "punycode/.decode", "startsWith").
+pkg_open(npm, "tr46", "7.0.0", "toASCII", "punycode/.decode", "substring").
+pkg_open(npm, "tr46", "7.0.0", "toUnicode", "punycode/", "decode").
+pkg_open(npm, "tr46", "7.0.0", "toUnicode", "punycode/.decode", "endsWith").
+pkg_open(npm, "tr46", "7.0.0", "toUnicode", "punycode/.decode", "includes").
+pkg_open(npm, "tr46", "7.0.0", "toUnicode", "punycode/.decode", "normalize").
+pkg_open(npm, "tr46", "7.0.0", "toUnicode", "punycode/.decode", "startsWith").
+pkg_open(npm, "tr46", "7.0.0", "toUnicode", "punycode/.decode", "substring").

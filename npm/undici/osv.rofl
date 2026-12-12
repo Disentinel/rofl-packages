@@ -1,0 +1,230 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "undici", "8.14.1", 55, 20261212).
+advisory(npm, "undici", "GHSA-2gqq-gqf2-x968", low, "undici vulnerable to response truncation via oversized chunked responses in the dump interceptor").
+advisory_alias("GHSA-2gqq-gqf2-x968", "CVE-2026-84947").
+advisory_range("GHSA-2gqq-gqf2-x968", "undici", "7.1.0", "7.29.1").
+advisory_range("GHSA-2gqq-gqf2-x968", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-2jfj-6hjv-fm6j", moderate, "undici vulnerable to cross-user cookie disclosure via Set-Cookie caching in shared caches").
+advisory_alias("GHSA-2jfj-6hjv-fm6j", "CVE-2026-84933").
+advisory_range("GHSA-2jfj-6hjv-fm6j", "undici", "7.0.0", "7.29.1").
+advisory_range("GHSA-2jfj-6hjv-fm6j", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-2m5v-pch6-74hx", high, "undici vulnerable to TLS certificate validation bypass via dropped tls options in Agent").
+advisory_alias("GHSA-2m5v-pch6-74hx", "CVE-2026-109383").
+advisory_range("GHSA-2m5v-pch6-74hx", "undici", "4.0.0", "6.29.1").
+advisory_range("GHSA-2m5v-pch6-74hx", "undici", "7.0.0", "7.30.1").
+advisory_range("GHSA-2m5v-pch6-74hx", "undici", "8.0.0", "8.12.2").
+advisory(npm, "undici", "GHSA-2mjp-6q6p-2qxm", moderate, "Undici has an HTTP Request/Response Smuggling issue").
+advisory_alias("GHSA-2mjp-6q6p-2qxm", "CVE-2026-1525").
+advisory_range("GHSA-2mjp-6q6p-2qxm", "undici", "0", "6.24.0").
+advisory_range("GHSA-2mjp-6q6p-2qxm", "undici", "7.0.0", "7.24.0").
+advisory(npm, "undici", "GHSA-35p6-xmwp-9g52", low, "undici vulnerable to HTTP response queue poisoning via keep-alive socket reuse").
+advisory_alias("GHSA-35p6-xmwp-9g52", "CVE-2026-6733").
+advisory_range("GHSA-35p6-xmwp-9g52", "undici", "0", "6.27.0").
+advisory_range("GHSA-35p6-xmwp-9g52", "undici", "7.0.0", "7.28.0").
+advisory_range("GHSA-35p6-xmwp-9g52", "undici", "8.0.0", "8.5.0").
+advisory(npm, "undici", "GHSA-3787-6prv-h9w3", low, "Undici proxy-authorization header not cleared on cross-origin redirect in fetch").
+advisory_alias("GHSA-3787-6prv-h9w3", "CVE-2024-24758").
+advisory_range("GHSA-3787-6prv-h9w3", "undici", "0", "5.28.3").
+advisory_range("GHSA-3787-6prv-h9w3", "undici", "6.0.0", "6.6.1").
+advisory(npm, "undici", "GHSA-38rv-x7px-6hhq", high, "undici WebSocket client vulnerable to denial of service via cumulative fragment bypass").
+advisory_alias("GHSA-38rv-x7px-6hhq", "CVE-2026-9675").
+advisory_range("GHSA-38rv-x7px-6hhq", "undici", "8.0.0", "8.5.0").
+advisory(npm, "undici", "GHSA-3cvr-822r-rqcc", moderate, "undici before v5.8.0 vulnerable to CRLF injection in request headers").
+advisory_alias("GHSA-3cvr-822r-rqcc", "CVE-2022-31150").
+advisory_range("GHSA-3cvr-822r-rqcc", "undici", "0", "5.8.0").
+advisory(npm, "undici", "GHSA-3g92-w8c5-73pq", low, "Undici vulnerable to data leak when using response.arrayBuffer()").
+advisory_alias("GHSA-3g92-w8c5-73pq", "CVE-2024-38372").
+advisory_range("GHSA-3g92-w8c5-73pq", "undici", "6.14.0", "6.19.2").
+advisory(npm, "undici", "GHSA-3wwx-pv8p-q78v", moderate, "undici vulnerable to Denial of Service via unhandled error in WebSocket permessage-deflate decompression").
+advisory_alias("GHSA-3wwx-pv8p-q78v", "CVE-2026-85024").
+advisory_range("GHSA-3wwx-pv8p-q78v", "undici", "6.25.0", "6.28.1").
+advisory_range("GHSA-3wwx-pv8p-q78v", "undici", "7.28.0", "7.29.1").
+advisory_range("GHSA-3wwx-pv8p-q78v", "undici", "8.1.0", "8.10.2").
+advisory(npm, "undici", "GHSA-3xpg-4rpp-hhhm", moderate, "undici vulnerable to Denial of Service via unbounded decompression of compressed responses").
+advisory_alias("GHSA-3xpg-4rpp-hhhm", "CVE-2026-84890").
+advisory_range("GHSA-3xpg-4rpp-hhhm", "undici", "7.15.0", "7.29.1").
+advisory_range("GHSA-3xpg-4rpp-hhhm", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-4992-7rv2-5pvq", moderate, "Undici has CRLF Injection in undici via `upgrade` option").
+advisory_alias("GHSA-4992-7rv2-5pvq", "CVE-2026-1527").
+advisory_range("GHSA-4992-7rv2-5pvq", "undici", "0", "6.24.0").
+advisory_range("GHSA-4992-7rv2-5pvq", "undici", "7.0.0", "7.24.0").
+advisory(npm, "undici", "GHSA-4cwx-7wf7-3272", high, "undici vulnerable to cross-user information disclosure and parse-time crash via degenerate private cache directives").
+advisory_alias("GHSA-4cwx-7wf7-3272", "CVE-2026-13697").
+advisory_range("GHSA-4cwx-7wf7-3272", "undici", "7.0.0", "7.29.0").
+advisory_range("GHSA-4cwx-7wf7-3272", "undici", "8.0.0", "8.9.0").
+advisory(npm, "undici", "GHSA-4qv8-2p9j-2685", moderate, "undici vulnerable to Denial of Service via unbounded memory in the EventSource parser").
+advisory_alias("GHSA-4qv8-2p9j-2685", "CVE-2026-109924").
+advisory_range("GHSA-4qv8-2p9j-2685", "undici", "6.5.0", "6.29.1").
+advisory_range("GHSA-4qv8-2p9j-2685", "undici", "7.0.0", "7.30.1").
+advisory_range("GHSA-4qv8-2p9j-2685", "undici", "8.0.0", "8.12.2").
+advisory(npm, "undici", "GHSA-4w7w-5xrc-9h26", high, "undici vulnerable to cache poisoning and cross-user disclosure via cross-origin redirects").
+advisory_alias("GHSA-4w7w-5xrc-9h26", "CVE-2026-109829").
+advisory_range("GHSA-4w7w-5xrc-9h26", "undici", "7.0.0", "7.30.1").
+advisory_range("GHSA-4w7w-5xrc-9h26", "undici", "8.0.0", "8.12.2").
+advisory(npm, "undici", "GHSA-55wc-3pg8-jfw6", moderate, "undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor").
+advisory_alias("GHSA-55wc-3pg8-jfw6", "CVE-2026-87029").
+advisory_range("GHSA-55wc-3pg8-jfw6", "undici", "7.15.0", "7.30.1").
+advisory_range("GHSA-55wc-3pg8-jfw6", "undici", "8.0.0", "8.12.2").
+advisory(npm, "undici", "GHSA-5r9g-qh6m-jxff", moderate, "CRLF Injection in Nodejs ‘undici’ via host").
+advisory_alias("GHSA-5r9g-qh6m-jxff", "BIT-node-2023-23936").
+advisory_alias("GHSA-5r9g-qh6m-jxff", "BIT-node-min-2023-23936").
+advisory_alias("GHSA-5r9g-qh6m-jxff", "CVE-2023-23936").
+advisory_range("GHSA-5r9g-qh6m-jxff", "undici", "2.0.0", "5.19.1").
+advisory(npm, "undici", "GHSA-8436-99hf-9mmv", low, "undici vulnerable to caching and replay of unsafe HTTP method responses").
+advisory_alias("GHSA-8436-99hf-9mmv", "CVE-2026-85008").
+advisory_range("GHSA-8436-99hf-9mmv", "undici", "7.0.0", "7.29.1").
+advisory_range("GHSA-8436-99hf-9mmv", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-8qr4-xgw6-wmr3", moderate, "`undici.request` vulnerable to SSRF using absolute URL on `pathname`").
+advisory_alias("GHSA-8qr4-xgw6-wmr3", "CVE-2022-35949").
+advisory_range("GHSA-8qr4-xgw6-wmr3", "undici", "0", "5.8.2").
+advisory(npm, "undici", "GHSA-8xcm-r25x-g524", moderate, "undici vulnerable to downstream response desynchronization via retry interceptor").
+advisory_alias("GHSA-8xcm-r25x-g524", "CVE-2026-16728").
+advisory_range("GHSA-8xcm-r25x-g524", "undici", "0", "6.28.0").
+advisory_range("GHSA-8xcm-r25x-g524", "undici", "7.0.0", "7.29.0").
+advisory_range("GHSA-8xcm-r25x-g524", "undici", "8.0.0", "8.9.0").
+advisory(npm, "undici", "GHSA-9f24-jqhm-jfcw", moderate, "fetch(url) leads to a memory leak in undici").
+advisory_alias("GHSA-9f24-jqhm-jfcw", "CVE-2024-24750").
+advisory_range("GHSA-9f24-jqhm-jfcw", "undici", "6.0.0", "6.6.1").
+advisory(npm, "undici", "GHSA-9fm3-97px-rjf6", moderate, "undici WebSocket client vulnerable to Denial of Service via unbounded automatic PONG buffering").
+advisory_alias("GHSA-9fm3-97px-rjf6", "CVE-2026-109932").
+advisory_range("GHSA-9fm3-97px-rjf6", "undici", "5.15.0", "6.29.1").
+advisory_range("GHSA-9fm3-97px-rjf6", "undici", "7.0.0", "7.30.1").
+advisory_range("GHSA-9fm3-97px-rjf6", "undici", "8.0.0", "8.12.2").
+advisory(npm, "undici", "GHSA-9qxr-qj54-h672", low, "Undici's fetch with integrity option is too lax when algorithm is specified but hash value is in incorrect").
+advisory_alias("GHSA-9qxr-qj54-h672", "CVE-2024-30261").
+advisory_range("GHSA-9qxr-qj54-h672", "undici", "0", "5.28.4").
+advisory_range("GHSA-9qxr-qj54-h672", "undici", "6.0.0", "6.11.1").
+advisory(npm, "undici", "GHSA-c76h-2ccp-4975", moderate, "Use of Insufficiently Random Values in undici").
+advisory_alias("GHSA-c76h-2ccp-4975", "CVE-2025-22150").
+advisory_range("GHSA-c76h-2ccp-4975", "undici", "4.5.0", "5.28.5").
+advisory_range("GHSA-c76h-2ccp-4975", "undici", "6.0.0", "6.21.1").
+advisory_range("GHSA-c76h-2ccp-4975", "undici", "7.0.0", "7.2.3").
+advisory(npm, "undici", "GHSA-cxrh-j4jr-qwg3", low, "undici Denial of Service attack via bad certificate data").
+advisory_alias("GHSA-cxrh-j4jr-qwg3", "CVE-2025-47279").
+advisory_range("GHSA-cxrh-j4jr-qwg3", "undici", "0", "5.29.0").
+advisory_range("GHSA-cxrh-j4jr-qwg3", "undici", "6.0.0", "6.21.2").
+advisory_range("GHSA-cxrh-j4jr-qwg3", "undici", "7.0.0", "7.5.0").
+advisory(npm, "undici", "GHSA-f269-vfmq-vjvj", high, "Undici: Malicious WebSocket 64-bit length overflows parser and crashes the client").
+advisory_alias("GHSA-f269-vfmq-vjvj", "CVE-2026-1528").
+advisory_range("GHSA-f269-vfmq-vjvj", "undici", "6.0.0", "6.24.0").
+advisory_range("GHSA-f269-vfmq-vjvj", "undici", "7.0.0", "7.24.0").
+advisory(npm, "undici", "GHSA-f72v-6w45-q472", moderate, "undici vulnerable to Subresource Integrity bypass via non-lowercase algorithm tokens").
+advisory_alias("GHSA-f72v-6w45-q472", "CVE-2026-109841").
+advisory_range("GHSA-f72v-6w45-q472", "undici", "7.15.0", "7.30.1").
+advisory_range("GHSA-f72v-6w45-q472", "undici", "8.0.0", "8.12.2").
+advisory(npm, "undici", "GHSA-f772-66g8-q5h3", moderate, "Nodejs ‘undici’ vulnerable to CRLF Injection via Content-Type").
+advisory_alias("GHSA-f772-66g8-q5h3", "CVE-2022-35948").
+advisory_range("GHSA-f772-66g8-q5h3", "undici", "0", "5.8.2").
+advisory(npm, "undici", "GHSA-g8m3-5g58-fq7m", low, "undici vulnerable to Set-Cookie SameSite attribute downgrade via permissive substring matching").
+advisory_alias("GHSA-g8m3-5g58-fq7m", "CVE-2026-11525").
+advisory_range("GHSA-g8m3-5g58-fq7m", "undici", "0", "6.27.0").
+advisory_range("GHSA-g8m3-5g58-fq7m", "undici", "7.0.0", "7.28.0").
+advisory_range("GHSA-g8m3-5g58-fq7m", "undici", "8.0.0", "8.5.0").
+advisory(npm, "undici", "GHSA-g9mf-h72j-4rw9", moderate, "Undici has an unbounded decompression chain in HTTP responses on Node.js Fetch API via Content-Encoding leads to resource exhaustion").
+advisory_alias("GHSA-g9mf-h72j-4rw9", "CVE-2026-22036").
+advisory_range("GHSA-g9mf-h72j-4rw9", "undici", "7.0.0", "7.18.2").
+advisory_range("GHSA-g9mf-h72j-4rw9", "undici", "0", "6.23.0").
+advisory(npm, "undici", "GHSA-hm92-r4w5-c3mj", high, "undici vulnerable to cross-origin request routing via SOCKS5 proxy pool reuse").
+advisory_alias("GHSA-hm92-r4w5-c3mj", "CVE-2026-6734").
+advisory_range("GHSA-hm92-r4w5-c3mj", "undici", "7.23.0", "7.28.0").
+advisory_range("GHSA-hm92-r4w5-c3mj", "undici", "8.0.0", "8.2.0").
+advisory(npm, "undici", "GHSA-jr45-8vmc-qm54", moderate, "undici vulnerable to cross-user information disclosure via whitespace around equals in Cache-Control directives").
+advisory_alias("GHSA-jr45-8vmc-qm54", "CVE-2026-14643").
+advisory_range("GHSA-jr45-8vmc-qm54", "undici", "7.0.0", "7.29.0").
+advisory_range("GHSA-jr45-8vmc-qm54", "undici", "8.0.0", "8.9.0").
+advisory(npm, "undici", "GHSA-m4v8-wqvr-p9f7", low, "Undici's Proxy-Authorization header not cleared on cross-origin redirect for dispatch, request, stream, pipeline").
+advisory_alias("GHSA-m4v8-wqvr-p9f7", "CVE-2024-30260").
+advisory_range("GHSA-m4v8-wqvr-p9f7", "undici", "0", "5.28.4").
+advisory_range("GHSA-m4v8-wqvr-p9f7", "undici", "6.0.0", "6.11.1").
+advisory(npm, "undici", "GHSA-m8rv-5g2x-5cg5", moderate, "undici vulnerable to CRLF Injection via blob-like body 'type' property").
+advisory_alias("GHSA-m8rv-5g2x-5cg5", "CVE-2026-15157").
+advisory_range("GHSA-m8rv-5g2x-5cg5", "undici", "0", "6.28.0").
+advisory_range("GHSA-m8rv-5g2x-5cg5", "undici", "7.0.0", "7.29.0").
+advisory_range("GHSA-m8rv-5g2x-5cg5", "undici", "8.0.0", "8.9.0").
+advisory(npm, "undici", "GHSA-p88m-4jfj-68fv", moderate, "undici vulnerable to HTTP header injection via Set-Cookie percent-decoding").
+advisory_alias("GHSA-p88m-4jfj-68fv", "CVE-2026-9679").
+advisory_range("GHSA-p88m-4jfj-68fv", "undici", "0", "6.27.0").
+advisory_range("GHSA-p88m-4jfj-68fv", "undici", "7.0.0", "7.28.0").
+advisory_range("GHSA-p88m-4jfj-68fv", "undici", "8.0.0", "8.5.0").
+advisory(npm, "undici", "GHSA-pgw7-wx7w-2w33", high, "ProxyAgent vulnerable to MITM").
+advisory_alias("GHSA-pgw7-wx7w-2w33", "CVE-2022-32210").
+advisory_range("GHSA-pgw7-wx7w-2w33", "undici", "4.8.2", "5.5.1").
+advisory(npm, "undici", "GHSA-phc3-fgpg-7m6h", moderate, "Undici has Unbounded Memory Consumption in its DeduplicationHandler via Response Buffering that leads to DoS").
+advisory_alias("GHSA-phc3-fgpg-7m6h", "CVE-2026-2581").
+advisory_range("GHSA-phc3-fgpg-7m6h", "undici", "7.17.0", "7.24.0").
+advisory(npm, "undici", "GHSA-pmjh-fq2x-6v4x", moderate, "undici vulnerable to Denial of Service via orphaned RetryHandler response body").
+advisory_alias("GHSA-pmjh-fq2x-6v4x", "CVE-2026-18149").
+advisory_range("GHSA-pmjh-fq2x-6v4x", "undici", "7.11.0", "7.29.1").
+advisory_range("GHSA-pmjh-fq2x-6v4x", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-pr7r-676h-xcf6", moderate, "undici vulnerable to cross-user information disclosure via shared cache whitespace bypass").
+advisory_alias("GHSA-pr7r-676h-xcf6", "CVE-2026-9678").
+advisory_range("GHSA-pr7r-676h-xcf6", "undici", "7.0.0", "7.28.0").
+advisory_range("GHSA-pr7r-676h-xcf6", "undici", "8.0.0", "8.5.0").
+advisory(npm, "undici", "GHSA-q768-x9m6-m9qp", low, "undici before v5.8.0 vulnerable to uncleared cookies on cross-host / cross-origin redirect").
+advisory_alias("GHSA-q768-x9m6-m9qp", "CVE-2022-31151").
+advisory_range("GHSA-q768-x9m6-m9qp", "undici", "0", "5.8.0").
+advisory(npm, "undici", "GHSA-qq8j-7v2v-3rwp", high, "undici WebSocket client vulnerable to Denial of Service via failed HTTP/2 handshake").
+advisory_alias("GHSA-qq8j-7v2v-3rwp", "CVE-2026-109855").
+advisory_range("GHSA-qq8j-7v2v-3rwp", "undici", "8.11.0", "8.11.2").
+advisory(npm, "undici", "GHSA-qrxm-fqhp-jwvm", high, "undici vulnerable to Denial of Service via TLS 1.2 certificate-changing renegotiation").
+advisory_alias("GHSA-qrxm-fqhp-jwvm", "CVE-2026-87018").
+advisory_range("GHSA-qrxm-fqhp-jwvm", "undici", "4.2.1", "6.29.1").
+advisory_range("GHSA-qrxm-fqhp-jwvm", "undici", "7.0.0", "7.30.1").
+advisory_range("GHSA-qrxm-fqhp-jwvm", "undici", "8.0.0", "8.12.2").
+advisory(npm, "undici", "GHSA-r53p-7pc4-xj5r", low, "undici vulnerable to downstream response splitting via retry interceptor").
+advisory_alias("GHSA-r53p-7pc4-xj5r", "CVE-2026-18540").
+advisory_range("GHSA-r53p-7pc4-xj5r", "undici", "0", "6.28.1").
+advisory_range("GHSA-r53p-7pc4-xj5r", "undici", "7.0.0", "7.29.1").
+advisory_range("GHSA-r53p-7pc4-xj5r", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-r6ch-mqf9-qc9w", high, "Regular Expression Denial of Service in Headers").
+advisory_alias("GHSA-r6ch-mqf9-qc9w", "CVE-2023-24807").
+advisory_range("GHSA-r6ch-mqf9-qc9w", "undici", "0", "5.19.1").
+advisory(npm, "undici", "GHSA-rfgv-xxqx-mfg5", high, "undici vulnerable to Denial of Service via unrequested WebSocket subprotocol").
+advisory_alias("GHSA-rfgv-xxqx-mfg5", "CVE-2026-19534").
+advisory_range("GHSA-rfgv-xxqx-mfg5", "undici", "6.7.0", "6.28.1").
+advisory_range("GHSA-rfgv-xxqx-mfg5", "undici", "7.0.0", "7.29.1").
+advisory_range("GHSA-rfgv-xxqx-mfg5", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-rx4f-c7p8-82vq", moderate, "undici vulnerable to Denial of Service via WebSocketStream unclean close").
+advisory_alias("GHSA-rx4f-c7p8-82vq", "CVE-2026-85014").
+advisory_range("GHSA-rx4f-c7p8-82vq", "undici", "7.0.0", "7.29.1").
+advisory_range("GHSA-rx4f-c7p8-82vq", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-v3r7-h72x-cjcm", moderate, "undici vulnerable to cookie attribute injection via unsanitized domain and unparsed setCookie fields").
+advisory_alias("GHSA-v3r7-h72x-cjcm", "CVE-2026-16729").
+advisory_range("GHSA-v3r7-h72x-cjcm", "undici", "0", "6.28.0").
+advisory_range("GHSA-v3r7-h72x-cjcm", "undici", "7.0.0", "7.29.0").
+advisory_range("GHSA-v3r7-h72x-cjcm", "undici", "8.0.0", "8.9.0").
+advisory(npm, "undici", "GHSA-v9p9-hfj2-hcw8", high, "Undici has Unhandled Exception in WebSocket Client Due to Invalid server_max_window_bits Validation").
+advisory_alias("GHSA-v9p9-hfj2-hcw8", "CVE-2026-2229").
+advisory_range("GHSA-v9p9-hfj2-hcw8", "undici", "0", "6.24.0").
+advisory_range("GHSA-v9p9-hfj2-hcw8", "undici", "7.0.0", "7.24.0").
+advisory(npm, "undici", "GHSA-vmh5-mc38-953g", high, "undici vulnerable to TLS certificate validation bypass via dropped requestTls in SOCKS5 ProxyAgent").
+advisory_alias("GHSA-vmh5-mc38-953g", "CVE-2026-9697").
+advisory_range("GHSA-vmh5-mc38-953g", "undici", "7.23.0", "7.28.0").
+advisory_range("GHSA-vmh5-mc38-953g", "undici", "8.0.0", "8.5.0").
+advisory(npm, "undici", "GHSA-vp8m-p9jh-q5pm", high, "undici vulnerable to cross-origin cache poisoning via missing origin isolation in interceptors").
+advisory_alias("GHSA-vp8m-p9jh-q5pm", "CVE-2026-85152").
+advisory_range("GHSA-vp8m-p9jh-q5pm", "undici", "8.10.0", "8.10.2").
+advisory(npm, "undici", "GHSA-vrm6-8vpv-qv8q", high, "Undici has Unbounded Memory Consumption in WebSocket permessage-deflate Decompression").
+advisory_alias("GHSA-vrm6-8vpv-qv8q", "CVE-2026-1526").
+advisory_range("GHSA-vrm6-8vpv-qv8q", "undici", "0", "6.24.0").
+advisory_range("GHSA-vrm6-8vpv-qv8q", "undici", "7.0.0", "7.24.0").
+advisory(npm, "undici", "GHSA-vxpw-j846-p89q", high, "undici WebSocket client vulnerable to denial of service via fragment count bypass").
+advisory_alias("GHSA-vxpw-j846-p89q", "CVE-2026-12151").
+advisory_range("GHSA-vxpw-j846-p89q", "undici", "0", "6.27.0").
+advisory_range("GHSA-vxpw-j846-p89q", "undici", "7.0.0", "7.28.0").
+advisory_range("GHSA-vxpw-j846-p89q", "undici", "8.0.0", "8.5.0").
+advisory(npm, "undici", "GHSA-w293-vg96-wgc3", high, "undici vulnerable to TLS certificate validation bypass via dropped connect options in BalancedPool").
+advisory_alias("GHSA-w293-vg96-wgc3", "CVE-2026-84961").
+advisory_range("GHSA-w293-vg96-wgc3", "undici", "7.24.1", "7.29.1").
+advisory_range("GHSA-w293-vg96-wgc3", "undici", "8.0.0", "8.10.2").
+advisory(npm, "undici", "GHSA-wqq4-5wpv-mx2g", low, "Undici's cookie header not cleared on cross-origin redirect in fetch").
+advisory_alias("GHSA-wqq4-5wpv-mx2g", "CVE-2023-45143").
+advisory_range("GHSA-wqq4-5wpv-mx2g", "undici", "0", "5.26.2").
+advisory(npm, "undici", "GHSA-xjj6-f33q-929c", high, "undici vulnerable to Denial of Service via unhandled error on excessive content-encodings").
+advisory_alias("GHSA-xjj6-f33q-929c", "CVE-2026-109869").
+advisory_range("GHSA-xjj6-f33q-929c", "undici", "6.23.0", "6.29.1").
+advisory_range("GHSA-xjj6-f33q-929c", "undici", "7.18.0", "7.30.1").
+advisory_range("GHSA-xjj6-f33q-929c", "undici", "8.0.0", "8.12.2").

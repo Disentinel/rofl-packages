@@ -1,0 +1,43 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. How far the JS model read debug 4.4.3:
+-- pkg_derived(npm, Name, Version, Entry, Members, Closed, Day); pkg_depends: what its package.json depends on;
+-- pkg_derived_with: the rows of other packages it
+-- was read with; pkg_open(npm, Name, Version, Member, Root, Key): the outside call no row says that keeps the
+-- member open; pkg_unplaced(npm, Name, Version, Member, File, Line): a call the model could not place;
+-- pkg_load_effect: what loading the entry does; pkg_no_entry: no JS entry (types or a binary only).
+pkg_derived(npm, "debug", "4.4.3", "src/index.js", 15, 5, 20261212).
+pkg_depends(npm, "debug", "4.4.3", "ms").
+pkg_derived_with(npm, "debug", "4.4.3", "ms/2.1.3/effects.rofl").
+pkg_member(npm, "debug", "4.4.3", "").
+pkg_member(npm, "debug", "4.4.3", "coerce").
+pkg_member(npm, "debug", "4.4.3", "debug").
+pkg_member(npm, "debug", "4.4.3", "default").
+pkg_member(npm, "debug", "4.4.3", "destroy").
+pkg_member(npm, "debug", "4.4.3", "disable").
+pkg_member(npm, "debug", "4.4.3", "enable").
+pkg_member(npm, "debug", "4.4.3", "enabled").
+pkg_member(npm, "debug", "4.4.3", "formatArgs").
+pkg_member(npm, "debug", "4.4.3", "init").
+pkg_member(npm, "debug", "4.4.3", "load").
+pkg_member(npm, "debug", "4.4.3", "log").
+pkg_member(npm, "debug", "4.4.3", "save").
+pkg_member(npm, "debug", "4.4.3", "selectColor").
+pkg_member(npm, "debug", "4.4.3", "useColors").
+pkg_open(npm, "debug", "4.4.3", "formatArgs", "module", "humanize").
+pkg_open(npm, "debug", "4.4.3", "load", "exports", "getItem").
+pkg_open(npm, "debug", "4.4.3", "log", "process", "write").
+pkg_open(npm, "debug", "4.4.3", "log", "util", "formatWithOptions").
+pkg_open(npm, "debug", "4.4.3", "save", "exports", "removeItem").
+pkg_open(npm, "debug", "4.4.3", "save", "exports", "setItem").
+pkg_open(npm, "debug", "4.4.3", "useColors", "navigator", "toLowerCase").
+pkg_open(npm, "debug", "4.4.3", "useColors", "tty", "isatty").
+pkg_unplaced(npm, "debug", "4.4.3", "", "src/common.js", 117).
+pkg_unplaced(npm, "debug", "4.4.3", "", "src/common.js", 118).
+pkg_unplaced(npm, "debug", "4.4.3", "", "src/common.js", 143).
+pkg_unplaced(npm, "debug", "4.4.3", "debug", "src/common.js", 117).
+pkg_unplaced(npm, "debug", "4.4.3", "debug", "src/common.js", 118).
+pkg_unplaced(npm, "debug", "4.4.3", "debug", "src/common.js", 143).
+pkg_unplaced(npm, "debug", "4.4.3", "default", "src/common.js", 117).
+pkg_unplaced(npm, "debug", "4.4.3", "default", "src/common.js", 118).
+pkg_unplaced(npm, "debug", "4.4.3", "default", "src/common.js", 143).
+pkg_unplaced(npm, "debug", "4.4.3", "disable", "src/common.js", 238).
+pkg_unplaced(npm, "debug", "4.4.3", "enable", "src/common.js", 163).

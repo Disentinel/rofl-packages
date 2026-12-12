@@ -1,0 +1,21 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "cross-spawn", "8.0.0", 4, 20261212).
+advisory(npm, "cross-spawn", "GHSA-3xgq-45jj-v275", high, "Regular Expression Denial of Service (ReDoS) in cross-spawn").
+advisory_alias("GHSA-3xgq-45jj-v275", "CVE-2024-21538").
+advisory_range("GHSA-3xgq-45jj-v275", "cross-spawn", "7.0.0", "7.0.5").
+advisory_range("GHSA-3xgq-45jj-v275", "cross-spawn", "0", "6.0.6").
+advisory(npm, "cross-spawn", "GHSA-ghv9-86vm-4v8m", critical, "cross-spawn: Command injection on Windows when spawning batch files").
+advisory_alias("GHSA-ghv9-86vm-4v8m", "CVE-2026-137199").
+advisory_range("GHSA-ghv9-86vm-4v8m", "cross-spawn", "7.0.0", "7.1.0").
+advisory_range("GHSA-ghv9-86vm-4v8m", "cross-spawn", "0", "6.0.7").
+advisory(npm, "cross-spawn", "GHSA-m6qr-m48x-3xhh", high, "cross-spawn: Argument injection on Windows via backslashes before a double quote").
+advisory_alias("GHSA-m6qr-m48x-3xhh", "CVE-2026-137198").
+advisory_range("GHSA-m6qr-m48x-3xhh", "cross-spawn", "7.0.4", "7.1.0").
+advisory_range("GHSA-m6qr-m48x-3xhh", "cross-spawn", "6.0.6", "6.0.7").
+advisory(npm, "cross-spawn", "GHSA-w3gc-668g-rf8f", high, "cross-spawn: Command injection on Windows when the command is not a plain program name or path").
+advisory_alias("GHSA-w3gc-668g-rf8f", "CVE-2026-137197").
+advisory_range("GHSA-w3gc-668g-rf8f", "cross-spawn", "7.0.0", "7.1.1").
+advisory_range("GHSA-w3gc-668g-rf8f", "cross-spawn", "0", "6.0.8").

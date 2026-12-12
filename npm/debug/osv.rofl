@@ -1,0 +1,24 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "debug", "4.4.3", 4, 20261212).
+advisory(npm, "debug", "GHSA-4x49-vf9v-38px", high, "debug@4.4.2 contains malware after npm account takeover").
+advisory_alias("GHSA-4x49-vf9v-38px", "CVE-2025-59144").
+advisory_alias("GHSA-4x49-vf9v-38px", "GHSA-8mgj-vmr8-frr6").
+advisory_alias("GHSA-4x49-vf9v-38px", "MAL-2025-46974").
+advisory_range("GHSA-4x49-vf9v-38px", "debug", "4.4.2", "4.4.3").
+advisory(npm, "debug", "GHSA-9vvw-cc9w-f27h", high, "debug Inefficient Regular Expression Complexity vulnerability").
+advisory_alias("GHSA-9vvw-cc9w-f27h", "CVE-2017-20165").
+advisory_range("GHSA-9vvw-cc9w-f27h", "debug", "3.0.0", "3.1.0").
+advisory_range("GHSA-9vvw-cc9w-f27h", "debug", "0", "2.6.9").
+advisory(npm, "debug", "GHSA-gxpj-cx7g-858c", low, "Regular Expression Denial of Service in debug").
+advisory_alias("GHSA-gxpj-cx7g-858c", "CVE-2017-16137").
+advisory_range("GHSA-gxpj-cx7g-858c", "debug", "0", "2.6.9").
+advisory_range("GHSA-gxpj-cx7g-858c", "debug", "3.0.0", "3.1.0").
+advisory_range("GHSA-gxpj-cx7g-858c", "debug", "3.2.0", "3.2.7").
+advisory_range("GHSA-gxpj-cx7g-858c", "debug", "4.0.0", "4.3.1").
+advisory(npm, "debug", "MAL-2025-46974", unrated, "Malicious code in debug (npm)").
+advisory_alias("MAL-2025-46974", "CVE-2025-59144").
+advisory_alias("MAL-2025-46974", "GHSA-4x49-vf9v-38px").
+advisory_alias("MAL-2025-46974", "GHSA-8mgj-vmr8-frr6").

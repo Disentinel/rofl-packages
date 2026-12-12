@@ -1,0 +1,59 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of semver 7.8.6 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "semver", "Comparator", stderr). api_effect(typescript, "semver", "Comparator", stderr).
+api_effect(javascript, "semver", "SemVer", stderr). api_effect(typescript, "semver", "SemVer", stderr).
+api_effect(javascript, "semver", "clean", stderr). api_effect(typescript, "semver", "clean", stderr).
+api_effect(javascript, "semver", "cmp", stderr). api_effect(typescript, "semver", "cmp", stderr).
+api_effect(javascript, "semver", "coerce", stderr). api_effect(typescript, "semver", "coerce", stderr).
+api_effect(javascript, "semver", "compare", stderr). api_effect(typescript, "semver", "compare", stderr).
+api_effect(javascript, "semver", "compareBuild", stderr). api_effect(typescript, "semver", "compareBuild", stderr).
+api_effect(javascript, "semver", "compareLoose", stderr). api_effect(typescript, "semver", "compareLoose", stderr).
+api_effect(javascript, "semver", "diff", stderr). api_effect(typescript, "semver", "diff", stderr).
+api_effect(javascript, "semver", "eq", stderr). api_effect(typescript, "semver", "eq", stderr).
+api_effect(javascript, "semver", "gt", stderr). api_effect(typescript, "semver", "gt", stderr).
+api_effect(javascript, "semver", "gte", stderr). api_effect(typescript, "semver", "gte", stderr).
+api_effect(javascript, "semver", "gtr", stderr). api_effect(typescript, "semver", "gtr", stderr).
+api_effect(javascript, "semver", "inc", stderr). api_effect(typescript, "semver", "inc", stderr).
+api_effect(javascript, "semver", "lt", stderr). api_effect(typescript, "semver", "lt", stderr).
+api_effect(javascript, "semver", "lte", stderr). api_effect(typescript, "semver", "lte", stderr).
+api_effect(javascript, "semver", "ltr", stderr). api_effect(typescript, "semver", "ltr", stderr).
+api_effect(javascript, "semver", "major", stderr). api_effect(typescript, "semver", "major", stderr).
+api_effect(javascript, "semver", "minVersion", stderr). api_effect(typescript, "semver", "minVersion", stderr).
+api_effect(javascript, "semver", "minor", stderr). api_effect(typescript, "semver", "minor", stderr).
+api_effect(javascript, "semver", "neq", stderr). api_effect(typescript, "semver", "neq", stderr).
+api_effect(javascript, "semver", "outside", stderr). api_effect(typescript, "semver", "outside", stderr).
+api_effect(javascript, "semver", "parse", stderr). api_effect(typescript, "semver", "parse", stderr).
+api_effect(javascript, "semver", "patch", stderr). api_effect(typescript, "semver", "patch", stderr).
+api_effect(javascript, "semver", "prerelease", stderr). api_effect(typescript, "semver", "prerelease", stderr).
+api_effect(javascript, "semver", "rcompare", stderr). api_effect(typescript, "semver", "rcompare", stderr).
+api_effect(javascript, "semver", "satisfies", stderr). api_effect(typescript, "semver", "satisfies", stderr).
+api_effect(javascript, "semver", "simplifyRange", stderr). api_effect(typescript, "semver", "simplifyRange", stderr).
+api_effect(javascript, "semver", "subset", stderr). api_effect(typescript, "semver", "subset", stderr).
+api_effect(javascript, "semver", "truncate", stderr). api_effect(typescript, "semver", "truncate", stderr).
+api_effect(javascript, "semver", "valid", stderr). api_effect(typescript, "semver", "valid", stderr).
+api_effect(javascript, "semver.Comparator", "intersects", stderr). api_effect(typescript, "semver.Comparator", "intersects", stderr).
+api_effect(javascript, "semver.Comparator", "parse", stderr). api_effect(typescript, "semver.Comparator", "parse", stderr).
+api_effect(javascript, "semver.Comparator", "test", stderr). api_effect(typescript, "semver.Comparator", "test", stderr).
+api_effect(javascript, "semver.Range", "parseRange", stderr). api_effect(typescript, "semver.Range", "parseRange", stderr).
+api_effect(javascript, "semver.Range", "test", stderr). api_effect(typescript, "semver.Range", "test", stderr).
+api_effect(javascript, "semver.SemVer", "compare", stderr). api_effect(typescript, "semver.SemVer", "compare", stderr).
+api_effect(javascript, "semver.SemVer", "compareBuild", stderr). api_effect(typescript, "semver.SemVer", "compareBuild", stderr).
+api_effect(javascript, "semver.SemVer", "compareMain", stderr). api_effect(typescript, "semver.SemVer", "compareMain", stderr).
+api_effect(javascript, "semver.SemVer", "comparePre", stderr). api_effect(typescript, "semver.SemVer", "comparePre", stderr).
+api_none(javascript, "semver", "Range"). api_none(typescript, "semver", "Range").
+api_none(javascript, "semver", "intersects"). api_none(typescript, "semver", "intersects").
+api_none(javascript, "semver", "maxSatisfying"). api_none(typescript, "semver", "maxSatisfying").
+api_none(javascript, "semver", "minSatisfying"). api_none(typescript, "semver", "minSatisfying").
+api_none(javascript, "semver", "toComparators"). api_none(typescript, "semver", "toComparators").
+api_none(javascript, "semver", "validRange"). api_none(typescript, "semver", "validRange").
+api_none(javascript, "semver.Comparator", "ANY"). api_none(typescript, "semver.Comparator", "ANY").
+api_none(javascript, "semver.Comparator", "toString"). api_none(typescript, "semver.Comparator", "toString").
+api_none(javascript, "semver.Range", "format"). api_none(typescript, "semver.Range", "format").
+api_none(javascript, "semver.Range", "intersects"). api_none(typescript, "semver.Range", "intersects").
+api_none(javascript, "semver.Range", "range"). api_none(typescript, "semver.Range", "range").
+api_none(javascript, "semver.Range", "toString"). api_none(typescript, "semver.Range", "toString").
+api_none(javascript, "semver.SemVer", "format"). api_none(typescript, "semver.SemVer", "format").
+api_none(javascript, "semver.SemVer", "toString"). api_none(typescript, "semver.SemVer", "toString").

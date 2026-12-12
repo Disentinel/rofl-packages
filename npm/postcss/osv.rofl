@@ -1,0 +1,28 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "postcss", "8.5.35", 7, 20261212).
+advisory(npm, "postcss", "GHSA-566m-qj78-rww5", moderate, "Regular Expression Denial of Service in postcss").
+advisory_alias("GHSA-566m-qj78-rww5", "CVE-2021-23382").
+advisory_range("GHSA-566m-qj78-rww5", "postcss", "8.0.0", "8.2.13").
+advisory_range("GHSA-566m-qj78-rww5", "postcss", "0", "7.0.36").
+advisory(npm, "postcss", "GHSA-6g55-p6wh-862q", high, "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments").
+advisory_alias("GHSA-6g55-p6wh-862q", "CVE-2026-45623").
+advisory_range("GHSA-6g55-p6wh-862q", "postcss", "0", "8.5.12").
+advisory(npm, "postcss", "GHSA-7fh5-64p2-3v2j", moderate, "PostCSS line return parsing error").
+advisory_alias("GHSA-7fh5-64p2-3v2j", "CVE-2023-44270").
+advisory_range("GHSA-7fh5-64p2-3v2j", "postcss", "0", "8.4.31").
+advisory(npm, "postcss", "GHSA-fxqj-rqcc-2cmp", moderate, "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset").
+advisory_alias("GHSA-fxqj-rqcc-2cmp", "CVE-2026-69153").
+advisory_range("GHSA-fxqj-rqcc-2cmp", "postcss", "0", "8.5.23").
+advisory(npm, "postcss", "GHSA-hwj9-h5mp-3pm3", moderate, "Regular Expression Denial of Service in postcss").
+advisory_alias("GHSA-hwj9-h5mp-3pm3", "CVE-2021-23368").
+advisory_range("GHSA-hwj9-h5mp-3pm3", "postcss", "7.0.0", "7.0.36").
+advisory_range("GHSA-hwj9-h5mp-3pm3", "postcss", "8.0.0", "8.2.10").
+advisory(npm, "postcss", "GHSA-qx2v-qp2m-jg93", moderate, "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output").
+advisory_alias("GHSA-qx2v-qp2m-jg93", "CVE-2026-41305").
+advisory_range("GHSA-qx2v-qp2m-jg93", "postcss", "0", "8.5.10").
+advisory(npm, "postcss", "GHSA-r28c-9q8g-f849", high, "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure").
+advisory_alias("GHSA-r28c-9q8g-f849", "CVE-2026-73646").
+advisory_range("GHSA-r28c-9q8g-f849", "postcss", "0", "8.5.18").

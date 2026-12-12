@@ -1,0 +1,40 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "ws", "8.23.2", 8, 20261212).
+advisory(npm, "ws", "GHSA-2mhh-w6q8-5hxw", low, "Remote Memory Disclosure in ws").
+advisory_alias("GHSA-2mhh-w6q8-5hxw", "CVE-2016-10518").
+advisory_range("GHSA-2mhh-w6q8-5hxw", "ws", "0", "1.0.1").
+advisory(npm, "ws", "GHSA-37g9-w4hg-h9qr", high, "ws: Memory exhaustion DoS via unbounded automatic pong responses").
+advisory_alias("GHSA-37g9-w4hg-h9qr", "CVE-2026-140009").
+advisory_range("GHSA-37g9-w4hg-h9qr", "ws", "0", "5.2.8").
+advisory_range("GHSA-37g9-w4hg-h9qr", "ws", "6.0.0", "6.2.7").
+advisory_range("GHSA-37g9-w4hg-h9qr", "ws", "7.0.0", "7.5.14").
+advisory_range("GHSA-37g9-w4hg-h9qr", "ws", "8.0.0", "8.23.0").
+advisory(npm, "ws", "GHSA-3h5v-q93c-6h6q", high, "ws affected by a DoS when handling a request with many HTTP headers").
+advisory_alias("GHSA-3h5v-q93c-6h6q", "CVE-2024-37890").
+advisory_range("GHSA-3h5v-q93c-6h6q", "ws", "2.1.0", "5.2.4").
+advisory_range("GHSA-3h5v-q93c-6h6q", "ws", "6.0.0", "6.2.3").
+advisory_range("GHSA-3h5v-q93c-6h6q", "ws", "7.0.0", "7.5.10").
+advisory_range("GHSA-3h5v-q93c-6h6q", "ws", "8.0.0", "8.17.1").
+advisory(npm, "ws", "GHSA-58qx-3vcg-4xpx", moderate, "ws: Uninitialized memory disclosure").
+advisory_alias("GHSA-58qx-3vcg-4xpx", "CVE-2026-45736").
+advisory_range("GHSA-58qx-3vcg-4xpx", "ws", "8.0.0", "8.20.1").
+advisory(npm, "ws", "GHSA-5v72-xg48-5rpm", high, "Denial of Service in ws").
+advisory_range("GHSA-5v72-xg48-5rpm", "ws", "0.6.0", "1.1.5").
+advisory_range("GHSA-5v72-xg48-5rpm", "ws", "2.0.0", "3.3.1").
+advisory(npm, "ws", "GHSA-6663-c963-2gqg", high, "DoS due to excessively large websocket message in ws").
+advisory_alias("GHSA-6663-c963-2gqg", "CVE-2016-10542").
+advisory_range("GHSA-6663-c963-2gqg", "ws", "0", "1.1.1").
+advisory(npm, "ws", "GHSA-6fc8-4gx4-v693", moderate, "ReDoS in Sec-Websocket-Protocol header").
+advisory_alias("GHSA-6fc8-4gx4-v693", "CVE-2021-32640").
+advisory_range("GHSA-6fc8-4gx4-v693", "ws", "7.0.0", "7.4.6").
+advisory_range("GHSA-6fc8-4gx4-v693", "ws", "6.0.0", "6.2.2").
+advisory_range("GHSA-6fc8-4gx4-v693", "ws", "5.0.0", "5.2.3").
+advisory(npm, "ws", "GHSA-96hv-2xvq-fx4p", high, "ws: Memory exhaustion DoS from tiny fragments and data chunks").
+advisory_alias("GHSA-96hv-2xvq-fx4p", "CVE-2026-48779").
+advisory_range("GHSA-96hv-2xvq-fx4p", "ws", "1.1.0", "5.2.5").
+advisory_range("GHSA-96hv-2xvq-fx4p", "ws", "6.0.0", "6.2.4").
+advisory_range("GHSA-96hv-2xvq-fx4p", "ws", "7.0.0", "7.5.11").
+advisory_range("GHSA-96hv-2xvq-fx4p", "ws", "8.0.0", "8.21.0").

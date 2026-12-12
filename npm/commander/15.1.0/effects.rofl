@@ -1,0 +1,181 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of commander 15.1.0 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "commander.Command", "_callParseArg", proc_exit). api_effect(typescript, "commander.Command", "_callParseArg", proc_exit).
+api_effect(javascript, "commander.Command", "_chainOrCall", disk_meta). api_effect(typescript, "commander.Command", "_chainOrCall", disk_meta).
+api_effect(javascript, "commander.Command", "_chainOrCall", disk_read). api_effect(typescript, "commander.Command", "_chainOrCall", disk_read).
+api_effect(javascript, "commander.Command", "_chainOrCall", proc_exit). api_effect(typescript, "commander.Command", "_chainOrCall", proc_exit).
+api_effect(javascript, "commander.Command", "_chainOrCall", proc_spawn). api_effect(typescript, "commander.Command", "_chainOrCall", proc_spawn).
+api_effect(javascript, "commander.Command", "_chainOrCallHooks", disk_meta). api_effect(typescript, "commander.Command", "_chainOrCallHooks", disk_meta).
+api_effect(javascript, "commander.Command", "_chainOrCallHooks", disk_read). api_effect(typescript, "commander.Command", "_chainOrCallHooks", disk_read).
+api_effect(javascript, "commander.Command", "_chainOrCallHooks", proc_exit). api_effect(typescript, "commander.Command", "_chainOrCallHooks", proc_exit).
+api_effect(javascript, "commander.Command", "_chainOrCallHooks", proc_spawn). api_effect(typescript, "commander.Command", "_chainOrCallHooks", proc_spawn).
+api_effect(javascript, "commander.Command", "_checkForConflictingLocalOptions", proc_exit). api_effect(typescript, "commander.Command", "_checkForConflictingLocalOptions", proc_exit).
+api_effect(javascript, "commander.Command", "_checkForConflictingOptions", proc_exit). api_effect(typescript, "commander.Command", "_checkForConflictingOptions", proc_exit).
+api_effect(javascript, "commander.Command", "_checkForMissingExecutable", disk_meta). api_effect(typescript, "commander.Command", "_checkForMissingExecutable", disk_meta).
+api_effect(javascript, "commander.Command", "_checkForMissingMandatoryOptions", proc_exit). api_effect(typescript, "commander.Command", "_checkForMissingMandatoryOptions", proc_exit).
+api_effect(javascript, "commander.Command", "_checkNumberOfArguments", proc_exit). api_effect(typescript, "commander.Command", "_checkNumberOfArguments", proc_exit).
+api_effect(javascript, "commander.Command", "_conflictingOption", proc_exit). api_effect(typescript, "commander.Command", "_conflictingOption", proc_exit).
+api_effect(javascript, "commander.Command", "_dispatchHelpCommand", disk_meta). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", disk_meta).
+api_effect(javascript, "commander.Command", "_dispatchHelpCommand", disk_read). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", disk_read).
+api_effect(javascript, "commander.Command", "_dispatchHelpCommand", proc_exit). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", proc_exit).
+api_effect(javascript, "commander.Command", "_dispatchHelpCommand", proc_spawn). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", proc_spawn).
+api_effect(javascript, "commander.Command", "_dispatchSubcommand", disk_meta). api_effect(typescript, "commander.Command", "_dispatchSubcommand", disk_meta).
+api_effect(javascript, "commander.Command", "_dispatchSubcommand", disk_read). api_effect(typescript, "commander.Command", "_dispatchSubcommand", disk_read).
+api_effect(javascript, "commander.Command", "_dispatchSubcommand", proc_exit). api_effect(typescript, "commander.Command", "_dispatchSubcommand", proc_exit).
+api_effect(javascript, "commander.Command", "_dispatchSubcommand", proc_spawn). api_effect(typescript, "commander.Command", "_dispatchSubcommand", proc_spawn).
+api_effect(javascript, "commander.Command", "_excessArguments", proc_exit). api_effect(typescript, "commander.Command", "_excessArguments", proc_exit).
+api_effect(javascript, "commander.Command", "_executeSubCommand", disk_meta). api_effect(typescript, "commander.Command", "_executeSubCommand", disk_meta).
+api_effect(javascript, "commander.Command", "_executeSubCommand", disk_read). api_effect(typescript, "commander.Command", "_executeSubCommand", disk_read).
+api_effect(javascript, "commander.Command", "_executeSubCommand", proc_exit). api_effect(typescript, "commander.Command", "_executeSubCommand", proc_exit).
+api_effect(javascript, "commander.Command", "_executeSubCommand", proc_spawn). api_effect(typescript, "commander.Command", "_executeSubCommand", proc_spawn).
+api_effect(javascript, "commander.Command", "_exit", proc_exit). api_effect(typescript, "commander.Command", "_exit", proc_exit).
+api_effect(javascript, "commander.Command", "_outputHelpIfRequested", proc_exit). api_effect(typescript, "commander.Command", "_outputHelpIfRequested", proc_exit).
+api_effect(javascript, "commander.Command", "_parseCommand", disk_meta). api_effect(typescript, "commander.Command", "_parseCommand", disk_meta).
+api_effect(javascript, "commander.Command", "_parseCommand", disk_read). api_effect(typescript, "commander.Command", "_parseCommand", disk_read).
+api_effect(javascript, "commander.Command", "_parseCommand", proc_exit). api_effect(typescript, "commander.Command", "_parseCommand", proc_exit).
+api_effect(javascript, "commander.Command", "_parseCommand", proc_spawn). api_effect(typescript, "commander.Command", "_parseCommand", proc_spawn).
+api_effect(javascript, "commander.Command", "_processArguments", proc_exit). api_effect(typescript, "commander.Command", "_processArguments", proc_exit).
+api_effect(javascript, "commander.Command", "error", proc_exit). api_effect(typescript, "commander.Command", "error", proc_exit).
+api_effect(javascript, "commander.Command", "help", proc_exit). api_effect(typescript, "commander.Command", "help", proc_exit).
+api_effect(javascript, "commander.Command", "missingArgument", proc_exit). api_effect(typescript, "commander.Command", "missingArgument", proc_exit).
+api_effect(javascript, "commander.Command", "missingMandatoryOptionValue", proc_exit). api_effect(typescript, "commander.Command", "missingMandatoryOptionValue", proc_exit).
+api_effect(javascript, "commander.Command", "optionMissingArgument", proc_exit). api_effect(typescript, "commander.Command", "optionMissingArgument", proc_exit).
+api_effect(javascript, "commander.Command", "parse", disk_meta). api_effect(typescript, "commander.Command", "parse", disk_meta).
+api_effect(javascript, "commander.Command", "parse", disk_read). api_effect(typescript, "commander.Command", "parse", disk_read).
+api_effect(javascript, "commander.Command", "parse", proc_exit). api_effect(typescript, "commander.Command", "parse", proc_exit).
+api_effect(javascript, "commander.Command", "parse", proc_spawn). api_effect(typescript, "commander.Command", "parse", proc_spawn).
+api_effect(javascript, "commander.Command", "parseAsync", disk_meta). api_effect(typescript, "commander.Command", "parseAsync", disk_meta).
+api_effect(javascript, "commander.Command", "parseAsync", disk_read). api_effect(typescript, "commander.Command", "parseAsync", disk_read).
+api_effect(javascript, "commander.Command", "parseAsync", proc_exit). api_effect(typescript, "commander.Command", "parseAsync", proc_exit).
+api_effect(javascript, "commander.Command", "parseAsync", proc_spawn). api_effect(typescript, "commander.Command", "parseAsync", proc_spawn).
+api_effect(javascript, "commander.Command", "parseOptions", proc_exit). api_effect(typescript, "commander.Command", "parseOptions", proc_exit).
+api_effect(javascript, "commander.Command", "unknownCommand", proc_exit). api_effect(typescript, "commander.Command", "unknownCommand", proc_exit).
+api_effect(javascript, "commander.Command", "unknownOption", proc_exit). api_effect(typescript, "commander.Command", "unknownOption", proc_exit).
+api_none(javascript, "commander", "Argument"). api_none(typescript, "commander", "Argument").
+api_none(javascript, "commander", "Command"). api_none(typescript, "commander", "Command").
+api_none(javascript, "commander", "Help"). api_none(typescript, "commander", "Help").
+api_none(javascript, "commander", "Option"). api_none(typescript, "commander", "Option").
+api_none(javascript, "commander", "createArgument"). api_none(typescript, "commander", "createArgument").
+api_none(javascript, "commander", "createCommand"). api_none(typescript, "commander", "createCommand").
+api_none(javascript, "commander", "createOption"). api_none(typescript, "commander", "createOption").
+api_none(javascript, "commander.Argument", "_collectValue"). api_none(typescript, "commander.Argument", "_collectValue").
+api_none(javascript, "commander.Argument", "argOptional"). api_none(typescript, "commander.Argument", "argOptional").
+api_none(javascript, "commander.Argument", "argParser"). api_none(typescript, "commander.Argument", "argParser").
+api_none(javascript, "commander.Argument", "argRequired"). api_none(typescript, "commander.Argument", "argRequired").
+api_none(javascript, "commander.Argument", "choices"). api_none(typescript, "commander.Argument", "choices").
+api_none(javascript, "commander.Argument", "default"). api_none(typescript, "commander.Argument", "default").
+api_none(javascript, "commander.Argument", "name"). api_none(typescript, "commander.Argument", "name").
+api_none(javascript, "commander.Command", "_chainOrCallSubCommandHook"). api_none(typescript, "commander.Command", "_chainOrCallSubCommandHook").
+api_none(javascript, "commander.Command", "_checkForBrokenPassThrough"). api_none(typescript, "commander.Command", "_checkForBrokenPassThrough").
+api_none(javascript, "commander.Command", "_findCommand"). api_none(typescript, "commander.Command", "_findCommand").
+api_none(javascript, "commander.Command", "_findOption"). api_none(typescript, "commander.Command", "_findOption").
+api_none(javascript, "commander.Command", "_getCommandAndAncestors"). api_none(typescript, "commander.Command", "_getCommandAndAncestors").
+api_none(javascript, "commander.Command", "_getHelpCommand"). api_none(typescript, "commander.Command", "_getHelpCommand").
+api_none(javascript, "commander.Command", "_getHelpOption"). api_none(typescript, "commander.Command", "_getHelpOption").
+api_none(javascript, "commander.Command", "_initCommandGroup"). api_none(typescript, "commander.Command", "_initCommandGroup").
+api_none(javascript, "commander.Command", "_initOptionGroup"). api_none(typescript, "commander.Command", "_initOptionGroup").
+api_none(javascript, "commander.Command", "_optionEx"). api_none(typescript, "commander.Command", "_optionEx").
+api_none(javascript, "commander.Command", "_parseOptionsEnv"). api_none(typescript, "commander.Command", "_parseOptionsEnv").
+api_none(javascript, "commander.Command", "_parseOptionsImplied"). api_none(typescript, "commander.Command", "_parseOptionsImplied").
+api_none(javascript, "commander.Command", "_prepareForParse"). api_none(typescript, "commander.Command", "_prepareForParse").
+api_none(javascript, "commander.Command", "_registerCommand"). api_none(typescript, "commander.Command", "_registerCommand").
+api_none(javascript, "commander.Command", "_registerOption"). api_none(typescript, "commander.Command", "_registerOption").
+api_none(javascript, "commander.Command", "action"). api_none(typescript, "commander.Command", "action").
+api_none(javascript, "commander.Command", "addArgument"). api_none(typescript, "commander.Command", "addArgument").
+api_none(javascript, "commander.Command", "addHelpCommand"). api_none(typescript, "commander.Command", "addHelpCommand").
+api_none(javascript, "commander.Command", "addHelpOption"). api_none(typescript, "commander.Command", "addHelpOption").
+api_none(javascript, "commander.Command", "addHelpText"). api_none(typescript, "commander.Command", "addHelpText").
+api_none(javascript, "commander.Command", "addOption"). api_none(typescript, "commander.Command", "addOption").
+api_none(javascript, "commander.Command", "alias"). api_none(typescript, "commander.Command", "alias").
+api_none(javascript, "commander.Command", "aliases"). api_none(typescript, "commander.Command", "aliases").
+api_none(javascript, "commander.Command", "allowExcessArguments"). api_none(typescript, "commander.Command", "allowExcessArguments").
+api_none(javascript, "commander.Command", "allowUnknownOption"). api_none(typescript, "commander.Command", "allowUnknownOption").
+api_none(javascript, "commander.Command", "argument"). api_none(typescript, "commander.Command", "argument").
+api_none(javascript, "commander.Command", "arguments"). api_none(typescript, "commander.Command", "arguments").
+api_none(javascript, "commander.Command", "combineFlagAndOptionalValue"). api_none(typescript, "commander.Command", "combineFlagAndOptionalValue").
+api_none(javascript, "commander.Command", "command"). api_none(typescript, "commander.Command", "command").
+api_none(javascript, "commander.Command", "commandsGroup"). api_none(typescript, "commander.Command", "commandsGroup").
+api_none(javascript, "commander.Command", "configureHelp"). api_none(typescript, "commander.Command", "configureHelp").
+api_none(javascript, "commander.Command", "configureOutput"). api_none(typescript, "commander.Command", "configureOutput").
+api_none(javascript, "commander.Command", "copyInheritedSettings"). api_none(typescript, "commander.Command", "copyInheritedSettings").
+api_none(javascript, "commander.Command", "createArgument"). api_none(typescript, "commander.Command", "createArgument").
+api_none(javascript, "commander.Command", "createCommand"). api_none(typescript, "commander.Command", "createCommand").
+api_none(javascript, "commander.Command", "createHelp"). api_none(typescript, "commander.Command", "createHelp").
+api_none(javascript, "commander.Command", "createOption"). api_none(typescript, "commander.Command", "createOption").
+api_none(javascript, "commander.Command", "description"). api_none(typescript, "commander.Command", "description").
+api_none(javascript, "commander.Command", "enablePositionalOptions"). api_none(typescript, "commander.Command", "enablePositionalOptions").
+api_none(javascript, "commander.Command", "executableDir"). api_none(typescript, "commander.Command", "executableDir").
+api_none(javascript, "commander.Command", "exitOverride"). api_none(typescript, "commander.Command", "exitOverride").
+api_none(javascript, "commander.Command", "getOptionValue"). api_none(typescript, "commander.Command", "getOptionValue").
+api_none(javascript, "commander.Command", "getOptionValueSource"). api_none(typescript, "commander.Command", "getOptionValueSource").
+api_none(javascript, "commander.Command", "getOptionValueSourceWithGlobals"). api_none(typescript, "commander.Command", "getOptionValueSourceWithGlobals").
+api_none(javascript, "commander.Command", "helpCommand"). api_none(typescript, "commander.Command", "helpCommand").
+api_none(javascript, "commander.Command", "helpGroup"). api_none(typescript, "commander.Command", "helpGroup").
+api_none(javascript, "commander.Command", "helpOption"). api_none(typescript, "commander.Command", "helpOption").
+api_none(javascript, "commander.Command", "hook"). api_none(typescript, "commander.Command", "hook").
+api_none(javascript, "commander.Command", "name"). api_none(typescript, "commander.Command", "name").
+api_none(javascript, "commander.Command", "option"). api_none(typescript, "commander.Command", "option").
+api_none(javascript, "commander.Command", "optionsGroup"). api_none(typescript, "commander.Command", "optionsGroup").
+api_none(javascript, "commander.Command", "opts"). api_none(typescript, "commander.Command", "opts").
+api_none(javascript, "commander.Command", "optsWithGlobals"). api_none(typescript, "commander.Command", "optsWithGlobals").
+api_none(javascript, "commander.Command", "passThroughOptions"). api_none(typescript, "commander.Command", "passThroughOptions").
+api_none(javascript, "commander.Command", "requiredOption"). api_none(typescript, "commander.Command", "requiredOption").
+api_none(javascript, "commander.Command", "restoreStateBeforeParse"). api_none(typescript, "commander.Command", "restoreStateBeforeParse").
+api_none(javascript, "commander.Command", "saveStateBeforeParse"). api_none(typescript, "commander.Command", "saveStateBeforeParse").
+api_none(javascript, "commander.Command", "setOptionValue"). api_none(typescript, "commander.Command", "setOptionValue").
+api_none(javascript, "commander.Command", "setOptionValueWithSource"). api_none(typescript, "commander.Command", "setOptionValueWithSource").
+api_none(javascript, "commander.Command", "showHelpAfterError"). api_none(typescript, "commander.Command", "showHelpAfterError").
+api_none(javascript, "commander.Command", "showSuggestionAfterError"). api_none(typescript, "commander.Command", "showSuggestionAfterError").
+api_none(javascript, "commander.Command", "storeOptionsAsProperties"). api_none(typescript, "commander.Command", "storeOptionsAsProperties").
+api_none(javascript, "commander.Command", "summary"). api_none(typescript, "commander.Command", "summary").
+api_none(javascript, "commander.Command", "usage"). api_none(typescript, "commander.Command", "usage").
+api_none(javascript, "commander.Command", "version"). api_none(typescript, "commander.Command", "version").
+api_none(javascript, "commander.Help", "argumentDescription"). api_none(typescript, "commander.Help", "argumentDescription").
+api_none(javascript, "commander.Help", "argumentTerm"). api_none(typescript, "commander.Help", "argumentTerm").
+api_none(javascript, "commander.Help", "boxWrap"). api_none(typescript, "commander.Help", "boxWrap").
+api_none(javascript, "commander.Help", "commandDescription"). api_none(typescript, "commander.Help", "commandDescription").
+api_none(javascript, "commander.Help", "commandUsage"). api_none(typescript, "commander.Help", "commandUsage").
+api_none(javascript, "commander.Help", "compareOptions"). api_none(typescript, "commander.Help", "compareOptions").
+api_none(javascript, "commander.Help", "formatItemList"). api_none(typescript, "commander.Help", "formatItemList").
+api_none(javascript, "commander.Help", "groupItems"). api_none(typescript, "commander.Help", "groupItems").
+api_none(javascript, "commander.Help", "optionDescription"). api_none(typescript, "commander.Help", "optionDescription").
+api_none(javascript, "commander.Help", "optionTerm"). api_none(typescript, "commander.Help", "optionTerm").
+api_none(javascript, "commander.Help", "preformatted"). api_none(typescript, "commander.Help", "preformatted").
+api_none(javascript, "commander.Help", "prepareContext"). api_none(typescript, "commander.Help", "prepareContext").
+api_none(javascript, "commander.Help", "styleArgumentDescription"). api_none(typescript, "commander.Help", "styleArgumentDescription").
+api_none(javascript, "commander.Help", "styleArgumentTerm"). api_none(typescript, "commander.Help", "styleArgumentTerm").
+api_none(javascript, "commander.Help", "styleArgumentText"). api_none(typescript, "commander.Help", "styleArgumentText").
+api_none(javascript, "commander.Help", "styleCommandDescription"). api_none(typescript, "commander.Help", "styleCommandDescription").
+api_none(javascript, "commander.Help", "styleCommandText"). api_none(typescript, "commander.Help", "styleCommandText").
+api_none(javascript, "commander.Help", "styleDescriptionText"). api_none(typescript, "commander.Help", "styleDescriptionText").
+api_none(javascript, "commander.Help", "styleOptionDescription"). api_none(typescript, "commander.Help", "styleOptionDescription").
+api_none(javascript, "commander.Help", "styleOptionTerm"). api_none(typescript, "commander.Help", "styleOptionTerm").
+api_none(javascript, "commander.Help", "styleOptionText"). api_none(typescript, "commander.Help", "styleOptionText").
+api_none(javascript, "commander.Help", "styleSubcommandDescription"). api_none(typescript, "commander.Help", "styleSubcommandDescription").
+api_none(javascript, "commander.Help", "styleSubcommandTerm"). api_none(typescript, "commander.Help", "styleSubcommandTerm").
+api_none(javascript, "commander.Help", "styleSubcommandText"). api_none(typescript, "commander.Help", "styleSubcommandText").
+api_none(javascript, "commander.Help", "styleTitle"). api_none(typescript, "commander.Help", "styleTitle").
+api_none(javascript, "commander.Help", "styleUsage"). api_none(typescript, "commander.Help", "styleUsage").
+api_none(javascript, "commander.Help", "subcommandDescription"). api_none(typescript, "commander.Help", "subcommandDescription").
+api_none(javascript, "commander.Help", "subcommandTerm"). api_none(typescript, "commander.Help", "subcommandTerm").
+api_none(javascript, "commander.Help", "visibleArguments"). api_none(typescript, "commander.Help", "visibleArguments").
+api_none(javascript, "commander.Help", "visibleGlobalOptions"). api_none(typescript, "commander.Help", "visibleGlobalOptions").
+api_none(javascript, "commander.Help", "visibleOptions"). api_none(typescript, "commander.Help", "visibleOptions").
+api_none(javascript, "commander.Option", "_collectValue"). api_none(typescript, "commander.Option", "_collectValue").
+api_none(javascript, "commander.Option", "argParser"). api_none(typescript, "commander.Option", "argParser").
+api_none(javascript, "commander.Option", "attributeName"). api_none(typescript, "commander.Option", "attributeName").
+api_none(javascript, "commander.Option", "choices"). api_none(typescript, "commander.Option", "choices").
+api_none(javascript, "commander.Option", "conflicts"). api_none(typescript, "commander.Option", "conflicts").
+api_none(javascript, "commander.Option", "default"). api_none(typescript, "commander.Option", "default").
+api_none(javascript, "commander.Option", "env"). api_none(typescript, "commander.Option", "env").
+api_none(javascript, "commander.Option", "helpGroup"). api_none(typescript, "commander.Option", "helpGroup").
+api_none(javascript, "commander.Option", "hideHelp"). api_none(typescript, "commander.Option", "hideHelp").
+api_none(javascript, "commander.Option", "implies"). api_none(typescript, "commander.Option", "implies").
+api_none(javascript, "commander.Option", "is"). api_none(typescript, "commander.Option", "is").
+api_none(javascript, "commander.Option", "isBoolean"). api_none(typescript, "commander.Option", "isBoolean").
+api_none(javascript, "commander.Option", "makeOptionMandatory"). api_none(typescript, "commander.Option", "makeOptionMandatory").
+api_none(javascript, "commander.Option", "name"). api_none(typescript, "commander.Option", "name").
+api_none(javascript, "commander.Option", "preset"). api_none(typescript, "commander.Option", "preset").

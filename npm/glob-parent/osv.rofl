@@ -1,0 +1,13 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "glob-parent", "7.0.0", 2, 20261212).
+advisory(npm, "glob-parent", "GHSA-cj88-88mr-972w", high, "glob-parent 6.0.0 vulnerable to Regular Expression Denial of Service").
+advisory_alias("GHSA-cj88-88mr-972w", "BIT-gulp-2021-35065").
+advisory_alias("GHSA-cj88-88mr-972w", "CVE-2021-35065").
+advisory_range("GHSA-cj88-88mr-972w", "glob-parent", "6.0.0", "6.0.1").
+advisory(npm, "glob-parent", "GHSA-ww39-953v-wcq6", high, "glob-parent vulnerable to Regular Expression Denial of Service in enclosure regex").
+advisory_alias("GHSA-ww39-953v-wcq6", "BIT-gulp-2020-28469").
+advisory_alias("GHSA-ww39-953v-wcq6", "CVE-2020-28469").
+advisory_range("GHSA-ww39-953v-wcq6", "glob-parent", "4.0.0", "5.1.2").

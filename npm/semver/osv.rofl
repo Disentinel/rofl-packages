@@ -1,0 +1,13 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "semver", "7.8.6", 2, 20261212).
+advisory(npm, "semver", "GHSA-c2qf-rxjj-qqgw", high, "semver vulnerable to Regular Expression Denial of Service").
+advisory_alias("GHSA-c2qf-rxjj-qqgw", "CVE-2022-25883").
+advisory_range("GHSA-c2qf-rxjj-qqgw", "semver", "7.0.0", "7.5.2").
+advisory_range("GHSA-c2qf-rxjj-qqgw", "semver", "6.0.0", "6.3.1").
+advisory_range("GHSA-c2qf-rxjj-qqgw", "semver", "2.0.0-alpha", "5.7.2").
+advisory(npm, "semver", "GHSA-x6fg-f45m-jf5q", high, "Regular Expression Denial of Service in semver").
+advisory_alias("GHSA-x6fg-f45m-jf5q", "CVE-2015-8855").
+advisory_range("GHSA-x6fg-f45m-jf5q", "semver", "1.0.4", "4.3.2").

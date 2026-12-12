@@ -1,0 +1,42 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "js-yaml", "5.6.0", 12, 20261212).
+advisory(npm, "js-yaml", "GHSA-2883-xcg3-v3hh", high, "js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources").
+advisory_alias("GHSA-2883-xcg3-v3hh", "CVE-2026-84375").
+advisory_range("GHSA-2883-xcg3-v3hh", "js-yaml", "4.0.0", "4.3.2").
+advisory_range("GHSA-2883-xcg3-v3hh", "js-yaml", "3.0.0", "3.15.2").
+advisory(npm, "js-yaml", "GHSA-2pr6-76vf-7546", moderate, "Denial of Service in js-yaml").
+advisory_range("GHSA-2pr6-76vf-7546", "js-yaml", "0", "3.13.0").
+advisory(npm, "js-yaml", "GHSA-52cp-r559-cp3m", high, "js-yaml: YAML merge-key chains can force quadratic CPU consumption").
+advisory_alias("GHSA-52cp-r559-cp3m", "CVE-2026-59869").
+advisory_range("GHSA-52cp-r559-cp3m", "js-yaml", "3.0.0", "3.15.0").
+advisory_range("GHSA-52cp-r559-cp3m", "js-yaml", "4.0.0", "4.3.0").
+advisory(npm, "js-yaml", "GHSA-5p4m-2wfm-xmqj", high, "JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported").
+advisory_range("GHSA-5p4m-2wfm-xmqj", "js-yaml", "4.0.0", "4.3.1").
+advisory_range("GHSA-5p4m-2wfm-xmqj", "js-yaml", "3.0.0", "3.15.1").
+advisory(npm, "js-yaml", "GHSA-724g-mxrg-4qvm", moderate, "js-yaml: Quadratic-complexity (O(n^2)) DoS via !!omap tag in YAML11_SCHEMA").
+advisory_alias("GHSA-724g-mxrg-4qvm", "CVE-2026-59870").
+advisory_range("GHSA-724g-mxrg-4qvm", "js-yaml", "5.0.0", "5.2.1").
+advisory(npm, "js-yaml", "GHSA-8j8c-7jfh-h6hx", high, "Code Injection in js-yaml").
+advisory_range("GHSA-8j8c-7jfh-h6hx", "js-yaml", "0", "3.13.1").
+advisory(npm, "js-yaml", "GHSA-g796-fgmg-93mv", moderate, "js-yaml: YAML merge-key chains can force quadratic CPU consumption in js-yaml").
+advisory_alias("GHSA-g796-fgmg-93mv", "CVE-2026-59868").
+advisory_range("GHSA-g796-fgmg-93mv", "js-yaml", "5.0.0", "5.2.0").
+advisory(npm, "js-yaml", "GHSA-h67p-54hq-rp68", moderate, "JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases").
+advisory_alias("GHSA-h67p-54hq-rp68", "CVE-2026-53550").
+advisory_range("GHSA-h67p-54hq-rp68", "js-yaml", "4.0.0", "4.2.0").
+advisory_range("GHSA-h67p-54hq-rp68", "js-yaml", "0", "3.15.0").
+advisory(npm, "js-yaml", "GHSA-mh29-5h37-fv8m", moderate, "js-yaml has prototype pollution in merge (<<)").
+advisory_alias("GHSA-mh29-5h37-fv8m", "CVE-2025-64718").
+advisory_range("GHSA-mh29-5h37-fv8m", "js-yaml", "4.0.0", "4.1.1").
+advisory_range("GHSA-mh29-5h37-fv8m", "js-yaml", "0", "3.14.2").
+advisory(npm, "js-yaml", "GHSA-pm4m-ph32-ghv5", high, "js-yaml: Exponential parsing time in flow collections leads to denial of service").
+advisory_alias("GHSA-pm4m-ph32-ghv5", "CVE-2026-73643").
+advisory_range("GHSA-pm4m-ph32-ghv5", "js-yaml", "5.0.0", "5.2.2").
+advisory(npm, "js-yaml", "GHSA-r3ph-w7gj-g6xm", moderate, "js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources").
+advisory_range("GHSA-r3ph-w7gj-g6xm", "js-yaml", "5.0.0", "5.4.1").
+advisory(npm, "js-yaml", "GHSA-xxvw-45rp-3mj2", critical, "Deserialization Code Execution in js-yaml").
+advisory_alias("GHSA-xxvw-45rp-3mj2", "CVE-2013-4660").
+advisory_range("GHSA-xxvw-45rp-3mj2", "js-yaml", "0", "2.0.5").
