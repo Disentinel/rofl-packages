@@ -3,8 +3,132 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
 -- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "postcss", "AtRule", disk_meta). api_effect(typescript, "postcss", "AtRule", disk_meta).
+api_effect(javascript, "postcss", "AtRule", disk_read). api_effect(typescript, "postcss", "AtRule", disk_read).
+api_effect(javascript, "postcss", "AtRule", os_info). api_effect(typescript, "postcss", "AtRule", os_info).
+api_effect(javascript, "postcss", "Comment", disk_meta). api_effect(typescript, "postcss", "Comment", disk_meta).
+api_effect(javascript, "postcss", "Comment", disk_read). api_effect(typescript, "postcss", "Comment", disk_read).
+api_effect(javascript, "postcss", "Comment", os_info). api_effect(typescript, "postcss", "Comment", os_info).
+api_effect(javascript, "postcss", "Declaration", disk_meta). api_effect(typescript, "postcss", "Declaration", disk_meta).
+api_effect(javascript, "postcss", "Declaration", disk_read). api_effect(typescript, "postcss", "Declaration", disk_read).
+api_effect(javascript, "postcss", "Declaration", os_info). api_effect(typescript, "postcss", "Declaration", os_info).
+api_effect(javascript, "postcss", "Document", disk_meta). api_effect(typescript, "postcss", "Document", disk_meta).
+api_effect(javascript, "postcss", "Document", disk_read). api_effect(typescript, "postcss", "Document", disk_read).
+api_effect(javascript, "postcss", "Document", os_info). api_effect(typescript, "postcss", "Document", os_info).
+api_effect(javascript, "postcss", "Input", disk_meta). api_effect(typescript, "postcss", "Input", disk_meta).
+api_effect(javascript, "postcss", "Input", disk_read). api_effect(typescript, "postcss", "Input", disk_read).
+api_effect(javascript, "postcss", "Input", os_info). api_effect(typescript, "postcss", "Input", os_info).
+api_effect(javascript, "postcss", "Node", disk_meta). api_effect(typescript, "postcss", "Node", disk_meta).
+api_effect(javascript, "postcss", "Node", disk_read). api_effect(typescript, "postcss", "Node", disk_read).
+api_effect(javascript, "postcss", "Node", os_info). api_effect(typescript, "postcss", "Node", os_info).
+api_effect(javascript, "postcss", "Root", disk_meta). api_effect(typescript, "postcss", "Root", disk_meta).
+api_effect(javascript, "postcss", "Root", disk_read). api_effect(typescript, "postcss", "Root", disk_read).
+api_effect(javascript, "postcss", "Root", os_info). api_effect(typescript, "postcss", "Root", os_info).
+api_effect(javascript, "postcss", "Rule", disk_meta). api_effect(typescript, "postcss", "Rule", disk_meta).
+api_effect(javascript, "postcss", "Rule", disk_read). api_effect(typescript, "postcss", "Rule", disk_read).
+api_effect(javascript, "postcss", "Rule", os_info). api_effect(typescript, "postcss", "Rule", os_info).
+api_effect(javascript, "postcss", "atRule", disk_meta). api_effect(typescript, "postcss", "atRule", disk_meta).
+api_effect(javascript, "postcss", "atRule", disk_read). api_effect(typescript, "postcss", "atRule", disk_read).
+api_effect(javascript, "postcss", "atRule", os_info). api_effect(typescript, "postcss", "atRule", os_info).
+api_effect(javascript, "postcss", "comment", disk_meta). api_effect(typescript, "postcss", "comment", disk_meta).
+api_effect(javascript, "postcss", "comment", disk_read). api_effect(typescript, "postcss", "comment", disk_read).
+api_effect(javascript, "postcss", "comment", os_info). api_effect(typescript, "postcss", "comment", os_info).
+api_effect(javascript, "postcss", "decl", disk_meta). api_effect(typescript, "postcss", "decl", disk_meta).
+api_effect(javascript, "postcss", "decl", disk_read). api_effect(typescript, "postcss", "decl", disk_read).
+api_effect(javascript, "postcss", "decl", os_info). api_effect(typescript, "postcss", "decl", os_info).
+api_effect(javascript, "postcss", "document", disk_meta). api_effect(typescript, "postcss", "document", disk_meta).
+api_effect(javascript, "postcss", "document", disk_read). api_effect(typescript, "postcss", "document", disk_read).
+api_effect(javascript, "postcss", "document", os_info). api_effect(typescript, "postcss", "document", os_info).
+api_effect(javascript, "postcss", "fromJSON", disk_meta). api_effect(typescript, "postcss", "fromJSON", disk_meta).
+api_effect(javascript, "postcss", "fromJSON", disk_read). api_effect(typescript, "postcss", "fromJSON", disk_read).
+api_effect(javascript, "postcss", "fromJSON", os_info). api_effect(typescript, "postcss", "fromJSON", os_info).
+api_effect(javascript, "postcss", "parse", disk_meta). api_effect(typescript, "postcss", "parse", disk_meta).
+api_effect(javascript, "postcss", "parse", disk_read). api_effect(typescript, "postcss", "parse", disk_read).
+api_effect(javascript, "postcss", "parse", os_info). api_effect(typescript, "postcss", "parse", os_info).
+api_effect(javascript, "postcss", "root", disk_meta). api_effect(typescript, "postcss", "root", disk_meta).
+api_effect(javascript, "postcss", "root", disk_read). api_effect(typescript, "postcss", "root", disk_read).
+api_effect(javascript, "postcss", "root", os_info). api_effect(typescript, "postcss", "root", os_info).
+api_effect(javascript, "postcss", "rule", disk_meta). api_effect(typescript, "postcss", "rule", disk_meta).
+api_effect(javascript, "postcss", "rule", disk_read). api_effect(typescript, "postcss", "rule", disk_read).
+api_effect(javascript, "postcss", "rule", os_info). api_effect(typescript, "postcss", "rule", os_info).
+api_effect(javascript, "postcss", "stringify", disk_meta). api_effect(typescript, "postcss", "stringify", disk_meta).
+api_effect(javascript, "postcss", "stringify", os_info). api_effect(typescript, "postcss", "stringify", os_info).
+api_effect(javascript, "postcss.AtRule", "append", disk_meta). api_effect(typescript, "postcss.AtRule", "append", disk_meta).
+api_effect(javascript, "postcss.AtRule", "append", disk_read). api_effect(typescript, "postcss.AtRule", "append", disk_read).
+api_effect(javascript, "postcss.AtRule", "append", os_info). api_effect(typescript, "postcss.AtRule", "append", os_info).
+api_effect(javascript, "postcss.AtRule", "prepend", disk_meta). api_effect(typescript, "postcss.AtRule", "prepend", disk_meta).
+api_effect(javascript, "postcss.AtRule", "prepend", disk_read). api_effect(typescript, "postcss.AtRule", "prepend", disk_read).
+api_effect(javascript, "postcss.AtRule", "prepend", os_info). api_effect(typescript, "postcss.AtRule", "prepend", os_info).
+api_effect(javascript, "postcss.Container", "append", disk_meta). api_effect(typescript, "postcss.Container", "append", disk_meta).
+api_effect(javascript, "postcss.Container", "append", disk_read). api_effect(typescript, "postcss.Container", "append", disk_read).
+api_effect(javascript, "postcss.Container", "append", os_info). api_effect(typescript, "postcss.Container", "append", os_info).
+api_effect(javascript, "postcss.Container", "insertAfter", disk_meta). api_effect(typescript, "postcss.Container", "insertAfter", disk_meta).
+api_effect(javascript, "postcss.Container", "insertAfter", disk_read). api_effect(typescript, "postcss.Container", "insertAfter", disk_read).
+api_effect(javascript, "postcss.Container", "insertAfter", os_info). api_effect(typescript, "postcss.Container", "insertAfter", os_info).
+api_effect(javascript, "postcss.Container", "insertBefore", disk_meta). api_effect(typescript, "postcss.Container", "insertBefore", disk_meta).
+api_effect(javascript, "postcss.Container", "insertBefore", disk_read). api_effect(typescript, "postcss.Container", "insertBefore", disk_read).
+api_effect(javascript, "postcss.Container", "insertBefore", os_info). api_effect(typescript, "postcss.Container", "insertBefore", os_info).
+api_effect(javascript, "postcss.Container", "normalize", disk_meta). api_effect(typescript, "postcss.Container", "normalize", disk_meta).
+api_effect(javascript, "postcss.Container", "normalize", disk_read). api_effect(typescript, "postcss.Container", "normalize", disk_read).
+api_effect(javascript, "postcss.Container", "normalize", os_info). api_effect(typescript, "postcss.Container", "normalize", os_info).
+api_effect(javascript, "postcss.Container", "prepend", disk_meta). api_effect(typescript, "postcss.Container", "prepend", disk_meta).
+api_effect(javascript, "postcss.Container", "prepend", disk_read). api_effect(typescript, "postcss.Container", "prepend", disk_read).
+api_effect(javascript, "postcss.Container", "prepend", os_info). api_effect(typescript, "postcss.Container", "prepend", os_info).
+api_effect(javascript, "postcss.Container", "replaceValues", disk_meta). api_effect(typescript, "postcss.Container", "replaceValues", disk_meta).
+api_effect(javascript, "postcss.Container", "replaceValues", os_info). api_effect(typescript, "postcss.Container", "replaceValues", os_info).
+api_effect(javascript, "postcss.Container", "walk", disk_meta). api_effect(typescript, "postcss.Container", "walk", disk_meta).
+api_effect(javascript, "postcss.Container", "walk", os_info). api_effect(typescript, "postcss.Container", "walk", os_info).
+api_effect(javascript, "postcss.Container", "walkAtRules", disk_meta). api_effect(typescript, "postcss.Container", "walkAtRules", disk_meta).
+api_effect(javascript, "postcss.Container", "walkAtRules", os_info). api_effect(typescript, "postcss.Container", "walkAtRules", os_info).
+api_effect(javascript, "postcss.Container", "walkComments", disk_meta). api_effect(typescript, "postcss.Container", "walkComments", disk_meta).
+api_effect(javascript, "postcss.Container", "walkComments", os_info). api_effect(typescript, "postcss.Container", "walkComments", os_info).
+api_effect(javascript, "postcss.Container", "walkDecls", disk_meta). api_effect(typescript, "postcss.Container", "walkDecls", disk_meta).
+api_effect(javascript, "postcss.Container", "walkDecls", os_info). api_effect(typescript, "postcss.Container", "walkDecls", os_info).
+api_effect(javascript, "postcss.Container", "walkRules", disk_meta). api_effect(typescript, "postcss.Container", "walkRules", disk_meta).
+api_effect(javascript, "postcss.Container", "walkRules", os_info). api_effect(typescript, "postcss.Container", "walkRules", os_info).
+api_effect(javascript, "postcss.Document", "toResult", disk_meta). api_effect(typescript, "postcss.Document", "toResult", disk_meta).
+api_effect(javascript, "postcss.Document", "toResult", disk_read). api_effect(typescript, "postcss.Document", "toResult", disk_read).
+api_effect(javascript, "postcss.Document", "toResult", os_info). api_effect(typescript, "postcss.Document", "toResult", os_info).
 api_effect(javascript, "postcss.Document", "toResult", stderr). api_effect(typescript, "postcss.Document", "toResult", stderr).
+api_effect(javascript, "postcss.Input", "error", disk_meta). api_effect(typescript, "postcss.Input", "error", disk_meta).
+api_effect(javascript, "postcss.Input", "error", os_info). api_effect(typescript, "postcss.Input", "error", os_info).
+api_effect(javascript, "postcss.Input", "mapResolve", disk_meta). api_effect(typescript, "postcss.Input", "mapResolve", disk_meta).
+api_effect(javascript, "postcss.Input", "mapResolve", os_info). api_effect(typescript, "postcss.Input", "mapResolve", os_info).
+api_effect(javascript, "postcss.Input", "origin", disk_meta). api_effect(typescript, "postcss.Input", "origin", disk_meta).
+api_effect(javascript, "postcss.Input", "origin", os_info). api_effect(typescript, "postcss.Input", "origin", os_info).
+api_effect(javascript, "postcss.Node", "after", disk_meta). api_effect(typescript, "postcss.Node", "after", disk_meta).
+api_effect(javascript, "postcss.Node", "after", disk_read). api_effect(typescript, "postcss.Node", "after", disk_read).
+api_effect(javascript, "postcss.Node", "after", os_info). api_effect(typescript, "postcss.Node", "after", os_info).
+api_effect(javascript, "postcss.Node", "before", disk_meta). api_effect(typescript, "postcss.Node", "before", disk_meta).
+api_effect(javascript, "postcss.Node", "before", disk_read). api_effect(typescript, "postcss.Node", "before", disk_read).
+api_effect(javascript, "postcss.Node", "before", os_info). api_effect(typescript, "postcss.Node", "before", os_info).
+api_effect(javascript, "postcss.Node", "cloneAfter", disk_meta). api_effect(typescript, "postcss.Node", "cloneAfter", disk_meta).
+api_effect(javascript, "postcss.Node", "cloneAfter", disk_read). api_effect(typescript, "postcss.Node", "cloneAfter", disk_read).
+api_effect(javascript, "postcss.Node", "cloneAfter", os_info). api_effect(typescript, "postcss.Node", "cloneAfter", os_info).
+api_effect(javascript, "postcss.Node", "cloneBefore", disk_meta). api_effect(typescript, "postcss.Node", "cloneBefore", disk_meta).
+api_effect(javascript, "postcss.Node", "cloneBefore", disk_read). api_effect(typescript, "postcss.Node", "cloneBefore", disk_read).
+api_effect(javascript, "postcss.Node", "cloneBefore", os_info). api_effect(typescript, "postcss.Node", "cloneBefore", os_info).
+api_effect(javascript, "postcss.Node", "error", disk_meta). api_effect(typescript, "postcss.Node", "error", disk_meta).
+api_effect(javascript, "postcss.Node", "error", os_info). api_effect(typescript, "postcss.Node", "error", os_info).
+api_effect(javascript, "postcss.Node", "raw", disk_meta). api_effect(typescript, "postcss.Node", "raw", disk_meta).
+api_effect(javascript, "postcss.Node", "raw", os_info). api_effect(typescript, "postcss.Node", "raw", os_info).
+api_effect(javascript, "postcss.Node", "replaceWith", disk_meta). api_effect(typescript, "postcss.Node", "replaceWith", disk_meta).
+api_effect(javascript, "postcss.Node", "replaceWith", disk_read). api_effect(typescript, "postcss.Node", "replaceWith", disk_read).
+api_effect(javascript, "postcss.Node", "replaceWith", os_info). api_effect(typescript, "postcss.Node", "replaceWith", os_info).
+api_effect(javascript, "postcss.Node", "toString", disk_meta). api_effect(typescript, "postcss.Node", "toString", disk_meta).
+api_effect(javascript, "postcss.Node", "toString", os_info). api_effect(typescript, "postcss.Node", "toString", os_info).
+api_effect(javascript, "postcss.Processor", "process", disk_meta). api_effect(typescript, "postcss.Processor", "process", disk_meta).
+api_effect(javascript, "postcss.Processor", "process", disk_read). api_effect(typescript, "postcss.Processor", "process", disk_read).
+api_effect(javascript, "postcss.Processor", "process", os_info). api_effect(typescript, "postcss.Processor", "process", os_info).
+api_effect(javascript, "postcss.Root", "normalize", disk_meta). api_effect(typescript, "postcss.Root", "normalize", disk_meta).
+api_effect(javascript, "postcss.Root", "normalize", disk_read). api_effect(typescript, "postcss.Root", "normalize", disk_read).
+api_effect(javascript, "postcss.Root", "normalize", os_info). api_effect(typescript, "postcss.Root", "normalize", os_info).
+api_effect(javascript, "postcss.Root", "toResult", disk_meta). api_effect(typescript, "postcss.Root", "toResult", disk_meta).
+api_effect(javascript, "postcss.Root", "toResult", disk_read). api_effect(typescript, "postcss.Root", "toResult", disk_read).
+api_effect(javascript, "postcss.Root", "toResult", os_info). api_effect(typescript, "postcss.Root", "toResult", os_info).
 api_effect(javascript, "postcss.Root", "toResult", stderr). api_effect(typescript, "postcss.Root", "toResult", stderr).
+api_effect(javascript, "postcss.Rule", "selectors", disk_meta). api_effect(typescript, "postcss.Rule", "selectors", disk_meta).
+api_effect(javascript, "postcss.Rule", "selectors", os_info). api_effect(typescript, "postcss.Rule", "selectors", os_info).
 api_none(javascript, "postcss", ""). api_none(typescript, "postcss", "").
 api_none(javascript, "postcss", "Container"). api_none(typescript, "postcss", "Container").
 api_none(javascript, "postcss", "CssSyntaxError"). api_none(typescript, "postcss", "CssSyntaxError").
@@ -27,8 +151,6 @@ api_none(javascript, "postcss.Container", "some"). api_none(typescript, "postcss
 api_none(javascript, "postcss.CssSyntaxError", "setMessage"). api_none(typescript, "postcss.CssSyntaxError", "setMessage").
 api_none(javascript, "postcss.Declaration", "variable"). api_none(typescript, "postcss.Declaration", "variable").
 api_none(javascript, "postcss.Input", "from"). api_none(typescript, "postcss.Input", "from").
-api_none(javascript, "postcss.Input", "mapResolve"). api_none(typescript, "postcss.Input", "mapResolve").
-api_none(javascript, "postcss.Input", "origin"). api_none(typescript, "postcss.Input", "origin").
 api_none(javascript, "postcss.Input", "toJSON"). api_none(typescript, "postcss.Input", "toJSON").
 api_none(javascript, "postcss.Node", "addToError"). api_none(typescript, "postcss.Node", "addToError").
 api_none(javascript, "postcss.Node", "assign"). api_none(typescript, "postcss.Node", "assign").

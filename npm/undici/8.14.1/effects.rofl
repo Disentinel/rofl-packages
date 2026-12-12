@@ -12,6 +12,7 @@ api_effect(javascript, "undici", "MockClient", stderr). api_effect(typescript, "
 api_effect(javascript, "undici", "Request", random). api_effect(typescript, "undici", "Request", random).
 api_effect(javascript, "undici", "Request", stderr). api_effect(typescript, "undici", "Request", stderr).
 api_effect(javascript, "undici", "Response", random). api_effect(typescript, "undici", "Response", random).
+api_effect(javascript, "undici", "SnapshotAgent", sleep). api_effect(typescript, "undici", "SnapshotAgent", sleep).
 api_effect(javascript, "undici", "SnapshotAgent", stderr). api_effect(typescript, "undici", "SnapshotAgent", stderr).
 api_effect(javascript, "undici", "Socks5ProxyAgent", stderr). api_effect(typescript, "undici", "Socks5ProxyAgent", stderr).
 api_effect(javascript, "undici", "WebSocket", clock). api_effect(typescript, "undici", "WebSocket", clock).
@@ -95,7 +96,9 @@ api_none(javascript, "undici.MockCallHistory", "nthCall"). api_none(typescript, 
 api_none(javascript, "undici.MockCallHistoryLog", "toMap"). api_none(typescript, "undici.MockCallHistoryLog", "toMap").
 api_none(javascript, "undici.MockCallHistoryLog", "toString"). api_none(typescript, "undici.MockCallHistoryLog", "toString").
 api_none(javascript, "undici.MockClient", "cleanMocks"). api_none(typescript, "undici.MockClient", "cleanMocks").
+api_none(javascript, "undici.MockClient", "intercept"). api_none(typescript, "undici.MockClient", "intercept").
 api_none(javascript, "undici.MockPool", "cleanMocks"). api_none(typescript, "undici.MockPool", "cleanMocks").
+api_none(javascript, "undici.MockPool", "intercept"). api_none(typescript, "undici.MockPool", "intercept").
 api_none(javascript, "undici.RedirectHandler", "buildDispatch"). api_none(typescript, "undici.RedirectHandler", "buildDispatch").
 api_none(javascript, "undici.Request", "body"). api_none(typescript, "undici.Request", "body").
 api_none(javascript, "undici.Request", "bodyUsed"). api_none(typescript, "undici.Request", "bodyUsed").

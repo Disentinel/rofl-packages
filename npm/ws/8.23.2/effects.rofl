@@ -3,16 +3,37 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
 -- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "ws", "", random). api_effect(typescript, "ws", "", random).
 api_effect(javascript, "ws", "Server", net_listen). api_effect(typescript, "ws", "Server", net_listen).
+api_effect(javascript, "ws", "WebSocket", random). api_effect(typescript, "ws", "WebSocket", random).
 api_effect(javascript, "ws", "WebSocketServer", net_listen). api_effect(typescript, "ws", "WebSocketServer", net_listen).
+api_effect(javascript, "ws", "close", random). api_effect(typescript, "ws", "close", random).
 api_effect(javascript, "ws", "close", sleep). api_effect(typescript, "ws", "close", sleep).
+api_effect(javascript, "ws", "constructor", random). api_effect(typescript, "ws", "constructor", random).
+api_effect(javascript, "ws", "ping", random). api_effect(typescript, "ws", "ping", random).
+api_effect(javascript, "ws", "pong", random). api_effect(typescript, "ws", "pong", random).
+api_effect(javascript, "ws", "send", random). api_effect(typescript, "ws", "send", random).
+api_effect(javascript, "ws.Sender", "close", random). api_effect(typescript, "ws.Sender", "close", random).
+api_effect(javascript, "ws.Sender", "dequeue", random). api_effect(typescript, "ws.Sender", "dequeue", random).
+api_effect(javascript, "ws.Sender", "dispatch", random). api_effect(typescript, "ws.Sender", "dispatch", random).
+api_effect(javascript, "ws.Sender", "frame", random). api_effect(typescript, "ws.Sender", "frame", random).
+api_effect(javascript, "ws.Sender", "ping", random). api_effect(typescript, "ws.Sender", "ping", random).
+api_effect(javascript, "ws.Sender", "pong", random). api_effect(typescript, "ws.Sender", "pong", random).
+api_effect(javascript, "ws.Sender", "send", random). api_effect(typescript, "ws.Sender", "send", random).
+api_effect(javascript, "ws.Server", "completeUpgrade", random). api_effect(typescript, "ws.Server", "completeUpgrade", random).
+api_effect(javascript, "ws.Server", "handleUpgrade", random). api_effect(typescript, "ws.Server", "handleUpgrade", random).
+api_effect(javascript, "ws.WebSocket", "close", random). api_effect(typescript, "ws.WebSocket", "close", random).
 api_effect(javascript, "ws.WebSocket", "close", sleep). api_effect(typescript, "ws.WebSocket", "close", sleep).
+api_effect(javascript, "ws.WebSocket", "ping", random). api_effect(typescript, "ws.WebSocket", "ping", random).
+api_effect(javascript, "ws.WebSocket", "pong", random). api_effect(typescript, "ws.WebSocket", "pong", random).
+api_effect(javascript, "ws.WebSocket", "send", random). api_effect(typescript, "ws.WebSocket", "send", random).
+api_effect(javascript, "ws.WebSocketServer", "completeUpgrade", random). api_effect(typescript, "ws.WebSocketServer", "completeUpgrade", random).
+api_effect(javascript, "ws.WebSocketServer", "handleUpgrade", random). api_effect(typescript, "ws.WebSocketServer", "handleUpgrade", random).
 api_none(javascript, "ws", "PerMessageDeflate"). api_none(typescript, "ws", "PerMessageDeflate").
 api_none(javascript, "ws", "Receiver"). api_none(typescript, "ws", "Receiver").
 api_none(javascript, "ws", "Sender"). api_none(typescript, "ws", "Sender").
 api_none(javascript, "ws", "binaryType"). api_none(typescript, "ws", "binaryType").
 api_none(javascript, "ws", "bufferedAmount"). api_none(typescript, "ws", "bufferedAmount").
-api_none(javascript, "ws", "createWebSocketStream"). api_none(typescript, "ws", "createWebSocketStream").
 api_none(javascript, "ws", "extensions"). api_none(typescript, "ws", "extensions").
 api_none(javascript, "ws", "isPaused"). api_none(typescript, "ws", "isPaused").
 api_none(javascript, "ws", "onclose"). api_none(typescript, "ws", "onclose").
