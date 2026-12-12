@@ -44,9 +44,11 @@ api_effect(javascript, "semver.SemVer", "compareBuild", stderr). api_effect(type
 api_effect(javascript, "semver.SemVer", "compareMain", stderr). api_effect(typescript, "semver.SemVer", "compareMain", stderr).
 api_effect(javascript, "semver.SemVer", "comparePre", stderr). api_effect(typescript, "semver.SemVer", "comparePre", stderr).
 api_none(javascript, "semver", "Range"). api_none(typescript, "semver", "Range").
+api_none(javascript, "semver", "compareIdentifiers"). api_none(typescript, "semver", "compareIdentifiers").
 api_none(javascript, "semver", "intersects"). api_none(typescript, "semver", "intersects").
 api_none(javascript, "semver", "maxSatisfying"). api_none(typescript, "semver", "maxSatisfying").
 api_none(javascript, "semver", "minSatisfying"). api_none(typescript, "semver", "minSatisfying").
+api_none(javascript, "semver", "rcompareIdentifiers"). api_none(typescript, "semver", "rcompareIdentifiers").
 api_none(javascript, "semver", "toComparators"). api_none(typescript, "semver", "toComparators").
 api_none(javascript, "semver", "validRange"). api_none(typescript, "semver", "validRange").
 api_none(javascript, "semver.Comparator", "ANY"). api_none(typescript, "semver.Comparator", "ANY").
@@ -56,4 +58,5 @@ api_none(javascript, "semver.Range", "intersects"). api_none(typescript, "semver
 api_none(javascript, "semver.Range", "range"). api_none(typescript, "semver.Range", "range").
 api_none(javascript, "semver.Range", "toString"). api_none(typescript, "semver.Range", "toString").
 api_none(javascript, "semver.SemVer", "format"). api_none(typescript, "semver.SemVer", "format").
+api_none(javascript, "semver.SemVer", "inc"). api_none(typescript, "semver.SemVer", "inc").
 api_none(javascript, "semver.SemVer", "toString"). api_none(typescript, "semver.SemVer", "toString").

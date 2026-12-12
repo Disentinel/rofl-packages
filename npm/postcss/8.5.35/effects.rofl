@@ -5,18 +5,25 @@
 -- the rows of the root "Package.K", the value `new` made.
 api_effect(javascript, "postcss.Document", "toResult", stderr). api_effect(typescript, "postcss.Document", "toResult", stderr).
 api_effect(javascript, "postcss.Root", "toResult", stderr). api_effect(typescript, "postcss.Root", "toResult", stderr).
+api_none(javascript, "postcss", ""). api_none(typescript, "postcss", "").
 api_none(javascript, "postcss", "Container"). api_none(typescript, "postcss", "Container").
 api_none(javascript, "postcss", "CssSyntaxError"). api_none(typescript, "postcss", "CssSyntaxError").
+api_none(javascript, "postcss", "Processor"). api_none(typescript, "postcss", "Processor").
 api_none(javascript, "postcss", "Result"). api_none(typescript, "postcss", "Result").
+api_none(javascript, "postcss", "default"). api_none(typescript, "postcss", "default").
 api_none(javascript, "postcss", "plugin"). api_none(typescript, "postcss", "plugin").
+api_none(javascript, "postcss.Container", "cleanRaws"). api_none(typescript, "postcss.Container", "cleanRaws").
 api_none(javascript, "postcss.Container", "each"). api_none(typescript, "postcss.Container", "each").
+api_none(javascript, "postcss.Container", "every"). api_none(typescript, "postcss.Container", "every").
 api_none(javascript, "postcss.Container", "first"). api_none(typescript, "postcss.Container", "first").
 api_none(javascript, "postcss.Container", "getIterator"). api_none(typescript, "postcss.Container", "getIterator").
 api_none(javascript, "postcss.Container", "getProxyProcessor"). api_none(typescript, "postcss.Container", "getProxyProcessor").
 api_none(javascript, "postcss.Container", "index"). api_none(typescript, "postcss.Container", "index").
 api_none(javascript, "postcss.Container", "last"). api_none(typescript, "postcss.Container", "last").
+api_none(javascript, "postcss.Container", "push"). api_none(typescript, "postcss.Container", "push").
 api_none(javascript, "postcss.Container", "removeAll"). api_none(typescript, "postcss.Container", "removeAll").
 api_none(javascript, "postcss.Container", "removeChild"). api_none(typescript, "postcss.Container", "removeChild").
+api_none(javascript, "postcss.Container", "some"). api_none(typescript, "postcss.Container", "some").
 api_none(javascript, "postcss.CssSyntaxError", "setMessage"). api_none(typescript, "postcss.CssSyntaxError", "setMessage").
 api_none(javascript, "postcss.Declaration", "variable"). api_none(typescript, "postcss.Declaration", "variable").
 api_none(javascript, "postcss.Input", "from"). api_none(typescript, "postcss.Input", "from").
@@ -26,6 +33,7 @@ api_none(javascript, "postcss.Input", "toJSON"). api_none(typescript, "postcss.I
 api_none(javascript, "postcss.Node", "addToError"). api_none(typescript, "postcss.Node", "addToError").
 api_none(javascript, "postcss.Node", "assign"). api_none(typescript, "postcss.Node", "assign").
 api_none(javascript, "postcss.Node", "cleanRaws"). api_none(typescript, "postcss.Node", "cleanRaws").
+api_none(javascript, "postcss.Node", "clone"). api_none(typescript, "postcss.Node", "clone").
 api_none(javascript, "postcss.Node", "getProxyProcessor"). api_none(typescript, "postcss.Node", "getProxyProcessor").
 api_none(javascript, "postcss.Node", "markClean"). api_none(typescript, "postcss.Node", "markClean").
 api_none(javascript, "postcss.Node", "markDirty"). api_none(typescript, "postcss.Node", "markDirty").
@@ -38,6 +46,8 @@ api_none(javascript, "postcss.Node", "rangeBy"). api_none(typescript, "postcss.N
 api_none(javascript, "postcss.Node", "remove"). api_none(typescript, "postcss.Node", "remove").
 api_none(javascript, "postcss.Node", "root"). api_none(typescript, "postcss.Node", "root").
 api_none(javascript, "postcss.Node", "toProxy"). api_none(typescript, "postcss.Node", "toProxy").
+api_none(javascript, "postcss.Processor", "normalize"). api_none(typescript, "postcss.Processor", "normalize").
+api_none(javascript, "postcss.Processor", "use"). api_none(typescript, "postcss.Processor", "use").
 api_none(javascript, "postcss.Result", "content"). api_none(typescript, "postcss.Result", "content").
 api_none(javascript, "postcss.Result", "toString"). api_none(typescript, "postcss.Result", "toString").
 api_none(javascript, "postcss.Result", "warnings"). api_none(typescript, "postcss.Result", "warnings").

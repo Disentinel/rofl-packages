@@ -3,6 +3,9 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
 -- the rows of the root "Package.K", the value `new` made.
+api_none(javascript, "@babel/helper-validator-identifier", "isIdentifierChar"). api_none(typescript, "@babel/helper-validator-identifier", "isIdentifierChar").
+api_none(javascript, "@babel/helper-validator-identifier", "isIdentifierName"). api_none(typescript, "@babel/helper-validator-identifier", "isIdentifierName").
+api_none(javascript, "@babel/helper-validator-identifier", "isIdentifierStart"). api_none(typescript, "@babel/helper-validator-identifier", "isIdentifierStart").
 api_none(javascript, "@babel/helper-validator-identifier", "isKeyword"). api_none(typescript, "@babel/helper-validator-identifier", "isKeyword").
 api_none(javascript, "@babel/helper-validator-identifier", "isReservedWord"). api_none(typescript, "@babel/helper-validator-identifier", "isReservedWord").
 api_none(javascript, "@babel/helper-validator-identifier", "isStrictBindOnlyReservedWord"). api_none(typescript, "@babel/helper-validator-identifier", "isStrictBindOnlyReservedWord").
