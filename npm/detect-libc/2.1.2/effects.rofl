@@ -5,19 +5,25 @@
 -- the rows of the root "Package.K", the value `new` made.
 api_effect(javascript, "detect-libc", "family", disk_read). api_effect(typescript, "detect-libc", "family", disk_read).
 api_effect(javascript, "detect-libc", "family", disk_write). api_effect(typescript, "detect-libc", "family", disk_write).
+api_effect(javascript, "detect-libc", "family", os_info). api_effect(typescript, "detect-libc", "family", os_info).
 api_effect(javascript, "detect-libc", "family", proc_spawn). api_effect(typescript, "detect-libc", "family", proc_spawn).
 api_effect(javascript, "detect-libc", "familySync", disk_read). api_effect(typescript, "detect-libc", "familySync", disk_read).
 api_effect(javascript, "detect-libc", "familySync", disk_write). api_effect(typescript, "detect-libc", "familySync", disk_write).
+api_effect(javascript, "detect-libc", "familySync", os_info). api_effect(typescript, "detect-libc", "familySync", os_info).
 api_effect(javascript, "detect-libc", "familySync", proc_spawn). api_effect(typescript, "detect-libc", "familySync", proc_spawn).
 api_effect(javascript, "detect-libc", "isNonGlibcLinux", disk_read). api_effect(typescript, "detect-libc", "isNonGlibcLinux", disk_read).
 api_effect(javascript, "detect-libc", "isNonGlibcLinux", disk_write). api_effect(typescript, "detect-libc", "isNonGlibcLinux", disk_write).
+api_effect(javascript, "detect-libc", "isNonGlibcLinux", os_info). api_effect(typescript, "detect-libc", "isNonGlibcLinux", os_info).
 api_effect(javascript, "detect-libc", "isNonGlibcLinux", proc_spawn). api_effect(typescript, "detect-libc", "isNonGlibcLinux", proc_spawn).
 api_effect(javascript, "detect-libc", "isNonGlibcLinuxSync", disk_read). api_effect(typescript, "detect-libc", "isNonGlibcLinuxSync", disk_read).
 api_effect(javascript, "detect-libc", "isNonGlibcLinuxSync", disk_write). api_effect(typescript, "detect-libc", "isNonGlibcLinuxSync", disk_write).
+api_effect(javascript, "detect-libc", "isNonGlibcLinuxSync", os_info). api_effect(typescript, "detect-libc", "isNonGlibcLinuxSync", os_info).
 api_effect(javascript, "detect-libc", "isNonGlibcLinuxSync", proc_spawn). api_effect(typescript, "detect-libc", "isNonGlibcLinuxSync", proc_spawn).
 api_effect(javascript, "detect-libc", "version", disk_read). api_effect(typescript, "detect-libc", "version", disk_read).
 api_effect(javascript, "detect-libc", "version", disk_write). api_effect(typescript, "detect-libc", "version", disk_write).
+api_effect(javascript, "detect-libc", "version", os_info). api_effect(typescript, "detect-libc", "version", os_info).
 api_effect(javascript, "detect-libc", "version", proc_spawn). api_effect(typescript, "detect-libc", "version", proc_spawn).
 api_effect(javascript, "detect-libc", "versionSync", disk_read). api_effect(typescript, "detect-libc", "versionSync", disk_read).
 api_effect(javascript, "detect-libc", "versionSync", disk_write). api_effect(typescript, "detect-libc", "versionSync", disk_write).
+api_effect(javascript, "detect-libc", "versionSync", os_info). api_effect(typescript, "detect-libc", "versionSync", os_info).
 api_effect(javascript, "detect-libc", "versionSync", proc_spawn). api_effect(typescript, "detect-libc", "versionSync", proc_spawn).
