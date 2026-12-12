@@ -4,8 +4,27 @@
 -- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
 -- the rows of the root "Package.K", the value `new` made.
 api_effect(javascript, "lru-cache", "LRUCache", stderr). api_effect(typescript, "lru-cache", "LRUCache", stderr).
+api_effect(javascript, "lru-cache.LRUCache", "clear", sleep). api_effect(typescript, "lru-cache.LRUCache", "clear", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "delete", sleep). api_effect(typescript, "lru-cache.LRUCache", "delete", sleep).
 api_effect(javascript, "lru-cache.LRUCache", "dump", clock). api_effect(typescript, "lru-cache.LRUCache", "dump", clock).
+api_effect(javascript, "lru-cache.LRUCache", "dump", sleep). api_effect(typescript, "lru-cache.LRUCache", "dump", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "entries", sleep). api_effect(typescript, "lru-cache.LRUCache", "entries", sleep).
 api_effect(javascript, "lru-cache.LRUCache", "fetch", sleep). api_effect(typescript, "lru-cache.LRUCache", "fetch", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "find", sleep). api_effect(typescript, "lru-cache.LRUCache", "find", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "forEach", sleep). api_effect(typescript, "lru-cache.LRUCache", "forEach", sleep).
 api_effect(javascript, "lru-cache.LRUCache", "forceFetch", sleep). api_effect(typescript, "lru-cache.LRUCache", "forceFetch", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "get", sleep). api_effect(typescript, "lru-cache.LRUCache", "get", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "has", sleep). api_effect(typescript, "lru-cache.LRUCache", "has", sleep).
 api_effect(javascript, "lru-cache.LRUCache", "info", clock). api_effect(typescript, "lru-cache.LRUCache", "info", clock).
+api_effect(javascript, "lru-cache.LRUCache", "keys", sleep). api_effect(typescript, "lru-cache.LRUCache", "keys", sleep).
 api_effect(javascript, "lru-cache.LRUCache", "load", clock). api_effect(typescript, "lru-cache.LRUCache", "load", clock).
+api_effect(javascript, "lru-cache.LRUCache", "load", sleep). api_effect(typescript, "lru-cache.LRUCache", "load", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "memo", sleep). api_effect(typescript, "lru-cache.LRUCache", "memo", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "peek", sleep). api_effect(typescript, "lru-cache.LRUCache", "peek", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "purgeStale", sleep). api_effect(typescript, "lru-cache.LRUCache", "purgeStale", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "rentries", sleep). api_effect(typescript, "lru-cache.LRUCache", "rentries", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "rforEach", sleep). api_effect(typescript, "lru-cache.LRUCache", "rforEach", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "rkeys", sleep). api_effect(typescript, "lru-cache.LRUCache", "rkeys", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "rvalues", sleep). api_effect(typescript, "lru-cache.LRUCache", "rvalues", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "set", sleep). api_effect(typescript, "lru-cache.LRUCache", "set", sleep).
+api_effect(javascript, "lru-cache.LRUCache", "values", sleep). api_effect(typescript, "lru-cache.LRUCache", "values", sleep).
