@@ -1,0 +1,11 @@
+-- written by rofl/scanners/npm_kb.py derive; do not edit. What the members of unicorn-magic 0.4.1 do outside the program,
+-- read by the JS model from the package's own code (rofl: domains/cs/software/code/js/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
+-- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "unicorn-magic", "delay", sleep). api_effect(typescript, "unicorn-magic", "delay", sleep).
+api_effect(javascript, "unicorn-magic", "execFileSync", proc_spawn). api_effect(typescript, "unicorn-magic", "execFileSync", proc_spawn).
+api_none(javascript, "unicorn-magic", "execFile"). api_none(typescript, "unicorn-magic", "execFile").
+api_none(javascript, "unicorn-magic", "rootDirectory"). api_none(typescript, "unicorn-magic", "rootDirectory").
+api_none(javascript, "unicorn-magic", "toPath"). api_none(typescript, "unicorn-magic", "toPath").
+api_none(javascript, "unicorn-magic", "traversePathUp"). api_none(typescript, "unicorn-magic", "traversePathUp").

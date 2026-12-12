@@ -9,6 +9,9 @@ pkg_depends(npm, "resolve", "1.22.14", "es-errors").
 pkg_depends(npm, "resolve", "1.22.14", "is-core-module").
 pkg_depends(npm, "resolve", "1.22.14", "path-parse").
 pkg_depends(npm, "resolve", "1.22.14", "supports-preserve-symlinks-flag").
+pkg_derived_with(npm, "resolve", "1.22.14", "es-errors/1.3.0/effects.rofl").
+pkg_derived_with(npm, "resolve", "1.22.14", "is-core-module/2.18.0/effects.rofl").
+pkg_derived_with(npm, "resolve", "1.22.14", "path-parse/1.0.7/effects.rofl").
 pkg_member(npm, "resolve", "1.22.14", "").
 pkg_member(npm, "resolve", "1.22.14", "isCore").
 pkg_member(npm, "resolve", "1.22.14", "sync").
@@ -16,7 +19,6 @@ pkg_open(npm, "resolve", "1.22.14", "", "array.prototype.map", "").
 pkg_open(npm, "resolve", "1.22.14", "", "es-errors", "").
 pkg_open(npm, "resolve", "1.22.14", "", "es-errors/type", "").
 pkg_open(npm, "resolve", "1.22.14", "", "is-core-module", "").
-pkg_open(npm, "resolve", "1.22.14", "", "path-parse", "").
 pkg_open(npm, "resolve", "1.22.14", "", "path.join", "slice").
 pkg_open(npm, "resolve", "1.22.14", "", "path.relative", "slice").
 pkg_open(npm, "resolve", "1.22.14", "", "path.resolve", "indexOf").
@@ -25,6 +27,5 @@ pkg_open(npm, "resolve", "1.22.14", "isCore", "is-core-module", "").
 pkg_open(npm, "resolve", "1.22.14", "sync", "es-errors", "").
 pkg_open(npm, "resolve", "1.22.14", "sync", "es-errors/type", "").
 pkg_open(npm, "resolve", "1.22.14", "sync", "is-core-module", "").
-pkg_open(npm, "resolve", "1.22.14", "sync", "path-parse", "").
 pkg_open(npm, "resolve", "1.22.14", "sync", "path.join", "indexOf").
 pkg_open(npm, "resolve", "1.22.14", "sync", "path.resolve", "indexOf").

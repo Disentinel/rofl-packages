@@ -1,0 +1,86 @@
+-- written by rofl/scanners/npm_kb.py osv; do not edit. What OSV (api.osv.dev) says of this package:
+-- osv_checked(npm, Name, LatestVersion, Advisories, Day), advisory(npm, Name, Id, Severity, Summary) (the GitHub
+-- database's rating, `unrated` where it has none), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced,
+-- Fixed) ("" not fixed, "<=V" last affected), affects_latest(npm, Name, Version, Id).
+osv_checked(npm, "fast-uri", "4.2.4", 17, 20261212).
+advisory(npm, "fast-uri", "GHSA-333x-w4r6-6crp", low, "fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references").
+advisory_alias("GHSA-333x-w4r6-6crp", "CVE-2026-110725").
+advisory_range("GHSA-333x-w4r6-6crp", "fast-uri", "0", "2.4.8").
+advisory_range("GHSA-333x-w4r6-6crp", "fast-uri", "3.0.0", "3.1.9").
+advisory_range("GHSA-333x-w4r6-6crp", "fast-uri", "4.0.0", "4.2.3").
+advisory(npm, "fast-uri", "GHSA-4c8g-83qw-93j6", high, "fast-uri vulnerable to host confusion via failed IDN canonicalization").
+advisory_alias("GHSA-4c8g-83qw-93j6", "CVE-2026-13676").
+advisory_range("GHSA-4c8g-83qw-93j6", "fast-uri", "4.0.0", "4.0.1").
+advisory_range("GHSA-4c8g-83qw-93j6", "fast-uri", "3.0.0", "3.1.3").
+advisory_range("GHSA-4c8g-83qw-93j6", "fast-uri", "2.3.1", "2.4.2").
+advisory(npm, "fast-uri", "GHSA-58mr-gqgx-xq4g", high, "fast-uri vulnerable to host confusion via an unclosed bracket in the URI authority").
+advisory_alias("GHSA-58mr-gqgx-xq4g", "CVE-2026-84394").
+advisory_range("GHSA-58mr-gqgx-xq4g", "fast-uri", "2.4.5", "2.4.6").
+advisory_range("GHSA-58mr-gqgx-xq4g", "fast-uri", "3.1.6", "3.1.7").
+advisory_range("GHSA-58mr-gqgx-xq4g", "fast-uri", "4.1.3", "4.1.4").
+advisory(npm, "fast-uri", "GHSA-5jgf-p345-68v8", high, "fast-uri vulnerable to host confusion via skipped IDN canonicalization on scheme-relative references").
+advisory_alias("GHSA-5jgf-p345-68v8", "CVE-2026-75931").
+advisory_range("GHSA-5jgf-p345-68v8", "fast-uri", "2.4.2", "2.4.5").
+advisory_range("GHSA-5jgf-p345-68v8", "fast-uri", "3.1.3", "3.1.6").
+advisory_range("GHSA-5jgf-p345-68v8", "fast-uri", "4.0.1", "4.1.3").
+advisory(npm, "fast-uri", "GHSA-7p8r-x3mc-p8w7", high, "fast-uri vulnerable to host confusion via backslash authority introducer").
+advisory_alias("GHSA-7p8r-x3mc-p8w7", "CVE-2026-18446").
+advisory_range("GHSA-7p8r-x3mc-p8w7", "fast-uri", "0", "2.4.4").
+advisory_range("GHSA-7p8r-x3mc-p8w7", "fast-uri", "3.0.0", "3.1.5").
+advisory_range("GHSA-7p8r-x3mc-p8w7", "fast-uri", "4.0.0", "4.1.2").
+advisory(npm, "fast-uri", "GHSA-f65p-4m7j-42xc", high, "fast-uri vulnerable to server-side request forgery via malformed IPv6 normalization").
+advisory_alias("GHSA-f65p-4m7j-42xc", "CVE-2026-75975").
+advisory_range("GHSA-f65p-4m7j-42xc", "fast-uri", "2.3.1", "2.4.5").
+advisory_range("GHSA-f65p-4m7j-42xc", "fast-uri", "3.0.0", "3.1.6").
+advisory_range("GHSA-f65p-4m7j-42xc", "fast-uri", "4.0.0", "4.1.3").
+advisory(npm, "fast-uri", "GHSA-fph4-wmhf-6fwf", high, "fast-uri vulnerable to server-side request forgery via repeated hostname percent-decoding").
+advisory_alias("GHSA-fph4-wmhf-6fwf", "CVE-2026-75899").
+advisory_range("GHSA-fph4-wmhf-6fwf", "fast-uri", "2.4.1", "2.4.5").
+advisory_range("GHSA-fph4-wmhf-6fwf", "fast-uri", "3.1.2", "3.1.6").
+advisory_range("GHSA-fph4-wmhf-6fwf", "fast-uri", "4.0.0", "4.1.3").
+advisory(npm, "fast-uri", "GHSA-hrr3-gc8f-f4qj", moderate, "fast-uri vulnerable to inconsistent host case normalization via percent-encoded octets").
+advisory_alias("GHSA-hrr3-gc8f-f4qj", "CVE-2026-86472").
+advisory_range("GHSA-hrr3-gc8f-f4qj", "fast-uri", "0", "2.4.7").
+advisory_range("GHSA-hrr3-gc8f-f4qj", "fast-uri", "3.0.0", "3.1.8").
+advisory_range("GHSA-hrr3-gc8f-f4qj", "fast-uri", "4.0.0", "4.1.5").
+advisory(npm, "fast-uri", "GHSA-jqff-g426-hqxp", high, "fast-uri vulnerable to host confusion via percent-encoded scheme normalization").
+advisory_alias("GHSA-jqff-g426-hqxp", "CVE-2026-76172").
+advisory_range("GHSA-jqff-g426-hqxp", "fast-uri", "2.3.1", "2.4.5").
+advisory_range("GHSA-jqff-g426-hqxp", "fast-uri", "3.0.0", "3.1.6").
+advisory_range("GHSA-jqff-g426-hqxp", "fast-uri", "4.0.0", "4.1.3").
+advisory(npm, "fast-uri", "GHSA-jvvf-x445-j334", moderate, "fast-uri vulnerable to mailto header injection via percent-encoded field-name desynchronization").
+advisory_alias("GHSA-jvvf-x445-j334", "CVE-2026-86818").
+advisory_range("GHSA-jvvf-x445-j334", "fast-uri", "4.1.3", "4.1.5").
+advisory(npm, "fast-uri", "GHSA-q3j6-qgpj-74h6", high, "fast-uri vulnerable to path traversal via percent-encoded dot segments").
+advisory_alias("GHSA-q3j6-qgpj-74h6", "CVE-2026-6321").
+advisory_range("GHSA-q3j6-qgpj-74h6", "fast-uri", "3.0.0", "3.1.1").
+advisory_range("GHSA-q3j6-qgpj-74h6", "fast-uri", "0", "2.4.1").
+advisory(npm, "fast-uri", "GHSA-qw65-cvwx-89v3", high, "fast-uri vulnerable to authority injection via an unvalidated port in serialize").
+advisory_alias("GHSA-qw65-cvwx-89v3", "CVE-2026-84292").
+advisory_range("GHSA-qw65-cvwx-89v3", "fast-uri", "0", "2.4.6").
+advisory_range("GHSA-qw65-cvwx-89v3", "fast-uri", "3.0.0", "3.1.7").
+advisory_range("GHSA-qw65-cvwx-89v3", "fast-uri", "4.0.0", "4.1.4").
+advisory(npm, "fast-uri", "GHSA-v2hh-gcrm-f6hx", high, "fast-uri vulnerable to host confusion via literal backslash authority delimiter").
+advisory_alias("GHSA-v2hh-gcrm-f6hx", "CVE-2026-16221").
+advisory_range("GHSA-v2hh-gcrm-f6hx", "fast-uri", "2.3.1", "2.4.3").
+advisory_range("GHSA-v2hh-gcrm-f6hx", "fast-uri", "3.0.0", "3.1.4").
+advisory_range("GHSA-v2hh-gcrm-f6hx", "fast-uri", "4.0.0", "4.1.1").
+advisory(npm, "fast-uri", "GHSA-v39h-62p7-jpjc", high, "fast-uri vulnerable to host confusion via percent-encoded authority delimiters").
+advisory_alias("GHSA-v39h-62p7-jpjc", "CVE-2026-6322").
+advisory_range("GHSA-v39h-62p7-jpjc", "fast-uri", "3.0.0", "3.1.2").
+advisory_range("GHSA-v39h-62p7-jpjc", "fast-uri", "0", "2.4.1").
+advisory(npm, "fast-uri", "GHSA-w74x-v6f9-j3xg", moderate, "fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding").
+advisory_alias("GHSA-w74x-v6f9-j3xg", "CVE-2026-110306").
+advisory_range("GHSA-w74x-v6f9-j3xg", "fast-uri", "0", "2.4.8").
+advisory_range("GHSA-w74x-v6f9-j3xg", "fast-uri", "3.0.0", "3.1.9").
+advisory_range("GHSA-w74x-v6f9-j3xg", "fast-uri", "4.0.0", "4.2.3").
+advisory(npm, "fast-uri", "GHSA-wjr9-j795-jxcr", moderate, "fast-uri vulnerable to host confusion via unchecked WHATWG host canonicalization").
+advisory_alias("GHSA-wjr9-j795-jxcr", "CVE-2026-110180").
+advisory_range("GHSA-wjr9-j795-jxcr", "fast-uri", "2.4.2", "2.4.8").
+advisory_range("GHSA-wjr9-j795-jxcr", "fast-uri", "3.1.3", "3.1.9").
+advisory_range("GHSA-wjr9-j795-jxcr", "fast-uri", "4.0.1", "4.2.3").
+advisory(npm, "fast-uri", "GHSA-xhq7-xmqj-769h", low, "fast-uri vulnerable to improper path equivalence in relative reference normalization").
+advisory_alias("GHSA-xhq7-xmqj-769h", "CVE-2026-110095").
+advisory_range("GHSA-xhq7-xmqj-769h", "fast-uri", "0", "2.4.8").
+advisory_range("GHSA-xhq7-xmqj-769h", "fast-uri", "3.0.0", "3.1.9").
+advisory_range("GHSA-xhq7-xmqj-769h", "fast-uri", "4.0.0", "4.2.3").

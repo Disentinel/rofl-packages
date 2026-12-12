@@ -4,16 +4,16 @@
 -- was read with; pkg_open(npm, Name, Version, Member, Root, Key): the outside call no row says that keeps the
 -- member open; pkg_unplaced(npm, Name, Version, Member, File, Line): a call the model could not place;
 -- pkg_load_effect: what loading the entry does; pkg_no_entry: no JS entry (types or a binary only).
-pkg_derived(npm, "https-proxy-agent", "9.1.0", "dist/index.js", 3, 0, 20261212).
+pkg_derived(npm, "https-proxy-agent", "9.1.0", "dist/index.js", 3, 1, 20261212).
 pkg_depends(npm, "https-proxy-agent", "9.1.0", "agent-base").
 pkg_depends(npm, "https-proxy-agent", "9.1.0", "debug").
 pkg_depends(npm, "https-proxy-agent", "9.1.0", "proxy-agent-negotiate").
 pkg_derived_with(npm, "https-proxy-agent", "9.1.0", "agent-base/9.0.0/effects.rofl").
 pkg_derived_with(npm, "https-proxy-agent", "9.1.0", "debug/4.4.3/effects.rofl").
+pkg_derived_with(npm, "https-proxy-agent", "9.1.0", "proxy-agent-negotiate/1.1.0/effects.rofl").
 pkg_member(npm, "https-proxy-agent", "9.1.0", "HttpsProxyAgent").
 pkg_member(npm, "https-proxy-agent", "9.1.0", "HttpsProxyAgent._connectWithAuth").
 pkg_member(npm, "https-proxy-agent", "9.1.0", "HttpsProxyAgent.connect").
-pkg_open(npm, "https-proxy-agent", "9.1.0", "HttpsProxyAgent", "proxy-agent-negotiate", "createNegotiateAuth").
 pkg_open(npm, "https-proxy-agent", "9.1.0", "HttpsProxyAgent._connectWithAuth", "net.connect", "destroy").
 pkg_open(npm, "https-proxy-agent", "9.1.0", "HttpsProxyAgent._connectWithAuth", "net.connect", "on").
 pkg_open(npm, "https-proxy-agent", "9.1.0", "HttpsProxyAgent._connectWithAuth", "net.connect", "once").
