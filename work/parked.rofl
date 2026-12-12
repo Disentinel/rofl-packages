@@ -9,3 +9,6 @@ parked(model, "js-yaml dist/js-yaml.cjs.js", "tag.resolve/represent/construct...
 parked(model, "undici lib/handler/redirect-handler.js", "this.handler.onResponseData?.(...): the caller's handler, as in retry-handler.js").
 parked(model, "ws lib/websocket.js", "this._socket.pause()/resume(): the socket setSocket is handed (http's upgrade socket or the caller's), not one ws makes").
 parked(model, "source-map lib/util.js", "str.indexOf(...) on the caller's string and rootURL.pathname.split('/').map(...) where rootURL is the caller's string or a URL by the order of assignments (thread «Учесть порядок присваиваний в JS-модели»)").
+parked(model, "debug src/common.js", "createDebug.useColors()/save()/enable(): `createDebug[key] = env[key]` copies the members of the platform's module (node.js or browser.js) by a key read at run time").
+parked(model, "undici lib/mock/mock-agent.js", "this[kClients] = agent[kClients]: the Map an agent handed in holds (a symbol imported from core/symbols.js and the caller's agent)").
+parked(model, "ws lib/receiver.js", "dst.set(buf) on Buffer.allocUnsafeSlow(n): a Buffer is a node value the scan of lib.dom does not type; giving Buffer factories a value of their own made axios see Buffer.from where a reassigned variable once held it (on, pipe), so it waits for Buffer's own instance surface and the order of assignments").
