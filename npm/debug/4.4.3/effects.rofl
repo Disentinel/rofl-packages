@@ -5,6 +5,8 @@
 -- the rows of the root "Package.K", the value `new` made.
 api_effect(javascript, "debug", "destroy", stderr). api_effect(typescript, "debug", "destroy", stderr).
 api_effect(javascript, "debug", "formatArgs", clock). api_effect(typescript, "debug", "formatArgs", clock).
+api_effect(javascript, "debug", "log", stderr). api_effect(typescript, "debug", "log", stderr).
+api_effect(javascript, "debug", "useColors", os_info). api_effect(typescript, "debug", "useColors", os_info).
 api_none(javascript, "debug", "coerce"). api_none(typescript, "debug", "coerce").
 api_none(javascript, "debug", "enabled"). api_none(typescript, "debug", "enabled").
 api_none(javascript, "debug", "init"). api_none(typescript, "debug", "init").

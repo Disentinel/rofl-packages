@@ -5,5 +5,8 @@
 -- the rows of the root "Package.K", the value `new` made.
 api_effect(javascript, "resolve", "", clock). api_effect(typescript, "resolve", "", clock).
 api_effect(javascript, "resolve", "", disk_meta). api_effect(typescript, "resolve", "", disk_meta).
+api_effect(javascript, "resolve", "", os_info). api_effect(typescript, "resolve", "", os_info).
 api_effect(javascript, "resolve", "", stderr). api_effect(typescript, "resolve", "", stderr).
 api_effect(javascript, "resolve", "", stdout). api_effect(typescript, "resolve", "", stdout).
+api_effect(javascript, "resolve", "sync", disk_meta). api_effect(typescript, "resolve", "sync", disk_meta).
+api_effect(javascript, "resolve", "sync", os_info). api_effect(typescript, "resolve", "sync", os_info).

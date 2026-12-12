@@ -3,60 +3,143 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
 -- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "commander.Command", "_callParseArg", os_info). api_effect(typescript, "commander.Command", "_callParseArg", os_info).
 api_effect(javascript, "commander.Command", "_callParseArg", proc_exit). api_effect(typescript, "commander.Command", "_callParseArg", proc_exit).
+api_effect(javascript, "commander.Command", "_callParseArg", stderr). api_effect(typescript, "commander.Command", "_callParseArg", stderr).
+api_effect(javascript, "commander.Command", "_callParseArg", stdout). api_effect(typescript, "commander.Command", "_callParseArg", stdout).
 api_effect(javascript, "commander.Command", "_chainOrCall", disk_meta). api_effect(typescript, "commander.Command", "_chainOrCall", disk_meta).
 api_effect(javascript, "commander.Command", "_chainOrCall", disk_read). api_effect(typescript, "commander.Command", "_chainOrCall", disk_read).
+api_effect(javascript, "commander.Command", "_chainOrCall", os_info). api_effect(typescript, "commander.Command", "_chainOrCall", os_info).
 api_effect(javascript, "commander.Command", "_chainOrCall", proc_exit). api_effect(typescript, "commander.Command", "_chainOrCall", proc_exit).
 api_effect(javascript, "commander.Command", "_chainOrCall", proc_spawn). api_effect(typescript, "commander.Command", "_chainOrCall", proc_spawn).
+api_effect(javascript, "commander.Command", "_chainOrCall", stderr). api_effect(typescript, "commander.Command", "_chainOrCall", stderr).
+api_effect(javascript, "commander.Command", "_chainOrCall", stdout). api_effect(typescript, "commander.Command", "_chainOrCall", stdout).
 api_effect(javascript, "commander.Command", "_chainOrCallHooks", disk_meta). api_effect(typescript, "commander.Command", "_chainOrCallHooks", disk_meta).
 api_effect(javascript, "commander.Command", "_chainOrCallHooks", disk_read). api_effect(typescript, "commander.Command", "_chainOrCallHooks", disk_read).
+api_effect(javascript, "commander.Command", "_chainOrCallHooks", os_info). api_effect(typescript, "commander.Command", "_chainOrCallHooks", os_info).
 api_effect(javascript, "commander.Command", "_chainOrCallHooks", proc_exit). api_effect(typescript, "commander.Command", "_chainOrCallHooks", proc_exit).
 api_effect(javascript, "commander.Command", "_chainOrCallHooks", proc_spawn). api_effect(typescript, "commander.Command", "_chainOrCallHooks", proc_spawn).
+api_effect(javascript, "commander.Command", "_chainOrCallHooks", stderr). api_effect(typescript, "commander.Command", "_chainOrCallHooks", stderr).
+api_effect(javascript, "commander.Command", "_chainOrCallHooks", stdout). api_effect(typescript, "commander.Command", "_chainOrCallHooks", stdout).
+api_effect(javascript, "commander.Command", "_checkForConflictingLocalOptions", os_info). api_effect(typescript, "commander.Command", "_checkForConflictingLocalOptions", os_info).
 api_effect(javascript, "commander.Command", "_checkForConflictingLocalOptions", proc_exit). api_effect(typescript, "commander.Command", "_checkForConflictingLocalOptions", proc_exit).
+api_effect(javascript, "commander.Command", "_checkForConflictingLocalOptions", stderr). api_effect(typescript, "commander.Command", "_checkForConflictingLocalOptions", stderr).
+api_effect(javascript, "commander.Command", "_checkForConflictingLocalOptions", stdout). api_effect(typescript, "commander.Command", "_checkForConflictingLocalOptions", stdout).
+api_effect(javascript, "commander.Command", "_checkForConflictingOptions", os_info). api_effect(typescript, "commander.Command", "_checkForConflictingOptions", os_info).
 api_effect(javascript, "commander.Command", "_checkForConflictingOptions", proc_exit). api_effect(typescript, "commander.Command", "_checkForConflictingOptions", proc_exit).
+api_effect(javascript, "commander.Command", "_checkForConflictingOptions", stderr). api_effect(typescript, "commander.Command", "_checkForConflictingOptions", stderr).
+api_effect(javascript, "commander.Command", "_checkForConflictingOptions", stdout). api_effect(typescript, "commander.Command", "_checkForConflictingOptions", stdout).
 api_effect(javascript, "commander.Command", "_checkForMissingExecutable", disk_meta). api_effect(typescript, "commander.Command", "_checkForMissingExecutable", disk_meta).
+api_effect(javascript, "commander.Command", "_checkForMissingMandatoryOptions", os_info). api_effect(typescript, "commander.Command", "_checkForMissingMandatoryOptions", os_info).
 api_effect(javascript, "commander.Command", "_checkForMissingMandatoryOptions", proc_exit). api_effect(typescript, "commander.Command", "_checkForMissingMandatoryOptions", proc_exit).
+api_effect(javascript, "commander.Command", "_checkForMissingMandatoryOptions", stderr). api_effect(typescript, "commander.Command", "_checkForMissingMandatoryOptions", stderr).
+api_effect(javascript, "commander.Command", "_checkForMissingMandatoryOptions", stdout). api_effect(typescript, "commander.Command", "_checkForMissingMandatoryOptions", stdout).
+api_effect(javascript, "commander.Command", "_checkNumberOfArguments", os_info). api_effect(typescript, "commander.Command", "_checkNumberOfArguments", os_info).
 api_effect(javascript, "commander.Command", "_checkNumberOfArguments", proc_exit). api_effect(typescript, "commander.Command", "_checkNumberOfArguments", proc_exit).
+api_effect(javascript, "commander.Command", "_checkNumberOfArguments", stderr). api_effect(typescript, "commander.Command", "_checkNumberOfArguments", stderr).
+api_effect(javascript, "commander.Command", "_checkNumberOfArguments", stdout). api_effect(typescript, "commander.Command", "_checkNumberOfArguments", stdout).
+api_effect(javascript, "commander.Command", "_conflictingOption", os_info). api_effect(typescript, "commander.Command", "_conflictingOption", os_info).
 api_effect(javascript, "commander.Command", "_conflictingOption", proc_exit). api_effect(typescript, "commander.Command", "_conflictingOption", proc_exit).
+api_effect(javascript, "commander.Command", "_conflictingOption", stderr). api_effect(typescript, "commander.Command", "_conflictingOption", stderr).
+api_effect(javascript, "commander.Command", "_conflictingOption", stdout). api_effect(typescript, "commander.Command", "_conflictingOption", stdout).
 api_effect(javascript, "commander.Command", "_dispatchHelpCommand", disk_meta). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", disk_meta).
 api_effect(javascript, "commander.Command", "_dispatchHelpCommand", disk_read). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", disk_read).
+api_effect(javascript, "commander.Command", "_dispatchHelpCommand", os_info). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", os_info).
 api_effect(javascript, "commander.Command", "_dispatchHelpCommand", proc_exit). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", proc_exit).
 api_effect(javascript, "commander.Command", "_dispatchHelpCommand", proc_spawn). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", proc_spawn).
+api_effect(javascript, "commander.Command", "_dispatchHelpCommand", stderr). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", stderr).
+api_effect(javascript, "commander.Command", "_dispatchHelpCommand", stdout). api_effect(typescript, "commander.Command", "_dispatchHelpCommand", stdout).
 api_effect(javascript, "commander.Command", "_dispatchSubcommand", disk_meta). api_effect(typescript, "commander.Command", "_dispatchSubcommand", disk_meta).
 api_effect(javascript, "commander.Command", "_dispatchSubcommand", disk_read). api_effect(typescript, "commander.Command", "_dispatchSubcommand", disk_read).
+api_effect(javascript, "commander.Command", "_dispatchSubcommand", os_info). api_effect(typescript, "commander.Command", "_dispatchSubcommand", os_info).
 api_effect(javascript, "commander.Command", "_dispatchSubcommand", proc_exit). api_effect(typescript, "commander.Command", "_dispatchSubcommand", proc_exit).
 api_effect(javascript, "commander.Command", "_dispatchSubcommand", proc_spawn). api_effect(typescript, "commander.Command", "_dispatchSubcommand", proc_spawn).
+api_effect(javascript, "commander.Command", "_dispatchSubcommand", stderr). api_effect(typescript, "commander.Command", "_dispatchSubcommand", stderr).
+api_effect(javascript, "commander.Command", "_dispatchSubcommand", stdout). api_effect(typescript, "commander.Command", "_dispatchSubcommand", stdout).
+api_effect(javascript, "commander.Command", "_excessArguments", os_info). api_effect(typescript, "commander.Command", "_excessArguments", os_info).
 api_effect(javascript, "commander.Command", "_excessArguments", proc_exit). api_effect(typescript, "commander.Command", "_excessArguments", proc_exit).
+api_effect(javascript, "commander.Command", "_excessArguments", stderr). api_effect(typescript, "commander.Command", "_excessArguments", stderr).
+api_effect(javascript, "commander.Command", "_excessArguments", stdout). api_effect(typescript, "commander.Command", "_excessArguments", stdout).
 api_effect(javascript, "commander.Command", "_executeSubCommand", disk_meta). api_effect(typescript, "commander.Command", "_executeSubCommand", disk_meta).
 api_effect(javascript, "commander.Command", "_executeSubCommand", disk_read). api_effect(typescript, "commander.Command", "_executeSubCommand", disk_read).
+api_effect(javascript, "commander.Command", "_executeSubCommand", os_info). api_effect(typescript, "commander.Command", "_executeSubCommand", os_info).
 api_effect(javascript, "commander.Command", "_executeSubCommand", proc_exit). api_effect(typescript, "commander.Command", "_executeSubCommand", proc_exit).
 api_effect(javascript, "commander.Command", "_executeSubCommand", proc_spawn). api_effect(typescript, "commander.Command", "_executeSubCommand", proc_spawn).
+api_effect(javascript, "commander.Command", "_executeSubCommand", stderr). api_effect(typescript, "commander.Command", "_executeSubCommand", stderr).
+api_effect(javascript, "commander.Command", "_executeSubCommand", stdout). api_effect(typescript, "commander.Command", "_executeSubCommand", stdout).
 api_effect(javascript, "commander.Command", "_exit", proc_exit). api_effect(typescript, "commander.Command", "_exit", proc_exit).
+api_effect(javascript, "commander.Command", "_getOutputContext", os_info). api_effect(typescript, "commander.Command", "_getOutputContext", os_info).
+api_effect(javascript, "commander.Command", "_outputHelpIfRequested", os_info). api_effect(typescript, "commander.Command", "_outputHelpIfRequested", os_info).
 api_effect(javascript, "commander.Command", "_outputHelpIfRequested", proc_exit). api_effect(typescript, "commander.Command", "_outputHelpIfRequested", proc_exit).
+api_effect(javascript, "commander.Command", "_outputHelpIfRequested", stderr). api_effect(typescript, "commander.Command", "_outputHelpIfRequested", stderr).
+api_effect(javascript, "commander.Command", "_outputHelpIfRequested", stdout). api_effect(typescript, "commander.Command", "_outputHelpIfRequested", stdout).
 api_effect(javascript, "commander.Command", "_parseCommand", disk_meta). api_effect(typescript, "commander.Command", "_parseCommand", disk_meta).
 api_effect(javascript, "commander.Command", "_parseCommand", disk_read). api_effect(typescript, "commander.Command", "_parseCommand", disk_read).
+api_effect(javascript, "commander.Command", "_parseCommand", os_info). api_effect(typescript, "commander.Command", "_parseCommand", os_info).
 api_effect(javascript, "commander.Command", "_parseCommand", proc_exit). api_effect(typescript, "commander.Command", "_parseCommand", proc_exit).
 api_effect(javascript, "commander.Command", "_parseCommand", proc_spawn). api_effect(typescript, "commander.Command", "_parseCommand", proc_spawn).
+api_effect(javascript, "commander.Command", "_parseCommand", stderr). api_effect(typescript, "commander.Command", "_parseCommand", stderr).
+api_effect(javascript, "commander.Command", "_parseCommand", stdout). api_effect(typescript, "commander.Command", "_parseCommand", stdout).
+api_effect(javascript, "commander.Command", "_processArguments", os_info). api_effect(typescript, "commander.Command", "_processArguments", os_info).
 api_effect(javascript, "commander.Command", "_processArguments", proc_exit). api_effect(typescript, "commander.Command", "_processArguments", proc_exit).
+api_effect(javascript, "commander.Command", "_processArguments", stderr). api_effect(typescript, "commander.Command", "_processArguments", stderr).
+api_effect(javascript, "commander.Command", "_processArguments", stdout). api_effect(typescript, "commander.Command", "_processArguments", stdout).
+api_effect(javascript, "commander.Command", "error", os_info). api_effect(typescript, "commander.Command", "error", os_info).
 api_effect(javascript, "commander.Command", "error", proc_exit). api_effect(typescript, "commander.Command", "error", proc_exit).
+api_effect(javascript, "commander.Command", "error", stderr). api_effect(typescript, "commander.Command", "error", stderr).
+api_effect(javascript, "commander.Command", "error", stdout). api_effect(typescript, "commander.Command", "error", stdout).
+api_effect(javascript, "commander.Command", "help", os_info). api_effect(typescript, "commander.Command", "help", os_info).
 api_effect(javascript, "commander.Command", "help", proc_exit). api_effect(typescript, "commander.Command", "help", proc_exit).
+api_effect(javascript, "commander.Command", "help", stderr). api_effect(typescript, "commander.Command", "help", stderr).
+api_effect(javascript, "commander.Command", "help", stdout). api_effect(typescript, "commander.Command", "help", stdout).
+api_effect(javascript, "commander.Command", "helpInformation", os_info). api_effect(typescript, "commander.Command", "helpInformation", os_info).
+api_effect(javascript, "commander.Command", "missingArgument", os_info). api_effect(typescript, "commander.Command", "missingArgument", os_info).
 api_effect(javascript, "commander.Command", "missingArgument", proc_exit). api_effect(typescript, "commander.Command", "missingArgument", proc_exit).
+api_effect(javascript, "commander.Command", "missingArgument", stderr). api_effect(typescript, "commander.Command", "missingArgument", stderr).
+api_effect(javascript, "commander.Command", "missingArgument", stdout). api_effect(typescript, "commander.Command", "missingArgument", stdout).
+api_effect(javascript, "commander.Command", "missingMandatoryOptionValue", os_info). api_effect(typescript, "commander.Command", "missingMandatoryOptionValue", os_info).
 api_effect(javascript, "commander.Command", "missingMandatoryOptionValue", proc_exit). api_effect(typescript, "commander.Command", "missingMandatoryOptionValue", proc_exit).
+api_effect(javascript, "commander.Command", "missingMandatoryOptionValue", stderr). api_effect(typescript, "commander.Command", "missingMandatoryOptionValue", stderr).
+api_effect(javascript, "commander.Command", "missingMandatoryOptionValue", stdout). api_effect(typescript, "commander.Command", "missingMandatoryOptionValue", stdout).
+api_effect(javascript, "commander.Command", "optionMissingArgument", os_info). api_effect(typescript, "commander.Command", "optionMissingArgument", os_info).
 api_effect(javascript, "commander.Command", "optionMissingArgument", proc_exit). api_effect(typescript, "commander.Command", "optionMissingArgument", proc_exit).
+api_effect(javascript, "commander.Command", "optionMissingArgument", stderr). api_effect(typescript, "commander.Command", "optionMissingArgument", stderr).
+api_effect(javascript, "commander.Command", "optionMissingArgument", stdout). api_effect(typescript, "commander.Command", "optionMissingArgument", stdout).
+api_effect(javascript, "commander.Command", "outputHelp", os_info). api_effect(typescript, "commander.Command", "outputHelp", os_info).
+api_effect(javascript, "commander.Command", "outputHelp", stderr). api_effect(typescript, "commander.Command", "outputHelp", stderr).
+api_effect(javascript, "commander.Command", "outputHelp", stdout). api_effect(typescript, "commander.Command", "outputHelp", stdout).
 api_effect(javascript, "commander.Command", "parse", disk_meta). api_effect(typescript, "commander.Command", "parse", disk_meta).
 api_effect(javascript, "commander.Command", "parse", disk_read). api_effect(typescript, "commander.Command", "parse", disk_read).
+api_effect(javascript, "commander.Command", "parse", os_info). api_effect(typescript, "commander.Command", "parse", os_info).
 api_effect(javascript, "commander.Command", "parse", proc_exit). api_effect(typescript, "commander.Command", "parse", proc_exit).
 api_effect(javascript, "commander.Command", "parse", proc_spawn). api_effect(typescript, "commander.Command", "parse", proc_spawn).
+api_effect(javascript, "commander.Command", "parse", stderr). api_effect(typescript, "commander.Command", "parse", stderr).
+api_effect(javascript, "commander.Command", "parse", stdout). api_effect(typescript, "commander.Command", "parse", stdout).
 api_effect(javascript, "commander.Command", "parseAsync", disk_meta). api_effect(typescript, "commander.Command", "parseAsync", disk_meta).
 api_effect(javascript, "commander.Command", "parseAsync", disk_read). api_effect(typescript, "commander.Command", "parseAsync", disk_read).
+api_effect(javascript, "commander.Command", "parseAsync", os_info). api_effect(typescript, "commander.Command", "parseAsync", os_info).
 api_effect(javascript, "commander.Command", "parseAsync", proc_exit). api_effect(typescript, "commander.Command", "parseAsync", proc_exit).
 api_effect(javascript, "commander.Command", "parseAsync", proc_spawn). api_effect(typescript, "commander.Command", "parseAsync", proc_spawn).
+api_effect(javascript, "commander.Command", "parseAsync", stderr). api_effect(typescript, "commander.Command", "parseAsync", stderr).
+api_effect(javascript, "commander.Command", "parseAsync", stdout). api_effect(typescript, "commander.Command", "parseAsync", stdout).
+api_effect(javascript, "commander.Command", "parseOptions", os_info). api_effect(typescript, "commander.Command", "parseOptions", os_info).
 api_effect(javascript, "commander.Command", "parseOptions", proc_exit). api_effect(typescript, "commander.Command", "parseOptions", proc_exit).
+api_effect(javascript, "commander.Command", "parseOptions", stderr). api_effect(typescript, "commander.Command", "parseOptions", stderr).
+api_effect(javascript, "commander.Command", "parseOptions", stdout). api_effect(typescript, "commander.Command", "parseOptions", stdout).
+api_effect(javascript, "commander.Command", "unknownCommand", os_info). api_effect(typescript, "commander.Command", "unknownCommand", os_info).
 api_effect(javascript, "commander.Command", "unknownCommand", proc_exit). api_effect(typescript, "commander.Command", "unknownCommand", proc_exit).
+api_effect(javascript, "commander.Command", "unknownCommand", stderr). api_effect(typescript, "commander.Command", "unknownCommand", stderr).
+api_effect(javascript, "commander.Command", "unknownCommand", stdout). api_effect(typescript, "commander.Command", "unknownCommand", stdout).
+api_effect(javascript, "commander.Command", "unknownOption", os_info). api_effect(typescript, "commander.Command", "unknownOption", os_info).
 api_effect(javascript, "commander.Command", "unknownOption", proc_exit). api_effect(typescript, "commander.Command", "unknownOption", proc_exit).
+api_effect(javascript, "commander.Command", "unknownOption", stderr). api_effect(typescript, "commander.Command", "unknownOption", stderr).
+api_effect(javascript, "commander.Command", "unknownOption", stdout). api_effect(typescript, "commander.Command", "unknownOption", stdout).
 api_none(javascript, "commander", "Argument"). api_none(typescript, "commander", "Argument").
 api_none(javascript, "commander", "Command"). api_none(typescript, "commander", "Command").
+api_none(javascript, "commander", "CommanderError"). api_none(typescript, "commander", "CommanderError").
 api_none(javascript, "commander", "Help"). api_none(typescript, "commander", "Help").
+api_none(javascript, "commander", "InvalidArgumentError"). api_none(typescript, "commander", "InvalidArgumentError").
+api_none(javascript, "commander", "InvalidOptionArgumentError"). api_none(typescript, "commander", "InvalidOptionArgumentError").
 api_none(javascript, "commander", "Option"). api_none(typescript, "commander", "Option").
 api_none(javascript, "commander", "createArgument"). api_none(typescript, "commander", "createArgument").
 api_none(javascript, "commander", "createCommand"). api_none(typescript, "commander", "createCommand").
@@ -81,6 +164,7 @@ api_none(javascript, "commander.Command", "_optionEx"). api_none(typescript, "co
 api_none(javascript, "commander.Command", "_parseOptionsEnv"). api_none(typescript, "commander.Command", "_parseOptionsEnv").
 api_none(javascript, "commander.Command", "_parseOptionsImplied"). api_none(typescript, "commander.Command", "_parseOptionsImplied").
 api_none(javascript, "commander.Command", "_prepareForParse"). api_none(typescript, "commander.Command", "_prepareForParse").
+api_none(javascript, "commander.Command", "_prepareUserArgs"). api_none(typescript, "commander.Command", "_prepareUserArgs").
 api_none(javascript, "commander.Command", "_registerCommand"). api_none(typescript, "commander.Command", "_registerCommand").
 api_none(javascript, "commander.Command", "_registerOption"). api_none(typescript, "commander.Command", "_registerOption").
 api_none(javascript, "commander.Command", "action"). api_none(typescript, "commander.Command", "action").
@@ -117,6 +201,7 @@ api_none(javascript, "commander.Command", "helpGroup"). api_none(typescript, "co
 api_none(javascript, "commander.Command", "helpOption"). api_none(typescript, "commander.Command", "helpOption").
 api_none(javascript, "commander.Command", "hook"). api_none(typescript, "commander.Command", "hook").
 api_none(javascript, "commander.Command", "name"). api_none(typescript, "commander.Command", "name").
+api_none(javascript, "commander.Command", "nameFromFilename"). api_none(typescript, "commander.Command", "nameFromFilename").
 api_none(javascript, "commander.Command", "option"). api_none(typescript, "commander.Command", "option").
 api_none(javascript, "commander.Command", "optionsGroup"). api_none(typescript, "commander.Command", "optionsGroup").
 api_none(javascript, "commander.Command", "opts"). api_none(typescript, "commander.Command", "opts").
@@ -139,8 +224,13 @@ api_none(javascript, "commander.Help", "boxWrap"). api_none(typescript, "command
 api_none(javascript, "commander.Help", "commandDescription"). api_none(typescript, "commander.Help", "commandDescription").
 api_none(javascript, "commander.Help", "commandUsage"). api_none(typescript, "commander.Help", "commandUsage").
 api_none(javascript, "commander.Help", "compareOptions"). api_none(typescript, "commander.Help", "compareOptions").
+api_none(javascript, "commander.Help", "displayWidth"). api_none(typescript, "commander.Help", "displayWidth").
+api_none(javascript, "commander.Help", "formatItem"). api_none(typescript, "commander.Help", "formatItem").
 api_none(javascript, "commander.Help", "formatItemList"). api_none(typescript, "commander.Help", "formatItemList").
 api_none(javascript, "commander.Help", "groupItems"). api_none(typescript, "commander.Help", "groupItems").
+api_none(javascript, "commander.Help", "longestArgumentTermLength"). api_none(typescript, "commander.Help", "longestArgumentTermLength").
+api_none(javascript, "commander.Help", "longestGlobalOptionTermLength"). api_none(typescript, "commander.Help", "longestGlobalOptionTermLength").
+api_none(javascript, "commander.Help", "longestOptionTermLength"). api_none(typescript, "commander.Help", "longestOptionTermLength").
 api_none(javascript, "commander.Help", "optionDescription"). api_none(typescript, "commander.Help", "optionDescription").
 api_none(javascript, "commander.Help", "optionTerm"). api_none(typescript, "commander.Help", "optionTerm").
 api_none(javascript, "commander.Help", "preformatted"). api_none(typescript, "commander.Help", "preformatted").

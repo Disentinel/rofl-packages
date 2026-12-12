@@ -3,5 +3,9 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
 -- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "resolve-from", "", disk_meta). api_effect(typescript, "resolve-from", "", disk_meta).
 api_effect(javascript, "resolve-from", "", disk_read). api_effect(typescript, "resolve-from", "", disk_read).
+api_effect(javascript, "resolve-from", "", os_info). api_effect(typescript, "resolve-from", "", os_info).
+api_effect(javascript, "resolve-from", "silent", disk_meta). api_effect(typescript, "resolve-from", "silent", disk_meta).
 api_effect(javascript, "resolve-from", "silent", disk_read). api_effect(typescript, "resolve-from", "silent", disk_read).
+api_effect(javascript, "resolve-from", "silent", os_info). api_effect(typescript, "resolve-from", "silent", os_info).

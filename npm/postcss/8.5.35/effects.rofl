@@ -6,6 +6,7 @@
 api_effect(javascript, "postcss.Document", "toResult", stderr). api_effect(typescript, "postcss.Document", "toResult", stderr).
 api_effect(javascript, "postcss.Root", "toResult", stderr). api_effect(typescript, "postcss.Root", "toResult", stderr).
 api_none(javascript, "postcss", "Container"). api_none(typescript, "postcss", "Container").
+api_none(javascript, "postcss", "CssSyntaxError"). api_none(typescript, "postcss", "CssSyntaxError").
 api_none(javascript, "postcss", "Result"). api_none(typescript, "postcss", "Result").
 api_none(javascript, "postcss", "plugin"). api_none(typescript, "postcss", "plugin").
 api_none(javascript, "postcss.Container", "each"). api_none(typescript, "postcss.Container", "each").
@@ -20,6 +21,7 @@ api_none(javascript, "postcss.CssSyntaxError", "setMessage"). api_none(typescrip
 api_none(javascript, "postcss.Declaration", "variable"). api_none(typescript, "postcss.Declaration", "variable").
 api_none(javascript, "postcss.Input", "from"). api_none(typescript, "postcss.Input", "from").
 api_none(javascript, "postcss.Input", "mapResolve"). api_none(typescript, "postcss.Input", "mapResolve").
+api_none(javascript, "postcss.Input", "origin"). api_none(typescript, "postcss.Input", "origin").
 api_none(javascript, "postcss.Input", "toJSON"). api_none(typescript, "postcss.Input", "toJSON").
 api_none(javascript, "postcss.Node", "addToError"). api_none(typescript, "postcss.Node", "addToError").
 api_none(javascript, "postcss.Node", "assign"). api_none(typescript, "postcss.Node", "assign").

@@ -3,4 +3,6 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). A class exported as K: its methods are
 -- the rows of the root "Package.K", the value `new` made.
+api_effect(javascript, "@babel/code-frame", "codeFrameColumns", env_read). api_effect(typescript, "@babel/code-frame", "codeFrameColumns", env_read).
+api_effect(javascript, "@babel/code-frame", "codeFrameColumns", os_info). api_effect(typescript, "@babel/code-frame", "codeFrameColumns", os_info).
 api_none(javascript, "@babel/code-frame", "highlight"). api_none(typescript, "@babel/code-frame", "highlight").
