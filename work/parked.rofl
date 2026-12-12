@@ -6,3 +6,6 @@ parked(model, "minipass dist/commonjs/index.js", "Pipe's this.dest.on/end/emit: 
 parked(model, "whatwg-url lib/percent-encoding.js", "c.toString(16): a number's toString; the model does not know c is a number and the package has a toString of its own").
 parked(model, "whatwg-url lib/url-state-machine.js", "address[i].toString(16): a number's toString, as in percent-encoding.js").
 parked(model, "js-yaml dist/js-yaml.cjs.js", "tag.resolve/represent/construct...: a tag the schema table picks at run time, as @babel/types' field.validate").
+parked(model, "undici lib/handler/redirect-handler.js", "this.handler.onResponseData?.(...): the caller's handler, as in retry-handler.js").
+parked(model, "ws lib/websocket.js", "this._socket.pause()/resume(): the socket setSocket is handed (http's upgrade socket or the caller's), not one ws makes").
+parked(model, "source-map lib/util.js", "str.indexOf(...) on the caller's string and rootURL.pathname.split('/').map(...) where rootURL is the caller's string or a URL by the order of assignments (thread «Учесть порядок присваиваний в JS-модели»)").
