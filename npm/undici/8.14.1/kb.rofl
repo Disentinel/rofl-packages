@@ -4,7 +4,7 @@
 -- was read with; pkg_open(npm, Name, Version, Member, Root, Key): the outside call no row says that keeps the
 -- member open; pkg_unplaced(npm, Name, Version, Member, File, Line): a call the model could not place;
 -- pkg_load_effect: what loading the entry does; pkg_no_entry: no JS entry (types or a binary only).
-pkg_derived(npm, "undici", "8.14.1", "index.js", 218, 127, 20261212).
+pkg_derived(npm, "undici", "8.14.1", "index.js", 218, 132, 20261212).
 pkg_member(npm, "undici", "8.14.1", "Agent").
 pkg_member(npm, "undici", "8.14.1", "Agent.stats").
 pkg_member(npm, "undici", "8.14.1", "BalancedPool").
@@ -223,6 +223,8 @@ pkg_member(npm, "undici", "8.14.1", "setGlobalDispatcher").
 pkg_member(npm, "undici", "8.14.1", "setGlobalOrigin").
 pkg_member(npm, "undici", "8.14.1", "stream").
 pkg_member(npm, "undici", "8.14.1", "upgrade").
+pkg_open(npm, "undici", "8.14.1", "BalancedPool", "FinalizationRegistry", "").
+pkg_open(npm, "undici", "8.14.1", "BalancedPool.addUpstream", "FinalizationRegistry", "").
 pkg_open(npm, "undici", "8.14.1", "Client", "FinalizationRegistry", "").
 pkg_open(npm, "undici", "8.14.1", "CloseEvent", "util.types", "isArrayBuffer").
 pkg_open(npm, "undici", "8.14.1", "CloseEvent", "util.types", "isProxy").
@@ -260,6 +262,7 @@ pkg_open(npm, "undici", "8.14.1", "MockClient", "FinalizationRegistry", "").
 pkg_open(npm, "undici", "8.14.1", "MockPool", "FinalizationRegistry", "").
 pkg_open(npm, "undici", "8.14.1", "Pool", "FinalizationRegistry", "").
 pkg_open(npm, "undici", "8.14.1", "ProxyAgent", "FinalizationRegistry", "").
+pkg_open(npm, "undici", "8.14.1", "ProxyAgent.dispatch", "stream.Readable", "destroy").
 pkg_open(npm, "undici", "8.14.1", "RedirectHandler", "events", "call").
 pkg_open(npm, "undici", "8.14.1", "Request", "Blob", "stream").
 pkg_open(npm, "undici", "8.14.1", "Request", "Date", "stream").
@@ -267,7 +270,6 @@ pkg_open(npm, "undici", "8.14.1", "Request", "FinalizationRegistry", "register")
 pkg_open(npm, "undici", "8.14.1", "Request", "TypeError", "stream").
 pkg_open(npm, "undici", "8.14.1", "Request", "Uint8Array", "stream").
 pkg_open(npm, "undici", "8.14.1", "Request", "WeakRef", "").
-pkg_open(npm, "undici", "8.14.1", "Request", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "Request", "util.types", "isAnyArrayBuffer").
 pkg_open(npm, "undici", "8.14.1", "Request", "util.types", "isArrayBuffer").
 pkg_open(npm, "undici", "8.14.1", "Request", "util.types", "isDataView").
@@ -279,7 +281,6 @@ pkg_open(npm, "undici", "8.14.1", "Request.clone", "FinalizationRegistry", "regi
 pkg_open(npm, "undici", "8.14.1", "Request.clone", "TypeError", "stream").
 pkg_open(npm, "undici", "8.14.1", "Request.clone", "Uint8Array", "stream").
 pkg_open(npm, "undici", "8.14.1", "Request.clone", "WeakRef", "").
-pkg_open(npm, "undici", "8.14.1", "Request.clone", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "Request.clone", "stream/web", "ReadableStreamTee").
 pkg_open(npm, "undici", "8.14.1", "Request.clone", "util.types", "isAnyArrayBuffer").
 pkg_open(npm, "undici", "8.14.1", "Request.clone", "util.types", "isArrayBuffer").
@@ -343,7 +344,11 @@ pkg_open(npm, "undici", "8.14.1", "Response.redirect", "util.types", "isTypedArr
 pkg_open(npm, "undici", "8.14.1", "RetryAgent.dispatch", "events", "call").
 pkg_open(npm, "undici", "8.14.1", "RetryHandler", "events", "call").
 pkg_open(npm, "undici", "8.14.1", "RoundRobinPool", "FinalizationRegistry", "").
+pkg_open(npm, "undici", "8.14.1", "SnapshotAgent.close", "timers", "clearTimeout").
+pkg_open(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "stream.Readable", "destroy").
 pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent", "FinalizationRegistry", "").
+pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "WeakRef", "").
+pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "WeakRef", "deref").
 pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "buffer.Buffer", "alloc").
 pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "buffer.Buffer", "concat").
 pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "buffer.Buffer", "from").
@@ -351,6 +356,12 @@ pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "bu
 pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "buffer.Buffer.alloc", "writeUInt16BE").
 pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "buffer.Buffer.concat", "copy").
 pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "buffer.Buffer.from", "copy").
+pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "net.connect", "on").
+pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "net.connect", "setKeepAlive").
+pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "net.connect", "setNoDelay").
+pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "tls.connect", "on").
+pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "tls.connect", "setKeepAlive").
+pkg_open(npm, "undici", "8.14.1", "Socks5ProxyAgent.createSocks5Connection", "tls.connect", "setNoDelay").
 pkg_open(npm, "undici", "8.14.1", "WebSocket", "Blob", "slice").
 pkg_open(npm, "undici", "8.14.1", "WebSocket", "Blob", "stream").
 pkg_open(npm, "undici", "8.14.1", "WebSocket", "Date", "slice").
@@ -382,7 +393,6 @@ pkg_open(npm, "undici", "8.14.1", "WebSocketStream", "Proxy", "catch").
 pkg_open(npm, "undici", "8.14.1", "WebSocketStream", "TypeError", "slice").
 pkg_open(npm, "undici", "8.14.1", "WebSocketStream", "TypeError", "stream").
 pkg_open(npm, "undici", "8.14.1", "WebSocketStream", "Uint8Array", "stream").
-pkg_open(npm, "undici", "8.14.1", "WebSocketStream", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "WebSocketStream", "perf_hooks.performance", "now").
 pkg_open(npm, "undici", "8.14.1", "WebSocketStream", "stream", "finished").
 pkg_open(npm, "undici", "8.14.1", "WebSocketStream", "stream.Readable", "destroy").
@@ -396,7 +406,6 @@ pkg_open(npm, "undici", "8.14.1", "WebSocketStream.close", "diagnostics_channel.
 pkg_open(npm, "undici", "8.14.1", "WebSocketStream.close", "util.types", "isArrayBuffer").
 pkg_open(npm, "undici", "8.14.1", "WebSocketStream.close", "util.types", "isProxy").
 pkg_open(npm, "undici", "8.14.1", "buildConnector", "FinalizationRegistry", "").
-pkg_open(npm, "undici", "8.14.1", "connect", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "connect", "stream", "Duplex").
 pkg_open(npm, "undici", "8.14.1", "connect", "stream.Duplex", "on").
 pkg_open(npm, "undici", "8.14.1", "connect", "stream.PassThrough", "destroy").
@@ -413,7 +422,6 @@ pkg_open(npm, "undici", "8.14.1", "fetch", "TypeError", "slice").
 pkg_open(npm, "undici", "8.14.1", "fetch", "TypeError", "stream").
 pkg_open(npm, "undici", "8.14.1", "fetch", "Uint8Array", "stream").
 pkg_open(npm, "undici", "8.14.1", "fetch", "WeakRef", "").
-pkg_open(npm, "undici", "8.14.1", "fetch", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "fetch", "perf_hooks.performance", "now").
 pkg_open(npm, "undici", "8.14.1", "fetch", "stream", "finished").
 pkg_open(npm, "undici", "8.14.1", "fetch", "stream.Readable", "destroy").
@@ -429,35 +437,25 @@ pkg_open(npm, "undici", "8.14.1", "parseCookie", "TypeError", "slice").
 pkg_open(npm, "undici", "8.14.1", "parseMIMEType", "Blob", "slice").
 pkg_open(npm, "undici", "8.14.1", "parseMIMEType", "Date", "slice").
 pkg_open(npm, "undici", "8.14.1", "parseMIMEType", "TypeError", "slice").
-pkg_open(npm, "undici", "8.14.1", "pipeline", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "pipeline", "stream", "Duplex").
 pkg_open(npm, "undici", "8.14.1", "pipeline", "stream.Duplex", "on").
 pkg_open(npm, "undici", "8.14.1", "pipeline", "stream.PassThrough", "destroy").
 pkg_open(npm, "undici", "8.14.1", "pipeline", "stream.Readable", "destroy").
-pkg_open(npm, "undici", "8.14.1", "request", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "request", "stream", "Duplex").
 pkg_open(npm, "undici", "8.14.1", "request", "stream.Duplex", "on").
 pkg_open(npm, "undici", "8.14.1", "request", "stream.PassThrough", "destroy").
 pkg_open(npm, "undici", "8.14.1", "request", "stream.Readable", "destroy").
 pkg_open(npm, "undici", "8.14.1", "setCookie", "util.types", "isArrayBuffer").
 pkg_open(npm, "undici", "8.14.1", "setCookie", "util.types", "isProxy").
-pkg_open(npm, "undici", "8.14.1", "stream", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "stream", "stream", "Duplex").
 pkg_open(npm, "undici", "8.14.1", "stream", "stream.Duplex", "on").
 pkg_open(npm, "undici", "8.14.1", "stream", "stream.PassThrough", "destroy").
 pkg_open(npm, "undici", "8.14.1", "stream", "stream.Readable", "destroy").
-pkg_open(npm, "undici", "8.14.1", "upgrade", "events", "addAbortListener").
 pkg_open(npm, "undici", "8.14.1", "upgrade", "stream", "Duplex").
 pkg_open(npm, "undici", "8.14.1", "upgrade", "stream.Duplex", "on").
 pkg_open(npm, "undici", "8.14.1", "upgrade", "stream.PassThrough", "destroy").
 pkg_open(npm, "undici", "8.14.1", "upgrade", "stream.Readable", "destroy").
 pkg_unplaced(npm, "undici", "8.14.1", "Agent.stats", "lib/dispatcher/agent.js", 181).
-pkg_unplaced(npm, "undici", "8.14.1", "BalancedPool", "lib/dispatcher/balanced-pool.js", 103).
-pkg_unplaced(npm, "undici", "8.14.1", "BalancedPool", "lib/dispatcher/balanced-pool.js", 94).
-pkg_unplaced(npm, "undici", "8.14.1", "BalancedPool", "lib/dispatcher/balanced-pool.js", 98).
-pkg_unplaced(npm, "undici", "8.14.1", "BalancedPool.addUpstream", "lib/dispatcher/balanced-pool.js", 103).
-pkg_unplaced(npm, "undici", "8.14.1", "BalancedPool.addUpstream", "lib/dispatcher/balanced-pool.js", 94).
-pkg_unplaced(npm, "undici", "8.14.1", "BalancedPool.addUpstream", "lib/dispatcher/balanced-pool.js", 98).
 pkg_unplaced(npm, "undici", "8.14.1", "Dispatcher.compose", "lib/dispatcher/dispatcher.js", 43).
 pkg_unplaced(npm, "undici", "8.14.1", "Dispatcher1Wrapper.close", "lib/dispatcher/dispatcher-base.js", 108).
 pkg_unplaced(npm, "undici", "8.14.1", "Dispatcher1Wrapper.close", "lib/dispatcher/dispatcher-base.js", 99).
@@ -473,7 +471,6 @@ pkg_unplaced(npm, "undici", "8.14.1", "MockAgent.dispatch", "lib/mock/mock-agent
 pkg_unplaced(npm, "undici", "8.14.1", "MockAgent.dispatch", "lib/mock/mock-agent.js", 113).
 pkg_unplaced(npm, "undici", "8.14.1", "MockAgent.enableNetConnect", "lib/mock/mock-agent.js", 133).
 pkg_unplaced(npm, "undici", "8.14.1", "MockAgent.pendingInterceptors", "lib/mock/mock-agent.js", 235).
-pkg_unplaced(npm, "undici", "8.14.1", "ProxyAgent.dispatch", "lib/dispatcher/proxy-agent.js", 293).
 pkg_unplaced(npm, "undici", "8.14.1", "RedirectHandler.onBodySent", "lib/handler/redirect-handler.js", 64).
 pkg_unplaced(npm, "undici", "8.14.1", "RedirectHandler.onRequestSent", "lib/handler/redirect-handler.js", 68).
 pkg_unplaced(npm, "undici", "8.14.1", "RedirectHandler.onRequestStart", "lib/handler/redirect-handler.js", 60).
@@ -510,34 +507,12 @@ pkg_unplaced(npm, "undici", "8.14.1", "RetryHandler.onResponseStartWithRetry", "
 pkg_unplaced(npm, "undici", "8.14.1", "RetryHandler.onResponseStartWithRetry", "lib/handler/retry-handler.js", 270).
 pkg_unplaced(npm, "undici", "8.14.1", "RetryHandler.retry", "lib/handler/retry-handler.js", 597).
 pkg_unplaced(npm, "undici", "8.14.1", "RetryHandler.retry", "lib/handler/retry-handler.js", 599).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.clearSnapshots", "lib/mock/snapshot-agent.js", 314).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.close", "lib/mock/mock-agent.js", 118).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.close", "lib/mock/mock-agent.js", 119).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.close", "lib/mock/mock-agent.js", 166).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.close", "lib/mock/snapshot-agent.js", 362).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.close", "lib/mock/snapshot-agent.js", 364).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.close", "lib/mock/snapshot-agent.js", 366).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.deleteSnapshot", "lib/mock/snapshot-agent.js", 331).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 100).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 112).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 186).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 217).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 219).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 223).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 225).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 227).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 238).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 271).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 281).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 87).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.dispatch", "lib/mock/snapshot-agent.js", 89).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.getSnapshotInfo", "lib/mock/snapshot-agent.js", 339).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.loadSnapshots", "lib/mock/snapshot-agent.js", 238).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.loadSnapshots", "lib/mock/snapshot-agent.js", 271).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.loadSnapshots", "lib/mock/snapshot-agent.js", 281).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.replaceSnapshots", "lib/mock/snapshot-agent.js", 348).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.resetCallCounts", "lib/mock/snapshot-agent.js", 322).
-pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.saveSnapshots", "lib/mock/snapshot-agent.js", 254).
+pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.deleteSnapshot", "lib/mock/snapshot-utils.js", 118).
+pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.deleteSnapshot", "lib/mock/snapshot-utils.js", 119).
+pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.deleteSnapshot", "lib/mock/snapshot-utils.js", 46).
+pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.getSnapshotInfo", "lib/mock/snapshot-utils.js", 118).
+pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.getSnapshotInfo", "lib/mock/snapshot-utils.js", 119).
+pkg_unplaced(npm, "undici", "8.14.1", "SnapshotAgent.getSnapshotInfo", "lib/mock/snapshot-utils.js", 46).
 pkg_unplaced(npm, "undici", "8.14.1", "WebSocketStream.url", "lib/web/websocket/stream/websocketstream.js", 173).
 pkg_unplaced(npm, "undici", "8.14.1", "getCookies", "lib/web/cookies/index.js", 43).
 pkg_unplaced(npm, "undici", "8.14.1", "getSetCookies", "lib/web/cookies/index.js", 97).

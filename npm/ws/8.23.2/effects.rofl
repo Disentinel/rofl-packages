@@ -10,9 +10,11 @@ api_effect(javascript, "ws", "WebSocketServer", net_listen). api_effect(typescri
 api_effect(javascript, "ws", "close", random). api_effect(typescript, "ws", "close", random).
 api_effect(javascript, "ws", "close", sleep). api_effect(typescript, "ws", "close", sleep).
 api_effect(javascript, "ws", "constructor", random). api_effect(typescript, "ws", "constructor", random).
+api_effect(javascript, "ws", "emitClose", random). api_effect(typescript, "ws", "emitClose", random).
 api_effect(javascript, "ws", "ping", random). api_effect(typescript, "ws", "ping", random).
 api_effect(javascript, "ws", "pong", random). api_effect(typescript, "ws", "pong", random).
 api_effect(javascript, "ws", "send", random). api_effect(typescript, "ws", "send", random).
+api_effect(javascript, "ws.PerMessageDeflate", "cleanup", random). api_effect(typescript, "ws.PerMessageDeflate", "cleanup", random).
 api_effect(javascript, "ws.Sender", "close", random). api_effect(typescript, "ws.Sender", "close", random).
 api_effect(javascript, "ws.Sender", "dequeue", random). api_effect(typescript, "ws.Sender", "dequeue", random).
 api_effect(javascript, "ws.Sender", "dispatch", random). api_effect(typescript, "ws.Sender", "dispatch", random).
@@ -24,6 +26,7 @@ api_effect(javascript, "ws.Server", "completeUpgrade", random). api_effect(types
 api_effect(javascript, "ws.Server", "handleUpgrade", random). api_effect(typescript, "ws.Server", "handleUpgrade", random).
 api_effect(javascript, "ws.WebSocket", "close", random). api_effect(typescript, "ws.WebSocket", "close", random).
 api_effect(javascript, "ws.WebSocket", "close", sleep). api_effect(typescript, "ws.WebSocket", "close", sleep).
+api_effect(javascript, "ws.WebSocket", "emitClose", random). api_effect(typescript, "ws.WebSocket", "emitClose", random).
 api_effect(javascript, "ws.WebSocket", "ping", random). api_effect(typescript, "ws.WebSocket", "ping", random).
 api_effect(javascript, "ws.WebSocket", "pong", random). api_effect(typescript, "ws.WebSocket", "pong", random).
 api_effect(javascript, "ws.WebSocket", "send", random). api_effect(typescript, "ws.WebSocket", "send", random).

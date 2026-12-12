@@ -118,9 +118,13 @@ pkg_member(npm, "ws", "8.23.2", "send").
 pkg_member(npm, "ws", "8.23.2", "setSocket").
 pkg_member(npm, "ws", "8.23.2", "terminate").
 pkg_member(npm, "ws", "8.23.2", "url").
+pkg_open(npm, "ws", "8.23.2", "", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "", "zlib.createInflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", ".close", "bufferutil", "mask").
+pkg_open(npm, "ws", "8.23.2", ".emitClose", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", ".emitClose", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", ".emitClose", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", ".emitClose", "zlib.createInflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", ".ping", "Error", "arrayBuffer").
@@ -135,6 +139,8 @@ pkg_open(npm, "ws", "8.23.2", "PerMessageDeflate._compress", "zlib.createDeflate
 pkg_open(npm, "ws", "8.23.2", "PerMessageDeflate._decompress", "zlib.createInflateRaw", "flush").
 pkg_open(npm, "ws", "8.23.2", "PerMessageDeflate._decompress", "zlib.createInflateRaw", "on").
 pkg_open(npm, "ws", "8.23.2", "PerMessageDeflate._decompress", "zlib.createInflateRaw", "write").
+pkg_open(npm, "ws", "8.23.2", "PerMessageDeflate.cleanup", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "PerMessageDeflate.cleanup", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "PerMessageDeflate.cleanup", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "PerMessageDeflate.cleanup", "zlib.createInflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "Receiver._write", "bufferutil", "unmask").
@@ -167,15 +173,23 @@ pkg_open(npm, "ws", "8.23.2", "Server", "http.createServer", "on").
 pkg_open(npm, "ws", "8.23.2", "Server.address", "http.createServer", "address").
 pkg_open(npm, "ws", "8.23.2", "Server.close", "http.createServer", "close").
 pkg_open(npm, "ws", "8.23.2", "Server.close", "http.createServer", "removeListener").
+pkg_open(npm, "ws", "8.23.2", "Server.completeUpgrade", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "Server.completeUpgrade", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "Server.completeUpgrade", "crypto.createHash", "update").
 pkg_open(npm, "ws", "8.23.2", "Server.completeUpgrade", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "Server.completeUpgrade", "zlib.createInflateRaw", "close").
+pkg_open(npm, "ws", "8.23.2", "Server.handleUpgrade", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "Server.handleUpgrade", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "Server.handleUpgrade", "crypto.createHash", "update").
 pkg_open(npm, "ws", "8.23.2", "Server.handleUpgrade", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "Server.handleUpgrade", "zlib.createInflateRaw", "close").
+pkg_open(npm, "ws", "8.23.2", "WebSocket", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "WebSocket", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "WebSocket", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "WebSocket", "zlib.createInflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "WebSocket.close", "bufferutil", "mask").
+pkg_open(npm, "ws", "8.23.2", "WebSocket.emitClose", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "WebSocket.emitClose", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "WebSocket.emitClose", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "WebSocket.emitClose", "zlib.createInflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "WebSocket.ping", "Error", "arrayBuffer").
@@ -189,17 +203,25 @@ pkg_open(npm, "ws", "8.23.2", "WebSocketServer", "http.createServer", "on").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.address", "http.createServer", "address").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.close", "http.createServer", "close").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.close", "http.createServer", "removeListener").
+pkg_open(npm, "ws", "8.23.2", "WebSocketServer.completeUpgrade", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "WebSocketServer.completeUpgrade", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.completeUpgrade", "crypto.createHash", "update").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.completeUpgrade", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.completeUpgrade", "zlib.createInflateRaw", "close").
+pkg_open(npm, "ws", "8.23.2", "WebSocketServer.handleUpgrade", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "WebSocketServer.handleUpgrade", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.handleUpgrade", "crypto.createHash", "update").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.handleUpgrade", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "WebSocketServer.handleUpgrade", "zlib.createInflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "close", "bufferutil", "mask").
+pkg_open(npm, "ws", "8.23.2", "constructor", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "constructor", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "constructor", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "constructor", "zlib.createInflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "createWebSocketStream", "stream", "Duplex").
 pkg_open(npm, "ws", "8.23.2", "createWebSocketStream", "stream.Duplex", "on").
+pkg_open(npm, "ws", "8.23.2", "emitClose", "Error", "arrayBuffer").
+pkg_open(npm, "ws", "8.23.2", "emitClose", "bufferutil", "mask").
 pkg_open(npm, "ws", "8.23.2", "emitClose", "zlib.createDeflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "emitClose", "zlib.createInflateRaw", "close").
 pkg_open(npm, "ws", "8.23.2", "ping", "Error", "arrayBuffer").

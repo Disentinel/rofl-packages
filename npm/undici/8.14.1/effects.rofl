@@ -12,6 +12,9 @@ api_effect(javascript, "undici", "MockClient", stderr). api_effect(typescript, "
 api_effect(javascript, "undici", "Request", random). api_effect(typescript, "undici", "Request", random).
 api_effect(javascript, "undici", "Request", stderr). api_effect(typescript, "undici", "Request", stderr).
 api_effect(javascript, "undici", "Response", random). api_effect(typescript, "undici", "Response", random).
+api_effect(javascript, "undici", "SnapshotAgent", disk_meta). api_effect(typescript, "undici", "SnapshotAgent", disk_meta).
+api_effect(javascript, "undici", "SnapshotAgent", disk_read). api_effect(typescript, "undici", "SnapshotAgent", disk_read).
+api_effect(javascript, "undici", "SnapshotAgent", os_info). api_effect(typescript, "undici", "SnapshotAgent", os_info).
 api_effect(javascript, "undici", "SnapshotAgent", sleep). api_effect(typescript, "undici", "SnapshotAgent", sleep).
 api_effect(javascript, "undici", "SnapshotAgent", stderr). api_effect(typescript, "undici", "SnapshotAgent", stderr).
 api_effect(javascript, "undici", "Socks5ProxyAgent", stderr). api_effect(typescript, "undici", "Socks5ProxyAgent", stderr).
@@ -30,6 +33,19 @@ api_effect(javascript, "undici.Response", "clone", random). api_effect(typescrip
 api_effect(javascript, "undici.Response", "error", random). api_effect(typescript, "undici.Response", "error", random).
 api_effect(javascript, "undici.Response", "json", random). api_effect(typescript, "undici.Response", "json", random).
 api_effect(javascript, "undici.Response", "redirect", random). api_effect(typescript, "undici.Response", "redirect", random).
+api_effect(javascript, "undici.SnapshotAgent", "close", disk_meta). api_effect(typescript, "undici.SnapshotAgent", "close", disk_meta).
+api_effect(javascript, "undici.SnapshotAgent", "close", disk_write). api_effect(typescript, "undici.SnapshotAgent", "close", disk_write).
+api_effect(javascript, "undici.SnapshotAgent", "close", os_info). api_effect(typescript, "undici.SnapshotAgent", "close", os_info).
+api_effect(javascript, "undici.SnapshotAgent", "dispatch", disk_meta). api_effect(typescript, "undici.SnapshotAgent", "dispatch", disk_meta).
+api_effect(javascript, "undici.SnapshotAgent", "dispatch", disk_read). api_effect(typescript, "undici.SnapshotAgent", "dispatch", disk_read).
+api_effect(javascript, "undici.SnapshotAgent", "dispatch", os_info). api_effect(typescript, "undici.SnapshotAgent", "dispatch", os_info).
+api_effect(javascript, "undici.SnapshotAgent", "loadSnapshots", disk_meta). api_effect(typescript, "undici.SnapshotAgent", "loadSnapshots", disk_meta).
+api_effect(javascript, "undici.SnapshotAgent", "loadSnapshots", disk_read). api_effect(typescript, "undici.SnapshotAgent", "loadSnapshots", disk_read).
+api_effect(javascript, "undici.SnapshotAgent", "loadSnapshots", os_info). api_effect(typescript, "undici.SnapshotAgent", "loadSnapshots", os_info).
+api_effect(javascript, "undici.SnapshotAgent", "saveSnapshots", disk_meta). api_effect(typescript, "undici.SnapshotAgent", "saveSnapshots", disk_meta).
+api_effect(javascript, "undici.SnapshotAgent", "saveSnapshots", disk_write). api_effect(typescript, "undici.SnapshotAgent", "saveSnapshots", disk_write).
+api_effect(javascript, "undici.SnapshotAgent", "saveSnapshots", os_info). api_effect(typescript, "undici.SnapshotAgent", "saveSnapshots", os_info).
+api_effect(javascript, "undici.Socks5ProxyAgent", "createSocks5Connection", net_connect). api_effect(typescript, "undici.Socks5ProxyAgent", "createSocks5Connection", net_connect).
 api_effect(javascript, "undici.Socks5ProxyAgent", "createSocks5Connection", sleep). api_effect(typescript, "undici.Socks5ProxyAgent", "createSocks5Connection", sleep).
 api_none(javascript, "undici", "Agent"). api_none(typescript, "undici", "Agent").
 api_none(javascript, "undici", "Dispatcher"). api_none(typescript, "undici", "Dispatcher").
@@ -140,8 +156,11 @@ api_none(javascript, "undici.Response", "url"). api_none(typescript, "undici.Res
 api_none(javascript, "undici.RetryAgent", "eventSourceOptions"). api_none(typescript, "undici.RetryAgent", "eventSourceOptions").
 api_none(javascript, "undici.RetryAgent", "webSocketOptions"). api_none(typescript, "undici.RetryAgent", "webSocketOptions").
 api_none(javascript, "undici.RetryHandler", "checkpointResponseEnd"). api_none(typescript, "undici.RetryHandler", "checkpointResponseEnd").
+api_none(javascript, "undici.SnapshotAgent", "clearSnapshots"). api_none(typescript, "undici.SnapshotAgent", "clearSnapshots").
 api_none(javascript, "undici.SnapshotAgent", "getMode"). api_none(typescript, "undici.SnapshotAgent", "getMode").
 api_none(javascript, "undici.SnapshotAgent", "getRecorder"). api_none(typescript, "undici.SnapshotAgent", "getRecorder").
+api_none(javascript, "undici.SnapshotAgent", "replaceSnapshots"). api_none(typescript, "undici.SnapshotAgent", "replaceSnapshots").
+api_none(javascript, "undici.SnapshotAgent", "resetCallCounts"). api_none(typescript, "undici.SnapshotAgent", "resetCallCounts").
 api_none(javascript, "undici.WebSocket", "binaryType"). api_none(typescript, "undici.WebSocket", "binaryType").
 api_none(javascript, "undici.WebSocket", "bufferedAmount"). api_none(typescript, "undici.WebSocket", "bufferedAmount").
 api_none(javascript, "undici.WebSocket", "extensions"). api_none(typescript, "undici.WebSocket", "extensions").

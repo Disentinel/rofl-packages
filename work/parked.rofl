@@ -2,3 +2,6 @@
 -- and is right to. parked(Kind, What, Why)
 parked(model, "@babel/types lib/index.js", "field.validate(...): a function read from the definitions table at run time").
 parked(model, "undici lib/handler/retry-handler.js", "this.handler.onResponseStart?.(...): the caller's handler, its effects are the caller's argument's").
+parked(model, "minipass dist/commonjs/index.js", "Pipe's this.dest.on/end/emit: the stream the caller pipes into, its effects are the caller's argument's").
+parked(model, "whatwg-url lib/percent-encoding.js", "c.toString(16): a number's toString; the model does not know c is a number and the package has a toString of its own").
+parked(model, "whatwg-url lib/url-state-machine.js", "address[i].toString(16): a number's toString, as in percent-encoding.js").
