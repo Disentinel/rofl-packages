@@ -7,14 +7,19 @@ api_effect(python, "dotenv/cli", "enumerate_env", os_info).
 api_effect(python, "dotenv/cli", "stream_file", disk_read).
 api_effect(python, "dotenv/cli", "stream_file", proc_exit).
 api_effect(python, "dotenv/cli", "stream_file", stderr).
+api_none(python, "dotenv", "get_cli_string").
+api_none(python, "dotenv", "load_ipython_extension").
 api_none(python, "dotenv/cli", "DotEnv").
 api_none(python, "dotenv/cli", "cli").
+api_none(python, "dotenv/ipython", "load_ipython_extension").
 api_none(python, "dotenv/main", "Binding").
 api_none(python, "dotenv/main", "DotEnv").
+api_none(python, "dotenv/main", "parse_variables").
 api_none(python, "dotenv/parser", "Binding").
 api_none(python, "dotenv/parser", "Error").
 api_none(python, "dotenv/parser", "Original").
 api_none(python, "dotenv/parser", "Position").
+api_none(python, "dotenv/parser", "decode_escapes").
 api_none(python, "dotenv/parser", "make_regex").
 api_none(python, "dotenv/parser.Position", "advance").
 api_none(python, "dotenv/parser.Position", "set").
@@ -24,5 +29,6 @@ api_none(python, "dotenv/parser.Reader", "peek").
 api_none(python, "dotenv/variables", "Atom").
 api_none(python, "dotenv/variables", "Literal").
 api_none(python, "dotenv/variables", "Variable").
+api_none(python, "dotenv/variables", "parse_variables").
 api_none(python, "dotenv/variables.Atom", "resolve").
 api_none(python, "dotenv/variables.Literal", "resolve").

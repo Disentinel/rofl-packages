@@ -3,6 +3,8 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "idna", "uts46_remap", stderr).
+api_effect(python, "idna/core", "uts46_remap", stderr).
 api_none(python, "idna", "IDNABidiError").
 api_none(python, "idna", "IDNAError").
 api_none(python, "idna", "InvalidCodepoint").
@@ -12,6 +14,7 @@ api_none(python, "idna", "check_hyphen_ok").
 api_none(python, "idna", "check_initial_combiner").
 api_none(python, "idna", "check_nfc").
 api_none(python, "idna", "intranges_contain").
+api_none(python, "idna", "valid_contextj").
 api_none(python, "idna", "valid_contexto").
 api_none(python, "idna", "valid_label_length").
 api_none(python, "idna", "valid_string_length").
@@ -32,7 +35,9 @@ api_none(python, "idna/core", "check_hyphen_ok").
 api_none(python, "idna/core", "check_initial_combiner").
 api_none(python, "idna/core", "check_nfc").
 api_none(python, "idna/core", "intranges_contain").
+api_none(python, "idna/core", "valid_contextj").
 api_none(python, "idna/core", "valid_contexto").
 api_none(python, "idna/core", "valid_label_length").
 api_none(python, "idna/core", "valid_string_length").
 api_none(python, "idna/intranges", "intranges_contain").
+api_none(python, "idna/intranges", "intranges_from_list").

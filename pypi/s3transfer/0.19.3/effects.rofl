@@ -3,6 +3,7 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "s3transfer", "random_file_extension", random).
 api_effect(python, "s3transfer.OSUtils", "get_file_size", disk_meta).
 api_effect(python, "s3transfer.OSUtils", "open", disk_read).
 api_effect(python, "s3transfer.OSUtils", "open", disk_write).
@@ -14,12 +15,14 @@ api_effect(python, "s3transfer/bandwidth.TimeUtils", "time", clock).
 api_effect(python, "s3transfer/compat", "rename_file", disk_delete).
 api_effect(python, "s3transfer/compat", "rename_file", disk_write).
 api_effect(python, "s3transfer/crt.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer/crt.OSUtils", "get_temp_filename", random).
 api_effect(python, "s3transfer/crt.OSUtils", "open", disk_read).
 api_effect(python, "s3transfer/crt.OSUtils", "open", disk_write).
 api_effect(python, "s3transfer/crt.OSUtils", "remove_file", disk_delete).
 api_effect(python, "s3transfer/crt.OSUtils", "rename_file", disk_delete).
 api_effect(python, "s3transfer/crt.OSUtils", "rename_file", disk_write).
 api_effect(python, "s3transfer/manager.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer/manager.OSUtils", "get_temp_filename", random).
 api_effect(python, "s3transfer/manager.OSUtils", "open", disk_read).
 api_effect(python, "s3transfer/manager.OSUtils", "open", disk_write).
 api_effect(python, "s3transfer/manager.OSUtils", "remove_file", disk_delete).
@@ -27,14 +30,17 @@ api_effect(python, "s3transfer/manager.OSUtils", "rename_file", disk_delete).
 api_effect(python, "s3transfer/manager.OSUtils", "rename_file", disk_write).
 api_effect(python, "s3transfer/processpool", "ignore_ctrl_c", proc_signal).
 api_effect(python, "s3transfer/processpool.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer/processpool.OSUtils", "get_temp_filename", random).
 api_effect(python, "s3transfer/processpool.OSUtils", "open", disk_read).
 api_effect(python, "s3transfer/processpool.OSUtils", "open", disk_write).
 api_effect(python, "s3transfer/processpool.OSUtils", "remove_file", disk_delete).
 api_effect(python, "s3transfer/processpool.OSUtils", "rename_file", disk_delete).
 api_effect(python, "s3transfer/processpool.OSUtils", "rename_file", disk_write).
+api_effect(python, "s3transfer/utils", "random_file_extension", random).
 api_effect(python, "s3transfer/utils", "rename_file", disk_delete).
 api_effect(python, "s3transfer/utils", "rename_file", disk_write).
 api_effect(python, "s3transfer/utils.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer/utils.OSUtils", "get_temp_filename", random).
 api_effect(python, "s3transfer/utils.OSUtils", "open", disk_read).
 api_effect(python, "s3transfer/utils.OSUtils", "open", disk_write).
 api_effect(python, "s3transfer/utils.OSUtils", "remove_file", disk_delete).
@@ -45,6 +51,7 @@ api_none(python, "s3transfer", "MultipartUploader").
 api_none(python, "s3transfer", "OSUtils").
 api_none(python, "s3transfer", "QueueShutdownError").
 api_none(python, "s3transfer", "RetriesExceededError").
+api_none(python, "s3transfer", "S3Transfer").
 api_none(python, "s3transfer", "S3UploadFailedError").
 api_none(python, "s3transfer", "ShutdownQueue").
 api_none(python, "s3transfer", "StreamReaderProgress").
@@ -69,6 +76,7 @@ api_none(python, "s3transfer/bandwidth.BandwidthRateTracker", "current_rate").
 api_none(python, "s3transfer/bandwidth.BandwidthRateTracker", "get_projected_rate").
 api_none(python, "s3transfer/bandwidth.BandwidthRateTracker", "record_consumption_rate").
 api_none(python, "s3transfer/bandwidth.ConsumptionScheduler", "is_scheduled").
+api_none(python, "s3transfer/bandwidth.ConsumptionScheduler", "process_scheduled_consumption").
 api_none(python, "s3transfer/bandwidth.ConsumptionScheduler", "schedule_consumption").
 api_none(python, "s3transfer/copies", "ChunksizeAdjuster").
 api_none(python, "s3transfer/copies", "CompleteMultipartUploadTask").
@@ -81,6 +89,8 @@ api_none(python, "s3transfer/copies", "S3CopyFailedError").
 api_none(python, "s3transfer/copies", "SubmissionTask").
 api_none(python, "s3transfer/copies", "Task").
 api_none(python, "s3transfer/copies", "calculate_range_parameter").
+api_none(python, "s3transfer/copies", "get_callbacks").
+api_none(python, "s3transfer/copies", "get_filtered_dict").
 api_none(python, "s3transfer/copies.CompleteMultipartUploadTask", "transfer_id").
 api_none(python, "s3transfer/copies.CopyCompleteMultipartUploadTask", "transfer_id").
 api_none(python, "s3transfer/copies.CopyObjectTask", "transfer_id").
@@ -98,12 +108,14 @@ api_none(python, "s3transfer/crt", "CRTTransferCoordinator").
 api_none(python, "s3transfer/crt", "CRTTransferFuture").
 api_none(python, "s3transfer/crt", "CRTTransferManager").
 api_none(python, "s3transfer/crt", "CRTTransferMeta").
+api_none(python, "s3transfer/crt", "CallArgs").
 api_none(python, "s3transfer/crt", "FakeRawResponse").
 api_none(python, "s3transfer/crt", "OSUtils").
 api_none(python, "s3transfer/crt", "OnBodyFileObjWriter").
 api_none(python, "s3transfer/crt", "RenameTempFileHandler").
 api_none(python, "s3transfer/crt", "S3ClientArgsCreator").
 api_none(python, "s3transfer/crt", "TransferNotDoneError").
+api_none(python, "s3transfer/crt", "get_callbacks").
 api_none(python, "s3transfer/crt.BaseCRTRequestSerializer", "serialize_http_request").
 api_none(python, "s3transfer/crt.BaseCRTRequestSerializer", "translate_crt_exception").
 api_none(python, "s3transfer/crt.BaseTransferFuture", "cancel").
@@ -122,6 +134,7 @@ api_none(python, "s3transfer/crt.CRTTransferMeta", "call_args").
 api_none(python, "s3transfer/crt.CRTTransferMeta", "transfer_id").
 api_none(python, "s3transfer/crt.CRTTransferMeta", "user_context").
 api_none(python, "s3transfer/crt.S3ClientArgsCreator", "get_crt_callback").
+api_none(python, "s3transfer/crt.S3ClientArgsCreator", "get_make_request_args").
 api_none(python, "s3transfer/crt.TransferManager", "client").
 api_none(python, "s3transfer/crt.TransferManager", "config").
 api_none(python, "s3transfer/delete", "DeleteObjectTask").
@@ -159,9 +172,14 @@ api_none(python, "s3transfer/download", "SubmissionTask").
 api_none(python, "s3transfer/download", "Task").
 api_none(python, "s3transfer/download", "calculate_num_parts").
 api_none(python, "s3transfer/download", "calculate_range_parameter").
+api_none(python, "s3transfer/download", "get_callbacks").
+api_none(python, "s3transfer/download", "invoke_progress_callbacks").
 api_none(python, "s3transfer/download.CompleteDownloadNOOPTask", "transfer_id").
 api_none(python, "s3transfer/download.CountCallbackInvoker", "current_count").
+api_none(python, "s3transfer/download.CountCallbackInvoker", "decrement").
+api_none(python, "s3transfer/download.CountCallbackInvoker", "finalize").
 api_none(python, "s3transfer/download.CountCallbackInvoker", "increment").
+api_none(python, "s3transfer/download.DeferQueue", "request_writes").
 api_none(python, "s3transfer/download.DeferredOpenFile", "name").
 api_none(python, "s3transfer/download.DownloadFilenameOutputManager", "get_download_task_tag").
 api_none(python, "s3transfer/download.DownloadFilenameOutputManager", "get_final_io_task").
@@ -228,7 +246,10 @@ api_none(python, "s3transfer/futures.BaseTransferMeta", "transfer_id").
 api_none(python, "s3transfer/futures.BaseTransferMeta", "user_context").
 api_none(python, "s3transfer/futures.NonThreadedExecutor", "shutdown").
 api_none(python, "s3transfer/futures.NonThreadedExecutorFuture", "done").
+api_none(python, "s3transfer/futures.NonThreadedExecutorFuture", "result").
 api_none(python, "s3transfer/futures.TransferCoordinator", "add_associated_future").
+api_none(python, "s3transfer/futures.TransferCoordinator", "add_done_callback").
+api_none(python, "s3transfer/futures.TransferCoordinator", "add_failure_cleanup").
 api_none(python, "s3transfer/futures.TransferCoordinator", "associated_futures").
 api_none(python, "s3transfer/futures.TransferCoordinator", "done").
 api_none(python, "s3transfer/futures.TransferCoordinator", "exception").
@@ -250,6 +271,7 @@ api_none(python, "s3transfer/futures.TransferMeta", "transfer_id").
 api_none(python, "s3transfer/futures.TransferMeta", "user_context").
 api_none(python, "s3transfer/manager", "BandwidthLimiter").
 api_none(python, "s3transfer/manager", "BoundedExecutor").
+api_none(python, "s3transfer/manager", "CallArgs").
 api_none(python, "s3transfer/manager", "CopySubmissionTask").
 api_none(python, "s3transfer/manager", "DeleteSubmissionTask").
 api_none(python, "s3transfer/manager", "DownloadSubmissionTask").
@@ -257,11 +279,14 @@ api_none(python, "s3transfer/manager", "LeakyBucket").
 api_none(python, "s3transfer/manager", "OSUtils").
 api_none(python, "s3transfer/manager", "SlidingWindowSemaphore").
 api_none(python, "s3transfer/manager", "TaskSemaphore").
+api_none(python, "s3transfer/manager", "TransferConfig").
 api_none(python, "s3transfer/manager", "TransferCoordinator").
 api_none(python, "s3transfer/manager", "TransferCoordinatorController").
 api_none(python, "s3transfer/manager", "TransferFuture").
 api_none(python, "s3transfer/manager", "TransferMeta").
 api_none(python, "s3transfer/manager", "UploadSubmissionTask").
+api_none(python, "s3transfer/manager", "get_callbacks").
+api_none(python, "s3transfer/manager", "set_default_checksum_algorithm").
 api_none(python, "s3transfer/manager.BandwidthLimiter", "get_bandwith_limited_stream").
 api_none(python, "s3transfer/manager.CopySubmissionTask", "transfer_id").
 api_none(python, "s3transfer/manager.DeleteSubmissionTask", "transfer_id").
@@ -269,6 +294,8 @@ api_none(python, "s3transfer/manager.DownloadSubmissionTask", "transfer_id").
 api_none(python, "s3transfer/manager.SlidingWindowSemaphore", "current_count").
 api_none(python, "s3transfer/manager.TransferConfig", "get_deep_attr").
 api_none(python, "s3transfer/manager.TransferCoordinator", "add_associated_future").
+api_none(python, "s3transfer/manager.TransferCoordinator", "add_done_callback").
+api_none(python, "s3transfer/manager.TransferCoordinator", "add_failure_cleanup").
 api_none(python, "s3transfer/manager.TransferCoordinator", "associated_futures").
 api_none(python, "s3transfer/manager.TransferCoordinator", "done").
 api_none(python, "s3transfer/manager.TransferCoordinator", "exception").
@@ -296,6 +323,7 @@ api_none(python, "s3transfer/manager.TransferMeta", "user_context").
 api_none(python, "s3transfer/manager.UploadSubmissionTask", "transfer_id").
 api_none(python, "s3transfer/processpool", "BaseTransferFuture").
 api_none(python, "s3transfer/processpool", "BaseTransferMeta").
+api_none(python, "s3transfer/processpool", "CallArgs").
 api_none(python, "s3transfer/processpool", "OSUtils").
 api_none(python, "s3transfer/processpool", "ProcessPoolTransferFuture").
 api_none(python, "s3transfer/processpool", "ProcessPoolTransferMeta").
@@ -318,6 +346,7 @@ api_none(python, "s3transfer/processpool.ProcessPoolTransferMeta", "transfer_id"
 api_none(python, "s3transfer/processpool.ProcessPoolTransferMeta", "user_context").
 api_none(python, "s3transfer/processpool.TransferMonitor", "get_exception").
 api_none(python, "s3transfer/processpool.TransferMonitor", "is_done").
+api_none(python, "s3transfer/processpool.TransferMonitor", "notify_cancel_all_in_progress").
 api_none(python, "s3transfer/processpool.TransferMonitor", "notify_exception").
 api_none(python, "s3transfer/processpool.TransferMonitor", "notify_expected_jobs_to_complete").
 api_none(python, "s3transfer/processpool.TransferMonitor", "notify_new_transfer").
@@ -336,6 +365,7 @@ api_none(python, "s3transfer/tasks", "CompleteMultipartUploadTask").
 api_none(python, "s3transfer/tasks", "CreateMultipartUploadTask").
 api_none(python, "s3transfer/tasks", "SubmissionTask").
 api_none(python, "s3transfer/tasks", "Task").
+api_none(python, "s3transfer/tasks", "get_callbacks").
 api_none(python, "s3transfer/tasks.CompleteMultipartUploadTask", "transfer_id").
 api_none(python, "s3transfer/tasks.CreateMultipartUploadTask", "transfer_id").
 api_none(python, "s3transfer/tasks.SubmissionTask", "transfer_id").
@@ -355,6 +385,9 @@ api_none(python, "s3transfer/upload", "UploadNonSeekableInputManager").
 api_none(python, "s3transfer/upload", "UploadPartTask").
 api_none(python, "s3transfer/upload", "UploadSeekableInputManager").
 api_none(python, "s3transfer/upload", "UploadSubmissionTask").
+api_none(python, "s3transfer/upload", "get_callbacks").
+api_none(python, "s3transfer/upload", "get_filtered_dict").
+api_none(python, "s3transfer/upload.AggregatedProgressCallback", "flush").
 api_none(python, "s3transfer/upload.CompleteMultipartUploadTask", "transfer_id").
 api_none(python, "s3transfer/upload.CreateMultipartUploadTask", "transfer_id").
 api_none(python, "s3transfer/upload.DeferredOpenFile", "name").
@@ -376,6 +409,7 @@ api_none(python, "s3transfer/upload.UploadPartTask", "transfer_id").
 api_none(python, "s3transfer/upload.UploadSeekableInputManager", "requires_multipart_upload").
 api_none(python, "s3transfer/upload.UploadSeekableInputManager", "stores_body_in_memory").
 api_none(python, "s3transfer/upload.UploadSubmissionTask", "transfer_id").
+api_none(python, "s3transfer/utils", "CallArgs").
 api_none(python, "s3transfer/utils", "ChunksizeAdjuster").
 api_none(python, "s3transfer/utils", "CountCallbackInvoker").
 api_none(python, "s3transfer/utils", "DeferredOpenFile").
@@ -385,9 +419,16 @@ api_none(python, "s3transfer/utils", "OSUtils").
 api_none(python, "s3transfer/utils", "SlidingWindowSemaphore").
 api_none(python, "s3transfer/utils", "StreamReaderProgress").
 api_none(python, "s3transfer/utils", "TaskSemaphore").
+api_none(python, "s3transfer/utils", "add_s3express_defaults").
 api_none(python, "s3transfer/utils", "calculate_num_parts").
 api_none(python, "s3transfer/utils", "calculate_range_parameter").
+api_none(python, "s3transfer/utils", "get_callbacks").
+api_none(python, "s3transfer/utils", "get_filtered_dict").
+api_none(python, "s3transfer/utils", "invoke_progress_callbacks").
+api_none(python, "s3transfer/utils", "set_default_checksum_algorithm").
 api_none(python, "s3transfer/utils.CountCallbackInvoker", "current_count").
+api_none(python, "s3transfer/utils.CountCallbackInvoker", "decrement").
+api_none(python, "s3transfer/utils.CountCallbackInvoker", "finalize").
 api_none(python, "s3transfer/utils.CountCallbackInvoker", "increment").
 api_none(python, "s3transfer/utils.DeferredOpenFile", "name").
 api_none(python, "s3transfer/utils.ReadFileChunk", "disable_callback").

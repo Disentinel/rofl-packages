@@ -22,10 +22,15 @@ api_none(python, "wrapt", "WrapperNotFoundError").
 api_none(python, "wrapt", "WrapperNotInitializedError").
 api_none(python, "wrapt", "WrapperNotOutermostError").
 api_none(python, "wrapt", "apply_patch").
+api_none(python, "wrapt", "find_wrapper").
+api_none(python, "wrapt", "is_wrapped_by").
 api_none(python, "wrapt", "lazy_import").
+api_none(python, "wrapt", "notify_module_loaded").
 api_none(python, "wrapt", "partial").
 api_none(python, "wrapt", "transient_function_wrapper").
+api_none(python, "wrapt", "unwrapped").
 api_none(python, "wrapt", "when_imported").
+api_none(python, "wrapt", "wrapper_chain").
 api_none(python, "wrapt/caching", "BaseObjectProxy").
 api_none(python, "wrapt/caching", "BoundFunctionWrapper").
 api_none(python, "wrapt/decorators", "AdapterFactory").
@@ -41,6 +46,7 @@ api_none(python, "wrapt/exceptions", "WrapperNotInitializedError").
 api_none(python, "wrapt/exceptions", "WrapperNotOutermostError").
 api_none(python, "wrapt/importer", "BaseObjectProxy").
 api_none(python, "wrapt/importer", "ImportHookFinder").
+api_none(python, "wrapt/importer", "notify_module_loaded").
 api_none(python, "wrapt/importer", "when_imported").
 api_none(python, "wrapt/patches", "AttributeWrapper").
 api_none(python, "wrapt/patches", "BaseObjectProxy").
@@ -50,7 +56,11 @@ api_none(python, "wrapt/patches", "WrapperChainTooDeepError").
 api_none(python, "wrapt/patches", "WrapperNotFoundError").
 api_none(python, "wrapt/patches", "WrapperNotOutermostError").
 api_none(python, "wrapt/patches", "apply_patch").
+api_none(python, "wrapt/patches", "find_wrapper").
+api_none(python, "wrapt/patches", "is_wrapped_by").
 api_none(python, "wrapt/patches", "transient_function_wrapper").
+api_none(python, "wrapt/patches", "unwrapped").
+api_none(python, "wrapt/patches", "wrapper_chain").
 api_none(python, "wrapt/proxies", "AutoObjectProxy").
 api_none(python, "wrapt/proxies", "BaseObjectProxy").
 api_none(python, "wrapt/proxies", "LazyObjectProxy").

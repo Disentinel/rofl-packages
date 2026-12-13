@@ -3,13 +3,22 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "setuptools", "findall", disk_meta).
 api_effect(python, "setuptools/archive_util", "ensure_directory", disk_write).
+api_effect(python, "setuptools/archive_util", "unpack_directory", disk_meta).
+api_effect(python, "setuptools/archive_util", "unpack_directory", disk_read).
+api_effect(python, "setuptools/archive_util", "unpack_directory", disk_write).
 api_effect(python, "setuptools/build_meta", "same_path", disk_meta).
 api_effect(python, "setuptools/command/bdist_egg", "ensure_directory", disk_write).
+api_effect(python, "setuptools/command/bdist_egg", "write_safety_flag", disk_delete).
+api_effect(python, "setuptools/command/bdist_egg", "write_safety_flag", disk_meta).
+api_effect(python, "setuptools/command/bdist_egg", "write_safety_flag", disk_write).
 api_effect(python, "setuptools/command/bdist_egg", "write_stub", disk_write).
+api_effect(python, "setuptools/command/bdist_wheel.WheelFile", "open", disk_read).
 api_effect(python, "setuptools/command/build_py", "make_writable", disk_meta).
 api_effect(python, "setuptools/command/build_py", "make_writable", disk_write).
 api_effect(python, "setuptools/command/develop.develop", "run", proc_spawn).
+api_effect(python, "setuptools/command/editable_wheel.WheelFile", "open", disk_read).
 api_effect(python, "setuptools/command/egg_info", "glob", disk_meta).
 api_effect(python, "setuptools/command/egg_info.FileList", "include", disk_meta).
 api_effect(python, "setuptools/command/egg_info.FileList", "recursive_include", disk_meta).
@@ -32,10 +41,13 @@ api_none(python, "setuptools.Command", "finalize_options").
 api_none(python, "setuptools.Command", "initialize_options").
 api_none(python, "setuptools.Command", "run").
 api_none(python, "setuptools.Require", "full_name").
+api_none(python, "setuptools.Require", "version_ok").
 api_none(python, "setuptools/archive_util", "default_filter").
+api_none(python, "setuptools/archive_util", "unpack_archive").
 api_none(python, "setuptools/build_meta", "SetupRequirementsError").
 api_none(python, "setuptools/build_meta", "SetuptoolsDeprecationWarning").
 api_none(python, "setuptools/build_meta", "no_install_setup_requires").
+api_none(python, "setuptools/build_meta", "suppress_known_deprecation").
 api_none(python, "setuptools/build_meta.Distribution", "patch").
 api_none(python, "setuptools/command/alias.alias", "initialize_options").
 api_none(python, "setuptools/command/alias.option_base", "initialize_options").
@@ -63,7 +75,9 @@ api_none(python, "setuptools/command/build.SubCommand", "get_source_files").
 api_none(python, "setuptools/command/build.SubCommand", "initialize_options").
 api_none(python, "setuptools/command/build.SubCommand", "run").
 api_none(python, "setuptools/command/build_py", "SetuptoolsDeprecationWarning").
+api_none(python, "setuptools/command/build_py", "assert_relative").
 api_none(python, "setuptools/command/build_py.build_py", "get_data_files").
+api_none(python, "setuptools/command/build_py.build_py", "get_data_files_without_manifest").
 api_none(python, "setuptools/command/develop", "DevelopDeprecationWarning").
 api_none(python, "setuptools/command/develop", "SetuptoolsDeprecationWarning").
 api_none(python, "setuptools/command/develop.Command", "finalize_options").
@@ -86,6 +100,7 @@ api_none(python, "setuptools/command/editable_wheel.Command", "finalize_options"
 api_none(python, "setuptools/command/editable_wheel.Command", "initialize_options").
 api_none(python, "setuptools/command/editable_wheel.Command", "run").
 api_none(python, "setuptools/command/editable_wheel.build_py_cls", "get_data_files").
+api_none(python, "setuptools/command/editable_wheel.build_py_cls", "get_data_files_without_manifest").
 api_none(python, "setuptools/command/editable_wheel.dist_info_cls", "initialize_options").
 api_none(python, "setuptools/command/editable_wheel.editable_wheel", "initialize_options").
 api_none(python, "setuptools/command/editable_wheel.egg_info_cls", "initialize_options").
@@ -107,9 +122,11 @@ api_none(python, "setuptools/command/install", "SetuptoolsWarning").
 api_none(python, "setuptools/command/install.easy_install_cls", "finalize_options").
 api_none(python, "setuptools/command/install.easy_install_cls", "initialize_options").
 api_none(python, "setuptools/command/install.easy_install_cls", "run").
+api_none(python, "setuptools/command/install_egg_info", "unpack_archive").
 api_none(python, "setuptools/command/install_egg_info.Command", "finalize_options").
 api_none(python, "setuptools/command/install_egg_info.Command", "initialize_options").
 api_none(python, "setuptools/command/install_egg_info.Command", "run").
+api_none(python, "setuptools/command/install_egg_info.install_egg_info", "copytree").
 api_none(python, "setuptools/command/install_egg_info.install_egg_info", "get_outputs").
 api_none(python, "setuptools/command/install_egg_info.install_egg_info", "initialize_options").
 api_none(python, "setuptools/command/rotate.Command", "finalize_options").
@@ -141,12 +158,16 @@ api_none(python, "setuptools/config/setupcfg", "ConfigOptionsHandler").
 api_none(python, "setuptools/config/setupcfg", "InvalidRequirement").
 api_none(python, "setuptools/config/setupcfg", "InvalidVersion").
 api_none(python, "setuptools/config/setupcfg", "SetuptoolsDeprecationWarning").
+api_none(python, "setuptools/config/setupcfg", "configuration_to_dict").
+api_none(python, "setuptools/config/setupcfg.ConfigHandler", "parse_section").
 api_none(python, "setuptools/config/setupcfg.ConfigHandler", "parsers").
+api_none(python, "setuptools/config/setupcfg.Version", "base_version").
 api_none(python, "setuptools/config/setupcfg.Version", "dev").
 api_none(python, "setuptools/config/setupcfg.Version", "epoch").
 api_none(python, "setuptools/config/setupcfg.Version", "is_devrelease").
 api_none(python, "setuptools/config/setupcfg.Version", "is_postrelease").
 api_none(python, "setuptools/config/setupcfg.Version", "is_prerelease").
+api_none(python, "setuptools/config/setupcfg.Version", "local").
 api_none(python, "setuptools/config/setupcfg.Version", "major").
 api_none(python, "setuptools/config/setupcfg.Version", "micro").
 api_none(python, "setuptools/config/setupcfg.Version", "minor").
@@ -156,11 +177,14 @@ api_none(python, "setuptools/config/setupcfg.Version", "public").
 api_none(python, "setuptools/config/setupcfg.Version", "release").
 api_none(python, "setuptools/depends", "extract_constant").
 api_none(python, "setuptools/depends.Require", "full_name").
+api_none(python, "setuptools/depends.Require", "version_ok").
+api_none(python, "setuptools/depends.Version", "base_version").
 api_none(python, "setuptools/depends.Version", "dev").
 api_none(python, "setuptools/depends.Version", "epoch").
 api_none(python, "setuptools/depends.Version", "is_devrelease").
 api_none(python, "setuptools/depends.Version", "is_postrelease").
 api_none(python, "setuptools/depends.Version", "is_prerelease").
+api_none(python, "setuptools/depends.Version", "local").
 api_none(python, "setuptools/depends.Version", "major").
 api_none(python, "setuptools/depends.Version", "micro").
 api_none(python, "setuptools/depends.Version", "minor").
@@ -174,18 +198,26 @@ api_none(python, "setuptools/discovery", "FlatLayoutPackageFinder").
 api_none(python, "setuptools/discovery", "ModuleFinder").
 api_none(python, "setuptools/discovery", "PEP420PackageFinder").
 api_none(python, "setuptools/discovery", "PackageFinder").
+api_none(python, "setuptools/discovery", "remove_nested_packages").
 api_none(python, "setuptools/dist", "ConfigDiscovery").
 api_none(python, "setuptools/dist", "DistDeprecationWarning").
 api_none(python, "setuptools/dist", "InformationOnly").
 api_none(python, "setuptools/dist", "InvalidMarker").
 api_none(python, "setuptools/dist", "InvalidSpecifier").
 api_none(python, "setuptools/dist", "SetuptoolsDeprecationWarning").
+api_none(python, "setuptools/dist", "assert_bool").
+api_none(python, "setuptools/dist", "assert_string_list").
+api_none(python, "setuptools/dist", "check_extras").
+api_none(python, "setuptools/dist", "check_importable").
+api_none(python, "setuptools/dist", "check_package_data").
 api_none(python, "setuptools/dist.SpecifierSet", "prereleases").
+api_none(python, "setuptools/dist.Version", "base_version").
 api_none(python, "setuptools/dist.Version", "dev").
 api_none(python, "setuptools/dist.Version", "epoch").
 api_none(python, "setuptools/dist.Version", "is_devrelease").
 api_none(python, "setuptools/dist.Version", "is_postrelease").
 api_none(python, "setuptools/dist.Version", "is_prerelease").
+api_none(python, "setuptools/dist.Version", "local").
 api_none(python, "setuptools/dist.Version", "major").
 api_none(python, "setuptools/dist.Version", "micro").
 api_none(python, "setuptools/dist.Version", "minor").
@@ -196,6 +228,8 @@ api_none(python, "setuptools/dist.Version", "release").
 api_none(python, "setuptools/glob", "escape").
 api_none(python, "setuptools/glob", "has_magic").
 api_none(python, "setuptools/installer", "SetuptoolsDeprecationWarning").
+api_none(python, "setuptools/installer", "Wheel").
+api_none(python, "setuptools/logging", "set_threshold").
 api_none(python, "setuptools/monkey", "get_unpatched_function").
 api_none(python, "setuptools/monkey", "patch_all").
 api_none(python, "setuptools/msvc", "RegistryInfo").
@@ -234,11 +268,15 @@ api_none(python, "setuptools/unicode_utils", "normalize").
 api_none(python, "setuptools/warnings", "InformationOnly").
 api_none(python, "setuptools/warnings", "SetuptoolsDeprecationWarning").
 api_none(python, "setuptools/warnings", "SetuptoolsWarning").
+api_none(python, "setuptools/wheel", "Wheel").
+api_none(python, "setuptools/wheel", "extras_from_deps").
+api_none(python, "setuptools/wheel.parse_version", "base_version").
 api_none(python, "setuptools/wheel.parse_version", "dev").
 api_none(python, "setuptools/wheel.parse_version", "epoch").
 api_none(python, "setuptools/wheel.parse_version", "is_devrelease").
 api_none(python, "setuptools/wheel.parse_version", "is_postrelease").
 api_none(python, "setuptools/wheel.parse_version", "is_prerelease").
+api_none(python, "setuptools/wheel.parse_version", "local").
 api_none(python, "setuptools/wheel.parse_version", "major").
 api_none(python, "setuptools/wheel.parse_version", "micro").
 api_none(python, "setuptools/wheel.parse_version", "minor").
@@ -246,3 +284,4 @@ api_none(python, "setuptools/wheel.parse_version", "post").
 api_none(python, "setuptools/wheel.parse_version", "pre").
 api_none(python, "setuptools/wheel.parse_version", "public").
 api_none(python, "setuptools/wheel.parse_version", "release").
+api_none(python, "setuptools/windows_support", "windows_only").

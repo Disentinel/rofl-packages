@@ -3,6 +3,19 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "pydantic_core/core_schema", "enum_schema", stderr).
+api_effect(python, "pydantic_core/core_schema", "field_after_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "field_before_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "field_plain_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "field_wrap_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "general_after_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "general_before_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "general_plain_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "general_wrap_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "with_info_after_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "with_info_before_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "with_info_plain_validator_function", stderr).
+api_effect(python, "pydantic_core/core_schema", "with_info_wrap_validator_function", stderr).
 api_none(python, "pydantic_core", "CoreConfig").
 api_none(python, "pydantic_core", "ErrorDetails").
 api_none(python, "pydantic_core", "ErrorTypeInfo").
@@ -92,11 +105,82 @@ api_none(python, "pydantic_core/core_schema", "WithInfoValidatorFunctionSchema")
 api_none(python, "pydantic_core/core_schema", "WithInfoWrapValidatorFunctionSchema").
 api_none(python, "pydantic_core/core_schema", "WrapSerializerFunctionSerSchema").
 api_none(python, "pydantic_core/core_schema", "WrapValidatorFunctionSchema").
+api_none(python, "pydantic_core/core_schema", "any_schema").
+api_none(python, "pydantic_core/core_schema", "arguments_parameter").
+api_none(python, "pydantic_core/core_schema", "arguments_schema").
+api_none(python, "pydantic_core/core_schema", "arguments_v3_parameter").
+api_none(python, "pydantic_core/core_schema", "arguments_v3_schema").
+api_none(python, "pydantic_core/core_schema", "bool_schema").
+api_none(python, "pydantic_core/core_schema", "bytes_schema").
+api_none(python, "pydantic_core/core_schema", "call_schema").
+api_none(python, "pydantic_core/core_schema", "callable_schema").
+api_none(python, "pydantic_core/core_schema", "chain_schema").
+api_none(python, "pydantic_core/core_schema", "complex_schema").
+api_none(python, "pydantic_core/core_schema", "computed_field").
+api_none(python, "pydantic_core/core_schema", "counter_schema").
+api_none(python, "pydantic_core/core_schema", "custom_error_schema").
+api_none(python, "pydantic_core/core_schema", "dataclass_args_schema").
+api_none(python, "pydantic_core/core_schema", "dataclass_field").
+api_none(python, "pydantic_core/core_schema", "dataclass_schema").
+api_none(python, "pydantic_core/core_schema", "date_schema").
+api_none(python, "pydantic_core/core_schema", "datetime_schema").
+api_none(python, "pydantic_core/core_schema", "decimal_schema").
+api_none(python, "pydantic_core/core_schema", "definition_reference_schema").
 api_none(python, "pydantic_core/core_schema", "definitions_schema").
+api_none(python, "pydantic_core/core_schema", "deque_schema").
+api_none(python, "pydantic_core/core_schema", "dict_schema").
+api_none(python, "pydantic_core/core_schema", "ellipsis_schema").
+api_none(python, "pydantic_core/core_schema", "filter_dict_schema").
+api_none(python, "pydantic_core/core_schema", "filter_seq_schema").
+api_none(python, "pydantic_core/core_schema", "float_schema").
+api_none(python, "pydantic_core/core_schema", "format_ser_schema").
+api_none(python, "pydantic_core/core_schema", "fraction_schema").
+api_none(python, "pydantic_core/core_schema", "frozendict_schema").
+api_none(python, "pydantic_core/core_schema", "frozenset_schema").
+api_none(python, "pydantic_core/core_schema", "generator_schema").
+api_none(python, "pydantic_core/core_schema", "int_schema").
+api_none(python, "pydantic_core/core_schema", "invalid_schema").
+api_none(python, "pydantic_core/core_schema", "is_instance_schema").
+api_none(python, "pydantic_core/core_schema", "is_subclass_schema").
 api_none(python, "pydantic_core/core_schema", "iter_union_choices").
+api_none(python, "pydantic_core/core_schema", "json_or_python_schema").
+api_none(python, "pydantic_core/core_schema", "json_schema").
+api_none(python, "pydantic_core/core_schema", "lax_or_strict_schema").
+api_none(python, "pydantic_core/core_schema", "list_schema").
+api_none(python, "pydantic_core/core_schema", "literal_schema").
+api_none(python, "pydantic_core/core_schema", "missing_sentinel_schema").
+api_none(python, "pydantic_core/core_schema", "model_field").
+api_none(python, "pydantic_core/core_schema", "model_fields_schema").
+api_none(python, "pydantic_core/core_schema", "model_schema").
 api_none(python, "pydantic_core/core_schema", "model_ser_schema").
+api_none(python, "pydantic_core/core_schema", "multi_host_url_schema").
+api_none(python, "pydantic_core/core_schema", "named_tuple_field").
+api_none(python, "pydantic_core/core_schema", "named_tuple_schema").
+api_none(python, "pydantic_core/core_schema", "no_info_after_validator_function").
+api_none(python, "pydantic_core/core_schema", "no_info_before_validator_function").
+api_none(python, "pydantic_core/core_schema", "no_info_plain_validator_function").
+api_none(python, "pydantic_core/core_schema", "no_info_wrap_validator_function").
+api_none(python, "pydantic_core/core_schema", "none_schema").
+api_none(python, "pydantic_core/core_schema", "nullable_schema").
+api_none(python, "pydantic_core/core_schema", "ordered_dict_schema").
+api_none(python, "pydantic_core/core_schema", "plain_serializer_function_ser_schema").
+api_none(python, "pydantic_core/core_schema", "set_schema").
 api_none(python, "pydantic_core/core_schema", "simple_ser_schema").
+api_none(python, "pydantic_core/core_schema", "str_schema").
+api_none(python, "pydantic_core/core_schema", "tagged_union_schema").
+api_none(python, "pydantic_core/core_schema", "time_schema").
+api_none(python, "pydantic_core/core_schema", "timedelta_schema").
 api_none(python, "pydantic_core/core_schema", "to_string_ser_schema").
+api_none(python, "pydantic_core/core_schema", "tuple_positional_schema").
+api_none(python, "pydantic_core/core_schema", "tuple_schema").
+api_none(python, "pydantic_core/core_schema", "tuple_variable_schema").
+api_none(python, "pydantic_core/core_schema", "typed_dict_field").
+api_none(python, "pydantic_core/core_schema", "typed_dict_schema").
+api_none(python, "pydantic_core/core_schema", "union_schema").
+api_none(python, "pydantic_core/core_schema", "url_schema").
+api_none(python, "pydantic_core/core_schema", "uuid_schema").
+api_none(python, "pydantic_core/core_schema", "with_default_schema").
+api_none(python, "pydantic_core/core_schema", "wrap_serializer_function_ser_schema").
 api_none(python, "pydantic_core/core_schema.FieldSerializationInfo", "field_name").
 api_none(python, "pydantic_core/core_schema.SerializationInfo", "by_alias").
 api_none(python, "pydantic_core/core_schema.SerializationInfo", "context").

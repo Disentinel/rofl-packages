@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "python-dotenv", "1.2.4", "python_dotenv-1.2.4-py3-none-any.whl", 75, 21, 20261213).
+pkg_derived(pypi, "python-dotenv", "1.2.4", "python_dotenv-1.2.4-py3-none-any.whl", 75, 27, 20261213).
 pkg_module(pypi, "python-dotenv", "1.2.4", "dotenv").
 pkg_module(pypi, "python-dotenv", "1.2.4", "dotenv/cli").
 pkg_module(pypi, "python-dotenv", "1.2.4", "dotenv/ipython").
@@ -27,43 +27,20 @@ pkg_open_at(pypi, "python-dotenv", "1.2.4", "pathlib", "Path", 1).
 pkg_open_at(pypi, "python-dotenv", "1.2.4", "stat", "S_IMODE", 1).
 pkg_open_at(pypi, "python-dotenv", "1.2.4", "stat", "S_ISREG", 1).
 pkg_open_at(pypi, "python-dotenv", "1.2.4", "sys", "_getframe", 3).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/__init__.py:26", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/__init__.py:28", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/__init__.py:30", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/__init__.py:32", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/__init__.py:35", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/__init__.py:37", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/__init__.py:39", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/cli.py:192", 1).
 pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/ipython.py:12", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/ipython.py:50", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:104", 2).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:223", 3).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:244", 3).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:307", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:308", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:310", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:311", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:312", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:100", 1).
 pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:103", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:104", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:111", 1).
 pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:56", 1).
 pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:73", 1).
 pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:81", 1).
 pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:96", 1).
 pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/variables.py:66", 1).
-pkg_unplaced_at(pypi, "python-dotenv", "1.2.4", "dotenv/variables.py:74", 2).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/cli.py:run_command", 1).
-pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/ipython.py:load_ipython_extension", 1).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:DotEnv._get_stream", 2).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:DotEnv.dict", 8).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:DotEnv.get", 2).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:DotEnv.parse", 2).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:DotEnv.set_as_environment_variables", 3).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:_is_file_or_fifo", 3).
-pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:_load_dotenv_disabled", 3).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:_walk_to_root", 3).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:dotenv_values", 2).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/main.py:find_dotenv", 7).
@@ -79,13 +56,11 @@ pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:Position.start", 1).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:Reader.__init__", 2).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:Reader.read_regex", 4).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:Reader.set_mark", 1).
-pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:decode_escapes", 1).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:parse_binding", 2).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:parse_key", 1).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:parse_stream", 8).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:parse_unquoted_value", 1).
 pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/parser.py:parse_value", 1).
-pkg_via(pypi, "python-dotenv", "1.2.4", "dotenv/variables.py:parse_variables", 1).
 pkg_load_effect(pypi, "python-dotenv", "1.2.4", os_info).
 pkg_load_effect(pypi, "python-dotenv", "1.2.4", proc_exit).
 pkg_load_effect(pypi, "python-dotenv", "1.2.4", stderr).

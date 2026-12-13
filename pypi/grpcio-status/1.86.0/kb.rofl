@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "grpcio-status", "1.86.0", "grpcio_status-1.86.0-py3-none-any.whl", 3, 1, 20261213).
+pkg_derived(pypi, "grpcio-status", "1.86.0", "grpcio_status-1.86.0-py3-none-any.whl", 3, 2, 20261213).
 pkg_module(pypi, "grpcio-status", "1.86.0", "grpc_status").
 pkg_module(pypi, "grpcio-status", "1.86.0", "grpc_status/rpc_status").
 pkg_depends(pypi, "grpcio-status", "1.86.0", "googleapis-common-protos").
@@ -16,10 +16,3 @@ pkg_derived_with(pypi, "grpcio-status", "1.86.0", "googleapis-common-protos/1.76
 pkg_derived_with(pypi, "grpcio-status", "1.86.0", "grpcio/1.86.0/effects.rofl").
 pkg_derived_with(pypi, "grpcio-status", "1.86.0", "protobuf/7.37.0/effects.rofl").
 pkg_open_at(pypi, "grpcio-status", "1.86.0", "google/rpc", "FromString", 1).
-pkg_unplaced_at(pypi, "grpcio-status", "1.86.0", "grpc_status/rpc_status.py:48", 1).
-pkg_unplaced_at(pypi, "grpcio-status", "1.86.0", "grpc_status/rpc_status.py:50", 1).
-pkg_unplaced_at(pypi, "grpcio-status", "1.86.0", "grpc_status/rpc_status.py:53", 1).
-pkg_unplaced_at(pypi, "grpcio-status", "1.86.0", "grpc_status/rpc_status.py:56", 1).
-pkg_unplaced_at(pypi, "grpcio-status", "1.86.0", "grpc_status/rpc_status.py:58", 1).
-pkg_unplaced_at(pypi, "grpcio-status", "1.86.0", "grpc_status/rpc_status.py:61", 1).
-pkg_unplaced_at(pypi, "grpcio-status", "1.86.0", "grpc_status/rpc_status.py:83", 1).

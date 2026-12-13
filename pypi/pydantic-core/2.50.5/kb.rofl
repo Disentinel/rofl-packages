@@ -6,15 +6,8 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "pydantic-core", "2.50.5", "pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", 197, 113, 20261213).
+pkg_derived(pypi, "pydantic-core", "2.50.5", "pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", 197, 197, 20261213).
 pkg_module(pypi, "pydantic-core", "2.50.5", "pydantic_core").
 pkg_module(pypi, "pydantic-core", "2.50.5", "pydantic_core/core_schema").
 pkg_depends(pypi, "pydantic-core", "2.50.5", "typing-extensions").
 pkg_derived_with(pypi, "pydantic-core", "2.50.5", "typing-extensions/4.16.0/effects.rofl").
-pkg_via(pypi, "pydantic-core", "2.50.5", "pydantic_core/core_schema.py:_dict_not_none", 74).
-pkg_via(pypi, "pydantic-core", "2.50.5", "pydantic_core/core_schema.py:any_schema", 1).
-pkg_via(pypi, "pydantic-core", "2.50.5", "pydantic_core/core_schema.py:tuple_schema", 2).
-pkg_via(pypi, "pydantic-core", "2.50.5", "pydantic_core/core_schema.py:with_info_after_validator_function", 2).
-pkg_via(pypi, "pydantic-core", "2.50.5", "pydantic_core/core_schema.py:with_info_before_validator_function", 2).
-pkg_via(pypi, "pydantic-core", "2.50.5", "pydantic_core/core_schema.py:with_info_plain_validator_function", 2).
-pkg_via(pypi, "pydantic-core", "2.50.5", "pydantic_core/core_schema.py:with_info_wrap_validator_function", 2).

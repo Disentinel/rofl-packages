@@ -3,6 +3,9 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "starlette/config", "Config", disk_meta).
+api_effect(python, "starlette/config", "Config", disk_read).
+api_effect(python, "starlette/config", "Config", stderr).
 api_effect(python, "starlette/staticfiles.StaticFiles", "lookup_path", disk_meta).
 api_none(python, "starlette/applications", "BaseRoute").
 api_none(python, "starlette/applications", "Middleware").
@@ -16,7 +19,10 @@ api_none(python, "starlette/applications.BaseRoute", "url_path_for").
 api_none(python, "starlette/applications.ExceptionMiddleware", "add_exception_handler").
 api_none(python, "starlette/applications.Request", "method").
 api_none(python, "starlette/applications.Request", "receive").
+api_none(python, "starlette/applications.ServerErrorMiddleware", "format_line").
+api_none(python, "starlette/applications.ServerErrorMiddleware", "generate_frame_html").
 api_none(python, "starlette/applications.Starlette", "add_exception_handler").
+api_none(python, "starlette/applications.Starlette", "add_middleware").
 api_none(python, "starlette/applications.Starlette", "routes").
 api_none(python, "starlette/authentication", "AuthCredentials").
 api_none(python, "starlette/authentication", "AuthenticationBackend").
@@ -44,6 +50,7 @@ api_none(python, "starlette/authentication.SimpleUser", "is_authenticated").
 api_none(python, "starlette/authentication.UnauthenticatedUser", "display_name").
 api_none(python, "starlette/authentication.UnauthenticatedUser", "identity").
 api_none(python, "starlette/authentication.UnauthenticatedUser", "is_authenticated").
+api_none(python, "starlette/authentication.WebSocket", "receive").
 api_none(python, "starlette/background", "BackgroundTasks").
 api_none(python, "starlette/concurrency", "StarletteDeprecationWarning").
 api_none(python, "starlette/config", "Environ").
@@ -59,6 +66,7 @@ api_none(python, "starlette/convertors", "register_url_convertor").
 api_none(python, "starlette/convertors.Convertor", "convert").
 api_none(python, "starlette/convertors.Convertor", "to_string").
 api_none(python, "starlette/convertors.FloatConvertor", "convert").
+api_none(python, "starlette/convertors.FloatConvertor", "to_string").
 api_none(python, "starlette/convertors.IntegerConvertor", "convert").
 api_none(python, "starlette/convertors.IntegerConvertor", "to_string").
 api_none(python, "starlette/convertors.PathConvertor", "convert").
@@ -92,6 +100,7 @@ api_none(python, "starlette/endpoints", "WebSocket").
 api_none(python, "starlette/endpoints", "WebSocketEndpoint").
 api_none(python, "starlette/endpoints.Request", "method").
 api_none(python, "starlette/endpoints.Request", "receive").
+api_none(python, "starlette/endpoints.WebSocket", "receive").
 api_none(python, "starlette/endpoints.WebSocketEndpoint", "on_disconnect").
 api_none(python, "starlette/endpoints.WebSocketEndpoint", "on_receive").
 api_none(python, "starlette/exceptions", "StarletteDeprecationWarning").
@@ -144,6 +153,8 @@ api_none(python, "starlette/middleware/errors", "Request").
 api_none(python, "starlette/middleware/errors", "ServerErrorMiddleware").
 api_none(python, "starlette/middleware/errors.Request", "method").
 api_none(python, "starlette/middleware/errors.Request", "receive").
+api_none(python, "starlette/middleware/errors.ServerErrorMiddleware", "format_line").
+api_none(python, "starlette/middleware/errors.ServerErrorMiddleware", "generate_frame_html").
 api_none(python, "starlette/middleware/exceptions", "Request").
 api_none(python, "starlette/middleware/exceptions", "WebSocket").
 api_none(python, "starlette/middleware/exceptions", "WebSocketException").
@@ -151,6 +162,7 @@ api_none(python, "starlette/middleware/exceptions", "wrap_app_handling_exception
 api_none(python, "starlette/middleware/exceptions.ExceptionMiddleware", "add_exception_handler").
 api_none(python, "starlette/middleware/exceptions.Request", "method").
 api_none(python, "starlette/middleware/exceptions.Request", "receive").
+api_none(python, "starlette/middleware/exceptions.WebSocket", "receive").
 api_none(python, "starlette/middleware/gzip", "unattached_send").
 api_none(python, "starlette/middleware/gzip.GZipResponder", "compressor").
 api_none(python, "starlette/middleware/gzip.Headers", "raw").
@@ -189,6 +201,7 @@ api_none(python, "starlette/middleware/sessions.HTTPConnection", "user").
 api_none(python, "starlette/middleware/sessions.MutableHeaders", "raw").
 api_none(python, "starlette/middleware/sessions.Session", "mark_accessed").
 api_none(python, "starlette/middleware/sessions.Session", "mark_modified").
+api_none(python, "starlette/middleware/trustedhost", "TrustedHostMiddleware").
 api_none(python, "starlette/middleware/trustedhost", "parse_host_header").
 api_none(python, "starlette/middleware/trustedhost.Headers", "raw").
 api_none(python, "starlette/middleware/trustedhost.URL", "components").
@@ -234,6 +247,7 @@ api_none(python, "starlette/requests.Request", "receive").
 api_none(python, "starlette/requests.Session", "mark_accessed").
 api_none(python, "starlette/requests.Session", "mark_modified").
 api_none(python, "starlette/requests.Starlette", "add_exception_handler").
+api_none(python, "starlette/requests.Starlette", "add_middleware").
 api_none(python, "starlette/requests.Starlette", "routes").
 api_none(python, "starlette/requests.URL", "components").
 api_none(python, "starlette/requests.URL", "fragment").
@@ -249,6 +263,7 @@ api_none(python, "starlette/requests.URL", "username").
 api_none(python, "starlette/responses", "ClientDisconnect").
 api_none(python, "starlette/responses", "MalformedRangeHeader").
 api_none(python, "starlette/responses", "RangeNotSatisfiable").
+api_none(python, "starlette/responses.FileResponse", "generate_multipart").
 api_none(python, "starlette/responses.Headers", "raw").
 api_none(python, "starlette/responses.JSONResponse", "render").
 api_none(python, "starlette/responses.MutableHeaders", "raw").
@@ -265,6 +280,7 @@ api_none(python, "starlette/responses.URL", "scheme").
 api_none(python, "starlette/responses.URL", "username").
 api_none(python, "starlette/routing", "BaseRoute").
 api_none(python, "starlette/routing", "Convertor").
+api_none(python, "starlette/routing", "Host").
 api_none(python, "starlette/routing", "Match").
 api_none(python, "starlette/routing", "Middleware").
 api_none(python, "starlette/routing", "Request").
@@ -273,6 +289,7 @@ api_none(python, "starlette/routing", "StarletteDeprecationWarning").
 api_none(python, "starlette/routing", "URLPath").
 api_none(python, "starlette/routing", "WebSocket").
 api_none(python, "starlette/routing", "WebSocketClose").
+api_none(python, "starlette/routing", "compile_path").
 api_none(python, "starlette/routing", "get_name").
 api_none(python, "starlette/routing", "parse_host_header").
 api_none(python, "starlette/routing", "websocket_session").
@@ -298,9 +315,11 @@ api_none(python, "starlette/routing.URL", "port").
 api_none(python, "starlette/routing.URL", "query").
 api_none(python, "starlette/routing.URL", "scheme").
 api_none(python, "starlette/routing.URL", "username").
+api_none(python, "starlette/routing.WebSocket", "receive").
 api_none(python, "starlette/schemas", "BaseRoute").
 api_none(python, "starlette/schemas", "BaseSchemaGenerator").
 api_none(python, "starlette/schemas", "EndpointInfo").
+api_none(python, "starlette/schemas", "Host").
 api_none(python, "starlette/schemas", "Request").
 api_none(python, "starlette/schemas", "SchemaGenerator").
 api_none(python, "starlette/schemas.BaseRoute", "handle").
@@ -312,6 +331,7 @@ api_none(python, "starlette/schemas.Mount", "routes").
 api_none(python, "starlette/schemas.Request", "method").
 api_none(python, "starlette/schemas.Request", "receive").
 api_none(python, "starlette/staticfiles", "WebSocketClose").
+api_none(python, "starlette/staticfiles.FileResponse", "generate_multipart").
 api_none(python, "starlette/staticfiles.Headers", "raw").
 api_none(python, "starlette/staticfiles.URL", "components").
 api_none(python, "starlette/staticfiles.URL", "fragment").
@@ -343,10 +363,17 @@ api_none(python, "starlette/testclient", "StarletteDeprecationWarning").
 api_none(python, "starlette/testclient", "WebSocketDenialResponse").
 api_none(python, "starlette/testclient", "WebSocketDisconnect").
 api_none(python, "starlette/testclient", "WebSocketTestSession").
+api_none(python, "starlette/testclient.WebSocketTestSession", "close").
+api_none(python, "starlette/testclient.WebSocketTestSession", "receive").
+api_none(python, "starlette/testclient.WebSocketTestSession", "send").
+api_none(python, "starlette/testclient.WebSocketTestSession", "send_bytes").
+api_none(python, "starlette/testclient.WebSocketTestSession", "send_json").
+api_none(python, "starlette/testclient.WebSocketTestSession", "send_text").
 api_none(python, "starlette/types", "Request").
 api_none(python, "starlette/types", "WebSocket").
 api_none(python, "starlette/types.Request", "method").
 api_none(python, "starlette/types.Request", "receive").
+api_none(python, "starlette/types.WebSocket", "receive").
 api_none(python, "starlette/websockets", "HTTPConnection").
 api_none(python, "starlette/websockets", "WebSocket").
 api_none(python, "starlette/websockets", "WebSocketClose").
@@ -356,3 +383,4 @@ api_none(python, "starlette/websockets", "WebSocketState").
 api_none(python, "starlette/websockets.HTTPConnection", "app").
 api_none(python, "starlette/websockets.HTTPConnection", "auth").
 api_none(python, "starlette/websockets.HTTPConnection", "user").
+api_none(python, "starlette/websockets.WebSocket", "receive").

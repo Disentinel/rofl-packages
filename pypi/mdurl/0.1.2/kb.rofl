@@ -6,8 +6,5 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "mdurl", "0.1.2", "mdurl-0.1.2-py3-none-any.whl", 5, 2, 20261213).
+pkg_derived(pypi, "mdurl", "0.1.2", "mdurl-0.1.2-py3-none-any.whl", 5, 5, 20261213).
 pkg_module(pypi, "mdurl", "0.1.2", "mdurl").
-pkg_via(pypi, "mdurl", "0.1.2", "mdurl/_decode.py:get_decode_cache", 1).
-pkg_via(pypi, "mdurl", "0.1.2", "mdurl/_encode.py:get_encode_cache", 1).
-pkg_via(pypi, "mdurl", "0.1.2", "mdurl/_parse.py:MutableURL.parse", 1).

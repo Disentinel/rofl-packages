@@ -10,6 +10,10 @@ api_effect(python, "platformdirs/unix", "warn_once", stderr).
 api_effect(python, "platformdirs/unix", "xdg_dir", env_read).
 api_effect(python, "platformdirs/unix.XDGMixin", "user_applications_dir", env_read).
 api_effect(python, "platformdirs/unix.XDGMixin", "user_fonts_dir", env_read).
+api_effect(python, "platformdirs/windows", "get_win_folder_from_env_vars", env_read).
+api_effect(python, "platformdirs/windows", "get_win_folder_from_registry", env_read).
+api_effect(python, "platformdirs/windows", "get_win_folder_from_registry", os_info).
+api_effect(python, "platformdirs/windows", "get_win_folder_if_csidl_name_not_env_var", env_read).
 api_none(python, "platformdirs", "PlatformDirs").
 api_none(python, "platformdirs", "PlatformDirsABC").
 api_none(python, "platformdirs", "RuntimeDirWarning").
@@ -67,6 +71,11 @@ api_none(python, "platformdirs", "user_templates_dir").
 api_none(python, "platformdirs", "user_templates_path").
 api_none(python, "platformdirs", "user_videos_dir").
 api_none(python, "platformdirs", "user_videos_path").
+api_none(python, "platformdirs.PlatformDirs", "appauthor").
+api_none(python, "platformdirs.PlatformDirs", "appname").
+api_none(python, "platformdirs.PlatformDirs", "version").
+api_none(python, "platformdirs.PlatformDirsABC", "appauthor").
+api_none(python, "platformdirs.PlatformDirsABC", "appname").
 api_none(python, "platformdirs.PlatformDirsABC", "site_applications_dir").
 api_none(python, "platformdirs.PlatformDirsABC", "site_bin_dir").
 api_none(python, "platformdirs.PlatformDirsABC", "site_cache_dir").
@@ -94,8 +103,11 @@ api_none(python, "platformdirs.PlatformDirsABC", "user_runtime_dir").
 api_none(python, "platformdirs.PlatformDirsABC", "user_state_dir").
 api_none(python, "platformdirs.PlatformDirsABC", "user_templates_dir").
 api_none(python, "platformdirs.PlatformDirsABC", "user_videos_dir").
+api_none(python, "platformdirs.PlatformDirsABC", "version").
 api_none(python, "platformdirs/android", "Android").
 api_none(python, "platformdirs/android", "PlatformDirsABC").
+api_none(python, "platformdirs/android.Android", "appauthor").
+api_none(python, "platformdirs/android.Android", "appname").
 api_none(python, "platformdirs/android.Android", "site_applications_dir").
 api_none(python, "platformdirs/android.Android", "site_bin_dir").
 api_none(python, "platformdirs/android.Android", "site_cache_dir").
@@ -107,6 +119,9 @@ api_none(python, "platformdirs/android.Android", "site_state_dir").
 api_none(python, "platformdirs/android.Android", "user_applications_dir").
 api_none(python, "platformdirs/android.Android", "user_preference_dir").
 api_none(python, "platformdirs/android.Android", "user_state_dir").
+api_none(python, "platformdirs/android.Android", "version").
+api_none(python, "platformdirs/android.PlatformDirsABC", "appauthor").
+api_none(python, "platformdirs/android.PlatformDirsABC", "appname").
 api_none(python, "platformdirs/android.PlatformDirsABC", "site_applications_dir").
 api_none(python, "platformdirs/android.PlatformDirsABC", "site_bin_dir").
 api_none(python, "platformdirs/android.PlatformDirsABC", "site_cache_dir").
@@ -134,8 +149,11 @@ api_none(python, "platformdirs/android.PlatformDirsABC", "user_runtime_dir").
 api_none(python, "platformdirs/android.PlatformDirsABC", "user_state_dir").
 api_none(python, "platformdirs/android.PlatformDirsABC", "user_templates_dir").
 api_none(python, "platformdirs/android.PlatformDirsABC", "user_videos_dir").
+api_none(python, "platformdirs/android.PlatformDirsABC", "version").
 api_none(python, "platformdirs/api", "PlatformDirsABC").
 api_none(python, "platformdirs/api", "RuntimeDirWarning").
+api_none(python, "platformdirs/api.PlatformDirsABC", "appauthor").
+api_none(python, "platformdirs/api.PlatformDirsABC", "appname").
 api_none(python, "platformdirs/api.PlatformDirsABC", "site_applications_dir").
 api_none(python, "platformdirs/api.PlatformDirsABC", "site_bin_dir").
 api_none(python, "platformdirs/api.PlatformDirsABC", "site_cache_dir").
@@ -163,8 +181,11 @@ api_none(python, "platformdirs/api.PlatformDirsABC", "user_runtime_dir").
 api_none(python, "platformdirs/api.PlatformDirsABC", "user_state_dir").
 api_none(python, "platformdirs/api.PlatformDirsABC", "user_templates_dir").
 api_none(python, "platformdirs/api.PlatformDirsABC", "user_videos_dir").
+api_none(python, "platformdirs/api.PlatformDirsABC", "version").
 api_none(python, "platformdirs/ios", "IOS").
 api_none(python, "platformdirs/ios", "PlatformDirsABC").
+api_none(python, "platformdirs/ios.IOS", "appauthor").
+api_none(python, "platformdirs/ios.IOS", "appname").
 api_none(python, "platformdirs/ios.IOS", "site_applications_dir").
 api_none(python, "platformdirs/ios.IOS", "site_bin_dir").
 api_none(python, "platformdirs/ios.IOS", "site_cache_dir").
@@ -176,6 +197,9 @@ api_none(python, "platformdirs/ios.IOS", "site_state_dir").
 api_none(python, "platformdirs/ios.IOS", "user_config_dir").
 api_none(python, "platformdirs/ios.IOS", "user_preference_dir").
 api_none(python, "platformdirs/ios.IOS", "user_state_dir").
+api_none(python, "platformdirs/ios.IOS", "version").
+api_none(python, "platformdirs/ios.PlatformDirsABC", "appauthor").
+api_none(python, "platformdirs/ios.PlatformDirsABC", "appname").
 api_none(python, "platformdirs/ios.PlatformDirsABC", "site_applications_dir").
 api_none(python, "platformdirs/ios.PlatformDirsABC", "site_bin_dir").
 api_none(python, "platformdirs/ios.PlatformDirsABC", "site_cache_dir").
@@ -203,13 +227,19 @@ api_none(python, "platformdirs/ios.PlatformDirsABC", "user_runtime_dir").
 api_none(python, "platformdirs/ios.PlatformDirsABC", "user_state_dir").
 api_none(python, "platformdirs/ios.PlatformDirsABC", "user_templates_dir").
 api_none(python, "platformdirs/ios.PlatformDirsABC", "user_videos_dir").
+api_none(python, "platformdirs/ios.PlatformDirsABC", "version").
 api_none(python, "platformdirs/macos", "MacOS").
 api_none(python, "platformdirs/macos", "PlatformDirsABC").
 api_none(python, "platformdirs/macos", "XDGMixin").
 api_none(python, "platformdirs/macos", "geteuid").
+api_none(python, "platformdirs/macos.MacOS", "appauthor").
+api_none(python, "platformdirs/macos.MacOS", "appname").
 api_none(python, "platformdirs/macos.MacOS", "site_applications_dir").
 api_none(python, "platformdirs/macos.MacOS", "site_bin_dir").
 api_none(python, "platformdirs/macos.MacOS", "site_runtime_dir").
+api_none(python, "platformdirs/macos.MacOS", "version").
+api_none(python, "platformdirs/macos.PlatformDirsABC", "appauthor").
+api_none(python, "platformdirs/macos.PlatformDirsABC", "appname").
 api_none(python, "platformdirs/macos.PlatformDirsABC", "site_applications_dir").
 api_none(python, "platformdirs/macos.PlatformDirsABC", "site_bin_dir").
 api_none(python, "platformdirs/macos.PlatformDirsABC", "site_cache_dir").
@@ -237,6 +267,9 @@ api_none(python, "platformdirs/macos.PlatformDirsABC", "user_runtime_dir").
 api_none(python, "platformdirs/macos.PlatformDirsABC", "user_state_dir").
 api_none(python, "platformdirs/macos.PlatformDirsABC", "user_templates_dir").
 api_none(python, "platformdirs/macos.PlatformDirsABC", "user_videos_dir").
+api_none(python, "platformdirs/macos.PlatformDirsABC", "version").
+api_none(python, "platformdirs/macos.XDGMixin", "appauthor").
+api_none(python, "platformdirs/macos.XDGMixin", "appname").
 api_none(python, "platformdirs/macos.XDGMixin", "site_applications_dir").
 api_none(python, "platformdirs/macos.XDGMixin", "site_bin_dir").
 api_none(python, "platformdirs/macos.XDGMixin", "site_cache_dir").
@@ -245,7 +278,10 @@ api_none(python, "platformdirs/macos.XDGMixin", "site_state_dir").
 api_none(python, "platformdirs/macos.XDGMixin", "user_bin_dir").
 api_none(python, "platformdirs/macos.XDGMixin", "user_log_dir").
 api_none(python, "platformdirs/macos.XDGMixin", "user_preference_dir").
+api_none(python, "platformdirs/macos.XDGMixin", "version").
 api_none(python, "platformdirs/testing", "PlatformDirsABC").
+api_none(python, "platformdirs/testing.PlatformDirsABC", "appauthor").
+api_none(python, "platformdirs/testing.PlatformDirsABC", "appname").
 api_none(python, "platformdirs/testing.PlatformDirsABC", "site_applications_dir").
 api_none(python, "platformdirs/testing.PlatformDirsABC", "site_bin_dir").
 api_none(python, "platformdirs/testing.PlatformDirsABC", "site_cache_dir").
@@ -273,11 +309,14 @@ api_none(python, "platformdirs/testing.PlatformDirsABC", "user_runtime_dir").
 api_none(python, "platformdirs/testing.PlatformDirsABC", "user_state_dir").
 api_none(python, "platformdirs/testing.PlatformDirsABC", "user_templates_dir").
 api_none(python, "platformdirs/testing.PlatformDirsABC", "user_videos_dir").
+api_none(python, "platformdirs/testing.PlatformDirsABC", "version").
 api_none(python, "platformdirs/unix", "PlatformDirsABC").
 api_none(python, "platformdirs/unix", "RuntimeDirWarning").
 api_none(python, "platformdirs/unix", "Unix").
 api_none(python, "platformdirs/unix", "XDGMixin").
 api_none(python, "platformdirs/unix", "geteuid").
+api_none(python, "platformdirs/unix.PlatformDirsABC", "appauthor").
+api_none(python, "platformdirs/unix.PlatformDirsABC", "appname").
 api_none(python, "platformdirs/unix.PlatformDirsABC", "site_applications_dir").
 api_none(python, "platformdirs/unix.PlatformDirsABC", "site_bin_dir").
 api_none(python, "platformdirs/unix.PlatformDirsABC", "site_cache_dir").
@@ -305,6 +344,9 @@ api_none(python, "platformdirs/unix.PlatformDirsABC", "user_runtime_dir").
 api_none(python, "platformdirs/unix.PlatformDirsABC", "user_state_dir").
 api_none(python, "platformdirs/unix.PlatformDirsABC", "user_templates_dir").
 api_none(python, "platformdirs/unix.PlatformDirsABC", "user_videos_dir").
+api_none(python, "platformdirs/unix.PlatformDirsABC", "version").
+api_none(python, "platformdirs/unix.Unix", "appauthor").
+api_none(python, "platformdirs/unix.Unix", "appname").
 api_none(python, "platformdirs/unix.Unix", "site_applications_dir").
 api_none(python, "platformdirs/unix.Unix", "site_bin_dir").
 api_none(python, "platformdirs/unix.Unix", "user_applications_dir").
@@ -319,6 +361,9 @@ api_none(python, "platformdirs/unix.Unix", "user_log_dir").
 api_none(python, "platformdirs/unix.Unix", "user_preference_dir").
 api_none(python, "platformdirs/unix.Unix", "user_preference_path").
 api_none(python, "platformdirs/unix.Unix", "user_state_dir").
+api_none(python, "platformdirs/unix.Unix", "version").
+api_none(python, "platformdirs/unix.XDGMixin", "appauthor").
+api_none(python, "platformdirs/unix.XDGMixin", "appname").
 api_none(python, "platformdirs/unix.XDGMixin", "site_applications_dir").
 api_none(python, "platformdirs/unix.XDGMixin", "site_bin_dir").
 api_none(python, "platformdirs/unix.XDGMixin", "site_cache_dir").
@@ -327,8 +372,11 @@ api_none(python, "platformdirs/unix.XDGMixin", "site_state_dir").
 api_none(python, "platformdirs/unix.XDGMixin", "user_bin_dir").
 api_none(python, "platformdirs/unix.XDGMixin", "user_log_dir").
 api_none(python, "platformdirs/unix.XDGMixin", "user_preference_dir").
+api_none(python, "platformdirs/unix.XDGMixin", "version").
 api_none(python, "platformdirs/windows", "PlatformDirsABC").
 api_none(python, "platformdirs/windows", "Windows").
+api_none(python, "platformdirs/windows.PlatformDirsABC", "appauthor").
+api_none(python, "platformdirs/windows.PlatformDirsABC", "appname").
 api_none(python, "platformdirs/windows.PlatformDirsABC", "site_applications_dir").
 api_none(python, "platformdirs/windows.PlatformDirsABC", "site_bin_dir").
 api_none(python, "platformdirs/windows.PlatformDirsABC", "site_cache_dir").
@@ -356,9 +404,13 @@ api_none(python, "platformdirs/windows.PlatformDirsABC", "user_runtime_dir").
 api_none(python, "platformdirs/windows.PlatformDirsABC", "user_state_dir").
 api_none(python, "platformdirs/windows.PlatformDirsABC", "user_templates_dir").
 api_none(python, "platformdirs/windows.PlatformDirsABC", "user_videos_dir").
+api_none(python, "platformdirs/windows.PlatformDirsABC", "version").
+api_none(python, "platformdirs/windows.Windows", "appauthor").
+api_none(python, "platformdirs/windows.Windows", "appname").
 api_none(python, "platformdirs/windows.Windows", "site_config_dir").
 api_none(python, "platformdirs/windows.Windows", "site_runtime_dir").
 api_none(python, "platformdirs/windows.Windows", "site_state_dir").
 api_none(python, "platformdirs/windows.Windows", "user_config_dir").
 api_none(python, "platformdirs/windows.Windows", "user_preference_dir").
 api_none(python, "platformdirs/windows.Windows", "user_state_dir").
+api_none(python, "platformdirs/windows.Windows", "version").

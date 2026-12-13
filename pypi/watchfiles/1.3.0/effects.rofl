@@ -4,6 +4,7 @@
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
 api_effect(python, "watchfiles/run", "set_tty", disk_read).
+api_effect(python, "watchfiles/run", "split_cmd", os_info).
 api_none(python, "watchfiles", "BaseFilter").
 api_none(python, "watchfiles", "Change").
 api_none(python, "watchfiles", "DefaultFilter").
@@ -13,6 +14,7 @@ api_none(python, "watchfiles/cli", "BaseFilter").
 api_none(python, "watchfiles/cli", "Change").
 api_none(python, "watchfiles/cli", "DefaultFilter").
 api_none(python, "watchfiles/cli", "PythonFilter").
+api_none(python, "watchfiles/cli", "detect_target_type").
 api_none(python, "watchfiles/cli.Change", "raw_str").
 api_none(python, "watchfiles/filters", "BaseFilter").
 api_none(python, "watchfiles/filters", "Change").
@@ -27,6 +29,7 @@ api_none(python, "watchfiles/main.Change", "raw_str").
 api_none(python, "watchfiles/run", "Change").
 api_none(python, "watchfiles/run", "CombinedProcess").
 api_none(python, "watchfiles/run", "DefaultFilter").
+api_none(python, "watchfiles/run", "detect_target_type").
 api_none(python, "watchfiles/run.Change", "raw_str").
 api_none(python, "watchfiles/run.CombinedProcess", "exitcode").
 api_none(python, "watchfiles/run.CombinedProcess", "pid").

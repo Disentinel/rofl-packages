@@ -4,6 +4,9 @@
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
 api_effect(python, "jwt/api_jwk", "PyJWTSetWithTimestamp", clock).
+api_effect(python, "jwt/help", "info", os_info).
+api_effect(python, "jwt/help", "main", os_info).
+api_effect(python, "jwt/help", "main", stdout).
 api_effect(python, "jwt/jwk_set_cache", "PyJWTSetWithTimestamp", clock).
 api_none(python, "jwt", "DecodeError").
 api_none(python, "jwt", "ExpiredSignatureError").
@@ -21,10 +24,13 @@ api_none(python, "jwt", "PyJWKClientConnectionError").
 api_none(python, "jwt", "PyJWKClientError").
 api_none(python, "jwt", "PyJWKError").
 api_none(python, "jwt", "PyJWKSetError").
+api_none(python, "jwt", "PyJWS").
 api_none(python, "jwt", "PyJWTError").
 api_none(python, "jwt.PyJWKClient", "match_kid").
 api_none(python, "jwt.PyJWS", "get_algorithm_by_name").
 api_none(python, "jwt.PyJWS", "get_algorithms").
+api_none(python, "jwt.PyJWS", "register_algorithm").
+api_none(python, "jwt.PyJWS", "unregister_algorithm").
 api_none(python, "jwt/algorithms", "Algorithm").
 api_none(python, "jwt/algorithms", "ECAlgorithm").
 api_none(python, "jwt/algorithms", "HMACAlgorithm").
@@ -34,6 +40,8 @@ api_none(python, "jwt/algorithms", "OKPAlgorithm").
 api_none(python, "jwt/algorithms", "RSAAlgorithm").
 api_none(python, "jwt/algorithms", "RSAPSSAlgorithm").
 api_none(python, "jwt/algorithms", "base64url_encode").
+api_none(python, "jwt/algorithms", "get_default_algorithms").
+api_none(python, "jwt/algorithms", "is_pem_format").
 api_none(python, "jwt/algorithms", "is_ssh_key").
 api_none(python, "jwt/algorithms", "to_base64url_uint").
 api_none(python, "jwt/algorithms.Algorithm", "check_crypto_key_type").
@@ -46,6 +54,7 @@ api_none(python, "jwt/algorithms.Algorithm", "verify").
 api_none(python, "jwt/algorithms.ECAlgorithm", "check_crypto_key_type").
 api_none(python, "jwt/algorithms.ECAlgorithm", "check_key_length").
 api_none(python, "jwt/algorithms.HMACAlgorithm", "check_crypto_key_type").
+api_none(python, "jwt/algorithms.HMACAlgorithm", "check_key_length").
 api_none(python, "jwt/algorithms.HMACAlgorithm", "sign").
 api_none(python, "jwt/algorithms.HMACAlgorithm", "verify").
 api_none(python, "jwt/algorithms.NoneAlgorithm", "check_crypto_key_type").
@@ -66,6 +75,7 @@ api_none(python, "jwt/api_jwk", "MissingCryptographyError").
 api_none(python, "jwt/api_jwk", "PyJWKError").
 api_none(python, "jwt/api_jwk", "PyJWKSetError").
 api_none(python, "jwt/api_jwk", "PyJWTError").
+api_none(python, "jwt/api_jwk", "get_default_algorithms").
 api_none(python, "jwt/api_jwk.PyJWTSetWithTimestamp", "get_jwk_set").
 api_none(python, "jwt/api_jwk.PyJWTSetWithTimestamp", "get_timestamp").
 api_none(python, "jwt/api_jws", "Algorithm").
@@ -75,9 +85,11 @@ api_none(python, "jwt/api_jws", "InvalidAlgorithmError").
 api_none(python, "jwt/api_jws", "InvalidKeyError").
 api_none(python, "jwt/api_jws", "InvalidSignatureError").
 api_none(python, "jwt/api_jws", "InvalidTokenError").
+api_none(python, "jwt/api_jws", "PyJWS").
 api_none(python, "jwt/api_jws", "RemovedInPyjwt3Warning").
 api_none(python, "jwt/api_jws", "SigOptions").
 api_none(python, "jwt/api_jws", "base64url_encode").
+api_none(python, "jwt/api_jws", "get_default_algorithms").
 api_none(python, "jwt/api_jws.Algorithm", "check_crypto_key_type").
 api_none(python, "jwt/api_jws.Algorithm", "check_key_length").
 api_none(python, "jwt/api_jws.Algorithm", "from_jwk").
@@ -87,6 +99,8 @@ api_none(python, "jwt/api_jws.Algorithm", "to_jwk").
 api_none(python, "jwt/api_jws.Algorithm", "verify").
 api_none(python, "jwt/api_jws.PyJWS", "get_algorithm_by_name").
 api_none(python, "jwt/api_jws.PyJWS", "get_algorithms").
+api_none(python, "jwt/api_jws.PyJWS", "register_algorithm").
+api_none(python, "jwt/api_jws.PyJWS", "unregister_algorithm").
 api_none(python, "jwt/api_jwt", "DecodeError").
 api_none(python, "jwt/api_jwt", "ExpiredSignatureError").
 api_none(python, "jwt/api_jwt", "FullOptions").
@@ -98,10 +112,13 @@ api_none(python, "jwt/api_jwt", "InvalidJTIError").
 api_none(python, "jwt/api_jwt", "InvalidSubjectError").
 api_none(python, "jwt/api_jwt", "MissingRequiredClaimError").
 api_none(python, "jwt/api_jwt", "Options").
+api_none(python, "jwt/api_jwt", "PyJWS").
 api_none(python, "jwt/api_jwt", "RemovedInPyjwt3Warning").
 api_none(python, "jwt/api_jwt", "SigOptions").
 api_none(python, "jwt/api_jwt.PyJWS", "get_algorithm_by_name").
 api_none(python, "jwt/api_jwt.PyJWS", "get_algorithms").
+api_none(python, "jwt/api_jwt.PyJWS", "register_algorithm").
+api_none(python, "jwt/api_jwt.PyJWS", "unregister_algorithm").
 api_none(python, "jwt/exceptions", "DecodeError").
 api_none(python, "jwt/exceptions", "ExpiredSignatureError").
 api_none(python, "jwt/exceptions", "ImmatureSignatureError").
@@ -135,6 +152,7 @@ api_none(python, "jwt/types", "SigOptions").
 api_none(python, "jwt/utils", "base64url_encode").
 api_none(python, "jwt/utils", "bytes_from_int").
 api_none(python, "jwt/utils", "bytes_to_number").
+api_none(python, "jwt/utils", "is_pem_format").
 api_none(python, "jwt/utils", "is_ssh_key").
 api_none(python, "jwt/utils", "to_base64url_uint").
 api_none(python, "jwt/warnings", "InsecureKeyLengthWarning").

@@ -8,6 +8,7 @@ api_effect(python, "pytest.MonkeyPatch", "chdir", proc_state).
 api_effect(python, "pytest.MonkeyPatch", "undo", proc_state).
 api_none(python, "pytest", "Approx").
 api_none(python, "pytest", "ExitCode").
+api_none(python, "pytest", "FixtureLookupError").
 api_none(python, "pytest", "LineMatcher").
 api_none(python, "pytest", "MonkeyPatch").
 api_none(python, "pytest", "ParameterSet").
@@ -31,6 +32,7 @@ api_none(python, "pytest", "StashKey").
 api_none(python, "pytest", "TestShortLogReport").
 api_none(python, "pytest", "UsageError").
 api_none(python, "pytest", "cmdline").
+api_none(python, "pytest", "fixture").
 api_none(python, "pytest.CallInfo", "result").
 api_none(python, "pytest.Class", "cls").
 api_none(python, "pytest.Class", "get_closest_marker").
@@ -48,6 +50,7 @@ api_none(python, "pytest.Class", "teardown").
 api_none(python, "pytest.CollectReport", "count_towards_summary").
 api_none(python, "pytest.CollectReport", "failed").
 api_none(python, "pytest.CollectReport", "fspath").
+api_none(python, "pytest.CollectReport", "get_sections").
 api_none(python, "pytest.CollectReport", "head_line").
 api_none(python, "pytest.CollectReport", "id").
 api_none(python, "pytest.CollectReport", "location").
@@ -63,6 +66,7 @@ api_none(python, "pytest.Collector", "iter_parents").
 api_none(python, "pytest.Collector", "nodeid").
 api_none(python, "pytest.Collector", "setup").
 api_none(python, "pytest.Collector", "teardown").
+api_none(python, "pytest.Config", "get_terminal_writer").
 api_none(python, "pytest.Config", "inipath").
 api_none(python, "pytest.Config", "rootpath").
 api_none(python, "pytest.Dir", "get_closest_marker").
@@ -120,6 +124,7 @@ api_none(python, "pytest.FixtureRequest", "instance").
 api_none(python, "pytest.FixtureRequest", "keywords").
 api_none(python, "pytest.FixtureRequest", "node").
 api_none(python, "pytest.FixtureRequest", "path").
+api_none(python, "pytest.FixtureRequest", "raiseerror").
 api_none(python, "pytest.FixtureRequest", "scope").
 api_none(python, "pytest.FixtureRequest", "session").
 api_none(python, "pytest.Function", "cls").
@@ -134,6 +139,12 @@ api_none(python, "pytest.Function", "module").
 api_none(python, "pytest.Function", "nodeid").
 api_none(python, "pytest.Function", "teardown").
 api_none(python, "pytest.HookRecorder", "clear").
+api_none(python, "pytest.HookRecorder", "finish_recording").
+api_none(python, "pytest.HookRecorder", "getcall").
+api_none(python, "pytest.HookRecorder", "getcalls").
+api_none(python, "pytest.HookRecorder", "getfailedcollections").
+api_none(python, "pytest.HookRecorder", "getfailures").
+api_none(python, "pytest.HookRecorder", "getreports").
 api_none(python, "pytest.Item", "get_closest_marker").
 api_none(python, "pytest.Item", "getparent").
 api_none(python, "pytest.Item", "id").
@@ -147,6 +158,8 @@ api_none(python, "pytest.Item", "setup").
 api_none(python, "pytest.Item", "teardown").
 api_none(python, "pytest.LineMatcher", "get_lines_after").
 api_none(python, "pytest.LineMatcher", "str").
+api_none(python, "pytest.LogCaptureFixture", "at_level").
+api_none(python, "pytest.LogCaptureFixture", "filtering").
 api_none(python, "pytest.LogCaptureFixture", "handler").
 api_none(python, "pytest.LogCaptureFixture", "records").
 api_none(python, "pytest.MarkDecorator", "args").
@@ -175,11 +188,14 @@ api_none(python, "pytest.Package", "iter_parents").
 api_none(python, "pytest.Package", "nodeid").
 api_none(python, "pytest.Package", "teardown").
 api_none(python, "pytest.Parser", "prog").
+api_none(python, "pytest.PytestPluginManager", "getplugin").
+api_none(python, "pytest.PytestPluginManager", "hasplugin").
 api_none(python, "pytest.Pytester", "collect_by_name").
 api_none(python, "pytest.Pytester", "path").
 api_none(python, "pytest.Session", "get_closest_marker").
 api_none(python, "pytest.Session", "getparent").
 api_none(python, "pytest.Session", "id").
+api_none(python, "pytest.Session", "isinitpath").
 api_none(python, "pytest.Session", "iter_markers").
 api_none(python, "pytest.Session", "iter_markers_with_node").
 api_none(python, "pytest.Session", "iter_parents").
@@ -193,6 +209,7 @@ api_none(python, "pytest.Stash", "setdefault").
 api_none(python, "pytest.SubtestReport", "count_towards_summary").
 api_none(python, "pytest.SubtestReport", "failed").
 api_none(python, "pytest.SubtestReport", "fspath").
+api_none(python, "pytest.SubtestReport", "get_sections").
 api_none(python, "pytest.SubtestReport", "id").
 api_none(python, "pytest.SubtestReport", "passed").
 api_none(python, "pytest.SubtestReport", "skipped").
@@ -205,6 +222,7 @@ api_none(python, "pytest.TerminalReporter", "verbosity").
 api_none(python, "pytest.TestReport", "count_towards_summary").
 api_none(python, "pytest.TestReport", "failed").
 api_none(python, "pytest.TestReport", "fspath").
+api_none(python, "pytest.TestReport", "get_sections").
 api_none(python, "pytest.TestReport", "head_line").
 api_none(python, "pytest.TestReport", "id").
 api_none(python, "pytest.TestReport", "passed").

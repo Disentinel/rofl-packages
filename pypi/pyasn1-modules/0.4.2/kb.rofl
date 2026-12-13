@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules-0.4.2-py3-none-any.whl", 1554, 0, 20261213).
+pkg_derived(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules-0.4.2-py3-none-any.whl", 1554, 2, 20261213).
 pkg_module(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules").
 pkg_module(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem").
 pkg_module(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc1155").
@@ -142,12 +142,6 @@ pkg_module(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc8769").
 pkg_depends(pypi, "pyasn1-modules", "0.4.2", "pyasn1").
 pkg_derived_with(pypi, "pyasn1-modules", "0.4.2", "pyasn1/0.6.5/effects.rofl").
 pkg_open_at(pypi, "pyasn1-modules", "0.4.2", "x", "encode", 1).
-pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem.py:24", 1).
-pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem.py:27", 1).
-pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem.py:38", 1).
-pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem.py:40", 1).
-pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem.py:54", 1).
-pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem.py:58", 1).
 pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc1155.py:21", 1).
 pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc1155.py:25", 1).
 pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc1155.py:34", 1).
@@ -1514,5 +1508,4 @@ pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc8696.py:79",
 pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc8702.py:65", 1).
 pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc8702.py:84", 1).
 pkg_unplaced_at(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/rfc8708.py:35", 1).
-pkg_via(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem.py:readBase64fromText", 1).
 pkg_via(pypi, "pyasn1-modules", "0.4.2", "pyasn1_modules/pem.py:readPemBlocksFromFile", 1).

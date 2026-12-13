@@ -3,11 +3,42 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "pydantic_settings", "AWSSecretsManagerSettingsSource", env_read).
+api_effect(python, "pydantic_settings", "AWSSystemsManagerSettingsSource", env_read).
+api_effect(python, "pydantic_settings", "AzureKeyVaultSettingsSource", env_read).
+api_effect(python, "pydantic_settings", "DotEnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/main", "DotEnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/main", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources", "AWSSecretsManagerSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources", "AWSSystemsManagerSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources", "AzureKeyVaultSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources", "DotEnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources", "read_env_file", stderr).
+api_effect(python, "pydantic_settings/sources/providers", "AWSSecretsManagerSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers", "AWSSystemsManagerSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers", "AzureKeyVaultSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers", "DotEnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/aws", "AWSSecretsManagerSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/aws", "AWSSystemsManagerSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/aws", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/azure", "AzureKeyVaultSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/azure", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/cli", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/dotenv", "DotEnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/dotenv", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/dotenv", "read_env_file", stderr).
+api_effect(python, "pydantic_settings/sources/providers/env", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/gcp", "EnvSettingsSource", env_read).
+api_effect(python, "pydantic_settings/sources/providers/nested_secrets", "EnvSettingsSource", env_read).
 api_none(python, "pydantic_settings", "CliApp").
 api_none(python, "pydantic_settings", "ForceDecode").
 api_none(python, "pydantic_settings", "IncompleteFieldDefinitionWarning").
 api_none(python, "pydantic_settings", "NoDecode").
 api_none(python, "pydantic_settings", "PydanticBaseSettingsSource").
+api_none(python, "pydantic_settings", "SecretsSettingsSource").
 api_none(python, "pydantic_settings", "SettingsConfigDict").
 api_none(python, "pydantic_settings", "SettingsError").
 api_none(python, "pydantic_settings.AWSSecretsManagerSettingsSource", "current_state").
@@ -19,6 +50,7 @@ api_none(python, "pydantic_settings.AzureKeyVaultSettingsSource", "settings_sour
 api_none(python, "pydantic_settings.BaseSettings", "settings_clear_cache").
 api_none(python, "pydantic_settings.BaseSettings", "settings_customise_sources").
 api_none(python, "pydantic_settings.CliSettingsSource", "current_state").
+api_none(python, "pydantic_settings.CliSettingsSource", "env_var_names").
 api_none(python, "pydantic_settings.CliSettingsSource", "root_parser").
 api_none(python, "pydantic_settings.CliSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings.DotEnvSettingsSource", "current_state").
@@ -54,11 +86,13 @@ api_none(python, "pydantic_settings/exceptions", "SettingsError").
 api_none(python, "pydantic_settings/main", "CliApp").
 api_none(python, "pydantic_settings/main", "InitState").
 api_none(python, "pydantic_settings/main", "PydanticBaseSettingsSource").
+api_none(python, "pydantic_settings/main", "SecretsSettingsSource").
 api_none(python, "pydantic_settings/main", "SettingsConfigDict").
 api_none(python, "pydantic_settings/main", "SettingsError").
 api_none(python, "pydantic_settings/main.BaseSettings", "settings_clear_cache").
 api_none(python, "pydantic_settings/main.BaseSettings", "settings_customise_sources").
 api_none(python, "pydantic_settings/main.CliSettingsSource", "current_state").
+api_none(python, "pydantic_settings/main.CliSettingsSource", "env_var_names").
 api_none(python, "pydantic_settings/main.CliSettingsSource", "root_parser").
 api_none(python, "pydantic_settings/main.CliSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/main.DefaultSettingsSource", "current_state").
@@ -93,7 +127,9 @@ api_none(python, "pydantic_settings/main.YamlConfigSettingsSource", "settings_so
 api_none(python, "pydantic_settings/sources", "ConfigFileSourceMixin").
 api_none(python, "pydantic_settings/sources", "ForceDecode").
 api_none(python, "pydantic_settings/sources", "NoDecode").
+api_none(python, "pydantic_settings/sources", "PydanticBaseEnvSettingsSource").
 api_none(python, "pydantic_settings/sources", "PydanticBaseSettingsSource").
+api_none(python, "pydantic_settings/sources", "SecretsSettingsSource").
 api_none(python, "pydantic_settings/sources.AWSSecretsManagerSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources.AWSSecretsManagerSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources.AWSSystemsManagerSettingsSource", "current_state").
@@ -101,6 +137,7 @@ api_none(python, "pydantic_settings/sources.AWSSystemsManagerSettingsSource", "s
 api_none(python, "pydantic_settings/sources.AzureKeyVaultSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources.AzureKeyVaultSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources.CliSettingsSource", "current_state").
+api_none(python, "pydantic_settings/sources.CliSettingsSource", "env_var_names").
 api_none(python, "pydantic_settings/sources.CliSettingsSource", "root_parser").
 api_none(python, "pydantic_settings/sources.CliSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources.DefaultSettingsSource", "current_state").
@@ -142,6 +179,7 @@ api_none(python, "pydantic_settings/sources/base", "EnvNoneType").
 api_none(python, "pydantic_settings/sources/base", "ForceDecode").
 api_none(python, "pydantic_settings/sources/base", "InitState").
 api_none(python, "pydantic_settings/sources/base", "NoDecode").
+api_none(python, "pydantic_settings/sources/base", "PydanticBaseEnvSettingsSource").
 api_none(python, "pydantic_settings/sources/base", "PydanticBaseSettingsSource").
 api_none(python, "pydantic_settings/sources/base", "SettingsError").
 api_none(python, "pydantic_settings/sources/base.BaseSettings", "settings_clear_cache").
@@ -158,6 +196,7 @@ api_none(python, "pydantic_settings/sources/base.PydanticBaseEnvSettingsSource",
 api_none(python, "pydantic_settings/sources/base.PydanticBaseSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources/base.PydanticBaseSettingsSource", "get_field_value").
 api_none(python, "pydantic_settings/sources/base.PydanticBaseSettingsSource", "settings_sources_data").
+api_none(python, "pydantic_settings/sources/providers", "SecretsSettingsSource").
 api_none(python, "pydantic_settings/sources/providers.AWSSecretsManagerSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources/providers.AWSSecretsManagerSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers.AWSSystemsManagerSettingsSource", "current_state").
@@ -165,6 +204,7 @@ api_none(python, "pydantic_settings/sources/providers.AWSSystemsManagerSettingsS
 api_none(python, "pydantic_settings/sources/providers.AzureKeyVaultSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources/providers.AzureKeyVaultSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers.CliSettingsSource", "current_state").
+api_none(python, "pydantic_settings/sources/providers.CliSettingsSource", "env_var_names").
 api_none(python, "pydantic_settings/sources/providers.CliSettingsSource", "root_parser").
 api_none(python, "pydantic_settings/sources/providers.CliSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers.DotEnvSettingsSource", "current_state").
@@ -190,6 +230,7 @@ api_none(python, "pydantic_settings/sources/providers.YamlConfigSettingsSource",
 api_none(python, "pydantic_settings/sources/providers/aws", "InitState").
 api_none(python, "pydantic_settings/sources/providers/aws", "import_aws_secrets_manager").
 api_none(python, "pydantic_settings/sources/providers/aws", "import_aws_systems_manager").
+api_none(python, "pydantic_settings/sources/providers/aws", "parse_env_vars").
 api_none(python, "pydantic_settings/sources/providers/aws.AWSSecretsManagerSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources/providers/aws.AWSSecretsManagerSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers/aws.AWSSystemsManagerSettingsSource", "current_state").
@@ -198,6 +239,7 @@ api_none(python, "pydantic_settings/sources/providers/aws.BaseSettings", "settin
 api_none(python, "pydantic_settings/sources/providers/aws.BaseSettings", "settings_customise_sources").
 api_none(python, "pydantic_settings/sources/providers/aws.EnvSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources/providers/aws.EnvSettingsSource", "settings_sources_data").
+api_none(python, "pydantic_settings/sources/providers/azure", "AzureKeyVaultMapping").
 api_none(python, "pydantic_settings/sources/providers/azure", "InitState").
 api_none(python, "pydantic_settings/sources/providers/azure", "import_azure_key_vault").
 api_none(python, "pydantic_settings/sources/providers/azure.AzureKeyVaultSettingsSource", "current_state").
@@ -209,14 +251,17 @@ api_none(python, "pydantic_settings/sources/providers/azure.EnvSettingsSource", 
 api_none(python, "pydantic_settings/sources/providers/cli", "ForceDecode").
 api_none(python, "pydantic_settings/sources/providers/cli", "InitState").
 api_none(python, "pydantic_settings/sources/providers/cli", "NoDecode").
+api_none(python, "pydantic_settings/sources/providers/cli", "parse_env_vars").
 api_none(python, "pydantic_settings/sources/providers/cli.BaseSettings", "settings_clear_cache").
 api_none(python, "pydantic_settings/sources/providers/cli.BaseSettings", "settings_customise_sources").
 api_none(python, "pydantic_settings/sources/providers/cli.CliSettingsSource", "current_state").
+api_none(python, "pydantic_settings/sources/providers/cli.CliSettingsSource", "env_var_names").
 api_none(python, "pydantic_settings/sources/providers/cli.CliSettingsSource", "root_parser").
 api_none(python, "pydantic_settings/sources/providers/cli.CliSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers/cli.EnvSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources/providers/cli.EnvSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers/dotenv", "InitState").
+api_none(python, "pydantic_settings/sources/providers/dotenv", "parse_env_vars").
 api_none(python, "pydantic_settings/sources/providers/dotenv.BaseSettings", "settings_clear_cache").
 api_none(python, "pydantic_settings/sources/providers/dotenv.BaseSettings", "settings_customise_sources").
 api_none(python, "pydantic_settings/sources/providers/dotenv.DotEnvSettingsSource", "current_state").
@@ -225,6 +270,8 @@ api_none(python, "pydantic_settings/sources/providers/dotenv.EnvSettingsSource",
 api_none(python, "pydantic_settings/sources/providers/dotenv.EnvSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers/env", "EnvNoneType").
 api_none(python, "pydantic_settings/sources/providers/env", "InitState").
+api_none(python, "pydantic_settings/sources/providers/env", "PydanticBaseEnvSettingsSource").
+api_none(python, "pydantic_settings/sources/providers/env", "parse_env_vars").
 api_none(python, "pydantic_settings/sources/providers/env.BaseSettings", "settings_clear_cache").
 api_none(python, "pydantic_settings/sources/providers/env.BaseSettings", "settings_customise_sources").
 api_none(python, "pydantic_settings/sources/providers/env.EnvSettingsSource", "current_state").
@@ -253,7 +300,9 @@ api_none(python, "pydantic_settings/sources/providers/json.JsonConfigSettingsSou
 api_none(python, "pydantic_settings/sources/providers/json.JsonConfigSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers/nested_secrets", "InitState").
 api_none(python, "pydantic_settings/sources/providers/nested_secrets", "PydanticBaseSettingsSource").
+api_none(python, "pydantic_settings/sources/providers/nested_secrets", "SecretsSettingsSource").
 api_none(python, "pydantic_settings/sources/providers/nested_secrets", "first_not_none").
+api_none(python, "pydantic_settings/sources/providers/nested_secrets", "parse_env_vars").
 api_none(python, "pydantic_settings/sources/providers/nested_secrets.EnvSettingsSource", "current_state").
 api_none(python, "pydantic_settings/sources/providers/nested_secrets.EnvSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers/nested_secrets.NestedSecretsSettingsSource", "current_state").
@@ -273,6 +322,8 @@ api_none(python, "pydantic_settings/sources/providers/pyproject.TomlConfigSettin
 api_none(python, "pydantic_settings/sources/providers/pyproject.TomlConfigSettingsSource", "get_field_value").
 api_none(python, "pydantic_settings/sources/providers/pyproject.TomlConfigSettingsSource", "settings_sources_data").
 api_none(python, "pydantic_settings/sources/providers/secrets", "InitState").
+api_none(python, "pydantic_settings/sources/providers/secrets", "PydanticBaseEnvSettingsSource").
+api_none(python, "pydantic_settings/sources/providers/secrets", "SecretsSettingsSource").
 api_none(python, "pydantic_settings/sources/providers/secrets.BaseSettings", "settings_clear_cache").
 api_none(python, "pydantic_settings/sources/providers/secrets.BaseSettings", "settings_customise_sources").
 api_none(python, "pydantic_settings/sources/providers/secrets.PydanticBaseEnvSettingsSource", "current_state").
@@ -310,3 +361,4 @@ api_none(python, "pydantic_settings/sources/utils", "EnvNoneType").
 api_none(python, "pydantic_settings/sources/utils", "IncompleteFieldDefinitionWarning").
 api_none(python, "pydantic_settings/sources/utils", "InitState").
 api_none(python, "pydantic_settings/sources/utils", "SettingsError").
+api_none(python, "pydantic_settings/sources/utils", "parse_env_vars").

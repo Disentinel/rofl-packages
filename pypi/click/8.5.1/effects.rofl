@@ -4,18 +4,22 @@
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
 api_effect(python, "click", "HelpFormatter", os_info).
+api_effect(python, "click", "get_app_dir", env_read).
 api_effect(python, "click.Argument", "resolve_envvar_value", env_read).
 api_effect(python, "click.Context", "make_formatter", os_info).
 api_effect(python, "click.Context", "protected_args", stderr).
+api_effect(python, "click.Option", "resolve_envvar_value", env_read).
 api_effect(python, "click.Parameter", "resolve_envvar_value", env_read).
 api_effect(python, "click/core", "HelpFormatter", os_info).
 api_effect(python, "click/core.Argument", "resolve_envvar_value", env_read).
 api_effect(python, "click/core.Context", "make_formatter", os_info).
 api_effect(python, "click/core.Context", "protected_args", stderr).
+api_effect(python, "click/core.Option", "resolve_envvar_value", env_read).
 api_effect(python, "click/core.Parameter", "resolve_envvar_value", env_read).
 api_effect(python, "click/decorators.Argument", "resolve_envvar_value", env_read).
 api_effect(python, "click/decorators.Context", "make_formatter", os_info).
 api_effect(python, "click/decorators.Context", "protected_args", stderr).
+api_effect(python, "click/decorators.Option", "resolve_envvar_value", env_read).
 api_effect(python, "click/decorators.Parameter", "resolve_envvar_value", env_read).
 api_effect(python, "click/exceptions.Context", "make_formatter", os_info).
 api_effect(python, "click/exceptions.Context", "protected_args", stderr).
@@ -26,11 +30,17 @@ api_effect(python, "click/globals.Context", "protected_args", stderr).
 api_effect(python, "click/parser.Context", "make_formatter", os_info).
 api_effect(python, "click/parser.Context", "protected_args", stderr).
 api_effect(python, "click/parser.CoreArgument", "resolve_envvar_value", env_read).
+api_effect(python, "click/parser.CoreOption", "resolve_envvar_value", env_read).
 api_effect(python, "click/parser.CoreParameter", "resolve_envvar_value", env_read).
 api_effect(python, "click/shell_completion.Argument", "resolve_envvar_value", env_read).
+api_effect(python, "click/shell_completion.BashComplete", "get_completion_args", env_read).
 api_effect(python, "click/shell_completion.Context", "make_formatter", os_info).
 api_effect(python, "click/shell_completion.Context", "protected_args", stderr).
+api_effect(python, "click/shell_completion.FishComplete", "get_completion_args", env_read).
+api_effect(python, "click/shell_completion.Option", "resolve_envvar_value", env_read).
 api_effect(python, "click/shell_completion.Parameter", "resolve_envvar_value", env_read).
+api_effect(python, "click/shell_completion.PowerShellComplete", "get_completion_args", env_read).
+api_effect(python, "click/shell_completion.ZshComplete", "get_completion_args", env_read).
 api_effect(python, "click/termui", "hidden_prompt_func", stdin).
 api_effect(python, "click/termui.ProgressBar", "make_step", clock).
 api_effect(python, "click/testing.CliRunner", "isolated_filesystem", disk_delete).
@@ -41,6 +51,7 @@ api_effect(python, "click/testing.CliRunner", "isolated_filesystem", stderr).
 api_effect(python, "click/types.Context", "make_formatter", os_info).
 api_effect(python, "click/types.Context", "protected_args", stderr).
 api_effect(python, "click/types.Parameter", "resolve_envvar_value", env_read).
+api_effect(python, "click/utils", "get_app_dir", env_read).
 api_none(python, "click", "Abort").
 api_none(python, "click", "BadArgumentUsage").
 api_none(python, "click", "BadOptionUsage").
@@ -64,28 +75,50 @@ api_none(python, "click", "make_pass_decorator").
 api_none(python, "click", "option").
 api_none(python, "click", "pass_context").
 api_none(python, "click", "pass_obj").
+api_none(python, "click", "password_option").
 api_none(python, "click", "unstyle").
+api_none(python, "click", "wrap_text").
+api_none(python, "click.Argument", "add_to_parser").
+api_none(python, "click.Argument", "get_default").
+api_none(python, "click.Argument", "human_readable_name").
 api_none(python, "click.Argument", "value_is_missing").
 api_none(python, "click.BadArgumentUsage", "format_message").
 api_none(python, "click.BadOptionUsage", "format_message").
+api_none(python, "click.Choice", "get_metavar").
+api_none(python, "click.Choice", "normalize_choice").
 api_none(python, "click.ClickException", "format_message").
 api_none(python, "click.CommandCollection", "add_command").
+api_none(python, "click.CommandCollection", "add_source").
 api_none(python, "click.CommandCollection", "result_callback").
 api_none(python, "click.Context", "abort").
+api_none(python, "click.Context", "ensure_object").
 api_none(python, "click.Context", "fail").
 api_none(python, "click.Context", "find_object").
 api_none(python, "click.Context", "find_root").
+api_none(python, "click.Context", "get_parameter_source").
+api_none(python, "click.Context", "lookup_default").
 api_none(python, "click.Context", "meta").
 api_none(python, "click.Context", "scope").
 api_none(python, "click.Context", "set_parameter_source").
+api_none(python, "click.DateTime", "get_metavar").
 api_none(python, "click.File", "shell_complete").
 api_none(python, "click.Group", "add_command").
+api_none(python, "click.Group", "get_command").
 api_none(python, "click.Group", "list_commands").
 api_none(python, "click.Group", "result_callback").
 api_none(python, "click.HelpFormatter", "dedent").
+api_none(python, "click.HelpFormatter", "getvalue").
 api_none(python, "click.HelpFormatter", "indent").
 api_none(python, "click.HelpFormatter", "indentation").
+api_none(python, "click.HelpFormatter", "section").
+api_none(python, "click.HelpFormatter", "write").
+api_none(python, "click.HelpFormatter", "write_dl").
+api_none(python, "click.HelpFormatter", "write_heading").
+api_none(python, "click.HelpFormatter", "write_paragraph").
+api_none(python, "click.HelpFormatter", "write_text").
 api_none(python, "click.Option", "flag_activation_value").
+api_none(python, "click.Option", "get_default").
+api_none(python, "click.Option", "get_error_hint").
 api_none(python, "click.Option", "get_usage_pieces").
 api_none(python, "click.Option", "human_readable_name").
 api_none(python, "click.Option", "is_bool_flag").
@@ -95,13 +128,18 @@ api_none(python, "click.ParamType", "fail").
 api_none(python, "click.ParamType", "get_metavar").
 api_none(python, "click.ParamType", "get_missing_message").
 api_none(python, "click.ParamType", "shell_complete").
+api_none(python, "click.ParamType", "split_envvar_value").
+api_none(python, "click.ParamType", "to_info_dict").
 api_none(python, "click.Parameter", "add_to_parser").
+api_none(python, "click.Parameter", "get_default").
+api_none(python, "click.Parameter", "get_error_hint").
 api_none(python, "click.Parameter", "get_help_record").
 api_none(python, "click.Parameter", "get_usage_pieces").
 api_none(python, "click.Parameter", "human_readable_name").
 api_none(python, "click.Parameter", "value_is_missing").
 api_none(python, "click.Path", "shell_complete").
 api_none(python, "click.Tuple", "arity").
+api_none(python, "click.Tuple", "name").
 api_none(python, "click.UsageError", "format_message").
 api_none(python, "click/core", "Abort").
 api_none(python, "click/core", "BadParameter").
@@ -117,30 +155,52 @@ api_none(python, "click/core", "UsageError").
 api_none(python, "click/core", "augment_usage_errors").
 api_none(python, "click/core", "batch").
 api_none(python, "click/core", "iter_params_for_processing").
+api_none(python, "click/core", "join_options").
+api_none(python, "click/core", "pop_context").
+api_none(python, "click/core", "push_context").
+api_none(python, "click/core.Argument", "add_to_parser").
+api_none(python, "click/core.Argument", "get_default").
+api_none(python, "click/core.Argument", "human_readable_name").
 api_none(python, "click/core.Argument", "value_is_missing").
 api_none(python, "click/core.ClickException", "format_message").
 api_none(python, "click/core.CommandCollection", "add_command").
+api_none(python, "click/core.CommandCollection", "add_source").
 api_none(python, "click/core.CommandCollection", "result_callback").
 api_none(python, "click/core.Context", "abort").
+api_none(python, "click/core.Context", "ensure_object").
 api_none(python, "click/core.Context", "fail").
 api_none(python, "click/core.Context", "find_object").
 api_none(python, "click/core.Context", "find_root").
+api_none(python, "click/core.Context", "get_parameter_source").
+api_none(python, "click/core.Context", "lookup_default").
 api_none(python, "click/core.Context", "meta").
 api_none(python, "click/core.Context", "scope").
 api_none(python, "click/core.Context", "set_parameter_source").
 api_none(python, "click/core.Group", "add_command").
+api_none(python, "click/core.Group", "get_command").
 api_none(python, "click/core.Group", "list_commands").
 api_none(python, "click/core.Group", "result_callback").
 api_none(python, "click/core.HelpFormatter", "dedent").
+api_none(python, "click/core.HelpFormatter", "getvalue").
 api_none(python, "click/core.HelpFormatter", "indent").
 api_none(python, "click/core.HelpFormatter", "indentation").
+api_none(python, "click/core.HelpFormatter", "section").
+api_none(python, "click/core.HelpFormatter", "write").
+api_none(python, "click/core.HelpFormatter", "write_dl").
+api_none(python, "click/core.HelpFormatter", "write_heading").
+api_none(python, "click/core.HelpFormatter", "write_paragraph").
+api_none(python, "click/core.HelpFormatter", "write_text").
 api_none(python, "click/core.NoArgsIsHelpError", "format_message").
 api_none(python, "click/core.Option", "flag_activation_value").
+api_none(python, "click/core.Option", "get_default").
+api_none(python, "click/core.Option", "get_error_hint").
 api_none(python, "click/core.Option", "get_usage_pieces").
 api_none(python, "click/core.Option", "human_readable_name").
 api_none(python, "click/core.Option", "is_bool_flag").
 api_none(python, "click/core.Option", "value_is_missing").
 api_none(python, "click/core.Parameter", "add_to_parser").
+api_none(python, "click/core.Parameter", "get_default").
+api_none(python, "click/core.Parameter", "get_error_hint").
 api_none(python, "click/core.Parameter", "get_help_record").
 api_none(python, "click/core.Parameter", "get_usage_pieces").
 api_none(python, "click/core.Parameter", "human_readable_name").
@@ -155,23 +215,35 @@ api_none(python, "click/decorators", "option").
 api_none(python, "click/decorators", "pass_context").
 api_none(python, "click/decorators", "pass_meta_key").
 api_none(python, "click/decorators", "pass_obj").
+api_none(python, "click/decorators", "password_option").
+api_none(python, "click/decorators.Argument", "add_to_parser").
+api_none(python, "click/decorators.Argument", "get_default").
+api_none(python, "click/decorators.Argument", "human_readable_name").
 api_none(python, "click/decorators.Argument", "value_is_missing").
 api_none(python, "click/decorators.Context", "abort").
+api_none(python, "click/decorators.Context", "ensure_object").
 api_none(python, "click/decorators.Context", "fail").
 api_none(python, "click/decorators.Context", "find_object").
 api_none(python, "click/decorators.Context", "find_root").
+api_none(python, "click/decorators.Context", "get_parameter_source").
+api_none(python, "click/decorators.Context", "lookup_default").
 api_none(python, "click/decorators.Context", "meta").
 api_none(python, "click/decorators.Context", "scope").
 api_none(python, "click/decorators.Context", "set_parameter_source").
 api_none(python, "click/decorators.Group", "add_command").
+api_none(python, "click/decorators.Group", "get_command").
 api_none(python, "click/decorators.Group", "list_commands").
 api_none(python, "click/decorators.Group", "result_callback").
 api_none(python, "click/decorators.Option", "flag_activation_value").
+api_none(python, "click/decorators.Option", "get_default").
+api_none(python, "click/decorators.Option", "get_error_hint").
 api_none(python, "click/decorators.Option", "get_usage_pieces").
 api_none(python, "click/decorators.Option", "human_readable_name").
 api_none(python, "click/decorators.Option", "is_bool_flag").
 api_none(python, "click/decorators.Option", "value_is_missing").
 api_none(python, "click/decorators.Parameter", "add_to_parser").
+api_none(python, "click/decorators.Parameter", "get_default").
+api_none(python, "click/decorators.Parameter", "get_error_hint").
 api_none(python, "click/decorators.Parameter", "get_help_record").
 api_none(python, "click/decorators.Parameter", "get_usage_pieces").
 api_none(python, "click/decorators.Parameter", "human_readable_name").
@@ -190,30 +262,50 @@ api_none(python, "click/exceptions.BadArgumentUsage", "format_message").
 api_none(python, "click/exceptions.BadOptionUsage", "format_message").
 api_none(python, "click/exceptions.ClickException", "format_message").
 api_none(python, "click/exceptions.Context", "abort").
+api_none(python, "click/exceptions.Context", "ensure_object").
 api_none(python, "click/exceptions.Context", "fail").
 api_none(python, "click/exceptions.Context", "find_object").
 api_none(python, "click/exceptions.Context", "find_root").
+api_none(python, "click/exceptions.Context", "get_parameter_source").
+api_none(python, "click/exceptions.Context", "lookup_default").
 api_none(python, "click/exceptions.Context", "meta").
 api_none(python, "click/exceptions.Context", "scope").
 api_none(python, "click/exceptions.Context", "set_parameter_source").
 api_none(python, "click/exceptions.NoArgsIsHelpError", "format_message").
 api_none(python, "click/exceptions.Parameter", "add_to_parser").
+api_none(python, "click/exceptions.Parameter", "get_default").
+api_none(python, "click/exceptions.Parameter", "get_error_hint").
 api_none(python, "click/exceptions.Parameter", "get_help_record").
 api_none(python, "click/exceptions.Parameter", "get_usage_pieces").
 api_none(python, "click/exceptions.Parameter", "human_readable_name").
 api_none(python, "click/exceptions.Parameter", "value_is_missing").
 api_none(python, "click/exceptions.UsageError", "format_message").
 api_none(python, "click/formatting", "iter_rows").
+api_none(python, "click/formatting", "join_options").
+api_none(python, "click/formatting", "measure_table").
 api_none(python, "click/formatting", "term_len").
+api_none(python, "click/formatting", "wrap_text").
 api_none(python, "click/formatting.HelpFormatter", "dedent").
+api_none(python, "click/formatting.HelpFormatter", "getvalue").
 api_none(python, "click/formatting.HelpFormatter", "indent").
 api_none(python, "click/formatting.HelpFormatter", "indentation").
+api_none(python, "click/formatting.HelpFormatter", "section").
+api_none(python, "click/formatting.HelpFormatter", "write").
+api_none(python, "click/formatting.HelpFormatter", "write_dl").
+api_none(python, "click/formatting.HelpFormatter", "write_heading").
+api_none(python, "click/formatting.HelpFormatter", "write_paragraph").
+api_none(python, "click/formatting.HelpFormatter", "write_text").
 api_none(python, "click/globals", "get_current_context").
+api_none(python, "click/globals", "pop_context").
+api_none(python, "click/globals", "push_context").
 api_none(python, "click/globals", "resolve_color_default").
 api_none(python, "click/globals.Context", "abort").
+api_none(python, "click/globals.Context", "ensure_object").
 api_none(python, "click/globals.Context", "fail").
 api_none(python, "click/globals.Context", "find_object").
 api_none(python, "click/globals.Context", "find_root").
+api_none(python, "click/globals.Context", "get_parameter_source").
+api_none(python, "click/globals.Context", "lookup_default").
 api_none(python, "click/globals.Context", "meta").
 api_none(python, "click/globals.Context", "scope").
 api_none(python, "click/globals.Context", "set_parameter_source").
@@ -223,19 +315,29 @@ api_none(python, "click/parser", "UsageError").
 api_none(python, "click/parser.BadArgumentUsage", "format_message").
 api_none(python, "click/parser.BadOptionUsage", "format_message").
 api_none(python, "click/parser.Context", "abort").
+api_none(python, "click/parser.Context", "ensure_object").
 api_none(python, "click/parser.Context", "fail").
 api_none(python, "click/parser.Context", "find_object").
 api_none(python, "click/parser.Context", "find_root").
+api_none(python, "click/parser.Context", "get_parameter_source").
+api_none(python, "click/parser.Context", "lookup_default").
 api_none(python, "click/parser.Context", "meta").
 api_none(python, "click/parser.Context", "scope").
 api_none(python, "click/parser.Context", "set_parameter_source").
+api_none(python, "click/parser.CoreArgument", "add_to_parser").
+api_none(python, "click/parser.CoreArgument", "get_default").
+api_none(python, "click/parser.CoreArgument", "human_readable_name").
 api_none(python, "click/parser.CoreArgument", "value_is_missing").
 api_none(python, "click/parser.CoreOption", "flag_activation_value").
+api_none(python, "click/parser.CoreOption", "get_default").
+api_none(python, "click/parser.CoreOption", "get_error_hint").
 api_none(python, "click/parser.CoreOption", "get_usage_pieces").
 api_none(python, "click/parser.CoreOption", "human_readable_name").
 api_none(python, "click/parser.CoreOption", "is_bool_flag").
 api_none(python, "click/parser.CoreOption", "value_is_missing").
 api_none(python, "click/parser.CoreParameter", "add_to_parser").
+api_none(python, "click/parser.CoreParameter", "get_default").
+api_none(python, "click/parser.CoreParameter", "get_error_hint").
 api_none(python, "click/parser.CoreParameter", "get_help_record").
 api_none(python, "click/parser.CoreParameter", "get_usage_pieces").
 api_none(python, "click/parser.CoreParameter", "human_readable_name").
@@ -251,37 +353,58 @@ api_none(python, "click/shell_completion", "PowerShellComplete").
 api_none(python, "click/shell_completion", "ShellComplete").
 api_none(python, "click/shell_completion", "ZshComplete").
 api_none(python, "click/shell_completion", "add_completion_class").
+api_none(python, "click/shell_completion", "get_completion_class").
+api_none(python, "click/shell_completion", "split_arg_string").
+api_none(python, "click/shell_completion.Argument", "add_to_parser").
+api_none(python, "click/shell_completion.Argument", "get_default").
+api_none(python, "click/shell_completion.Argument", "human_readable_name").
 api_none(python, "click/shell_completion.Argument", "value_is_missing").
 api_none(python, "click/shell_completion.BashComplete", "format_completion").
+api_none(python, "click/shell_completion.BashComplete", "func_name").
 api_none(python, "click/shell_completion.BashComplete", "source_vars").
 api_none(python, "click/shell_completion.Context", "abort").
+api_none(python, "click/shell_completion.Context", "ensure_object").
 api_none(python, "click/shell_completion.Context", "fail").
 api_none(python, "click/shell_completion.Context", "find_object").
 api_none(python, "click/shell_completion.Context", "find_root").
+api_none(python, "click/shell_completion.Context", "get_parameter_source").
+api_none(python, "click/shell_completion.Context", "lookup_default").
 api_none(python, "click/shell_completion.Context", "meta").
 api_none(python, "click/shell_completion.Context", "scope").
 api_none(python, "click/shell_completion.Context", "set_parameter_source").
+api_none(python, "click/shell_completion.FishComplete", "format_completion").
+api_none(python, "click/shell_completion.FishComplete", "func_name").
 api_none(python, "click/shell_completion.FishComplete", "source").
 api_none(python, "click/shell_completion.FishComplete", "source_vars").
 api_none(python, "click/shell_completion.Group", "add_command").
+api_none(python, "click/shell_completion.Group", "get_command").
 api_none(python, "click/shell_completion.Group", "list_commands").
 api_none(python, "click/shell_completion.Group", "result_callback").
 api_none(python, "click/shell_completion.Option", "flag_activation_value").
+api_none(python, "click/shell_completion.Option", "get_default").
+api_none(python, "click/shell_completion.Option", "get_error_hint").
 api_none(python, "click/shell_completion.Option", "get_usage_pieces").
 api_none(python, "click/shell_completion.Option", "human_readable_name").
 api_none(python, "click/shell_completion.Option", "is_bool_flag").
 api_none(python, "click/shell_completion.Option", "value_is_missing").
 api_none(python, "click/shell_completion.Parameter", "add_to_parser").
+api_none(python, "click/shell_completion.Parameter", "get_default").
+api_none(python, "click/shell_completion.Parameter", "get_error_hint").
 api_none(python, "click/shell_completion.Parameter", "get_help_record").
 api_none(python, "click/shell_completion.Parameter", "get_usage_pieces").
 api_none(python, "click/shell_completion.Parameter", "human_readable_name").
 api_none(python, "click/shell_completion.Parameter", "value_is_missing").
+api_none(python, "click/shell_completion.PowerShellComplete", "format_completion").
+api_none(python, "click/shell_completion.PowerShellComplete", "func_name").
 api_none(python, "click/shell_completion.PowerShellComplete", "source").
 api_none(python, "click/shell_completion.PowerShellComplete", "source_vars").
 api_none(python, "click/shell_completion.ShellComplete", "format_completion").
+api_none(python, "click/shell_completion.ShellComplete", "func_name").
 api_none(python, "click/shell_completion.ShellComplete", "get_completion_args").
 api_none(python, "click/shell_completion.ShellComplete", "source").
 api_none(python, "click/shell_completion.ShellComplete", "source_vars").
+api_none(python, "click/shell_completion.ZshComplete", "format_completion").
+api_none(python, "click/shell_completion.ZshComplete", "func_name").
 api_none(python, "click/shell_completion.ZshComplete", "source").
 api_none(python, "click/shell_completion.ZshComplete", "source_vars").
 api_none(python, "click/termui", "Abort").
@@ -292,13 +415,18 @@ api_none(python, "click/termui", "convert_type").
 api_none(python, "click/termui", "resolve_color_default").
 api_none(python, "click/termui", "strip_ansi").
 api_none(python, "click/termui", "unstyle").
+api_none(python, "click/termui.Choice", "get_metavar").
+api_none(python, "click/termui.Choice", "normalize_choice").
 api_none(python, "click/termui.ParamType", "convert").
 api_none(python, "click/termui.ParamType", "fail").
 api_none(python, "click/termui.ParamType", "get_metavar").
 api_none(python, "click/termui.ParamType", "get_missing_message").
 api_none(python, "click/termui.ParamType", "shell_complete").
+api_none(python, "click/termui.ParamType", "split_envvar_value").
+api_none(python, "click/termui.ParamType", "to_info_dict").
 api_none(python, "click/termui.ProgressBar", "eta").
 api_none(python, "click/termui.ProgressBar", "finish").
+api_none(python, "click/termui.ProgressBar", "format_bar").
 api_none(python, "click/termui.ProgressBar", "format_pct").
 api_none(python, "click/termui.ProgressBar", "format_pos").
 api_none(python, "click/termui.ProgressBar", "pct").
@@ -310,6 +438,9 @@ api_none(python, "click/testing", "EchoingStdin").
 api_none(python, "click/testing", "Result").
 api_none(python, "click/testing.CliRunner", "get_default_prog_name").
 api_none(python, "click/testing.CliRunner", "make_env").
+api_none(python, "click/testing.Result", "output").
+api_none(python, "click/testing.Result", "stderr").
+api_none(python, "click/testing.Result", "stdout").
 api_none(python, "click/types", "BadParameter").
 api_none(python, "click/types", "BoolParamType").
 api_none(python, "click/types", "Choice").
@@ -336,27 +467,39 @@ api_none(python, "click/types", "TupleInfoDict").
 api_none(python, "click/types", "UUIDParameterType").
 api_none(python, "click/types", "UnprocessedParamType").
 api_none(python, "click/types", "convert_type").
+api_none(python, "click/types.BoolParamType", "str_to_bool").
+api_none(python, "click/types.Choice", "get_metavar").
+api_none(python, "click/types.Choice", "normalize_choice").
 api_none(python, "click/types.CompositeParamType", "arity").
 api_none(python, "click/types.Context", "abort").
+api_none(python, "click/types.Context", "ensure_object").
 api_none(python, "click/types.Context", "fail").
 api_none(python, "click/types.Context", "find_object").
 api_none(python, "click/types.Context", "find_root").
+api_none(python, "click/types.Context", "get_parameter_source").
+api_none(python, "click/types.Context", "lookup_default").
 api_none(python, "click/types.Context", "meta").
 api_none(python, "click/types.Context", "scope").
 api_none(python, "click/types.Context", "set_parameter_source").
+api_none(python, "click/types.DateTime", "get_metavar").
 api_none(python, "click/types.File", "shell_complete").
 api_none(python, "click/types.ParamType", "convert").
 api_none(python, "click/types.ParamType", "fail").
 api_none(python, "click/types.ParamType", "get_metavar").
 api_none(python, "click/types.ParamType", "get_missing_message").
 api_none(python, "click/types.ParamType", "shell_complete").
+api_none(python, "click/types.ParamType", "split_envvar_value").
+api_none(python, "click/types.ParamType", "to_info_dict").
 api_none(python, "click/types.Parameter", "add_to_parser").
+api_none(python, "click/types.Parameter", "get_default").
+api_none(python, "click/types.Parameter", "get_error_hint").
 api_none(python, "click/types.Parameter", "get_help_record").
 api_none(python, "click/types.Parameter", "get_usage_pieces").
 api_none(python, "click/types.Parameter", "human_readable_name").
 api_none(python, "click/types.Parameter", "value_is_missing").
 api_none(python, "click/types.Path", "shell_complete").
 api_none(python, "click/types.Tuple", "arity").
+api_none(python, "click/types.Tuple", "name").
 api_none(python, "click/types.UnprocessedParamType", "convert").
 api_none(python, "click/utils", "resolve_color_default").
 api_none(python, "click/utils", "strip_ansi").

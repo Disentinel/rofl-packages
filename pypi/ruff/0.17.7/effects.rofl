@@ -5,10 +5,27 @@
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
 api_effect(python, "crates/ruff_python_ast/generate", "rustfmt", proc_spawn).
 api_effect(python, "crates/ruff_python_formatter/generate", "rustfmt", proc_spawn).
+api_none(python, "crates/ruff_python_ast/generate", "Ast").
+api_none(python, "crates/ruff_python_ast/generate", "Field").
+api_none(python, "crates/ruff_python_ast/generate", "FieldType").
+api_none(python, "crates/ruff_python_ast/generate", "Group").
+api_none(python, "crates/ruff_python_ast/generate", "Node").
 api_none(python, "crates/ruff_python_ast/generate", "SequenceKind").
 api_none(python, "crates/ruff_python_ast/generate", "VisitorInfo").
+api_none(python, "crates/ruff_python_ast/generate", "extract_type_argument").
 api_none(python, "crates/ruff_python_ast/generate", "split_sequence_type").
+api_none(python, "crates/ruff_python_ast/generate", "to_snake_case").
+api_none(python, "crates/ruff_python_ast/generate", "write_anynoderef").
+api_none(python, "crates/ruff_python_ast/generate", "write_node").
+api_none(python, "crates/ruff_python_ast/generate", "write_nodekind").
+api_none(python, "crates/ruff_python_ast/generate", "write_owned_enum").
+api_none(python, "crates/ruff_python_ast/generate", "write_preamble").
+api_none(python, "crates/ruff_python_ast/generate", "write_ref_enum").
+api_none(python, "crates/ruff_python_ast/generate", "write_root_anynoderef").
+api_none(python, "crates/ruff_python_ast/generate", "write_rustdoc").
 api_none(python, "crates/ruff_python_ast/generate.Field", "skip_source_order").
+api_none(python, "crates/ruff_python_formatter/generate", "group_for_node").
+api_none(python, "crates/ruff_python_formatter/generate", "to_camel_case").
 api_none(python, "crates/ruff_python_parser/resources/inline/err/async_unexpected_token", "Foo").
 api_none(python, "crates/ruff_python_parser/resources/inline/err/async_unexpected_token", "foo").
 api_none(python, "crates/ruff_python_parser/resources/inline/err/class_def_empty_body", "Foo").

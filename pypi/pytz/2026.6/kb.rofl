@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "pytz", "2026.6", "pytz-2026.6-py2.py3-none-any.whl", 91, 40, 20261213).
+pkg_derived(pypi, "pytz", "2026.6", "pytz-2026.6-py2.py3-none-any.whl", 91, 59, 20261213).
 pkg_module(pypi, "pytz", "2026.6", "pytz").
 pkg_module(pypi, "pytz", "2026.6", "pytz/exceptions").
 pkg_module(pypi, "pytz", "2026.6", "pytz/lazy").
@@ -23,57 +23,20 @@ pkg_open_at(pypi, "pytz", "2026.6", "sets.Set", "pop", 2).
 pkg_open_at(pypi, "pytz", "2026.6", "super", "fromutc", 2).
 pkg_open_at(pypi, "pytz", "2026.6", "threading.RLock", "acquire", 2).
 pkg_open_at(pypi, "pytz", "2026.6", "threading.RLock", "release", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:106", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:131", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:188", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:204", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:264", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:272", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:515", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:521", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:57", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:59", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:75", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/__init__.py:87", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/lazy.py:65", 2).
 pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/lazy.py:68", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/reference.py:132", 1).
 pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/reference.py:54", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/reference.py:83", 1).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzfile.py:118", 2).
 pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzfile.py:125", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzfile.py:28", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzfile.py:37", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzfile.py:56", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzfile.py:61", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzfile.py:81", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:119", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:148", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:194", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:201", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:204", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:256", 2).
 pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:336", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:337", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:399", 2).
 pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:402", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:572", 2).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:584", 2).
 pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:69", 6).
-pkg_unplaced_at(pypi, "pytz", "2026.6", "pytz/tzinfo.py:89", 2).
-pkg_via(pypi, "pytz", "2026.6", "pytz/__init__.py:UTC.localize", 2).
+pkg_via(pypi, "pytz", "2026.6", "pytz/__init__.py:_CountryNameDict._fill", 2).
+pkg_via(pypi, "pytz", "2026.6", "pytz/__init__.py:_CountryTimezoneDict._fill", 2).
 pkg_via(pypi, "pytz", "2026.6", "pytz/__init__.py:_case_insensitive_zone_lookup", 1).
-pkg_via(pypi, "pytz", "2026.6", "pytz/__init__.py:_unmunge_zone", 1).
-pkg_via(pypi, "pytz", "2026.6", "pytz/__init__.py:ascii", 1).
 pkg_via(pypi, "pytz", "2026.6", "pytz/__init__.py:open_resource", 2).
 pkg_via(pypi, "pytz", "2026.6", "pytz/__init__.py:timezone", 2).
 pkg_via(pypi, "pytz", "2026.6", "pytz/reference.py:LocalTimezone._isdst", 3).
 pkg_via(pypi, "pytz", "2026.6", "pytz/reference.py:USTimeZone.dst", 2).
-pkg_via(pypi, "pytz", "2026.6", "pytz/reference.py:first_sunday_on_or_after", 1).
-pkg_via(pypi, "pytz", "2026.6", "pytz/tzfile.py:_byte_string", 2).
-pkg_via(pypi, "pytz", "2026.6", "pytz/tzfile.py:_std_string", 2).
 pkg_via(pypi, "pytz", "2026.6", "pytz/tzfile.py:build_tzinfo", 1).
-pkg_via(pypi, "pytz", "2026.6", "pytz/tzinfo.py:DstTzInfo.fromutc", 2).
 pkg_via(pypi, "pytz", "2026.6", "pytz/tzinfo.py:DstTzInfo.localize", 8).
 pkg_load_effect(pypi, "pytz", "2026.6", disk_meta).
 pkg_load_effect(pypi, "pytz", "2026.6", disk_read).

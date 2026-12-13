@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "platformdirs", "4.14.10", "platformdirs-4.14.10-py3-none-any.whl", 1491, 359, 20261213).
+pkg_derived(pypi, "platformdirs", "4.14.10", "platformdirs-4.14.10-py3-none-any.whl", 1491, 410, 20261213).
 pkg_module(pypi, "platformdirs", "4.14.10", "platformdirs").
 pkg_module(pypi, "platformdirs", "4.14.10", "platformdirs/android").
 pkg_module(pypi, "platformdirs", "4.14.10", "platformdirs/api").
@@ -29,12 +29,6 @@ pkg_open_at(pypi, "platformdirs", "4.14.10", "stat", "S_ISDIR", 1).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "stat", "S_ISLNK", 1).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "sys", "startswith", 2).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "vars", "items", 1).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/_android.py:28", 1).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/_paths.py:128", 2).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/_paths.py:133", 2).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/_paths.py:25", 2).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/_paths.py:36", 2).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/_paths.py:38", 2).
 pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:684", 16).
 pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:702", 16).
 pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:712", 16).
@@ -45,12 +39,6 @@ pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:752", 16).
 pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:762", 16).
 pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:772", 16).
 pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:782", 16).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/testing.py:62", 1).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/testing.py:72", 1).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:209", 1).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:247", 1).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:271", 1).
-pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:318", 1).
 pkg_unplaced_at(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:433", 1).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/_paths.py:_check_directory", 2).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/_paths.py:_effective_uid", 2).
@@ -81,9 +69,7 @@ pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.it
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_log_dirs", 16).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_runtime_dirs", 16).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_state_dirs", 16).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:_ensure_inside_base", 48).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:_unique", 96).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/macos.py:_MacOSDefaults._base_site_dirs", 2).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/macos.py:_MacOSDefaults._base_user_app_support_dir", 6).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/macos.py:_MacOSDefaults._optionally_create_directory", 2).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/testing.py:_patch_class", 1).
@@ -92,8 +78,5 @@ pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/unix.py:_UnixDefaults._de
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/unix.py:_UnixDefaults._user_media_dir", 18).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:Windows._append_parts", 10).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:_build_get_win_folder_via_ctypes", 1).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:_is_fully_qualified", 1).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:get_win_folder", 36).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:get_win_folder_from_env_vars", 1).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/windows.py:get_win_folder_if_csidl_name_not_env_var", 1).
 pkg_load_effect(pypi, "platformdirs", "4.14.10", env_read).

@@ -3,6 +3,7 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "pyparsing/tools/cvt_pyparsing_pep8_names", "show_diffs", stdout).
 api_none(python, "pyparsing", "common").
 api_none(python, "pyparsing", "testing").
 api_none(python, "pyparsing", "unicode").
@@ -12,8 +13,21 @@ api_none(python, "pyparsing.common", "convert_to_date").
 api_none(python, "pyparsing.common", "convert_to_datetime").
 api_none(python, "pyparsing.common", "convert_to_float").
 api_none(python, "pyparsing.common", "convert_to_integer").
+api_none(python, "pyparsing.testing", "with_line_numbers").
 api_none(python, "pyparsing.unicode", "alphanums").
+api_none(python, "pyparsing.unicode", "alphas").
+api_none(python, "pyparsing.unicode", "identbodychars").
+api_none(python, "pyparsing.unicode", "identchars").
+api_none(python, "pyparsing.unicode", "identifier").
+api_none(python, "pyparsing.unicode", "nums").
+api_none(python, "pyparsing.unicode", "printables").
 api_none(python, "pyparsing.unicode_set", "alphanums").
+api_none(python, "pyparsing.unicode_set", "alphas").
+api_none(python, "pyparsing.unicode_set", "identbodychars").
+api_none(python, "pyparsing.unicode_set", "identchars").
+api_none(python, "pyparsing.unicode_set", "identifier").
+api_none(python, "pyparsing.unicode_set", "nums").
+api_none(python, "pyparsing.unicode_set", "printables").
 api_none(python, "pyparsing/actions", "ParseException").
 api_none(python, "pyparsing/actions", "col").
 api_none(python, "pyparsing/actions", "match_only_at_col").
@@ -26,6 +40,7 @@ api_none(python, "pyparsing/actions.ParseException", "copy").
 api_none(python, "pyparsing/actions.ParseException", "formatted_message").
 api_none(python, "pyparsing/actions.ParseException", "line").
 api_none(python, "pyparsing/actions.ParseException", "lineno").
+api_none(python, "pyparsing/actions.ParseException", "parserElement").
 api_none(python, "pyparsing/actions.ParseResults", "clear").
 api_none(python, "pyparsing/actions.ParseResults", "get").
 api_none(python, "pyparsing/actions.ParseResults", "get_name").
@@ -50,6 +65,7 @@ api_none(python, "pyparsing/core", "PositionToken").
 api_none(python, "pyparsing/core", "PyparsingDeprecationWarning").
 api_none(python, "pyparsing/core", "PyparsingDiagnosticWarning").
 api_none(python, "pyparsing/core", "Token").
+api_none(python, "pyparsing/core", "White").
 api_none(python, "pyparsing/core", "disable_diag").
 api_none(python, "pyparsing/core", "enable_all_warnings").
 api_none(python, "pyparsing/core", "enable_diag").
@@ -63,6 +79,7 @@ api_none(python, "pyparsing/core.And", "inline_literals_using").
 api_none(python, "pyparsing/core.And", "mayReturnEmpty").
 api_none(python, "pyparsing/core.And", "parse_with_tabs").
 api_none(python, "pyparsing/core.And", "postParse").
+api_none(python, "pyparsing/core.And", "preParse").
 api_none(python, "pyparsing/core.And", "recurse").
 api_none(python, "pyparsing/core.And", "set_break").
 api_none(python, "pyparsing/core.And", "set_debug_actions").
@@ -77,6 +94,7 @@ api_none(python, "pyparsing/core.AtLineStart", "inline_literals_using").
 api_none(python, "pyparsing/core.AtLineStart", "mayReturnEmpty").
 api_none(python, "pyparsing/core.AtLineStart", "parse_with_tabs").
 api_none(python, "pyparsing/core.AtLineStart", "postParse").
+api_none(python, "pyparsing/core.AtLineStart", "preParse").
 api_none(python, "pyparsing/core.AtLineStart", "recurse").
 api_none(python, "pyparsing/core.AtLineStart", "set_break").
 api_none(python, "pyparsing/core.AtLineStart", "set_debug_actions").
@@ -91,6 +109,7 @@ api_none(python, "pyparsing/core.AtStringStart", "inline_literals_using").
 api_none(python, "pyparsing/core.AtStringStart", "mayReturnEmpty").
 api_none(python, "pyparsing/core.AtStringStart", "parse_with_tabs").
 api_none(python, "pyparsing/core.AtStringStart", "postParse").
+api_none(python, "pyparsing/core.AtStringStart", "preParse").
 api_none(python, "pyparsing/core.AtStringStart", "recurse").
 api_none(python, "pyparsing/core.AtStringStart", "set_break").
 api_none(python, "pyparsing/core.AtStringStart", "set_debug_actions").
@@ -106,8 +125,10 @@ api_none(python, "pyparsing/core.CaselessKeyword", "ignore_whitespace").
 api_none(python, "pyparsing/core.CaselessKeyword", "inline_literals_using").
 api_none(python, "pyparsing/core.CaselessKeyword", "leave_whitespace").
 api_none(python, "pyparsing/core.CaselessKeyword", "mayReturnEmpty").
+api_none(python, "pyparsing/core.CaselessKeyword", "parseImpl").
 api_none(python, "pyparsing/core.CaselessKeyword", "parse_with_tabs").
 api_none(python, "pyparsing/core.CaselessKeyword", "postParse").
+api_none(python, "pyparsing/core.CaselessKeyword", "preParse").
 api_none(python, "pyparsing/core.CaselessKeyword", "recurse").
 api_none(python, "pyparsing/core.CaselessKeyword", "set_break").
 api_none(python, "pyparsing/core.CaselessKeyword", "set_debug_actions").
@@ -124,8 +145,10 @@ api_none(python, "pyparsing/core.CaselessLiteral", "ignore_whitespace").
 api_none(python, "pyparsing/core.CaselessLiteral", "inline_literals_using").
 api_none(python, "pyparsing/core.CaselessLiteral", "leave_whitespace").
 api_none(python, "pyparsing/core.CaselessLiteral", "mayReturnEmpty").
+api_none(python, "pyparsing/core.CaselessLiteral", "parseImpl").
 api_none(python, "pyparsing/core.CaselessLiteral", "parse_with_tabs").
 api_none(python, "pyparsing/core.CaselessLiteral", "postParse").
+api_none(python, "pyparsing/core.CaselessLiteral", "preParse").
 api_none(python, "pyparsing/core.CaselessLiteral", "recurse").
 api_none(python, "pyparsing/core.CaselessLiteral", "set_break").
 api_none(python, "pyparsing/core.CaselessLiteral", "set_debug_actions").
@@ -145,6 +168,7 @@ api_none(python, "pyparsing/core.Char", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Char", "parseImpl").
 api_none(python, "pyparsing/core.Char", "parse_with_tabs").
 api_none(python, "pyparsing/core.Char", "postParse").
+api_none(python, "pyparsing/core.Char", "preParse").
 api_none(python, "pyparsing/core.Char", "recurse").
 api_none(python, "pyparsing/core.Char", "set_break").
 api_none(python, "pyparsing/core.Char", "set_debug_actions").
@@ -163,6 +187,7 @@ api_none(python, "pyparsing/core.CharsNotIn", "mayReturnEmpty").
 api_none(python, "pyparsing/core.CharsNotIn", "parseImpl").
 api_none(python, "pyparsing/core.CharsNotIn", "parse_with_tabs").
 api_none(python, "pyparsing/core.CharsNotIn", "postParse").
+api_none(python, "pyparsing/core.CharsNotIn", "preParse").
 api_none(python, "pyparsing/core.CharsNotIn", "recurse").
 api_none(python, "pyparsing/core.CharsNotIn", "set_break").
 api_none(python, "pyparsing/core.CharsNotIn", "set_debug_actions").
@@ -180,6 +205,7 @@ api_none(python, "pyparsing/core.CloseMatch", "leave_whitespace").
 api_none(python, "pyparsing/core.CloseMatch", "mayReturnEmpty").
 api_none(python, "pyparsing/core.CloseMatch", "parse_with_tabs").
 api_none(python, "pyparsing/core.CloseMatch", "postParse").
+api_none(python, "pyparsing/core.CloseMatch", "preParse").
 api_none(python, "pyparsing/core.CloseMatch", "recurse").
 api_none(python, "pyparsing/core.CloseMatch", "set_break").
 api_none(python, "pyparsing/core.CloseMatch", "set_debug_actions").
@@ -194,6 +220,7 @@ api_none(python, "pyparsing/core.Combine", "default_name").
 api_none(python, "pyparsing/core.Combine", "inline_literals_using").
 api_none(python, "pyparsing/core.Combine", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Combine", "parse_with_tabs").
+api_none(python, "pyparsing/core.Combine", "preParse").
 api_none(python, "pyparsing/core.Combine", "recurse").
 api_none(python, "pyparsing/core.Combine", "set_break").
 api_none(python, "pyparsing/core.Combine", "set_debug_actions").
@@ -208,6 +235,7 @@ api_none(python, "pyparsing/core.DelimitedList", "inline_literals_using").
 api_none(python, "pyparsing/core.DelimitedList", "mayReturnEmpty").
 api_none(python, "pyparsing/core.DelimitedList", "parse_with_tabs").
 api_none(python, "pyparsing/core.DelimitedList", "postParse").
+api_none(python, "pyparsing/core.DelimitedList", "preParse").
 api_none(python, "pyparsing/core.DelimitedList", "recurse").
 api_none(python, "pyparsing/core.DelimitedList", "set_break").
 api_none(python, "pyparsing/core.DelimitedList", "set_debug_actions").
@@ -221,6 +249,7 @@ api_none(python, "pyparsing/core.Dict", "default_name").
 api_none(python, "pyparsing/core.Dict", "inline_literals_using").
 api_none(python, "pyparsing/core.Dict", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Dict", "parse_with_tabs").
+api_none(python, "pyparsing/core.Dict", "preParse").
 api_none(python, "pyparsing/core.Dict", "recurse").
 api_none(python, "pyparsing/core.Dict", "set_break").
 api_none(python, "pyparsing/core.Dict", "set_debug_actions").
@@ -235,6 +264,7 @@ api_none(python, "pyparsing/core.Each", "inline_literals_using").
 api_none(python, "pyparsing/core.Each", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Each", "parse_with_tabs").
 api_none(python, "pyparsing/core.Each", "postParse").
+api_none(python, "pyparsing/core.Each", "preParse").
 api_none(python, "pyparsing/core.Each", "recurse").
 api_none(python, "pyparsing/core.Each", "set_break").
 api_none(python, "pyparsing/core.Each", "set_debug_actions").
@@ -252,6 +282,7 @@ api_none(python, "pyparsing/core.Empty", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Empty", "parseImpl").
 api_none(python, "pyparsing/core.Empty", "parse_with_tabs").
 api_none(python, "pyparsing/core.Empty", "postParse").
+api_none(python, "pyparsing/core.Empty", "preParse").
 api_none(python, "pyparsing/core.Empty", "recurse").
 api_none(python, "pyparsing/core.Empty", "set_break").
 api_none(python, "pyparsing/core.Empty", "set_debug_actions").
@@ -265,8 +296,10 @@ api_none(python, "pyparsing/core.FollowedBy", "copy").
 api_none(python, "pyparsing/core.FollowedBy", "default_name").
 api_none(python, "pyparsing/core.FollowedBy", "inline_literals_using").
 api_none(python, "pyparsing/core.FollowedBy", "mayReturnEmpty").
+api_none(python, "pyparsing/core.FollowedBy", "parseImpl").
 api_none(python, "pyparsing/core.FollowedBy", "parse_with_tabs").
 api_none(python, "pyparsing/core.FollowedBy", "postParse").
+api_none(python, "pyparsing/core.FollowedBy", "preParse").
 api_none(python, "pyparsing/core.FollowedBy", "recurse").
 api_none(python, "pyparsing/core.FollowedBy", "set_break").
 api_none(python, "pyparsing/core.FollowedBy", "set_debug_actions").
@@ -282,6 +315,7 @@ api_none(python, "pyparsing/core.Forward", "leave_whitespace").
 api_none(python, "pyparsing/core.Forward", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Forward", "parse_with_tabs").
 api_none(python, "pyparsing/core.Forward", "postParse").
+api_none(python, "pyparsing/core.Forward", "preParse").
 api_none(python, "pyparsing/core.Forward", "recurse").
 api_none(python, "pyparsing/core.Forward", "set_break").
 api_none(python, "pyparsing/core.Forward", "set_debug_actions").
@@ -299,6 +333,7 @@ api_none(python, "pyparsing/core.GoToColumn", "mayReturnEmpty").
 api_none(python, "pyparsing/core.GoToColumn", "parseImpl").
 api_none(python, "pyparsing/core.GoToColumn", "parse_with_tabs").
 api_none(python, "pyparsing/core.GoToColumn", "postParse").
+api_none(python, "pyparsing/core.GoToColumn", "preParse").
 api_none(python, "pyparsing/core.GoToColumn", "recurse").
 api_none(python, "pyparsing/core.GoToColumn", "set_break").
 api_none(python, "pyparsing/core.GoToColumn", "set_debug_actions").
@@ -313,6 +348,7 @@ api_none(python, "pyparsing/core.Group", "default_name").
 api_none(python, "pyparsing/core.Group", "inline_literals_using").
 api_none(python, "pyparsing/core.Group", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Group", "parse_with_tabs").
+api_none(python, "pyparsing/core.Group", "preParse").
 api_none(python, "pyparsing/core.Group", "recurse").
 api_none(python, "pyparsing/core.Group", "set_break").
 api_none(python, "pyparsing/core.Group", "set_debug_actions").
@@ -327,6 +363,7 @@ api_none(python, "pyparsing/core.IndentedBlock", "inline_literals_using").
 api_none(python, "pyparsing/core.IndentedBlock", "mayReturnEmpty").
 api_none(python, "pyparsing/core.IndentedBlock", "parse_with_tabs").
 api_none(python, "pyparsing/core.IndentedBlock", "postParse").
+api_none(python, "pyparsing/core.IndentedBlock", "preParse").
 api_none(python, "pyparsing/core.IndentedBlock", "recurse").
 api_none(python, "pyparsing/core.IndentedBlock", "set_break").
 api_none(python, "pyparsing/core.IndentedBlock", "set_debug_actions").
@@ -342,8 +379,10 @@ api_none(python, "pyparsing/core.Keyword", "ignore_whitespace").
 api_none(python, "pyparsing/core.Keyword", "inline_literals_using").
 api_none(python, "pyparsing/core.Keyword", "leave_whitespace").
 api_none(python, "pyparsing/core.Keyword", "mayReturnEmpty").
+api_none(python, "pyparsing/core.Keyword", "parseImpl").
 api_none(python, "pyparsing/core.Keyword", "parse_with_tabs").
 api_none(python, "pyparsing/core.Keyword", "postParse").
+api_none(python, "pyparsing/core.Keyword", "preParse").
 api_none(python, "pyparsing/core.Keyword", "recurse").
 api_none(python, "pyparsing/core.Keyword", "set_break").
 api_none(python, "pyparsing/core.Keyword", "set_debug_actions").
@@ -363,6 +402,7 @@ api_none(python, "pyparsing/core.LineEnd", "mayReturnEmpty").
 api_none(python, "pyparsing/core.LineEnd", "parseImpl").
 api_none(python, "pyparsing/core.LineEnd", "parse_with_tabs").
 api_none(python, "pyparsing/core.LineEnd", "postParse").
+api_none(python, "pyparsing/core.LineEnd", "preParse").
 api_none(python, "pyparsing/core.LineEnd", "recurse").
 api_none(python, "pyparsing/core.LineEnd", "set_break").
 api_none(python, "pyparsing/core.LineEnd", "set_debug_actions").
@@ -396,8 +436,10 @@ api_none(python, "pyparsing/core.Literal", "ignore_whitespace").
 api_none(python, "pyparsing/core.Literal", "inline_literals_using").
 api_none(python, "pyparsing/core.Literal", "leave_whitespace").
 api_none(python, "pyparsing/core.Literal", "mayReturnEmpty").
+api_none(python, "pyparsing/core.Literal", "parseImpl").
 api_none(python, "pyparsing/core.Literal", "parse_with_tabs").
 api_none(python, "pyparsing/core.Literal", "postParse").
+api_none(python, "pyparsing/core.Literal", "preParse").
 api_none(python, "pyparsing/core.Literal", "recurse").
 api_none(python, "pyparsing/core.Literal", "set_break").
 api_none(python, "pyparsing/core.Literal", "set_debug_actions").
@@ -413,6 +455,7 @@ api_none(python, "pyparsing/core.Located", "inline_literals_using").
 api_none(python, "pyparsing/core.Located", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Located", "parse_with_tabs").
 api_none(python, "pyparsing/core.Located", "postParse").
+api_none(python, "pyparsing/core.Located", "preParse").
 api_none(python, "pyparsing/core.Located", "recurse").
 api_none(python, "pyparsing/core.Located", "set_break").
 api_none(python, "pyparsing/core.Located", "set_debug_actions").
@@ -425,8 +468,10 @@ api_none(python, "pyparsing/core.MatchFirst", "can_parse_next").
 api_none(python, "pyparsing/core.MatchFirst", "default_name").
 api_none(python, "pyparsing/core.MatchFirst", "inline_literals_using").
 api_none(python, "pyparsing/core.MatchFirst", "mayReturnEmpty").
+api_none(python, "pyparsing/core.MatchFirst", "parseImpl").
 api_none(python, "pyparsing/core.MatchFirst", "parse_with_tabs").
 api_none(python, "pyparsing/core.MatchFirst", "postParse").
+api_none(python, "pyparsing/core.MatchFirst", "preParse").
 api_none(python, "pyparsing/core.MatchFirst", "recurse").
 api_none(python, "pyparsing/core.MatchFirst", "set_break").
 api_none(python, "pyparsing/core.MatchFirst", "set_debug_actions").
@@ -444,6 +489,7 @@ api_none(python, "pyparsing/core.NoMatch", "mayReturnEmpty").
 api_none(python, "pyparsing/core.NoMatch", "parseImpl").
 api_none(python, "pyparsing/core.NoMatch", "parse_with_tabs").
 api_none(python, "pyparsing/core.NoMatch", "postParse").
+api_none(python, "pyparsing/core.NoMatch", "preParse").
 api_none(python, "pyparsing/core.NoMatch", "recurse").
 api_none(python, "pyparsing/core.NoMatch", "set_break").
 api_none(python, "pyparsing/core.NoMatch", "set_debug_actions").
@@ -459,6 +505,7 @@ api_none(python, "pyparsing/core.NotAny", "inline_literals_using").
 api_none(python, "pyparsing/core.NotAny", "mayReturnEmpty").
 api_none(python, "pyparsing/core.NotAny", "parse_with_tabs").
 api_none(python, "pyparsing/core.NotAny", "postParse").
+api_none(python, "pyparsing/core.NotAny", "preParse").
 api_none(python, "pyparsing/core.NotAny", "recurse").
 api_none(python, "pyparsing/core.NotAny", "set_break").
 api_none(python, "pyparsing/core.NotAny", "set_debug_actions").
@@ -471,8 +518,10 @@ api_none(python, "pyparsing/core.OneOrMore", "copy").
 api_none(python, "pyparsing/core.OneOrMore", "default_name").
 api_none(python, "pyparsing/core.OneOrMore", "inline_literals_using").
 api_none(python, "pyparsing/core.OneOrMore", "mayReturnEmpty").
+api_none(python, "pyparsing/core.OneOrMore", "parseImpl").
 api_none(python, "pyparsing/core.OneOrMore", "parse_with_tabs").
 api_none(python, "pyparsing/core.OneOrMore", "postParse").
+api_none(python, "pyparsing/core.OneOrMore", "preParse").
 api_none(python, "pyparsing/core.OneOrMore", "recurse").
 api_none(python, "pyparsing/core.OneOrMore", "set_break").
 api_none(python, "pyparsing/core.OneOrMore", "set_debug_actions").
@@ -488,6 +537,7 @@ api_none(python, "pyparsing/core.Opt", "inline_literals_using").
 api_none(python, "pyparsing/core.Opt", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Opt", "parse_with_tabs").
 api_none(python, "pyparsing/core.Opt", "postParse").
+api_none(python, "pyparsing/core.Opt", "preParse").
 api_none(python, "pyparsing/core.Opt", "recurse").
 api_none(python, "pyparsing/core.Opt", "set_break").
 api_none(python, "pyparsing/core.Opt", "set_debug_actions").
@@ -502,6 +552,7 @@ api_none(python, "pyparsing/core.Or", "inline_literals_using").
 api_none(python, "pyparsing/core.Or", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Or", "parse_with_tabs").
 api_none(python, "pyparsing/core.Or", "postParse").
+api_none(python, "pyparsing/core.Or", "preParse").
 api_none(python, "pyparsing/core.Or", "recurse").
 api_none(python, "pyparsing/core.Or", "set_break").
 api_none(python, "pyparsing/core.Or", "set_debug_actions").
@@ -516,6 +567,7 @@ api_none(python, "pyparsing/core.ParseElementEnhance", "inline_literals_using").
 api_none(python, "pyparsing/core.ParseElementEnhance", "mayReturnEmpty").
 api_none(python, "pyparsing/core.ParseElementEnhance", "parse_with_tabs").
 api_none(python, "pyparsing/core.ParseElementEnhance", "postParse").
+api_none(python, "pyparsing/core.ParseElementEnhance", "preParse").
 api_none(python, "pyparsing/core.ParseElementEnhance", "recurse").
 api_none(python, "pyparsing/core.ParseElementEnhance", "set_break").
 api_none(python, "pyparsing/core.ParseElementEnhance", "set_debug_actions").
@@ -531,6 +583,7 @@ api_none(python, "pyparsing/core.ParseExpression", "mayReturnEmpty").
 api_none(python, "pyparsing/core.ParseExpression", "parseImpl").
 api_none(python, "pyparsing/core.ParseExpression", "parse_with_tabs").
 api_none(python, "pyparsing/core.ParseExpression", "postParse").
+api_none(python, "pyparsing/core.ParseExpression", "preParse").
 api_none(python, "pyparsing/core.ParseExpression", "recurse").
 api_none(python, "pyparsing/core.ParseExpression", "set_break").
 api_none(python, "pyparsing/core.ParseExpression", "set_debug_actions").
@@ -555,6 +608,7 @@ api_none(python, "pyparsing/core.ParserElement", "mayReturnEmpty").
 api_none(python, "pyparsing/core.ParserElement", "parseImpl").
 api_none(python, "pyparsing/core.ParserElement", "parse_with_tabs").
 api_none(python, "pyparsing/core.ParserElement", "postParse").
+api_none(python, "pyparsing/core.ParserElement", "preParse").
 api_none(python, "pyparsing/core.ParserElement", "recurse").
 api_none(python, "pyparsing/core.ParserElement", "set_break").
 api_none(python, "pyparsing/core.ParserElement", "set_debug_actions").
@@ -573,6 +627,7 @@ api_none(python, "pyparsing/core.PositionToken", "mayReturnEmpty").
 api_none(python, "pyparsing/core.PositionToken", "parseImpl").
 api_none(python, "pyparsing/core.PositionToken", "parse_with_tabs").
 api_none(python, "pyparsing/core.PositionToken", "postParse").
+api_none(python, "pyparsing/core.PositionToken", "preParse").
 api_none(python, "pyparsing/core.PositionToken", "recurse").
 api_none(python, "pyparsing/core.PositionToken", "set_break").
 api_none(python, "pyparsing/core.PositionToken", "set_debug_actions").
@@ -588,6 +643,7 @@ api_none(python, "pyparsing/core.PrecededBy", "inline_literals_using").
 api_none(python, "pyparsing/core.PrecededBy", "mayReturnEmpty").
 api_none(python, "pyparsing/core.PrecededBy", "parse_with_tabs").
 api_none(python, "pyparsing/core.PrecededBy", "postParse").
+api_none(python, "pyparsing/core.PrecededBy", "preParse").
 api_none(python, "pyparsing/core.PrecededBy", "recurse").
 api_none(python, "pyparsing/core.PrecededBy", "set_break").
 api_none(python, "pyparsing/core.PrecededBy", "set_debug_actions").
@@ -604,6 +660,7 @@ api_none(python, "pyparsing/core.QuotedString", "leave_whitespace").
 api_none(python, "pyparsing/core.QuotedString", "mayReturnEmpty").
 api_none(python, "pyparsing/core.QuotedString", "parse_with_tabs").
 api_none(python, "pyparsing/core.QuotedString", "postParse").
+api_none(python, "pyparsing/core.QuotedString", "preParse").
 api_none(python, "pyparsing/core.QuotedString", "recurse").
 api_none(python, "pyparsing/core.QuotedString", "set_break").
 api_none(python, "pyparsing/core.QuotedString", "set_debug_actions").
@@ -619,8 +676,11 @@ api_none(python, "pyparsing/core.Regex", "ignore_whitespace").
 api_none(python, "pyparsing/core.Regex", "inline_literals_using").
 api_none(python, "pyparsing/core.Regex", "leave_whitespace").
 api_none(python, "pyparsing/core.Regex", "mayReturnEmpty").
+api_none(python, "pyparsing/core.Regex", "parseImplAsGroupList").
+api_none(python, "pyparsing/core.Regex", "parseImplAsMatch").
 api_none(python, "pyparsing/core.Regex", "parse_with_tabs").
 api_none(python, "pyparsing/core.Regex", "postParse").
+api_none(python, "pyparsing/core.Regex", "preParse").
 api_none(python, "pyparsing/core.Regex", "re_match").
 api_none(python, "pyparsing/core.Regex", "recurse").
 api_none(python, "pyparsing/core.Regex", "set_break").
@@ -637,6 +697,7 @@ api_none(python, "pyparsing/core.SkipTo", "inline_literals_using").
 api_none(python, "pyparsing/core.SkipTo", "mayReturnEmpty").
 api_none(python, "pyparsing/core.SkipTo", "parse_with_tabs").
 api_none(python, "pyparsing/core.SkipTo", "postParse").
+api_none(python, "pyparsing/core.SkipTo", "preParse").
 api_none(python, "pyparsing/core.SkipTo", "recurse").
 api_none(python, "pyparsing/core.SkipTo", "set_break").
 api_none(python, "pyparsing/core.SkipTo", "set_debug_actions").
@@ -654,6 +715,7 @@ api_none(python, "pyparsing/core.StringEnd", "mayReturnEmpty").
 api_none(python, "pyparsing/core.StringEnd", "parseImpl").
 api_none(python, "pyparsing/core.StringEnd", "parse_with_tabs").
 api_none(python, "pyparsing/core.StringEnd", "postParse").
+api_none(python, "pyparsing/core.StringEnd", "preParse").
 api_none(python, "pyparsing/core.StringEnd", "recurse").
 api_none(python, "pyparsing/core.StringEnd", "set_break").
 api_none(python, "pyparsing/core.StringEnd", "set_debug_actions").
@@ -669,8 +731,10 @@ api_none(python, "pyparsing/core.StringStart", "ignore_whitespace").
 api_none(python, "pyparsing/core.StringStart", "inline_literals_using").
 api_none(python, "pyparsing/core.StringStart", "leave_whitespace").
 api_none(python, "pyparsing/core.StringStart", "mayReturnEmpty").
+api_none(python, "pyparsing/core.StringStart", "parseImpl").
 api_none(python, "pyparsing/core.StringStart", "parse_with_tabs").
 api_none(python, "pyparsing/core.StringStart", "postParse").
+api_none(python, "pyparsing/core.StringStart", "preParse").
 api_none(python, "pyparsing/core.StringStart", "recurse").
 api_none(python, "pyparsing/core.StringStart", "set_break").
 api_none(python, "pyparsing/core.StringStart", "set_debug_actions").
@@ -686,6 +750,7 @@ api_none(python, "pyparsing/core.Suppress", "inline_literals_using").
 api_none(python, "pyparsing/core.Suppress", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Suppress", "parse_with_tabs").
 api_none(python, "pyparsing/core.Suppress", "postParse").
+api_none(python, "pyparsing/core.Suppress", "preParse").
 api_none(python, "pyparsing/core.Suppress", "recurse").
 api_none(python, "pyparsing/core.Suppress", "set_break").
 api_none(python, "pyparsing/core.Suppress", "set_debug_actions").
@@ -704,6 +769,7 @@ api_none(python, "pyparsing/core.Tag", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Tag", "parseImpl").
 api_none(python, "pyparsing/core.Tag", "parse_with_tabs").
 api_none(python, "pyparsing/core.Tag", "postParse").
+api_none(python, "pyparsing/core.Tag", "preParse").
 api_none(python, "pyparsing/core.Tag", "recurse").
 api_none(python, "pyparsing/core.Tag", "set_break").
 api_none(python, "pyparsing/core.Tag", "set_debug_actions").
@@ -722,6 +788,7 @@ api_none(python, "pyparsing/core.Token", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Token", "parseImpl").
 api_none(python, "pyparsing/core.Token", "parse_with_tabs").
 api_none(python, "pyparsing/core.Token", "postParse").
+api_none(python, "pyparsing/core.Token", "preParse").
 api_none(python, "pyparsing/core.Token", "recurse").
 api_none(python, "pyparsing/core.Token", "set_break").
 api_none(python, "pyparsing/core.Token", "set_debug_actions").
@@ -737,6 +804,7 @@ api_none(python, "pyparsing/core.TokenConverter", "inline_literals_using").
 api_none(python, "pyparsing/core.TokenConverter", "mayReturnEmpty").
 api_none(python, "pyparsing/core.TokenConverter", "parse_with_tabs").
 api_none(python, "pyparsing/core.TokenConverter", "postParse").
+api_none(python, "pyparsing/core.TokenConverter", "preParse").
 api_none(python, "pyparsing/core.TokenConverter", "recurse").
 api_none(python, "pyparsing/core.TokenConverter", "set_break").
 api_none(python, "pyparsing/core.TokenConverter", "set_debug_actions").
@@ -754,6 +822,7 @@ api_none(python, "pyparsing/core.White", "mayReturnEmpty").
 api_none(python, "pyparsing/core.White", "parseImpl").
 api_none(python, "pyparsing/core.White", "parse_with_tabs").
 api_none(python, "pyparsing/core.White", "postParse").
+api_none(python, "pyparsing/core.White", "preParse").
 api_none(python, "pyparsing/core.White", "recurse").
 api_none(python, "pyparsing/core.White", "set_break").
 api_none(python, "pyparsing/core.White", "set_debug_actions").
@@ -773,6 +842,7 @@ api_none(python, "pyparsing/core.Word", "mayReturnEmpty").
 api_none(python, "pyparsing/core.Word", "parseImpl").
 api_none(python, "pyparsing/core.Word", "parse_with_tabs").
 api_none(python, "pyparsing/core.Word", "postParse").
+api_none(python, "pyparsing/core.Word", "preParse").
 api_none(python, "pyparsing/core.Word", "recurse").
 api_none(python, "pyparsing/core.Word", "set_break").
 api_none(python, "pyparsing/core.Word", "set_debug_actions").
@@ -791,6 +861,7 @@ api_none(python, "pyparsing/core.WordEnd", "mayReturnEmpty").
 api_none(python, "pyparsing/core.WordEnd", "parseImpl").
 api_none(python, "pyparsing/core.WordEnd", "parse_with_tabs").
 api_none(python, "pyparsing/core.WordEnd", "postParse").
+api_none(python, "pyparsing/core.WordEnd", "preParse").
 api_none(python, "pyparsing/core.WordEnd", "recurse").
 api_none(python, "pyparsing/core.WordEnd", "set_break").
 api_none(python, "pyparsing/core.WordEnd", "set_debug_actions").
@@ -809,6 +880,7 @@ api_none(python, "pyparsing/core.WordStart", "mayReturnEmpty").
 api_none(python, "pyparsing/core.WordStart", "parseImpl").
 api_none(python, "pyparsing/core.WordStart", "parse_with_tabs").
 api_none(python, "pyparsing/core.WordStart", "postParse").
+api_none(python, "pyparsing/core.WordStart", "preParse").
 api_none(python, "pyparsing/core.WordStart", "recurse").
 api_none(python, "pyparsing/core.WordStart", "set_break").
 api_none(python, "pyparsing/core.WordStart", "set_debug_actions").
@@ -824,6 +896,7 @@ api_none(python, "pyparsing/core.ZeroOrMore", "inline_literals_using").
 api_none(python, "pyparsing/core.ZeroOrMore", "mayReturnEmpty").
 api_none(python, "pyparsing/core.ZeroOrMore", "parse_with_tabs").
 api_none(python, "pyparsing/core.ZeroOrMore", "postParse").
+api_none(python, "pyparsing/core.ZeroOrMore", "preParse").
 api_none(python, "pyparsing/core.ZeroOrMore", "recurse").
 api_none(python, "pyparsing/core.ZeroOrMore", "set_break").
 api_none(python, "pyparsing/core.ZeroOrMore", "set_debug_actions").
@@ -833,14 +906,22 @@ api_none(python, "pyparsing/core.ZeroOrMore", "set_whitespace_chars").
 api_none(python, "pyparsing/core.ZeroOrMore", "stop_on").
 api_none(python, "pyparsing/core.ZeroOrMore", "try_parse").
 api_none(python, "pyparsing/core.pyparsing_unicode", "alphanums").
+api_none(python, "pyparsing/core.pyparsing_unicode", "alphas").
+api_none(python, "pyparsing/core.pyparsing_unicode", "identbodychars").
+api_none(python, "pyparsing/core.pyparsing_unicode", "identchars").
+api_none(python, "pyparsing/core.pyparsing_unicode", "identifier").
+api_none(python, "pyparsing/core.pyparsing_unicode", "nums").
+api_none(python, "pyparsing/core.pyparsing_unicode", "printables").
 api_none(python, "pyparsing/diagram", "ConverterState").
 api_none(python, "pyparsing/diagram", "EditablePartial").
 api_none(python, "pyparsing/diagram", "ElementState").
 api_none(python, "pyparsing/diagram", "NamedDiagram").
+api_none(python, "pyparsing/diagram.ConverterState", "extract_into_diagram").
 api_none(python, "pyparsing/diagram.ConverterState", "generate_index").
 api_none(python, "pyparsing/diagram.ConverterState", "get").
 api_none(python, "pyparsing/diagram.EditablePartial", "from_call").
 api_none(python, "pyparsing/diagram.EditablePartial", "name").
+api_none(python, "pyparsing/diagram.NamedDiagram", "bookmark").
 api_none(python, "pyparsing/exceptions", "ParseBaseException").
 api_none(python, "pyparsing/exceptions", "ParseException").
 api_none(python, "pyparsing/exceptions", "ParseFatalException").
@@ -857,25 +938,35 @@ api_none(python, "pyparsing/exceptions.ParseBaseException", "copy").
 api_none(python, "pyparsing/exceptions.ParseBaseException", "formatted_message").
 api_none(python, "pyparsing/exceptions.ParseBaseException", "line").
 api_none(python, "pyparsing/exceptions.ParseBaseException", "lineno").
+api_none(python, "pyparsing/exceptions.ParseBaseException", "parserElement").
 api_none(python, "pyparsing/exceptions.ParseException", "col").
 api_none(python, "pyparsing/exceptions.ParseException", "column").
 api_none(python, "pyparsing/exceptions.ParseException", "copy").
 api_none(python, "pyparsing/exceptions.ParseException", "formatted_message").
 api_none(python, "pyparsing/exceptions.ParseException", "line").
 api_none(python, "pyparsing/exceptions.ParseException", "lineno").
+api_none(python, "pyparsing/exceptions.ParseException", "parserElement").
 api_none(python, "pyparsing/exceptions.ParseFatalException", "col").
 api_none(python, "pyparsing/exceptions.ParseFatalException", "column").
 api_none(python, "pyparsing/exceptions.ParseFatalException", "copy").
 api_none(python, "pyparsing/exceptions.ParseFatalException", "formatted_message").
 api_none(python, "pyparsing/exceptions.ParseFatalException", "line").
 api_none(python, "pyparsing/exceptions.ParseFatalException", "lineno").
+api_none(python, "pyparsing/exceptions.ParseFatalException", "parserElement").
 api_none(python, "pyparsing/exceptions.ParseSyntaxException", "col").
 api_none(python, "pyparsing/exceptions.ParseSyntaxException", "column").
 api_none(python, "pyparsing/exceptions.ParseSyntaxException", "copy").
 api_none(python, "pyparsing/exceptions.ParseSyntaxException", "formatted_message").
 api_none(python, "pyparsing/exceptions.ParseSyntaxException", "line").
 api_none(python, "pyparsing/exceptions.ParseSyntaxException", "lineno").
+api_none(python, "pyparsing/exceptions.ParseSyntaxException", "parserElement").
 api_none(python, "pyparsing/exceptions.ppu", "alphanums").
+api_none(python, "pyparsing/exceptions.ppu", "alphas").
+api_none(python, "pyparsing/exceptions.ppu", "identbodychars").
+api_none(python, "pyparsing/exceptions.ppu", "identchars").
+api_none(python, "pyparsing/exceptions.ppu", "identifier").
+api_none(python, "pyparsing/exceptions.ppu", "nums").
+api_none(python, "pyparsing/exceptions.ppu", "printables").
 api_none(python, "pyparsing/helpers", "OpAssoc").
 api_none(python, "pyparsing/results.ParseResults", "clear").
 api_none(python, "pyparsing/results.ParseResults", "get").
@@ -894,8 +985,10 @@ api_none(python, "pyparsing/testing.Keyword", "ignore_whitespace").
 api_none(python, "pyparsing/testing.Keyword", "inline_literals_using").
 api_none(python, "pyparsing/testing.Keyword", "leave_whitespace").
 api_none(python, "pyparsing/testing.Keyword", "mayReturnEmpty").
+api_none(python, "pyparsing/testing.Keyword", "parseImpl").
 api_none(python, "pyparsing/testing.Keyword", "parse_with_tabs").
 api_none(python, "pyparsing/testing.Keyword", "postParse").
+api_none(python, "pyparsing/testing.Keyword", "preParse").
 api_none(python, "pyparsing/testing.Keyword", "recurse").
 api_none(python, "pyparsing/testing.Keyword", "set_break").
 api_none(python, "pyparsing/testing.Keyword", "set_debug_actions").
@@ -915,6 +1008,7 @@ api_none(python, "pyparsing/testing.ParserElement", "mayReturnEmpty").
 api_none(python, "pyparsing/testing.ParserElement", "parseImpl").
 api_none(python, "pyparsing/testing.ParserElement", "parse_with_tabs").
 api_none(python, "pyparsing/testing.ParserElement", "postParse").
+api_none(python, "pyparsing/testing.ParserElement", "preParse").
 api_none(python, "pyparsing/testing.ParserElement", "recurse").
 api_none(python, "pyparsing/testing.ParserElement", "set_break").
 api_none(python, "pyparsing/testing.ParserElement", "set_debug_actions").
@@ -923,10 +1017,24 @@ api_none(python, "pyparsing/testing.ParserElement", "set_fail_action").
 api_none(python, "pyparsing/testing.ParserElement", "set_whitespace_chars").
 api_none(python, "pyparsing/testing.ParserElement", "streamline").
 api_none(python, "pyparsing/testing.ParserElement", "try_parse").
+api_none(python, "pyparsing/testing.pyparsing_test", "with_line_numbers").
+api_none(python, "pyparsing/tools/cvt_pyparsing_pep8_names", "update_special_changes").
 api_none(python, "pyparsing/unicode", "pyparsing_unicode").
 api_none(python, "pyparsing/unicode", "unicode_set").
 api_none(python, "pyparsing/unicode.pyparsing_unicode", "alphanums").
+api_none(python, "pyparsing/unicode.pyparsing_unicode", "alphas").
+api_none(python, "pyparsing/unicode.pyparsing_unicode", "identbodychars").
+api_none(python, "pyparsing/unicode.pyparsing_unicode", "identchars").
+api_none(python, "pyparsing/unicode.pyparsing_unicode", "identifier").
+api_none(python, "pyparsing/unicode.pyparsing_unicode", "nums").
+api_none(python, "pyparsing/unicode.pyparsing_unicode", "printables").
 api_none(python, "pyparsing/unicode.unicode_set", "alphanums").
+api_none(python, "pyparsing/unicode.unicode_set", "alphas").
+api_none(python, "pyparsing/unicode.unicode_set", "identbodychars").
+api_none(python, "pyparsing/unicode.unicode_set", "identchars").
+api_none(python, "pyparsing/unicode.unicode_set", "identifier").
+api_none(python, "pyparsing/unicode.unicode_set", "nums").
+api_none(python, "pyparsing/unicode.unicode_set", "printables").
 api_none(python, "pyparsing/util", "LRUMemo").
 api_none(python, "pyparsing/util", "PyparsingDeprecationWarning").
 api_none(python, "pyparsing/util", "PyparsingDiagnosticWarning").

@@ -5,25 +5,52 @@
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
 api_effect(python, "google/auth/app_engine.Credentials", "with_quota_project_from_environment", env_read).
 api_effect(python, "google/auth/aws.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/aws.Credentials", "with_trust_boundary", stderr).
+api_effect(python, "google/auth/compute_engine", "detect_gce_residency_linux", disk_read).
 api_effect(python, "google/auth/compute_engine.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/compute_engine.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/auth/compute_engine.IDTokenCredentials", "with_quota_project_from_environment", env_read).
 api_effect(python, "google/auth/compute_engine/credentials.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/compute_engine/credentials.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "with_quota_project_from_environment", env_read).
 api_effect(python, "google/auth/credentials", "CredentialsWithTrustBoundary", stderr).
 api_effect(python, "google/auth/credentials.CredentialsWithQuotaProject", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/credentials.CredentialsWithRegionalAccessBoundary", "with_trust_boundary", stderr).
+api_effect(python, "google/auth/credentials.CredentialsWithTrustBoundary", "with_trust_boundary", stderr).
+api_effect(python, "google/auth/crypt/rsa", "RSASigner", stderr).
+api_effect(python, "google/auth/crypt/rsa", "RSAVerifier", stderr).
 api_effect(python, "google/auth/downscoped.Credentials", "with_quota_project_from_environment", env_read).
 api_effect(python, "google/auth/external_account.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/external_account.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/auth/external_account_authorized_user.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/external_account_authorized_user.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/auth/identity_pool.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/identity_pool.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/auth/impersonated_credentials.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/impersonated_credentials.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/auth/impersonated_credentials.IDTokenCredentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/metrics", "byoid_metrics_header", os_info).
+api_effect(python, "google/auth/metrics", "mds_ping", os_info).
+api_effect(python, "google/auth/metrics", "python_and_auth_lib_version", os_info).
+api_effect(python, "google/auth/metrics", "reauth_continue", os_info).
+api_effect(python, "google/auth/metrics", "reauth_start", os_info).
+api_effect(python, "google/auth/metrics", "token_request_access_token_impersonate", os_info).
+api_effect(python, "google/auth/metrics", "token_request_access_token_mds", os_info).
+api_effect(python, "google/auth/metrics", "token_request_access_token_sa_assertion", os_info).
+api_effect(python, "google/auth/metrics", "token_request_id_token_impersonate", os_info).
+api_effect(python, "google/auth/metrics", "token_request_id_token_mds", os_info).
+api_effect(python, "google/auth/metrics", "token_request_id_token_sa_assertion", os_info).
+api_effect(python, "google/auth/metrics", "token_request_user", os_info).
 api_effect(python, "google/auth/pluggable.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/auth/pluggable.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/oauth2/challenges", "get_user_password", stdin).
 api_effect(python, "google/oauth2/challenges.PasswordChallenge", "obtain_challenge_input", stdin).
 api_effect(python, "google/oauth2/credentials", "UserAccessTokenCredentials", stderr).
 api_effect(python, "google/oauth2/credentials.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/oauth2/credentials.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/oauth2/credentials.UserAccessTokenCredentials", "with_quota_project_from_environment", env_read).
 api_effect(python, "google/oauth2/service_account.Credentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/oauth2/service_account.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/oauth2/service_account.IDTokenCredentials", "with_quota_project_from_environment", env_read).
 api_none(python, "google/auth/aio/credentials", "AnonymousCredentials").
 api_none(python, "google/auth/aio/credentials", "Credentials").
@@ -40,6 +67,7 @@ api_none(python, "google/auth/aio/transport.Response", "read").
 api_none(python, "google/auth/aio/transport.Response", "status_code").
 api_none(python, "google/auth/aio/transport/aiohttp", "Request").
 api_none(python, "google/auth/aio/transport/aiohttp", "Response").
+api_none(python, "google/auth/aio/transport/aiohttp.Response", "headers").
 api_none(python, "google/auth/aio/transport/aiohttp.Response", "status_code").
 api_none(python, "google/auth/aio/transport/sessions", "AiohttpRequest").
 api_none(python, "google/auth/aio/transport/sessions", "Credentials").
@@ -67,6 +95,8 @@ api_none(python, "google/auth/app_engine.Credentials", "signer_email").
 api_none(python, "google/auth/app_engine.Credentials", "universe_domain").
 api_none(python, "google/auth/app_engine.Credentials", "valid").
 api_none(python, "google/auth/app_engine.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/app_engine.Credentials", "with_quota_project").
+api_none(python, "google/auth/app_engine.Credentials", "with_scopes").
 api_none(python, "google/auth/app_engine.Signer", "key_id").
 api_none(python, "google/auth/aws", "AwsSecurityCredentials").
 api_none(python, "google/auth/aws", "AwsSecurityCredentialsSupplier").
@@ -76,15 +106,22 @@ api_none(python, "google/auth/aws.AwsSecurityCredentialsSupplier", "get_aws_secu
 api_none(python, "google/auth/aws.Credentials", "default_scopes").
 api_none(python, "google/auth/aws.Credentials", "get_cred_info").
 api_none(python, "google/auth/aws.Credentials", "has_scopes").
+api_none(python, "google/auth/aws.Credentials", "info").
 api_none(python, "google/auth/aws.Credentials", "is_user").
 api_none(python, "google/auth/aws.Credentials", "is_workforce_pool").
+api_none(python, "google/auth/aws.Credentials", "project_number").
 api_none(python, "google/auth/aws.Credentials", "quota_project_id").
 api_none(python, "google/auth/aws.Credentials", "requires_scopes").
 api_none(python, "google/auth/aws.Credentials", "scopes").
+api_none(python, "google/auth/aws.Credentials", "service_account_email").
 api_none(python, "google/auth/aws.Credentials", "token_info_url").
 api_none(python, "google/auth/aws.Credentials", "universe_domain").
 api_none(python, "google/auth/aws.Credentials", "valid").
 api_none(python, "google/auth/aws.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/aws.Credentials", "with_quota_project").
+api_none(python, "google/auth/aws.Credentials", "with_scopes").
+api_none(python, "google/auth/aws.Credentials", "with_token_uri").
+api_none(python, "google/auth/aws.Credentials", "with_universe_domain").
 api_none(python, "google/auth/compute_engine", "Credentials").
 api_none(python, "google/auth/compute_engine.Credentials", "default_scopes").
 api_none(python, "google/auth/compute_engine.Credentials", "get_cred_info").
@@ -96,6 +133,9 @@ api_none(python, "google/auth/compute_engine.Credentials", "scopes").
 api_none(python, "google/auth/compute_engine.Credentials", "service_account_email").
 api_none(python, "google/auth/compute_engine.Credentials", "valid").
 api_none(python, "google/auth/compute_engine.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/compute_engine.Credentials", "with_quota_project").
+api_none(python, "google/auth/compute_engine.Credentials", "with_scopes").
+api_none(python, "google/auth/compute_engine.Credentials", "with_universe_domain").
 api_none(python, "google/auth/compute_engine.IDTokenCredentials", "get_cred_info").
 api_none(python, "google/auth/compute_engine.IDTokenCredentials", "quota_project_id").
 api_none(python, "google/auth/compute_engine.IDTokenCredentials", "service_account_email").
@@ -103,6 +143,9 @@ api_none(python, "google/auth/compute_engine.IDTokenCredentials", "signer").
 api_none(python, "google/auth/compute_engine.IDTokenCredentials", "signer_email").
 api_none(python, "google/auth/compute_engine.IDTokenCredentials", "valid").
 api_none(python, "google/auth/compute_engine.IDTokenCredentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/compute_engine.IDTokenCredentials", "with_quota_project").
+api_none(python, "google/auth/compute_engine.IDTokenCredentials", "with_target_audience").
+api_none(python, "google/auth/compute_engine.IDTokenCredentials", "with_token_uri").
 api_none(python, "google/auth/compute_engine/credentials", "Credentials").
 api_none(python, "google/auth/compute_engine/credentials.Credentials", "default_scopes").
 api_none(python, "google/auth/compute_engine/credentials.Credentials", "get_cred_info").
@@ -114,6 +157,9 @@ api_none(python, "google/auth/compute_engine/credentials.Credentials", "scopes")
 api_none(python, "google/auth/compute_engine/credentials.Credentials", "service_account_email").
 api_none(python, "google/auth/compute_engine/credentials.Credentials", "valid").
 api_none(python, "google/auth/compute_engine/credentials.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/compute_engine/credentials.Credentials", "with_quota_project").
+api_none(python, "google/auth/compute_engine/credentials.Credentials", "with_scopes").
+api_none(python, "google/auth/compute_engine/credentials.Credentials", "with_universe_domain").
 api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "get_cred_info").
 api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "quota_project_id").
 api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "service_account_email").
@@ -121,6 +167,9 @@ api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "s
 api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "signer_email").
 api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "valid").
 api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "with_quota_project").
+api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "with_target_audience").
+api_none(python, "google/auth/compute_engine/credentials.IDTokenCredentials", "with_token_uri").
 api_none(python, "google/auth/credentials", "AnonymousCredentials").
 api_none(python, "google/auth/credentials", "Credentials").
 api_none(python, "google/auth/credentials", "CredentialsWithQuotaProject").
@@ -208,12 +257,14 @@ api_none(python, "google/auth/crypt/rsa.RSASigner", "key_id").
 api_none(python, "google/auth/downscoped", "AccessBoundaryRule").
 api_none(python, "google/auth/downscoped", "AvailabilityCondition").
 api_none(python, "google/auth/downscoped", "CredentialAccessBoundary").
+api_none(python, "google/auth/downscoped", "Credentials").
 api_none(python, "google/auth/downscoped.AvailabilityCondition", "to_json").
 api_none(python, "google/auth/downscoped.Credentials", "get_cred_info").
 api_none(python, "google/auth/downscoped.Credentials", "quota_project_id").
 api_none(python, "google/auth/downscoped.Credentials", "universe_domain").
 api_none(python, "google/auth/downscoped.Credentials", "valid").
 api_none(python, "google/auth/downscoped.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/downscoped.Credentials", "with_quota_project").
 api_none(python, "google/auth/exceptions.ClientCertError", "retryable").
 api_none(python, "google/auth/exceptions.DefaultCredentialsError", "retryable").
 api_none(python, "google/auth/exceptions.GoogleAuthError", "retryable").
@@ -236,16 +287,23 @@ api_none(python, "google/auth/external_account", "SupplierContext").
 api_none(python, "google/auth/external_account.Credentials", "default_scopes").
 api_none(python, "google/auth/external_account.Credentials", "get_cred_info").
 api_none(python, "google/auth/external_account.Credentials", "has_scopes").
+api_none(python, "google/auth/external_account.Credentials", "info").
 api_none(python, "google/auth/external_account.Credentials", "is_user").
 api_none(python, "google/auth/external_account.Credentials", "is_workforce_pool").
+api_none(python, "google/auth/external_account.Credentials", "project_number").
 api_none(python, "google/auth/external_account.Credentials", "quota_project_id").
 api_none(python, "google/auth/external_account.Credentials", "requires_scopes").
 api_none(python, "google/auth/external_account.Credentials", "retrieve_subject_token").
 api_none(python, "google/auth/external_account.Credentials", "scopes").
+api_none(python, "google/auth/external_account.Credentials", "service_account_email").
 api_none(python, "google/auth/external_account.Credentials", "token_info_url").
 api_none(python, "google/auth/external_account.Credentials", "universe_domain").
 api_none(python, "google/auth/external_account.Credentials", "valid").
 api_none(python, "google/auth/external_account.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/external_account.Credentials", "with_quota_project").
+api_none(python, "google/auth/external_account.Credentials", "with_scopes").
+api_none(python, "google/auth/external_account.Credentials", "with_token_uri").
+api_none(python, "google/auth/external_account.Credentials", "with_universe_domain").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "audience").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "can_refresh").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "client_id").
@@ -255,6 +313,7 @@ api_none(python, "google/auth/external_account_authorized_user.Credentials", "de
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "get_cred_info").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "get_project_id").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "has_scopes").
+api_none(python, "google/auth/external_account_authorized_user.Credentials", "info").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "is_user").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "quota_project_id").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "refresh").
@@ -262,26 +321,37 @@ api_none(python, "google/auth/external_account_authorized_user.Credentials", "re
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "requires_scopes").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "revoke_url").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "scopes").
+api_none(python, "google/auth/external_account_authorized_user.Credentials", "to_json").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "token_info_url").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "token_url").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "universe_domain").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "valid").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/external_account_authorized_user.Credentials", "with_quota_project").
+api_none(python, "google/auth/external_account_authorized_user.Credentials", "with_token_uri").
+api_none(python, "google/auth/external_account_authorized_user.Credentials", "with_universe_domain").
 api_none(python, "google/auth/iam", "Signer").
 api_none(python, "google/auth/iam.Signer", "key_id").
 api_none(python, "google/auth/identity_pool", "SubjectTokenSupplier").
 api_none(python, "google/auth/identity_pool.Credentials", "default_scopes").
 api_none(python, "google/auth/identity_pool.Credentials", "get_cred_info").
 api_none(python, "google/auth/identity_pool.Credentials", "has_scopes").
+api_none(python, "google/auth/identity_pool.Credentials", "info").
 api_none(python, "google/auth/identity_pool.Credentials", "is_user").
 api_none(python, "google/auth/identity_pool.Credentials", "is_workforce_pool").
+api_none(python, "google/auth/identity_pool.Credentials", "project_number").
 api_none(python, "google/auth/identity_pool.Credentials", "quota_project_id").
 api_none(python, "google/auth/identity_pool.Credentials", "requires_scopes").
 api_none(python, "google/auth/identity_pool.Credentials", "scopes").
+api_none(python, "google/auth/identity_pool.Credentials", "service_account_email").
 api_none(python, "google/auth/identity_pool.Credentials", "token_info_url").
 api_none(python, "google/auth/identity_pool.Credentials", "universe_domain").
 api_none(python, "google/auth/identity_pool.Credentials", "valid").
 api_none(python, "google/auth/identity_pool.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/identity_pool.Credentials", "with_quota_project").
+api_none(python, "google/auth/identity_pool.Credentials", "with_scopes").
+api_none(python, "google/auth/identity_pool.Credentials", "with_token_uri").
+api_none(python, "google/auth/identity_pool.Credentials", "with_universe_domain").
 api_none(python, "google/auth/identity_pool.SubjectTokenSupplier", "get_subject_token").
 api_none(python, "google/auth/impersonated_credentials.Credentials", "default_scopes").
 api_none(python, "google/auth/impersonated_credentials.Credentials", "get_cred_info").
@@ -296,31 +366,45 @@ api_none(python, "google/auth/impersonated_credentials.Credentials", "signer_ema
 api_none(python, "google/auth/impersonated_credentials.Credentials", "universe_domain").
 api_none(python, "google/auth/impersonated_credentials.Credentials", "valid").
 api_none(python, "google/auth/impersonated_credentials.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/impersonated_credentials.Credentials", "with_quota_project").
+api_none(python, "google/auth/impersonated_credentials.Credentials", "with_scopes").
+api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "from_credentials").
 api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "get_cred_info").
 api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "quota_project_id").
 api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "universe_domain").
 api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "valid").
+api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "with_include_email").
 api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "with_quota_project").
+api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "with_target_audience").
 api_none(python, "google/auth/jwt.Credentials", "additional_claims").
 api_none(python, "google/auth/jwt.Credentials", "signer").
 api_none(python, "google/auth/jwt.Credentials", "signer_email").
 api_none(python, "google/auth/jwt.OnDemandCredentials", "signer").
 api_none(python, "google/auth/jwt.OnDemandCredentials", "signer_email").
 api_none(python, "google/auth/jwt.OnDemandCredentials", "valid").
+api_none(python, "google/auth/jwt.OnDemandCredentials", "with_quota_project").
 api_none(python, "google/auth/metrics", "add_metric_header").
 api_none(python, "google/auth/pluggable.Credentials", "default_scopes").
 api_none(python, "google/auth/pluggable.Credentials", "external_account_id").
 api_none(python, "google/auth/pluggable.Credentials", "get_cred_info").
 api_none(python, "google/auth/pluggable.Credentials", "has_scopes").
+api_none(python, "google/auth/pluggable.Credentials", "info").
 api_none(python, "google/auth/pluggable.Credentials", "is_user").
 api_none(python, "google/auth/pluggable.Credentials", "is_workforce_pool").
+api_none(python, "google/auth/pluggable.Credentials", "project_number").
 api_none(python, "google/auth/pluggable.Credentials", "quota_project_id").
 api_none(python, "google/auth/pluggable.Credentials", "requires_scopes").
 api_none(python, "google/auth/pluggable.Credentials", "scopes").
+api_none(python, "google/auth/pluggable.Credentials", "service_account_email").
 api_none(python, "google/auth/pluggable.Credentials", "token_info_url").
 api_none(python, "google/auth/pluggable.Credentials", "universe_domain").
 api_none(python, "google/auth/pluggable.Credentials", "valid").
 api_none(python, "google/auth/pluggable.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/pluggable.Credentials", "with_quota_project").
+api_none(python, "google/auth/pluggable.Credentials", "with_scopes").
+api_none(python, "google/auth/pluggable.Credentials", "with_token_uri").
+api_none(python, "google/auth/pluggable.Credentials", "with_universe_domain").
 api_none(python, "google/auth/transport", "Request").
 api_none(python, "google/auth/transport", "Response").
 api_none(python, "google/auth/transport.Response", "data").
@@ -329,6 +413,7 @@ api_none(python, "google/auth/transport.Response", "status").
 api_none(python, "google/auth/transport/grpc", "AuthMetadataPlugin").
 api_none(python, "google/auth/transport/grpc.SslCredentials", "is_mtls").
 api_none(python, "google/auth/transport/mtls", "UseMtlsEndpointMode").
+api_none(python, "google/auth/transport/requests", "Request").
 api_none(python, "google/auth/transport/requests", "TimeoutGuard").
 api_none(python, "google/auth/transport/requests.AuthorizedSession", "is_mtls").
 api_none(python, "google/auth/transport/urllib3", "Request").
@@ -368,20 +453,28 @@ api_none(python, "google/oauth2/credentials.Credentials", "refresh_handler").
 api_none(python, "google/oauth2/credentials.Credentials", "refresh_token").
 api_none(python, "google/oauth2/credentials.Credentials", "requires_scopes").
 api_none(python, "google/oauth2/credentials.Credentials", "scopes").
+api_none(python, "google/oauth2/credentials.Credentials", "to_json").
 api_none(python, "google/oauth2/credentials.Credentials", "token_uri").
 api_none(python, "google/oauth2/credentials.Credentials", "universe_domain").
 api_none(python, "google/oauth2/credentials.Credentials", "valid").
+api_none(python, "google/oauth2/credentials.Credentials", "with_account").
 api_none(python, "google/oauth2/credentials.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/oauth2/credentials.Credentials", "with_quota_project").
+api_none(python, "google/oauth2/credentials.Credentials", "with_token_uri").
+api_none(python, "google/oauth2/credentials.Credentials", "with_universe_domain").
 api_none(python, "google/oauth2/credentials.UserAccessTokenCredentials", "get_cred_info").
 api_none(python, "google/oauth2/credentials.UserAccessTokenCredentials", "quota_project_id").
 api_none(python, "google/oauth2/credentials.UserAccessTokenCredentials", "universe_domain").
 api_none(python, "google/oauth2/credentials.UserAccessTokenCredentials", "valid").
+api_none(python, "google/oauth2/credentials.UserAccessTokenCredentials", "with_account").
 api_none(python, "google/oauth2/credentials.UserAccessTokenCredentials", "with_non_blocking_refresh").
+api_none(python, "google/oauth2/credentials.UserAccessTokenCredentials", "with_quota_project").
 api_none(python, "google/oauth2/gdch_credentials", "ServiceAccountCredentials").
 api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "get_cred_info").
 api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "quota_project_id").
 api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "universe_domain").
 api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "valid").
+api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "with_gdch_audience").
 api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "with_non_blocking_refresh").
 api_none(python, "google/oauth2/service_account.Credentials", "default_scopes").
 api_none(python, "google/oauth2/service_account.Credentials", "get_cred_info").
@@ -405,6 +498,9 @@ api_none(python, "google/oauth2/service_account.IDTokenCredentials", "signer_ema
 api_none(python, "google/oauth2/service_account.IDTokenCredentials", "universe_domain").
 api_none(python, "google/oauth2/service_account.IDTokenCredentials", "valid").
 api_none(python, "google/oauth2/service_account.IDTokenCredentials", "with_non_blocking_refresh").
+api_none(python, "google/oauth2/service_account.IDTokenCredentials", "with_quota_project").
+api_none(python, "google/oauth2/service_account.IDTokenCredentials", "with_target_audience").
+api_none(python, "google/oauth2/service_account.IDTokenCredentials", "with_token_uri").
 api_none(python, "google/oauth2/sts", "Client").
 api_none(python, "google/oauth2/utils", "ClientAuthType").
 api_none(python, "google/oauth2/utils", "ClientAuthentication").

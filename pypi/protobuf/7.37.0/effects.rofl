@@ -10,6 +10,7 @@ api_effect(python, "google/protobuf/descriptor", "FileDescriptor", stderr).
 api_effect(python, "google/protobuf/descriptor", "MethodDescriptor", stderr).
 api_effect(python, "google/protobuf/descriptor", "OneofDescriptor", stderr).
 api_effect(python, "google/protobuf/descriptor", "ServiceDescriptor", stderr).
+api_effect(python, "google/protobuf/descriptor_database.DescriptorDatabase", "Add", stderr).
 api_effect(python, "google/protobuf/internal/containers.MessageMap", "setdefault", stderr).
 api_none(python, "google/protobuf/any", "Message").
 api_none(python, "google/protobuf/any.Message", "ByteSize").
@@ -49,6 +50,10 @@ api_none(python, "google/protobuf/descriptor_database.DescriptorDatabase", "Find
 api_none(python, "google/protobuf/descriptor_database.DescriptorDatabase", "FindFileContainingSymbol").
 api_none(python, "google/protobuf/descriptor_pool", "Default").
 api_none(python, "google/protobuf/descriptor_pool", "DescriptorPool").
+api_none(python, "google/protobuf/internal/allocation_count", "fail_on").
+api_none(python, "google/protobuf/internal/allocation_count", "get").
+api_none(python, "google/protobuf/internal/allocation_count", "is_available").
+api_none(python, "google/protobuf/internal/allocation_count", "reset").
 api_none(python, "google/protobuf/internal/api_implementation", "IsPythonDefaultSerializationDeterministic").
 api_none(python, "google/protobuf/internal/api_implementation", "Type").
 api_none(python, "google/protobuf/internal/builder", "AddHelpersToExtensions").
@@ -62,19 +67,40 @@ api_none(python, "google/protobuf/internal/containers", "UnknownFieldSet").
 api_none(python, "google/protobuf/internal/containers.FieldDescriptor", "ProtoTypeToCppProtoType").
 api_none(python, "google/protobuf/internal/containers.FieldDescriptor", "is_repeated").
 api_none(python, "google/protobuf/internal/containers.MessageMap", "GetEntryClass").
+api_none(python, "google/protobuf/internal/containers.MessageMap", "InvalidateIterators").
 api_none(python, "google/protobuf/internal/containers.MessageMap", "get").
 api_none(python, "google/protobuf/internal/containers.MessageMap", "get_or_create").
 api_none(python, "google/protobuf/internal/containers.ScalarMap", "GetEntryClass").
+api_none(python, "google/protobuf/internal/containers.ScalarMap", "InvalidateIterators").
+api_none(python, "google/protobuf/internal/decoder", "BytesDecoder").
 api_none(python, "google/protobuf/internal/decoder", "DecodeTag").
+api_none(python, "google/protobuf/internal/decoder", "EnumDecoder").
+api_none(python, "google/protobuf/internal/decoder", "GroupDecoder").
 api_none(python, "google/protobuf/internal/decoder", "IsDefaultScalarValue").
+api_none(python, "google/protobuf/internal/decoder", "MapDecoder").
+api_none(python, "google/protobuf/internal/decoder", "MessageDecoder").
+api_none(python, "google/protobuf/internal/decoder", "MessageSetItemDecoder").
+api_none(python, "google/protobuf/internal/decoder", "ReadTag").
 api_none(python, "google/protobuf/internal/decoder", "SetRecursionLimit").
+api_none(python, "google/protobuf/internal/decoder", "StringDecoder").
+api_none(python, "google/protobuf/internal/decoder", "UnknownMessageSetItemDecoder").
+api_none(python, "google/protobuf/internal/encoder", "BoolEncoder").
+api_none(python, "google/protobuf/internal/encoder", "BytesEncoder").
 api_none(python, "google/protobuf/internal/encoder", "BytesSizer").
+api_none(python, "google/protobuf/internal/encoder", "GroupEncoder").
 api_none(python, "google/protobuf/internal/encoder", "GroupSizer").
+api_none(python, "google/protobuf/internal/encoder", "MapEncoder").
 api_none(python, "google/protobuf/internal/encoder", "MapSizer").
+api_none(python, "google/protobuf/internal/encoder", "MessageEncoder").
+api_none(python, "google/protobuf/internal/encoder", "MessageSetItemEncoder").
 api_none(python, "google/protobuf/internal/encoder", "MessageSetItemSizer").
 api_none(python, "google/protobuf/internal/encoder", "MessageSizer").
+api_none(python, "google/protobuf/internal/encoder", "StringEncoder").
 api_none(python, "google/protobuf/internal/encoder", "StringSizer").
+api_none(python, "google/protobuf/internal/encoder", "TagBytes").
 api_none(python, "google/protobuf/internal/enum_type_wrapper", "EnumTypeWrapper").
+api_none(python, "google/protobuf/internal/enum_type_wrapper.EnumTypeWrapper", "Name").
+api_none(python, "google/protobuf/internal/enum_type_wrapper.EnumTypeWrapper", "Value").
 api_none(python, "google/protobuf/internal/enum_type_wrapper.EnumTypeWrapper", "items").
 api_none(python, "google/protobuf/internal/enum_type_wrapper.EnumTypeWrapper", "keys").
 api_none(python, "google/protobuf/internal/enum_type_wrapper.EnumTypeWrapper", "values").
@@ -83,6 +109,9 @@ api_none(python, "google/protobuf/internal/extension_dict.FieldDescriptor", "is_
 api_none(python, "google/protobuf/internal/field_mask", "FieldMask").
 api_none(python, "google/protobuf/internal/field_mask.FieldDescriptor", "ProtoTypeToCppProtoType").
 api_none(python, "google/protobuf/internal/field_mask.FieldDescriptor", "is_repeated").
+api_none(python, "google/protobuf/internal/message_benchmark", "bench_build_nested_message_cord").
+api_none(python, "google/protobuf/internal/message_benchmark", "bench_build_nested_message_nested_message").
+api_none(python, "google/protobuf/internal/message_benchmark", "bench_build_nested_message_string_piece").
 api_none(python, "google/protobuf/internal/message_listener", "MessageListener").
 api_none(python, "google/protobuf/internal/message_listener", "NullMessageListener").
 api_none(python, "google/protobuf/internal/message_listener.MessageListener", "Modified").
@@ -99,6 +128,7 @@ api_none(python, "google/protobuf/internal/type_checkers", "GetTypeChecker").
 api_none(python, "google/protobuf/internal/type_checkers", "Int32ValueChecker").
 api_none(python, "google/protobuf/internal/type_checkers", "Int64ValueChecker").
 api_none(python, "google/protobuf/internal/type_checkers", "IntValueChecker").
+api_none(python, "google/protobuf/internal/type_checkers", "ToShortestFloat").
 api_none(python, "google/protobuf/internal/type_checkers", "TruncateToFourByteFloat").
 api_none(python, "google/protobuf/internal/type_checkers", "TypeChecker").
 api_none(python, "google/protobuf/internal/type_checkers", "TypeCheckerWithDefault").
@@ -126,12 +156,22 @@ api_none(python, "google/protobuf/internal/type_checkers.Uint32ValueChecker", "C
 api_none(python, "google/protobuf/internal/type_checkers.Uint32ValueChecker", "DefaultValue").
 api_none(python, "google/protobuf/internal/type_checkers.Uint64ValueChecker", "CheckValue").
 api_none(python, "google/protobuf/internal/type_checkers.Uint64ValueChecker", "DefaultValue").
+api_none(python, "google/protobuf/internal/type_checkers.UnicodeValueChecker", "CheckValue").
 api_none(python, "google/protobuf/internal/type_checkers.UnicodeValueChecker", "DefaultValue").
 api_none(python, "google/protobuf/internal/well_known_types", "Any").
 api_none(python, "google/protobuf/internal/well_known_types", "Duration").
 api_none(python, "google/protobuf/internal/well_known_types", "ListValue").
 api_none(python, "google/protobuf/internal/well_known_types", "Struct").
 api_none(python, "google/protobuf/internal/well_known_types", "Timestamp").
+api_none(python, "google/protobuf/internal/well_known_types.Any", "Is").
+api_none(python, "google/protobuf/internal/well_known_types.Any", "TypeName").
+api_none(python, "google/protobuf/internal/well_known_types.Duration", "FromJsonString").
+api_none(python, "google/protobuf/internal/well_known_types.Duration", "FromMicroseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Duration", "FromMilliseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Duration", "FromNanoseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Duration", "FromSeconds").
+api_none(python, "google/protobuf/internal/well_known_types.Duration", "FromTimedelta").
+api_none(python, "google/protobuf/internal/well_known_types.Duration", "ToJsonString").
 api_none(python, "google/protobuf/internal/well_known_types.Duration", "ToMicroseconds").
 api_none(python, "google/protobuf/internal/well_known_types.Duration", "ToMilliseconds").
 api_none(python, "google/protobuf/internal/well_known_types.Duration", "ToNanoseconds").
@@ -140,6 +180,15 @@ api_none(python, "google/protobuf/internal/well_known_types.Duration", "ToTimede
 api_none(python, "google/protobuf/internal/well_known_types.ListValue", "items").
 api_none(python, "google/protobuf/internal/well_known_types.Struct", "items").
 api_none(python, "google/protobuf/internal/well_known_types.Struct", "values").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "FromMicroseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "FromMilliseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "FromNanoseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "FromSeconds").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "ToDatetime").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "ToMicroseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "ToMilliseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "ToNanoseconds").
+api_none(python, "google/protobuf/internal/well_known_types.Timestamp", "ToSeconds").
 api_none(python, "google/protobuf/internal/wire_format", "BoolByteSize").
 api_none(python, "google/protobuf/internal/wire_format", "BytesByteSize").
 api_none(python, "google/protobuf/internal/wire_format", "DoubleByteSize").
@@ -156,6 +205,7 @@ api_none(python, "google/protobuf/internal/wire_format", "SFixed32ByteSize").
 api_none(python, "google/protobuf/internal/wire_format", "SFixed64ByteSize").
 api_none(python, "google/protobuf/internal/wire_format", "SInt32ByteSize").
 api_none(python, "google/protobuf/internal/wire_format", "SInt64ByteSize").
+api_none(python, "google/protobuf/internal/wire_format", "StringByteSize").
 api_none(python, "google/protobuf/internal/wire_format", "TagByteSize").
 api_none(python, "google/protobuf/internal/wire_format", "UInt32ByteSize").
 api_none(python, "google/protobuf/internal/wire_format", "UInt64ByteSize").
@@ -260,12 +310,18 @@ api_none(python, "google/protobuf/runtime_version", "Domain").
 api_none(python, "google/protobuf/runtime_version", "VersionError").
 api_none(python, "google/protobuf/symbol_database", "Default").
 api_none(python, "google/protobuf/symbol_database", "SymbolDatabase").
+api_none(python, "google/protobuf/text_encoding", "CEscape").
+api_none(python, "google/protobuf/text_encoding", "CUnescape").
 api_none(python, "google/protobuf/text_format", "Error").
 api_none(python, "google/protobuf/text_format", "ParseBool").
+api_none(python, "google/protobuf/text_format", "ParseFloat").
+api_none(python, "google/protobuf/text_format", "Tokenizer").
 api_none(python, "google/protobuf/text_format.ParseError", "GetColumn").
 api_none(python, "google/protobuf/text_format.ParseError", "GetLine").
 api_none(python, "google/protobuf/text_format.Tokenizer", "AtEnd").
 api_none(python, "google/protobuf/text_format.Tokenizer", "LookingAt").
+api_none(python, "google/protobuf/text_format.Tokenizer", "NextToken").
+api_none(python, "google/protobuf/text_format.Tokenizer", "TryConsume").
 api_none(python, "google/protobuf/unknown_fields", "UnknownField").
 api_none(python, "google/protobuf/unknown_fields.UnknownField", "data").
 api_none(python, "google/protobuf/unknown_fields.UnknownField", "field_number").

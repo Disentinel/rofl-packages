@@ -29,6 +29,8 @@ api_effect(python, "PIL/PSDraw", "PSDraw", stdout).
 api_effect(python, "PIL/PdfParser.PdfParser", "write_header", disk_write).
 api_effect(python, "PIL/QoiImagePlugin.QoiEncoder", "encode_to_file", disk_write).
 api_effect(python, "PIL/SpiderImagePlugin", "isSpiderImage", disk_read).
+api_effect(python, "PIL/TiffImagePlugin", "AppendingTiffWriter", disk_read).
+api_effect(python, "PIL/TiffImagePlugin", "AppendingTiffWriter", disk_write).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "fixOffsets", disk_read).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "fixOffsets", disk_write).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "goToEnd", disk_write).
@@ -37,19 +39,24 @@ api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "readShort", disk_
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "rewriteLastLong", disk_write).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "rewriteLastShort", disk_write).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "rewriteLastShortToLong", disk_write).
+api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "setup", disk_read).
+api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "setup", disk_write).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "skipIFDs", disk_read).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "write", disk_write).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "writeLong", disk_write).
 api_effect(python, "PIL/TiffImagePlugin.AppendingTiffWriter", "writeShort", disk_write).
 api_none(python, "PIL", "UnidentifiedImageError").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "draft").
+api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "get_format_mimetype").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "getbands").
+api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "has_transparency_data").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "height").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "im").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "load_end").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "load_seek").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "mode").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "readonly").
+api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "seek").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "size").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "tell").
 api_none(python, "PIL/AvifImagePlugin.AvifImageFile", "verify").
@@ -61,6 +68,9 @@ api_none(python, "PIL/BlpImagePlugin", "BLPEncoder").
 api_none(python, "PIL/BlpImagePlugin", "BLPFormatError").
 api_none(python, "PIL/BlpImagePlugin", "Encoding").
 api_none(python, "PIL/BlpImagePlugin", "Format").
+api_none(python, "PIL/BlpImagePlugin", "decode_dxt1").
+api_none(python, "PIL/BlpImagePlugin", "decode_dxt3").
+api_none(python, "PIL/BlpImagePlugin", "decode_dxt5").
 api_none(python, "PIL/BlpImagePlugin", "unpack_565").
 api_none(python, "PIL/BlpImagePlugin.BLP1Decoder", "cleanup").
 api_none(python, "PIL/BlpImagePlugin.BLP1Decoder", "init").
@@ -78,7 +88,9 @@ api_none(python, "PIL/BlpImagePlugin.BLPEncoder", "pushes_fd").
 api_none(python, "PIL/BlpImagePlugin.BLPEncoder", "setfd").
 api_none(python, "PIL/BlpImagePlugin.BLPEncoder", "setimage").
 api_none(python, "PIL/BlpImagePlugin.BlpImageFile", "draft").
+api_none(python, "PIL/BlpImagePlugin.BlpImageFile", "get_format_mimetype").
 api_none(python, "PIL/BlpImagePlugin.BlpImageFile", "getbands").
+api_none(python, "PIL/BlpImagePlugin.BlpImageFile", "has_transparency_data").
 api_none(python, "PIL/BlpImagePlugin.BlpImageFile", "height").
 api_none(python, "PIL/BlpImagePlugin.BlpImageFile", "im").
 api_none(python, "PIL/BlpImagePlugin.BlpImageFile", "load_end").
@@ -94,8 +106,11 @@ api_none(python, "PIL/BmpImagePlugin", "i16").
 api_none(python, "PIL/BmpImagePlugin", "i32").
 api_none(python, "PIL/BmpImagePlugin", "o16").
 api_none(python, "PIL/BmpImagePlugin", "o32").
+api_none(python, "PIL/BmpImagePlugin", "o8").
 api_none(python, "PIL/BmpImagePlugin.BmpImageFile", "draft").
+api_none(python, "PIL/BmpImagePlugin.BmpImageFile", "get_format_mimetype").
 api_none(python, "PIL/BmpImagePlugin.BmpImageFile", "getbands").
+api_none(python, "PIL/BmpImagePlugin.BmpImageFile", "has_transparency_data").
 api_none(python, "PIL/BmpImagePlugin.BmpImageFile", "height").
 api_none(python, "PIL/BmpImagePlugin.BmpImageFile", "im").
 api_none(python, "PIL/BmpImagePlugin.BmpImageFile", "load_end").
@@ -112,7 +127,9 @@ api_none(python, "PIL/BmpImagePlugin.BmpRleDecoder", "pulls_fd").
 api_none(python, "PIL/BmpImagePlugin.BmpRleDecoder", "setfd").
 api_none(python, "PIL/BmpImagePlugin.BmpRleDecoder", "setimage").
 api_none(python, "PIL/BmpImagePlugin.DibImageFile", "draft").
+api_none(python, "PIL/BmpImagePlugin.DibImageFile", "get_format_mimetype").
 api_none(python, "PIL/BmpImagePlugin.DibImageFile", "getbands").
+api_none(python, "PIL/BmpImagePlugin.DibImageFile", "has_transparency_data").
 api_none(python, "PIL/BmpImagePlugin.DibImageFile", "height").
 api_none(python, "PIL/BmpImagePlugin.DibImageFile", "im").
 api_none(python, "PIL/BmpImagePlugin.DibImageFile", "load_end").
@@ -125,7 +142,9 @@ api_none(python, "PIL/BmpImagePlugin.DibImageFile", "verify").
 api_none(python, "PIL/BmpImagePlugin.DibImageFile", "width").
 api_none(python, "PIL/BufrStubImagePlugin", "register_handler").
 api_none(python, "PIL/BufrStubImagePlugin.BufrStubImageFile", "draft").
+api_none(python, "PIL/BufrStubImagePlugin.BufrStubImageFile", "get_format_mimetype").
 api_none(python, "PIL/BufrStubImagePlugin.BufrStubImageFile", "getbands").
+api_none(python, "PIL/BufrStubImagePlugin.BufrStubImageFile", "has_transparency_data").
 api_none(python, "PIL/BufrStubImagePlugin.BufrStubImageFile", "height").
 api_none(python, "PIL/BufrStubImagePlugin.BufrStubImageFile", "im").
 api_none(python, "PIL/BufrStubImagePlugin.BufrStubImageFile", "load_end").
@@ -147,7 +166,9 @@ api_none(python, "PIL/ContainerIO.ContainerIO", "writelines").
 api_none(python, "PIL/CurImagePlugin", "i16").
 api_none(python, "PIL/CurImagePlugin", "i32").
 api_none(python, "PIL/CurImagePlugin.CurImageFile", "draft").
+api_none(python, "PIL/CurImagePlugin.CurImageFile", "get_format_mimetype").
 api_none(python, "PIL/CurImagePlugin.CurImageFile", "getbands").
+api_none(python, "PIL/CurImagePlugin.CurImageFile", "has_transparency_data").
 api_none(python, "PIL/CurImagePlugin.CurImageFile", "height").
 api_none(python, "PIL/CurImagePlugin.CurImageFile", "im").
 api_none(python, "PIL/CurImagePlugin.CurImageFile", "mode").
@@ -160,7 +181,9 @@ api_none(python, "PIL/CurImagePlugin.CurImageFile", "width").
 api_none(python, "PIL/DcxImagePlugin", "DeferredError").
 api_none(python, "PIL/DcxImagePlugin", "i32").
 api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "draft").
+api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "get_format_mimetype").
 api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "getbands").
+api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "has_transparency_data").
 api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "height").
 api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "im").
 api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "load_end").
@@ -172,7 +195,9 @@ api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "verify").
 api_none(python, "PIL/DcxImagePlugin.DcxImageFile", "width").
 api_none(python, "PIL/DcxImagePlugin.DeferredError", "new").
 api_none(python, "PIL/DcxImagePlugin.PcxImageFile", "draft").
+api_none(python, "PIL/DcxImagePlugin.PcxImageFile", "get_format_mimetype").
 api_none(python, "PIL/DcxImagePlugin.PcxImageFile", "getbands").
+api_none(python, "PIL/DcxImagePlugin.PcxImageFile", "has_transparency_data").
 api_none(python, "PIL/DcxImagePlugin.PcxImageFile", "height").
 api_none(python, "PIL/DcxImagePlugin.PcxImageFile", "im").
 api_none(python, "PIL/DcxImagePlugin.PcxImageFile", "load_end").
@@ -192,8 +217,11 @@ api_none(python, "PIL/DdsImagePlugin", "DXGI_FORMAT").
 api_none(python, "PIL/DdsImagePlugin", "DdsRgbDecoder").
 api_none(python, "PIL/DdsImagePlugin", "i32").
 api_none(python, "PIL/DdsImagePlugin", "o32").
+api_none(python, "PIL/DdsImagePlugin", "o8").
 api_none(python, "PIL/DdsImagePlugin.DdsImageFile", "draft").
+api_none(python, "PIL/DdsImagePlugin.DdsImageFile", "get_format_mimetype").
 api_none(python, "PIL/DdsImagePlugin.DdsImageFile", "getbands").
+api_none(python, "PIL/DdsImagePlugin.DdsImageFile", "has_transparency_data").
 api_none(python, "PIL/DdsImagePlugin.DdsImageFile", "height").
 api_none(python, "PIL/DdsImagePlugin.DdsImageFile", "im").
 api_none(python, "PIL/DdsImagePlugin.DdsImageFile", "load_end").
@@ -212,7 +240,9 @@ api_none(python, "PIL/DdsImagePlugin.DdsRgbDecoder", "setfd").
 api_none(python, "PIL/DdsImagePlugin.DdsRgbDecoder", "setimage").
 api_none(python, "PIL/EpsImagePlugin", "i32").
 api_none(python, "PIL/EpsImagePlugin.EpsImageFile", "draft").
+api_none(python, "PIL/EpsImagePlugin.EpsImageFile", "get_format_mimetype").
 api_none(python, "PIL/EpsImagePlugin.EpsImageFile", "getbands").
+api_none(python, "PIL/EpsImagePlugin.EpsImageFile", "has_transparency_data").
 api_none(python, "PIL/EpsImagePlugin.EpsImageFile", "height").
 api_none(python, "PIL/EpsImagePlugin.EpsImageFile", "im").
 api_none(python, "PIL/EpsImagePlugin.EpsImageFile", "load_end").
@@ -236,7 +266,9 @@ api_none(python, "PIL/FitsImagePlugin.FitsGzipDecoder", "pulls_fd").
 api_none(python, "PIL/FitsImagePlugin.FitsGzipDecoder", "setfd").
 api_none(python, "PIL/FitsImagePlugin.FitsGzipDecoder", "setimage").
 api_none(python, "PIL/FitsImagePlugin.FitsImageFile", "draft").
+api_none(python, "PIL/FitsImagePlugin.FitsImageFile", "get_format_mimetype").
 api_none(python, "PIL/FitsImagePlugin.FitsImageFile", "getbands").
+api_none(python, "PIL/FitsImagePlugin.FitsImageFile", "has_transparency_data").
 api_none(python, "PIL/FitsImagePlugin.FitsImageFile", "height").
 api_none(python, "PIL/FitsImagePlugin.FitsImageFile", "im").
 api_none(python, "PIL/FitsImagePlugin.FitsImageFile", "load_end").
@@ -252,7 +284,9 @@ api_none(python, "PIL/FliImagePlugin", "i16").
 api_none(python, "PIL/FliImagePlugin", "i32").
 api_none(python, "PIL/FliImagePlugin.DeferredError", "new").
 api_none(python, "PIL/FliImagePlugin.FliImageFile", "draft").
+api_none(python, "PIL/FliImagePlugin.FliImageFile", "get_format_mimetype").
 api_none(python, "PIL/FliImagePlugin.FliImageFile", "getbands").
+api_none(python, "PIL/FliImagePlugin.FliImageFile", "has_transparency_data").
 api_none(python, "PIL/FliImagePlugin.FliImageFile", "height").
 api_none(python, "PIL/FliImagePlugin.FliImageFile", "im").
 api_none(python, "PIL/FliImagePlugin.FliImageFile", "load_end").
@@ -265,7 +299,9 @@ api_none(python, "PIL/FliImagePlugin.FliImageFile", "width").
 api_none(python, "PIL/FontFile", "FontFile").
 api_none(python, "PIL/FpxImagePlugin", "i32").
 api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "draft").
+api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "get_format_mimetype").
 api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "getbands").
+api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "has_transparency_data").
 api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "height").
 api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "im").
 api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "load_end").
@@ -278,7 +314,9 @@ api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "verify").
 api_none(python, "PIL/FpxImagePlugin.FpxImageFile", "width").
 api_none(python, "PIL/FtexImagePlugin", "Format").
 api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "draft").
+api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "get_format_mimetype").
 api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "getbands").
+api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "has_transparency_data").
 api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "height").
 api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "im").
 api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "load_end").
@@ -292,7 +330,9 @@ api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "verify").
 api_none(python, "PIL/FtexImagePlugin.FtexImageFile", "width").
 api_none(python, "PIL/GbrImagePlugin", "i32").
 api_none(python, "PIL/GbrImagePlugin.GbrImageFile", "draft").
+api_none(python, "PIL/GbrImagePlugin.GbrImageFile", "get_format_mimetype").
 api_none(python, "PIL/GbrImagePlugin.GbrImageFile", "getbands").
+api_none(python, "PIL/GbrImagePlugin.GbrImageFile", "has_transparency_data").
 api_none(python, "PIL/GbrImagePlugin.GbrImageFile", "height").
 api_none(python, "PIL/GbrImagePlugin.GbrImageFile", "im").
 api_none(python, "PIL/GbrImagePlugin.GbrImageFile", "load_end").
@@ -307,7 +347,9 @@ api_none(python, "PIL/GdImageFile", "UnidentifiedImageError").
 api_none(python, "PIL/GdImageFile", "i16").
 api_none(python, "PIL/GdImageFile", "i32").
 api_none(python, "PIL/GdImageFile.GdImageFile", "draft").
+api_none(python, "PIL/GdImageFile.GdImageFile", "get_format_mimetype").
 api_none(python, "PIL/GdImageFile.GdImageFile", "getbands").
+api_none(python, "PIL/GdImageFile.GdImageFile", "has_transparency_data").
 api_none(python, "PIL/GdImageFile.GdImageFile", "height").
 api_none(python, "PIL/GdImageFile.GdImageFile", "im").
 api_none(python, "PIL/GdImageFile.GdImageFile", "load_end").
@@ -320,11 +362,15 @@ api_none(python, "PIL/GdImageFile.GdImageFile", "verify").
 api_none(python, "PIL/GdImageFile.GdImageFile", "width").
 api_none(python, "PIL/GifImagePlugin", "DeferredError").
 api_none(python, "PIL/GifImagePlugin", "LoadingStrategy").
+api_none(python, "PIL/GifImagePlugin", "get_interlace").
 api_none(python, "PIL/GifImagePlugin", "i16").
 api_none(python, "PIL/GifImagePlugin", "o16").
+api_none(python, "PIL/GifImagePlugin", "o8").
 api_none(python, "PIL/GifImagePlugin.DeferredError", "new").
 api_none(python, "PIL/GifImagePlugin.GifImageFile", "draft").
+api_none(python, "PIL/GifImagePlugin.GifImageFile", "get_format_mimetype").
 api_none(python, "PIL/GifImagePlugin.GifImageFile", "getbands").
+api_none(python, "PIL/GifImagePlugin.GifImageFile", "has_transparency_data").
 api_none(python, "PIL/GifImagePlugin.GifImageFile", "height").
 api_none(python, "PIL/GifImagePlugin.GifImageFile", "im").
 api_none(python, "PIL/GifImagePlugin.GifImageFile", "mode").
@@ -336,13 +382,16 @@ api_none(python, "PIL/GifImagePlugin.GifImageFile", "width").
 api_none(python, "PIL/GimpGradientFile", "GradientFile").
 api_none(python, "PIL/GimpGradientFile", "curved").
 api_none(python, "PIL/GimpGradientFile", "linear").
+api_none(python, "PIL/GimpGradientFile", "o8").
 api_none(python, "PIL/GimpGradientFile", "sine").
 api_none(python, "PIL/GimpGradientFile", "sphere_decreasing").
 api_none(python, "PIL/GimpGradientFile", "sphere_increasing").
 api_none(python, "PIL/GimpPaletteFile.GimpPaletteFile", "getpalette").
 api_none(python, "PIL/GribStubImagePlugin", "register_handler").
 api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "draft").
+api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "get_format_mimetype").
 api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "getbands").
+api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "has_transparency_data").
 api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "height").
 api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "im").
 api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "load_end").
@@ -355,7 +404,9 @@ api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "verify").
 api_none(python, "PIL/GribStubImagePlugin.GribStubImageFile", "width").
 api_none(python, "PIL/Hdf5StubImagePlugin", "register_handler").
 api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "draft").
+api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "get_format_mimetype").
 api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "getbands").
+api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "has_transparency_data").
 api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "height").
 api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "im").
 api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "load_end").
@@ -366,8 +417,11 @@ api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "size").
 api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "tell").
 api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "verify").
 api_none(python, "PIL/Hdf5StubImagePlugin.HDF5StubImageFile", "width").
+api_none(python, "PIL/IcnsImagePlugin.IcnsFile", "dataforsize").
 api_none(python, "PIL/IcnsImagePlugin.IcnsImageFile", "draft").
+api_none(python, "PIL/IcnsImagePlugin.IcnsImageFile", "get_format_mimetype").
 api_none(python, "PIL/IcnsImagePlugin.IcnsImageFile", "getbands").
+api_none(python, "PIL/IcnsImagePlugin.IcnsImageFile", "has_transparency_data").
 api_none(python, "PIL/IcnsImagePlugin.IcnsImageFile", "height").
 api_none(python, "PIL/IcnsImagePlugin.IcnsImageFile", "im").
 api_none(python, "PIL/IcnsImagePlugin.IcnsImageFile", "load_end").
@@ -383,10 +437,13 @@ api_none(python, "PIL/IcoImagePlugin", "i16").
 api_none(python, "PIL/IcoImagePlugin", "i32").
 api_none(python, "PIL/IcoImagePlugin", "o16").
 api_none(python, "PIL/IcoImagePlugin", "o32").
+api_none(python, "PIL/IcoImagePlugin", "o8").
 api_none(python, "PIL/IcoImagePlugin.IcoFile", "getentryindex").
 api_none(python, "PIL/IcoImagePlugin.IcoFile", "sizes").
 api_none(python, "PIL/IcoImagePlugin.IcoImageFile", "draft").
+api_none(python, "PIL/IcoImagePlugin.IcoImageFile", "get_format_mimetype").
 api_none(python, "PIL/IcoImagePlugin.IcoImageFile", "getbands").
+api_none(python, "PIL/IcoImagePlugin.IcoImageFile", "has_transparency_data").
 api_none(python, "PIL/IcoImagePlugin.IcoImageFile", "height").
 api_none(python, "PIL/IcoImagePlugin.IcoImageFile", "im").
 api_none(python, "PIL/IcoImagePlugin.IcoImageFile", "load_end").
@@ -401,7 +458,9 @@ api_none(python, "PIL/IcoImagePlugin.IcoImageFile", "width").
 api_none(python, "PIL/ImImagePlugin", "DeferredError").
 api_none(python, "PIL/ImImagePlugin.DeferredError", "new").
 api_none(python, "PIL/ImImagePlugin.ImImageFile", "draft").
+api_none(python, "PIL/ImImagePlugin.ImImageFile", "get_format_mimetype").
 api_none(python, "PIL/ImImagePlugin.ImImageFile", "getbands").
+api_none(python, "PIL/ImImagePlugin.ImImageFile", "has_transparency_data").
 api_none(python, "PIL/ImImagePlugin.ImImageFile", "height").
 api_none(python, "PIL/ImImagePlugin.ImImageFile", "im").
 api_none(python, "PIL/ImImagePlugin.ImImageFile", "is_animated").
@@ -452,6 +511,7 @@ api_none(python, "PIL/Image.DeferredError", "new").
 api_none(python, "PIL/Image.Exif", "hide_offsets").
 api_none(python, "PIL/Image.Image", "draft").
 api_none(python, "PIL/Image.Image", "getbands").
+api_none(python, "PIL/Image.Image", "has_transparency_data").
 api_none(python, "PIL/Image.Image", "height").
 api_none(python, "PIL/Image.Image", "im").
 api_none(python, "PIL/Image.Image", "mode").
@@ -485,7 +545,9 @@ api_none(python, "PIL/ImageFile", "StubHandler").
 api_none(python, "PIL/ImageFile", "is_path").
 api_none(python, "PIL/ImageFile.DeferredError", "new").
 api_none(python, "PIL/ImageFile.ImageFile", "draft").
+api_none(python, "PIL/ImageFile.ImageFile", "get_format_mimetype").
 api_none(python, "PIL/ImageFile.ImageFile", "getbands").
+api_none(python, "PIL/ImageFile.ImageFile", "has_transparency_data").
 api_none(python, "PIL/ImageFile.ImageFile", "height").
 api_none(python, "PIL/ImageFile.ImageFile", "im").
 api_none(python, "PIL/ImageFile.ImageFile", "load_end").
@@ -517,7 +579,9 @@ api_none(python, "PIL/ImageFile.PyEncoder", "setimage").
 api_none(python, "PIL/ImageFile.StubHandler", "load").
 api_none(python, "PIL/ImageFile.StubHandler", "open").
 api_none(python, "PIL/ImageFile.StubImageFile", "draft").
+api_none(python, "PIL/ImageFile.StubImageFile", "get_format_mimetype").
 api_none(python, "PIL/ImageFile.StubImageFile", "getbands").
+api_none(python, "PIL/ImageFile.StubImageFile", "has_transparency_data").
 api_none(python, "PIL/ImageFile.StubImageFile", "height").
 api_none(python, "PIL/ImageFile.StubImageFile", "im").
 api_none(python, "PIL/ImageFile.StubImageFile", "load_end").
@@ -550,8 +614,11 @@ api_none(python, "PIL/ImageFilter", "SHARPEN").
 api_none(python, "PIL/ImageFilter", "SMOOTH").
 api_none(python, "PIL/ImageFilter", "SMOOTH_MORE").
 api_none(python, "PIL/ImageFilter", "UnsharpMask").
+api_none(python, "PIL/ImageFilter.Color3DLUT", "filter").
 api_none(python, "PIL/ImageFilter.Filter", "filter").
+api_none(python, "PIL/ImageFilter.ModeFilter", "filter").
 api_none(python, "PIL/ImageFilter.MultibandFilter", "filter").
+api_none(python, "PIL/ImageFilter.UnsharpMask", "filter").
 api_none(python, "PIL/ImageFont", "Axis").
 api_none(python, "PIL/ImageFont", "BaseImageFont").
 api_none(python, "PIL/ImageFont", "DeferredError").
@@ -563,8 +630,13 @@ api_none(python, "PIL/ImageFont.BaseImageFont", "getbbox").
 api_none(python, "PIL/ImageFont.BaseImageFont", "getlength").
 api_none(python, "PIL/ImageFont.BaseImageFont", "getmask").
 api_none(python, "PIL/ImageFont.DeferredError", "new").
+api_none(python, "PIL/ImageFont.FreeTypeFont", "get_variation_axes").
+api_none(python, "PIL/ImageFont.FreeTypeFont", "getbbox").
 api_none(python, "PIL/ImageFont.FreeTypeFont", "getmetrics").
 api_none(python, "PIL/ImageFont.FreeTypeFont", "getname").
+api_none(python, "PIL/ImageFont.FreeTypeFont", "set_variation_by_axes").
+api_none(python, "PIL/ImageFont.ImageFont", "getbbox").
+api_none(python, "PIL/ImageFont.ImageFont", "getlength").
 api_none(python, "PIL/ImageMode", "ModeDescriptor").
 api_none(python, "PIL/ImageMode", "getmode").
 api_none(python, "PIL/ImageMorph", "LutBuilder").
@@ -649,17 +721,22 @@ api_none(python, "PIL/ImageTransform.QuadTransform", "getdata").
 api_none(python, "PIL/ImageTransform.Transform", "getdata").
 api_none(python, "PIL/ImageWin", "HDC").
 api_none(python, "PIL/ImageWin", "HWND").
+api_none(python, "PIL/ImageWin", "Window").
+api_none(python, "PIL/ImageWin.ImageWindow", "mainloop").
 api_none(python, "PIL/ImageWin.ImageWindow", "ui_handle_clear").
 api_none(python, "PIL/ImageWin.ImageWindow", "ui_handle_damage").
 api_none(python, "PIL/ImageWin.ImageWindow", "ui_handle_destroy").
 api_none(python, "PIL/ImageWin.ImageWindow", "ui_handle_resize").
+api_none(python, "PIL/ImageWin.Window", "mainloop").
 api_none(python, "PIL/ImageWin.Window", "ui_handle_clear").
 api_none(python, "PIL/ImageWin.Window", "ui_handle_damage").
 api_none(python, "PIL/ImageWin.Window", "ui_handle_destroy").
 api_none(python, "PIL/ImageWin.Window", "ui_handle_repair").
 api_none(python, "PIL/ImageWin.Window", "ui_handle_resize").
 api_none(python, "PIL/ImtImagePlugin.ImtImageFile", "draft").
+api_none(python, "PIL/ImtImagePlugin.ImtImageFile", "get_format_mimetype").
 api_none(python, "PIL/ImtImagePlugin.ImtImageFile", "getbands").
+api_none(python, "PIL/ImtImagePlugin.ImtImageFile", "has_transparency_data").
 api_none(python, "PIL/ImtImagePlugin.ImtImageFile", "height").
 api_none(python, "PIL/ImtImagePlugin.ImtImageFile", "im").
 api_none(python, "PIL/ImtImagePlugin.ImtImageFile", "load_end").
@@ -673,8 +750,10 @@ api_none(python, "PIL/ImtImagePlugin.ImtImageFile", "width").
 api_none(python, "PIL/IptcImagePlugin", "i16").
 api_none(python, "PIL/IptcImagePlugin", "i32").
 api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "draft").
+api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "get_format_mimetype").
 api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "getbands").
 api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "getint").
+api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "has_transparency_data").
 api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "height").
 api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "im").
 api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "load_end").
@@ -687,7 +766,9 @@ api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "verify").
 api_none(python, "PIL/IptcImagePlugin.IptcImageFile", "width").
 api_none(python, "PIL/Jpeg2KImagePlugin", "BoxReader").
 api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "draft").
+api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "get_format_mimetype").
 api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "getbands").
+api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "has_transparency_data").
 api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "height").
 api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "im").
 api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "load_end").
@@ -699,11 +780,15 @@ api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "size").
 api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "tell").
 api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "verify").
 api_none(python, "PIL/Jpeg2KImagePlugin.Jpeg2KImageFile", "width").
+api_none(python, "PIL/JpegImagePlugin", "get_sampling").
 api_none(python, "PIL/JpegImagePlugin", "i16").
 api_none(python, "PIL/JpegImagePlugin", "i32").
 api_none(python, "PIL/JpegImagePlugin", "o16").
+api_none(python, "PIL/JpegImagePlugin", "o8").
 api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "draft").
+api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "get_format_mimetype").
 api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "getbands").
+api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "has_transparency_data").
 api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "height").
 api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "im").
 api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "load_end").
@@ -715,7 +800,9 @@ api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "tell").
 api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "verify").
 api_none(python, "PIL/JpegImagePlugin.JpegImageFile", "width").
 api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "draft").
+api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "get_format_mimetype").
 api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "getbands").
+api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "has_transparency_data").
 api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "height").
 api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "im").
 api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "load_end").
@@ -726,7 +813,9 @@ api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "tell").
 api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "verify").
 api_none(python, "PIL/JpegImagePlugin.MpoImageFile", "width").
 api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "draft").
+api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "get_format_mimetype").
 api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "getbands").
+api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "has_transparency_data").
 api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "height").
 api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "im").
 api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "load_end").
@@ -738,7 +827,10 @@ api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "tell").
 api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "verify").
 api_none(python, "PIL/McIdasImagePlugin.McIdasImageFile", "width").
 api_none(python, "PIL/MicImagePlugin.MicImageFile", "draft").
+api_none(python, "PIL/MicImagePlugin.MicImageFile", "get_format_mimetype").
+api_none(python, "PIL/MicImagePlugin.MicImageFile", "get_photoshop_blocks").
 api_none(python, "PIL/MicImagePlugin.MicImageFile", "getbands").
+api_none(python, "PIL/MicImagePlugin.MicImageFile", "has_transparency_data").
 api_none(python, "PIL/MicImagePlugin.MicImageFile", "height").
 api_none(python, "PIL/MicImagePlugin.MicImageFile", "im").
 api_none(python, "PIL/MicImagePlugin.MicImageFile", "mode").
@@ -751,7 +843,9 @@ api_none(python, "PIL/MpegImagePlugin", "BitStream").
 api_none(python, "PIL/MpegImagePlugin", "SupportsRead").
 api_none(python, "PIL/MpegImagePlugin", "i8").
 api_none(python, "PIL/MpegImagePlugin.MpegImageFile", "draft").
+api_none(python, "PIL/MpegImagePlugin.MpegImageFile", "get_format_mimetype").
 api_none(python, "PIL/MpegImagePlugin.MpegImageFile", "getbands").
+api_none(python, "PIL/MpegImagePlugin.MpegImageFile", "has_transparency_data").
 api_none(python, "PIL/MpegImagePlugin.MpegImageFile", "height").
 api_none(python, "PIL/MpegImagePlugin.MpegImageFile", "im").
 api_none(python, "PIL/MpegImagePlugin.MpegImageFile", "load_end").
@@ -767,7 +861,9 @@ api_none(python, "PIL/MpoImagePlugin", "DeferredError").
 api_none(python, "PIL/MpoImagePlugin", "o32le").
 api_none(python, "PIL/MpoImagePlugin.DeferredError", "new").
 api_none(python, "PIL/MpoImagePlugin.MpoImageFile", "draft").
+api_none(python, "PIL/MpoImagePlugin.MpoImageFile", "get_format_mimetype").
 api_none(python, "PIL/MpoImagePlugin.MpoImageFile", "getbands").
+api_none(python, "PIL/MpoImagePlugin.MpoImageFile", "has_transparency_data").
 api_none(python, "PIL/MpoImagePlugin.MpoImageFile", "height").
 api_none(python, "PIL/MpoImagePlugin.MpoImageFile", "im").
 api_none(python, "PIL/MpoImagePlugin.MpoImageFile", "load_end").
@@ -786,7 +882,9 @@ api_none(python, "PIL/MspImagePlugin.MspDecoder", "pulls_fd").
 api_none(python, "PIL/MspImagePlugin.MspDecoder", "setfd").
 api_none(python, "PIL/MspImagePlugin.MspDecoder", "setimage").
 api_none(python, "PIL/MspImagePlugin.MspImageFile", "draft").
+api_none(python, "PIL/MspImagePlugin.MspImageFile", "get_format_mimetype").
 api_none(python, "PIL/MspImagePlugin.MspImageFile", "getbands").
+api_none(python, "PIL/MspImagePlugin.MspImageFile", "has_transparency_data").
 api_none(python, "PIL/MspImagePlugin.MspImageFile", "height").
 api_none(python, "PIL/MspImagePlugin.MspImageFile", "im").
 api_none(python, "PIL/MspImagePlugin.MspImageFile", "load_end").
@@ -797,10 +895,14 @@ api_none(python, "PIL/MspImagePlugin.MspImageFile", "size").
 api_none(python, "PIL/MspImagePlugin.MspImageFile", "tell").
 api_none(python, "PIL/MspImagePlugin.MspImageFile", "verify").
 api_none(python, "PIL/MspImagePlugin.MspImageFile", "width").
+api_none(python, "PIL/PaletteFile", "o8").
 api_none(python, "PIL/PaletteFile.PaletteFile", "getpalette").
 api_none(python, "PIL/PalmImagePlugin", "o16b").
+api_none(python, "PIL/PalmImagePlugin", "o8").
 api_none(python, "PIL/PcdImagePlugin.PcdImageFile", "draft").
+api_none(python, "PIL/PcdImagePlugin.PcdImageFile", "get_format_mimetype").
 api_none(python, "PIL/PcdImagePlugin.PcdImageFile", "getbands").
+api_none(python, "PIL/PcdImagePlugin.PcdImageFile", "has_transparency_data").
 api_none(python, "PIL/PcdImagePlugin.PcdImageFile", "height").
 api_none(python, "PIL/PcdImagePlugin.PcdImageFile", "im").
 api_none(python, "PIL/PcdImagePlugin.PcdImageFile", "mode").
@@ -818,8 +920,11 @@ api_none(python, "PIL/PcfFontFile", "l32").
 api_none(python, "PIL/PcfFontFile", "sz").
 api_none(python, "PIL/PcxImagePlugin", "i16").
 api_none(python, "PIL/PcxImagePlugin", "o16").
+api_none(python, "PIL/PcxImagePlugin", "o8").
 api_none(python, "PIL/PcxImagePlugin.PcxImageFile", "draft").
+api_none(python, "PIL/PcxImagePlugin.PcxImageFile", "get_format_mimetype").
 api_none(python, "PIL/PcxImagePlugin.PcxImageFile", "getbands").
+api_none(python, "PIL/PcxImagePlugin.PcxImageFile", "has_transparency_data").
 api_none(python, "PIL/PcxImagePlugin.PcxImageFile", "height").
 api_none(python, "PIL/PcxImagePlugin.PcxImageFile", "im").
 api_none(python, "PIL/PcxImagePlugin.PcxImageFile", "load_end").
@@ -841,11 +946,14 @@ api_none(python, "PIL/PdfParser", "XrefTable").
 api_none(python, "PIL/PdfParser", "check_format_condition").
 api_none(python, "PIL/PdfParser", "encode_text").
 api_none(python, "PIL/PdfParser.PdfParser", "del_root").
+api_none(python, "PIL/PdfParser.PdfParser", "get_literal_string").
 api_none(python, "PIL/PdfParser.PdfParser", "next_object_id").
 api_none(python, "PIL/PdfParser.PdfParser", "seek_end").
 api_none(python, "PIL/PixarImagePlugin", "i16").
 api_none(python, "PIL/PixarImagePlugin.PixarImageFile", "draft").
+api_none(python, "PIL/PixarImagePlugin.PixarImageFile", "get_format_mimetype").
 api_none(python, "PIL/PixarImagePlugin.PixarImageFile", "getbands").
+api_none(python, "PIL/PixarImagePlugin.PixarImageFile", "has_transparency_data").
 api_none(python, "PIL/PixarImagePlugin.PixarImageFile", "height").
 api_none(python, "PIL/PixarImagePlugin.PixarImageFile", "im").
 api_none(python, "PIL/PixarImagePlugin.PixarImageFile", "load_end").
@@ -867,10 +975,13 @@ api_none(python, "PIL/PngImagePlugin", "i32").
 api_none(python, "PIL/PngImagePlugin", "iTXt").
 api_none(python, "PIL/PngImagePlugin", "o16").
 api_none(python, "PIL/PngImagePlugin", "o32").
+api_none(python, "PIL/PngImagePlugin", "o8").
 api_none(python, "PIL/PngImagePlugin.ChunkStream", "close").
 api_none(python, "PIL/PngImagePlugin.DeferredError", "new").
 api_none(python, "PIL/PngImagePlugin.PngImageFile", "draft").
+api_none(python, "PIL/PngImagePlugin.PngImageFile", "get_format_mimetype").
 api_none(python, "PIL/PngImagePlugin.PngImageFile", "getbands").
+api_none(python, "PIL/PngImagePlugin.PngImageFile", "has_transparency_data").
 api_none(python, "PIL/PngImagePlugin.PngImageFile", "height").
 api_none(python, "PIL/PngImagePlugin.PngImageFile", "im").
 api_none(python, "PIL/PngImagePlugin.PngImageFile", "mode").
@@ -886,13 +997,16 @@ api_none(python, "PIL/PpmImagePlugin", "PpmDecoder").
 api_none(python, "PIL/PpmImagePlugin", "PpmPlainDecoder").
 api_none(python, "PIL/PpmImagePlugin", "i16").
 api_none(python, "PIL/PpmImagePlugin", "o32").
+api_none(python, "PIL/PpmImagePlugin", "o8").
 api_none(python, "PIL/PpmImagePlugin.PpmDecoder", "cleanup").
 api_none(python, "PIL/PpmImagePlugin.PpmDecoder", "init").
 api_none(python, "PIL/PpmImagePlugin.PpmDecoder", "pulls_fd").
 api_none(python, "PIL/PpmImagePlugin.PpmDecoder", "setfd").
 api_none(python, "PIL/PpmImagePlugin.PpmDecoder", "setimage").
 api_none(python, "PIL/PpmImagePlugin.PpmImageFile", "draft").
+api_none(python, "PIL/PpmImagePlugin.PpmImageFile", "get_format_mimetype").
 api_none(python, "PIL/PpmImagePlugin.PpmImageFile", "getbands").
+api_none(python, "PIL/PpmImagePlugin.PpmImageFile", "has_transparency_data").
 api_none(python, "PIL/PpmImagePlugin.PpmImageFile", "height").
 api_none(python, "PIL/PpmImagePlugin.PpmImageFile", "im").
 api_none(python, "PIL/PpmImagePlugin.PpmImageFile", "load_end").
@@ -916,7 +1030,9 @@ api_none(python, "PIL/PsdImagePlugin", "si16").
 api_none(python, "PIL/PsdImagePlugin", "si32").
 api_none(python, "PIL/PsdImagePlugin.DeferredError", "new").
 api_none(python, "PIL/PsdImagePlugin.PsdImageFile", "draft").
+api_none(python, "PIL/PsdImagePlugin.PsdImageFile", "get_format_mimetype").
 api_none(python, "PIL/PsdImagePlugin.PsdImageFile", "getbands").
+api_none(python, "PIL/PsdImagePlugin.PsdImageFile", "has_transparency_data").
 api_none(python, "PIL/PsdImagePlugin.PsdImageFile", "height").
 api_none(python, "PIL/PsdImagePlugin.PsdImageFile", "im").
 api_none(python, "PIL/PsdImagePlugin.PsdImageFile", "is_animated").
@@ -933,6 +1049,7 @@ api_none(python, "PIL/QoiImagePlugin", "QoiDecoder").
 api_none(python, "PIL/QoiImagePlugin", "QoiEncoder").
 api_none(python, "PIL/QoiImagePlugin", "i32").
 api_none(python, "PIL/QoiImagePlugin", "o32").
+api_none(python, "PIL/QoiImagePlugin", "o8").
 api_none(python, "PIL/QoiImagePlugin.QoiDecoder", "cleanup").
 api_none(python, "PIL/QoiImagePlugin.QoiDecoder", "init").
 api_none(python, "PIL/QoiImagePlugin.QoiDecoder", "pulls_fd").
@@ -944,7 +1061,9 @@ api_none(python, "PIL/QoiImagePlugin.QoiEncoder", "pushes_fd").
 api_none(python, "PIL/QoiImagePlugin.QoiEncoder", "setfd").
 api_none(python, "PIL/QoiImagePlugin.QoiEncoder", "setimage").
 api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "draft").
+api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "get_format_mimetype").
 api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "getbands").
+api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "has_transparency_data").
 api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "height").
 api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "im").
 api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "load_end").
@@ -957,13 +1076,16 @@ api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "verify").
 api_none(python, "PIL/QoiImagePlugin.QoiImageFile", "width").
 api_none(python, "PIL/SgiImagePlugin", "SGI16Decoder").
 api_none(python, "PIL/SgiImagePlugin", "i16").
+api_none(python, "PIL/SgiImagePlugin", "o8").
 api_none(python, "PIL/SgiImagePlugin.SGI16Decoder", "cleanup").
 api_none(python, "PIL/SgiImagePlugin.SGI16Decoder", "init").
 api_none(python, "PIL/SgiImagePlugin.SGI16Decoder", "pulls_fd").
 api_none(python, "PIL/SgiImagePlugin.SGI16Decoder", "setfd").
 api_none(python, "PIL/SgiImagePlugin.SGI16Decoder", "setimage").
 api_none(python, "PIL/SgiImagePlugin.SgiImageFile", "draft").
+api_none(python, "PIL/SgiImagePlugin.SgiImageFile", "get_format_mimetype").
 api_none(python, "PIL/SgiImagePlugin.SgiImageFile", "getbands").
+api_none(python, "PIL/SgiImagePlugin.SgiImageFile", "has_transparency_data").
 api_none(python, "PIL/SgiImagePlugin.SgiImageFile", "height").
 api_none(python, "PIL/SgiImagePlugin.SgiImageFile", "im").
 api_none(python, "PIL/SgiImagePlugin.SgiImageFile", "load_end").
@@ -979,7 +1101,9 @@ api_none(python, "PIL/SpiderImagePlugin", "isInt").
 api_none(python, "PIL/SpiderImagePlugin", "isSpiderHeader").
 api_none(python, "PIL/SpiderImagePlugin.DeferredError", "new").
 api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "draft").
+api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "get_format_mimetype").
 api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "getbands").
+api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "has_transparency_data").
 api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "height").
 api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "im").
 api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "load_end").
@@ -991,7 +1115,9 @@ api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "verify").
 api_none(python, "PIL/SpiderImagePlugin.SpiderImageFile", "width").
 api_none(python, "PIL/SunImagePlugin", "i32").
 api_none(python, "PIL/SunImagePlugin.SunImageFile", "draft").
+api_none(python, "PIL/SunImagePlugin.SunImageFile", "get_format_mimetype").
 api_none(python, "PIL/SunImagePlugin.SunImageFile", "getbands").
+api_none(python, "PIL/SunImagePlugin.SunImageFile", "has_transparency_data").
 api_none(python, "PIL/SunImagePlugin.SunImageFile", "height").
 api_none(python, "PIL/SunImagePlugin.SunImageFile", "im").
 api_none(python, "PIL/SunImagePlugin.SunImageFile", "load_end").
@@ -1005,8 +1131,11 @@ api_none(python, "PIL/SunImagePlugin.SunImageFile", "width").
 api_none(python, "PIL/TgaImagePlugin", "i16").
 api_none(python, "PIL/TgaImagePlugin", "i32").
 api_none(python, "PIL/TgaImagePlugin", "o16").
+api_none(python, "PIL/TgaImagePlugin", "o8").
 api_none(python, "PIL/TgaImagePlugin.TgaImageFile", "draft").
+api_none(python, "PIL/TgaImagePlugin.TgaImageFile", "get_format_mimetype").
 api_none(python, "PIL/TgaImagePlugin.TgaImageFile", "getbands").
+api_none(python, "PIL/TgaImagePlugin.TgaImageFile", "has_transparency_data").
 api_none(python, "PIL/TgaImagePlugin.TgaImageFile", "height").
 api_none(python, "PIL/TgaImagePlugin.TgaImageFile", "im").
 api_none(python, "PIL/TgaImagePlugin.TgaImageFile", "mode").
@@ -1036,9 +1165,12 @@ api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "load_rational").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "load_signed_rational").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "load_string").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "load_undefined").
+api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "named").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "reset").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "to_v2").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "write_byte").
+api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "write_rational").
+api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "write_signed_rational").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "write_string").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v1", "write_undefined").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "legacy_api").
@@ -1047,12 +1179,18 @@ api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "load_rational").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "load_signed_rational").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "load_string").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "load_undefined").
+api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "named").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "reset").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "write_byte").
+api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "write_rational").
+api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "write_signed_rational").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "write_string").
 api_none(python, "PIL/TiffImagePlugin.ImageFileDirectory_v2", "write_undefined").
 api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "draft").
+api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "get_format_mimetype").
+api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "get_photoshop_blocks").
 api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "getbands").
+api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "has_transparency_data").
 api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "height").
 api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "im").
 api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "mode").
@@ -1062,9 +1200,13 @@ api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "tell").
 api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "verify").
 api_none(python, "PIL/TiffImagePlugin.TiffImageFile", "width").
 api_none(python, "PIL/TiffTags", "TagInfo").
+api_none(python, "PIL/TiffTags", "lookup").
+api_none(python, "PIL/TiffTags.TagInfo", "cvt_enum").
 api_none(python, "PIL/WalImageFile", "i32").
 api_none(python, "PIL/WalImageFile.WalImageFile", "draft").
+api_none(python, "PIL/WalImageFile.WalImageFile", "get_format_mimetype").
 api_none(python, "PIL/WalImageFile.WalImageFile", "getbands").
+api_none(python, "PIL/WalImageFile.WalImageFile", "has_transparency_data").
 api_none(python, "PIL/WalImageFile.WalImageFile", "height").
 api_none(python, "PIL/WalImageFile.WalImageFile", "im").
 api_none(python, "PIL/WalImageFile.WalImageFile", "load_end").
@@ -1078,13 +1220,16 @@ api_none(python, "PIL/WalImageFile.WalImageFile", "width").
 api_none(python, "PIL/WebPImagePlugin", "i16").
 api_none(python, "PIL/WebPImagePlugin", "i32").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "draft").
+api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "get_format_mimetype").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "getbands").
+api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "has_transparency_data").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "height").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "im").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "load_end").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "load_seek").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "mode").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "readonly").
+api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "seek").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "size").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "tell").
 api_none(python, "PIL/WebPImagePlugin.WebPImageFile", "verify").
@@ -1095,7 +1240,9 @@ api_none(python, "PIL/WmfImagePlugin", "short").
 api_none(python, "PIL/WmfImagePlugin", "word").
 api_none(python, "PIL/WmfImagePlugin.WmfHandler", "open").
 api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "draft").
+api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "get_format_mimetype").
 api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "getbands").
+api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "has_transparency_data").
 api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "height").
 api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "im").
 api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "load_end").
@@ -1106,8 +1253,11 @@ api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "size").
 api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "tell").
 api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "verify").
 api_none(python, "PIL/WmfImagePlugin.WmfStubImageFile", "width").
+api_none(python, "PIL/XVThumbImagePlugin", "o8").
 api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "draft").
+api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "get_format_mimetype").
 api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "getbands").
+api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "has_transparency_data").
 api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "height").
 api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "im").
 api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "load_end").
@@ -1119,7 +1269,9 @@ api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "tell").
 api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "verify").
 api_none(python, "PIL/XVThumbImagePlugin.XVThumbImageFile", "width").
 api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "draft").
+api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "get_format_mimetype").
 api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "getbands").
+api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "has_transparency_data").
 api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "height").
 api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "im").
 api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "load_end").
@@ -1131,13 +1283,16 @@ api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "tell").
 api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "verify").
 api_none(python, "PIL/XbmImagePlugin.XbmImageFile", "width").
 api_none(python, "PIL/XpmImagePlugin", "XpmDecoder").
+api_none(python, "PIL/XpmImagePlugin", "o8").
 api_none(python, "PIL/XpmImagePlugin.XpmDecoder", "cleanup").
 api_none(python, "PIL/XpmImagePlugin.XpmDecoder", "init").
 api_none(python, "PIL/XpmImagePlugin.XpmDecoder", "pulls_fd").
 api_none(python, "PIL/XpmImagePlugin.XpmDecoder", "setfd").
 api_none(python, "PIL/XpmImagePlugin.XpmDecoder", "setimage").
 api_none(python, "PIL/XpmImagePlugin.XpmImageFile", "draft").
+api_none(python, "PIL/XpmImagePlugin.XpmImageFile", "get_format_mimetype").
 api_none(python, "PIL/XpmImagePlugin.XpmImageFile", "getbands").
+api_none(python, "PIL/XpmImagePlugin.XpmImageFile", "has_transparency_data").
 api_none(python, "PIL/XpmImagePlugin.XpmImageFile", "height").
 api_none(python, "PIL/XpmImagePlugin.XpmImageFile", "im").
 api_none(python, "PIL/XpmImagePlugin.XpmImageFile", "load_end").
