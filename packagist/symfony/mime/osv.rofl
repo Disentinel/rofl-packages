@@ -1,0 +1,20 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "symfony/mime", "8.2.1", 3, 20261213).
+advisory(packagist, "symfony/mime", "GHSA-qpmx-3rfj-7rhv", high, "Symfony has Email Header / SMTP Command Injection via CRLF in Symfony\\Component\\Mime\\Address").
+advisory_alias("GHSA-qpmx-3rfj-7rhv", "CVE-2026-45067").
+advisory_range("GHSA-qpmx-3rfj-7rhv", "symfony/mime", "0", "5.4.52").
+advisory_range("GHSA-qpmx-3rfj-7rhv", "symfony/mime", "6.0.0", "6.4.40").
+advisory_range("GHSA-qpmx-3rfj-7rhv", "symfony/mime", "7.0.0", "7.4.12").
+advisory_range("GHSA-qpmx-3rfj-7rhv", "symfony/mime", "8.0.0", "8.0.12").
+advisory(packagist, "symfony/mime", "GHSA-vqc8-7275-q272", moderate, "Symfony has Email Header Injection via Non-Token Characters in Mime Parameter Names").
+advisory_alias("GHSA-vqc8-7275-q272", "CVE-2026-45070").
+advisory_range("GHSA-vqc8-7275-q272", "symfony/mime", "0", "5.4.52").
+advisory_range("GHSA-vqc8-7275-q272", "symfony/mime", "6.0.0", "6.4.40").
+advisory_range("GHSA-vqc8-7275-q272", "symfony/mime", "7.0.0", "7.4.12").
+advisory_range("GHSA-vqc8-7275-q272", "symfony/mime", "8.0.0", "8.0.12").
+advisory(packagist, "symfony/mime", "GHSA-xhh6-956q-4q69", high, "Argument injection in a MimeTypeGuesser in Symfony").
+advisory_alias("GHSA-xhh6-956q-4q69", "CVE-2019-18888").
+advisory_range("GHSA-xhh6-956q-4q69", "symfony/mime", "4.3.0", "4.3.8").

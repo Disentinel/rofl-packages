@@ -1,0 +1,32 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read theseer/tokenizer 2.0.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "theseer/tokenizer", "2.0.1", "theseer/tokenizer 2.0.1 7989e43bf381af0eac72e4f0ca5bcbfa81658be4", 23, 18, 20261213).
+pkg_module(packagist, "theseer/tokenizer", "2.0.1", "TheSeer/Tokenizer").
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "Iterator", "current", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "PhpToken", "tokenize", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "endDocument", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "endElement", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "openMemory", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "outputMemory", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "setIndent", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "startDocument", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "startElement", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "writeAttribute", 1).
+pkg_open_at(packagist, "theseer/tokenizer", "2.0.1", "XMLWriter", "writeRaw", 1).
+pkg_unplaced_at(packagist, "theseer/tokenizer", "2.0.1", "src/TokenCollection.php:18", 1).
+pkg_unplaced_at(packagist, "theseer/tokenizer", "2.0.1", "src/XMLSerializer.php:47", 1).
+pkg_unplaced_at(packagist, "theseer/tokenizer", "2.0.1", "src/XMLSerializer.php:55", 1).
+pkg_unplaced_at(packagist, "theseer/tokenizer", "2.0.1", "src/XMLSerializer.php:58", 1).
+pkg_unplaced_at(packagist, "theseer/tokenizer", "2.0.1", "src/XMLSerializer.php:68", 1).
+pkg_unplaced_at(packagist, "theseer/tokenizer", "2.0.1", "src/XMLSerializer.php:72", 1).
+pkg_via(packagist, "theseer/tokenizer", "2.0.1", "src/Tokenizer.php:Tokenizer.fillBlanks", 1).
+pkg_via(packagist, "theseer/tokenizer", "2.0.1", "src/XMLSerializer.php:XMLSerializer.appendToWriter", 1).
+pkg_via(packagist, "theseer/tokenizer", "2.0.1", "src/XMLSerializer.php:XMLSerializer.toXML", 1).

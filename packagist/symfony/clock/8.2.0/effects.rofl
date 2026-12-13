@@ -1,0 +1,18 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/clock 8.2.0 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Symfony/Component/Clock", "MonotonicClock", clock).
+api_effect(php, "Symfony/Component/Clock", "MonotonicClock", env_read).
+api_effect(php, "Symfony/Component/Clock", "NativeClock", env_read).
+api_effect(php, "Symfony/Component/Clock.Clock", "get", env_read).
+api_effect(php, "Symfony/Component/Clock.MonotonicClock", "sleep", sleep).
+api_effect(php, "Symfony/Component/Clock.NativeClock", "sleep", sleep).
+api_none(php, "Symfony/Component/Clock", "Clock").
+api_none(php, "Symfony/Component/Clock.Clock", "set").
+api_none(php, "Symfony/Component/Clock.Clock", "withTimeZone").
+api_none(php, "Symfony/Component/Clock.MockClock", "now").
+api_none(php, "Symfony/Component/Clock.MonotonicClock", "withTimeZone").
+api_none(php, "Symfony/Component/Clock.NativeClock", "getTimezone").
+api_none(php, "Symfony/Component/Clock.NativeClock", "withTimeZone").

@@ -1,0 +1,235 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/var-dumper 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/var-dumper", "8.2.1", "symfony/var-dumper v8.2.1 83dab7c8b27fd78a4394c5ae91411003bf9a5252", 312, 192, 20261213).
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper/Caster").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper/Cloner").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper/Command").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper/Command/Descriptor").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper/Dumper").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper/Dumper/ContextProvider").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper/Exception").
+pkg_module(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper/Server").
+pkg_namespace(packagist, "symfony/var-dumper", "8.2.1", "Symfony/Component/VarDumper").
+pkg_depends(packagist, "symfony/var-dumper", "8.2.1", "symfony/polyfill-mbstring").
+pkg_derived_with(packagist, "symfony/var-dumper", "8.2.1", "symfony/polyfill-mbstring/1.44.1/effects.rofl").
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPConnection", "getHost", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPConnection", "getLogin", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPConnection", "getPassword", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPConnection", "getPort", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPConnection", "getReadTimeout", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPConnection", "getTimeout", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPConnection", "getVhost", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPConnection", "isConnected", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getAppId", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getBody", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getContentEncoding", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getContentType", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getCorrelationId", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getDeliveryMode", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getDeliveryTag", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getExchangeName", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getExpiration", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getHeaders", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getMessageId", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getPriority", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getReplyTo", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getRoutingKey", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getTimeStamp", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getType", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "getUserId", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPEnvelope", "isRedelivery", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPExchange", "getArguments", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPExchange", "getChannel", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPExchange", "getConnection", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPExchange", "getFlags", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPExchange", "getName", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPExchange", "getType", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPQueue", "getArguments", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPQueue", "getChannel", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPQueue", "getConnection", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPQueue", "getFlags", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "AMQPQueue", "getName", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "BrokerMetadata", "getHost", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "BrokerMetadata", "getId", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "BrokerMetadata", "getPort", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Collection", "capacity", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Collection", "count", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Collection", "toArray", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "CompletionInput", "mustSuggestOptionValuesFor", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "CompletionSuggestions", "suggestValues", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Conf", "dump", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "DateTimeInterface", "getTimezone", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "HTMLDocument", "saveHTML", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "ImageInterface", "get", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "ImageInterface", "getSize", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "getFirstDayOfWeek", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "getMinimalDaysInFirstWeek", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "getRepeatedWallTimeOption", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "getSkippedWallTimeOption", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "getTime", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "getTimeZone", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "getType", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "inDaylightTime", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlCalendar", "isLenient", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlDateFormatter", "getCalendar", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlDateFormatter", "getCalendarObject", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlDateFormatter", "getDateType", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlDateFormatter", "getLocale", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlDateFormatter", "getPattern", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlDateFormatter", "getTimeType", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlDateFormatter", "getTimeZone", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlDateFormatter", "getTimeZoneId", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlTimeZone", "getDSTSavings", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlTimeZone", "getDisplayName", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlTimeZone", "getID", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlTimeZone", "getRawOffset", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "IntlTimeZone", "useDaylightTime", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "KafkaConsumer", "getAssignment", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "KafkaConsumer", "getSubscription", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Memcached", "getServerList", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Message", "errstr", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "MessageFormatter", "getLocale", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "MessageFormatter", "getPattern", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "NumberFormatter", "getAttribute", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "NumberFormatter", "getLocale", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "NumberFormatter", "getPattern", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "NumberFormatter", "getSymbol", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "NumberFormatter", "getTextAttribute", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "OuterIterator", "getInnerIterator", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "OutputInterface", "isDecorated", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "OutputInterface", "writeln", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Pair", "toArray", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "PartitionMetadata", "getErr", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "PartitionMetadata", "getId", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "PartitionMetadata", "getLeader", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RdKafka", "getOutQLen", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RedisArray", "_function", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RedisArray", "_hosts", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RedisArray", "getLastError", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RedisCluster", "_masters", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RedisCluster", "_redir", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RedisCluster", "getLastError", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RedisCluster", "getMode", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "RedisCluster", "getOption", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "ReflectionGenerator", "isStatic", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "ReflectionType", "getName", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "ReflectionType", "isBuiltin", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "SQLite3Result", "columnName", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "SQLite3Result", "numColumns", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "SplFileInfo", "isReadable", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Topic", "getName", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "TopicConf", "dump", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "TopicMetadata", "getPartitions", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "TopicMetadata", "getTopic", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "TopicPartition", "getOffset", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "TopicPartition", "getPartition", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "TopicPartition", "getTopic", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Ulid", "getDateTime", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Ulid", "toBase58", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Ulid", "toRfc4122", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Uuid", "getDateTime", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Uuid", "toBase32", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "Uuid", "toBase58", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "XMLDocument", "saveXML", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "XMLReader", "getParserProperty", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "\\constant", "", 2).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "dba_list", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "gmp_strval", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "imageistruecolor", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "imagesx", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "imagesy", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_affected_rows", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_client_encoding", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_connection_busy", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_connection_status", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_dbname", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_field_is_null", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_field_name", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_field_prtlen", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_field_size", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_field_table", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_field_type", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_field_type_oid", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_get_pid", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_host", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_last_error", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_last_notice", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_last_oid", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_lo_tell", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_num_fields", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_num_rows", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_options", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_parameter_status", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_port", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_result_error_field", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_result_status", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_transaction_status", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "pg_version", "", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "unserialize", "getDebugInfo", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "unserialize", "getSource", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "unserialize", "getSourceContext", 1).
+pkg_open_at(packagist, "symfony/var-dumper", "8.2.1", "unserialize", "getTemplateName", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Caster/ClassDumpStub.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Caster/RedisCaster.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Caster/ReflectionCaster.php:364", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Caster/SplCaster.php:121", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Caster/SplCaster.php:168", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Caster/SymfonyCaster.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Cloner/AbstractCloner.php:326", 2).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Cloner/Data.php:103", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Cloner/Data.php:275", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Cloner/Stub.php:66", 17).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Command/Descriptor/CliDescriptor.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Command/Descriptor/CliDescriptor.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Command/Descriptor/CliDescriptor.php:76", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Command/Descriptor/HtmlDescriptor.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Command/Descriptor/HtmlDescriptor.php:87", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Command/ServerDumpCommand.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Dumper/ContextualizedDumper.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Dumper/ContextualizedDumper.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Dumper/ServerDumper.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Exception/ThrowingCasterException.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/var-dumper", "8.2.1", "Server/Connection.php:60", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ArgsStub.php:ArgsStub.__construct", 4).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ArgsStub.php:ArgsStub.getParameters", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ClassDumpStub.php:ClassDumpStub.__construct", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ClassStub.php:ClassStub.__construct", 9).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ClassStub.php:ClassStub.wrapCallable", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/CutArrayStub.php:CutArrayStub.__construct", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/CutStub.php:CutStub.__construct", 10).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/DOMCaster.php:DOMCaster.castDom", 3).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/DateCaster.php:DateCaster.toTimestamp", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ExceptionCaster.php:ExceptionCaster.castFrameStub", 2).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ExceptionCaster.php:ExceptionCaster.extractSource", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/FFICaster.php:FFICaster.castFFIFunction", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/FFICaster.php:FFICaster.castFFIPointer", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/FFICaster.php:FFICaster.castFFIStructLike", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/MemcachedCaster.php:MemcachedCaster.getNonDefaultOptions", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ReflectionCaster.php:ReflectionCaster.addAttributes", 5).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ReflectionCaster.php:ReflectionCaster.addExtra", 3).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ReflectionCaster.php:ReflectionCaster.addMap", 7).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ReflectionCaster.php:ReflectionCaster.castClosure", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ReflectionCaster.php:ReflectionCaster.castFunctionAbstract", 2).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ReflectionCaster.php:ReflectionCaster.castReflectionGenerator", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/ReflectionCaster.php:ReflectionCaster.getSignature", 2).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Caster/SplCaster.php:SplCaster.castSplArray", 2).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Cloner/AbstractCloner.php:AbstractCloner.cloneVar", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Cloner/Data.php:Data.dump", 2).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Cloner/Data.php:Data.dumpItem", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Cloner/Data.php:Data.getValue", 3).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Command/ServerDumpCommand.php:ServerDumpCommand.__construct", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Dumper/AbstractDumper.php:AbstractDumper.dump", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Dumper/ContextProvider/SourceContextProvider.php:SourceContextProvider.htmlEncode", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "Server/Connection.php:Connection.write", 1).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "VarDumper.php:VarDumper.dump", 2).
+pkg_via(packagist, "symfony/var-dumper", "8.2.1", "VarDumper.php:VarDumper.register", 1).

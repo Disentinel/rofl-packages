@@ -1,0 +1,58 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "league/commonmark", "2.10.12", 18, 20261213).
+advisory(packagist, "league/commonmark", "GHSA-29pj-957v-52mc", moderate, "league/commonmark: AttributesExtension href/src unsafe-link filter bypass via embedded control bytes").
+advisory_alias("GHSA-29pj-957v-52mc", "CVE-2026-71478").
+advisory_range("GHSA-29pj-957v-52mc", "league/commonmark", "1.5.0", "2.9.0").
+advisory(packagist, "league/commonmark", "GHSA-2q4p-g7hv-5rgv", high, "league/commonmark: Quadratic-time denial of service when parsing crafted Markdown").
+advisory_alias("GHSA-2q4p-g7hv-5rgv", "CVE-2026-71488").
+advisory_range("GHSA-2q4p-g7hv-5rgv", "league/commonmark", "0.6.0", "2.9.0").
+advisory(packagist, "league/commonmark", "GHSA-3527-qv2q-pfvx", moderate, "league/commonmark contains a XSS vulnerability in Attributes extension").
+advisory_alias("GHSA-3527-qv2q-pfvx", "CVE-2025-46734").
+advisory_range("GHSA-3527-qv2q-pfvx", "league/commonmark", "1.5.0", "2.7.0").
+advisory(packagist, "league/commonmark", "GHSA-3q6v-r5mr-hxv8", high, "league/commonmark: Quadratic-time denial of service in the GitHub Flavored Markdown Table extension block-start scan").
+advisory_alias("GHSA-3q6v-r5mr-hxv8", "CVE-2026-105830").
+advisory_range("GHSA-3q6v-r5mr-hxv8", "league/commonmark", "2.0.0", "2.10.2").
+advisory(packagist, "league/commonmark", "GHSA-3v43-877x-qgmq", moderate, "Moderate severity vulnerability that affects league/commonmark").
+advisory_alias("GHSA-3v43-877x-qgmq", "CVE-2019-10010").
+advisory_range("GHSA-3v43-877x-qgmq", "league/commonmark", "0", "0.18.3").
+advisory(packagist, "league/commonmark", "GHSA-4v6x-c7xx-hw9f", moderate, "CommonMark has DisallowedRawHtml extension bypass via whitespace in HTML tag names").
+advisory_alias("GHSA-4v6x-c7xx-hw9f", "CVE-2026-30838").
+advisory_range("GHSA-4v6x-c7xx-hw9f", "league/commonmark", "2.0.0", "2.8.1").
+advisory(packagist, "league/commonmark", "GHSA-8rr7-cvq3-gmfh", high, "league/commonmark: Denial of service via distinctly-named attributes in the Attributes extension").
+advisory_alias("GHSA-8rr7-cvq3-gmfh", "CVE-2026-86428").
+advisory_range("GHSA-8rr7-cvq3-gmfh", "league/commonmark", "1.5.0", "2.10.0").
+advisory(packagist, "league/commonmark", "GHSA-97jj-33gv-5xf9", moderate, "league/commonmark: DisallowedRawHtml bypassed when a disallowed tag name ends the raw-HTML literal").
+advisory_alias("GHSA-97jj-33gv-5xf9", "CVE-2026-105829").
+advisory_range("GHSA-97jj-33gv-5xf9", "league/commonmark", "1.3.0", "2.10.2").
+advisory(packagist, "league/commonmark", "GHSA-c2pc-g5qf-rfrf", high, "league/commonmark's quadratic complexity bugs may lead to a denial of service").
+advisory_alias("GHSA-c2pc-g5qf-rfrf", "CVE-2024-58382").
+advisory_range("GHSA-c2pc-g5qf-rfrf", "league/commonmark", "0", "2.6.0").
+advisory(packagist, "league/commonmark", "GHSA-f8fg-pg57-v4j8", high, "league/commonmark XSS: `on*` event-handler filter in `AttributesExtension` bypassed with a U+000C form feed").
+advisory_alias("GHSA-f8fg-pg57-v4j8", "CVE-2026-86431").
+advisory_range("GHSA-f8fg-pg57-v4j8", "league/commonmark", "2.7.0", "2.9.1").
+advisory(packagist, "league/commonmark", "GHSA-g2gp-3wwq-f4ph", high, "league/commonmark: Denial of service via adjacent inline attribute blocks").
+advisory_range("GHSA-g2gp-3wwq-f4ph", "league/commonmark", "1.5.0", "2.9.0").
+advisory(packagist, "league/commonmark", "GHSA-hh8v-hgvp-g3f5", moderate, "league/commonmark has an embed extension allowed_domains bypass").
+advisory_alias("GHSA-hh8v-hgvp-g3f5", "CVE-2026-33347").
+advisory_range("GHSA-hh8v-hgvp-g3f5", "league/commonmark", "2.3.0", "2.8.2").
+advisory(packagist, "league/commonmark", "GHSA-j8pm-gj4c-rq4x", high, "league/commonmark: Denial of service via crafted code fences, reference links, and emphasis delimiters").
+advisory_alias("GHSA-j8pm-gj4c-rq4x", "CVE-2026-150652").
+advisory_alias("GHSA-j8pm-gj4c-rq4x", "CVE-2026-150653").
+advisory_alias("GHSA-j8pm-gj4c-rq4x", "CVE-2026-86430").
+advisory_range("GHSA-j8pm-gj4c-rq4x", "league/commonmark", "0.6.0", "2.9.1").
+advisory(packagist, "league/commonmark", "GHSA-jfm3-95jq-q3rf", high, "league/commonmark:  Denial of service via duplicate footnote definitions").
+advisory_range("GHSA-jfm3-95jq-q3rf", "league/commonmark", "1.5.0", "2.9.0").
+advisory(packagist, "league/commonmark", "GHSA-jjv6-8j6v-6j52", high, "league/commonmark: Denial of service in the SmartPunct and Attributes extensions").
+advisory_alias("GHSA-jjv6-8j6v-6j52", "CVE-2026-86429").
+advisory_range("GHSA-jjv6-8j6v-6j52", "league/commonmark", "1.5.0", "2.9.1").
+advisory(packagist, "league/commonmark", "GHSA-mh25-x5hq-wrqp", high, "league/commonmark: Denial of service via colliding heading slugs").
+advisory_alias("GHSA-mh25-x5hq-wrqp", "CVE-2026-86434").
+advisory_range("GHSA-mh25-x5hq-wrqp", "league/commonmark", "2.0.0", "2.9.0").
+advisory(packagist, "league/commonmark", "GHSA-mj63-m3rc-8ppr", moderate, "league/commonmark: Denial of service via deeply nested XML output").
+advisory_range("GHSA-mj63-m3rc-8ppr", "league/commonmark", "2.0.0", "2.9.0").
+advisory(packagist, "league/commonmark", "GHSA-qx76-c53f-5c7q", moderate, "PHP League CommonMark vulnerable to Cross-Site Scripting (XSS)").
+advisory_alias("GHSA-qx76-c53f-5c7q", "CVE-2018-20583").
+advisory_range("GHSA-qx76-c53f-5c7q", "league/commonmark", "0.15.6", "0.18.1").

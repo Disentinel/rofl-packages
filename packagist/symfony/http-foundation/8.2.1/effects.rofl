@@ -1,0 +1,766 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/http-foundation 8.2.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "closeOutputBuffers", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getExpires", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getLastModified", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getMaxAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isCacheable", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isFresh", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "sendContent", disk_delete).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "sendContent", disk_meta).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "sendContent", disk_write).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setClientTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Cookie", "__toString", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Cookie", "getMaxAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Cookie", "isCleared", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "closeOutputBuffers", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getExpires", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getLastModified", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getMaxAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isCacheable", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isFresh", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "sendEvent", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setCallback", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setChunks", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setClientTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.HeaderBag", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "closeOutputBuffers", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "getAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "getExpires", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "getLastModified", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "getMaxAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "getTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "isCacheable", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "isFresh", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "setClientTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.JsonResponse", "setTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "closeOutputBuffers", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getExpires", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getLastModified", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getMaxAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isCacheable", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isFresh", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setClientTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Request", "getContent", disk_read).
+api_effect(php, "Symfony/Component/HttpFoundation.Request", "getContent", disk_write).
+api_effect(php, "Symfony/Component/HttpFoundation.Request", "overrideGlobals", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "closeOutputBuffers", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "getAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "getExpires", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "getLastModified", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "getMaxAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "getTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "isCacheable", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "isFresh", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "setClientTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.Response", "setTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "closeOutputBuffers", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getExpires", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getLastModified", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getMaxAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isCacheable", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isFresh", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setChunks", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setClientTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "closeOutputBuffers", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getDate", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getExpires", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getLastModified", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getMaxAge", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isCacheable", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isFresh", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setChunks", stdout).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setClientTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setTtl", clock).
+api_effect(php, "Symfony/Component/HttpFoundation/File.UploadedFile", "getErrorMessage", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/File.UploadedFile", "getMaxFilesize", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/RequestMatcher.IsJsonRequestMatcher", "matches", disk_read).
+api_effect(php, "Symfony/Component/HttpFoundation/RequestMatcher.IsJsonRequestMatcher", "matches", disk_write).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage", "MockFileSessionStorage", disk_meta).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage", "MockFileSessionStorage", disk_write).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage", "MockFileSessionStorage", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorageFactory", "createStorage", disk_meta).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorageFactory", "createStorage", disk_write).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorageFactory", "createStorage", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage.NativeSessionStorage", "setOptions", env_write).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage.PhpBridgeSessionStorage", "setOptions", env_write).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "NativeFileSessionHandler", disk_meta).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "NativeFileSessionHandler", disk_write).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "NativeFileSessionHandler", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "NativeFileSessionHandler", env_write).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.AbstractSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.AbstractSessionHandler", "open", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MarshallingSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MemcachedSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MemcachedSessionHandler", "open", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MigratingSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MongoDbSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MongoDbSessionHandler", "open", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NativeFileSessionHandler", "clear", disk_delete).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NativeFileSessionHandler", "clear", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NullSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NullSessionHandler", "open", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.PdoSessionHandler", "clear", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.PdoSessionHandler", "createTable", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.PdoSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.PdoSessionHandler", "open", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.RedisSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.RedisSessionHandler", "open", env_read).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.StrictSessionHandler", "create_sid", random).
+api_effect(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "create_sid", random).
+api_none(php, "Symfony/Component/HttpFoundation", "AcceptHeader").
+api_none(php, "Symfony/Component/HttpFoundation", "AcceptHeaderItem").
+api_none(php, "Symfony/Component/HttpFoundation", "ChainRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation", "HeaderBag").
+api_none(php, "Symfony/Component/HttpFoundation", "HeaderUtils").
+api_none(php, "Symfony/Component/HttpFoundation", "InputBag").
+api_none(php, "Symfony/Component/HttpFoundation", "IpUtils").
+api_none(php, "Symfony/Component/HttpFoundation", "ParameterBag").
+api_none(php, "Symfony/Component/HttpFoundation", "RequestStack").
+api_none(php, "Symfony/Component/HttpFoundation", "ServerBag").
+api_none(php, "Symfony/Component/HttpFoundation", "ServerEvent").
+api_none(php, "Symfony/Component/HttpFoundation", "TargetedCacheControl").
+api_none(php, "Symfony/Component/HttpFoundation", "UriSigner").
+api_none(php, "Symfony/Component/HttpFoundation", "UrlHelper").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeader", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeader", "add").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeader", "fromString").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeader", "has").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "fromString").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "getAttribute").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "getAttributes").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "getIndex").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "getQuality").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "getValue").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "hasAttribute").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "setAttribute").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "setIndex").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "setQuality").
+api_none(php, "Symfony/Component/HttpFoundation.AcceptHeaderItem", "setValue").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "__clone").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "deleteFileAfterSend").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getCharset").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getContent").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getEtag").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getFile").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "getVary").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "hasVary").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isClientError").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isEmpty").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isForbidden").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isInformational").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isInvalid").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isNotFound").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isOk").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isRedirect").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isRedirection").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isServerError").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isSuccessful").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "isValidateable").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "mustRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setCharset").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setChunkSize").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setContent").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setPrivate").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setPublic").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setSharedMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setStaleIfError").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setStaleWhileRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "setStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "shouldDeleteFileAfterSend").
+api_none(php, "Symfony/Component/HttpFoundation.BinaryFileResponse", "trustXSendfileTypeHeader").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "getDomain").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "getExpiresTime").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "getName").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "getPath").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "getSameSite").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "getValue").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "isHttpOnly").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "isPartitioned").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "isRaw").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "isSecure").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "setSecureDefault").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "withDomain").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "withHttpOnly").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "withPartitioned").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "withPath").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "withRaw").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "withSameSite").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "withSecure").
+api_none(php, "Symfony/Component/HttpFoundation.Cookie", "withValue").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "__clone").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getCallback").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getCharset").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getContent").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getEtag").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getRetry").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "getVary").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "hasVary").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isClientError").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isEmpty").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isForbidden").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isInformational").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isInvalid").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isNotFound").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isOk").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isRedirect").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isRedirection").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isServerError").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isSuccessful").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "isValidateable").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "mustRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "sendContent").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setCharset").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setContent").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setPrivate").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setPublic").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setRetry").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setSharedMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setStaleIfError").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setStaleWhileRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.EventStreamResponse", "setStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "all").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "count").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "get").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "getAlnum").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "getAlpha").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "getDigits").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "getEnum").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "getString").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "keys").
+api_none(php, "Symfony/Component/HttpFoundation.FileBag", "remove").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "add").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "addCacheControlDirective").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "all").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "contains").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "count").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "get").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "getCacheControlDirective").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "hasCacheControlDirective").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "keys").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "remove").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "removeCacheControlDirective").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "replace").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderBag", "set").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderUtils", "combine").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderUtils", "makeDisposition").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderUtils", "parseQuery").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderUtils", "quote").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderUtils", "split").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderUtils", "toString").
+api_none(php, "Symfony/Component/HttpFoundation.HeaderUtils", "unquote").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "add").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "all").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "count").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "get").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "getAlnum").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "getAlpha").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "getDigits").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "getEnum").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "getString").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "keys").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "remove").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "replace").
+api_none(php, "Symfony/Component/HttpFoundation.InputBag", "set").
+api_none(php, "Symfony/Component/HttpFoundation.IpUtils", "anonymize").
+api_none(php, "Symfony/Component/HttpFoundation.IpUtils", "checkIp4").
+api_none(php, "Symfony/Component/HttpFoundation.IpUtils", "checkIp6").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "__clone").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "getCharset").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "getContent").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "getEncodingOptions").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "getEtag").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "getProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "getStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "getVary").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "hasVary").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isClientError").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isEmpty").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isForbidden").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isInformational").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isInvalid").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isNotFound").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isOk").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isRedirect").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isRedirection").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isServerError").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isSuccessful").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "isValidateable").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "mustRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "sendContent").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setCharset").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setContent").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setPrivate").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setPublic").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setSharedMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setStaleIfError").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setStaleWhileRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.JsonResponse", "setStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "add").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "all").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "count").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "get").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "getAlnum").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "getAlpha").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "getDigits").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "getEnum").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "getString").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "keys").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "remove").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "replace").
+api_none(php, "Symfony/Component/HttpFoundation.ParameterBag", "set").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "__clone").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getCharset").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getContent").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getEtag").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getTargetUrl").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "getVary").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "hasVary").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isClientError").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isEmpty").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isForbidden").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isInformational").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isInvalid").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isNotFound").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isOk").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isRedirect").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isRedirection").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isServerError").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isSuccessful").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "isValidateable").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "mustRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "sendContent").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setCharset").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setContent").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setPrivate").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setPublic").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setSharedMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setStaleIfError").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setStaleWhileRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.RedirectResponse", "setStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "__clone").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "enableHttpMethodParameterOverride").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getAllowedHttpMethodOverride").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getContentTypeFormat").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getDefaultLocale").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getETags").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getFormat").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getHttpMethodParameterOverride").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getLocale").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getMimeType").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getMimeTypes").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getPassword").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getQueryString").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getRealMethod").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getRequestFormat").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getScriptName").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getStructuredSuffixFormat").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getTrustedHeaderSet").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getTrustedHosts").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getTrustedProxies").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getUser").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "getUserInfo").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "hasSession").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "isNoCache").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "isXmlHttpRequest").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "normalizeQueryString").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setAllowedHttpMethodOverride").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setDefaultLocale").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setFactory").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setFormat").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setLocale").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setMethod").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setRequestFormat").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setSession").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setSessionFactory").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setTrustedHosts").
+api_none(php, "Symfony/Component/HttpFoundation.Request", "setTrustedProxies").
+api_none(php, "Symfony/Component/HttpFoundation.RequestStack", "getCurrentRequest").
+api_none(php, "Symfony/Component/HttpFoundation.RequestStack", "getMainRequest").
+api_none(php, "Symfony/Component/HttpFoundation.RequestStack", "getParentRequest").
+api_none(php, "Symfony/Component/HttpFoundation.RequestStack", "pop").
+api_none(php, "Symfony/Component/HttpFoundation.RequestStack", "push").
+api_none(php, "Symfony/Component/HttpFoundation.RequestStack", "resetRequestFormats").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "__clone").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "getCharset").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "getContent").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "getEtag").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "getProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "getStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "getVary").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "hasVary").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isClientError").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isEmpty").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isForbidden").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isInformational").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isInvalid").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isNotFound").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isOk").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isRedirect").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isRedirection").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isServerError").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isSuccessful").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "isValidateable").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "mustRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "sendContent").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setCharset").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setContent").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setPrivate").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setPublic").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setSharedMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setStaleIfError").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setStaleWhileRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.Response", "setStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "add").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "addCacheControlDirective").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "all").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "allPreserveCase").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "allPreserveCaseWithoutCookies").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "contains").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "count").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "get").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "getCacheControlDirective").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "getCookies").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "hasCacheControlDirective").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "keys").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "makeDisposition").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "removeCacheControlDirective").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "removeCookie").
+api_none(php, "Symfony/Component/HttpFoundation.ResponseHeaderBag", "setCookie").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "add").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "all").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "count").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "get").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "getAlnum").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "getAlpha").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "getDigits").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "getEnum").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "getHeaders").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "getString").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "keys").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "remove").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "replace").
+api_none(php, "Symfony/Component/HttpFoundation.ServerBag", "set").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "getComment").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "getData").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "getId").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "getIterator").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "getRetry").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "getType").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "setComment").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "setData").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "setId").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "setRetry").
+api_none(php, "Symfony/Component/HttpFoundation.ServerEvent", "setType").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "__clone").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getCallback").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getCharset").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getContent").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getEtag").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "getVary").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "hasVary").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isClientError").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isEmpty").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isForbidden").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isInformational").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isInvalid").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isNotFound").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isOk").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isRedirect").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isRedirection").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isServerError").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isSuccessful").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "isValidateable").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "mustRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "sendContent").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setCallback").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setCharset").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setContent").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setPrivate").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setPublic").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setSharedMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setStaleIfError").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setStaleWhileRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedJsonResponse", "setStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "__clone").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "__toString").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getCallback").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getCharset").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getContent").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getEtag").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "getVary").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "hasVary").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isClientError").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isEmpty").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isForbidden").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isInformational").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isInvalid").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isNotFound").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isOk").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isRedirect").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isRedirection").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isServerError").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isSuccessful").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "isValidateable").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "mustRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "sendContent").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setCallback").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setCharset").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setContent").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setImmutable").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setPrivate").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setProtocolVersion").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setPublic").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setSharedMaxAge").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setStaleIfError").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setStaleWhileRevalidate").
+api_none(php, "Symfony/Component/HttpFoundation.StreamedResponse", "setStatusCode").
+api_none(php, "Symfony/Component/HttpFoundation/Exception", "BadRequestException").
+api_none(php, "Symfony/Component/HttpFoundation/Exception", "ConflictingHeadersException").
+api_none(php, "Symfony/Component/HttpFoundation/Exception", "JsonException").
+api_none(php, "Symfony/Component/HttpFoundation/Exception", "SuspiciousOperationException").
+api_none(php, "Symfony/Component/HttpFoundation/Exception", "UnexpectedValueException").
+api_none(php, "Symfony/Component/HttpFoundation/File.Stream", "getSize").
+api_none(php, "Symfony/Component/HttpFoundation/File.UploadedFile", "getClientMimeType").
+api_none(php, "Symfony/Component/HttpFoundation/File.UploadedFile", "getClientOriginalExtension").
+api_none(php, "Symfony/Component/HttpFoundation/File.UploadedFile", "getClientOriginalName").
+api_none(php, "Symfony/Component/HttpFoundation/File.UploadedFile", "getClientOriginalPath").
+api_none(php, "Symfony/Component/HttpFoundation/File.UploadedFile", "getError").
+api_none(php, "Symfony/Component/HttpFoundation/File.UploadedFile", "isValid").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "CannotWriteFileException").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "ExtensionFileException").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "FileException").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "FormSizeFileException").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "IniSizeFileException").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "NoFileException").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "NoTmpDirFileException").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "PartialFileException").
+api_none(php, "Symfony/Component/HttpFoundation/File/Exception", "UploadException").
+api_none(php, "Symfony/Component/HttpFoundation/RateLimiter", "AbstractRequestRateLimiter").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "AttributesRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "ExpressionRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "HeaderRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "HostRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "IpsRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "IsJsonRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "MethodRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "PathRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "PortRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "QueryParameterRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher", "SchemeRequestMatcher").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher.AttributesRequestMatcher", "matches").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher.HeaderRequestMatcher", "matches").
+api_none(php, "Symfony/Component/HttpFoundation/RequestMatcher.QueryParameterRequestMatcher", "matches").
+api_none(php, "Symfony/Component/HttpFoundation/Session", "SessionBagProxy").
+api_none(php, "Symfony/Component/HttpFoundation/Session", "SessionFactory").
+api_none(php, "Symfony/Component/HttpFoundation/Session", "SessionUtils").
+api_none(php, "Symfony/Component/HttpFoundation/Session.Session", "getUsageIndex").
+api_none(php, "Symfony/Component/HttpFoundation/Session.SessionBagProxy", "getBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session.SessionUtils", "popSessionCookie").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute", "AttributeBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute.AttributeBag", "clear").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute.AttributeBag", "count").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute.AttributeBag", "getName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute.AttributeBag", "getStorageKey").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute.AttributeBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute.AttributeBag", "initialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute.AttributeBag", "remove").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Attribute.AttributeBag", "setName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash", "AutoExpireFlashBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash", "FlashBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "add").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "all").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "clear").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "get").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "getName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "getStorageKey").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "initialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "keys").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "peek").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "peekAll").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "set").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "setAll").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.AutoExpireFlashBag", "setName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "add").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "all").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "clear").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "get").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "getName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "getStorageKey").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "has").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "initialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "keys").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "peek").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "peekAll").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "set").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "setAll").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Flash.FlashBag", "setName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage", "MetadataBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage", "MockArraySessionStorage").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage", "MockFileSessionStorageFactory").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage", "NativeSessionStorageFactory").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage", "PhpBridgeSessionStorageFactory").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MetadataBag", "clear").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MetadataBag", "getCreated").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MetadataBag", "getLastUsed").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MetadataBag", "getLifetime").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MetadataBag", "getName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MetadataBag", "getStorageKey").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MetadataBag", "setName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "getId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "getMetadataBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "getName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "isStarted").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "save").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "setId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "setMetadataBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "setName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockArraySessionStorage", "setSessionData").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorage", "getId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorage", "getMetadataBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorage", "getName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorage", "isStarted").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorage", "setId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorage", "setMetadataBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorage", "setName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.MockFileSessionStorage", "setSessionData").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.NativeSessionStorage", "getMetadataBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.NativeSessionStorage", "getSaveHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.NativeSessionStorage", "isStarted").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.PhpBridgeSessionStorage", "getMetadataBag").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.PhpBridgeSessionStorage", "getSaveHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage.PhpBridgeSessionStorage", "isStarted").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "MarshallingSessionHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "MemcachedSessionHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "MigratingSessionHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "MongoDbSessionHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "RedisSessionHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "SessionHandlerFactory").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler", "StrictSessionHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.AbstractSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.AbstractSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.IdentityMarshaller", "marshall").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.IdentityMarshaller", "unmarshall").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MarshallingSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MarshallingSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MemcachedSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MemcachedSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MemcachedSessionHandler", "close").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MemcachedSessionHandler", "gc").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MigratingSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MigratingSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MongoDbSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MongoDbSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.MongoDbSessionHandler", "close").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NullSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NullSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NullSessionHandler", "clear").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NullSessionHandler", "close").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NullSessionHandler", "gc").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.NullSessionHandler", "validateId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.PdoSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.PdoSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.PdoSessionHandler", "gc").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.PdoSessionHandler", "isSessionExpired").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.RedisSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.RedisSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.RedisSessionHandler", "clear").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.RedisSessionHandler", "close").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.RedisSessionHandler", "gc").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.StrictSessionHandler", "__serialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.StrictSessionHandler", "__unserialize").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Handler.StrictSessionHandler", "isWrapper").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy", "AbstractProxy").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.AbstractProxy", "getId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.AbstractProxy", "getName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.AbstractProxy", "getSaveHandlerName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.AbstractProxy", "isActive").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.AbstractProxy", "isSessionHandlerInterface").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.AbstractProxy", "isWrapper").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.AbstractProxy", "setId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.AbstractProxy", "setName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "getHandler").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "getId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "getName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "getSaveHandlerName").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "isActive").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "isSessionHandlerInterface").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "isWrapper").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "setId").
+api_none(php, "Symfony/Component/HttpFoundation/Session/Storage/Proxy.SessionHandlerProxy", "setName").

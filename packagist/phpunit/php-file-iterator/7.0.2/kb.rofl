@@ -1,0 +1,21 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read phpunit/php-file-iterator 7.0.2:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "phpunit/php-file-iterator", "7.0.2", "phpunit/php-file-iterator 7.0.2 9bb4e6c58b62c1e043be995c66abec7c97307aae", 11, 2, 20261213).
+pkg_module(packagist, "phpunit/php-file-iterator", "7.0.2", "SebastianBergmann/FileIterator").
+pkg_unplaced_at(packagist, "phpunit/php-file-iterator", "7.0.2", "src/ExcludeIterator.php:54", 1).
+pkg_unplaced_at(packagist, "phpunit/php-file-iterator", "7.0.2", "src/ExcludeIterator.php:99", 1).
+pkg_unplaced_at(packagist, "phpunit/php-file-iterator", "7.0.2", "src/Iterator.php:45", 1).
+pkg_unplaced_at(packagist, "phpunit/php-file-iterator", "7.0.2", "src/Iterator.php:50", 1).
+pkg_via(packagist, "phpunit/php-file-iterator", "7.0.2", "src/ExcludeIterator.php:ExcludeIterator.__construct", 2).
+pkg_via(packagist, "phpunit/php-file-iterator", "7.0.2", "src/ExcludeIterator.php:ExcludeIterator.getInnerIterator", 2).
+pkg_via(packagist, "phpunit/php-file-iterator", "7.0.2", "src/ExcludeIterator.php:ExcludeIterator.isHidden", 1).
+pkg_via(packagist, "phpunit/php-file-iterator", "7.0.2", "src/Factory.php:Factory.getFileIterator", 1).
+pkg_via(packagist, "phpunit/php-file-iterator", "7.0.2", "src/Iterator.php:Iterator.__construct", 1).

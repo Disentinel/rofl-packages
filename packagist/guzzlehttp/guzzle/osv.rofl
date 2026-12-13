@@ -1,0 +1,71 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "guzzlehttp/guzzle", "8.7.0", 15, 20261213).
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-25mq-v84q-4j7r", high, "CURLOPT_HTTPAUTH option not cleared on change of origin").
+advisory_alias("GHSA-25mq-v84q-4j7r", "CVE-2022-31090").
+advisory_range("GHSA-25mq-v84q-4j7r", "guzzlehttp/guzzle", "0", "6.5.8").
+advisory_range("GHSA-25mq-v84q-4j7r", "guzzlehttp/guzzle", "7.0.0", "7.4.5").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-94pj-82f3-465w", moderate, "Guzzle: Proxy-Authorization headers can be sent to origin servers").
+advisory_alias("GHSA-94pj-82f3-465w", "CVE-2026-67339").
+advisory_range("GHSA-94pj-82f3-465w", "guzzlehttp/guzzle", "0", "7.14.2").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-cwmx-hcrq-mhc3", high, "Cross-domain cookie leakage in Guzzle").
+advisory_alias("GHSA-cwmx-hcrq-mhc3", "BIT-drupal-2022-29248").
+advisory_alias("GHSA-cwmx-hcrq-mhc3", "CVE-2022-29248").
+advisory_alias("GHSA-cwmx-hcrq-mhc3", "DRUPAL-CORE-2022-010").
+advisory_range("GHSA-cwmx-hcrq-mhc3", "guzzlehttp/guzzle", "0", "6.5.6").
+advisory_range("GHSA-cwmx-hcrq-mhc3", "guzzlehttp/guzzle", "7.0.0", "7.4.3").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-cwxw-98qj-8qjx", moderate, "guzzlehttp/guzzle: Dot-Only Cookie Domains Match All Hosts").
+advisory_alias("GHSA-cwxw-98qj-8qjx", "CVE-2026-55767").
+advisory_range("GHSA-cwxw-98qj-8qjx", "guzzlehttp/guzzle", "0", "7.12.1").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-f283-ghqc-fg79", moderate, "Guzzle: Unbounded response cookies risk denial of service").
+advisory_alias("GHSA-f283-ghqc-fg79", "CVE-2026-67353").
+advisory_range("GHSA-f283-ghqc-fg79", "guzzlehttp/guzzle", "0", "7.15.1").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-f2wf-25xc-69c9", high, "Failure to strip the Cookie header on change in host or HTTP downgrade").
+advisory_alias("GHSA-f2wf-25xc-69c9", "BIT-drupal-2022-31042").
+advisory_alias("GHSA-f2wf-25xc-69c9", "BIT-drupal-2022-31043").
+advisory_alias("GHSA-f2wf-25xc-69c9", "CVE-2022-31042").
+advisory_alias("GHSA-f2wf-25xc-69c9", "CVE-2022-31043").
+advisory_alias("GHSA-f2wf-25xc-69c9", "DRUPAL-CORE-2022-011").
+advisory_alias("GHSA-f2wf-25xc-69c9", "GHSA-w248-ffj2-4v5q").
+advisory_range("GHSA-f2wf-25xc-69c9", "guzzlehttp/guzzle", "4.0.0", "6.5.7").
+advisory_range("GHSA-f2wf-25xc-69c9", "guzzlehttp/guzzle", "7.0.0", "7.4.4").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-f7vp-7xgx-4w4r", moderate, "Guzzle: Noncanonical cookie domain keeps subdomain scope").
+advisory_alias("GHSA-f7vp-7xgx-4w4r", "CVE-2026-69245").
+advisory_range("GHSA-f7vp-7xgx-4w4r", "guzzlehttp/guzzle", "0", "7.15.2").
+advisory_range("GHSA-f7vp-7xgx-4w4r", "guzzlehttp/guzzle", "8.0.0", "8.0.1").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-g446-98w2-8p5w", moderate, "Guzzle: Cookie Disclosure and Injection via IP-Address Domains").
+advisory_alias("GHSA-g446-98w2-8p5w", "CVE-2026-59883").
+advisory_range("GHSA-g446-98w2-8p5w", "guzzlehttp/guzzle", "0", "7.12.3").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-h95v-h523-3mw8", moderate, "Guzzle: URI fragments disclosed in redirect Referer headers").
+advisory_alias("GHSA-h95v-h523-3mw8", "CVE-2026-67354").
+advisory_range("GHSA-h95v-h523-3mw8", "guzzlehttp/guzzle", "0", "7.15.1").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-m6ch-gg5f-wxx3", high, "HTTP Proxy header vulnerability").
+advisory_alias("GHSA-m6ch-gg5f-wxx3", "CVE-2016-5385").
+advisory_range("GHSA-m6ch-gg5f-wxx3", "guzzlehttp/guzzle", "6", "6.2.1").
+advisory_range("GHSA-m6ch-gg5f-wxx3", "guzzlehttp/guzzle", "4.0.0-rc2", "4.2.4").
+advisory_range("GHSA-m6ch-gg5f-wxx3", "guzzlehttp/guzzle", "5", "5.3.1").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-q559-8m2m-g699", high, "Change in port should be considered a change in origin").
+advisory_alias("GHSA-q559-8m2m-g699", "CVE-2022-31091").
+advisory_range("GHSA-q559-8m2m-g699", "guzzlehttp/guzzle", "0", "6.5.8").
+advisory_range("GHSA-q559-8m2m-g699", "guzzlehttp/guzzle", "7.0.0", "7.4.5").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-v5mv-p594-2x33", high, "Guzzle: Noncanonical host can bypass host-based checks").
+advisory_alias("GHSA-v5mv-p594-2x33", "CVE-2026-69246").
+advisory_range("GHSA-v5mv-p594-2x33", "guzzlehttp/guzzle", "0", "7.15.2").
+advisory_range("GHSA-v5mv-p594-2x33", "guzzlehttp/guzzle", "8.0.0", "8.0.1").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-w248-ffj2-4v5q", high, "Fix failure to strip Authorization header on HTTP downgrade").
+advisory_alias("GHSA-w248-ffj2-4v5q", "BIT-drupal-2022-31042").
+advisory_alias("GHSA-w248-ffj2-4v5q", "BIT-drupal-2022-31043").
+advisory_alias("GHSA-w248-ffj2-4v5q", "CVE-2022-31042").
+advisory_alias("GHSA-w248-ffj2-4v5q", "CVE-2022-31043").
+advisory_alias("GHSA-w248-ffj2-4v5q", "DRUPAL-CORE-2022-011").
+advisory_alias("GHSA-w248-ffj2-4v5q", "GHSA-f2wf-25xc-69c9").
+advisory_range("GHSA-w248-ffj2-4v5q", "guzzlehttp/guzzle", "4.0.0", "6.5.7").
+advisory_range("GHSA-w248-ffj2-4v5q", "guzzlehttp/guzzle", "7.0.0", "7.4.4").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-wm3w-8rrp-j577", moderate, "Guzzle: Host-only cookie scope is not preserved").
+advisory_alias("GHSA-wm3w-8rrp-j577", "CVE-2026-67355").
+advisory_range("GHSA-wm3w-8rrp-j577", "guzzlehttp/guzzle", "0", "7.15.1").
+advisory(packagist, "guzzlehttp/guzzle", "GHSA-wpwq-4j6v-78m3", moderate, "guzzlehttp/guzzle: Silent HTTPS-Proxy Downgrade to Cleartext").
+advisory_alias("GHSA-wpwq-4j6v-78m3", "CVE-2026-55568").
+advisory_range("GHSA-wpwq-4j6v-78m3", "guzzlehttp/guzzle", "0", "7.12.1").

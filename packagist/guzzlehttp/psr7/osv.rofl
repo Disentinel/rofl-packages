@@ -1,0 +1,27 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "guzzlehttp/psr7", "3.6.1", 6, 20261213).
+advisory(packagist, "guzzlehttp/psr7", "GHSA-34xg-wgjx-8xph", moderate, "guzzlehttp/psr7 has Host Confusion via Authority Reinterpretation").
+advisory_alias("GHSA-34xg-wgjx-8xph", "CVE-2026-48998").
+advisory_range("GHSA-34xg-wgjx-8xph", "guzzlehttp/psr7", "0", "2.10.2").
+advisory(packagist, "guzzlehttp/psr7", "GHSA-c2w2-prh8-qm98", moderate, "guzzlehttp/psr7: Host Confusion via Weak URI Host Validation").
+advisory_alias("GHSA-c2w2-prh8-qm98", "CVE-2026-59882").
+advisory_range("GHSA-c2w2-prh8-qm98", "guzzlehttp/psr7", "0", "2.12.3").
+advisory(packagist, "guzzlehttp/psr7", "GHSA-hq7v-mx3g-29hw", moderate, "guzzlehttp/psr7 has CRLF Injection via URI Host Component").
+advisory_alias("GHSA-hq7v-mx3g-29hw", "CVE-2026-49214").
+advisory_range("GHSA-hq7v-mx3g-29hw", "guzzlehttp/psr7", "0", "2.10.2").
+advisory(packagist, "guzzlehttp/psr7", "GHSA-q7rv-6hp3-vh96", moderate, "Improper Input Validation in guzzlehttp/psr7").
+advisory_alias("GHSA-q7rv-6hp3-vh96", "BIT-drupal-2022-24775").
+advisory_alias("GHSA-q7rv-6hp3-vh96", "CVE-2022-24775").
+advisory_alias("GHSA-q7rv-6hp3-vh96", "DRUPAL-CORE-2022-006").
+advisory_range("GHSA-q7rv-6hp3-vh96", "guzzlehttp/psr7", "0", "1.8.4").
+advisory_range("GHSA-q7rv-6hp3-vh96", "guzzlehttp/psr7", "2.0.0", "2.1.1").
+advisory(packagist, "guzzlehttp/psr7", "GHSA-vm85-hxw5-5432", moderate, "guzzlehttp/psr7: CRLF Injection in HTTP Start-Line Serialization").
+advisory_alias("GHSA-vm85-hxw5-5432", "CVE-2026-55766").
+advisory_range("GHSA-vm85-hxw5-5432", "guzzlehttp/psr7", "0", "2.12.1").
+advisory(packagist, "guzzlehttp/psr7", "GHSA-wxmh-65f7-jcvw", moderate, "Improper header name validation in guzzlehttp/psr7").
+advisory_alias("GHSA-wxmh-65f7-jcvw", "CVE-2023-29197").
+advisory_range("GHSA-wxmh-65f7-jcvw", "guzzlehttp/psr7", "0", "1.9.1").
+advisory_range("GHSA-wxmh-65f7-jcvw", "guzzlehttp/psr7", "2.0.0", "2.4.5").

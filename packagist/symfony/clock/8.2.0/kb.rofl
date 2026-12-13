@@ -1,0 +1,57 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/clock 8.2.0:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/clock", "8.2.0", "symfony/clock v8.2.0 7e6b34563da2870b8041066a12f21e2f69101458", 36, 12, 20261213).
+pkg_module(packagist, "symfony/clock", "8.2.0", "Symfony/Component/Clock").
+pkg_namespace(packagist, "symfony/clock", "8.2.0", "Symfony/Component/Clock").
+pkg_depends(packagist, "symfony/clock", "8.2.0", "psr/clock").
+pkg_derived_with(packagist, "symfony/clock", "8.2.0", "psr/clock/1.0.0/effects.rofl").
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "parent", "", 1).
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "parent", "format", 1).
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "parent", "getTimestamp", 1).
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "parent", "getTimezone", 1).
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "parent", "modify", 1).
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "parent", "setTimestamp", 1).
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "parent", "setTimezone", 1).
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "static", "setMicrosecond", 2).
+pkg_open_at(packagist, "symfony/clock", "8.2.0", "static", "setTimezone", 2).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "Clock.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "Clock.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:104", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:109", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:115", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:121", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:130", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:136", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:142", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:148", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:154", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:160", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:165", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:175", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:84", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:94", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "DatePoint.php:99", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "MockClock.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "MockClock.php:84", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "MonotonicClock.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/clock", "8.2.0", "Resources/now.php:24", 1).
+pkg_via(packagist, "symfony/clock", "8.2.0", "Clock.php:Clock.sleep", 1).
+pkg_via(packagist, "symfony/clock", "8.2.0", "DatePoint.php:DatePoint.__construct", 2).
+pkg_via(packagist, "symfony/clock", "8.2.0", "DatePoint.php:DatePoint.createFromFormat", 2).
+pkg_via(packagist, "symfony/clock", "8.2.0", "DatePoint.php:DatePoint.createFromInterface", 5).
+pkg_via(packagist, "symfony/clock", "8.2.0", "DatePoint.php:DatePoint.createFromTimestamp", 2).
+pkg_via(packagist, "symfony/clock", "8.2.0", "DatePoint.php:DatePoint.getTimezone", 2).
+pkg_via(packagist, "symfony/clock", "8.2.0", "DatePoint.php:DatePoint.modify", 1).
+pkg_via(packagist, "symfony/clock", "8.2.0", "DatePoint.php:DatePoint.setTimezone", 1).
+pkg_via(packagist, "symfony/clock", "8.2.0", "MockClock.php:MockClock.__construct", 1).

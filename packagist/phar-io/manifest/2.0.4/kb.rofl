@@ -1,0 +1,47 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read phar-io/manifest 2.0.4:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "phar-io/manifest", "2.0.4", "phar-io/manifest 2.0.4 54750ef60c58e43759730615a392c31c80e23176", 183, 141, 20261213).
+pkg_module(packagist, "phar-io/manifest", "2.0.4", "PharIo/Manifest").
+pkg_depends(packagist, "phar-io/manifest", "2.0.4", "phar-io/version").
+pkg_derived_with(packagist, "phar-io/manifest", "2.0.4", "phar-io/version/3.2.1/effects.rofl").
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/exceptions/Exception.php:15", 9).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/exceptions/ManifestDocumentLoadingException.php:29", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/Author.php:35", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/AuthorCollection.php:18", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/BundledComponentCollection.php:18", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/Extension.php:41", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/Manifest.php:68", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/Manifest.php:72", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/Manifest.php:76", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/Manifest.php:88", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/Manifest.php:91", 1).
+pkg_unplaced_at(packagist, "phar-io/manifest", "2.0.4", "src/values/RequirementCollection.php:18", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestDocumentMapper.php:ManifestDocumentMapper.map", 2).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestDocumentMapper.php:ManifestDocumentMapper.mapBundledComponents", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestDocumentMapper.php:ManifestDocumentMapper.mapCopyright", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestDocumentMapper.php:ManifestDocumentMapper.mapRequirements", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestDocumentMapper.php:ManifestDocumentMapper.mapType", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestLoader.php:ManifestLoader.fromFile", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestSerializer.php:ManifestSerializer.addBundles", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestSerializer.php:ManifestSerializer.addContains", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestSerializer.php:ManifestSerializer.addCopyright", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestSerializer.php:ManifestSerializer.addRequirements", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestSerializer.php:ManifestSerializer.serializeToString", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/ManifestSerializer.php:ManifestSerializer.startDocument", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/exceptions/ManifestDocumentLoadingException.php:ManifestDocumentLoadingException.__construct", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/values/Extension.php:Extension.isExtensionFor", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/values/Manifest.php:Manifest.isExtension", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/xml/ContainsElement.php:ContainsElement.getName", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/xml/ContainsElement.php:ContainsElement.getVersion", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/xml/ManifestDocument.php:ManifestDocument.fromFile", 1).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/xml/ManifestDocument.php:ManifestDocument.fromString", 2).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/xml/ManifestElement.php:ManifestElement.getAttributeValue", 13).
+pkg_via(packagist, "phar-io/manifest", "2.0.4", "src/xml/ManifestElement.php:ManifestElement.hasAttribute", 1).

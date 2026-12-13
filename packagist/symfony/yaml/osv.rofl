@@ -1,0 +1,37 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "symfony/yaml", "8.2.1", 6, 20261213).
+advisory(packagist, "symfony/yaml", "GHSA-2r5h-6r7v-5m7c", high, "Symphony Vulnerable to PHP Code Injection via YAML Parsing").
+advisory_alias("GHSA-2r5h-6r7v-5m7c", "CVE-2013-1348").
+advisory_range("GHSA-2r5h-6r7v-5m7c", "symfony/yaml", "2.0.0", "2.0.22").
+advisory(packagist, "symfony/yaml", "GHSA-2v3c-qxhr-7vpv", high, "Symfony: Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process").
+advisory_alias("GHSA-2v3c-qxhr-7vpv", "CVE-2026-109413").
+advisory_range("GHSA-2v3c-qxhr-7vpv", "symfony/yaml", "2.0.0", "5.4.54").
+advisory_range("GHSA-2v3c-qxhr-7vpv", "symfony/yaml", "6.0.0", "6.4.45").
+advisory_range("GHSA-2v3c-qxhr-7vpv", "symfony/yaml", "7.0.0", "7.4.18").
+advisory_range("GHSA-2v3c-qxhr-7vpv", "symfony/yaml", "8.0.0", "8.1.6").
+advisory(packagist, "symfony/yaml", "GHSA-4qpc-3hr4-r2p4", low, "Symfony's YAML Parser Vulnerable to Exponential Memory Allocation via Recursive Collection-Alias Expansion (\"Billion Laughs\")").
+advisory_alias("GHSA-4qpc-3hr4-r2p4", "CVE-2026-45304").
+advisory_range("GHSA-4qpc-3hr4-r2p4", "symfony/yaml", "0", "5.4.52").
+advisory_range("GHSA-4qpc-3hr4-r2p4", "symfony/yaml", "6.0.0", "6.4.40").
+advisory_range("GHSA-4qpc-3hr4-r2p4", "symfony/yaml", "7.0.0", "7.4.12").
+advisory_range("GHSA-4qpc-3hr4-r2p4", "symfony/yaml", "8.0.0", "8.0.12").
+advisory(packagist, "symfony/yaml", "GHSA-7w53-hfpw-rg3g", high, "Symfony Arbitrary PHP code Execution").
+advisory_alias("GHSA-7w53-hfpw-rg3g", "CVE-2013-1397").
+advisory_range("GHSA-7w53-hfpw-rg3g", "symfony/yaml", "2.0.0", "2.0.22").
+advisory_range("GHSA-7w53-hfpw-rg3g", "symfony/yaml", "2.1.0", "2.1.7").
+advisory_range("GHSA-7w53-hfpw-rg3g", "symfony/yaml", "2.2.0-BETA1", "2.2.0-BETA2").
+advisory(packagist, "symfony/yaml", "GHSA-9frc-8383-795m", low, "Symfony's YAML Parser has a ReDoS via Catastrophic Backtracking in Parser::cleanup() Regex").
+advisory_alias("GHSA-9frc-8383-795m", "CVE-2026-45305").
+advisory_range("GHSA-9frc-8383-795m", "symfony/yaml", "0", "5.4.52").
+advisory_range("GHSA-9frc-8383-795m", "symfony/yaml", "6.0.0", "6.4.40").
+advisory_range("GHSA-9frc-8383-795m", "symfony/yaml", "7.0.0", "7.4.12").
+advisory_range("GHSA-9frc-8383-795m", "symfony/yaml", "8.0.0", "8.0.12").
+advisory(packagist, "symfony/yaml", "GHSA-c2p3-7m5p-cv8x", low, "Symfony hardened the parser when handling untrusted input").
+advisory_alias("GHSA-c2p3-7m5p-cv8x", "CVE-2026-45133").
+advisory_range("GHSA-c2p3-7m5p-cv8x", "symfony/yaml", "0", "5.4.52").
+advisory_range("GHSA-c2p3-7m5p-cv8x", "symfony/yaml", "6.0.0", "6.4.40").
+advisory_range("GHSA-c2p3-7m5p-cv8x", "symfony/yaml", "7.0.0", "7.4.12").
+advisory_range("GHSA-c2p3-7m5p-cv8x", "symfony/yaml", "8.0.0", "8.0.12").

@@ -1,0 +1,11 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "symfony/mailer", "8.2.1", 1, 20261213).
+advisory(packagist, "symfony/mailer", "GHSA-xx3c-qf5g-hc39", moderate, "Symfony has an Argument Injection in SendmailTransport via Dash-Prefixed Recipient Address").
+advisory_alias("GHSA-xx3c-qf5g-hc39", "CVE-2026-45068").
+advisory_range("GHSA-xx3c-qf5g-hc39", "symfony/mailer", "0", "5.4.52").
+advisory_range("GHSA-xx3c-qf5g-hc39", "symfony/mailer", "6.0.0", "6.4.40").
+advisory_range("GHSA-xx3c-qf5g-hc39", "symfony/mailer", "7.0.0", "7.4.12").
+advisory_range("GHSA-xx3c-qf5g-hc39", "symfony/mailer", "8.0.0", "8.0.12").

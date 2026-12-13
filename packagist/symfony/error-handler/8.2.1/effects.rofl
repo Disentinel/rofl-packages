@@ -1,0 +1,77 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/error-handler 8.2.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Symfony/Component/ErrorHandler", "DebugClassLoader", disk_meta).
+api_effect(php, "Symfony/Component/ErrorHandler", "DebugClassLoader", env_read).
+api_effect(php, "Symfony/Component/ErrorHandler.DebugClassLoader", "checkCase", disk_meta).
+api_effect(php, "Symfony/Component/ErrorHandler.DebugClassLoader", "checkCase", disk_read).
+api_effect(php, "Symfony/Component/ErrorHandler.DebugClassLoader", "checkCase", proc_state).
+api_effect(php, "Symfony/Component/ErrorHandler.DebugClassLoader", "enable", disk_meta).
+api_effect(php, "Symfony/Component/ErrorHandler.DebugClassLoader", "enable", env_read).
+api_effect(php, "Symfony/Component/ErrorHandler/ErrorRenderer", "FileLinkFormatter", env_read).
+api_effect(php, "Symfony/Component/ErrorHandler/ErrorRenderer", "HtmlErrorRenderer", env_read).
+api_effect(php, "Symfony/Component/ErrorHandler/ErrorRenderer", "SerializerErrorRenderer", env_read).
+api_effect(php, "Symfony/Component/ErrorHandler/ErrorRenderer.HtmlErrorRenderer", "getJavaScript", disk_meta).
+api_effect(php, "Symfony/Component/ErrorHandler/ErrorRenderer.HtmlErrorRenderer", "getJavaScript", stdout).
+api_effect(php, "Symfony/Component/ErrorHandler/ErrorRenderer.HtmlErrorRenderer", "getStylesheet", disk_meta).
+api_effect(php, "Symfony/Component/ErrorHandler/ErrorRenderer.HtmlErrorRenderer", "getStylesheet", stdout).
+api_none(php, "Symfony/Component/ErrorHandler", "BufferingLogger").
+api_none(php, "Symfony/Component/ErrorHandler", "Debug").
+api_none(php, "Symfony/Component/ErrorHandler", "ThrowableUtils").
+api_none(php, "Symfony/Component/ErrorHandler.BufferingLogger", "__serialize").
+api_none(php, "Symfony/Component/ErrorHandler.BufferingLogger", "__unserialize").
+api_none(php, "Symfony/Component/ErrorHandler.BufferingLogger", "cleanLogs").
+api_none(php, "Symfony/Component/ErrorHandler.BufferingLogger", "log").
+api_none(php, "Symfony/Component/ErrorHandler.DebugClassLoader", "getClassLoader").
+api_none(php, "Symfony/Component/ErrorHandler.ErrorHandler", "call").
+api_none(php, "Symfony/Component/ErrorHandler.ErrorHandler", "scopeAt").
+api_none(php, "Symfony/Component/ErrorHandler.ErrorHandler", "screamAt").
+api_none(php, "Symfony/Component/ErrorHandler.ErrorHandler", "setExceptionHandler").
+api_none(php, "Symfony/Component/ErrorHandler.ErrorHandler", "throwAt").
+api_none(php, "Symfony/Component/ErrorHandler.ErrorHandler", "traceAt").
+api_none(php, "Symfony/Component/ErrorHandler/Error.FatalError", "getError").
+api_none(php, "Symfony/Component/ErrorHandler/Error.MaxExecutionTimeError", "getError").
+api_none(php, "Symfony/Component/ErrorHandler/Error.OutOfMemoryError", "getError").
+api_none(php, "Symfony/Component/ErrorHandler/ErrorEnhancer", "ClassNotFoundErrorEnhancer").
+api_none(php, "Symfony/Component/ErrorHandler/ErrorEnhancer", "UndefinedFunctionErrorEnhancer").
+api_none(php, "Symfony/Component/ErrorHandler/ErrorEnhancer", "UndefinedMethodErrorEnhancer").
+api_none(php, "Symfony/Component/ErrorHandler/ErrorRenderer", "CliErrorRenderer").
+api_none(php, "Symfony/Component/ErrorHandler/ErrorRenderer.FileLinkFormatter", "__serialize").
+api_none(php, "Symfony/Component/ErrorHandler/ErrorRenderer.FileLinkFormatter", "format").
+api_none(php, "Symfony/Component/ErrorHandler/ErrorRenderer.HtmlErrorRenderer", "setNonce").
+api_none(php, "Symfony/Component/ErrorHandler/ErrorRenderer.HtmlErrorRenderer", "setTemplate").
+api_none(php, "Symfony/Component/ErrorHandler/Exception", "FlattenException").
+api_none(php, "Symfony/Component/ErrorHandler/Exception", "SilencedErrorContext").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getAllPrevious").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getClass").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getCode").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getDataRepresentation").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getFile").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getHeaders").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getLine").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getMessage").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getPrevious").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getStatusCode").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getStatusText").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getTrace").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "getTraceAsString").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setAsString").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setClass").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setCode").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setDataRepresentation").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setFile").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setHeaders").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setLine").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setMessage").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setPrevious").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setStatusCode").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setStatusText").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.FlattenException", "setTrace").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.SilencedErrorContext", "getFile").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.SilencedErrorContext", "getLine").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.SilencedErrorContext", "getSeverity").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.SilencedErrorContext", "getTrace").
+api_none(php, "Symfony/Component/ErrorHandler/Exception.SilencedErrorContext", "jsonSerialize").
+api_none(php, "Symfony/Component/ErrorHandler/Internal", "TentativeTypes").

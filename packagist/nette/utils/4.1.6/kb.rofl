@@ -1,0 +1,161 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read nette/utils 4.1.6:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "nette/utils", "4.1.6", "nette/utils v4.1.6 6bf24518accf32cf845bca305e0b92078700fd01", 406, 277, 20261213).
+pkg_module(packagist, "nette/utils", "4.1.6", "Nette").
+pkg_module(packagist, "nette/utils", "4.1.6", "Nette/Iterators").
+pkg_module(packagist, "nette/utils", "4.1.6", "Nette/Utils").
+pkg_namespace(packagist, "nette/utils", "4.1.6", "Nette").
+pkg_open_at(packagist, "nette/utils", "4.1.6", "IOException", "", 10).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "InvalidStateException", "", 10).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "NotImplementedException", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "NotSupportedException", "", 7).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "Randomizer", "getBytesFromString", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "RecursiveIteratorIterator", "getSubPathname", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "Reflector", "getDeclaringClass", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "Reflector", "getDeclaringFunction", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "Reflector", "isAnonymous", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "ShouldNotHappenException", "", 5).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "constant", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "gd_info", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagealphablending", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagecolorallocatealpha", "", 2).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagecolorat", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagecolorresolvealpha", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imageconvolution", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagecopy", "", 2).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagecopyresampled", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagecreatefromstring", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagecreatetruecolor", "", 2).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagecrop", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagefilledrectangle", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imageflip", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagepng", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagesavealpha", "", 2).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagesetpixel", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagesx", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagesy", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagettfbbox", "", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "imagetypes", "", 2).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "self", "getHeight", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "self", "getTimestamp", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "self", "getWidth", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "self", "isTrueColor", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "static", "addMask", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "static", "alphaBlending", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "static", "crop", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "static", "filledRectangle", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "static", "getImageResource", 2).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "static", "getTimestamp", 1).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "static", "setTime", 2).
+pkg_open_at(packagist, "nette/utils", "4.1.6", "static", "setTimestamp", 2).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Iterators/CachingIterator.php:131", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Iterators/CachingIterator.php:40", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Iterators/CachingIterator.php:91", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Iterators/Mapper.php:21", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Iterators/Mapper.php:28", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/ArrayHash.php:20", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/ArrayList.php:20", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Arrays.php:21", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Arrays.php:525", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Callback.php:19", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/DateTime.php:195", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/FileInfo.php:23", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Finder.php:25", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Finder.php:361", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Floats.php:18", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Html.php:238", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Html.php:776", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:777", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Iterables.php:19", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Iterables.php:195", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Iterables.php:221", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Iterables.php:266", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Json.php:20", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:110", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:144", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:147", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:21", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:31", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:46", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Paginator.php:33", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Random.php:21", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Reflection.php:19", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Reflection.php:77", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:138", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:21", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:213", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:346", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:347", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Type.php:127", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Type.php:174", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Type.php:176", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Type.php:189", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Type.php:283", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Validators.php:158", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Validators.php:178", 1).
+pkg_unplaced_at(packagist, "nette/utils", "4.1.6", "src/Utils/Validators.php:19", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Iterators/CachingIterator.php:CachingIterator.__construct", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/DateTime.php:DateTime.createFromFormat", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/DateTime.php:DateTime.from", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/DateTimeImmutable.php:DateTimeImmutable.__construct", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/DateTimeImmutable.php:DateTimeImmutable.createFromFormat", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/DateTimeImmutable.php:DateTimeImmutable.from", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/DateTimeImmutable.php:DateTimeImmutable.resolve", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/FileInfo.php:FileInfo.__construct", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/FileSystem.php:FileSystem.copy", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/FileSystem.php:FileSystem.createDir", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/FileSystem.php:FileSystem.delete", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/FileSystem.php:FileSystem.makeWritable", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/FileSystem.php:FileSystem.open", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/FileSystem.php:FileSystem.read", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/FileSystem.php:FileSystem.write", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Finder.php:Finder.buildPlan", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Finder.php:Finder.getIterator", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Finder.php:Finder.traverseDir", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Html.php:Html.el", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Html.php:Html.render", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.__construct", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.ensureExtension", 6).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.fromBlank", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.getHeight", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.getWidth", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.invokeSafe", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.output", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.resize", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.resolveColor", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Image.php:Image.toString", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Iterables.php:Iterables.toIterator", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:ObjectHelpers.getMagicProperties", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:ObjectHelpers.parseFullDoc", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:ObjectHelpers.strictCall", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/ObjectHelpers.php:ObjectHelpers.strictStaticCall", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Process.php:Process.__construct", 4).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Process.php:Process.consumeBuffer", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Process.php:Process.createInputDescriptor", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Process.php:Process.createOutputDescriptor", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Process.php:Process.enforceTimeout", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Process.php:Process.getExitCode", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Process.php:Process.wait", 3).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Reflection.php:Reflection.getPropertyDeclaringClass", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Reflection.php:Reflection.getUseStatements", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Reflection.php:Reflection.parseUseStatements", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Reflection.php:Reflection.toString", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:Strings.match", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:Strings.matchAll", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:Strings.replace", 2).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:Strings.substring", 8).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Strings.php:Strings.toAscii", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Type.php:Type.allows", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Type.php:Type.fromReflectionType", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Type.php:Type.resolve", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Validators.php:Validators.assert", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Validators.php:Validators.everyIs", 1).
+pkg_via(packagist, "nette/utils", "4.1.6", "src/Utils/Validators.php:Validators.is", 2).

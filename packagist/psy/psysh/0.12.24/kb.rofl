@@ -1,0 +1,1015 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read psy/psysh 0.12.24:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "psy/psysh", "0.12.24", "psy/psysh v0.12.24 ca0fdcf8a7617afa3adfdf1b5fef573dffb69ca1", 2942, 1886, 20261213).
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Clipboard").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/CodeAnalysis").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/CodeCleaner").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Command").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Command/Config").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Command/ListCommand").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Command/TimeitCommand").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Completion").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Completion/Refiner").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Completion/Source").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Exception").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/ExecutionLoop").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Formatter").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Input").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Logger").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Manual").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/ManualUpdater").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Output").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Hoa").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Interactive").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Interactive/Actions").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Interactive/Helper").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Interactive/Input").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Interactive/Layout").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Interactive/Renderer").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Interactive/Suggestion").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Readline/Interactive/Suggestion/Source").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Reflection").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Shell").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Sudo").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/TabCompletion").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/TabCompletion/AutoloadWarmer").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/TabCompletion/Matcher").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/Util").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/VarDumper").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/VersionUpdater").
+pkg_module(packagist, "psy/psysh", "0.12.24", "Psy/VersionUpdater/Downloader").
+pkg_namespace(packagist, "psy/psysh", "0.12.24", "Psy").
+pkg_depends(packagist, "psy/psysh", "0.12.24", "nikic/php-parser").
+pkg_depends(packagist, "psy/psysh", "0.12.24", "symfony/console").
+pkg_depends(packagist, "psy/psysh", "0.12.24", "symfony/var-dumper").
+pkg_derived_with(packagist, "psy/psysh", "0.12.24", "nikic/php-parser/5.10.0/effects.rofl").
+pkg_derived_with(packagist, "psy/psysh", "0.12.24", "symfony/console/8.2.1/effects.rofl").
+pkg_derived_with(packagist, "psy/psysh", "0.12.24", "symfony/var-dumper/8.2.1/effects.rofl").
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "ArrayInput", "setInteractive", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "BufferCommand", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Collator", "compare", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Data", "withMaxDepth", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Error", "getAttributes", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Error", "getRawMessage", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "InputDefinition", "getArgumentCount", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "InputDefinition", "getArguments", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "InputInterface", "setInteractive", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Name", "toString", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Node", "getAttribute", 6).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Node", "getAttributes", 4).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Node", "getStartLine", 16).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Node", "getSubNodeNames", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Node", "getType", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Node", "isAbstract", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Node", "isFinal", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "NodeTraverser", "addVisitor", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "NodeTraverser", "traverse", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputFormatterInterface", "format", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputFormatterInterface", "getStyle", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputFormatterInterface", "hasStyle", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputFormatterInterface", "isDecorated", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputFormatterInterface", "setStyle", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputInterface", "getErrorOutput", 3).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputInterface", "getVerbosity", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputInterface", "write", 3).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "OutputInterface", "writeln", 11).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "PharData", "", 3).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "PharData", "extractTo", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "PharData", "valid", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "PhpParserError", "getMessage", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "PhpParserFactory", "create", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "PhpParserFactory", "createForHostVersion", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "QuestionHelper", "ask", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Reflector", "getDocComment", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Reflector", "getEndLine", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Reflector", "getFileName", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Reflector", "getName", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "SplFileInfo", "getCTime", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "SplFileInfo", "getMTime", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "SplFileInfo", "getOwner", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "SplFileInfo", "getSize", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "SplFileInfo", "getType", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Standard", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "StreamOutput", "getFormatter", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "StreamOutput", "getStream", 4).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "StreamOutput", "getVerbosity", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "StreamOutput", "isDecorated", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Formatter.OutputFormatter", "format", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Helper.Helper", "removeDecoration", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Helper.Helper", "strlen", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Helper.Helper", "substr", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Input", "ArgvInput", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Input", "InputDefinition", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Input.ArgvInput", "bind", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Input.ArgvInput", "getArgument", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Symfony/Component/Console/Input.ArgvInput", "getOption", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Throwable", "getRawMessage", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Throwable", "getTrace", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "Throwable", "raise", 8).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\array_pop", "onExit", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\cli_get_process_title", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\cli_set_process_title", "", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\constant", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\end", "", 5).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\end", "getAttribute", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_add_history", "", 3).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_callback_handler_remove", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_clear_history", "", 5).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_completion_function", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_info", "", 5).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_list_history", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_read_history", "", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_redisplay", "", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\readline_write_history", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\setproctitle", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\token_get_all", "", 3).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\token_name", "", 40).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\uasort", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\uopz_allow_exit", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\usort", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "\\xdebug_is_debugger_active", "", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "eval", "", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "_bindArrowLeft", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "_bindArrowRight", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "_bindBackspace", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "_read", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "_readLine", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "addHistory", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "childFirst", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getAutocompleter", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getContext", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getId", 10).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getLine", 6).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getLineCurrent", 9).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getLineLength", 4).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getOutput", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getParameters", 10).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getPrefix", 2).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "getPresenter", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "nextHistory", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "previousHistory", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "rawOutput", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "run", 1).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "setBuffer", 6).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "setLine", 4).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "setLineCurrent", 4).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "setParameters", 10).
+pkg_open_at(packagist, "psy/psysh", "0.12.24", "self", "useUnicode", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeAnalysis/BufferAnalyzer.php:74", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:104", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:304", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:409", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:508", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ListPass.php:56", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ListPass.php:69", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/PassableByReferencePass.php:77", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/StrictTypesPass.php:69", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/CodeArgumentParser.php:45", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/CodeArgumentParser.php:53", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:30", 12).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:45", 27).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:75", 26).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/Config/ConfigSetCommand.php:79", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/DocCommand.php:111", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/EditCommand.php:38", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/HistoryCommand.php:43", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/ListCommand/Enumerator.php:63", 9).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/ParseCommand.php:44", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/ReflectingCommand.php:61", 5).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/SudoCommand.php:46", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/ThrowUpCommand.php:41", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/TimeitCommand.php:52", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/TraceCommand.php:35", 2).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Command/WhereamiCommand.php:32", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/CommandMapTrait.php:37", 3).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/CompletionEngine.php:149", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Refiner/CommandContextRefiner.php:36", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Refiner/CommandContextRefiner.php:59", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/ClassConstantSource.php:51", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/ClassConstantSource.php:52", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandArgumentSource.php:35", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandArgumentSource.php:60", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandOptionSource.php:35", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandOptionSource.php:60", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandOptionSource.php:61", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandOptionSource.php:64", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandSource.php:46", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/MagicMethodSource.php:60", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/MagicMethodSource.php:64", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/MagicPropertySource.php:57", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/MatcherAdapterSource.php:95", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/MatcherAdapterSource.php:96", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/MethodSource.php:53", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/ObjectMethodSource.php:61", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/ObjectPropertySource.php:56", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/PropertySource.php:53", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/StaticMethodSource.php:55", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/StaticMethodSource.php:56", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:1352", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:1861", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:1952", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:2675", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:2918", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:3216", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:3264", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:887", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:902", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Exception/BreakException.php:27", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Exception/ParseErrorException.php:34", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Exception/ThrowUpException.php:25", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Exception/ThrowUpException.php:33", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Input/CodeArgument.php:48", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Input/ShellInput.php:40", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Input/ShellInput.php:59", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Input/ShellInput.php:71", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Manual/V3Manual.php:100", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Manual/V3Manual.php:118", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Manual/V3Manual.php:72", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Manual/V3Manual.php:86", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/IntervalChecker.php:43", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/IntervalChecker.php:59", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/IntervalChecker.php:69", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:148", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:156", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:164", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:168", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:169", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:174", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:178", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:185", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:192", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:194", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:195", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:201", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:203", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:75", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/BuiltinOutputPager.php:37", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/PassthruPager.php:29", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/PassthruPager.php:40", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:125", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:133", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:166", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:184", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:186", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:189", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:41", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:104", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:118", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:136", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:144", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:152", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:160", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:168", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:179", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:190", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:198", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:206", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:214", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:222", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:50", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:82", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:92", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/AutocompleterAggregate.php:69", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/AutocompleterAggregate.php:80", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/AutocompleterPath.php:111", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:101", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:109", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:117", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:125", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:133", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:142", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:150", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:158", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:166", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:85", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:93", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleOutput.php:100", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:280", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:335", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:387", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:399", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:417", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:435", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:686", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:717", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleWindow.php:391", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleWindow.php:435", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Event.php:142", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Event.php:154", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/EventListener.php:86", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/EventListener.php:96", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/EventListens.php:60", 10).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ExceptionIdle.php:114", 8).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ExceptionIdle.php:207", 8).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ExceptionIdle.php:220", 8).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/File.php:198", 6).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/File.php:230", 6).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/File.php:238", 6).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/File.php:246", 6).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/File.php:254", 6).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileDirectory.php:143", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileDirectory.php:147", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileDirectory.php:171", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileDirectory.php:172", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileDirectory.php:179", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileGeneric.php:262", 7).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileGeneric.php:291", 8).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileGeneric.php:305", 7).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileGeneric.php:84", 5).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:108", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:126", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:148", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:205", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:217", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:229", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:106", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:122", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:163", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:171", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:179", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:191", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:277", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:94", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:102", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:118", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:159", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:167", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:175", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:90", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:106", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:122", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:163", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:171", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:179", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:191", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:277", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:94", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorFileSystem.php:61", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorFileSystem.php:63", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorFileSystem.php:76", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorRecursiveDirectory.php:104", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorRecursiveDirectory.php:106", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorRecursiveDirectory.php:64", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorRecursiveDirectory.php:66", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorRecursiveDirectory.php:82", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorRecursiveDirectory.php:90", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorSplFileInfo.php:61", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorSplFileInfo.php:86", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ProtocolNode.php:93", 4).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:148", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:171", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:179", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:752", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:767", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:837", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:898", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Stream.php:266", 10).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Stream.php:484", 10).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Stream.php:503", 10).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Xcallable.php:164", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/FallbackAction.php:53", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/FallbackAction.php:66", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:149", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:46", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:98", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:184", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:323", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:325", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:345", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:359", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/FrameRenderer.php:150", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/SuggestionEngine.php:96", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/SuggestionEngine.php:97", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/SuggestionEngine.php:99", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:113", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:121", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:160", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:223", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:274", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:282", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/TerminalOutput.php:31", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/TerminalOutput.php:48", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/TerminalOutput.php:58", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/InteractiveReadline.php:291", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:101", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:126", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:131", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:59", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:64", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:69", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:74", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:91", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1001", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1014", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:121", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:126", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1777", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1786", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1797", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1799", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1811", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1851", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1854", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1855", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1856", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1866", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1868", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1911", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1915", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1937", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:1961", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:2324", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:359", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:388", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:390", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:398", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:521", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:535", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:540", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:545", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:554", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:557", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:566", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:570", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:574", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:579", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:584", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:588", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:684", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:875", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:893", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:960", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:972", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Shell.php:991", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ShellLogger.php:44", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ShellLogger.php:58", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/ShellLogger.php:72", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Sudo.php:102", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Sudo.php:32", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Sudo.php:87", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractDefaultParametersMatcher.php:26", 4).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractDefaultParametersMatcher.php:30", 4).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractDefaultParametersMatcher.php:32", 4).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/ClassMethodDefaultParametersMatcher.php:34", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/ClassMethodDefaultParametersMatcher.php:35", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/CommandsMatcher.php:49", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/ObjectMethodDefaultParametersMatcher.php:41", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/ObjectMethodDefaultParametersMatcher.php:42", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:376", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:383", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:384", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:392", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:393", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:402", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:432", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:439", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:440", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:448", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:449", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:458", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Mirror.php:64", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Mirror.php:65", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/Util/Mirror.php:66", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Cloner.php:33", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Dumper.php:107", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Dumper.php:43", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Dumper.php:51", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Dumper.php:60", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Dumper.php:68", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Dumper.php:82", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Dumper.php:90", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Dumper.php:99", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/DumperBase.php:53", 2).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Presenter.php:61", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Presenter.php:67", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Presenter.php:89", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:113", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:120", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:121", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:131", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:138", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:141", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:150", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:161", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:168", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:93", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:109", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:227", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:238", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:240", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:241", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:242", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:243", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:244", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:293", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:624", 1).
+pkg_unplaced_at(packagist, "psy/psysh", "0.12.24", "src/functions.php:627", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeAnalysis/BufferAnalysis.php:BufferAnalysis.hasControlStructureWithoutBody", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeAnalysis/BufferAnalysis.php:BufferAnalysis.hasEOFError", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeAnalysis/BufferAnalysis.php:BufferAnalysis.isEOFError", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeAnalysis/BufferAnalyzer.php:BufferAnalyzer.__construct", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeAnalysis/BufferAnalyzer.php:BufferAnalyzer.analyze", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeAnalysis/BufferAnalyzer.php:BufferAnalyzer.buildAnalysis", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeAnalysis/BufferAnalyzer.php:BufferAnalyzer.canBeFixedWithSemicolon", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:CodeCleaner.__construct", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:CodeCleaner.addImplicitDebugContext", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:CodeCleaner.getDefaultPasses", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:CodeCleaner.parse", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:CodeCleaner.resolveFunctionName", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner.php:CodeCleaner.setAliasesByTypeForNamespace", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ImplicitReturnPass.php:ImplicitReturnPass.addImplicitReturn", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ImplicitUsePass.php:ImplicitUsePass.buildShortNameMap", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ImplicitUsePass.php:ImplicitUsePass.collectAliasesInNodes", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ImplicitUsePass.php:ImplicitUsePass.collectNamesInNodes", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/NamespaceAwarePass.php:NamespaceAwarePass.enterNode", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/NamespaceAwarePass.php:NamespaceAwarePass.getFullyQualifiedName", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/NamespaceAwarePass.php:NamespaceAwarePass.getParts", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/NamespacePass.php:NamespacePass.setNamespace", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/PassableByReferencePass.php:PassableByReferencePass.validateArrayMultisort", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ReturnTypePass.php:ReturnTypePass.typeName", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/UseStatementPass.php:UseStatementPass.validateUseStatement", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ValidClassNamePass.php:ValidClassNamePass.validateClassStatement", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ValidClassNamePass.php:ValidClassNamePass.validateInterfaceStatement", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ValidClassNamePass.php:ValidClassNamePass.validateTraitStatement", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ValidConstructorPass.php:ValidConstructorPass.getParts", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CodeCleaner/ValidConstructorPass.php:ValidConstructorPass.validateConstructor", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/CodeArgumentParser.php:CodeArgumentParser.__construct", 9).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:Command.argumentsAsText", 24).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:Command.asText", 26).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:Command.asTextForInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:Command.getArguments", 24).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:Command.getOptions", 24).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:Command.optionsAsText", 24).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Command.php:Command.run", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Config/AbstractConfigCommand.php:AbstractConfigCommand.getOption", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Config/AbstractConfigCommand.php:AbstractConfigCommand.getOptionNames", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Config/ConfigSetCommand.php:ConfigSetCommand.asText", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/Config/ConfigSetCommand.php:ConfigSetCommand.renderSettableKeys", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ConfigCommand.php:ConfigCommand.asTextForInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ConfigCommand.php:ConfigCommand.createChildCommand", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ConfigCommand.php:ConfigCommand.createChildInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ConfigCommand.php:ConfigCommand.getActionFromInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ConfigCommand.php:ConfigCommand.rawArguments", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ConfigCommand.php:ConfigCommand.resolveArgumentCompletion", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/DocCommand.php:DocCommand.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/DocCommand.php:DocCommand.getManualIds", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/HistoryCommand.php:HistoryCommand.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ParseCommand.php:ParseCommand.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ReflectingCommand.php:ReflectingCommand.__construct", 6).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/SudoCommand.php:SudoCommand.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/ThrowUpCommand.php:ThrowUpCommand.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/TimeitCommand.php:TimeitCommand.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Command/TraceCommand.php:TraceCommand.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/CommandMapTrait.php:CommandMapTrait.setCommands", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/CompletionEngine.php:CompletionEngine.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/CompletionEngine.php:CompletionEngine.collectFromSources", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/CompletionEngine.php:CompletionEngine.getCompletions", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/ContextAnalyzer.php:ContextAnalyzer.__construct", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/ContextAnalyzer.php:ContextAnalyzer.analyze", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/ContextAnalyzer.php:ContextAnalyzer.tryParse", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/FuzzyMatcher.php:FuzzyMatcher.filter", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandOptionSource.php:CommandOptionSource.createInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandOptionSource.php:CommandOptionSource.isOptionUsed", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/CommandSource.php:CommandSource.setCommands", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/MatcherAdapterSource.php:MatcherAdapterSource.convertToTokens", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/Source/StaticPropertySource.php:StaticPropertySource.getStaticPropertiesFromClass", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/TypeResolver.php:TypeResolver.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/TypeResolver.php:TypeResolver.cleanIncompleteExpression", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/TypeResolver.php:TypeResolver.resolveClassName", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/TypeResolver.php:TypeResolver.resolveExpressionTypes", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/TypeResolver.php:TypeResolver.resolveNodeTypes", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/TypeResolver.php:TypeResolver.resolveSpecialKeyword", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/TypeResolver.php:TypeResolver.resolveTypes", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Completion/TypeResolver.php:TypeResolver.resolveTypesFromParsedExpression", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.allDirNames", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.configDirs", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.configFiles", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.currentConfigDir", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.currentDataDir", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.dataDirs", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.dataFiles", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.getEnv", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.getEnvArray", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.homeConfigDir", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.homeDir", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.pathDirs", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.prettyPath", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.runtimeDir", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.which", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ConfigPaths.php:ConfigPaths.windowsHomeDir", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.__construct", 18).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.addMatchers", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.applyFormatterStyles", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.bootstrapInteractiveHistoryFile", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.clipboardCommandExists", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.fromInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getAutoloadWarmers", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getCodeCleaner", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getConfigFile", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getConfigFileFromInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getHistoryFile", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getInputOptions", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getManual", 6).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getManualDb", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getManualDbFile", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getManualInstallDir", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getManualUpdateCheckCacheFile", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getOutput", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getOutputDecorated", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getPager", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getPagerFromInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getReadline", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getReadlineClass", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getRuntimeDir", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getUpdateCheckCacheFile", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.getVerbosityFromInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.init", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.loadConfig", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.loadConfigFile", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.loadLocalConfigIfPresent", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.loadLocalConfigIfTrusted", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.loadManual", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.outputIsPiped", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.parseLoggingConfig", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.parseWarmAutoloadConfig", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.setOutput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.setShell", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.setTheme", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.setVerbosity", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.setWarmAutoload", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.shouldReportAutoloadWarming", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.syncShellExtensions", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.theme", 6).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.useBracketedPaste", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.usePcntl", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Configuration.php:Configuration.usesInteractiveHistoryFormat", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Exception/BreakException.php:BreakException.__construct", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Exception/ParseErrorException.php:ParseErrorException.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Exception/ParseErrorException.php:ParseErrorException.fromParseError", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Exception/ThrowUpException.php:ThrowUpException.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionClosure.php:ExecutionClosure.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/RunkitReloader.php:RunkitReloader.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/RunkitReloader.php:RunkitReloader.reload", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/UopzReloader.php:UopzReloader.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/UopzReloader.php:UopzReloader.reload", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/UopzReloader.php:UopzReloader.reloadSkippedFiles", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/UopzReloaderVisitor.php:UopzReloaderVisitor.checkClassLimitations", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/UopzReloaderVisitor.php:UopzReloaderVisitor.reloadClassConstants", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/UopzReloaderVisitor.php:UopzReloaderVisitor.reloadFunction", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/UopzReloaderVisitor.php:UopzReloaderVisitor.reloadGlobalConstants", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ExecutionLoop/UopzReloaderVisitor.php:UopzReloaderVisitor.reloadMethod", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/CodeFormatter.php:CodeFormatter.formatCode", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/CodeFormatter.php:CodeFormatter.formatInputLines", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/CodeFormatter.php:CodeFormatter.formatInputSpan", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/CodeFormatter.php:CodeFormatter.getStartLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/CodeFormatter.php:CodeFormatter.isReflectable", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/CodeFormatter.php:CodeFormatter.numberLines", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/CodeFormatter.php:CodeFormatter.tokenizeSnippetSpans", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/CodeFormatter.php:CodeFormatter.tokenizeSpans", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/ManualFormatter.php:ManualFormatter.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/ManualFormatter.php:ManualFormatter.formatClass", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/ManualFormatter.php:ManualFormatter.formatConstant", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/ManualFormatter.php:ManualFormatter.formatDescriptionBody", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/ManualFormatter.php:ManualFormatter.formatFunction", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/ManualWrapper.php:ManualWrapper.width", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/SignatureFormatter.php:SignatureFormatter.formatClass", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/SignatureFormatter.php:SignatureFormatter.formatClassConstant", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/SignatureFormatter.php:SignatureFormatter.formatFunction", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/SignatureFormatter.php:SignatureFormatter.formatMagicMethod", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/SignatureFormatter.php:SignatureFormatter.formatMagicProperty", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/SignatureFormatter.php:SignatureFormatter.formatMethod", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/SignatureFormatter.php:SignatureFormatter.formatProperty", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Formatter/TraceFormatter.php:TraceFormatter.formatTrace", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Manual/V3Manual.php:V3Manual.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:ManualUpdate.fromConfig", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:ManualUpdate.getDownloader", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:ManualUpdate.getFormatsToUpdate", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:ManualUpdate.getManualMeta", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ManualUpdater/ManualUpdate.php:ManualUpdate.handleInvalidManual", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/BuiltinOutputPager.php:BuiltinOutputPager.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/BuiltinOutputPager.php:BuiltinOutputPager.emitInline", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:ShellOutput.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:ShellOutput.closePager", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:ShellOutput.createPager", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:ShellOutput.initFormatters", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:ShellOutput.setTheme", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:ShellOutput.stopPaging", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutput.php:ShellOutput.write", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:ShellOutputAdapter.numberLines", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:ShellOutputAdapter.startPaging", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:ShellOutputAdapter.stopPaging", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/ShellOutputAdapter.php:ShellOutputAdapter.write", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/Theme.php:Theme.applyStyles", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Output/Theme.php:Theme.grayExists", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ParserFactory.php:ParserFactory.createParser", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.getProjectTrustFileForWrite", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.getProjectTrustFilePath", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.getProjectTrustStatus", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.getTrustedProjectRoots", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.isProjectTrusted", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.promptForTrust", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.saveTrustedProjectRoots", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.trustProjectRoot", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.warnTrustPersistenceFailed", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ProjectTrust.php:ProjectTrust.warnUntrustedAutoloadWarming", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/GNUReadline.php:GNUReadline.listHistory", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/GNUReadline.php:GNUReadline.writeHistory", 5).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Console.php:Console.getInput", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.bip", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.clear", 5).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.getPosition", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.hide", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.move", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.moveTo", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.restore", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.save", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleCursor.php:ConsoleCursor.show", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:ConsoleInput.__construct", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:ConsoleInput.eof", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:ConsoleInput.read", 6).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:ConsoleInput.readCharacter", 5).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleInput.php:ConsoleInput.readLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleOutput.php:ConsoleOutput.write", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleOutput.php:ConsoleOutput.writeAll", 30).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.__construct", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus._close", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus._open", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.getExitCode", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.getPipe", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.getStatus", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.isPipeSeekable", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.read", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.readLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.scanf", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleProcessus.php:ConsoleProcessus.write", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleWindow.php:ConsoleWindow.getSize", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ConsoleWindow.php:ConsoleWindow.scroll", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ExceptionIdle.php:ExceptionIdle.getPreviousThrow", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ExceptionIdle.php:ExceptionIdle.raise", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ExceptionIdle.php:ExceptionIdle.uncaught", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/File.php:File.__construct", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileDirectory.php:FileDirectory.__construct", 6).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileDirectory.php:FileDirectory.copy", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileDirectory.php:FileDirectory.create", 9).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileGeneric.php:FileGeneric.copy", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileGeneric.php:FileGeneric.getStatistic", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLink.php:FileLink.__construct", 6).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:FileLinkRead.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:FileLinkRead.read", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkRead.php:FileLinkRead.scanf", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:FileLinkReadWrite.__construct", 5).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:FileLinkReadWrite.read", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:FileLinkReadWrite.scanf", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileLinkReadWrite.php:FileLinkReadWrite.write", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:FileRead.__construct", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:FileRead.read", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileRead.php:FileRead.scanf", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:FileReadWrite.__construct", 5).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:FileReadWrite.read", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:FileReadWrite.scanf", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/FileReadWrite.php:FileReadWrite.write", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorRecursiveDirectory.php:IteratorRecursiveDirectory.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/IteratorSplFileInfo.php:IteratorSplFileInfo.getMTime", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Protocol.php:Protocol.resolve", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ProtocolNode.php:ProtocolNode._resolve", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/ProtocolWrapper.php:ProtocolWrapper.realPath", 8).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:Readline._read", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:Readline._readLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Readline.php:Readline.readLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Stream.php:Stream.__construct", 35).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Stream.php:Stream._getStream", 10).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Stream.php:Stream._setStream", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Stream.php:Stream.close", 11).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Stream.php:Stream.open", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Hoa/Xcallable.php:Xcallable.getValidCallback", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/HistoryExpansionAction.php:HistoryExpansionAction.execute", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/HistoryExpansionAction.php:HistoryExpansionAction.getExpansion", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/InsertLineBreakAction.php:InsertLineBreakAction.execute", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/InsertOpenBracketAction.php:InsertOpenBracketAction.shouldDedentForControlStructureBrace", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/RejectSyntaxErrorAction.php:RejectSyntaxErrorAction.hasOpenBracketsBeforeCursor", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/SelfInsertAction.php:SelfInsertAction.execute", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/TabAction.php:TabAction.moveSelection", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/TabAction.php:TabAction.moveSelectionHorizontal", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/TabAction.php:TabAction.updateFilter", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/TabAction.php:TabAction.updateLayout", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Actions/TabAction.php:TabAction.updateOverlay", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/ArgumentExtractorVisitor.php:ArgumentExtractorVisitor.resolveCallable", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/BracketPair.php:BracketPair.doesClosingBracketMatch", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:CommandHighlighter.applyStyle", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:CommandHighlighter.getCachedShortcutMap", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:CommandHighlighter.highlightLines", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:CommandHighlighter.highlightValue", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:CommandHighlighter.matchLongOption", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Helper/CommandHighlighter.php:CommandHighlighter.matchShortOption", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/HistorySearch.php:HistorySearch.findNext", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/HistorySearch.php:HistorySearch.moveSelection", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.autoDedentIfClosingBracket", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.calculateIndentBeforeCursor", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.deletePreviousToken", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.findNextToken", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.findPreviousToken", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.getParsedTokenPositions", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.getParsedTokens", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.hasUnclosedBracketsBeforeCursor", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.hasUnrecoverableSyntaxError", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.isCompleteStatement", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.moveToNextVisualRow", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.moveToPreviousVisualRow", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/Buffer.php:Buffer.moveVisualRows", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/IndentationPolicy.php:IndentationPolicy.calculateClosingBracketDedent", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/IndentationPolicy.php:IndentationPolicy.calculateNextLineIndent", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/StatementCompletenessPolicy.php:StatementCompletenessPolicy.hasBalancedBrackets", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/StatementCompletenessPolicy.php:StatementCompletenessPolicy.hasUnrecoverableSyntaxError", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/StatementCompletenessPolicy.php:StatementCompletenessPolicy.isCompleteStatement", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/StatementCompletenessPolicy.php:StatementCompletenessPolicy.isUnclosedString", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Input/StatementCompletenessPolicy.php:StatementCompletenessPolicy.isUnterminatedComment", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/InteractiveSession.php:InteractiveSession.setUseBracketedPaste", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/InteractiveSession.php:InteractiveSession.start", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/InteractiveSession.php:InteractiveSession.stop", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Layout/DisplayString.php:DisplayString.offsetForWidth", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Layout/DisplayString.php:DisplayString.truncate", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Layout/DisplayString.php:DisplayString.width", 9).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Layout/DisplayString.php:DisplayString.widthWithoutAnsi", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Layout/DisplayString.php:DisplayString.widthWithoutFormatting", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.appendToSearch", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.buildBrowseBindings", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.buildSearchInputBindings", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.emitToScrollback", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.fitsInline", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.handleKey", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.page", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Pager.php:Pager.render", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.__construct", 6).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.activeMode", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.createPager", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.display", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.escapeCurrentFrameForAbort", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.getPromptWidthForCurrentLine", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.isCommand", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.isCommandInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.isInOpenStringOrComment", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.popMode", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.readline", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.setCompletionEngine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.setOverlay", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.setShell", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Readline.php:Readline.updateSuggestion", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/CompletionMenuWidget.php:CompletionMenuWidget.renderStatusLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/CompletionMenuWidget.php:CompletionMenuWidget.resolveMaxRows", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/FrameRenderer.php:FrameRenderer.addHistoryLines", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/FrameRenderer.php:FrameRenderer.getPromptWidthForCurrentLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/FrameRenderer.php:FrameRenderer.renderOverlayInto", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/FrameRenderer.php:FrameRenderer.renderSearchFrame", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/FrameRenderer.php:FrameRenderer.syncFrame", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/HistorySearchOverlayWidget.php:HistorySearchOverlayWidget.highlightQuery", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/HistorySearchOverlayWidget.php:HistorySearchOverlayWidget.resolveMaxRows", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/InputFrameWidget.php:InputFrameWidget.addHistoryLines", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/InputFrameWidget.php:InputFrameWidget.buildInputLines", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/InputFrameWidget.php:InputFrameWidget.formatInputLines", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/InputFrameWidget.php:InputFrameWidget.getCursorPosition", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/InputFrameWidget.php:InputFrameWidget.getPromptWidthForCurrentLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/InputFrameWidget.php:InputFrameWidget.getPromptWidthForLine", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/InputFrameWidget.php:InputFrameWidget.render", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/InputFrameWidget.php:InputFrameWidget.wrapContentInFrame", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/LineMetrics.php:LineMetrics.frameRowCount", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/LineMetrics.php:LineMetrics.getTerminalWidth", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/LineMetrics.php:LineMetrics.lineRowCount", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/LineMetrics.php:LineMetrics.rowOffsetBeforeLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/LineMetrics.php:LineMetrics.softWrap", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/OverlayViewport.php:OverlayViewport.getAvailableRows", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/PagerWidget.php:PagerWidget.highlightQuery", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/PagerWidget.php:PagerWidget.renderStatusLine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Renderer/PagerWidget.php:PagerWidget.truncateLineToRows", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/Source/CallSignatureSource.php:CallSignatureSource.getFunctionSignature", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/SuggestionEngine.php:SuggestionEngine.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/SuggestionEngine.php:SuggestionEngine.addSource", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/SuggestionEngine.php:SuggestionEngine.ensureFrecencyIndex", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/SuggestionEngine.php:SuggestionEngine.selectBestCandidate", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Suggestion/SuggestionEngine.php:SuggestionEngine.sortSources", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.bell", 7).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.disableAltScreen", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.disableBracketedPaste", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.disableMouseReporting", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.enableAltScreen", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.enableBracketedPaste", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.enableMouseReporting", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.flush", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.format", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.getFormatter", 5).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.getHeight", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.getWidth", 6).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.write", 13).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/Terminal.php:Terminal.writeFormatted", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/TerminalOutput.php:TerminalOutput.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Interactive/TerminalOutput.php:TerminalOutput.syncState", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/InteractiveReadline.php:InteractiveReadline.applyDynamicInputFrameColor", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:LegacyReadline.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:LegacyReadline.inputInOpenStringOrComment", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/LegacyReadline.php:LegacyReadline.isCommand", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Transient.php:Transient.getStdin", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Userland.php:Userland.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Readline/Userland.php:Userland.redisplay", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Reflection/ReflectionConstant.php:ReflectionConstant.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.__construct", 9).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.add", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.addCode", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.addCommand", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.addHistory", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.addInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.addLegacyMatchersToCompletionEngine", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.addMatchers", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.addPendingCodeBufferToHistory", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.afterLoop", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.appendCode", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.beforeLoop", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.boot", 30).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.captureOutputStreamPositions", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.configureCommand", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.configureReadline", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.doInteractiveRun", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.doNonInteractiveRun", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.execute", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.flushCode", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.formatException", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.formatExceptionDetails", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.getDefaultLoopListeners", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.getInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.getManual", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.getMessageLabel", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.getSeverity", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.hasCommand", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.inputInOpenStringOrComment", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.isCompactTheme", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.loadLocalConfig", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.markLegacyOutputWritten", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.notifyOutputWritten", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.onExecute", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.onInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.outputWasWrittenSince", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.presentValue", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.readline", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.refreshCommandDependencies", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.resetShellOutputWritten", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.run", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.runCommand", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.setCode", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.setOutput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.warmAutoloader", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.writeException", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.writeExceptionHeader", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.writeLegacyInputSpacer", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.writePhpCommandCollisionHint", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.writeReturnValue", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.writeSeparator", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Shell.php:Shell.writeSpacer", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ShellLogger.php:ShellLogger.logExecute", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/ShellLogger.php:ShellLogger.logInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Sudo.php:Sudo.fetchProperty", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/AutoCompleter.php:AutoCompleter.processCallback", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/AutoloadWarmer/ComposerAutoloadWarmer.php:ComposerAutoloadWarmer.generateClassMap", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/AutoloadWarmer/ComposerAutoloadWarmer.php:ComposerAutoloadWarmer.getClassNames", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractContextAwareMatcher.php:AbstractContextAwareMatcher.getVariable", 5).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractContextAwareMatcher.php:AbstractContextAwareMatcher.getVariables", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractDefaultParametersMatcher.php:AbstractDefaultParametersMatcher.getDefaultParameterCompletion", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractMatcher.php:AbstractMatcher.getInput", 12).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractMatcher.php:AbstractMatcher.getNamespaceAndClass", 4).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractMatcher.php:AbstractMatcher.hasToken", 5).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/AbstractMatcher.php:AbstractMatcher.tokenIs", 22).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/CommandsMatcher.php:CommandsMatcher.setCommands", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/MagicMethodsMatcher.php:MagicMethodsMatcher.getInstanceMatches", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/MagicMethodsMatcher.php:MagicMethodsMatcher.getStaticMatches", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/MagicPropertiesMatcher.php:MagicPropertiesMatcher.getInstanceMatches", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/MagicPropertiesMatcher.php:MagicPropertiesMatcher.getStaticMatches", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/TabCompletion/Matcher/VariablesMatcher.php:VariablesMatcher.getInput", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:Docblock.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:Docblock.getMagicMethods", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:Docblock.getMagicProperties", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:Docblock.parseMethodTags", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:Docblock.parsePropertyTags", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/Util/Docblock.php:Docblock.setComment", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Cloner.php:Cloner.cloneVar", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VarDumper/DumperBase.php:DumperBase.__construct", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Presenter.php:Presenter.__construct", 2).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Presenter.php:Presenter.addCasters", 3).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VarDumper/Presenter.php:Presenter.present", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/Installer.php:Installer.install", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/Installer.php:Installer.isValidSource", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:SelfUpdate.getDownloader", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/VersionUpdater/SelfUpdate.php:SelfUpdate.run", 1).
+pkg_via(packagist, "psy/psysh", "0.12.24", "src/functions.php:info", 1).
+pkg_load_effect(packagist, "psy/psysh", "0.12.24", clock).
+pkg_load_effect(packagist, "psy/psysh", "0.12.24", disk_meta).
+pkg_load_effect(packagist, "psy/psysh", "0.12.24", proc_signal).
+pkg_load_effect(packagist, "psy/psysh", "0.12.24", proc_spawn).

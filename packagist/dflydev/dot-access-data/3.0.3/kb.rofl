@@ -1,0 +1,18 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read dflydev/dot-access-data 3.0.3:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "dflydev/dot-access-data", "3.0.3", "dflydev/dot-access-data v3.0.3 a23a2bf4f31d3518f3ecb38660c95715dfead60f", 21, 16, 20261213).
+pkg_module(packagist, "dflydev/dot-access-data", "3.0.3", "Dflydev/DotAccessData").
+pkg_module(packagist, "dflydev/dot-access-data", "3.0.3", "Dflydev/DotAccessData/Exception").
+pkg_namespace(packagist, "dflydev/dot-access-data", "3.0.3", "Dflydev/DotAccessData").
+pkg_unplaced_at(packagist, "dflydev/dot-access-data", "3.0.3", "src/Data.php:191", 1).
+pkg_unplaced_at(packagist, "dflydev/dot-access-data", "3.0.3", "src/Exception/MissingPathException.php:30", 1).
+pkg_via(packagist, "dflydev/dot-access-data", "3.0.3", "src/Data.php:Data.get", 2).
+pkg_via(packagist, "dflydev/dot-access-data", "3.0.3", "src/Exception/MissingPathException.php:MissingPathException.__construct", 1).

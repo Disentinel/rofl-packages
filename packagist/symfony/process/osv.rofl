@@ -1,0 +1,17 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "symfony/process", "8.2.1", 2, 20261213).
+advisory(packagist, "symfony/process", "GHSA-qq5c-677p-737q", high, "Symfony vulnerable to command execution hijack on Windows with Process class").
+advisory_alias("GHSA-qq5c-677p-737q", "CVE-2024-51736").
+advisory_range("GHSA-qq5c-677p-737q", "symfony/process", "0", "5.4.46").
+advisory_range("GHSA-qq5c-677p-737q", "symfony/process", "6.0.0", "6.4.14").
+advisory_range("GHSA-qq5c-677p-737q", "symfony/process", "7.0.0", "7.1.7").
+advisory(packagist, "symfony/process", "GHSA-r39x-jcww-82v6", moderate, "Symfony's incorrect argument escaping under MSYS2/Git Bash can lead to destructive file operations on Windows").
+advisory_alias("GHSA-r39x-jcww-82v6", "CVE-2026-24739").
+advisory_range("GHSA-r39x-jcww-82v6", "symfony/process", "0", "5.4.51").
+advisory_range("GHSA-r39x-jcww-82v6", "symfony/process", "6.4", "6.4.33").
+advisory_range("GHSA-r39x-jcww-82v6", "symfony/process", "7.3", "7.3.11").
+advisory_range("GHSA-r39x-jcww-82v6", "symfony/process", "7.4", "7.4.5").
+advisory_range("GHSA-r39x-jcww-82v6", "symfony/process", "8.0", "8.0.5").

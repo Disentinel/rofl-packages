@@ -1,0 +1,14 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of league/config 1.2.0 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "League/Config/Exception.InvalidConfigurationException", "forConfigOption", stdout).
+api_effect(php, "League/Config/Exception.ValidationException", "forConfigOption", stdout).
+api_none(php, "League/Config", "Configuration").
+api_none(php, "League/Config", "ReadOnlyConfiguration").
+api_none(php, "League/Config.Configuration", "addSchema").
+api_none(php, "League/Config.Configuration", "merge").
+api_none(php, "League/Config.Configuration", "reader").
+api_none(php, "League/Config/Exception.UnknownOptionException", "getPath").
+api_none(php, "League/Config/Exception.ValidationException", "getMessages").

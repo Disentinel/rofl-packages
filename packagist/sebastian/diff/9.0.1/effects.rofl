@@ -1,0 +1,36 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of sebastian/diff 9.0.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "SebastianBergmann/Diff/Output.DiffOnlyOutputBuilder", "getDiff", disk_read).
+api_effect(php, "SebastianBergmann/Diff/Output.DiffOnlyOutputBuilder", "getDiff", disk_write).
+api_effect(php, "SebastianBergmann/Diff/Output.DiffOnlyOutputBuilder", "getDiff", proc_exit).
+api_effect(php, "SebastianBergmann/Diff/Output.StrictUnifiedDiffOutputBuilder", "getDiff", disk_read).
+api_effect(php, "SebastianBergmann/Diff/Output.StrictUnifiedDiffOutputBuilder", "getDiff", disk_write).
+api_effect(php, "SebastianBergmann/Diff/Output.StrictUnifiedDiffOutputBuilder", "getDiff", proc_exit).
+api_none(php, "SebastianBergmann/Diff", "Chunk").
+api_none(php, "SebastianBergmann/Diff", "Diff").
+api_none(php, "SebastianBergmann/Diff", "Differ").
+api_none(php, "SebastianBergmann/Diff", "Line").
+api_none(php, "SebastianBergmann/Diff", "MyersDiff").
+api_none(php, "SebastianBergmann/Diff", "Parser").
+api_none(php, "SebastianBergmann/Diff.Chunk", "end").
+api_none(php, "SebastianBergmann/Diff.Chunk", "endRange").
+api_none(php, "SebastianBergmann/Diff.Chunk", "getIterator").
+api_none(php, "SebastianBergmann/Diff.Chunk", "lines").
+api_none(php, "SebastianBergmann/Diff.Chunk", "setLines").
+api_none(php, "SebastianBergmann/Diff.Chunk", "start").
+api_none(php, "SebastianBergmann/Diff.Chunk", "startRange").
+api_none(php, "SebastianBergmann/Diff.Diff", "chunks").
+api_none(php, "SebastianBergmann/Diff.Diff", "from").
+api_none(php, "SebastianBergmann/Diff.Diff", "getIterator").
+api_none(php, "SebastianBergmann/Diff.Diff", "setChunks").
+api_none(php, "SebastianBergmann/Diff.Diff", "to").
+api_none(php, "SebastianBergmann/Diff.Line", "content").
+api_none(php, "SebastianBergmann/Diff.Line", "isAdded").
+api_none(php, "SebastianBergmann/Diff.Line", "isRemoved").
+api_none(php, "SebastianBergmann/Diff.Line", "isUnchanged").
+api_none(php, "SebastianBergmann/Diff.Line", "type").
+api_none(php, "SebastianBergmann/Diff.Parser", "parse").
+api_none(php, "SebastianBergmann/Diff/Output", "DiffOnlyOutputBuilder").

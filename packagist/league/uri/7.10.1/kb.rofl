@@ -1,0 +1,297 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read league/uri 7.10.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "league/uri", "7.10.1", "league/uri 7.10.1 c376d3a2e99e6dee74708116fa8424dbec77021b", 371, 154, 20261213).
+pkg_module(packagist, "league/uri", "7.10.1", "League/Uri").
+pkg_module(packagist, "league/uri", "7.10.1", "League/Uri/UriTemplate").
+pkg_module(packagist, "league/uri", "7.10.1", "League/Uri/UrlPattern").
+pkg_namespace(packagist, "league/uri", "7.10.1", "League/Uri").
+pkg_depends(packagist, "league/uri", "7.10.1", "league/uri-interfaces").
+pkg_depends(packagist, "league/uri", "7.10.1", "psr/http-factory").
+pkg_derived_with(packagist, "league/uri", "7.10.1", "league/uri-interfaces/7.10.1/effects.rofl").
+pkg_derived_with(packagist, "league/uri", "7.10.1", "psr/http-factory/1.1.0/effects.rofl").
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "encodePassword", 3).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "encodePath", 3).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "encodeQueryOrFragment", 8).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "encodeUser", 3).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "isFragmentEncoded", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "isPathEncoded", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "isQueryEncoded", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "normalizeFragment", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "normalizePath", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "Encoder", "normalizeQuery", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "FeatureDetection", "supportsFileDetection", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "HostRecord", "isDomain", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "HostRecord", "isIp", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "HostRecord", "isIpv4", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "HostRecord", "isIpv6", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "HostRecord", "isIpvFuture", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "HostRecord", "isRegisteredName", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "HostRecord", "isValid", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriFactoryInterface", "createUri", 2).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriInterface", "getHost", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriInterface", "getPort", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriInterface", "getScheme", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "build", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "buildAuthority", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "buildUri", 2).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "containsRfc3986Chars", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "isValidScheme", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "normalize", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "parse", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "parseAuthority", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "resolve", 7).
+pkg_open_at(packagist, "league/uri", "7.10.1", "UriString", "toIriString", 2).
+pkg_open_at(packagist, "league/uri", "7.10.1", "array_filter", "variables", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "build", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "getAuthority", 3).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "getOrigin", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "getPath", 2).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "getQuery", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "getScheme", 3).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "isRelativePath", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "normalize", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "toAsciiString", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "toRfc2141", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "toString", 3).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "withFragment", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "withHost", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "withPath", 2).
+pkg_open_at(packagist, "league/uri", "7.10.1", "self", "withScheme", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "host", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "isAbsolute", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "isAbsolutePath", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "isCrossOrigin", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "isNetworkPath", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "isRelativePath", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "isSameDocument", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "origin", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "relativize", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "resolve", 1).
+pkg_open_at(packagist, "league/uri", "7.10.1", "static", "toString", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:101", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:106", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:124", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:125", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:139", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:143", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:156", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:171", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:174", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:175", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:190", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:191", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:204", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:222", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:232", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:240", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:241", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:249", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:250", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:251", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:259", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:260", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:261", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:302", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:310", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:328", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:349", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:350", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:351", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:355", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:356", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:357", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:358", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "BaseUri.php:96", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Builder.php:144", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Builder.php:271", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Builder.php:272", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Builder.php:54", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:165", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:170", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:175", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:180", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:185", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:190", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:200", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:205", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:210", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:215", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:257", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:262", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:267", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:272", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:277", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:282", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Http.php:287", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "HttpFactory.php:19", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:1681", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:1698", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:1723", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:1724", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:1755", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:1763", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:1866", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:338", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:347", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:348", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:349", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:351", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:352", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:353", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:354", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:385", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:393", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:411", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:412", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Uri.php:413", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriInfo.php:92", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriResolver.php:39", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriResolver.php:54", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate.php:198", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate.php:259", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/Expression.php:101", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/Expression.php:117", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/Expression.php:89", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/Expression.php:92", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractionResult.php:118", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractionResult.php:128", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractionResult.php:248", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractionResult.php:259", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/TemplateCanNotBeExpanded.php:25", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/VariableCanNotBeExtracted.php:42", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UriTemplate/VariableCanNotBeExtracted.php:84", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern.php:132", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern.php:150", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Component.php:32", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Component.php:33", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/ComponentResult.php:71", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:39", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:40", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:41", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:42", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:43", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:44", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:45", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:46", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:63", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:80", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:81", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPatternBuilder.php:291", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "UrlPatternBuilder.php:60", 1).
+pkg_unplaced_at(packagist, "league/uri", "7.10.1", "Urn.php:123", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.__construct", 6).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.canNotBeRelativize", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.componentEquals", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.computeOrigin", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.filterUri", 3).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.formatHost", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.from", 9).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.isAbsolute", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "BaseUri.php:BaseUri.normalizedUri", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Builder.php:Builder.__construct", 4).
+pkg_via(packagist, "league/uri", "7.10.1", "Builder.php:Builder.build", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Builder.php:Builder.buildAuthority", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Builder.php:Builder.buildPath", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Builder.php:Builder.filterString", 6).
+pkg_via(packagist, "league/uri", "7.10.1", "Builder.php:Builder.scheme", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Builder.php:Builder.userInfo", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Http.php:Http.__construct", 7).
+pkg_via(packagist, "league/uri", "7.10.1", "Http.php:Http.fromBaseUri", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Http.php:Http.fromComponents", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Http.php:Http.fromServer", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Http.php:Http.new", 4).
+pkg_via(packagist, "league/uri", "7.10.1", "Http.php:Http.newInstance", 7).
+pkg_via(packagist, "league/uri", "7.10.1", "Http.php:Http.normalizePsr7Uri", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.__construct", 14).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.assertValidRfc3986Uri", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.assertValidState", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.equals", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fetchHostname", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fetchUserInfo", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.filterString", 6).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.formatDataPath", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.formatHost", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.formatPath", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.formatPort", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.formatScheme", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fromBaseUri", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fromComponents", 7).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fromFileContents", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fromServer", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fromTemplate", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fromUnixPath", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.fromWindowsPath", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.getOrigin", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.isCrossOrigin", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.new", 17).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.normalize", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.parse", 3).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.setOrigin", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.tryNew", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.withFragment", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Uri.php:Uri.withUserInfo", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate.php:UriTemplate.__construct", 9).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate.php:UriTemplate.filterVariables", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate.php:UriTemplate.newRfc3986Uri", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate.php:UriTemplate.newWhatWgUrl", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate.php:UriTemplate.templateExpanded", 4).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate.php:UriTemplate.templateExpandedOrFail", 4).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Expression.php:Expression.extractNamedValues", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Expression.php:Expression.extractPositionalValues", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Expression.php:Expression.new", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractedValue.php:ExtractedValue.__construct", 6).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractedValue.php:ExtractedValue.fromArray", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractedValue.php:ExtractedValue.fromGenericList", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractedValue.php:ExtractedValue.fromNamedList", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractedValue.php:ExtractedValue.fromPositionalPairs", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/ExtractedValue.php:ExtractedValue.fromUnnamedList", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Operator.php:Operator.parseExpression", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Template.php:Template.expandAll", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Template.php:Template.extract", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Template.php:Template.extractAll", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Template.php:Template.extractOrFail", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Template.php:Template.match", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Template.php:Template.new", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/Template.php:Template.uriString", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/TemplateCanNotBeExpanded.php:TemplateCanNotBeExpanded.__construct", 3).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/TemplateCanNotBeExpanded.php:TemplateCanNotBeExpanded.dueToMissingVariables", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableBag.php:VariableBag.__construct", 4).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableBag.php:VariableBag.assign", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableBag.php:VariableBag.normalizeValue", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableCanNotBeExtracted.php:VariableCanNotBeExtracted.__construct", 4).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableCanNotBeExtracted.php:VariableCanNotBeExtracted.dueTo", 5).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableCanNotBeExtracted.php:VariableCanNotBeExtracted.dueToExtractionFailure", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableCanNotBeExtracted.php:VariableCanNotBeExtracted.dueToMissingVariables", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableCanNotBeExtracted.php:VariableCanNotBeExtracted.uniqueNames", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UriTemplate/VariableCanNotBeExtracted.php:VariableCanNotBeExtracted.uniqueReasons", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern.php:UrlPattern.__construct", 3).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern.php:UrlPattern.components", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern.php:UrlPattern.extract", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern.php:UrlPattern.from", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/Component.php:Component.__construct", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/Component.php:Component.fromAsterisk", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/Component.php:Component.fromEmpty", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/Component.php:Component.fromPattern", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/ComponentResult.php:ComponentResult.extract", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/Parser.php:Parser.__construct", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/Parser.php:Parser.parse", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:Result.__construct", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPattern/Result.php:Result.tryFrom", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPatternBuilder.php:UrlPatternBuilder.__construct", 4).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPatternBuilder.php:UrlPatternBuilder.applyBaseUrl", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPatternBuilder.php:UrlPatternBuilder.build", 2).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPatternBuilder.php:UrlPatternBuilder.filter", 8).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPatternBuilder.php:UrlPatternBuilder.from", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "UrlPatternBuilder.php:UrlPatternBuilder.scheme", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Urn.php:Urn.__construct", 10).
+pkg_via(packagist, "league/uri", "7.10.1", "Urn.php:Urn.fromString", 4).
+pkg_via(packagist, "league/uri", "7.10.1", "Urn.php:Urn.normalize", 1).
+pkg_via(packagist, "league/uri", "7.10.1", "Urn.php:Urn.parse", 1).

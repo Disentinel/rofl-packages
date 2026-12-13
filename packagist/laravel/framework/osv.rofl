@@ -1,0 +1,203 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "laravel/framework", "13.46.0", 51, 20261213).
+advisory(packagist, "laravel/framework", "GHSA-3p32-j457-pg5x", high, "Query Binding Exploitation").
+advisory_alias("GHSA-3p32-j457-pg5x", "BIT-laravel-2021-21263").
+advisory_alias("GHSA-3p32-j457-pg5x", "CVE-2021-21263").
+advisory_range("GHSA-3p32-j457-pg5x", "laravel/framework", "8.0.0", "8.22.1").
+advisory_range("GHSA-3p32-j457-pg5x", "laravel/framework", "6.0.0", "6.20.11").
+advisory_range("GHSA-3p32-j457-pg5x", "laravel/framework", "7.0.0", "7.30.2").
+advisory(packagist, "laravel/framework", "GHSA-44pg-c29v-hp6r", moderate, "Laravel Guard bypass in Eloquent models").
+advisory_range("GHSA-44pg-c29v-hp6r", "laravel/framework", "5.5.0", "<=5.5.49").
+advisory_range("GHSA-44pg-c29v-hp6r", "laravel/framework", "6.0.0", "6.18.34").
+advisory_range("GHSA-44pg-c29v-hp6r", "laravel/framework", "7.0.0", "7.23.2").
+advisory(packagist, "laravel/framework", "GHSA-4mg9-vhxq-vm7j", high, "SQL Server LIMIT / OFFSET SQL Injection in laravel/framework and illuminate/database").
+advisory_range("GHSA-4mg9-vhxq-vm7j", "laravel/framework", "8.0.0", "8.40.0").
+advisory_range("GHSA-4mg9-vhxq-vm7j", "laravel/framework", "0", "6.20.26").
+advisory(packagist, "laravel/framework", "GHSA-546h-56qp-8jmw", moderate, "Laravel framework susceptible to reflected cross-site scripting").
+advisory_alias("GHSA-546h-56qp-8jmw", "CVE-2024-13918").
+advisory_range("GHSA-546h-56qp-8jmw", "laravel/framework", "11.9.0", "11.36.0").
+advisory(packagist, "laravel/framework", "GHSA-559m-v249-7qw2", moderate, "Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection").
+advisory_alias("GHSA-559m-v249-7qw2", "CVE-2026-142635").
+advisory_range("GHSA-559m-v249-7qw2", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-559m-v249-7qw2", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-5vg9-5847-vvmq", high, "Laravel Framework: CRLF injection in default email rule ").
+advisory_alias("GHSA-5vg9-5847-vvmq", "CVE-2026-48019").
+advisory_range("GHSA-5vg9-5847-vvmq", "laravel/framework", "13.0.0", "13.10.0").
+advisory_range("GHSA-5vg9-5847-vvmq", "laravel/framework", "0", "12.60.0").
+advisory(packagist, "laravel/framework", "GHSA-5wcm-3v2w-8362", moderate, "Laravel relationship inclusion can trigger unauthorized data destruction").
+advisory_alias("GHSA-5wcm-3v2w-8362", "CVE-2026-114508").
+advisory_range("GHSA-5wcm-3v2w-8362", "laravel/framework", "12.45.0", "12.68.0").
+advisory_range("GHSA-5wcm-3v2w-8362", "laravel/framework", "13.0.0", "13.27.0").
+advisory(packagist, "laravel/framework", "GHSA-5xc4-gpwg-p8wq", low, "Laravel: Markdown secured encoding bypassed when Blade views are cached").
+advisory_alias("GHSA-5xc4-gpwg-p8wq", "CVE-2026-142626").
+advisory_range("GHSA-5xc4-gpwg-p8wq", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-5xc4-gpwg-p8wq", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-63hm-g96r-2m2q", low, "Laravel: Task Output Injection - Concurrency Process").
+advisory_alias("GHSA-63hm-g96r-2m2q", "CVE-2026-128083").
+advisory_range("GHSA-63hm-g96r-2m2q", "laravel/framework", "0", "12.71.0").
+advisory_range("GHSA-63hm-g96r-2m2q", "laravel/framework", "13.0.0", "13.40.0").
+advisory(packagist, "laravel/framework", "GHSA-66hf-2p6w-jqfw", moderate, "Laravel Framework XSS in Blade templating engine").
+advisory_alias("GHSA-66hf-2p6w-jqfw", "CVE-2021-43808").
+advisory_range("GHSA-66hf-2p6w-jqfw", "laravel/framework", "0", "6.20.42").
+advisory_range("GHSA-66hf-2p6w-jqfw", "laravel/framework", "7.0.0", "7.30.6").
+advisory_range("GHSA-66hf-2p6w-jqfw", "laravel/framework", "8.0.0", "8.75.0").
+advisory(packagist, "laravel/framework", "GHSA-6jvx-8ch9-j2jr", high, "Laravel Cookie serialization vulnerability").
+advisory_range("GHSA-6jvx-8ch9-j2jr", "laravel/framework", "5.5.0", "5.6.30").
+advisory(packagist, "laravel/framework", "GHSA-6pxv-c29g-cc5h", moderate, "Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch").
+advisory_alias("GHSA-6pxv-c29g-cc5h", "CVE-2026-142634").
+advisory_range("GHSA-6pxv-c29g-cc5h", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-6pxv-c29g-cc5h", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-6rv8-qj5v-p8ch", moderate, "Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters").
+advisory_alias("GHSA-6rv8-qj5v-p8ch", "CVE-2026-142647").
+advisory_range("GHSA-6rv8-qj5v-p8ch", "laravel/framework", "0", "12.72.0").
+advisory_range("GHSA-6rv8-qj5v-p8ch", "laravel/framework", "13.0.0", "13.41.0").
+advisory(packagist, "laravel/framework", "GHSA-7852-w36x-6mf6", moderate, "Laravel Encrypter Component Potential Decryption Failure Leading to Unintended Behavior").
+advisory_range("GHSA-7852-w36x-6mf6", "laravel/framework", "0", "5.5.40").
+advisory_range("GHSA-7852-w36x-6mf6", "laravel/framework", "5.6.0", "5.6.15").
+advisory(packagist, "laravel/framework", "GHSA-78fx-h6xr-vch4", moderate, "Laravel has a File Validation Bypass").
+advisory_alias("GHSA-78fx-h6xr-vch4", "BIT-laravel-2025-27515").
+advisory_alias("GHSA-78fx-h6xr-vch4", "CVE-2025-27515").
+advisory_range("GHSA-78fx-h6xr-vch4", "laravel/framework", "12.0.0", "12.1.1").
+advisory_range("GHSA-78fx-h6xr-vch4", "laravel/framework", "11.0.0", "11.44.1").
+advisory_range("GHSA-78fx-h6xr-vch4", "laravel/framework", "0", "10.48.29").
+advisory(packagist, "laravel/framework", "GHSA-83wp-f5c3-hqqr", moderate, "Laravel framework susceptible to reflected cross-site scripting").
+advisory_alias("GHSA-83wp-f5c3-hqqr", "CVE-2024-13919").
+advisory_range("GHSA-83wp-f5c3-hqqr", "laravel/framework", "11.9.0", "11.36.0").
+advisory(packagist, "laravel/framework", "GHSA-8h64-cpq2-9h2g", high, "Laravel: Denial of service via crafted JSON request body").
+advisory_alias("GHSA-8h64-cpq2-9h2g", "CVE-2026-142612").
+advisory_range("GHSA-8h64-cpq2-9h2g", "laravel/framework", "13.0.0", "13.38.0").
+advisory_range("GHSA-8h64-cpq2-9h2g", "laravel/framework", "0", "12.74.0").
+advisory(packagist, "laravel/framework", "GHSA-9966-43cq-4mpr", moderate, "Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components").
+advisory_alias("GHSA-9966-43cq-4mpr", "CVE-2026-142638").
+advisory_range("GHSA-9966-43cq-4mpr", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-9966-43cq-4mpr", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-c25c-x5r7-2v5m", high, "Laravel: Numeric validation can exhaust resources via extreme exponent input").
+advisory_alias("GHSA-c25c-x5r7-2v5m", "CVE-2026-142610").
+advisory_range("GHSA-c25c-x5r7-2v5m", "laravel/framework", "0", "12.74.0").
+advisory_range("GHSA-c25c-x5r7-2v5m", "laravel/framework", "13.0.0", "13.44.1").
+advisory(packagist, "laravel/framework", "GHSA-c2v7-j5gq-wcq4", moderate, "Laravel Sensitive Data Exposure").
+advisory_alias("GHSA-c2v7-j5gq-wcq4", "CVE-2017-14775").
+advisory_range("GHSA-c2v7-j5gq-wcq4", "laravel/framework", "0", "5.5.10").
+advisory(packagist, "laravel/framework", "GHSA-cgwv-q695-mj8g", moderate, "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service").
+advisory_alias("GHSA-cgwv-q695-mj8g", "CVE-2026-142623").
+advisory_range("GHSA-cgwv-q695-mj8g", "laravel/framework", "0", "12.73.0").
+advisory_range("GHSA-cgwv-q695-mj8g", "laravel/framework", "13.0.0", "13.43.0").
+advisory(packagist, "laravel/framework", "GHSA-ch34-gjmh-c4hp", moderate, "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values").
+advisory_alias("GHSA-ch34-gjmh-c4hp", "CVE-2026-142637").
+advisory_range("GHSA-ch34-gjmh-c4hp", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-ch34-gjmh-c4hp", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-cq3g-fj94-c8p3", moderate, "Laravel: Empty array key validation bypass").
+advisory_alias("GHSA-cq3g-fj94-c8p3", "CVE-2026-142611").
+advisory_range("GHSA-cq3g-fj94-c8p3", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-cq3g-fj94-c8p3", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-crmm-hgp2-wgrp", moderate, "Laravel Framework: Temporary Signed URL Path Confusion").
+advisory_range("GHSA-crmm-hgp2-wgrp", "laravel/framework", "13.0.0", "13.12.0").
+advisory_range("GHSA-crmm-hgp2-wgrp", "laravel/framework", "0", "12.61.1").
+advisory(packagist, "laravel/framework", "GHSA-cvfq-f547-rv2g", moderate, "Laravel: Denial of service in email validation via oversized Unicode domains").
+advisory_alias("GHSA-cvfq-f547-rv2g", "CVE-2026-142625").
+advisory_range("GHSA-cvfq-f547-rv2g", "laravel/framework", "0", "12.72.0").
+advisory_range("GHSA-cvfq-f547-rv2g", "laravel/framework", "13.0.0", "13.43.0").
+advisory(packagist, "laravel/framework", "GHSA-f3ph-5p6j-34xr", moderate, " Laravel: Nested sometimes validation rules skipped when value is __missing__").
+advisory_alias("GHSA-f3ph-5p6j-34xr", "CVE-2026-142624").
+advisory_range("GHSA-f3ph-5p6j-34xr", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-f3ph-5p6j-34xr", "laravel/framework", "0", "12.72.0").
+advisory(packagist, "laravel/framework", "GHSA-f9x3-7vq9-cph6", critical, "Laravel TokenGuard authentication bypass through non-string API credentials").
+advisory_alias("GHSA-f9x3-7vq9-cph6", "CVE-2026-114509").
+advisory_range("GHSA-f9x3-7vq9-cph6", "laravel/framework", "13.0.0", "13.27.0").
+advisory_range("GHSA-f9x3-7vq9-cph6", "laravel/framework", "12.0.0", "12.68.0").
+advisory_range("GHSA-f9x3-7vq9-cph6", "laravel/framework", "11.0.0", "11.56.1").
+advisory_range("GHSA-f9x3-7vq9-cph6", "laravel/framework", "0", "10.50.4").
+advisory(packagist, "laravel/framework", "GHSA-gv7v-rgg6-548h", high, "Laravel environment manipulation via query string").
+advisory_alias("GHSA-gv7v-rgg6-548h", "BIT-laravel-2024-52301").
+advisory_alias("GHSA-gv7v-rgg6-548h", "CVE-2024-52301").
+advisory_range("GHSA-gv7v-rgg6-548h", "laravel/framework", "0", "6.20.45").
+advisory_range("GHSA-gv7v-rgg6-548h", "laravel/framework", "7.0.0", "7.30.7").
+advisory_range("GHSA-gv7v-rgg6-548h", "laravel/framework", "8.0.0", "8.83.28").
+advisory_range("GHSA-gv7v-rgg6-548h", "laravel/framework", "9.0.0", "9.52.17").
+advisory_range("GHSA-gv7v-rgg6-548h", "laravel/framework", "10.0.0", "10.48.23").
+advisory_range("GHSA-gv7v-rgg6-548h", "laravel/framework", "11.0.0", "11.31.0").
+advisory(packagist, "laravel/framework", "GHSA-gvpq-g4gw-8p4x", moderate, "Laravel: Storage Signed URL Mode Confusion").
+advisory_alias("GHSA-gvpq-g4gw-8p4x", "CVE-2026-142648").
+advisory_range("GHSA-gvpq-g4gw-8p4x", "laravel/framework", "13.0.0", "13.26.0").
+advisory_range("GHSA-gvpq-g4gw-8p4x", "laravel/framework", "0", "12.67.0").
+advisory(packagist, "laravel/framework", "GHSA-h2hg-mfj4-rg7q", moderate, "Laravel: `in` / `Rule::in` validation rule bypass via loose comparison").
+advisory_alias("GHSA-h2hg-mfj4-rg7q", "CVE-2026-142649").
+advisory_range("GHSA-h2hg-mfj4-rg7q", "laravel/framework", "0", "12.67.0").
+advisory_range("GHSA-h2hg-mfj4-rg7q", "laravel/framework", "13.0.0", "13.26.0").
+advisory(packagist, "laravel/framework", "GHSA-h84h-g58v-xg2h", moderate, "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service").
+advisory_alias("GHSA-h84h-g58v-xg2h", "CVE-2026-142644").
+advisory_range("GHSA-h84h-g58v-xg2h", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-h84h-g58v-xg2h", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-hmj2-jgmw-v4m4", moderate, "Laravel: SQL Injection in Laravel PostgreSQL Query Grammar").
+advisory_alias("GHSA-hmj2-jgmw-v4m4", "CVE-2026-142650").
+advisory_range("GHSA-hmj2-jgmw-v4m4", "laravel/framework", "13.0.0", "13.24.0").
+advisory_range("GHSA-hmj2-jgmw-v4m4", "laravel/framework", "0", "12.67.0").
+advisory(packagist, "laravel/framework", "GHSA-hv67-wfqj-w9xv", moderate, "Laravel: XSS via unescaped Stringable values in Blade component attribute bag").
+advisory_alias("GHSA-hv67-wfqj-w9xv", "CVE-2026-142642").
+advisory_range("GHSA-hv67-wfqj-w9xv", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-hv67-wfqj-w9xv", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-hxc4-wvjf-r59p", moderate, "Laravel: File validation bypass via empty input field colliding with an upload in Request::all()").
+advisory_alias("GHSA-hxc4-wvjf-r59p", "CVE-2026-142641").
+advisory_range("GHSA-hxc4-wvjf-r59p", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-hxc4-wvjf-r59p", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-jh5r-qr3c-85q8", low, "Laravel: XSS in Debug Page Information").
+advisory_alias("GHSA-jh5r-qr3c-85q8", "CVE-2026-102279").
+advisory_range("GHSA-jh5r-qr3c-85q8", "laravel/framework", "0", "12.69.0").
+advisory_range("GHSA-jh5r-qr3c-85q8", "laravel/framework", "13.0.0", "13.30.0").
+advisory(packagist, "laravel/framework", "GHSA-jwvj-pwww-3mj5", high, "laravel framework Unexpected database bindings via requests").
+advisory_range("GHSA-jwvj-pwww-3mj5", "laravel/framework", "6.0.0", "6.20.14").
+advisory_range("GHSA-jwvj-pwww-3mj5", "laravel/framework", "7.0.0", "7.30.4").
+advisory_range("GHSA-jwvj-pwww-3mj5", "laravel/framework", "8.0.0", "8.24.0").
+advisory(packagist, "laravel/framework", "GHSA-p62r-7637-3wwc", moderate, "Laravel Hijacked authentication cookies vulnerability").
+advisory_range("GHSA-p62r-7637-3wwc", "laravel/framework", "4.0.0", "4.1.26").
+advisory(packagist, "laravel/framework", "GHSA-pfg4-p438-p874", critical, "Laravel Framework Deserialization Vulnerability").
+advisory_alias("GHSA-pfg4-p438-p874", "CVE-2019-9081").
+advisory_range("GHSA-pfg4-p438-p874", "laravel/framework", "5.7.0", "6.20.44").
+advisory(packagist, "laravel/framework", "GHSA-qm5c-m76r-2hfr", critical, "Laravel RCE vulnerability in \"cookie\" session driver").
+advisory_range("GHSA-qm5c-m76r-2hfr", "laravel/framework", "4.1.0", "6.18.31").
+advisory_range("GHSA-qm5c-m76r-2hfr", "laravel/framework", "7.0.0", "7.22.4").
+advisory(packagist, "laravel/framework", "GHSA-qvqm-h22r-4cp9", high, "Laravel Framework RCE Vulnerability").
+advisory_alias("GHSA-qvqm-h22r-4cp9", "CVE-2018-15133").
+advisory_range("GHSA-qvqm-h22r-4cp9", "laravel/framework", "0", "<=5.5.40").
+advisory_range("GHSA-qvqm-h22r-4cp9", "laravel/framework", "5.6.0", "5.6.30").
+advisory(packagist, "laravel/framework", "GHSA-rc8x-jrrc-frfv", moderate, "Laravel does not properly constrain the host portion of a password-reset URL").
+advisory_alias("GHSA-rc8x-jrrc-frfv", "CVE-2017-9303").
+advisory_range("GHSA-rc8x-jrrc-frfv", "laravel/framework", "5.3.0", "<=5.3.31").
+advisory_range("GHSA-rc8x-jrrc-frfv", "laravel/framework", "5.4.0", "5.4.22").
+advisory(packagist, "laravel/framework", "GHSA-rj3w-99gc-8j58", moderate, "Laravel Risk of mass-assignment vulnerabilities").
+advisory_range("GHSA-rj3w-99gc-8j58", "laravel/framework", "4.0.0", "4.1.29").
+advisory(packagist, "laravel/framework", "GHSA-v5ch-g375-82r6", moderate, "Laravel: Temporary signed URL expiration bypass").
+advisory_alias("GHSA-v5ch-g375-82r6", "CVE-2026-142645").
+advisory_range("GHSA-v5ch-g375-82r6", "laravel/framework", "0", "12.72.0").
+advisory_range("GHSA-v5ch-g375-82r6", "laravel/framework", "13.0.0", "13.41.0").
+advisory(packagist, "laravel/framework", "GHSA-vfxr-r8f8-gfmp", moderate, "Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition").
+advisory_alias("GHSA-vfxr-r8f8-gfmp", "CVE-2026-142636").
+advisory_range("GHSA-vfxr-r8f8-gfmp", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-vr95-p7q6-8m9q", moderate, "Laravel Cross-site Scripting (XSS) vulnerability in blade templating").
+advisory_range("GHSA-vr95-p7q6-8m9q", "laravel/framework", "7.0.0", "7.1.2").
+advisory(packagist, "laravel/framework", "GHSA-w2pm-r78h-4m7v", high, "OS Command Injection in Laravel Framework").
+advisory_alias("GHSA-w2pm-r78h-4m7v", "CVE-2020-19316").
+advisory_range("GHSA-w2pm-r78h-4m7v", "laravel/framework", "0", "5.8.17").
+advisory(packagist, "laravel/framework", "GHSA-w68r-5p45-5rqp", high, "Improper Input Validation in Laravel").
+advisory_alias("GHSA-w68r-5p45-5rqp", "BIT-laravel-2020-24941").
+advisory_alias("GHSA-w68r-5p45-5rqp", "CVE-2020-24941").
+advisory_range("GHSA-w68r-5p45-5rqp", "laravel/framework", "0", "6.18.35").
+advisory_range("GHSA-w68r-5p45-5rqp", "laravel/framework", "7.0.0", "7.24.0").
+advisory(packagist, "laravel/framework", "GHSA-wq8p-mqvg-2p5h", high, "laravel framework SQL Injection via limit and offset functions").
+advisory_range("GHSA-wq8p-mqvg-2p5h", "laravel/framework", "6.0.0", "6.20.26").
+advisory_range("GHSA-wq8p-mqvg-2p5h", "laravel/framework", "7.0.0", "7.30.5").
+advisory_range("GHSA-wq8p-mqvg-2p5h", "laravel/framework", "8.0.0", "8.40.0").
+advisory(packagist, "laravel/framework", "GHSA-ww2c-pqp9-rvrq", low, "Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback").
+advisory_alias("GHSA-ww2c-pqp9-rvrq", "CVE-2026-142622").
+advisory_range("GHSA-ww2c-pqp9-rvrq", "laravel/framework", "0", "12.53.0").
+advisory(packagist, "laravel/framework", "GHSA-wwq3-m3j5-wv66", moderate, "Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB").
+advisory_alias("GHSA-wwq3-m3j5-wv66", "CVE-2026-142643").
+advisory_range("GHSA-wwq3-m3j5-wv66", "laravel/framework", "13.0.0", "13.43.0").
+advisory_range("GHSA-wwq3-m3j5-wv66", "laravel/framework", "0", "12.73.0").
+advisory(packagist, "laravel/framework", "GHSA-x7p5-p2c9-phvg", high, "Unexpected database bindings").
+advisory_range("GHSA-x7p5-p2c9-phvg", "laravel/framework", "0", "6.20.14").
+advisory_range("GHSA-x7p5-p2c9-phvg", "laravel/framework", "7.0.0", "7.30.4").
+advisory_range("GHSA-x7p5-p2c9-phvg", "laravel/framework", "8.0.0", "8.24.0").

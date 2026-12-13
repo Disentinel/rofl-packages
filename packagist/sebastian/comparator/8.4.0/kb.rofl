@@ -1,0 +1,38 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read sebastian/comparator 8.4.0:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "sebastian/comparator", "8.4.0", "sebastian/comparator 8.4.0 3b070e608146cba00fd6fd1f0ffba89e5a8897fb", 85, 65, 20261213).
+pkg_module(packagist, "sebastian/comparator", "8.4.0", "SebastianBergmann/Comparator").
+pkg_depends(packagist, "sebastian/comparator", "8.4.0", "sebastian/diff").
+pkg_depends(packagist, "sebastian/comparator", "8.4.0", "sebastian/exporter").
+pkg_derived_with(packagist, "sebastian/comparator", "8.4.0", "sebastian/diff/9.0.1/effects.rofl").
+pkg_derived_with(packagist, "sebastian/comparator", "8.4.0", "sebastian/exporter/8.2.1/effects.rofl").
+pkg_open_at(packagist, "sebastian/comparator", "8.4.0", "Differ", "diff", 1).
+pkg_open_at(packagist, "sebastian/comparator", "8.4.0", "Exporter", "export", 8).
+pkg_open_at(packagist, "sebastian/comparator", "8.4.0", "Exporter", "hasCustomRepresentationFor", 3).
+pkg_open_at(packagist, "sebastian/comparator", "8.4.0", "Exporter", "shortenedExport", 2).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/ArrayComparator.php:102", 1).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/ArrayComparator.php:99", 1).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/ClosureComparator.php:41", 1).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/ComparisonFailure.php:34", 1).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/DateTimeComparator.php:77", 1).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/DateTimeComparator.php:78", 1).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/Factory.php:103", 1).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/Factory.php:109", 1).
+pkg_unplaced_at(packagist, "sebastian/comparator", "8.4.0", "src/exceptions/Exception.php:17", 1).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/ArrayComparator.php:ArrayComparator.assertEquals", 3).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/ArrayComparator.php:ArrayComparator.compare", 1).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/ClosureComparator.php:ClosureComparator.bindingIsEqual", 1).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/ClosureComparator.php:ClosureComparator.capturedStateIsEqual", 1).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/ComparisonFailure.php:ComparisonFailure.__construct", 16).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/ComparisonFailure.php:ComparisonFailure.getDiff", 1).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/DOMNodeComparator.php:DOMNodeComparator.nodeToText", 1).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/DateIntervalComparator.php:DateIntervalComparator.toSeconds", 1).
+pkg_via(packagist, "sebastian/comparator", "8.4.0", "src/ObjectComparator.php:ObjectComparator.toArray", 3).

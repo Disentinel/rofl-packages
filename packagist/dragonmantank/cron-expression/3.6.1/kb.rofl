@@ -1,0 +1,33 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read dragonmantank/cron-expression 3.6.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "dragonmantank/cron-expression", "3.6.1", "dragonmantank/cron-expression v3.6.1 4189372ffeff09bf14f731f67a9de90c7b413ebe", 78, 59, 20261213).
+pkg_module(packagist, "dragonmantank/cron-expression", "3.6.1", "Cron").
+pkg_namespace(packagist, "dragonmantank/cron-expression", "3.6.1", "Cron").
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTime.createFromFormat", "format", 2).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTime.createFromFormat", "getTimestamp", 1).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTime.createFromFormat", "setTime", 1).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTime.createFromFormat", "setTimezone", 2).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTimeInterface", "add", 3).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTimeInterface", "getOffset", 1).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTimeInterface", "getTimezone", 1).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTimeInterface", "modify", 1).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTimeInterface", "setTime", 4).
+pkg_open_at(packagist, "dragonmantank/cron-expression", "3.6.1", "DateTimeInterface", "sub", 3).
+pkg_unplaced_at(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/CronExpression.php:244", 1).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/AbstractField.php:AbstractField.setTimeHour", 1).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/AbstractField.php:AbstractField.timezoneSafeModify", 3).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/CronExpression.php:CronExpression.__construct", 9).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/CronExpression.php:CronExpression.getNextRunDate", 1).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/CronExpression.php:CronExpression.getRunDate", 3).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/CronExpression.php:CronExpression.setExpression", 1).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/CronExpression.php:CronExpression.setPart", 1).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/DayOfMonthField.php:DayOfMonthField.getNearestWeekday", 1).
+pkg_via(packagist, "dragonmantank/cron-expression", "3.6.1", "src/Cron/HoursField.php:HoursField.getPastTransition", 1).

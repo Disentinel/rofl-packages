@@ -1,0 +1,261 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/routing 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/routing", "8.2.1", "symfony/routing v8.2.1 971c1dbdb0d218d05da8e6b5e17efdc5e49a9111", 324, 208, 20261213).
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/DependencyInjection/Loader/Configurator").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Attribute").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/CacheWarmer").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Command").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Controller").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/DependencyInjection").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Exception").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Generator").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Generator/Dumper").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Loader").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Loader/Configurator").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Matcher").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Matcher/Dumper").
+pkg_module(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing/Requirement").
+pkg_namespace(packagist, "symfony/routing", "8.2.1", "Symfony/Component/Routing").
+pkg_depends(packagist, "symfony/routing", "8.2.1", "symfony/deprecation-contracts").
+pkg_derived_with(packagist, "symfony/routing", "8.2.1", "symfony/deprecation-contracts/3.8.1/effects.rofl").
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ChildDefinition", "addTag", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ConfigCacheFactoryInterface", "cache", 4).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ConfigCacheInterface", "getPath", 4).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ConfigCacheInterface", "write", 4).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "addCompilerPass", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "deprecateParameter", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "findDefinition", 2).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "findTaggedServiceIds", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "getDefinition", 4).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "getParameter", 2).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "getParameterBag", 2).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "has", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "hasDefinition", 3).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "hasParameter", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "registerAttributeForAutoconfiguration", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "removeDefinition", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "resolveEnvPlaceholders", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerBuilder", "setParameter", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerConfigurator", "import", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerConfigurator", "parameters", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerConfigurator", "services", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerInterface", "get", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ContainerInterface", "getParameter", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Definition", "setFactory", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "DefinitionConfigurator", "rootNode", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "ParseException", "getMessage", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Request", "getBaseUrl", 2).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Request", "getHost", 2).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Request", "getMethod", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Request", "getPathInfo", 9).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Request", "getPort", 2).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Request", "getQueryString", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Request", "getScheme", 2).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Request", "isSecure", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Symfony/Component/DependencyInjection.ContainerBuilder", "willBeAvailable", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "Symfony/Component/HttpFoundation.HeaderUtils", "parseQuery", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "abstract_arg", "", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "eval", "", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "inline_service", "", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "inline_service", "factory", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "param", "", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "self", "all", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "self", "getAliases", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "self", "getResources", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "service", "", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "service", "ignoreOnInvalid", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "tagged_iterator", "", 1).
+pkg_open_at(packagist, "symfony/routing", "8.2.1", "tagged_locator", "", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "CacheWarmer/RouterCacheWarmer.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "CacheWarmer/RouterCacheWarmer.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Command/RouterMatchCommand.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:134", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:181", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:185", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:195", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:61", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:64", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:85", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "DependencyInjection/AddExpressionLanguageProvidersPass.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "DependencyInjection/LocalizedRoutesPass.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "DependencyInjection/Router.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "DependencyInjection/Router.php:77", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "DependencyInjection/RoutingControllerPass.php:21", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "DependencyInjection/RoutingControllerPass.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "DependencyInjection/RoutingResolverPass.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "DependencyInjection/RoutingResolverPass.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Exception/ExceptionInterface.php:19", 6).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Exception/MethodNotAllowedException.php:32", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Exception/MissingMandatoryParametersException.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Exception/RouteCircularReferenceException.php:18", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/CompiledUrlGenerator.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:110", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:114", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:115", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:122", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:127", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:129", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:130", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:140", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/AttributeDirectoryLoader.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/AttributeFileLoader.php:36", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/AttributeFileLoader.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/AttributeServicesLoader.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/ClosureLoader.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/AliasConfigurator.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/CollectionConfigurator.php:100", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/CollectionConfigurator.php:54", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/CollectionConfigurator.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/CollectionConfigurator.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/CollectionConfigurator.php:97", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/ImportConfigurator.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/ImportConfigurator.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/ImportConfigurator.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/ImportConfigurator.php:82", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/RouteConfigurator.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/RouteConfigurator.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/RouteConfigurator.php:51", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/RouteConfigurator.php:54", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/RoutingConfigurator.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Configurator/RoutingConfigurator.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/ContainerLoader.php:27", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/DelegatingLoader.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/DelegatingLoader.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/DelegatingLoader.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/DelegatingLoader.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/DelegatingLoader.php:77", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/DirectoryLoader.php:18", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/DirectoryLoader.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/GlobFileLoader.php:22", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/GlobFileLoader.php:29", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/ObjectLoader.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/ObjectLoader.php:45", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/ObjectLoader.php:51", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/PhpFileLoader.php:32", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/Psr4DirectoryLoader.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Loader/YamlFileLoader.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherDumper.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherDumper.php:77", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherTrait.php:47", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherTrait.php:51", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherTrait.php:52", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherTrait.php:56", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherTrait.php:59", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/StaticPrefixCollection.php:129", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/StaticPrefixCollection.php:99", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/ExpressionLanguageProvider.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/ExpressionLanguageProvider.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableCompiledUrlMatcher.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableCompiledUrlMatcher.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableUrlMatcher.php:27", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableUrlMatcher.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableUrlMatcher.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableUrlMatcher.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableUrlMatcher.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableUrlMatcher.php:54", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Matcher/UrlMatcher.php:104", 5).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RequestContext.php:87", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Resources/config/routing.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Route.php:415", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:124", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:125", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:131", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:158", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:204", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:205", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:206", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:221", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:222", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:230", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:236", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:250", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:251", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:252", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:264", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:274", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:287", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:301", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:315", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:328", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:340", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:142", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:150", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:153", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:172", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:177", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:185", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:188", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:206", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:209", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:221", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:225", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:230", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:249", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:255", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:260", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "Router.php:264", 2).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouterBundle.php:113", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouterBundle.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/routing", "8.2.1", "RouterBundle.php:54", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:RedirectController.redirectAction", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Controller/RedirectController.php:RedirectController.urlRedirectAction", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "DependencyInjection/Router.php:Router.__construct", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "DependencyInjection/Router.php:Router.resolveParameters", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Exception/MethodNotAllowedException.php:MethodNotAllowedException.__construct", 4).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Exception/RouteCircularReferenceException.php:RouteCircularReferenceException.__construct", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:CompiledUrlGeneratorDumper.generateDeclaredRoutes", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:CompiledUrlGeneratorDumper.getCompiledAliases", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Generator/Dumper/CompiledUrlGeneratorDumper.php:CompiledUrlGeneratorDumper.getCompiledRoutes", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Generator/UrlGenerator.php:UrlGenerator.doGenerate", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/AttributeClassLoader.php:AttributeClassLoader.addRoute", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/AttributeClassLoader.php:AttributeClassLoader.getAttributes", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/AttributeFileLoader.php:AttributeFileLoader.__construct", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/AttributeFileLoader.php:AttributeFileLoader.findClass", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/AttributeFileLoader.php:AttributeFileLoader.load", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/ContentLoaderTrait.php:ContentLoaderTrait.loadContent", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/DelegatingLoader.php:DelegatingLoader.__construct", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/Psr4DirectoryLoader.php:Psr4DirectoryLoader.__construct", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Loader/Psr4DirectoryLoader.php:Psr4DirectoryLoader.loadFromDirectory", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherDumper.php:CompiledUrlMatcherDumper.compileDynamicRoutes", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherDumper.php:CompiledUrlMatcherDumper.compileStaticRoutes", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherDumper.php:CompiledUrlMatcherDumper.generateCompiledRoutes", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherDumper.php:CompiledUrlMatcherDumper.getCompiledRoutes", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherDumper.php:CompiledUrlMatcherDumper.groupStaticRoutes", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/CompiledUrlMatcherTrait.php:CompiledUrlMatcherTrait.doMatch", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/StaticPrefixCollection.php:StaticPrefixCollection.addRoute", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/Dumper/StaticPrefixCollection.php:StaticPrefixCollection.populateCollection", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/RedirectableCompiledUrlMatcher.php:RedirectableCompiledUrlMatcher.redirect", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/TraceableUrlMatcher.php:TraceableUrlMatcher.getTraces", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/UrlMatcher.php:UrlMatcher.match", 7).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Matcher/UrlMatcher.php:UrlMatcher.matchCollection", 4).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Route.php:Route.compile", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:RouteCollection.addCollection", 6).
+pkg_via(packagist, "symfony/routing", "8.2.1", "RouteCollection.php:RouteCollection.get", 1).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Router.php:Router.getGenerator", 5).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Router.php:Router.getGeneratorDumperInstance", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Router.php:Router.getMatcher", 7).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Router.php:Router.getMatcherDumperInstance", 2).
+pkg_via(packagist, "symfony/routing", "8.2.1", "Router.php:Router.getRouteCollection", 4).

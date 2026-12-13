@@ -1,0 +1,112 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of webmozart/assert 2.6.0 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Webmozart/Assert.Assert", "alnum", env_write).
+api_effect(php, "Webmozart/Assert.Assert", "alpha", env_write).
+api_effect(php, "Webmozart/Assert.Assert", "digits", env_write).
+api_effect(php, "Webmozart/Assert.Assert", "directory", disk_meta).
+api_effect(php, "Webmozart/Assert.Assert", "file", disk_meta).
+api_effect(php, "Webmozart/Assert.Assert", "fileExists", disk_meta).
+api_effect(php, "Webmozart/Assert.Assert", "lower", env_write).
+api_effect(php, "Webmozart/Assert.Assert", "readable", disk_meta).
+api_effect(php, "Webmozart/Assert.Assert", "startsWithLetter", env_write).
+api_effect(php, "Webmozart/Assert.Assert", "upper", env_write).
+api_effect(php, "Webmozart/Assert.Assert", "writable", disk_meta).
+api_none(php, "Webmozart/Assert", "Assert").
+api_none(php, "Webmozart/Assert", "HasAssert").
+api_none(php, "Webmozart/Assert", "InvalidArgumentException").
+api_none(php, "Webmozart/Assert.Assert", "boolean").
+api_none(php, "Webmozart/Assert.Assert", "classExists").
+api_none(php, "Webmozart/Assert.Assert", "contains").
+api_none(php, "Webmozart/Assert.Assert", "count").
+api_none(php, "Webmozart/Assert.Assert", "countBetween").
+api_none(php, "Webmozart/Assert.Assert", "email").
+api_none(php, "Webmozart/Assert.Assert", "endsWith").
+api_none(php, "Webmozart/Assert.Assert", "eq").
+api_none(php, "Webmozart/Assert.Assert", "false").
+api_none(php, "Webmozart/Assert.Assert", "float").
+api_none(php, "Webmozart/Assert.Assert", "greaterThan").
+api_none(php, "Webmozart/Assert.Assert", "greaterThanEq").
+api_none(php, "Webmozart/Assert.Assert", "implementsInterface").
+api_none(php, "Webmozart/Assert.Assert", "inArray").
+api_none(php, "Webmozart/Assert.Assert", "integer").
+api_none(php, "Webmozart/Assert.Assert", "integerish").
+api_none(php, "Webmozart/Assert.Assert", "interfaceExists").
+api_none(php, "Webmozart/Assert.Assert", "ip").
+api_none(php, "Webmozart/Assert.Assert", "ipv4").
+api_none(php, "Webmozart/Assert.Assert", "ipv6").
+api_none(php, "Webmozart/Assert.Assert", "isAOf").
+api_none(php, "Webmozart/Assert.Assert", "isAnyOf").
+api_none(php, "Webmozart/Assert.Assert", "isArray").
+api_none(php, "Webmozart/Assert.Assert", "isArrayAccessible").
+api_none(php, "Webmozart/Assert.Assert", "isCallable").
+api_none(php, "Webmozart/Assert.Assert", "isCountable").
+api_none(php, "Webmozart/Assert.Assert", "isEmpty").
+api_none(php, "Webmozart/Assert.Assert", "isInitialized").
+api_none(php, "Webmozart/Assert.Assert", "isInstanceOf").
+api_none(php, "Webmozart/Assert.Assert", "isInstanceOfAny").
+api_none(php, "Webmozart/Assert.Assert", "isIterable").
+api_none(php, "Webmozart/Assert.Assert", "isList").
+api_none(php, "Webmozart/Assert.Assert", "isListOf").
+api_none(php, "Webmozart/Assert.Assert", "isMap").
+api_none(php, "Webmozart/Assert.Assert", "isNonEmptyList").
+api_none(php, "Webmozart/Assert.Assert", "isNonEmptyListOf").
+api_none(php, "Webmozart/Assert.Assert", "isNonEmptyMap").
+api_none(php, "Webmozart/Assert.Assert", "isNotA").
+api_none(php, "Webmozart/Assert.Assert", "isNotInstanceOfAny").
+api_none(php, "Webmozart/Assert.Assert", "isStatic").
+api_none(php, "Webmozart/Assert.Assert", "keyExists").
+api_none(php, "Webmozart/Assert.Assert", "keyNotExists").
+api_none(php, "Webmozart/Assert.Assert", "keysExist").
+api_none(php, "Webmozart/Assert.Assert", "length").
+api_none(php, "Webmozart/Assert.Assert", "lengthBetween").
+api_none(php, "Webmozart/Assert.Assert", "lessThan").
+api_none(php, "Webmozart/Assert.Assert", "lessThanEq").
+api_none(php, "Webmozart/Assert.Assert", "maxCount").
+api_none(php, "Webmozart/Assert.Assert", "maxLength").
+api_none(php, "Webmozart/Assert.Assert", "methodExists").
+api_none(php, "Webmozart/Assert.Assert", "methodNotExists").
+api_none(php, "Webmozart/Assert.Assert", "minCount").
+api_none(php, "Webmozart/Assert.Assert", "minLength").
+api_none(php, "Webmozart/Assert.Assert", "natural").
+api_none(php, "Webmozart/Assert.Assert", "negativeInteger").
+api_none(php, "Webmozart/Assert.Assert", "notContains").
+api_none(php, "Webmozart/Assert.Assert", "notEmpty").
+api_none(php, "Webmozart/Assert.Assert", "notEndsWith").
+api_none(php, "Webmozart/Assert.Assert", "notEq").
+api_none(php, "Webmozart/Assert.Assert", "notFalse").
+api_none(php, "Webmozart/Assert.Assert", "notInArray").
+api_none(php, "Webmozart/Assert.Assert", "notInstanceOf").
+api_none(php, "Webmozart/Assert.Assert", "notNegativeInteger").
+api_none(php, "Webmozart/Assert.Assert", "notNull").
+api_none(php, "Webmozart/Assert.Assert", "notOneOf").
+api_none(php, "Webmozart/Assert.Assert", "notRegex").
+api_none(php, "Webmozart/Assert.Assert", "notSame").
+api_none(php, "Webmozart/Assert.Assert", "notStartsWith").
+api_none(php, "Webmozart/Assert.Assert", "notStatic").
+api_none(php, "Webmozart/Assert.Assert", "notWhitespaceOnly").
+api_none(php, "Webmozart/Assert.Assert", "null").
+api_none(php, "Webmozart/Assert.Assert", "numeric").
+api_none(php, "Webmozart/Assert.Assert", "object").
+api_none(php, "Webmozart/Assert.Assert", "objectish").
+api_none(php, "Webmozart/Assert.Assert", "oneOf").
+api_none(php, "Webmozart/Assert.Assert", "positiveInteger").
+api_none(php, "Webmozart/Assert.Assert", "propertyExists").
+api_none(php, "Webmozart/Assert.Assert", "propertyNotExists").
+api_none(php, "Webmozart/Assert.Assert", "range").
+api_none(php, "Webmozart/Assert.Assert", "regex").
+api_none(php, "Webmozart/Assert.Assert", "resource").
+api_none(php, "Webmozart/Assert.Assert", "same").
+api_none(php, "Webmozart/Assert.Assert", "scalar").
+api_none(php, "Webmozart/Assert.Assert", "startsWith").
+api_none(php, "Webmozart/Assert.Assert", "string").
+api_none(php, "Webmozart/Assert.Assert", "stringNotEmpty").
+api_none(php, "Webmozart/Assert.Assert", "subclassOf").
+api_none(php, "Webmozart/Assert.Assert", "throws").
+api_none(php, "Webmozart/Assert.Assert", "true").
+api_none(php, "Webmozart/Assert.Assert", "unicodeLetters").
+api_none(php, "Webmozart/Assert.Assert", "uniqueValues").
+api_none(php, "Webmozart/Assert.Assert", "uuid").
+api_none(php, "Webmozart/Assert.Assert", "validArrayKey").

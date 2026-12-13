@@ -1,0 +1,20 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of phpunit/php-timer 9.0.0 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "SebastianBergmann/Timer.ResourceUsageFormatter", "resourceUsage", os_info).
+api_effect(php, "SebastianBergmann/Timer.ResourceUsageFormatter", "resourceUsageSinceStartOfRequest", clock).
+api_effect(php, "SebastianBergmann/Timer.ResourceUsageFormatter", "resourceUsageSinceStartOfRequest", os_info).
+api_effect(php, "SebastianBergmann/Timer.Timer", "start", clock).
+api_effect(php, "SebastianBergmann/Timer.Timer", "stop", clock).
+api_none(php, "SebastianBergmann/Timer", "Duration").
+api_none(php, "SebastianBergmann/Timer", "ResourceUsageFormatter").
+api_none(php, "SebastianBergmann/Timer", "Timer").
+api_none(php, "SebastianBergmann/Timer.Duration", "asMicroseconds").
+api_none(php, "SebastianBergmann/Timer.Duration", "asMilliseconds").
+api_none(php, "SebastianBergmann/Timer.Duration", "asNanoseconds").
+api_none(php, "SebastianBergmann/Timer.Duration", "asSeconds").
+api_none(php, "SebastianBergmann/Timer.Duration", "asString").
+api_none(php, "SebastianBergmann/Timer.Duration", "fromMicroseconds").
+api_none(php, "SebastianBergmann/Timer.Duration", "fromNanoseconds").

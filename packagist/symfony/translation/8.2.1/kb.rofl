@@ -1,0 +1,273 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/translation 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/translation", "8.2.1", "symfony/translation v8.2.1 cb75d64cca8c101fe7e2982ee2af8bb5e33b16a1", 349, 185, 20261213).
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/DependencyInjection/Loader/Configurator").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/CacheWarmer").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Catalogue").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Command").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/DataCollector").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/DependencyInjection").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Dumper").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Exception").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Extractor").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Extractor/Visitor").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Formatter").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Loader").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Provider").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Reader").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Util").
+pkg_module(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation/Writer").
+pkg_namespace(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Translation").
+pkg_depends(packagist, "symfony/translation", "8.2.1", "symfony/polyfill-mbstring").
+pkg_depends(packagist, "symfony/translation", "8.2.1", "symfony/translation-contracts").
+pkg_derived_with(packagist, "symfony/translation", "8.2.1", "symfony/polyfill-mbstring/1.44.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/translation", "8.2.1", "symfony/translation-contracts/3.8.1/effects.rofl").
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "CompletionInput", "mustSuggestArgumentValuesFor", 6).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "CompletionInput", "mustSuggestOptionValuesFor", 7).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "CompletionSuggestions", "suggestDirectories", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "CompletionSuggestions", "suggestPaths", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "CompletionSuggestions", "suggestValues", 7).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ComposerResource", "getVendors", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "addCompilerPass", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "findDefinition", 5).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "findTaggedServiceIds", 3).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "getAlias", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "getDefinition", 7).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "getDefinitions", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "getParameter", 3).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "getParameterBag", 7).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "getReflectionClass", 2).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "has", 2).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "hasAlias", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "hasDefinition", 7).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "hasParameter", 3).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "register", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "removeDefinition", 4).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "setAlias", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerBuilder", "setParameter", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerConfigurator", "import", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ContainerConfigurator", "services", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "DefinitionConfigurator", "rootNode", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Finder", "files", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "KernelInterface", "getBundles", 2).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Node", "getParams", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Node", "getStartLine", 3).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Node", "setAttribute", 2).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "NodeTraverser", "addVisitor", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "NodeTraverser", "traverse", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ParserFactory", "createForHostVersion", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ResourceBundle", "getErrorCode", 2).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ResourceBundle", "getErrorMessage", 2).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ResourceInterface", "__toString", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "ResponseInterface", "getInfo", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Config/Util.XmlUtils", "loadFile", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Config/Util.XmlUtils", "parse", 2).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Config/Util.XmlUtils.parse", "createTextNode", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Symfony/Component/DependencyInjection.ContainerBuilder", "willBeAvailable", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Symfony/Component/DependencyInjection/Compiler.ServiceLocatorTagPass", "register", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "Symfony/Component/Yaml.Yaml", "dump", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "TranslatorInterface", "trans", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "abstract_arg", "", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "intl_get_error_code", "", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "intl_get_error_message", "", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "intl_is_failure", "", 2).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "locale_compose", "", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "locale_parse", "", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "param", "", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "service", "", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "service", "ignoreOnInvalid", 1).
+pkg_open_at(packagist, "symfony/translation", "8.2.1", "tagged_iterator", "", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "CacheWarmer/TranslationsCacheWarmer.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "CacheWarmer/TranslationsCacheWarmer.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:102", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:115", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:128", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:138", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:169", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:174", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:175", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:176", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:177", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:179", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:181", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:67", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:71", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:80", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:83", 3).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationDebugCommand.php:264", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationDebugCommand.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationExtractCommand.php:312", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationExtractCommand.php:342", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationExtractCommand.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationLintCommand.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationPullCommand.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationPullCommand.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationPullCommand.php:58", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationPullCommand.php:61", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationPushCommand.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationPushCommand.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationPushCommand.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/TranslationPushCommand.php:59", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/XliffLintCommand.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/XliffUpdateSourcesCommand.php:201", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Command/XliffUpdateSourcesCommand.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollector/TranslationDataCollector.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollector/TranslationDataCollector.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollector/TranslationDataCollector.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollector/TranslationDataCollector.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:71", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:80", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:97", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/DataCollectorTranslatorPass.php:21", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/LoggingTranslatorPass.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/RemoveMissingDependenciesPass.php:22", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/TranslationDumperPass.php:21", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/TranslationExtractorPass.php:21", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/TranslationLintCommandPass.php:19", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/TranslationUpdateCommandPass.php:17", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/TranslatorPass.php:19", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/TranslatorPathsPass.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "DependencyInjection/TranslatorPathsPass.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Dumper/FileDumper.php:62", 11).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Dumper/FileDumper.php:68", 11).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Dumper/FileDumper.php:76", 11).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Exception/ExceptionInterface.php:19", 5).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Exception/IncompleteDsnException.php:22", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Exception/ProviderException.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Exception/UnsupportedSchemeException.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Exception/UnsupportedSchemeException.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Extractor/ChainExtractor.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Extractor/ChainExtractor.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Extractor/PhpAstExtractor.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Extractor/Visitor/ConstraintVisitor.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Extractor/Visitor/TransMethodVisitor.php:20", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Extractor/Visitor/TranslatableMessageVisitor.php:21", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Formatter/MessageFormatter.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Formatter/MessageFormatter.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "HtmlTranslator.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "HtmlTranslator.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "HtmlTranslator.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "IdentityTranslator.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "IdentityTranslator.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Loader/FileLoader.php:35", 7).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Loader/XliffFileLoader.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LocaleSwitcher.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:83", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:106", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:131", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:132", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:135", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:136", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:143", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:148", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:153", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:162", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:163", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:164", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:170", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:171", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:174", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:175", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:182", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Provider/AbstractProviderFactory.php:20", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Provider/FilteringProvider.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Provider/FilteringProvider.php:59", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Provider/FilteringProvider.php:64", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Provider/ProviderInterface.php:17", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Provider/TranslationProviderCollectionFactory.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Provider/TranslationProviderCollectionFactory.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "PseudoLocalizationTranslator.php:116", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "PseudoLocalizationTranslator.php:125", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "PseudoLocalizationTranslator.php:134", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "PseudoLocalizationTranslator.php:140", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "PseudoLocalizationTranslator.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Reader/TranslationReader.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Resources/config/console.php:22", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Resources/config/html_translator.php:17", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Resources/config/identity_translator.php:18", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Resources/config/translation.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Resources/config/translation_debug.php:18", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Resources/config/translation_providers.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "TranslatableMessage.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "TranslationBundle.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "TranslationBundle.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:186", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:187", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:188", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:190", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:198", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:206", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:217", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:220", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Translator.php:223", 2).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "TranslatorBag.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "TranslatorBag.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "TranslatorBag.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "TranslatorBag.php:82", 1).
+pkg_unplaced_at(packagist, "symfony/translation", "8.2.1", "Writer/TranslationWriter.php:69", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:AbstractOperation.__construct", 16).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:AbstractOperation.getDomains", 17).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:AbstractOperation.getMessages", 4).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:AbstractOperation.getNewMessages", 5).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:AbstractOperation.getObsoleteMessages", 3).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:AbstractOperation.getResult", 3).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Catalogue/AbstractOperation.php:AbstractOperation.moveMessagesToIntlDomainsIfPossible", 2).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationDebugCommand.php:TranslationDebugCommand.__construct", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationDebugCommand.php:TranslationDebugCommand.extractMessages", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationDebugCommand.php:TranslationDebugCommand.getRootCodePaths", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationDebugCommand.php:TranslationDebugCommand.loadCurrentMessages", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationExtractCommand.php:TranslationExtractCommand.__construct", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationExtractCommand.php:TranslationExtractCommand.extractMessages", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationExtractCommand.php:TranslationExtractCommand.getRootCodePaths", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationExtractCommand.php:TranslationExtractCommand.getSupportedFormats", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationExtractCommand.php:TranslationExtractCommand.loadCurrentMessages", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Command/TranslationTrait.php:TranslationTrait.readLocalTranslations", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "DataCollectorTranslator.php:DataCollectorTranslator.collectMessage", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "DependencyInjection/TranslatorPathsPass.php:TranslatorPathsPass.findControllerArguments", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Dumper/FileDumper.php:FileDumper.getRelativePath", 11).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Exception/IncompleteDsnException.php:IncompleteDsnException.__construct", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Exception/MissingRequiredOptionException.php:MissingRequiredOptionException.__construct", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Exception/UnsupportedSchemeException.php:UnsupportedSchemeException.__construct", 2).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Extractor/AbstractFileExtractor.php:AbstractFileExtractor.extractFiles", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Extractor/PhpAstExtractor.php:PhpAstExtractor.__construct", 2).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Extractor/PhpAstExtractor.php:PhpAstExtractor.parse", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Extractor/Visitor/AbstractVisitor.php:AbstractVisitor.getStringArguments", 3).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Extractor/Visitor/CallResolver.php:CallResolver.getReturnedValues", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Extractor/Visitor/VariableResolver.php:VariableResolver.compoundAssign", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Formatter/MessageFormatter.php:MessageFormatter.format", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Loader/FileLoader.php:FileLoader.load", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Loader/XliffFileLoader.php:XliffFileLoader.extract", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "LocaleSwitcher.php:LocaleSwitcher.setLocale", 2).
+pkg_via(packagist, "symfony/translation", "8.2.1", "LoggingTranslator.php:LoggingTranslator.log", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:MessageCatalogue.addCatalogue", 2).
+pkg_via(packagist, "symfony/translation", "8.2.1", "MessageCatalogue.php:MessageCatalogue.addResource", 13).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Provider/TranslationProviderCollectionFactory.php:TranslationProviderCollectionFactory.fromDsnObject", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "TranslationBundle.php:TranslationBundle.buildResourceOptions", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "TranslationBundle.php:TranslationBundle.discoverTranslationDirs", 1).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Translator.php:Translator.getCatalogue", 2).
+pkg_via(packagist, "symfony/translation", "8.2.1", "Translator.php:Translator.loadCatalogue", 3).
+pkg_via(packagist, "symfony/translation", "8.2.1", "TranslatorBag.php:TranslatorBag.addCatalogue", 4).

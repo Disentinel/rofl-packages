@@ -1,0 +1,243 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read guzzlehttp/psr7 3.6.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "guzzlehttp/psr7", "3.6.1", "guzzlehttp/psr7 3.6.1 6f23394b2526b93712bd77d2036243304c90beaa", 500, 273, 20261213).
+pkg_module(packagist, "guzzlehttp/psr7", "3.6.1", "GuzzleHttp/Psr7").
+pkg_module(packagist, "guzzlehttp/psr7", "3.6.1", "GuzzleHttp/Psr7/Exception").
+pkg_namespace(packagist, "guzzlehttp/psr7", "3.6.1", "GuzzleHttp/Psr7").
+pkg_depends(packagist, "guzzlehttp/psr7", "3.6.1", "psr/http-factory").
+pkg_depends(packagist, "guzzlehttp/psr7", "3.6.1", "psr/http-message").
+pkg_depends(packagist, "guzzlehttp/psr7", "3.6.1", "symfony/deprecation-contracts").
+pkg_depends(packagist, "guzzlehttp/psr7", "3.6.1", "symfony/polyfill-php80").
+pkg_depends(packagist, "guzzlehttp/psr7", "3.6.1", "symfony/polyfill-php82").
+pkg_derived_with(packagist, "guzzlehttp/psr7", "3.6.1", "psr/http-factory/1.1.0/effects.rofl").
+pkg_derived_with(packagist, "guzzlehttp/psr7", "3.6.1", "psr/http-message/2.0/effects.rofl").
+pkg_derived_with(packagist, "guzzlehttp/psr7", "3.6.1", "symfony/deprecation-contracts/3.8.1/effects.rofl").
+pkg_derived_with(packagist, "guzzlehttp/psr7", "3.6.1", "symfony/polyfill-php80/1.43.0/effects.rofl").
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "getBody", 3).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "getHeaders", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "getMethod", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "getProtocolVersion", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "getReasonPhrase", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "getRequestTarget", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "getStatusCode", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "getUri", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "MessageInterface", "hasHeader", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "getHeaders", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "getUri", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "withAddedHeader", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "withBody", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "withHeader", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "withMethod", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "withProtocolVersion", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "withUri", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "RequestInterface", "withoutHeader", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "ServerRequestInterface", "withQueryParams", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "eof", 5).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "getMetadata", 2).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "getSize", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "isReadable", 2).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "isSeekable", 3).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "isWritable", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "read", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "rewind", 2).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "seek", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "StreamInterface", "tell", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "getAuthority", 8).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "getFragment", 2).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "getHost", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "getPath", 4).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "getPort", 2).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "getQuery", 4).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "getScheme", 12).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "getUserInfo", 3).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "withHost", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "withPath", 2).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "withPort", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "withQuery", 6).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "withScheme", 2).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "UriInterface", "withUserInfo", 2).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "\\apache_request_headers", "", 1).
+pkg_open_at(packagist, "guzzlehttp/psr7", "3.6.1", "idn_to_ascii", "", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:122", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:136", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:162", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:201", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:81", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:98", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:103", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:104", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:107", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:117", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:128", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:152", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:166", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:171", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:176", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:188", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:190", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:212", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:219", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:55", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:61", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:76", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:87", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:98", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/DroppingStream.php:34", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/DroppingStream.php:43", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/DroppingStream.php:46", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/ErrorScope.php:78", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/HttpFactory.php:26", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:104", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:111", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:132", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:42", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:47", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:58", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:66", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:105", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:119", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:128", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:129", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:140", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:146", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:149", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:183", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:188", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:192", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:45", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:54", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:62", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:97", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:105", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:108", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:109", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:110", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:114", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:120", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:200", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:201", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:95", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:99", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/ReadFailureCapturingStream.php:31", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/ReadFailureCapturingStream.php:35", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Request.php:122", 2).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/ServerRequestGlobalsFactory.php:49", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:103", 8).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:108", 7).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:113", 7).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:123", 4).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:132", 4).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:137", 6).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:70", 6).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:78", 8).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:83", 6).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:88", 6).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:93", 5).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:98", 7).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamWrapper.php:107", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamWrapper.php:124", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamWrapper.php:133", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamWrapper.php:142", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamWrapper.php:157", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamWrapper.php:185", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamWrapper.php:98", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:491", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:492", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:513", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:528", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:543", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:544", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:559", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriRedactor.php:120", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:133", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:143", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:165", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:223", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:226", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:231", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:247", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:316", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:337", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:340", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:358", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:370", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:371", 1).
+pkg_unplaced_at(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:379", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:AppendStream.addStream", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:AppendStream.eof", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:AppendStream.getContents", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:AppendStream.read", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:AppendStream.rewind", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/AppendStream.php:AppendStream.seek", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:CachingStream.__construct", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:CachingStream.cacheEntireStream", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:CachingStream.read", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/CachingStream.php:CachingStream.seek", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/ErrorScope.php:ErrorScope.run", 3).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Idna.php:Idna.toAscii", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:InflateStream.__construct", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/InflateStream.php:InflateStream.inflate", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/LimitStream.php:LimitStream.setOffset", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Message.php:Message.hostHeaderFromUri", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/MessageParser.php:MessageParser.createUri", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/MessageParser.php:MessageParser.parseAbsoluteFormRequestTarget", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/MessageParser.php:MessageParser.parseConnectAuthorityFormRequestTarget", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/MessageParser.php:MessageParser.parseRequest", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/MessageParser.php:MessageParser.parseResponse", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/MultipartStream.php:MultipartStream.createStream", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Query.php:Query.normalizeValue", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Request.php:Request.__construct", 4).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Request.php:Request.assertMethod", 3).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Request.php:Request.assertRequestTarget", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Request.php:Request.getHostFromUri", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Request.php:Request.getRequestTargetFromUri", 5).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Request.php:Request.updateHostFromUri", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Request.php:Request.withRequestTarget", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Response.php:Response.__construct", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/ServerRequest.php:ServerRequest.__construct", 4).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/ServerRequestGlobalsFactory.php:ServerRequestGlobalsFactory.fromArrays", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/ServerRequestGlobalsFactory.php:ServerRequestGlobalsFactory.getUriAndRequestTargetFromServer", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/ServerRequestGlobalsFactory.php:ServerRequestGlobalsFactory.getUriFromServerParams", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Stream.php:Stream.getContents", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:StreamDecoratorTrait.getContents", 8).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:StreamDecoratorTrait.isSeekable", 8).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:StreamDecoratorTrait.seek", 15).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamDecoratorTrait.php:StreamDecoratorTrait.tell", 3).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamTimeout.php:StreamTimeout.isReadTimedOut", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamTimeout.php:StreamTimeout.isWriteTimedOut", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamTimeout.php:StreamTimeout.read", 6).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/StreamTimeout.php:StreamTimeout.throwIfReadTimedOut", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:Uri.__construct", 7).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:Uri.applyParts", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:Uri.fromParts", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:Uri.getFilteredQueryString", 3).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:Uri.isDefaultPort", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:Uri.isRelativePathReference", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:Uri.rawPath", 4).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Uri.php:Uri.validateState", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriComparator.php:UriComparator.computePort", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriComparator.php:UriComparator.normalizeHost", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriNormalizer.php:UriNormalizer.canonicalizeIpv6Host", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriNormalizer.php:UriNormalizer.capitalizePercentEncoding", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriNormalizer.php:UriNormalizer.decodeUnreservedCharacters", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriNormalizer.php:UriNormalizer.normalize", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriRedactor.php:UriRedactor.redactUriForMessage", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriRedactor.php:UriRedactor.redactUserInfo", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:UriResolver.getRelativePath", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:UriResolver.guardedPath", 2).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:UriResolver.needsNetworkPathReference", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/UriResolver.php:UriResolver.resolve", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:Utils.copyToStream", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:Utils.copyToString", 11).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:Utils.streamFor", 10).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:Utils.tryFopen", 3).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:Utils.tryGetContents", 1).
+pkg_via(packagist, "guzzlehttp/psr7", "3.6.1", "src/Utils.php:Utils.writeAll", 1).

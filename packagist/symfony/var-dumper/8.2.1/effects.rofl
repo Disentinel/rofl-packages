@@ -1,0 +1,219 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/var-dumper 8.2.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Symfony/Component/VarDumper/Caster", "LinkStub", disk_meta).
+api_effect(php, "Symfony/Component/VarDumper/Caster.AmqpCaster", "castChannel", net_request).
+api_effect(php, "Symfony/Component/VarDumper/Caster.DateCaster", "castTimeZone", clock).
+api_effect(php, "Symfony/Component/VarDumper/Caster.ExceptionCaster", "castError", disk_meta).
+api_effect(php, "Symfony/Component/VarDumper/Caster.ExceptionCaster", "castException", disk_meta).
+api_effect(php, "Symfony/Component/VarDumper/Caster.OpenSSLCaster", "castOpensslCsr", disk_meta).
+api_effect(php, "Symfony/Component/VarDumper/Caster.OpenSSLCaster", "castOpensslX509", disk_meta).
+api_effect(php, "Symfony/Component/VarDumper/Caster.ReflectionCaster", "castReference", random).
+api_effect(php, "Symfony/Component/VarDumper/Caster.ResourceCaster", "castStream", disk_meta).
+api_effect(php, "Symfony/Component/VarDumper/Dumper", "AbstractDumper", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper", "AbstractDumper", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper", "CliDumper", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper", "CliDumper", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper", "HtmlDumper", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper", "HtmlDumper", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper", "HtmlDumper", random).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.AbstractDumper", "setOutput", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "dumpScalar", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "dumpScalar", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "dumpScalar", os_info).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "dumpString", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "dumpString", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "dumpString", os_info).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "enterHash", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "enterHash", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "enterHash", os_info).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "leaveHash", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "leaveHash", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "leaveHash", os_info).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "setOutput", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "dumpScalar", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "dumpScalar", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "dumpScalar", os_info).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "dumpString", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "dumpString", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "dumpString", os_info).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "enterHash", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "enterHash", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "enterHash", os_info).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "leaveHash", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "leaveHash", env_read).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "leaveHash", os_info).
+api_effect(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setOutput", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Server.DumpServer", "listen", disk_read).
+api_effect(php, "Symfony/Component/VarDumper/Server.DumpServer", "listen", disk_write).
+api_effect(php, "Symfony/Component/VarDumper/Server.DumpServer", "listen", net_listen).
+api_effect(php, "Symfony/Component/VarDumper/Server.DumpServer", "start", net_listen).
+api_none(php, "Symfony/Component/VarDumper", "VarDumper").
+api_none(php, "Symfony/Component/VarDumper.VarDumper", "setHandler").
+api_none(php, "Symfony/Component/VarDumper/Caster", "AddressInfoCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "AmqpCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "Caster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "ConstStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "CurlCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "DOMCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "DateCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "DoctrineCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "DsCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "DsPairStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "EnumStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "ExceptionCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "FFICaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "FiberCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "FrameStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "GdCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "GmpCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "ImagineCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "ImgStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "IntlCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "MemcachedCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "MysqliCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "OpenSSLCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "PdoCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "PgSqlCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "PreviousExceptionStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "ProxyManagerCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "RdKafkaCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "RedisCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "ReflectionCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "ResourceCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "ScalarStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "SocketCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "SplCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "SqliteCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "StubCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "SymfonyCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "TraceStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "UninitializedStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "UuidCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "VirtualStub").
+api_none(php, "Symfony/Component/VarDumper/Caster", "XmlReaderCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster", "XmlResourceCaster").
+api_none(php, "Symfony/Component/VarDumper/Caster.Caster", "castObject").
+api_none(php, "Symfony/Component/VarDumper/Caster.Caster", "castPhpIncompleteClass").
+api_none(php, "Symfony/Component/VarDumper/Caster.Caster", "filter").
+api_none(php, "Symfony/Component/VarDumper/Caster.ClassStub", "__toString").
+api_none(php, "Symfony/Component/VarDumper/Caster.ClassStub", "fromBitfield").
+api_none(php, "Symfony/Component/VarDumper/Caster.ConstStub", "__toString").
+api_none(php, "Symfony/Component/VarDumper/Caster.ConstStub", "fromBitfield").
+api_none(php, "Symfony/Component/VarDumper/Caster.CurlCaster", "castCurl").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castAttr").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castCharacterData").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castDocument").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castDocumentType").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castElement").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castEntity").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castException").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castImplementation").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castLength").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castNotation").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castProcessingInstruction").
+api_none(php, "Symfony/Component/VarDumper/Caster.DOMCaster", "castText").
+api_none(php, "Symfony/Component/VarDumper/Caster.DateCaster", "castInterval").
+api_none(php, "Symfony/Component/VarDumper/Caster.DoctrineCaster", "castCommonProxy").
+api_none(php, "Symfony/Component/VarDumper/Caster.DoctrineCaster", "castOrmProxy").
+api_none(php, "Symfony/Component/VarDumper/Caster.DsCaster", "castMap").
+api_none(php, "Symfony/Component/VarDumper/Caster.DsCaster", "castPairStub").
+api_none(php, "Symfony/Component/VarDumper/Caster.ExceptionCaster", "castErrorException").
+api_none(php, "Symfony/Component/VarDumper/Caster.ExceptionCaster", "castSilencedErrorContext").
+api_none(php, "Symfony/Component/VarDumper/Caster.ExceptionCaster", "castThrowingCasterException").
+api_none(php, "Symfony/Component/VarDumper/Caster.FiberCaster", "castFiber").
+api_none(php, "Symfony/Component/VarDumper/Caster.ImgStub", "__toString").
+api_none(php, "Symfony/Component/VarDumper/Caster.ImgStub", "fromBitfield").
+api_none(php, "Symfony/Component/VarDumper/Caster.LinkStub", "__toString").
+api_none(php, "Symfony/Component/VarDumper/Caster.LinkStub", "fromBitfield").
+api_none(php, "Symfony/Component/VarDumper/Caster.MysqliCaster", "castMysqliDriver").
+api_none(php, "Symfony/Component/VarDumper/Caster.OpenSSLCaster", "castOpensslAsymmetricKey").
+api_none(php, "Symfony/Component/VarDumper/Caster.PdoCaster", "castPdoStatement").
+api_none(php, "Symfony/Component/VarDumper/Caster.ProxyManagerCaster", "castProxy").
+api_none(php, "Symfony/Component/VarDumper/Caster.RdKafkaCaster", "castCollectionMetadata").
+api_none(php, "Symfony/Component/VarDumper/Caster.ReflectionCaster", "castMethod").
+api_none(php, "Symfony/Component/VarDumper/Caster.ReflectionCaster", "unsetClosureFileInfo").
+api_none(php, "Symfony/Component/VarDumper/Caster.ResourceCaster", "castProcess").
+api_none(php, "Symfony/Component/VarDumper/Caster.ResourceCaster", "castStreamContext").
+api_none(php, "Symfony/Component/VarDumper/Caster.SocketCaster", "castSocket").
+api_none(php, "Symfony/Component/VarDumper/Caster.SplCaster", "castDoublyLinkedList").
+api_none(php, "Symfony/Component/VarDumper/Caster.SplCaster", "castHeap").
+api_none(php, "Symfony/Component/VarDumper/Caster.SplCaster", "castObjectStorage").
+api_none(php, "Symfony/Component/VarDumper/Caster.SplCaster", "castWeakMap").
+api_none(php, "Symfony/Component/VarDumper/Caster.SplCaster", "castWeakReference").
+api_none(php, "Symfony/Component/VarDumper/Caster.StubCaster", "castClassDump").
+api_none(php, "Symfony/Component/VarDumper/Caster.StubCaster", "castCutArray").
+api_none(php, "Symfony/Component/VarDumper/Caster.StubCaster", "castEnum").
+api_none(php, "Symfony/Component/VarDumper/Caster.StubCaster", "castScalar").
+api_none(php, "Symfony/Component/VarDumper/Caster.StubCaster", "castStub").
+api_none(php, "Symfony/Component/VarDumper/Caster.StubCaster", "cutInternals").
+api_none(php, "Symfony/Component/VarDumper/Caster.SymfonyCaster", "castHttpClientResponse").
+api_none(php, "Symfony/Component/VarDumper/Caster.SymfonyCaster", "castLazyObjectState").
+api_none(php, "Symfony/Component/VarDumper/Caster.UninitializedStub", "__toString").
+api_none(php, "Symfony/Component/VarDumper/Caster.UninitializedStub", "fromBitfield").
+api_none(php, "Symfony/Component/VarDumper/Caster.UuidCaster", "castRamseyUuid").
+api_none(php, "Symfony/Component/VarDumper/Caster.VirtualStub", "__toString").
+api_none(php, "Symfony/Component/VarDumper/Caster.VirtualStub", "fromBitfield").
+api_none(php, "Symfony/Component/VarDumper/Caster.XmlResourceCaster", "castXml").
+api_none(php, "Symfony/Component/VarDumper/Cloner", "AbstractCloner").
+api_none(php, "Symfony/Component/VarDumper/Cloner", "Cursor").
+api_none(php, "Symfony/Component/VarDumper/Cloner", "Data").
+api_none(php, "Symfony/Component/VarDumper/Cloner", "Stub").
+api_none(php, "Symfony/Component/VarDumper/Cloner", "VarCloner").
+api_none(php, "Symfony/Component/VarDumper/Cloner.AbstractCloner", "addCasters").
+api_none(php, "Symfony/Component/VarDumper/Cloner.AbstractCloner", "addDefaultCasters").
+api_none(php, "Symfony/Component/VarDumper/Cloner.AbstractCloner", "setMaxItems").
+api_none(php, "Symfony/Component/VarDumper/Cloner.AbstractCloner", "setMaxString").
+api_none(php, "Symfony/Component/VarDumper/Cloner.AbstractCloner", "setMinDepth").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "__get").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "__isset").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "getContext").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "getType").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "offsetExists").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "offsetGet").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "offsetSet").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "offsetUnset").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "seek").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "withContext").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "withMaxDepth").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "withMaxItemsPerDepth").
+api_none(php, "Symfony/Component/VarDumper/Cloner.Data", "withRefHandles").
+api_none(php, "Symfony/Component/VarDumper/Cloner.VarCloner", "addCasters").
+api_none(php, "Symfony/Component/VarDumper/Cloner.VarCloner", "addDefaultCasters").
+api_none(php, "Symfony/Component/VarDumper/Cloner.VarCloner", "setMaxItems").
+api_none(php, "Symfony/Component/VarDumper/Cloner.VarCloner", "setMaxString").
+api_none(php, "Symfony/Component/VarDumper/Cloner.VarCloner", "setMinDepth").
+api_none(php, "Symfony/Component/VarDumper/Command/Descriptor", "CliDescriptor").
+api_none(php, "Symfony/Component/VarDumper/Command/Descriptor", "HtmlDescriptor").
+api_none(php, "Symfony/Component/VarDumper/Dumper", "ContextualizedDumper").
+api_none(php, "Symfony/Component/VarDumper/Dumper", "ServerDumper").
+api_none(php, "Symfony/Component/VarDumper/Dumper", "esc").
+api_none(php, "Symfony/Component/VarDumper/Dumper.AbstractDumper", "setCharset").
+api_none(php, "Symfony/Component/VarDumper/Dumper.AbstractDumper", "setIndentPad").
+api_none(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "setCharset").
+api_none(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "setColors").
+api_none(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "setDisplayOptions").
+api_none(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "setIndentPad").
+api_none(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "setMaxStringWidth").
+api_none(php, "Symfony/Component/VarDumper/Dumper.CliDumper", "setStyles").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setCharset").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setColors").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setDisplayOptions").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setDumpBoundaries").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setDumpHeader").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setIndentPad").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setMaxStringWidth").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setNonce").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setStyles").
+api_none(php, "Symfony/Component/VarDumper/Dumper.HtmlDumper", "setTheme").
+api_none(php, "Symfony/Component/VarDumper/Dumper.ServerDumper", "getContextProviders").
+api_none(php, "Symfony/Component/VarDumper/Dumper/ContextProvider", "CliContextProvider").
+api_none(php, "Symfony/Component/VarDumper/Dumper/ContextProvider", "RequestContextProvider").
+api_none(php, "Symfony/Component/VarDumper/Dumper/ContextProvider", "SourceContextProvider").
+api_none(php, "Symfony/Component/VarDumper/Dumper/ContextProvider.CliContextProvider", "getContext").
+api_none(php, "Symfony/Component/VarDumper/Server", "Connection").
+api_none(php, "Symfony/Component/VarDumper/Server", "DumpServer").
+api_none(php, "Symfony/Component/VarDumper/Server.Connection", "getContextProviders").
+api_none(php, "Symfony/Component/VarDumper/Server.DumpServer", "getHost").

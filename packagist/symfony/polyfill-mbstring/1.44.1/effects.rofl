@@ -1,0 +1,37 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/polyfill-mbstring 1.44.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_convert_case", disk_meta).
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_stripos", disk_meta).
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_strpos", disk_meta).
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_strripos", disk_meta).
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_strrpos", disk_meta).
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_strtolower", disk_meta).
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_strtoupper", disk_meta).
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_strwidth", disk_meta).
+api_effect(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_substr_count", disk_meta).
+api_none(php, "mb_parse_str", "").
+api_none(php, "\\mb_parse_str", "").
+api_none(php, "Symfony/Polyfill/Mbstring", "Mbstring").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_check_encoding").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_convert_encoding").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_convert_variables").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_decode_mimeheader").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_detect_encoding").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_detect_order").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_encode_mimeheader").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_encoding_aliases").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_get_info").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_http_input").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_http_output").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_internal_encoding").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_language").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_list_encodings").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_output_handler").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_scrub").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_str_pad").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_strlen").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_substitute_character").
+api_none(php, "Symfony/Polyfill/Mbstring.Mbstring", "mb_substr").

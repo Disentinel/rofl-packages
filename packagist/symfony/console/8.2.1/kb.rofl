@@ -1,0 +1,807 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/console 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/console", "8.2.1", "symfony/console v8.2.1 5388b16641eb82281608d24f1f00f91db9522f89", 1510, 912, 20261213).
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/ArgumentResolver").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/ArgumentResolver/Exception").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/ArgumentResolver/ValueResolver").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Attribute").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Attribute/Reflection").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/CI").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Command").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/CommandLoader").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Completion").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Completion/Output").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/DataCollector").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Debug").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/DependencyInjection").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Descriptor").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Event").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/EventListener").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Exception").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Formatter").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Helper").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Input").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Input/File").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Interaction").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Logger").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Messenger").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Output").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Question").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/SignalRegistry").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Style").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Terminal/Image").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Tester").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console/Tester/Constraint").
+pkg_module(packagist, "symfony/console", "8.2.1", "Symfony/Component/DependencyInjection/Loader/Configurator").
+pkg_namespace(packagist, "symfony/console", "8.2.1", "Symfony/Component/Console").
+pkg_depends(packagist, "symfony/console", "8.2.1", "symfony/deprecation-contracts").
+pkg_depends(packagist, "symfony/console", "8.2.1", "symfony/polyfill-mbstring").
+pkg_depends(packagist, "symfony/console", "8.2.1", "symfony/polyfill-php85").
+pkg_depends(packagist, "symfony/console", "8.2.1", "symfony/service-contracts").
+pkg_depends(packagist, "symfony/console", "8.2.1", "symfony/string").
+pkg_derived_with(packagist, "symfony/console", "8.2.1", "symfony/deprecation-contracts/3.8.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/console", "8.2.1", "symfony/polyfill-mbstring/1.44.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/console", "8.2.1", "symfony/polyfill-php85/1.44.0/effects.rofl").
+pkg_derived_with(packagist, "symfony/console", "8.2.1", "symfony/service-contracts/3.8.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/console", "8.2.1", "symfony/string/8.2.1/effects.rofl").
+pkg_open_at(packagist, "symfony/console", "8.2.1", "BackedEnumValueResolver", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "BuiltinTypeValueResolver", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ChildDefinition", "addTag", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "addCompilerPass", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "findDefinition", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "findTaggedServiceIds", 2).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "getDefinition", 4).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "getDefinitions", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "getParameter", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "getParameterBag", 2).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "getReflectionClass", 2).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "has", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "hasDefinition", 3).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "hash", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "log", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "register", 3).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "registerAttributeForAutoconfiguration", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "registerForAutoconfiguration", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "removeDefinition", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerBuilder", "setParameter", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerConfigurator", "import", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "ContainerConfigurator", "services", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "DateTimeValueResolver", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "DefaultValueResolver", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "InputFileValueResolver", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "MapInputValueResolver", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "PHPUnit/Framework.Assert", "assertThat", 6).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Process", "getCommandLine", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Process", "getExitCode", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Process", "isSuccessful", 2).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Symfony/Component/DependencyInjection/Attribute.Target", "parseName", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Symfony/Component/DependencyInjection/Compiler.ServiceLocatorTagPass", "register", 2).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Symfony/Component/Mime.MimeTypes", "getDefault", 2).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Symfony/Component/Mime.MimeTypes.getDefault", "getExtensions", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Symfony/Component/Mime.MimeTypes.getDefault", "guessMimeType", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "Symfony/Component/VarExporter.ProxyHelper", "exportType", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "UidValueResolver", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "UnicodeString", "kebab", 3).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "UnicodeString", "slice", 8).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "VariadicValueResolver", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "abstract_arg", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "array_first", "getFormatter", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "array_first", "getVerbosity", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "array_first", "isDebug", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "array_first", "isDecorated", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "array_first", "isQuiet", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "array_first", "isSilent", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "array_first", "isVerbose", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "array_first", "isVeryVerbose", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "cli_set_process_title", "", 5).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "finfo", "()", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "implode", "cases", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "param", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "addArgument", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "addOption", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "addUsage", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "complete", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "getDefinition", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "getHelp", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "getHelper", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "getNativeDefinition", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "getProcessedHelp", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "getSynopsis", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "getUsages", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "ignoreValidationErrors", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "isEnabled", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "mergeApplicationDefinition", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "run", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "setCode", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "setDefinition", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "setHelp", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "parent", "setProcessTitle", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "addChild", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "bind", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "getArguments", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "getDefault", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "getName", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "getOptions", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "getShortcut", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "isArray", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "isNegatable", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "isValueOptional", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "isValueRequired", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "setValue", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "toInputArgument", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "self", "toInputOption", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "service", "", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "service", "nullOnInvalid", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "setproctitle", "", 5).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "static", "register", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "static", "setAliases", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "static", "setHeaders", 1).
+pkg_open_at(packagist, "symfony/console", "8.2.1", "static", "setRows", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:208", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:294", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:295", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:302", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:309", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:338", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:342", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:344", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:372", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:390", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:420", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:423", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:446", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:447", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:494", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:497", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:498", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:499", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:512", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:714", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:728", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:732", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:734", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:794", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:805", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:836", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:839", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:842", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:854", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:857", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:874", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:880", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:894", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:918", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:935", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:965", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:970", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Application.php:971", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:101", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:108", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:114", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:122", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:132", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:136", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:142", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:73", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:83", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/Exception/ResolverNotFoundException.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/TraceableArgumentResolver.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/TraceableArgumentResolver.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/TraceableArgumentResolver.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/BackedEnumValueResolver.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/BackedEnumValueResolver.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/BuiltinTypeValueResolver.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/DateTimeValueResolver.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/DateTimeValueResolver.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/DateTimeValueResolver.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/DateTimeValueResolver.php:51", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/DateTimeValueResolver.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/DateTimeValueResolver.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/InputFileValueResolver.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/InputFileValueResolver.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/MapInputValueResolver.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/MapInputValueResolver.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/ServiceValueResolver.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/ServiceValueResolver.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/ServiceValueResolver.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/ServiceValueResolver.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/ServiceValueResolver.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/ServiceValueResolver.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/ServiceValueResolver.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/ServiceValueResolver.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/TraceableValueResolver.php:32", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/TraceableValueResolver.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/TraceableValueResolver.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/UidValueResolver.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/UidValueResolver.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/VariadicValueResolver.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/VariadicValueResolver.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Argument.php:76", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Ask.php:110", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Ask.php:156", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Ask.php:163", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Ask.php:194", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Ask.php:78", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Ask.php:87", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Ask.php:91", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/AskChoice.php:111", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/AskChoice.php:122", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/AskChoice.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/AskChoice.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/AskChoice.php:88", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/AskChoice.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Interact.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:108", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:113", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:114", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:115", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:130", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:144", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:180", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:181", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:184", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:186", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:188", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:217", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:218", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:233", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Option.php:103", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Option.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:102", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:113", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:128", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:143", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:84", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:97", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "CI/GitlabCiReporter.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:262", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:273", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:274", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:283", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:290", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:291", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:295", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:303", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/Command.php:426", 6).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/CompleteCommand.php:92", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:125", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:128", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:240", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:245", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:264", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:81", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/LazyCommand.php:190", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/LazyCommand.php:193", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/LazyCommand.php:196", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/LazyCommand.php:202", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/LazyCommand.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/LazyCommand.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/LazyCommand.php:64", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:110", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:170", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:179", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:185", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:189", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:289", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:290", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:291", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:296", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:298", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:299", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:302", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:305", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:306", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:85", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:95", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:99", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "CommandLoader/ContainerCommandLoader.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "CommandLoader/ContainerCommandLoader.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/BashCompletionOutput.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/BashCompletionOutput.php:27", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/BashCompletionOutput.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/BashCompletionOutput.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/FishCompletionOutput.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/FishCompletionOutput.php:29", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/FishCompletionOutput.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/FishCompletionOutput.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/FishCompletionOutput.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/ZshCompletionOutput.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/ZshCompletionOutput.php:29", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/ZshCompletionOutput.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/ZshCompletionOutput.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Completion/Output/ZshCompletionOutput.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ConsoleBundle.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "ConsoleBundle.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:109", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:119", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:129", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:141", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:151", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:163", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:175", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:59", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:69", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Cursor.php:99", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:103", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DataCollector/CommandDataCollector.php:76", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Debug/CliRequest.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Debug/CliRequest.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Debug/CliRequest.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Debug/CliRequest.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/AddConsoleCommandPass.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/AddConsoleCommandPass.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/AddConsoleCommandPass.php:90", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/ConsoleArgumentValueResolverPass.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/ConsoleArgumentValueResolverPass.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/ConsoleArgumentValueResolverPass.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/ConsoleArgumentValueResolverPass.php:58", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/ConsoleArgumentValueResolverPass.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:103", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:104", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:106", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:123", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:152", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:168", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:176", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RegisterCommandArgumentLocatorsPass.php:78", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RemoveEmptyCommandArgumentLocatorsPass.php:22", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RemoveEmptyCommandArgumentLocatorsPass.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RemoveEmptyCommandArgumentLocatorsPass.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "DependencyInjection/RemoveEmptyCommandArgumentLocatorsPass.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/Descriptor.php:36", 4).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/Descriptor.php:37", 4).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/Descriptor.php:38", 4).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/Descriptor.php:39", 4).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/Descriptor.php:40", 4).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/MarkdownDescriptor.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/MarkdownDescriptor.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/MarkdownDescriptor.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/ReStructuredTextDescriptor.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/ReStructuredTextDescriptor.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Descriptor/ReStructuredTextDescriptor.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Event/ConsoleErrorEvent.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "EventListener/ErrorListener.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "EventListener/ErrorListener.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "EventListener/ErrorListener.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "EventListener/ErrorListener.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "EventListener/ValidateQuestionInputListener.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "EventListener/ValidateQuestionInputListener.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Exception/CommandNotFoundException.php:33", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Exception/ExceptionInterface.php:19", 6).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Exception/InputValidationFailedException.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Exception/InvalidFileException.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Exception/RunCommandFailedException.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Exception/RunCommandFailedException.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Exception/RunCommandFailedException.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Formatter/OutputFormatterStyleStack.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/CommandInvocation.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/DescriptorHelper.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/DescriptorHelper.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Dumper.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Dumper.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:166", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:167", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:169", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Helper.php:206", 8).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Helper.php:207", 8).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Helper.php:210", 8).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Helper.php:216", 8).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/HelperSet.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/HelperSet.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:115", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:121", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:78", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:383", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:504", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:613", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:627", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:80", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:92", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProgressIndicator.php:114", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/ProgressIndicator.php:147", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/QuestionHelper.php:61", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/QuestionHelper.php:64", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/QuestionHelper.php:68", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/QuestionHelper.php:82", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:173", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:174", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:247", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:255", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:272", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:274", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:345", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:348", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:355", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/Table.php:378", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:102", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:104", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:108", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:98", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/File/InputFile.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/File/InputFileType.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/File/InputFileType.php:54", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/File/InputFileType.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/Input.php:53", 4).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:184", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:317", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:383", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:387", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:390", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:391", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:392", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:396", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:397", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:398", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:408", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:409", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:413", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Interaction/Interaction.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Interaction/Interaction.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Interaction/Interaction.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Interaction/Interaction.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Logger/ConsoleLogger.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Logger/ConsoleLogger.php:82", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Logger/ConsoleLogger.php:83", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Messenger/RunCommandMessageHandler.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Messenger/RunCommandMessageHandler.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Messenger/RunCommandMessageHandler.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Messenger/RunCommandMessageHandler.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/CombinedOutput.php:105", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/CombinedOutput.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/CombinedOutput.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/CombinedOutput.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/CombinedOutput.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/ConsoleOutput.php:54", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/ConsoleOutput.php:59", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/ConsoleOutput.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/ConsoleOutput.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/ConsoleOutput.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/ConsoleOutput.php:71", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/ConsoleOutput.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/ConsoleSectionOutput.php:123", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/Output.php:127", 6).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/Output.php:132", 6).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/Output.php:136", 6).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/Output.php:45", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/Output.php:60", 5).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/Output.php:65", 6).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/TestOutput.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Output/TestOutput.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Resources/config/console.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:103", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:53", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:58", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:63", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:68", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:73", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:78", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:83", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:88", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:93", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:98", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:206", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:220", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:378", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:386", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:393", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:444", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:446", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:470", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:59", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/ApplicationTester.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/ApplicationTester.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/ApplicationTester.php:70", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/CommandCompletionTester.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/CommandCompletionTester.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/CommandCompletionTester.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/CommandCompletionTester.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/Constraint/CommandFailed.php:17", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/Constraint/CommandIsInvalid.php:17", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/Constraint/CommandIsSuccessful.php:17", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/ExecutionResult.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/ExecutionResult.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/ExecutionResult.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/TesterTrait.php:71", 2).
+pkg_unplaced_at(packagist, "symfony/console", "8.2.1", "Tester/TesterTrait.php:73", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.addCommand", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.all", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.configureIO", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.doRenderThrowable", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.doRun", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.doRunCommand", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.find", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.findNamespace", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.get", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.getCommandName", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.getDefaultHelperSet", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.getDefaultInputDefinition", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.getDefinition", 9).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.getHelperSet", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.getNamespaces", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.getTreeDescendants", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.has", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.init", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.renderThrowable", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.resolveCommandTree", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.run", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Application.php:Application.setDefaultCommand", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ArgumentResolver.php:ArgumentResolver.formatType", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/Exception/ResolverNotFoundException.php:ResolverNotFoundException.__construct", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/BackedEnumValueResolver.php:BackedEnumValueResolver.getBackedEnumClass", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/BackedEnumValueResolver.php:BackedEnumValueResolver.resolveArgument", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/BackedEnumValueResolver.php:BackedEnumValueResolver.resolveOption", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/BuiltinTypeValueResolver.php:BuiltinTypeValueResolver.resolveOption", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/DateTimeValueResolver.php:DateTimeValueResolver.resolveDate", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/InputFileValueResolver.php:InputFileValueResolver.resolveValue", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/MapInputValueResolver.php:MapInputValueResolver.resolveMapInput", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/UidValueResolver.php:UidValueResolver.resolveArgument", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ArgumentResolver/ValueResolver/UidValueResolver.php:UidValueResolver.resolveOption", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Argument.php:Argument.tryFrom", 9).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Ask.php:Ask.tryFrom", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/AskChoice.php:AskChoice.tryFrom", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:MapInput.resolveValue", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/MapInput.php:MapInput.tryFrom", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Option.php:Option.tryFrom", 9).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/DocBlockTypeResolver.php:DocBlockTypeResolver.docBlockType", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/DocBlockTypeResolver.php:DocBlockTypeResolver.resolveArrayItemClass", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/DocBlockTypeResolver.php:DocBlockTypeResolver.resolveClassName", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.getAttribute", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.getDefaultValue", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.getInputName", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.getName", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.getPromotedParameter", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.getType", 9).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.hasDefaultValue", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.isNullable", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Attribute/Reflection/ReflectionMember.php:ReflectionMember.isVariadic", 11).
+pkg_via(packagist, "symfony/console", "8.2.1", "CI/GithubActionReporter.php:GithubActionReporter.log", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.__construct", 47).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.addArgument", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.addOption", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.complete", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.execute", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.getCommandAttribute", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.getDefinition", 15).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.getHelper", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.getNativeDefinition", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.getProcessedHelp", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.getSubscribedSignals", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.getSynopsis", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.handleSignal", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.mergeApplicationDefinition", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.run", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.setAliases", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.setApplication", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.setCode", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.setDefinition", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.setName", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.validateName", 16).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/Command.php:Command.writeDeprecationMessages", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/CompleteCommand.php:CompleteCommand.__construct", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.__construct", 11).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.collectInteractions", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.configure", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.getClosure", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.getParameters", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.getSubscribedSignals", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.handleSignal", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.interact", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/InvokableCommand.php:InvokableCommand.isInteractive", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/LazyCommand.php:LazyCommand.getCommand", 19).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:TraceableCommand.extractInteractiveInputs", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Command/TraceableCommand.php:TraceableCommand.setCode", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "CommandChain.php:CommandChain.getLevel", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "CommandLoader/ContainerCommandLoader.php:ContainerCommandLoader.has", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Completion/CompletionInput.php:CompletionInput.fromTokens", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Completion/CompletionInput.php:CompletionInput.getOptionFromToken", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "ConsoleBundle.php:ConsoleBundle.addCompilerPassIfExists", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "DependencyInjection/AddConsoleCommandPass.php:AddConsoleCommandPass.getCommandAttribute", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "DependencyInjection/AddConsoleCommandPass.php:AddConsoleCommandPass.registerCommand", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Descriptor/ApplicationDescription.php:ApplicationDescription.getCommands", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Descriptor/ApplicationDescription.php:ApplicationDescription.getNamespaces", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Descriptor/ApplicationDescription.php:ApplicationDescription.inspectApplication", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Descriptor/Descriptor.php:Descriptor.describe", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Descriptor/XmlDescriptor.php:XmlDescriptor.getCommandDocument", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Event/ConsoleErrorEvent.php:ConsoleErrorEvent.getExitCode", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Exception/CommandNotFoundException.php:CommandNotFoundException.__construct", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Exception/InputValidationFailedException.php:InputValidationFailedException.__construct", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Exception/InvalidFileException.php:InvalidFileException.__construct", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Exception/RunCommandFailedException.php:RunCommandFailedException.__construct", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Formatter/OutputFormatter.php:OutputFormatter.applyCurrentStyle", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Formatter/OutputFormatter.php:OutputFormatter.formatAndWrap", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Formatter/OutputFormatterStyleStack.php:OutputFormatterStyleStack.pop", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/CommandInvocation.php:CommandInvocation.format", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/CommandInvocation.php:CommandInvocation.formatEscaped", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/DescriptorHelper.php:DescriptorHelper.__construct", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/DescriptorHelper.php:DescriptorHelper.describe", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Dumper.php:Dumper.__construct", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:FileInputHelper.assertValid", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:FileInputHelper.collectFiles", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:FileInputHelper.displayFile", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:FileInputHelper.displayThumbnail", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:FileInputHelper.isDisplayableImage", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:FileInputHelper.readPathInput", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/FileInputHelper.php:FileInputHelper.readWithPasteDetection", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Helper.php:Helper.removeDecoration", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Helper.php:Helper.substr", 8).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Helper.php:Helper.substrToWidth", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/HelperSet.php:HelperSet.__construct", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/HelperSet.php:HelperSet.get", 8).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/HelperSet.php:HelperSet.set", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:ProcessHelper.run", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProcessHelper.php:ProcessHelper.wrapCallback", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.__construct", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.advance", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.buildLine", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.determineBestFormat", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.display", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.finish", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.getPlaceholderFormatterDefinition", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.initPlaceholderFormatters", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.iterate", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.overwrite", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.pauseAll", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.resumeAll", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.setProgress", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.start", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.writeOscProgress", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressBar.php:ProgressBar.writeOscProgressReset", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressIndicator.php:ProgressIndicator.__construct", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressIndicator.php:ProgressIndicator.determineBestFormat", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/ProgressIndicator.php:ProgressIndicator.display", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/QuestionHelper.php:QuestionHelper.ask", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/QuestionHelper.php:QuestionHelper.doAsk", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/QuestionHelper.php:QuestionHelper.getDefaultAnswer", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/QuestionHelper.php:QuestionHelper.validateAttempts", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.__construct", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.buildTableRows", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.calculateColumnsWidth", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.calculateNumberOfColumns", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.closeStyles", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.getStyleDefinition", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.initStyles", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.render", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.renderLines", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.renderRow", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.renderRowSeparator", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.resolveStyle", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/Table.php:Table.setStyle", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:TreeHelper.__construct", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:TreeHelper.createTree", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/TreeHelper.php:TreeHelper.render", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Helper/TreeNode.php:TreeNode.fromValues", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/ArgvInput.php:ArgvInput.__construct", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/ArgvInput.php:ArgvInput.getFirstArgumentPosition", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/ArrayInput.php:ArrayInput.__construct", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/ArrayInput.php:ArrayInput.unparseOption", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/File/InputFile.php:InputFile.__construct", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/File/InputFile.php:InputFile.fromPath", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/File/InputFile.php:InputFile.getMimeType", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/File/InputFile.php:InputFile.normalizePath", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/File/InputFileType.php:InputFileType.arrayHoldsInputFiles", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/File/InputFileType.php:InputFileType.isInputFile", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/File/InputFileType.php:InputFileType.isInputFileCollection", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/Input.php:Input.__construct", 29).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/Input.php:Input.bind", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/Input.php:Input.getOption", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/Input.php:Input.validate", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.__construct", 18).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.addArgument", 8).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.addArguments", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.addOption", 14).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.addOptions", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.getArgument", 18).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.getArgumentDefaults", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.getOption", 18).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.getOptionDefaults", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.getSynopsis", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.negationToName", 10).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.setArguments", 9).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.setDefinition", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.setOptions", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputDefinition.php:InputDefinition.shortcutToName", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/InputOption.php:InputOption.equals", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/StringInput.php:StringInput.__construct", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Input/StringInput.php:StringInput.tokenize", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Logger/ConsoleLogger.php:ConsoleLogger.interpolate", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/CombinedOutput.php:CombinedOutput.buffer", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/CombinedOutput.php:CombinedOutput.write", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/CombinedOutput.php:CombinedOutput.writeln", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/ConsoleOutput.php:ConsoleOutput.__construct", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/ConsoleSectionOutput.php:ConsoleSectionOutput.__construct", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/ConsoleSectionOutput.php:ConsoleSectionOutput.addContent", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/ConsoleSectionOutput.php:ConsoleSectionOutput.getDisplayHeight", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/ConsoleSectionOutput.php:ConsoleSectionOutput.popStreamContentUntilCurrentSection", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/Output.php:Output.__construct", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/Output.php:Output.isDecorated", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/Output.php:Output.setDecorated", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/Output.php:Output.write", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/Output.php:Output.writeln", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/StreamOutput.php:StreamOutput.__construct", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/TestOutput.php:TestOutput.__construct", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/TestOutput.php:TestOutput.createOutput", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/TestOutput.php:TestOutput.getStreamContents", 3).
+pkg_via(packagist, "symfony/console", "8.2.1", "Output/TrimmedBufferOutput.php:TrimmedBufferOutput.__construct", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "SingleCommandApplication.php:SingleCommandApplication.run", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:OutputStyle.createProgressBar", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:OutputStyle.getErrorOutput", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:OutputStyle.getFormatter", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:OutputStyle.newLine", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:OutputStyle.write", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/OutputStyle.php:OutputStyle.writeln", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.__construct", 12).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.askQuestion", 8).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.autoPrependBlock", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.autoPrependText", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.block", 7).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.confirm", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.createBlock", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.createOutlineBlock", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.createProgressBar", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.createTable", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.createTree", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.getProgressBar", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.horizontalTable", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.newLine", 10).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.outlineBlock", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.writeBuffer", 4).
+pkg_via(packagist, "symfony/console", "8.2.1", "Style/SymfonyStyle.php:SymfonyStyle.writeln", 6).
+pkg_via(packagist, "symfony/console", "8.2.1", "Terminal.php:Terminal.getHeight", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Terminal.php:Terminal.getWidth", 5).
+pkg_via(packagist, "symfony/console", "8.2.1", "Terminal.php:Terminal.initDimensions", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Tester/CommandTester.php:CommandTester.__construct", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Tester/CommandTester.php:CommandTester.createInput", 2).
+pkg_via(packagist, "symfony/console", "8.2.1", "Tester/ExecutionResult.php:ExecutionResult.dump", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Tester/ExecutionResult.php:ExecutionResult.getErrorOutput", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Tester/ExecutionResult.php:ExecutionResult.getOutput", 1).
+pkg_via(packagist, "symfony/console", "8.2.1", "Tester/TesterTrait.php:TesterTrait.initOutput", 2).

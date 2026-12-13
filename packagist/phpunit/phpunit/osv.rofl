@@ -1,0 +1,26 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "phpunit/phpunit", "13.5.2", 5, 20261213).
+advisory(packagist, "phpunit/phpunit", "GHSA-9vw2-f4vp-x7gf", moderate, "PHPUnit vulnerable to code execution by other local users via shared temporary directory in PHPT code coverage handling").
+advisory_alias("GHSA-9vw2-f4vp-x7gf", "CVE-2026-119193").
+advisory_range("GHSA-9vw2-f4vp-x7gf", "phpunit/phpunit", "13.4.0", "13.4.4").
+advisory(packagist, "phpunit/phpunit", "GHSA-mh6w-vxff-9wqp", high, "PHPUnit: Argument injection via newline in PHP INI values forwarded to child processes").
+advisory_range("GHSA-mh6w-vxff-9wqp", "phpunit/phpunit", "12.5.21", "12.5.22").
+advisory_range("GHSA-mh6w-vxff-9wqp", "phpunit/phpunit", "13.1.5", "13.1.6").
+advisory(packagist, "phpunit/phpunit", "GHSA-qrr6-mg7r-m243", high, "PHPUnit has Argument injection via newline in PHP INI values that are forwarded to child processes").
+advisory_alias("GHSA-qrr6-mg7r-m243", "CVE-2026-41570").
+advisory_range("GHSA-qrr6-mg7r-m243", "phpunit/phpunit", "12.5.21", "12.5.22").
+advisory_range("GHSA-qrr6-mg7r-m243", "phpunit/phpunit", "13.1.5", "13.1.6").
+advisory(packagist, "phpunit/phpunit", "GHSA-r7c9-c69m-rph8", critical, "Code Injection in PHPUnit").
+advisory_alias("GHSA-r7c9-c69m-rph8", "CVE-2017-9841").
+advisory_range("GHSA-r7c9-c69m-rph8", "phpunit/phpunit", "4.8.19", "4.8.28").
+advisory_range("GHSA-r7c9-c69m-rph8", "phpunit/phpunit", "5.0.10", "5.6.3").
+advisory(packagist, "phpunit/phpunit", "GHSA-vvj3-c3rp-c85p", high, "PHPUnit Vulnerable to Unsafe Deserialization in PHPT Code Coverage Handling").
+advisory_alias("GHSA-vvj3-c3rp-c85p", "CVE-2026-24765").
+advisory_range("GHSA-vvj3-c3rp-c85p", "phpunit/phpunit", "0", "8.5.52").
+advisory_range("GHSA-vvj3-c3rp-c85p", "phpunit/phpunit", "9.0.0", "9.6.33").
+advisory_range("GHSA-vvj3-c3rp-c85p", "phpunit/phpunit", "10.0.0", "10.5.62").
+advisory_range("GHSA-vvj3-c3rp-c85p", "phpunit/phpunit", "11.0.0", "11.5.50").
+advisory_range("GHSA-vvj3-c3rp-c85p", "phpunit/phpunit", "12.0.0", "12.5.8").

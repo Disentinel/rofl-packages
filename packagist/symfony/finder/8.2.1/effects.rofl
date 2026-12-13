@@ -1,0 +1,76 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/finder 8.2.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Symfony/Component/Finder.Finder", "date", clock).
+api_effect(php, "Symfony/Component/Finder.Finder", "in", disk_meta).
+api_effect(php, "Symfony/Component/Finder.SplFileInfo", "getContents", disk_read).
+api_effect(php, "Symfony/Component/Finder/Comparator", "DateComparator", clock).
+api_effect(php, "Symfony/Component/Finder/Iterator", "RecursiveDirectoryIterator", disk_meta).
+api_effect(php, "Symfony/Component/Finder/Iterator.RecursiveDirectoryIterator", "current", disk_meta).
+api_effect(php, "Symfony/Component/Finder/Iterator.RecursiveDirectoryIterator", "getChildren", disk_meta).
+api_effect(php, "Symfony/Component/Finder/Iterator.RecursiveDirectoryIterator", "hasChildren", disk_meta).
+api_effect(php, "Symfony/Component/Finder/Iterator.VcsIgnoredFilterIterator", "acceptFile", disk_meta).
+api_effect(php, "Symfony/Component/Finder/Iterator.VcsIgnoredFilterIterator", "acceptFile", disk_read).
+api_none(php, "Symfony/Component/Finder", "Finder").
+api_none(php, "Symfony/Component/Finder", "Gitignore").
+api_none(php, "Symfony/Component/Finder", "Glob").
+api_none(php, "Symfony/Component/Finder", "SplFileInfo").
+api_none(php, "Symfony/Component/Finder.Finder", "addVCSPattern").
+api_none(php, "Symfony/Component/Finder.Finder", "append").
+api_none(php, "Symfony/Component/Finder.Finder", "contains").
+api_none(php, "Symfony/Component/Finder.Finder", "create").
+api_none(php, "Symfony/Component/Finder.Finder", "depth").
+api_none(php, "Symfony/Component/Finder.Finder", "directories").
+api_none(php, "Symfony/Component/Finder.Finder", "exclude").
+api_none(php, "Symfony/Component/Finder.Finder", "files").
+api_none(php, "Symfony/Component/Finder.Finder", "filter").
+api_none(php, "Symfony/Component/Finder.Finder", "followLinks").
+api_none(php, "Symfony/Component/Finder.Finder", "ignoreDotFiles").
+api_none(php, "Symfony/Component/Finder.Finder", "ignoreUnreadableDirs").
+api_none(php, "Symfony/Component/Finder.Finder", "ignoreVCS").
+api_none(php, "Symfony/Component/Finder.Finder", "ignoreVCSIgnored").
+api_none(php, "Symfony/Component/Finder.Finder", "name").
+api_none(php, "Symfony/Component/Finder.Finder", "notContains").
+api_none(php, "Symfony/Component/Finder.Finder", "notName").
+api_none(php, "Symfony/Component/Finder.Finder", "notPath").
+api_none(php, "Symfony/Component/Finder.Finder", "path").
+api_none(php, "Symfony/Component/Finder.Finder", "reverseSorting").
+api_none(php, "Symfony/Component/Finder.Finder", "size").
+api_none(php, "Symfony/Component/Finder.Finder", "sort").
+api_none(php, "Symfony/Component/Finder.Finder", "sortByAccessedTime").
+api_none(php, "Symfony/Component/Finder.Finder", "sortByCaseInsensitiveName").
+api_none(php, "Symfony/Component/Finder.Finder", "sortByChangedTime").
+api_none(php, "Symfony/Component/Finder.Finder", "sortByExtension").
+api_none(php, "Symfony/Component/Finder.Finder", "sortByModifiedTime").
+api_none(php, "Symfony/Component/Finder.Finder", "sortByName").
+api_none(php, "Symfony/Component/Finder.Finder", "sortBySize").
+api_none(php, "Symfony/Component/Finder.Finder", "sortByType").
+api_none(php, "Symfony/Component/Finder.Finder", "useUnixPaths").
+api_none(php, "Symfony/Component/Finder.Gitignore", "toRegex").
+api_none(php, "Symfony/Component/Finder.Gitignore", "toRegexMatchingNegatedPatterns").
+api_none(php, "Symfony/Component/Finder.Glob", "toRegex").
+api_none(php, "Symfony/Component/Finder.SplFileInfo", "getFilenameWithoutExtension").
+api_none(php, "Symfony/Component/Finder.SplFileInfo", "getRelativePath").
+api_none(php, "Symfony/Component/Finder.SplFileInfo", "getRelativePathname").
+api_none(php, "Symfony/Component/Finder/Comparator", "Comparator").
+api_none(php, "Symfony/Component/Finder/Comparator", "NumberComparator").
+api_none(php, "Symfony/Component/Finder/Comparator.Comparator", "getOperator").
+api_none(php, "Symfony/Component/Finder/Comparator.Comparator", "getTarget").
+api_none(php, "Symfony/Component/Finder/Comparator.Comparator", "test").
+api_none(php, "Symfony/Component/Finder/Comparator.DateComparator", "getOperator").
+api_none(php, "Symfony/Component/Finder/Comparator.DateComparator", "getTarget").
+api_none(php, "Symfony/Component/Finder/Comparator.DateComparator", "test").
+api_none(php, "Symfony/Component/Finder/Comparator.NumberComparator", "getOperator").
+api_none(php, "Symfony/Component/Finder/Comparator.NumberComparator", "getTarget").
+api_none(php, "Symfony/Component/Finder/Comparator.NumberComparator", "test").
+api_none(php, "Symfony/Component/Finder/Exception", "AccessDeniedException").
+api_none(php, "Symfony/Component/Finder/Exception", "DirectoryNotFoundException").
+api_none(php, "Symfony/Component/Finder/Iterator", "LazyIterator").
+api_none(php, "Symfony/Component/Finder/Iterator", "SortableIterator").
+api_none(php, "Symfony/Component/Finder/Iterator.DepthRangeFilterIterator", "accept").
+api_none(php, "Symfony/Component/Finder/Iterator.LazyIterator", "getIterator").
+api_none(php, "Symfony/Component/Finder/Iterator.RecursiveDirectoryIterator", "next").
+api_none(php, "Symfony/Component/Finder/Iterator.RecursiveDirectoryIterator", "rewind").
+api_none(php, "Symfony/Component/Finder/Iterator.SortableIterator", "getIterator").

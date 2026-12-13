@@ -1,0 +1,59 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/yaml 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/yaml", "8.2.1", "symfony/yaml v8.2.1 2b59d67f959434da4d8bccd575d0d8eab5ffa74c", 55, 33, 20261213).
+pkg_module(packagist, "symfony/yaml", "8.2.1", "Symfony/Component/Yaml").
+pkg_module(packagist, "symfony/yaml", "8.2.1", "Symfony/Component/Yaml/Command").
+pkg_module(packagist, "symfony/yaml", "8.2.1", "Symfony/Component/Yaml/Exception").
+pkg_module(packagist, "symfony/yaml", "8.2.1", "Symfony/Component/Yaml/Schema").
+pkg_module(packagist, "symfony/yaml", "8.2.1", "Symfony/Component/Yaml/Tag").
+pkg_namespace(packagist, "symfony/yaml", "8.2.1", "Symfony/Component/Yaml").
+pkg_depends(packagist, "symfony/yaml", "8.2.1", "symfony/polyfill-ctype").
+pkg_derived_with(packagist, "symfony/yaml", "8.2.1", "symfony/polyfill-ctype/1.37.0/effects.rofl").
+pkg_open_at(packagist, "symfony/yaml", "8.2.1", "CompletionInput", "mustSuggestArgumentValuesFor", 1).
+pkg_open_at(packagist, "symfony/yaml", "8.2.1", "CompletionInput", "mustSuggestOptionValuesFor", 1).
+pkg_open_at(packagist, "symfony/yaml", "8.2.1", "CompletionSuggestions", "suggestPaths", 1).
+pkg_open_at(packagist, "symfony/yaml", "8.2.1", "CompletionSuggestions", "suggestValues", 1).
+pkg_open_at(packagist, "symfony/yaml", "8.2.1", "ErrorFormatter", "formatKeyed", 1).
+pkg_open_at(packagist, "symfony/yaml", "8.2.1", "SchemaResolver", "registerProtocol", 1).
+pkg_unplaced_at(packagist, "symfony/yaml", "8.2.1", "Command/LintCommand.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/yaml", "8.2.1", "Exception/ExceptionInterface.php:19", 3).
+pkg_unplaced_at(packagist, "symfony/yaml", "8.2.1", "Exception/ParseException.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/yaml", "8.2.1", "Inline.php:135", 1).
+pkg_unplaced_at(packagist, "symfony/yaml", "8.2.1", "ParserState.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/yaml", "8.2.1", "Schema/SchemaValidator.php:74", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Command/LintCommand.php:LintCommand.__construct", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Dumper.php:Dumper.doDump", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Dumper.php:Dumper.dump", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Exception/ParseException.php:ParseException.__construct", 9).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.dump", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.dumpArray", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.dumpHashArray", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.evaluateBinaryScalar", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.evaluateScalar", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.parseMapping", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.parseQuotedScalar", 2).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.parseScalar", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.parseSequence", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.parseTag", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.resolveTaggedBool", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.resolveTaggedFloat", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.resolveTaggedInt", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Inline.php:Inline.resolveTaggedNull", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Parser.php:Parser.doParse", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Parser.php:Parser.parse", 2).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Parser.php:Parser.parseFile", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Parser.php:Parser.preg_match", 3).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Schema/SchemaValidator.php:SchemaValidator.normalizeValue", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Schema/SchemaValidator.php:SchemaValidator.toJsonData", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Unescaper.php:Unescaper.unescapeCharacter", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Yaml.php:Yaml.dump", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Yaml.php:Yaml.parse", 1).
+pkg_via(packagist, "symfony/yaml", "8.2.1", "Yaml.php:Yaml.parseFile", 1).

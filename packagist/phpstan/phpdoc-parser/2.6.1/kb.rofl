@@ -1,0 +1,163 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read phpstan/phpdoc-parser 2.6.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "phpstan/phpdoc-parser", "2.6.1", "phpstan/phpdoc-parser 2.6.1 1bc0488cf416c438c4b2194bebf57840f16c1eb6", 562, 471, 20261213).
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Ast").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Ast/ConstExpr").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Ast/NodeVisitor").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Ast/PhpDoc").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Ast/PhpDoc/Doctrine").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Ast/Type").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Lexer").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Parser").
+pkg_module(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser/Printer").
+pkg_namespace(packagist, "phpstan/phpdoc-parser", "2.6.1", "PHPStan/PhpDocParser").
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "ConstExprFalseNode", "", 1).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "ConstExprFloatNode", "", 1).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "ConstExprNullNode", "", 1).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "ConstExprTrueNode", "", 1).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "DoctrineConstExprStringNode", "", 2).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "GenericTagValueNode", "", 1).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "GenericTypeNode", "", 1).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "InvalidTagValueNode", "", 2).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "PhpDocNode", "", 1).
+pkg_open_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "PhpDocTagNode", "", 2).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstExprArrayItemNode.php:41", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstExprArrayNode.php:37", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstExprFalseNode.php:25", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstExprFloatNode.php:32", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstExprIntegerNode.php:32", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstExprNullNode.php:25", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstExprStringNode.php:87", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstExprTrueNode.php:25", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/ConstFetchNode.php:41", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/ConstExpr/DoctrineConstExprStringNode.php:49", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/NodeTraverser.php:101", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/NodeTraverser.php:90", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/NodeVisitor/CloningVisitor.php:15", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/AssertTagMethodValueNode.php:52", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/AssertTagPropertyValueNode.php:52", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/AssertTagValueNode.php:49", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/DeprecatedTagValueNode.php:34", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/Doctrine/DoctrineAnnotation.php:42", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/Doctrine/DoctrineArgument.php:49", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/Doctrine/DoctrineArray.php:40", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/Doctrine/DoctrineArrayItem.php:54", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/Doctrine/DoctrineTagValueNode.php:41", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ExtendsTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/GenericTagValueNode.php:33", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ImplementsTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/InvalidTagValueNode.php:62", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/MethodTagValueNode.php:62", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/MethodTagValueParameterNode.php:51", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/MixinTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ParamClosureThisTagValueNode.php:41", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ParamImmediatelyInvokedCallableTagValueNode.php:37", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ParamLaterInvokedCallableTagValueNode.php:37", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ParamOutTagValueNode.php:41", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ParamTagValueNode.php:49", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/PhpDocNode.php:394", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/PhpDocTagNode.php:41", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/PhpDocTextNode.php:32", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/PropertyTagValueNode.php:41", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/PureUnlessCallableIsImpureTagValueNode.php:37", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/PureUnlessParameterIsPassedTagValueNode.php:37", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/RequireExtendsTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/RequireImplementsTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ReturnTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/SealedTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/SelfOutTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/TemplateTagValueNode.php:54", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/ThrowsTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/TypeAliasImportTagValueNode.php:49", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/TypeAliasTagValueNode.php:48", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/TypelessParamTagValueNode.php:45", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/UsesTagValueNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/PhpDoc/VarTagValueNode.php:42", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ArrayShapeItemNode.php:56", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ArrayShapeNode.php:82", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ArrayShapeUnsealedTypeNode.php:41", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ArrayTypeNode.php:40", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/CallableTypeNode.php:59", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/CallableTypeParameterNode.php:51", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ConditionalTypeForParameterNode.php:52", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ConditionalTypeNode.php:57", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ConstTypeNode.php:22", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ConstTypeNode.php:33", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/GenericTypeNode.php:66", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/IdentifierTypeNode.php:32", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/IntersectionTypeNode.php:44", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/InvalidTypeNode.php:47", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/NullableTypeNode.php:38", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ObjectShapeItemNode.php:54", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ObjectShapeNode.php:39", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/OffsetAccessTypeNode.php:42", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/TemplateDeclarationTypeNode.php:44", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/ThisTypeNode.php:25", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/Type/UnionTypeNode.php:44", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/ConstExprParser.php:242", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/ConstExprParser.php:70", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/ParserException.php:45", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:100", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:452", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:453", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:89", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:90", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:95", 1).
+pkg_unplaced_at(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:99", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Ast/NodeTraverser.php:NodeTraverser.traverseArray", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/ConstExprParser.php:ConstExprParser.enrichWithAttributes", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/ConstExprParser.php:ConstExprParser.parseArray", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/ConstExprParser.php:ConstExprParser.parseDoctrineString", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/ParserException.php:ParserException.__construct", 5).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.enrichWithAttributes", 2).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseAssertTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseChild", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseDeprecatedTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseDoctrineTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseExtendsTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseMethodTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseMixinTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseOptionalDescription", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseOptionalDescriptionAfterDoctrineTag", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseParamClosureThisTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseParamImmediatelyInvokedCallableTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseParamLaterInvokedCallableTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseParamOutTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseParamTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parsePropertyTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parsePureUnlessCallableIsImpureTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parsePureUnlessParameterIsPassed", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseRequireExtendsTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseRequireImplementsTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseReturnTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseSealedTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseSelfOutTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseThrowsTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseTypeAliasImportTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseTypeAliasTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/PhpDocParser.php:PhpDocParser.parseVarTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TokenIterator.php:TokenIterator.consumeTokenType", 6).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TokenIterator.php:TokenIterator.throwError", 2).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.enrichTypeOnUnionOrIntersection", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.enrichWithAttributes", 3).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.parse", 2).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.parseAtomic", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.parseCallableTemplateArgument", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.parseGenericTypeArgument", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.parseNullable", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.parseTemplateTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Parser/TypeParser.php:TypeParser.tryParseTemplateDeclaration", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Printer/Printer.php:Printer.print", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Printer/Printer.php:Printer.printFormatPreservingWithLineStart", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Printer/Printer.php:Printer.printTagValue", 1).
+pkg_via(packagist, "phpstan/phpdoc-parser", "2.6.1", "src/Printer/Printer.php:Printer.printType", 1).
