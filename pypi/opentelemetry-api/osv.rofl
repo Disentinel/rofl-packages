@@ -1,0 +1,11 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "opentelemetry-api", "1.46.1", 2, 20261213).
+advisory(pypi, "opentelemetry-api", "GHSA-mf5v-w3w3-f6cg", moderate, "OpenTelemetry Python API: Denial of service through quadratic-time traceparent parsing").
+advisory_alias("GHSA-mf5v-w3w3-f6cg", "CVE-2026-126360").
+advisory_range("GHSA-mf5v-w3w3-f6cg", "opentelemetry-api", "0", "1.45.2").
+advisory(pypi, "opentelemetry-api", "GHSA-xcq7-p3pf-p88h", moderate, "OpenTelemetry Python: Unbounded tracestate parsing in opentelemetry-api").
+advisory_alias("GHSA-xcq7-p3pf-p88h", "CVE-2026-114603").
+advisory_range("GHSA-xcq7-p3pf-p88h", "opentelemetry-api", "0", "1.45.1").

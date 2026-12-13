@@ -1,0 +1,12 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read sniffio 1.3.1:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "sniffio", "1.3.1", "sniffio-1.3.1-py3-none-any.whl", 2, 1, 20261213).
+pkg_module(pypi, "sniffio", "1.3.1", "sniffio").
+pkg_open_at(pypi, "sniffio", "1.3.1", "contextvars.ContextVar", "get", 1).
+pkg_open_at(pypi, "sniffio", "1.3.1", "curio/meta", "curio_running", 1).

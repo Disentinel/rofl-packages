@@ -1,0 +1,73 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "tokio", "1.54.2", 13, 20261213).
+advisory(crates, "tokio", "GHSA-2grh-hm3w-w7hv", "moderate", "Race condition in tokio").
+advisory_alias("GHSA-2grh-hm3w-w7hv", "CVE-2021-38191").
+advisory_alias("GHSA-2grh-hm3w-w7hv", "RUSTSEC-2021-0072").
+advisory_range("GHSA-2grh-hm3w-w7hv", "tokio", "1.8.0", "1.8.1").
+advisory_range("GHSA-2grh-hm3w-w7hv", "tokio", "1.7.0", "1.7.2").
+advisory_range("GHSA-2grh-hm3w-w7hv", "tokio", "1.6.0", "1.6.3").
+advisory_range("GHSA-2grh-hm3w-w7hv", "tokio", "0.3.0", "1.5.1").
+advisory(crates, "tokio", "GHSA-4q83-7cq4-p6wg", "low", "`tokio::io::ReadHalf<T>::unsplit` is Unsound").
+advisory_alias("GHSA-4q83-7cq4-p6wg", "RUSTSEC-2023-0005").
+advisory_range("GHSA-4q83-7cq4-p6wg", "tokio", "1.21.0", "1.24.2").
+advisory_range("GHSA-4q83-7cq4-p6wg", "tokio", "1.19.0", "1.20.4").
+advisory_range("GHSA-4q83-7cq4-p6wg", "tokio", "0.2.0", "1.18.5").
+advisory(crates, "tokio", "GHSA-5wjr-9356-4wc8", "moderate", "Tokio: Race condition in `tokio::time::Interval`").
+advisory_alias("GHSA-5wjr-9356-4wc8", "CVE-2026-115567").
+advisory_alias("GHSA-5wjr-9356-4wc8", "RUSTSEC-2026-0384").
+advisory_range("GHSA-5wjr-9356-4wc8", "tokio", "1.54.0", "1.54.1").
+advisory(crates, "tokio", "GHSA-7rrj-xr53-82p7", "moderate", "Tokio reject_remote_clients configuration may get dropped when creating a Windows named pipe").
+advisory_alias("GHSA-7rrj-xr53-82p7", "CVE-2023-22466").
+advisory_alias("GHSA-7rrj-xr53-82p7", "RUSTSEC-2023-0001").
+advisory_range("GHSA-7rrj-xr53-82p7", "tokio", "1.7.0", "1.18.4").
+advisory_range("GHSA-7rrj-xr53-82p7", "tokio", "1.19.0", "1.20.3").
+advisory_range("GHSA-7rrj-xr53-82p7", "tokio", "1.21.0", "1.23.1").
+advisory(crates, "tokio", "GHSA-fg7r-2g4j-5cgr", "high", "Race Condition in tokio").
+advisory_alias("GHSA-fg7r-2g4j-5cgr", "CVE-2021-45710").
+advisory_alias("GHSA-fg7r-2g4j-5cgr", "RUSTSEC-2021-0124").
+advisory_range("GHSA-fg7r-2g4j-5cgr", "tokio", "0.1.14", "1.8.4").
+advisory_range("GHSA-fg7r-2g4j-5cgr", "tokio", "1.9.0", "1.13.1").
+advisory(crates, "tokio", "GHSA-rr8g-9fpq-6wmg", "low", "Tokio broadcast channel calls clone in parallel, but does not require `Sync`").
+advisory_alias("GHSA-rr8g-9fpq-6wmg", "RUSTSEC-2025-0023").
+advisory_range("GHSA-rr8g-9fpq-6wmg", "tokio", "1.44.0", "1.44.2").
+advisory_range("GHSA-rr8g-9fpq-6wmg", "tokio", "0.2.5", "1.38.2").
+advisory_range("GHSA-rr8g-9fpq-6wmg", "tokio", "1.39.0", "1.43.1").
+advisory(crates, "tokio", "RUSTSEC-2021-0072", "unrated", "Task dropped in wrong thread when aborting `LocalSet` task").
+advisory_alias("RUSTSEC-2021-0072", "CVE-2021-38191").
+advisory_alias("RUSTSEC-2021-0072", "GHSA-2grh-hm3w-w7hv").
+advisory_range("RUSTSEC-2021-0072", "tokio", "0.3.0", "1.5.1").
+advisory_range("RUSTSEC-2021-0072", "tokio", "1.6.0", "1.6.3").
+advisory_range("RUSTSEC-2021-0072", "tokio", "1.7.0", "1.7.2").
+advisory_range("RUSTSEC-2021-0072", "tokio", "1.8.0", "1.8.1").
+advisory(crates, "tokio", "RUSTSEC-2021-0124", "unrated", "Data race when sending and receiving after closing a `oneshot` channel").
+advisory_alias("RUSTSEC-2021-0124", "CVE-2021-45710").
+advisory_alias("RUSTSEC-2021-0124", "GHSA-fg7r-2g4j-5cgr").
+advisory_range("RUSTSEC-2021-0124", "tokio", "0.1.14", "1.8.4").
+advisory_range("RUSTSEC-2021-0124", "tokio", "1.9.0", "1.13.1").
+advisory(crates, "tokio", "RUSTSEC-2023-0001", "unrated", "reject_remote_clients Configuration corruption").
+advisory_alias("RUSTSEC-2023-0001", "CVE-2023-22466").
+advisory_alias("RUSTSEC-2023-0001", "GHSA-7rrj-xr53-82p7").
+advisory_range("RUSTSEC-2023-0001", "tokio", "1.7.0", "1.18.4").
+advisory_range("RUSTSEC-2023-0001", "tokio", "1.19.0", "1.20.3").
+advisory_range("RUSTSEC-2023-0001", "tokio", "1.21.0", "1.23.1").
+advisory(crates, "tokio", "RUSTSEC-2023-0005", "unrated", "`tokio::io::ReadHalf<T>::unsplit` is Unsound").
+advisory_alias("RUSTSEC-2023-0005", "GHSA-4q83-7cq4-p6wg").
+advisory_range("RUSTSEC-2023-0005", "tokio", "0.2.0", "1.18.5").
+advisory_range("RUSTSEC-2023-0005", "tokio", "1.19.0", "1.20.4").
+advisory_range("RUSTSEC-2023-0005", "tokio", "1.21.0", "1.24.2").
+advisory(crates, "tokio", "RUSTSEC-2025-0023", "unrated", "Broadcast channel calls clone in parallel, but does not require `Sync`").
+advisory_alias("RUSTSEC-2025-0023", "GHSA-rr8g-9fpq-6wmg").
+advisory_range("RUSTSEC-2025-0023", "tokio", "0.2.5", "1.38.2").
+advisory_range("RUSTSEC-2025-0023", "tokio", "1.39.0", "1.42.1").
+advisory_range("RUSTSEC-2025-0023", "tokio", "1.43.0", "1.43.1").
+advisory_range("RUSTSEC-2025-0023", "tokio", "1.44.0", "1.44.2").
+advisory(crates, "tokio", "RUSTSEC-2026-0384", "unrated", "Race condition in `tokio::time::Interval` on Tokio v1.54.0").
+advisory_alias("RUSTSEC-2026-0384", "CVE-2026-115567").
+advisory_alias("RUSTSEC-2026-0384", "GHSA-5wjr-9356-4wc8").
+advisory_range("RUSTSEC-2026-0384", "tokio", "1.54.0", "1.54.1").
+advisory(crates, "tokio", "RUSTSEC-2026-0386", "unrated", "`AsyncFd::new` and related constructors violate I/O safety").
+advisory_range("RUSTSEC-2026-0386", "tokio", "0.3.2", "1.51.6").
+advisory_range("RUSTSEC-2026-0386", "tokio", "1.52.0", "1.53.3").

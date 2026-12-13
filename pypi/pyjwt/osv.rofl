@@ -1,0 +1,194 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pyjwt", "2.15.1", 48, 20261213).
+advisory(pypi, "pyjwt", "GHSA-2gx3-rcp4-g85q", moderate, "PyJWT: PyJWKClient still amplifies unauthenticated JWKS fetches on unknown kid values (incomplete fix of CVE-2026-48524)").
+advisory_alias("GHSA-2gx3-rcp4-g85q", "CVE-2026-101917").
+advisory_alias("GHSA-2gx3-rcp4-g85q", "PYSEC-2026-4140").
+advisory_range("GHSA-2gx3-rcp4-g85q", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-42vr-xj54-vc7v", moderate, "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)").
+advisory_alias("GHSA-42vr-xj54-vc7v", "CVE-2026-101918").
+advisory_alias("GHSA-42vr-xj54-vc7v", "PYSEC-2026-4141").
+advisory_range("GHSA-42vr-xj54-vc7v", "pyjwt", "2.0.0a1", "2.15.0").
+advisory(pypi, "pyjwt", "GHSA-752w-5fwx-jx9f", high, "PyJWT accepts unknown `crit` header extensions").
+advisory_alias("GHSA-752w-5fwx-jx9f", "CVE-2026-32597").
+advisory_alias("GHSA-752w-5fwx-jx9f", "PYSEC-2026-120").
+advisory_range("GHSA-752w-5fwx-jx9f", "pyjwt", "0", "2.12.0").
+advisory(pypi, "pyjwt", "GHSA-75c5-xw7c-p5pm", low, "PyJWT Issuer field partial matches allowed").
+advisory_alias("GHSA-75c5-xw7c-p5pm", "CVE-2024-53861").
+advisory_alias("GHSA-75c5-xw7c-p5pm", "PYSEC-2026-1814").
+advisory_range("GHSA-75c5-xw7c-p5pm", "pyjwt", "2.10.0", "2.10.1").
+advisory(pypi, "pyjwt", "GHSA-8wjv-2p76-3863", moderate, "PyJWT: Uncaught RecursionError in jwt.decode() on deeply nested token header").
+advisory_alias("GHSA-8wjv-2p76-3863", "CVE-2026-102265").
+advisory_alias("GHSA-8wjv-2p76-3863", "PYSEC-2026-4142").
+advisory_range("GHSA-8wjv-2p76-3863", "pyjwt", "2.13.0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-993g-76c3-p5m4", moderate, "PyJWKClient: missing scheme allowlist enables CVE-2024-21643-class SSRF + token forgery via file://, ftp://, data: schemes").
+advisory_alias("GHSA-993g-76c3-p5m4", "CVE-2026-48522").
+advisory_alias("GHSA-993g-76c3-p5m4", "PYSEC-2026-175").
+advisory_range("GHSA-993g-76c3-p5m4", "pyjwt", "2.0.0", "2.13.0").
+advisory(pypi, "pyjwt", "GHSA-9j54-fg26-wv3r", high, "PyJWT: PyJWK accepts empty HMAC keys, bypassing PyJWT's empty-key validation").
+advisory_alias("GHSA-9j54-fg26-wv3r", "CVE-2026-102266").
+advisory_alias("GHSA-9j54-fg26-wv3r", "PYSEC-2026-4143").
+advisory_range("GHSA-9j54-fg26-wv3r", "pyjwt", "2.13.0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-9v7f-9g4p-ffgj", high, "PyJWT: PyJWKClient follows redirects when fetching JWKS").
+advisory_alias("GHSA-9v7f-9g4p-ffgj", "CVE-2026-102267").
+advisory_alias("GHSA-9v7f-9g4p-ffgj", "PYSEC-2026-4144").
+advisory_range("GHSA-9v7f-9g4p-ffgj", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-ffc3-869f-jxw9", critical, "PyJWT: Asymmetric-PEM detection bypass: whitespace/line-ending-mutated public keys skip the HS/asymmetric confusion guard").
+advisory_alias("GHSA-ffc3-869f-jxw9", "CVE-2026-102268").
+advisory_alias("GHSA-ffc3-869f-jxw9", "PYSEC-2026-4145").
+advisory_range("GHSA-ffc3-869f-jxw9", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-ffqj-6fqr-9h24", high, "Key confusion through non-blocklisted public key formats").
+advisory_alias("GHSA-ffqj-6fqr-9h24", "CVE-2022-29217").
+advisory_alias("GHSA-ffqj-6fqr-9h24", "PYSEC-2022-202").
+advisory_range("GHSA-ffqj-6fqr-9h24", "pyjwt", "1.5.0", "2.4.0").
+advisory(pypi, "pyjwt", "GHSA-fhv5-28vv-h8m8", low, "PyJWKClient unbounded JWKS endpoint requests via attacker-controlled kid values (DoS)").
+advisory_alias("GHSA-fhv5-28vv-h8m8", "CVE-2026-48524").
+advisory_alias("GHSA-fhv5-28vv-h8m8", "PYSEC-2026-177").
+advisory_range("GHSA-fhv5-28vv-h8m8", "pyjwt", "2.0.0", "2.13.0").
+advisory(pypi, "pyjwt", "GHSA-gvp8-978c-rx2q", moderate, "PyJWT.decode() reintroduces options-dict mutation, enabling silent claim-verification bypass on dict reuse").
+advisory_alias("GHSA-gvp8-978c-rx2q", "CVE-2026-103001").
+advisory_alias("GHSA-gvp8-978c-rx2q", "PYSEC-2026-4146").
+advisory_range("GHSA-gvp8-978c-rx2q", "pyjwt", "2.11.0", "<=2.13.0").
+advisory(pypi, "pyjwt", "GHSA-hxm8-2xgr-2p9m", moderate, "PyJWT: Non-canonical signature segments enable raw-token revocation bypass").
+advisory_alias("GHSA-hxm8-2xgr-2p9m", "CVE-2026-102269").
+advisory_alias("GHSA-hxm8-2xgr-2p9m", "PYSEC-2026-4147").
+advisory_range("GHSA-hxm8-2xgr-2p9m", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-jq35-7prp-9v3f", moderate, "PyJWT: Algorithm allow-list bypass when decoding with `PyJWK` / `PyJWKClient` keys").
+advisory_alias("GHSA-jq35-7prp-9v3f", "CVE-2026-48523").
+advisory_alias("GHSA-jq35-7prp-9v3f", "PYSEC-2026-176").
+advisory_range("GHSA-jq35-7prp-9v3f", "pyjwt", "2.9.0", "2.13.0").
+advisory(pypi, "pyjwt", "GHSA-jwrc-g2q2-pq5p", moderate, "PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.").
+advisory_alias("GHSA-jwrc-g2q2-pq5p", "CVE-2026-102270").
+advisory_alias("GHSA-jwrc-g2q2-pq5p", "PYSEC-2026-4148").
+advisory_range("GHSA-jwrc-g2q2-pq5p", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-p4g4-x82p-q773", high, "PyJWT: Public keys in DER form are accepted as HMAC secrets, bypassing the CVE-2022-29217 guard").
+advisory_alias("GHSA-p4g4-x82p-q773", "CVE-2026-102271").
+advisory_alias("GHSA-p4g4-x82p-q773", "PYSEC-2026-4149").
+advisory_range("GHSA-p4g4-x82p-q773", "pyjwt", "2.4.0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-pxh4-856f-4h89", high, "PyJWT: HS256/384/512 verify accepts empty HMAC key via oct JWK (PyJWK/PyJWKClient) enabling token forgery").
+advisory_range("GHSA-pxh4-856f-4h89", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-r6x4-923q-g947", high, "PyJWT BOM Bypass").
+advisory_alias("GHSA-r6x4-923q-g947", "CVE-2026-102272").
+advisory_alias("GHSA-r6x4-923q-g947", "PYSEC-2026-4150").
+advisory_range("GHSA-r6x4-923q-g947", "pyjwt", "2.13.0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-r9jw-mwhq-wp62", high, "PyJWT vulnerable to key confusion attacks").
+advisory_alias("GHSA-r9jw-mwhq-wp62", "CVE-2017-11424").
+advisory_alias("GHSA-r9jw-mwhq-wp62", "PYSEC-2017-24").
+advisory_range("GHSA-r9jw-mwhq-wp62", "pyjwt", "0", "1.5.1").
+advisory(pypi, "pyjwt", "GHSA-w2cx-738m-mc7w", high, "PyJWT accepts public JWK containers as HMAC secrets").
+advisory_alias("GHSA-w2cx-738m-mc7w", "CVE-2026-102273").
+advisory_alias("GHSA-w2cx-738m-mc7w", "PYSEC-2026-4151").
+advisory_range("GHSA-w2cx-738m-mc7w", "pyjwt", "2.13.0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-w6j9-cwv2-h6wq", moderate, "PyJWT: Malformed RSA JWK aborts parsing of an entire JWK Set").
+advisory_alias("GHSA-w6j9-cwv2-h6wq", "CVE-2026-102274").
+advisory_alias("GHSA-w6j9-cwv2-h6wq", "PYSEC-2026-4152").
+advisory_range("GHSA-w6j9-cwv2-h6wq", "pyjwt", "2.9.0", "2.14.0").
+advisory(pypi, "pyjwt", "GHSA-w7vc-732c-9m39", moderate, "PyJWT: Unauthenticated DoS via unbounded Base64URL decoding of unused payload segment in b64=false detached JWS").
+advisory_alias("GHSA-w7vc-732c-9m39", "CVE-2026-48525").
+advisory_alias("GHSA-w7vc-732c-9m39", "PYSEC-2026-178").
+advisory_range("GHSA-w7vc-732c-9m39", "pyjwt", "2.8.0", "2.13.0").
+advisory(pypi, "pyjwt", "GHSA-x33g-cr3x-6449", moderate, "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion").
+advisory_alias("GHSA-x33g-cr3x-6449", "CVE-2026-102275").
+advisory_alias("GHSA-x33g-cr3x-6449", "PYSEC-2026-4183").
+advisory_range("GHSA-x33g-cr3x-6449", "pyjwt", "2.1.0", "2.15.0").
+advisory(pypi, "pyjwt", "GHSA-xgmm-8j9v-c9wx", high, "PyJWT: Public-key JWK accepted as HMAC secret enables forged HS256 tokens when mixed families are allowed").
+advisory_alias("GHSA-xgmm-8j9v-c9wx", "CVE-2026-48526").
+advisory_alias("GHSA-xgmm-8j9v-c9wx", "PYSEC-2026-179").
+advisory_range("GHSA-xgmm-8j9v-c9wx", "pyjwt", "0", "2.13.0").
+advisory(pypi, "pyjwt", "PYSEC-2017-24", unrated, "In PyJWT 1.5.0 and below the `invalid_strings` check in `HMACAlgorithm.prepare_key` does not account for all PEM encoded public keys. Specifically, the PKCS1 PEM encoded format would be allowed becaus").
+advisory_alias("PYSEC-2017-24", "CVE-2017-11424").
+advisory_alias("PYSEC-2017-24", "GHSA-r9jw-mwhq-wp62").
+advisory_range("PYSEC-2017-24", "pyjwt", "0", "1.5.1").
+advisory(pypi, "pyjwt", "PYSEC-2022-202", unrated, "PyJWT is a Python implementation of RFC 7519. PyJWT supports multiple different JWT signing algorithms. With JWT, an attacker submitting the JWT token can choose the used signing algorithm. The PyJWT ").
+advisory_alias("PYSEC-2022-202", "CVE-2022-29217").
+advisory_alias("PYSEC-2022-202", "GHSA-ffqj-6fqr-9h24").
+advisory_range("PYSEC-2022-202", "pyjwt", "1.5.0", "2.4.0").
+advisory(pypi, "pyjwt", "PYSEC-2025-183", unrated, "pyjwt v2.10.1 was discovered to contain weak encryption. NOTE: this is disputed by the Supplier because the key length is chosen by the application that uses the library (admittedly, library users may").
+advisory_alias("PYSEC-2025-183", "CVE-2025-45768").
+advisory_range("PYSEC-2025-183", "pyjwt", "0", "<=2.10.1").
+advisory(pypi, "pyjwt", "PYSEC-2026-120", unrated, "PyJWT is a JSON Web Token implementation in Python. Prior to 2.12.0, PyJWT does not validate the crit (Critical) Header Parameter defined in RFC 7515 §4.1.11. When a JWS token contains a crit array li").
+advisory_alias("PYSEC-2026-120", "CVE-2026-32597").
+advisory_alias("PYSEC-2026-120", "GHSA-752w-5fwx-jx9f").
+advisory_range("PYSEC-2026-120", "pyjwt", "0", "2.12.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-175", unrated, "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, PyJWKClient passes its uri argument directly to urllib.request.urlopen() which uses Python stdlib's default OpenerDirector register").
+advisory_alias("PYSEC-2026-175", "CVE-2026-48522").
+advisory_alias("PYSEC-2026-175", "GHSA-993g-76c3-p5m4").
+advisory_range("PYSEC-2026-175", "pyjwt", "0", "2.13.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-176", unrated, "PyJWT is a JSON Web Token implementation in Python. From 2.9.0 to 2.12.1, there is a verifier-side algorithm allow-list bypass when jwt.decode() or jwt.decode_complete() are called with a PyJWK key. T").
+advisory_alias("PYSEC-2026-176", "CVE-2026-48523").
+advisory_alias("PYSEC-2026-176", "GHSA-jq35-7prp-9v3f").
+advisory_range("PYSEC-2026-176", "pyjwt", "2.9.0", "2.12.1").
+advisory(pypi, "pyjwt", "PYSEC-2026-177", unrated, "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, PyJWKClient.get_signing_key() forces a fresh HTTP request to the JWKS endpoint for every JWT with an unknown kid value, with no rat").
+advisory_alias("PYSEC-2026-177", "CVE-2026-48524").
+advisory_alias("PYSEC-2026-177", "GHSA-fhv5-28vv-h8m8").
+advisory_range("PYSEC-2026-177", "pyjwt", "0", "2.13.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-178", unrated, "PyJWT is a JSON Web Token implementation in Python. From 2.8.0 to 2.12.1, when verifying detached JWS tokens using the unencoded-payload option (\"b64\": false, RFC 7797), PyJWT performs Base64URL decod").
+advisory_alias("PYSEC-2026-178", "CVE-2026-48525").
+advisory_alias("PYSEC-2026-178", "GHSA-w7vc-732c-9m39").
+advisory_range("PYSEC-2026-178", "pyjwt", "2.8.0", "2.13.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-179", unrated, "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, when the verifier is decoding JSON Web Tokens, while supporting both asymmetric and HMAC algorithms, the library does not validate ").
+advisory_alias("PYSEC-2026-179", "CVE-2026-48526").
+advisory_alias("PYSEC-2026-179", "GHSA-xgmm-8j9v-c9wx").
+advisory_range("PYSEC-2026-179", "pyjwt", "0", "2.13.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-1814", unrated, "PyJWT Issuer field partial matches allowed").
+advisory_alias("PYSEC-2026-1814", "CVE-2024-53861").
+advisory_alias("PYSEC-2026-1814", "GHSA-75c5-xw7c-p5pm").
+advisory_range("PYSEC-2026-1814", "pyjwt", "2.10.0", "2.10.1").
+advisory(pypi, "pyjwt", "PYSEC-2026-4140", unrated, "PyJWT: PyJWKClient still amplifies unauthenticated JWKS fetches on unknown kid values (incomplete fix of CVE-2026-48524)").
+advisory_alias("PYSEC-2026-4140", "CVE-2026-101917").
+advisory_alias("PYSEC-2026-4140", "GHSA-2gx3-rcp4-g85q").
+advisory_range("PYSEC-2026-4140", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4141", unrated, "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)").
+advisory_alias("PYSEC-2026-4141", "CVE-2026-101918").
+advisory_alias("PYSEC-2026-4141", "GHSA-42vr-xj54-vc7v").
+advisory_range("PYSEC-2026-4141", "pyjwt", "2.0.0a1", "2.15.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4142", unrated, "PyJWT: Uncaught RecursionError in jwt.decode() on deeply nested token header").
+advisory_alias("PYSEC-2026-4142", "CVE-2026-102265").
+advisory_alias("PYSEC-2026-4142", "GHSA-8wjv-2p76-3863").
+advisory_range("PYSEC-2026-4142", "pyjwt", "2.13.0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4143", unrated, "PyJWT: PyJWK accepts empty HMAC keys, bypassing PyJWT's empty-key validation").
+advisory_alias("PYSEC-2026-4143", "CVE-2026-102266").
+advisory_alias("PYSEC-2026-4143", "GHSA-9j54-fg26-wv3r").
+advisory_range("PYSEC-2026-4143", "pyjwt", "2.13.0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4144", unrated, "PyJWT: PyJWKClient follows redirects when fetching JWKS").
+advisory_alias("PYSEC-2026-4144", "CVE-2026-102267").
+advisory_alias("PYSEC-2026-4144", "GHSA-9v7f-9g4p-ffgj").
+advisory_range("PYSEC-2026-4144", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4145", unrated, "PyJWT: Asymmetric-PEM detection bypass: whitespace/line-ending-mutated public keys skip the HS/asymmetric confusion guard").
+advisory_alias("PYSEC-2026-4145", "CVE-2026-102268").
+advisory_alias("PYSEC-2026-4145", "GHSA-ffc3-869f-jxw9").
+advisory_range("PYSEC-2026-4145", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4146", unrated, "PyJWT.decode() reintroduces options-dict mutation, enabling silent claim-verification bypass on dict reuse").
+advisory_alias("PYSEC-2026-4146", "CVE-2026-103001").
+advisory_alias("PYSEC-2026-4146", "GHSA-gvp8-978c-rx2q").
+advisory_range("PYSEC-2026-4146", "pyjwt", "2.11.0", "<=2.13.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4147", unrated, "PyJWT: Non-canonical signature segments enable raw-token revocation bypass").
+advisory_alias("PYSEC-2026-4147", "CVE-2026-102269").
+advisory_alias("PYSEC-2026-4147", "GHSA-hxm8-2xgr-2p9m").
+advisory_range("PYSEC-2026-4147", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4148", unrated, "PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.").
+advisory_alias("PYSEC-2026-4148", "CVE-2026-102270").
+advisory_alias("PYSEC-2026-4148", "GHSA-jwrc-g2q2-pq5p").
+advisory_range("PYSEC-2026-4148", "pyjwt", "0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4149", unrated, "PyJWT: Public keys in DER form are accepted as HMAC secrets, bypassing the CVE-2022-29217 guard").
+advisory_alias("PYSEC-2026-4149", "CVE-2026-102271").
+advisory_alias("PYSEC-2026-4149", "GHSA-p4g4-x82p-q773").
+advisory_range("PYSEC-2026-4149", "pyjwt", "2.4.0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4150", unrated, "PyJWT BOM Bypass").
+advisory_alias("PYSEC-2026-4150", "CVE-2026-102272").
+advisory_alias("PYSEC-2026-4150", "GHSA-r6x4-923q-g947").
+advisory_range("PYSEC-2026-4150", "pyjwt", "2.13.0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4151", unrated, "PyJWT accepts public JWK containers as HMAC secrets").
+advisory_alias("PYSEC-2026-4151", "CVE-2026-102273").
+advisory_alias("PYSEC-2026-4151", "GHSA-w2cx-738m-mc7w").
+advisory_range("PYSEC-2026-4151", "pyjwt", "2.13.0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4152", unrated, "PyJWT: Malformed RSA JWK aborts parsing of an entire JWK Set").
+advisory_alias("PYSEC-2026-4152", "CVE-2026-102274").
+advisory_alias("PYSEC-2026-4152", "GHSA-w6j9-cwv2-h6wq").
+advisory_range("PYSEC-2026-4152", "pyjwt", "2.9.0", "2.14.0").
+advisory(pypi, "pyjwt", "PYSEC-2026-4183", unrated, "PyJWT is a Python implementation of JSON Web Token standards. From 2.1.0 until 2.15.0, PyJWT OKPAlgorithm.from_jwk in  jwt/algorithms.py is affected because private-JWK import path does not compare th").
+advisory_alias("PYSEC-2026-4183", "CVE-2026-102275").
+advisory_alias("PYSEC-2026-4183", "GHSA-x33g-cr3x-6449").
+advisory_range("PYSEC-2026-4183", "pyjwt", "2.1.0", "2.15.0").

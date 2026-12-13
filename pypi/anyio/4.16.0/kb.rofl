@@ -1,0 +1,366 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read anyio 4.16.0:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "anyio", "4.16.0", "anyio-4.16.0-py3-none-any.whl", 905, 586, 20261213).
+pkg_module(pypi, "anyio", "4.16.0", "anyio").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/from_thread").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/functools").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/itertools").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/lowlevel").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/pytest_plugin").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/to_interpreter").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/to_process").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/to_thread").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/abc").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/streams").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/streams/buffered").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/streams/file").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/streams/memory").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/streams/stapled").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/streams/text").
+pkg_module(pypi, "anyio", "4.16.0", "anyio/streams/tls").
+pkg_depends(pypi, "anyio", "4.16.0", "exceptiongroup").
+pkg_depends(pypi, "anyio", "4.16.0", "idna").
+pkg_depends(pypi, "anyio", "4.16.0", "typing-extensions").
+pkg_derived_with(pypi, "anyio", "4.16.0", "idna/3.22/effects.rofl").
+pkg_derived_with(pypi, "anyio", "4.16.0", "typing-extensions/4.16.0/effects.rofl").
+pkg_open_at(pypi, "anyio", "4.16.0", "_pytest/fixtures", "FuncFixtureInfo", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "_pytest/python", "CallSpec", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "_pytest/python", "CallSpec2", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "asyncio", "get_running_loop", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "atexit", "register", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "concurrent/futures", "Future", 4).
+pkg_open_at(pypi, "anyio", "4.16.0", "concurrent/futures.Future", "add_done_callback", 2).
+pkg_open_at(pypi, "anyio", "4.16.0", "concurrent/futures.Future", "cancel", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "concurrent/futures.Future", "cancelled", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "concurrent/futures.Future", "result", 3).
+pkg_open_at(pypi, "anyio", "4.16.0", "contextlib", "AsyncExitStack", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "contextlib", "ExitStack", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "contextlib.AsyncExitStack", "enter_async_context", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "contextlib.ExitStack", "callback", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "contextlib.ExitStack", "close", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "contextlib.ExitStack", "enter_context", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "contextvars", "Context", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "exceptiongroup", "ExceptionGroup", 2).
+pkg_open_at(pypi, "anyio", "4.16.0", "importlib", "import_module", 4).
+pkg_open_at(pypi, "anyio", "4.16.0", "inspect", "isasyncgenfunction", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "inspect", "iscoroutine", 2).
+pkg_open_at(pypi, "anyio", "4.16.0", "inspect", "iscoroutinefunction", 4).
+pkg_open_at(pypi, "anyio", "4.16.0", "io", "TextIOWrapper", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "logging", "getLogger", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "logging.getLogger", "exception", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "modname", "split", 2).
+pkg_open_at(pypi, "anyio", "4.16.0", "modname", "startswith", 2).
+pkg_open_at(pypi, "anyio", "4.16.0", "os", "fspath", 2).
+pkg_open_at(pypi, "anyio", "4.16.0", "part", "startswith", 2).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib", "from_uri", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "as_posix", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "as_uri", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "full_match", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "is_absolute", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "is_reserved", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "joinpath", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "match", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "relative_to", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "walk", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "with_name", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "with_stem", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "with_suffix", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pytest", "PytestConfigWarning", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pytest", "from_parent", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "pytest", "usefixtures", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "re.match", "group", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "sniffio", "current_async_library", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "sniffio", "reset", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "sniffio", "set", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "socket", "has_dualstack_ipv6", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "sorted", "append", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "sorted", "pop", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "ssl", "MemoryBIO", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "ssl", "create_default_context", 2).
+pkg_open_at(pypi, "anyio", "4.16.0", "ssl.create_default_context", "wrap_bio", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "aclose", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "read", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "read1", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "readinto", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "readinto1", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "readline", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "readlines", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "seek", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "tell", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "truncate", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "write", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "super", "writelines", 1).
+pkg_open_at(pypi, "anyio", "4.16.0", "sys", "_getframe", 6).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_concurrency_utils.py:111", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_concurrency_utils.py:133", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_concurrency_utils.py:138", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:137", 4).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:174", 4).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:83", 2).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:99", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:1000", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:1017", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:1020", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:1023", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:446", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:450", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:470", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:483", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:517", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:536", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:546", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:557", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:578", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:597", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:665", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:756", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:863", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:870", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:876", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:883", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:890", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:894", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:997", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_futures.py:125", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_futures.py:159", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_futures.py:174", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_futures.py:84", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_futures.py:93", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_signals.py:29", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:308", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:402", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:420", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:423", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:478", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:480", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:524", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:580", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:611", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:642", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:678", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:702", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:725", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:751", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:784", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:806", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:838", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_subprocesses.py:110", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_subprocesses.py:111", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_subprocesses.py:113", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_subprocesses.py:184", 2).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:303", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:312", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:316", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:320", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:331", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:337", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:356", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:385", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:149", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:154", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:177", 2).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:196", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:217", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:219", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:235", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:247", 2).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:347", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:348", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:371", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:454", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:311", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:330", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:331", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:335", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:337", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:346", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:353", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:360", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:367", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:374", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:381", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:388", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:395", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:402", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:425", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:453", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_testing.py:65", 2).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_testing.py:77", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/_core/_testing.py:82", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:200", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:219", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:264", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:283", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:306", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:340", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:368", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:401", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/abc/_tasks.py:116", 3).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/from_thread.py:119", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/from_thread.py:224", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/from_thread.py:238", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/from_thread.py:240", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/from_thread.py:425", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/from_thread.py:663", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/from_thread.py:689", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/from_thread.py:91", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/functools.py:273", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/functools.py:324", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/functools.py:363", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/functools.py:366", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/itertools.py:226", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:198", 4).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:40", 4).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:52", 4).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:67", 2).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:95", 2).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:207", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:274", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:296", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:346", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:403", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:408", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:73", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:117", 3).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:119", 3).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:159", 3).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:184", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:188", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:211", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:42", 3).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:79", 3).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:84", 3).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/file.py:154", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/file.py:84", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:107", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:122", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:127", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:174", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:179", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:192", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:243", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:245", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:271", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:321", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:324", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:330", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:345", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:102", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:103", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:152", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:47", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:50", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:53", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:56", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:57", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:83", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:86", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:96", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/stapled.py:99", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:114", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:117", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:158", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:161", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:164", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:167", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:168", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:188", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:64", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:69", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:80", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/text.py:81", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:173", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:180", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:252", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:262", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:394", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:397", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:440", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_interpreter.py:199", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_interpreter.py:202", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_interpreter.py:242", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_interpreter.py:245", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_process.py:115", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_process.py:138", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_process.py:144", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_process.py:176", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_process.py:216", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_process.py:260", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_process.py:261", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_thread.py:65", 1).
+pkg_unplaced_at(pypi, "anyio", "4.16.0", "anyio/to_thread.py:80", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_backends/_asyncio.py:UDPSocket.send", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_backends/_asyncio.py:UNIXDatagramSocket.send", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_backends/_trio.py:UDPSocket.send", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_backends/_trio.py:UNIXDatagramSocket.send", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:current_async_library", 7).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:current_time", 3).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:get_async_backend", 66).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:get_available_backends", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:get_cancelled_exc_class", 4).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:reset_current_async_library", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:set_current_async_library", 3).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_eventloop.py:sleep", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:Path.relative_to", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_fileio.py:Path.with_name", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:connect_tcp", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:connect_unix", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:create_tcp_listener.setup_raw_socket", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:getaddrinfo", 4).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:idna2008_resolve", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_sockets.py:setup_unix_local_socket", 3).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_subprocesses.py:open_process", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:Condition._check_acquired", 3).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:Condition.acquire", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:Condition.release", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_synchronization.py:Condition.wait", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:create_task_group", 8).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:fail_after", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:fail_at", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_tasks.py:move_on_after", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:SpooledTemporaryFile._check", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:SpooledTemporaryFile.seek", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_core/_tempfile.py:SpooledTemporaryFile.write", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/_lazyimport.py:_build_lazy_map", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/abc/_sockets.py:_validate_socket", 7).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/from_thread.py:BlockingPortal._spawn_task_from_thread", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/from_thread.py:BlockingPortal.start_task_soon", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/functools.py:lru_cache", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/itertools.py:_TeeAsyncIterator.__init__", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/itertools.py:_iterate", 17).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/itertools.py:combinations", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/itertools.py:combinations_with_replacement", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/itertools.py:permutations", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/itertools.py:product", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:RunVar.set", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:cancel_shielded_checkpoint", 3).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:checkpoint", 17).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:checkpoint_if_cancelled", 20).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:current_token", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:FreePortFactory.__init__", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:get_runner", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:BufferedByteReceiveStream.receive", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:MemoryObjectReceiveStream.close", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:MemoryObjectReceiveStream.receive_nowait", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:MemoryObjectSendStream.close", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:MemoryObjectSendStream.send_nowait", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:TLSConnectable.__init__", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:TLSStream._call_sslobject_method", 3).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:TLSStream.unwrap", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/tls.py:TLSStream.wrap", 2).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/to_interpreter.py:_Worker.__init__", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/to_interpreter.py:current_default_interpreter_limiter", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/to_process.py:current_default_process_limiter", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/to_process.py:run_sync.send_raw_command", 1).
+pkg_via(pypi, "anyio", "4.16.0", "anyio/to_thread.py:run_sync", 72).
+pkg_load_effect(pypi, "anyio", "4.16.0", disk_meta).
+pkg_load_effect(pypi, "anyio", "4.16.0", disk_read).
+pkg_load_effect(pypi, "anyio", "4.16.0", disk_write).
+pkg_load_effect(pypi, "anyio", "4.16.0", stdin).
+pkg_load_effect(pypi, "anyio", "4.16.0", stdout).

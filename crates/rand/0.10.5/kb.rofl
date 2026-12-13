@@ -1,0 +1,80 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read rand 0.10.5:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "rand", "0.10.5", "rand", 151, 60, 20261213).
+pkg_depends(crates, "rand", "0.10.5", "chacha20").
+pkg_depends(crates, "rand", "0.10.5", "getrandom").
+pkg_depends(crates, "rand", "0.10.5", "rand_core").
+pkg_depends(crates, "rand", "0.10.5", "serde").
+pkg_dep_as(crates, "rand", "chacha20", "chacha20").
+pkg_dep_as(crates, "rand", "getrandom", "getrandom").
+pkg_dep_as(crates, "rand", "rand_core", "rand_core").
+pkg_dep_as(crates, "rand", "serde", "serde").
+pkg_derived_with(crates, "rand", "0.10.5", "getrandom/0.4.4/effects.rofl").
+pkg_derived_with(crates, "rand", "0.10.5", "rand_core/0.10.1/effects.rofl").
+pkg_derived_with(crates, "rand", "0.10.5", "serde/1.0.230/effects.rofl").
+pkg_open_at(crates, "rand", "0.10.5", "?", "all", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "checked_add_assign", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "from_rng", 1).
+pkg_open_at(crates, "rand", "0.10.5", "?", "from_seed", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "func", 1).
+pkg_open_at(crates, "rand", "0.10.5", "?", "iter", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "new", 4).
+pkg_open_at(crates, "rand", "0.10.5", "?", "new_inclusive", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "next", 3).
+pkg_open_at(crates, "rand", "0.10.5", "?", "next_u32", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "next_u64", 1).
+pkg_open_at(crates, "rand", "0.10.5", "?", "next_u64_from_u32", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "next_word", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "random_ratio", 1).
+pkg_open_at(crates, "rand", "0.10.5", "?", "reset_and_skip", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "sample_iter", 6).
+pkg_open_at(crates, "rand", "0.10.5", "?", "sample_single", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "seed_from_u64", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "simd_lt", 1).
+pkg_open_at(crates, "rand", "0.10.5", "?", "try_fill_bytes", 3).
+pkg_open_at(crates, "rand", "0.10.5", "?", "try_from_rng", 1).
+pkg_open_at(crates, "rand", "0.10.5", "?", "try_next_u32", 2).
+pkg_open_at(crates, "rand", "0.10.5", "?", "try_next_u64", 2).
+pkg_open_at(crates, "rand", "0.10.5", "ChaCha12Rng", "from_seed", 2).
+pkg_open_at(crates, "rand", "0.10.5", "NonZeroUsize", "new", 1).
+pkg_open_at(crates, "rand", "0.10.5", "Simd", "default", 1).
+pkg_open_at(crates, "rand", "0.10.5", "THREAD_RNG_KEY", "with", 1).
+pkg_open_at(crates, "rand", "0.10.5", "UniformUsize", "new", 1).
+pkg_open_at(crates, "rand", "0.10.5", "chacha20::ChaCha12Rng", "from_seed", 2).
+pkg_open_at(crates, "rand", "0.10.5", "core::mem", "transmute", 1).
+pkg_open_at(crates, "rand", "0.10.5", "core::num", "Wrapping", 1).
+pkg_open_at(crates, "rand", "0.10.5", "core::num::NonZeroUsize", "new", 1).
+pkg_open_at(crates, "rand", "0.10.5", "rand_core::utils", "fill_bytes_via_next_word", 2).
+pkg_open_at(crates, "rand", "0.10.5", "rand_core::utils", "read_words", 2).
+pkg_open_at(crates, "rand", "0.10.5", "std", "format!", 1).
+pkg_open_at(crates, "rand", "0.10.5", "utils", "fill_bytes_via_next_word", 2).
+pkg_open_at(crates, "rand", "0.10.5", "utils", "read_words", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::bernoulli::Bernoulli::sample", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::distribution::Map::sample", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::integer::StandardUniform::sample", 4).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::other::Alphabetic::sample", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::other::Alphanumeric::sample", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::other::StandardUniform::sample", 4).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::uniform::Uniform::new", 5).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::uniform::Uniform::new_inclusive", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::distr::weighted::weighted_index::WeightedIndex::new", 6).
+pkg_via(crates, "rand", "0.10.5", "rand::rng::RngExt::random", 3).
+pkg_via(crates, "rand", "0.10.5", "rand::rng::RngExt::random_bool", 1).
+pkg_via(crates, "rand", "0.10.5", "rand::rng::RngExt::random_range", 13).
+pkg_via(crates, "rand", "0.10.5", "rand::rng::RngExt::sample", 4).
+pkg_via(crates, "rand", "0.10.5", "rand::rngs::thread::ReseedingCore::reseed", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::rngs::thread::rng", 9).
+pkg_via(crates, "rand", "0.10.5", "rand::rngs::xoshiro128plusplus::Xoshiro128PlusPlus::try_fill_bytes", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::rngs::xoshiro256plusplus::Xoshiro256PlusPlus::try_fill_bytes", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::seq::coin_flipper::CoinFlipper::random_ratio_one_over", 4).
+pkg_via(crates, "rand", "0.10.5", "rand::seq::index::sample_array", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::seq::iterator::IteratorRandom::sample", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::seq::iterator::IteratorRandom::sample_fill", 2).
+pkg_via(crates, "rand", "0.10.5", "rand::seq::slice::IndexedRandom::sample_array", 2).

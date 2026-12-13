@@ -1,0 +1,65 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of rand 0.10.5 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "rand::RngExt", "fill").
+api_none(rust, "rand::RngExt", "random_iter").
+api_none(rust, "rand::RngReader", "fmt").
+api_none(rust, "rand::distr::Alphabetic", "append_string").
+api_none(rust, "rand::distr::Alphanumeric", "append_string").
+api_none(rust, "rand::distr::Bernoulli", "from_ratio").
+api_none(rust, "rand::distr::Bernoulli", "new").
+api_none(rust, "rand::distr::Bernoulli", "p").
+api_none(rust, "rand::distr::BernoulliError", "fmt").
+api_none(rust, "rand::distr::Distribution", "map").
+api_none(rust, "rand::distr::Distribution", "sample_iter").
+api_none(rust, "rand::distr::Iter", "next").
+api_none(rust, "rand::distr::Iter", "size_hint").
+api_none(rust, "rand::distr::SampleString", "sample_string").
+api_none(rust, "rand::distr::StandardUniform", "append_string").
+api_none(rust, "rand::distr::Uniform", "sample").
+api_none(rust, "rand::distr::slice::Choose", "append_string").
+api_none(rust, "rand::distr::slice::Choose", "num_choices").
+api_none(rust, "rand::distr::slice::Choose", "sample").
+api_none(rust, "rand::distr::slice::Empty", "fmt").
+api_none(rust, "rand::distr::uniform::Error", "fmt").
+api_none(rust, "rand::distr::uniform::Uniform", "sample").
+api_none(rust, "rand::distr::uniform::UniformSampler", "sample_single").
+api_none(rust, "rand::distr::uniform::UniformSampler", "sample_single_inclusive").
+api_none(rust, "rand::distr::weighted::Error", "fmt").
+api_none(rust, "rand::distr::weighted::WeightedIndex", "sample").
+api_none(rust, "rand::distr::weighted::WeightedIndex", "total_weight").
+api_none(rust, "rand::distr::weighted::WeightedIndex", "weight").
+api_none(rust, "rand::distr::weighted::WeightedIndex", "weights").
+api_none(rust, "rand::prelude::Distribution", "map").
+api_none(rust, "rand::prelude::Distribution", "sample_iter").
+api_none(rust, "rand::prelude::IndexedRandom", "choose_multiple").
+api_none(rust, "rand::prelude::IndexedRandom", "choose_multiple_weighted").
+api_none(rust, "rand::prelude::IndexedRandom", "is_empty").
+api_none(rust, "rand::prelude::IndexedRandom", "sample").
+api_none(rust, "rand::prelude::IndexedRandom", "sample_weighted").
+api_none(rust, "rand::prelude::RngExt", "fill").
+api_none(rust, "rand::prelude::RngExt", "random_iter").
+api_none(rust, "rand::prelude::SmallRng", "try_next_u32").
+api_none(rust, "rand::prelude::SmallRng", "try_next_u64").
+api_none(rust, "rand::prelude::ThreadRng", "fmt").
+api_none(rust, "rand::prelude::ThreadRng", "try_fill_bytes").
+api_none(rust, "rand::rngs::SmallRng", "try_next_u32").
+api_none(rust, "rand::rngs::SmallRng", "try_next_u64").
+api_none(rust, "rand::rngs::ThreadRng", "fmt").
+api_none(rust, "rand::rngs::ThreadRng", "try_fill_bytes").
+api_none(rust, "rand::rngs::Xoshiro128PlusPlus", "seed_from_u64").
+api_none(rust, "rand::rngs::Xoshiro128PlusPlus", "try_next_u32").
+api_none(rust, "rand::rngs::Xoshiro128PlusPlus", "try_next_u64").
+api_none(rust, "rand::rngs::Xoshiro256PlusPlus", "seed_from_u64").
+api_none(rust, "rand::rngs::Xoshiro256PlusPlus", "try_next_u32").
+api_none(rust, "rand::rngs::Xoshiro256PlusPlus", "try_next_u64").
+api_none(rust, "rand::seq::IndexedRandom", "choose_multiple").
+api_none(rust, "rand::seq::IndexedRandom", "choose_multiple_weighted").
+api_none(rust, "rand::seq::IndexedRandom", "is_empty").
+api_none(rust, "rand::seq::IndexedRandom", "sample").
+api_none(rust, "rand::seq::IndexedRandom", "sample_weighted").
+api_none(rust, "rand::seq::IndexedSamples", "len").
+api_none(rust, "rand::seq::IndexedSamples", "size_hint").
+api_none(rust, "rand::seq::WeightError", "fmt").

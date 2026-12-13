@@ -1,0 +1,40 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read attrs 26.1.0:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "attrs", "26.1.0", "attrs-26.1.0-py3-none-any.whl", 96, 69, 20261213).
+pkg_module(pypi, "attrs", "26.1.0", "attr").
+pkg_module(pypi, "attrs", "26.1.0", "attr/converters").
+pkg_module(pypi, "attrs", "26.1.0", "attr/exceptions").
+pkg_module(pypi, "attrs", "26.1.0", "attr/filters").
+pkg_module(pypi, "attrs", "26.1.0", "attr/setters").
+pkg_module(pypi, "attrs", "26.1.0", "attr/validators").
+pkg_module(pypi, "attrs", "26.1.0", "attrs").
+pkg_module(pypi, "attrs", "26.1.0", "attrs/converters").
+pkg_module(pypi, "attrs", "26.1.0", "attrs/exceptions").
+pkg_module(pypi, "attrs", "26.1.0", "attrs/filters").
+pkg_module(pypi, "attrs", "26.1.0", "attrs/setters").
+pkg_module(pypi, "attrs", "26.1.0", "attrs/validators").
+pkg_open_at(pypi, "attrs", "26.1.0", "copy.copy", "_setattrs", 3).
+pkg_open_at(pypi, "attrs", "26.1.0", "getattr", "items", 2).
+pkg_open_at(pypi, "attrs", "26.1.0", "sys", "_getframe", 2).
+pkg_unplaced_at(pypi, "attrs", "26.1.0", "attr/_make.py:2573", 3).
+pkg_unplaced_at(pypi, "attrs", "26.1.0", "attr/_make.py:2613", 3).
+pkg_unplaced_at(pypi, "attrs", "26.1.0", "attr/_make.py:2621", 3).
+pkg_unplaced_at(pypi, "attrs", "26.1.0", "attr/_make.py:3301", 2).
+pkg_unplaced_at(pypi, "attrs", "26.1.0", "attr/_make.py:642", 2).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_compat.py:_AnnotationExtractor.__init__", 5).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_funcs.py:_asdict_anything", 1).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_funcs.py:asdict", 2).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_funcs.py:astuple", 2).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_make.py:Converter.__init__", 2).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_make.py:attrib", 4).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_make.py:attrs", 2).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_make.py:attrs.wrap", 2).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_make.py:pipe", 2).
+pkg_via(pypi, "attrs", "26.1.0", "attr/_next_gen.py:define.wrap", 2).
+pkg_load_effect(pypi, "attrs", "26.1.0", stderr).

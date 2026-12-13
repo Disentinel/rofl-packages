@@ -1,0 +1,935 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of hatchling 1.33.0 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "hatchling/bridge/app", "Application", env_read).
+api_effect(python, "hatchling/bridge/app.Application", "abort", proc_exit).
+api_effect(python, "hatchling/bridge/app.Application", "abort", stdout).
+api_effect(python, "hatchling/bridge/app.Application", "display", stdout).
+api_effect(python, "hatchling/bridge/app.Application", "display_debug", stdout).
+api_effect(python, "hatchling/bridge/app.Application", "display_error", stdout).
+api_effect(python, "hatchling/bridge/app.Application", "display_info", stdout).
+api_effect(python, "hatchling/bridge/app.Application", "display_mini_header", stdout).
+api_effect(python, "hatchling/bridge/app.Application", "display_success", stdout).
+api_effect(python, "hatchling/bridge/app.Application", "display_waiting", stdout).
+api_effect(python, "hatchling/bridge/app.Application", "display_warning", stdout).
+api_effect(python, "hatchling/build", "get_requires_for_build_editable", os_info).
+api_effect(python, "hatchling/build", "get_requires_for_build_sdist", os_info).
+api_effect(python, "hatchling/build", "get_requires_for_build_wheel", os_info).
+api_effect(python, "hatchling/builders/app.AppBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/app.AppBuilder", "cargo_build", proc_spawn).
+api_effect(python, "hatchling/builders/app.AppBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/app.AppBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "build_bootstrap", disk_meta).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "build_bootstrap", disk_read).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "build_bootstrap", disk_write).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "build_bootstrap", env_read).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "build_bootstrap", proc_spawn).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "cargo_build", proc_spawn).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/app.BinaryBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "build_bootstrap", disk_meta).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "build_bootstrap", disk_read).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "build_bootstrap", disk_write).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "build_bootstrap", env_read).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "build_bootstrap", proc_spawn).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "cargo_build", proc_spawn).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/binary.BinaryBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/binary.BinaryBuilderConfig", "vcs_exclusion_files", disk_meta).
+api_effect(python, "hatchling/builders/binary.BuilderConfig", "vcs_exclusion_files", disk_meta).
+api_effect(python, "hatchling/builders/binary.BuilderInterface", "app", env_read).
+api_effect(python, "hatchling/builders/config", "env_var_enabled", env_read).
+api_effect(python, "hatchling/builders/config", "locate_file", disk_meta).
+api_effect(python, "hatchling/builders/config.BuilderConfig", "vcs_exclusion_files", disk_meta).
+api_effect(python, "hatchling/builders/config.BuilderInterface", "app", env_read).
+api_effect(python, "hatchling/builders/custom", "Application", env_read).
+api_effect(python, "hatchling/builders/custom.Application", "abort", proc_exit).
+api_effect(python, "hatchling/builders/custom.Application", "abort", stdout).
+api_effect(python, "hatchling/builders/custom.Application", "display", stdout).
+api_effect(python, "hatchling/builders/custom.Application", "display_debug", stdout).
+api_effect(python, "hatchling/builders/custom.Application", "display_error", stdout).
+api_effect(python, "hatchling/builders/custom.Application", "display_info", stdout).
+api_effect(python, "hatchling/builders/custom.Application", "display_mini_header", stdout).
+api_effect(python, "hatchling/builders/custom.Application", "display_success", stdout).
+api_effect(python, "hatchling/builders/custom.Application", "display_waiting", stdout).
+api_effect(python, "hatchling/builders/custom.Application", "display_warning", stdout).
+api_effect(python, "hatchling/builders/custom.BuilderInterface", "app", env_read).
+api_effect(python, "hatchling/builders/custom.ProjectMetadata", "config", disk_meta).
+api_effect(python, "hatchling/builders/custom.ProjectMetadata", "config", disk_read).
+api_effect(python, "hatchling/builders/custom.ProjectMetadata", "has_project_file", disk_meta).
+api_effect(python, "hatchling/builders/hooks/custom.BuildHookInterface", "app", env_read).
+api_effect(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "app", env_read).
+api_effect(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "app", env_read).
+api_effect(python, "hatchling/builders/hooks/plugin/interface", "Application", env_read).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "abort", proc_exit).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "abort", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "display", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "display_debug", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "display_error", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "display_info", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "display_mini_header", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "display_success", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "display_waiting", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.Application", "display_warning", stdout).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "app", env_read).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "config", disk_meta).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "config", disk_read).
+api_effect(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "has_project_file", disk_meta).
+api_effect(python, "hatchling/builders/hooks/version.BuildHookInterface", "app", env_read).
+api_effect(python, "hatchling/builders/hooks/version.VersionBuildHook", "app", env_read).
+api_effect(python, "hatchling/builders/hooks/version.VersionFile", "set_version", disk_write).
+api_effect(python, "hatchling/builders/hooks/version.VersionFile", "write", disk_meta).
+api_effect(python, "hatchling/builders/hooks/version.VersionFile", "write", disk_write).
+api_effect(python, "hatchling/builders/plugin/hooks.AppBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/plugin/hooks.AppBuilder", "cargo_build", proc_spawn).
+api_effect(python, "hatchling/builders/plugin/hooks.AppBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/plugin/hooks.AppBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "build_bootstrap", disk_meta).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "build_bootstrap", disk_read).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "build_bootstrap", disk_write).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "build_bootstrap", env_read).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "build_bootstrap", proc_spawn).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "cargo_build", proc_spawn).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/plugin/hooks.BuilderInterface", "app", env_read).
+api_effect(python, "hatchling/builders/plugin/hooks.SdistBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/plugin/hooks.SdistBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/plugin/hooks.SdistBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/plugin/hooks.WheelBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/plugin/hooks.WheelBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/plugin/hooks.WheelBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/plugin/interface", "Application", env_read).
+api_effect(python, "hatchling/builders/plugin/interface", "env_var_enabled", env_read).
+api_effect(python, "hatchling/builders/plugin/interface", "safe_walk", disk_meta).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "abort", proc_exit).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "abort", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "display", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "display_debug", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "display_error", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "display_info", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "display_mini_header", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "display_success", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "display_waiting", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.Application", "display_warning", stdout).
+api_effect(python, "hatchling/builders/plugin/interface.BuildHookInterface", "app", env_read).
+api_effect(python, "hatchling/builders/plugin/interface.BuilderConfig", "vcs_exclusion_files", disk_meta).
+api_effect(python, "hatchling/builders/plugin/interface.BuilderInterface", "app", env_read).
+api_effect(python, "hatchling/builders/plugin/interface.ProjectMetadata", "config", disk_meta).
+api_effect(python, "hatchling/builders/plugin/interface.ProjectMetadata", "config", disk_read).
+api_effect(python, "hatchling/builders/plugin/interface.ProjectMetadata", "has_project_file", disk_meta).
+api_effect(python, "hatchling/builders/sdist", "get_reproducible_timestamp", env_read).
+api_effect(python, "hatchling/builders/sdist", "normalize_artifact_permissions", disk_meta).
+api_effect(python, "hatchling/builders/sdist", "normalize_artifact_permissions", disk_write).
+api_effect(python, "hatchling/builders/sdist", "replace_file", disk_delete).
+api_effect(python, "hatchling/builders/sdist", "replace_file", disk_read).
+api_effect(python, "hatchling/builders/sdist", "replace_file", disk_write).
+api_effect(python, "hatchling/builders/sdist.BuilderConfig", "vcs_exclusion_files", disk_meta).
+api_effect(python, "hatchling/builders/sdist.BuilderInterface", "app", env_read).
+api_effect(python, "hatchling/builders/sdist.SdistBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/sdist.SdistBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/sdist.SdistBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/sdist.SdistBuilderConfig", "vcs_exclusion_files", disk_meta).
+api_effect(python, "hatchling/builders/utils", "get_reproducible_timestamp", env_read).
+api_effect(python, "hatchling/builders/utils", "normalize_artifact_permissions", disk_meta).
+api_effect(python, "hatchling/builders/utils", "normalize_artifact_permissions", disk_write).
+api_effect(python, "hatchling/builders/utils", "replace_file", disk_delete).
+api_effect(python, "hatchling/builders/utils", "replace_file", disk_read).
+api_effect(python, "hatchling/builders/utils", "replace_file", disk_write).
+api_effect(python, "hatchling/builders/utils", "safe_walk", disk_meta).
+api_effect(python, "hatchling/builders/wheel", "get_reproducible_timestamp", env_read).
+api_effect(python, "hatchling/builders/wheel", "normalize_artifact_permissions", disk_meta).
+api_effect(python, "hatchling/builders/wheel", "normalize_artifact_permissions", disk_write).
+api_effect(python, "hatchling/builders/wheel", "replace_file", disk_delete).
+api_effect(python, "hatchling/builders/wheel", "replace_file", disk_read).
+api_effect(python, "hatchling/builders/wheel", "replace_file", disk_write).
+api_effect(python, "hatchling/builders/wheel.BuilderConfig", "vcs_exclusion_files", disk_meta).
+api_effect(python, "hatchling/builders/wheel.BuilderInterface", "app", env_read).
+api_effect(python, "hatchling/builders/wheel.WheelBuilder", "app", env_read).
+api_effect(python, "hatchling/builders/wheel.WheelBuilder", "clean", disk_delete).
+api_effect(python, "hatchling/builders/wheel.WheelBuilder", "clean", disk_meta).
+api_effect(python, "hatchling/builders/wheel.WheelBuilderConfig", "get_raw_fs_path_name", disk_meta).
+api_effect(python, "hatchling/builders/wheel.WheelBuilderConfig", "vcs_exclusion_files", disk_meta).
+api_effect(python, "hatchling/cli/metadata", "metadata_impl", env_read).
+api_effect(python, "hatchling/cli/metadata", "metadata_impl", os_info).
+api_effect(python, "hatchling/cli/metadata", "metadata_impl", proc_exit).
+api_effect(python, "hatchling/cli/metadata", "metadata_impl", stdout).
+api_effect(python, "hatchling/metadata/core", "load_toml", disk_read).
+api_effect(python, "hatchling/metadata/core", "locate_file", disk_meta).
+api_effect(python, "hatchling/metadata/core.CoreMetadata", "classifiers", env_read).
+api_effect(python, "hatchling/metadata/core.CoreMetadata", "license", disk_meta).
+api_effect(python, "hatchling/metadata/core.CoreMetadata", "license", disk_read).
+api_effect(python, "hatchling/metadata/core.ProjectMetadata", "config", disk_meta).
+api_effect(python, "hatchling/metadata/core.ProjectMetadata", "config", disk_read).
+api_effect(python, "hatchling/metadata/core.ProjectMetadata", "has_project_file", disk_meta).
+api_effect(python, "hatchling/metadata/spec.ProjectMetadata", "config", disk_meta).
+api_effect(python, "hatchling/metadata/spec.ProjectMetadata", "config", disk_read).
+api_effect(python, "hatchling/metadata/spec.ProjectMetadata", "has_project_file", disk_meta).
+api_effect(python, "hatchling/metadata/utils.ProjectMetadata", "config", disk_meta).
+api_effect(python, "hatchling/metadata/utils.ProjectMetadata", "config", disk_read).
+api_effect(python, "hatchling/metadata/utils.ProjectMetadata", "has_project_file", disk_meta).
+api_effect(python, "hatchling/plugin/utils.BuildHookInterface", "app", env_read).
+api_effect(python, "hatchling/plugin/utils.BuilderInterface", "app", env_read).
+api_effect(python, "hatchling/utils/fs", "locate_file", disk_meta).
+api_effect(python, "hatchling/version/core.VersionFile", "set_version", disk_write).
+api_effect(python, "hatchling/version/core.VersionFile", "write", disk_meta).
+api_effect(python, "hatchling/version/core.VersionFile", "write", disk_write).
+api_effect(python, "hatchling/version/source/regex.VersionFile", "set_version", disk_write).
+api_effect(python, "hatchling/version/source/regex.VersionFile", "write", disk_meta).
+api_effect(python, "hatchling/version/source/regex.VersionFile", "write", disk_write).
+api_none(python, "hatchling/bridge/app", "SafeApplication").
+api_none(python, "hatchling/bridge/app.Application", "get_safe_application").
+api_none(python, "hatchling/bridge/app.Application", "verbosity").
+api_none(python, "hatchling/builders/app", "AppBuilder").
+api_none(python, "hatchling/builders/app", "BinaryBuilder").
+api_none(python, "hatchling/builders/app.AppBuilder", "build_config").
+api_none(python, "hatchling/builders/app.AppBuilder", "get_config_class").
+api_none(python, "hatchling/builders/app.AppBuilder", "get_default_build_data").
+api_none(python, "hatchling/builders/app.AppBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/app.AppBuilder", "get_version_api").
+api_none(python, "hatchling/builders/app.AppBuilder", "hatch_config").
+api_none(python, "hatchling/builders/app.AppBuilder", "metadata").
+api_none(python, "hatchling/builders/app.AppBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/app.AppBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/app.AppBuilder", "project_config").
+api_none(python, "hatchling/builders/app.AppBuilder", "project_id").
+api_none(python, "hatchling/builders/app.AppBuilder", "raw_config").
+api_none(python, "hatchling/builders/app.AppBuilder", "root").
+api_none(python, "hatchling/builders/app.AppBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "build_config").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "get_config_class").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "get_default_build_data").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "get_version_api").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "hatch_config").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "metadata").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "project_config").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "project_id").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "raw_config").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "root").
+api_none(python, "hatchling/builders/app.BinaryBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/binary", "BinaryBuilder").
+api_none(python, "hatchling/builders/binary", "BinaryBuilderConfig").
+api_none(python, "hatchling/builders/binary", "BuilderConfig").
+api_none(python, "hatchling/builders/binary", "BuilderInterface").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "build_config").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "get_config_class").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "get_default_build_data").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "get_version_api").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "hatch_config").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "metadata").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "project_config").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "project_id").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "raw_config").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "root").
+api_none(python, "hatchling/builders/binary.BinaryBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "build_config").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "builder").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "default_exclude").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "default_global_exclude").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "default_include").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "default_only_include").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "default_packages").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "directory_is_excluded").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "get_distribution_path").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "normalize_build_directory").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "path_is_artifact").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "path_is_excluded").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "path_is_included").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "path_is_reserved").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "plugin_name").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "root").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "set_exclude_all").
+api_none(python, "hatchling/builders/binary.BinaryBuilderConfig", "target_config").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "build_config").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "builder").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "default_exclude").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "default_global_exclude").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "default_include").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "default_only_include").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "default_packages").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "directory_is_excluded").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "get_distribution_path").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "normalize_build_directory").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "path_is_artifact").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "path_is_excluded").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "path_is_included").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "path_is_reserved").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "plugin_name").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "root").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "set_exclude_all").
+api_none(python, "hatchling/builders/binary.BuilderConfig", "target_config").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "build_config").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "clean").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "get_config_class").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "get_default_build_data").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "get_default_versions").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "get_version_api").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "hatch_config").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "metadata").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "normalize_file_name_component").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "plugin_manager").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "project_config").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "project_id").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "raw_config").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "root").
+api_none(python, "hatchling/builders/binary.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/config", "BuildEnvVars").
+api_none(python, "hatchling/builders/config", "BuilderConfig").
+api_none(python, "hatchling/builders/config", "BuilderInterface").
+api_none(python, "hatchling/builders/config", "normalize_project_name").
+api_none(python, "hatchling/builders/config.BuilderConfig", "build_config").
+api_none(python, "hatchling/builders/config.BuilderConfig", "builder").
+api_none(python, "hatchling/builders/config.BuilderConfig", "default_exclude").
+api_none(python, "hatchling/builders/config.BuilderConfig", "default_global_exclude").
+api_none(python, "hatchling/builders/config.BuilderConfig", "default_include").
+api_none(python, "hatchling/builders/config.BuilderConfig", "default_only_include").
+api_none(python, "hatchling/builders/config.BuilderConfig", "default_packages").
+api_none(python, "hatchling/builders/config.BuilderConfig", "directory_is_excluded").
+api_none(python, "hatchling/builders/config.BuilderConfig", "get_distribution_path").
+api_none(python, "hatchling/builders/config.BuilderConfig", "normalize_build_directory").
+api_none(python, "hatchling/builders/config.BuilderConfig", "path_is_artifact").
+api_none(python, "hatchling/builders/config.BuilderConfig", "path_is_excluded").
+api_none(python, "hatchling/builders/config.BuilderConfig", "path_is_included").
+api_none(python, "hatchling/builders/config.BuilderConfig", "path_is_reserved").
+api_none(python, "hatchling/builders/config.BuilderConfig", "plugin_name").
+api_none(python, "hatchling/builders/config.BuilderConfig", "root").
+api_none(python, "hatchling/builders/config.BuilderConfig", "set_exclude_all").
+api_none(python, "hatchling/builders/config.BuilderConfig", "target_config").
+api_none(python, "hatchling/builders/config.BuilderInterface", "build_config").
+api_none(python, "hatchling/builders/config.BuilderInterface", "clean").
+api_none(python, "hatchling/builders/config.BuilderInterface", "get_config_class").
+api_none(python, "hatchling/builders/config.BuilderInterface", "get_default_build_data").
+api_none(python, "hatchling/builders/config.BuilderInterface", "get_default_versions").
+api_none(python, "hatchling/builders/config.BuilderInterface", "get_version_api").
+api_none(python, "hatchling/builders/config.BuilderInterface", "hatch_config").
+api_none(python, "hatchling/builders/config.BuilderInterface", "metadata").
+api_none(python, "hatchling/builders/config.BuilderInterface", "normalize_file_name_component").
+api_none(python, "hatchling/builders/config.BuilderInterface", "plugin_manager").
+api_none(python, "hatchling/builders/config.BuilderInterface", "project_config").
+api_none(python, "hatchling/builders/config.BuilderInterface", "project_id").
+api_none(python, "hatchling/builders/config.BuilderInterface", "raw_config").
+api_none(python, "hatchling/builders/config.BuilderInterface", "root").
+api_none(python, "hatchling/builders/config.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/constants", "BuildEnvVars").
+api_none(python, "hatchling/builders/custom", "BuilderInterface").
+api_none(python, "hatchling/builders/custom", "CustomBuilder").
+api_none(python, "hatchling/builders/custom", "ProjectMetadata").
+api_none(python, "hatchling/builders/custom.Application", "get_safe_application").
+api_none(python, "hatchling/builders/custom.Application", "verbosity").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "build_config").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "clean").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "get_config_class").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "get_default_build_data").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "get_default_versions").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "get_version_api").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "hatch_config").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "metadata").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "normalize_file_name_component").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "plugin_manager").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "project_config").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "project_id").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "raw_config").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "root").
+api_none(python, "hatchling/builders/custom.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/custom.ProjectMetadata", "context").
+api_none(python, "hatchling/builders/custom.ProjectMetadata", "original_version").
+api_none(python, "hatchling/builders/custom.ProjectMetadata", "version").
+api_none(python, "hatchling/builders/hooks/custom", "BuildHookInterface").
+api_none(python, "hatchling/builders/hooks/custom", "CustomBuildHook").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "build_config").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "clean").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "config").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "dependencies").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "directory").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "finalize").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "initialize").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "metadata").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "root").
+api_none(python, "hatchling/builders/hooks/custom.BuildHookInterface", "target_name").
+api_none(python, "hatchling/builders/hooks/plugin/hooks", "BuildHookInterface").
+api_none(python, "hatchling/builders/hooks/plugin/hooks", "CustomBuildHook").
+api_none(python, "hatchling/builders/hooks/plugin/hooks", "VersionBuildHook").
+api_none(python, "hatchling/builders/hooks/plugin/hooks", "hatch_register_build_hook").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "build_config").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "clean").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "config").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "dependencies").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "directory").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "finalize").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "initialize").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "metadata").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "root").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.BuildHookInterface", "target_name").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "build_config").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "clean").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "config").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "dependencies").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "directory").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "finalize").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "metadata").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "root").
+api_none(python, "hatchling/builders/hooks/plugin/hooks.VersionBuildHook", "target_name").
+api_none(python, "hatchling/builders/hooks/plugin/interface", "BuildHookInterface").
+api_none(python, "hatchling/builders/hooks/plugin/interface", "ProjectMetadata").
+api_none(python, "hatchling/builders/hooks/plugin/interface.Application", "get_safe_application").
+api_none(python, "hatchling/builders/hooks/plugin/interface.Application", "verbosity").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "build_config").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "clean").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "config").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "dependencies").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "directory").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "finalize").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "initialize").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "metadata").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "root").
+api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "target_name").
+api_none(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "context").
+api_none(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "original_version").
+api_none(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "version").
+api_none(python, "hatchling/builders/hooks/version", "BuildHookInterface").
+api_none(python, "hatchling/builders/hooks/version", "VersionBuildHook").
+api_none(python, "hatchling/builders/hooks/version", "VersionFile").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "build_config").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "clean").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "config").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "dependencies").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "directory").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "finalize").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "initialize").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "metadata").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "root").
+api_none(python, "hatchling/builders/hooks/version.BuildHookInterface", "target_name").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "build_config").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "clean").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "config").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "dependencies").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "directory").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "finalize").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "metadata").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "root").
+api_none(python, "hatchling/builders/hooks/version.VersionBuildHook", "target_name").
+api_none(python, "hatchling/builders/macos", "normalize_macos_version").
+api_none(python, "hatchling/builders/plugin/hooks", "AppBuilder").
+api_none(python, "hatchling/builders/plugin/hooks", "BinaryBuilder").
+api_none(python, "hatchling/builders/plugin/hooks", "BuilderInterface").
+api_none(python, "hatchling/builders/plugin/hooks", "CustomBuilder").
+api_none(python, "hatchling/builders/plugin/hooks", "SdistBuilder").
+api_none(python, "hatchling/builders/plugin/hooks", "WheelBuilder").
+api_none(python, "hatchling/builders/plugin/hooks", "hatch_register_builder").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "build_config").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "get_config_class").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "get_default_build_data").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "get_version_api").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "hatch_config").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "metadata").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "project_config").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "project_id").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "raw_config").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "root").
+api_none(python, "hatchling/builders/plugin/hooks.AppBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "build_config").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "get_config_class").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "get_default_build_data").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "get_version_api").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "hatch_config").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "metadata").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "project_config").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "project_id").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "raw_config").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "root").
+api_none(python, "hatchling/builders/plugin/hooks.BinaryBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "build_config").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "clean").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "get_config_class").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "get_default_build_data").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "get_default_versions").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "get_version_api").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "hatch_config").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "metadata").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "normalize_file_name_component").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "plugin_manager").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "project_config").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "project_id").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "raw_config").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "root").
+api_none(python, "hatchling/builders/plugin/hooks.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "artifact_project_id").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "build_config").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "construct_setup_py_file").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "get_config_class").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "get_version_api").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "hatch_config").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "metadata").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "project_config").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "project_id").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "raw_config").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "root").
+api_none(python, "hatchling/builders/plugin/hooks.SdistBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "artifact_project_id").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "build_config").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "construct_entry_points_file").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "get_config_class").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "get_default_build_data").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "get_default_tag").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "get_version_api").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "hatch_config").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "metadata").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "project_config").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "project_id").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "raw_config").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "root").
+api_none(python, "hatchling/builders/plugin/hooks.WheelBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/plugin/interface", "BuildEnvVars").
+api_none(python, "hatchling/builders/plugin/interface", "BuildHookInterface").
+api_none(python, "hatchling/builders/plugin/interface", "BuilderConfig").
+api_none(python, "hatchling/builders/plugin/interface", "BuilderInterface").
+api_none(python, "hatchling/builders/plugin/interface", "IncludedFile").
+api_none(python, "hatchling/builders/plugin/interface", "ProjectMetadata").
+api_none(python, "hatchling/builders/plugin/interface", "get_relative_path").
+api_none(python, "hatchling/builders/plugin/interface.Application", "get_safe_application").
+api_none(python, "hatchling/builders/plugin/interface.Application", "verbosity").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "build_config").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "clean").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "config").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "dependencies").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "directory").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "finalize").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "initialize").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "metadata").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "root").
+api_none(python, "hatchling/builders/plugin/interface.BuildHookInterface", "target_name").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "build_config").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "builder").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "default_exclude").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "default_global_exclude").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "default_include").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "default_only_include").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "default_packages").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "directory_is_excluded").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "get_distribution_path").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "normalize_build_directory").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "path_is_artifact").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "path_is_excluded").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "path_is_included").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "path_is_reserved").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "plugin_name").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "root").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "set_exclude_all").
+api_none(python, "hatchling/builders/plugin/interface.BuilderConfig", "target_config").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "build_config").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "clean").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "get_config_class").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "get_default_build_data").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "get_default_versions").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "get_version_api").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "hatch_config").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "metadata").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "normalize_file_name_component").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "plugin_manager").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "project_config").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "project_id").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "raw_config").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "root").
+api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/plugin/interface.ProjectMetadata", "context").
+api_none(python, "hatchling/builders/plugin/interface.ProjectMetadata", "original_version").
+api_none(python, "hatchling/builders/plugin/interface.ProjectMetadata", "version").
+api_none(python, "hatchling/builders/sdist", "BuilderConfig").
+api_none(python, "hatchling/builders/sdist", "BuilderInterface").
+api_none(python, "hatchling/builders/sdist", "SdistBuilder").
+api_none(python, "hatchling/builders/sdist", "SdistBuilderConfig").
+api_none(python, "hatchling/builders/sdist", "get_core_metadata_constructors").
+api_none(python, "hatchling/builders/sdist", "normalize_archive_path").
+api_none(python, "hatchling/builders/sdist", "normalize_file_permissions").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "build_config").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "builder").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "default_exclude").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "default_global_exclude").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "default_include").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "default_only_include").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "default_packages").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "directory_is_excluded").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "get_distribution_path").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "normalize_build_directory").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "path_is_artifact").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "path_is_excluded").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "path_is_included").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "path_is_reserved").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "plugin_name").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "root").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "set_exclude_all").
+api_none(python, "hatchling/builders/sdist.BuilderConfig", "target_config").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "build_config").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "clean").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "get_config_class").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "get_default_build_data").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "get_default_versions").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "get_version_api").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "hatch_config").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "metadata").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "normalize_file_name_component").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "plugin_manager").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "project_config").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "project_id").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "raw_config").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "root").
+api_none(python, "hatchling/builders/sdist.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/sdist.SdistArchive", "normalize_tar_metadata").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "artifact_project_id").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "build_config").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "construct_setup_py_file").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "get_config_class").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "get_version_api").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "hatch_config").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "metadata").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "project_config").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "project_id").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "raw_config").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "root").
+api_none(python, "hatchling/builders/sdist.SdistBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "build_config").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "builder").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "default_exclude").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "default_global_exclude").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "default_include").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "default_only_include").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "default_packages").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "directory_is_excluded").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "get_distribution_path").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "normalize_build_directory").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "path_is_artifact").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "path_is_excluded").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "path_is_included").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "path_is_reserved").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "plugin_name").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "root").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "set_exclude_all").
+api_none(python, "hatchling/builders/sdist.SdistBuilderConfig", "target_config").
+api_none(python, "hatchling/builders/utils", "format_file_hash").
+api_none(python, "hatchling/builders/utils", "get_known_python_major_versions").
+api_none(python, "hatchling/builders/utils", "get_relative_path").
+api_none(python, "hatchling/builders/utils", "normalize_archive_path").
+api_none(python, "hatchling/builders/utils", "normalize_file_permissions").
+api_none(python, "hatchling/builders/utils", "set_zip_info_mode").
+api_none(python, "hatchling/builders/wheel", "BuilderConfig").
+api_none(python, "hatchling/builders/wheel", "BuilderInterface").
+api_none(python, "hatchling/builders/wheel", "FileSelectionOptions").
+api_none(python, "hatchling/builders/wheel", "IncludedFile").
+api_none(python, "hatchling/builders/wheel", "WheelBuilder").
+api_none(python, "hatchling/builders/wheel", "WheelBuilderConfig").
+api_none(python, "hatchling/builders/wheel", "format_file_hash").
+api_none(python, "hatchling/builders/wheel", "get_core_metadata_constructors").
+api_none(python, "hatchling/builders/wheel", "get_known_python_major_versions").
+api_none(python, "hatchling/builders/wheel", "normalize_archive_path").
+api_none(python, "hatchling/builders/wheel", "normalize_file_permissions").
+api_none(python, "hatchling/builders/wheel", "set_zip_info_mode").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "build_config").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "builder").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "default_exclude").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "default_global_exclude").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "default_include").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "default_only_include").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "default_packages").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "directory_is_excluded").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "get_distribution_path").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "normalize_build_directory").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "path_is_artifact").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "path_is_excluded").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "path_is_included").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "path_is_reserved").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "plugin_name").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "root").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "set_exclude_all").
+api_none(python, "hatchling/builders/wheel.BuilderConfig", "target_config").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "build_config").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "clean").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "get_config_class").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "get_default_build_data").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "get_default_versions").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "get_version_api").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "hatch_config").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "metadata").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "normalize_file_name_component").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "plugin_manager").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "project_config").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "project_id").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "raw_config").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "root").
+api_none(python, "hatchling/builders/wheel.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "artifact_project_id").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "build_config").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "construct_entry_points_file").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "get_config_class").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "get_default_build_data").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "get_default_tag").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "get_default_versions").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "get_version_api").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "hatch_config").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "metadata").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "normalize_file_name_component").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "plugin_manager").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "project_config").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "project_id").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "raw_config").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "root").
+api_none(python, "hatchling/builders/wheel.WheelBuilder", "set_build_data_defaults").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "build_config").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "builder").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "default_exclude").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "default_global_exclude").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "default_include").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "default_only_include").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "default_packages").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "directory_is_excluded").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "get_distribution_path").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "normalize_build_directory").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "path_is_artifact").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "path_is_excluded").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "path_is_included").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "path_is_reserved").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "plugin_name").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "root").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "set_exclude_all").
+api_none(python, "hatchling/builders/wheel.WheelBuilderConfig", "target_config").
+api_none(python, "hatchling/cli", "build_command").
+api_none(python, "hatchling/cli", "dep_command").
+api_none(python, "hatchling/cli", "metadata_command").
+api_none(python, "hatchling/cli", "version_command").
+api_none(python, "hatchling/cli/build", "build_command").
+api_none(python, "hatchling/cli/dep", "dep_command").
+api_none(python, "hatchling/cli/dep", "synced_command").
+api_none(python, "hatchling/cli/dep/core", "DistributionCache").
+api_none(python, "hatchling/cli/metadata", "metadata_command").
+api_none(python, "hatchling/cli/version", "version_command").
+api_none(python, "hatchling/metadata/core", "BuildMetadata").
+api_none(python, "hatchling/metadata/core", "Context").
+api_none(python, "hatchling/metadata/core", "CoreMetadata").
+api_none(python, "hatchling/metadata/core", "HatchMetadata").
+api_none(python, "hatchling/metadata/core", "HatchMetadataSettings").
+api_none(python, "hatchling/metadata/core", "HatchVersionConfig").
+api_none(python, "hatchling/metadata/core", "MetadataHookInterface").
+api_none(python, "hatchling/metadata/core", "ProjectMetadata").
+api_none(python, "hatchling/metadata/core", "VersionSchemeInterface").
+api_none(python, "hatchling/metadata/core", "VersionSourceInterface").
+api_none(python, "hatchling/metadata/core", "format_dependency").
+api_none(python, "hatchling/metadata/core", "is_valid_project_name").
+api_none(python, "hatchling/metadata/core", "normalize_project_name").
+api_none(python, "hatchling/metadata/core.BuildMetadata", "requires").
+api_none(python, "hatchling/metadata/core.Context", "add_context").
+api_none(python, "hatchling/metadata/core.Context", "apply_context").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "add_known_classifiers").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "authors_data").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "dependencies").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "description").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "entry_points").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "gui_scripts").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "keywords").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "license_expression").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "maintainers_data").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "name").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "optional_dependencies").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "python_constraint").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "readme_content_type").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "readme_path").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "scripts").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "urls").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "validate_fields").
+api_none(python, "hatchling/metadata/core.CoreMetadata", "version").
+api_none(python, "hatchling/metadata/core.HatchMetadata", "version").
+api_none(python, "hatchling/metadata/core.MetadataHookInterface", "config").
+api_none(python, "hatchling/metadata/core.MetadataHookInterface", "get_known_classifiers").
+api_none(python, "hatchling/metadata/core.MetadataHookInterface", "root").
+api_none(python, "hatchling/metadata/core.MetadataHookInterface", "update").
+api_none(python, "hatchling/metadata/core.ProjectMetadata", "context").
+api_none(python, "hatchling/metadata/core.ProjectMetadata", "original_version").
+api_none(python, "hatchling/metadata/core.ProjectMetadata", "version").
+api_none(python, "hatchling/metadata/core.VersionSchemeInterface", "config").
+api_none(python, "hatchling/metadata/core.VersionSchemeInterface", "root").
+api_none(python, "hatchling/metadata/core.VersionSchemeInterface", "update").
+api_none(python, "hatchling/metadata/core.VersionSourceInterface", "config").
+api_none(python, "hatchling/metadata/core.VersionSourceInterface", "get_version_data").
+api_none(python, "hatchling/metadata/core.VersionSourceInterface", "root").
+api_none(python, "hatchling/metadata/core.VersionSourceInterface", "set_version").
+api_none(python, "hatchling/metadata/custom", "CustomMetadataHook").
+api_none(python, "hatchling/metadata/custom", "MetadataHookInterface").
+api_none(python, "hatchling/metadata/custom.MetadataHookInterface", "config").
+api_none(python, "hatchling/metadata/custom.MetadataHookInterface", "get_known_classifiers").
+api_none(python, "hatchling/metadata/custom.MetadataHookInterface", "root").
+api_none(python, "hatchling/metadata/custom.MetadataHookInterface", "update").
+api_none(python, "hatchling/metadata/plugin/hooks", "CustomMetadataHook").
+api_none(python, "hatchling/metadata/plugin/hooks", "MetadataHookInterface").
+api_none(python, "hatchling/metadata/plugin/hooks", "hatch_register_metadata_hook").
+api_none(python, "hatchling/metadata/plugin/hooks.MetadataHookInterface", "config").
+api_none(python, "hatchling/metadata/plugin/hooks.MetadataHookInterface", "get_known_classifiers").
+api_none(python, "hatchling/metadata/plugin/hooks.MetadataHookInterface", "root").
+api_none(python, "hatchling/metadata/plugin/hooks.MetadataHookInterface", "update").
+api_none(python, "hatchling/metadata/plugin/interface", "MetadataHookInterface").
+api_none(python, "hatchling/metadata/plugin/interface.MetadataHookInterface", "config").
+api_none(python, "hatchling/metadata/plugin/interface.MetadataHookInterface", "get_known_classifiers").
+api_none(python, "hatchling/metadata/plugin/interface.MetadataHookInterface", "root").
+api_none(python, "hatchling/metadata/plugin/interface.MetadataHookInterface", "update").
+api_none(python, "hatchling/metadata/spec", "ProjectMetadata").
+api_none(python, "hatchling/metadata/spec", "construct_metadata_file_1_2").
+api_none(python, "hatchling/metadata/spec", "construct_metadata_file_2_1").
+api_none(python, "hatchling/metadata/spec", "get_core_metadata_constructors").
+api_none(python, "hatchling/metadata/spec", "split_import_name_annotation").
+api_none(python, "hatchling/metadata/spec.ProjectMetadata", "context").
+api_none(python, "hatchling/metadata/spec.ProjectMetadata", "original_version").
+api_none(python, "hatchling/metadata/spec.ProjectMetadata", "version").
+api_none(python, "hatchling/metadata/utils", "ProjectMetadata").
+api_none(python, "hatchling/metadata/utils", "format_dependency").
+api_none(python, "hatchling/metadata/utils", "is_valid_project_name").
+api_none(python, "hatchling/metadata/utils", "normalize_project_name").
+api_none(python, "hatchling/metadata/utils", "resolve_metadata_fields").
+api_none(python, "hatchling/metadata/utils", "split_import_name_annotation").
+api_none(python, "hatchling/metadata/utils.ProjectMetadata", "context").
+api_none(python, "hatchling/metadata/utils.ProjectMetadata", "original_version").
+api_none(python, "hatchling/metadata/utils.ProjectMetadata", "version").
+api_none(python, "hatchling/plugin/exceptions", "UnknownPluginError").
+api_none(python, "hatchling/plugin/manager", "ClassRegister").
+api_none(python, "hatchling/plugin/manager", "PluginManager").
+api_none(python, "hatchling/plugin/manager", "ThirdPartyPlugins").
+api_none(python, "hatchling/plugin/manager.ThirdPartyPlugins", "load").
+api_none(python, "hatchling/plugin/specs", "hatch_register_build_hook").
+api_none(python, "hatchling/plugin/specs", "hatch_register_builder").
+api_none(python, "hatchling/plugin/specs", "hatch_register_metadata_hook").
+api_none(python, "hatchling/plugin/specs", "hatch_register_version_source").
+api_none(python, "hatchling/plugin/utils", "BuildHookInterface").
+api_none(python, "hatchling/plugin/utils", "BuilderInterface").
+api_none(python, "hatchling/plugin/utils", "MetadataHookInterface").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "build_config").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "clean").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "config").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "dependencies").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "directory").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "finalize").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "initialize").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "metadata").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "root").
+api_none(python, "hatchling/plugin/utils.BuildHookInterface", "target_name").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "build_config").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "clean").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "get_config_class").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "get_default_build_data").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "get_default_versions").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "get_version_api").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "hatch_config").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "metadata").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "normalize_file_name_component").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "plugin_manager").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "project_config").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "project_id").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "raw_config").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "root").
+api_none(python, "hatchling/plugin/utils.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/plugin/utils.MetadataHookInterface", "config").
+api_none(python, "hatchling/plugin/utils.MetadataHookInterface", "get_known_classifiers").
+api_none(python, "hatchling/plugin/utils.MetadataHookInterface", "root").
+api_none(python, "hatchling/plugin/utils.MetadataHookInterface", "update").
+api_none(python, "hatchling/utils/constants", "VersionEnvVars").
+api_none(python, "hatchling/utils/context", "Context").
+api_none(python, "hatchling/utils/context", "ContextFormatter").
+api_none(python, "hatchling/utils/context", "ContextStringFormatter").
+api_none(python, "hatchling/utils/context", "DefaultContextFormatter").
+api_none(python, "hatchling/utils/context.Context", "add_context").
+api_none(python, "hatchling/utils/context.Context", "apply_context").
+api_none(python, "hatchling/utils/context.ContextFormatter", "get_formatters").
+api_none(python, "hatchling/utils/context.ContextStringFormatter", "vformat").
+api_none(python, "hatchling/utils/context.DefaultContextFormatter", "get_formatters").
+api_none(python, "hatchling/version/core", "VersionFile").
+api_none(python, "hatchling/version/scheme/plugin/hooks", "StandardScheme").
+api_none(python, "hatchling/version/scheme/plugin/hooks", "VersionSchemeInterface").
+api_none(python, "hatchling/version/scheme/plugin/hooks", "hatch_register_version_scheme").
+api_none(python, "hatchling/version/scheme/plugin/hooks.StandardScheme", "config").
+api_none(python, "hatchling/version/scheme/plugin/hooks.StandardScheme", "root").
+api_none(python, "hatchling/version/scheme/plugin/hooks.VersionSchemeInterface", "config").
+api_none(python, "hatchling/version/scheme/plugin/hooks.VersionSchemeInterface", "root").
+api_none(python, "hatchling/version/scheme/plugin/hooks.VersionSchemeInterface", "update").
+api_none(python, "hatchling/version/scheme/plugin/interface", "VersionSchemeInterface").
+api_none(python, "hatchling/version/scheme/plugin/interface.VersionSchemeInterface", "config").
+api_none(python, "hatchling/version/scheme/plugin/interface.VersionSchemeInterface", "root").
+api_none(python, "hatchling/version/scheme/plugin/interface.VersionSchemeInterface", "update").
+api_none(python, "hatchling/version/scheme/standard", "StandardScheme").
+api_none(python, "hatchling/version/scheme/standard", "VersionSchemeInterface").
+api_none(python, "hatchling/version/scheme/standard", "parse_letter_version").
+api_none(python, "hatchling/version/scheme/standard", "update_release").
+api_none(python, "hatchling/version/scheme/standard.StandardScheme", "config").
+api_none(python, "hatchling/version/scheme/standard.StandardScheme", "root").
+api_none(python, "hatchling/version/scheme/standard.VersionSchemeInterface", "config").
+api_none(python, "hatchling/version/scheme/standard.VersionSchemeInterface", "root").
+api_none(python, "hatchling/version/scheme/standard.VersionSchemeInterface", "update").
+api_none(python, "hatchling/version/source/code", "CodeSource").
+api_none(python, "hatchling/version/source/code", "VersionSourceInterface").
+api_none(python, "hatchling/version/source/code.CodeSource", "config").
+api_none(python, "hatchling/version/source/code.CodeSource", "root").
+api_none(python, "hatchling/version/source/code.CodeSource", "set_version").
+api_none(python, "hatchling/version/source/code.VersionSourceInterface", "config").
+api_none(python, "hatchling/version/source/code.VersionSourceInterface", "get_version_data").
+api_none(python, "hatchling/version/source/code.VersionSourceInterface", "root").
+api_none(python, "hatchling/version/source/code.VersionSourceInterface", "set_version").
+api_none(python, "hatchling/version/source/env", "EnvSource").
+api_none(python, "hatchling/version/source/env", "VersionSourceInterface").
+api_none(python, "hatchling/version/source/env.EnvSource", "config").
+api_none(python, "hatchling/version/source/env.EnvSource", "root").
+api_none(python, "hatchling/version/source/env.EnvSource", "set_version").
+api_none(python, "hatchling/version/source/env.VersionSourceInterface", "config").
+api_none(python, "hatchling/version/source/env.VersionSourceInterface", "get_version_data").
+api_none(python, "hatchling/version/source/env.VersionSourceInterface", "root").
+api_none(python, "hatchling/version/source/env.VersionSourceInterface", "set_version").
+api_none(python, "hatchling/version/source/plugin/hooks", "CodeSource").
+api_none(python, "hatchling/version/source/plugin/hooks", "EnvSource").
+api_none(python, "hatchling/version/source/plugin/hooks", "RegexSource").
+api_none(python, "hatchling/version/source/plugin/hooks", "VersionSourceInterface").
+api_none(python, "hatchling/version/source/plugin/hooks", "hatch_register_version_source").
+api_none(python, "hatchling/version/source/plugin/hooks.CodeSource", "config").
+api_none(python, "hatchling/version/source/plugin/hooks.CodeSource", "root").
+api_none(python, "hatchling/version/source/plugin/hooks.CodeSource", "set_version").
+api_none(python, "hatchling/version/source/plugin/hooks.EnvSource", "config").
+api_none(python, "hatchling/version/source/plugin/hooks.EnvSource", "root").
+api_none(python, "hatchling/version/source/plugin/hooks.EnvSource", "set_version").
+api_none(python, "hatchling/version/source/plugin/hooks.RegexSource", "config").
+api_none(python, "hatchling/version/source/plugin/hooks.RegexSource", "root").
+api_none(python, "hatchling/version/source/plugin/hooks.VersionSourceInterface", "config").
+api_none(python, "hatchling/version/source/plugin/hooks.VersionSourceInterface", "get_version_data").
+api_none(python, "hatchling/version/source/plugin/hooks.VersionSourceInterface", "root").
+api_none(python, "hatchling/version/source/plugin/hooks.VersionSourceInterface", "set_version").
+api_none(python, "hatchling/version/source/plugin/interface", "VersionSourceInterface").
+api_none(python, "hatchling/version/source/plugin/interface.VersionSourceInterface", "config").
+api_none(python, "hatchling/version/source/plugin/interface.VersionSourceInterface", "get_version_data").
+api_none(python, "hatchling/version/source/plugin/interface.VersionSourceInterface", "root").
+api_none(python, "hatchling/version/source/plugin/interface.VersionSourceInterface", "set_version").
+api_none(python, "hatchling/version/source/regex", "RegexSource").
+api_none(python, "hatchling/version/source/regex", "VersionFile").
+api_none(python, "hatchling/version/source/regex", "VersionSourceInterface").
+api_none(python, "hatchling/version/source/regex.RegexSource", "config").
+api_none(python, "hatchling/version/source/regex.RegexSource", "root").
+api_none(python, "hatchling/version/source/regex.VersionSourceInterface", "config").
+api_none(python, "hatchling/version/source/regex.VersionSourceInterface", "get_version_data").
+api_none(python, "hatchling/version/source/regex.VersionSourceInterface", "root").
+api_none(python, "hatchling/version/source/regex.VersionSourceInterface", "set_version").

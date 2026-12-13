@@ -1,0 +1,29 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of shlex 2.0.1 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "shlex", "split").
+api_none(rust, "shlex", "try_join").
+api_none(rust, "shlex", "try_quote").
+api_none(rust, "shlex::QuoteError", "fmt").
+api_none(rust, "shlex::Quoter", "allow_nul").
+api_none(rust, "shlex::Quoter", "from").
+api_none(rust, "shlex::Quoter", "join").
+api_none(rust, "shlex::Quoter", "new").
+api_none(rust, "shlex::Quoter", "quote").
+api_none(rust, "shlex::Shlex", "as_bytes_mut").
+api_none(rust, "shlex::Shlex", "deref").
+api_none(rust, "shlex::Shlex", "from_bytes").
+api_none(rust, "shlex::Shlex", "new").
+api_none(rust, "shlex::Shlex", "next").
+api_none(rust, "shlex::bytes", "split").
+api_none(rust, "shlex::bytes", "try_join").
+api_none(rust, "shlex::bytes", "try_quote").
+api_none(rust, "shlex::bytes::Quoter", "allow_nul").
+api_none(rust, "shlex::bytes::Quoter", "from").
+api_none(rust, "shlex::bytes::Quoter", "join").
+api_none(rust, "shlex::bytes::Quoter", "new").
+api_none(rust, "shlex::bytes::Quoter", "quote").
+api_none(rust, "shlex::bytes::Shlex", "new").
+api_none(rust, "shlex::bytes::Shlex", "next").

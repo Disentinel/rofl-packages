@@ -1,0 +1,140 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read pyjwt 2.15.1:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "pyjwt", "2.15.1", "pyjwt-2.15.1-py3-none-any.whl", 276, 153, 20261213).
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/algorithms").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/api_jwk").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/api_jws").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/api_jwt").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/exceptions").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/help").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/jwk_set_cache").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/jwks_client").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/types").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/utils").
+pkg_module(pypi, "pyjwt", "2.15.1", "jwt/warnings").
+pkg_depends(pypi, "pyjwt", "2.15.1", "typing-extensions").
+pkg_derived_with(pypi, "pyjwt", "2.15.1", "typing-extensions/4.16.0/effects.rofl").
+pkg_open_at(pypi, "pyjwt", "2.15.1", "AllowedECKeys", "private_numbers", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "AllowedECKeys", "public_key", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "AllowedECKeys", "public_numbers", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "AllowedOKPKeys", "private_bytes", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "AllowedOKPKeys", "public_bytes", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "AllowedOKPKeys", "public_key", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "AllowedRSAKeys", "private_numbers", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "AllowedRSAKeys", "public_numbers", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "EllipticCurvePrivateKey", "sign", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "RSAPrivateKey", "sign", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "RSAPublicKey", "verify", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "calendar", "timegm", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/backends", "default_backend", 8).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives.hashes", "Hash", 8).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives.hashes.Hash", "finalize", 8).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives.hashes.Hash", "update", 8).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric.padding", "MGF1", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric.padding", "PKCS1v15", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric.padding", "PSS", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec", "ECDSA", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec", "EllipticCurvePrivateNumbers", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec", "EllipticCurvePublicNumbers", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec", "SECP256K1", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec", "SECP256R1", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec", "SECP384R1", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec", "SECP521R1", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec.EllipticCurvePrivateNumbers", "private_key", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ec.EllipticCurvePublicNumbers", "public_key", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ed25519.Ed25519PrivateKey", "from_private_bytes", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ed25519.Ed25519PrivateKey.from_private_bytes", "public_key", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ed25519.Ed25519PublicKey", "from_public_bytes", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ed448.Ed448PrivateKey", "from_private_bytes", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ed448.Ed448PrivateKey.from_private_bytes", "public_key", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/ed448.Ed448PublicKey", "from_public_bytes", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/rsa", "RSAPrivateNumbers", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/rsa", "RSAPublicNumbers", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/rsa", "rsa_crt_dmp1", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/rsa", "rsa_crt_dmq1", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/rsa", "rsa_crt_iqmp", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/rsa", "rsa_recover_prime_factors", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/rsa.RSAPrivateNumbers", "private_key", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/rsa.RSAPublicNumbers", "public_key", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/utils", "decode_dss_signature", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/asymmetric/utils", "encode_dss_signature", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/serialization", "NoEncryption", 1).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/serialization", "load_pem_private_key", 4).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/serialization", "load_pem_public_key", 4).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "cryptography/hazmat/primitives/serialization", "load_ssh_public_key", 4).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "json.loads", "get", 5).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "urllib", "HTTPSHandler", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "urllib", "Request", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "urllib", "build_opener", 2).
+pkg_open_at(pypi, "pyjwt", "2.15.1", "urllib.build_opener", "open", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:1010", 1).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:1011", 1).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:1018", 1).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:777", 1).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:966", 1).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:967", 1).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:993", 1).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:994", 1).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:121", 5).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:129", 5).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:137", 5).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:169", 4).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:33", 5).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:38", 5).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:42", 5).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:83", 5).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:151", 3).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:155", 3).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:175", 3).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:206", 3).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:220", 3).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:256", 3).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:261", 3).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:265", 3).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:136", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:149", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:245", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:263", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:267", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/jwk_set_cache.py:39", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/jwk_set_cache.py:46", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:143", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:186", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:204", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:223", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:313", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/utils.py:18", 2).
+pkg_unplaced_at(pypi, "pyjwt", "2.15.1", "jwt/utils.py:59", 1).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/algorithms.py:HMACAlgorithm._is_der_key", 1).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:PyJWK.__init__", 9).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:PyJWK.from_dict", 5).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:PyJWKSet.__init__", 4).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jwk.py:PyJWKSet.from_dict", 8).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:PyJWS._load", 6).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:PyJWS._verify_signature", 3).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jws.py:PyJWS.decode_complete", 3).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:PyJWT._get_sig_options", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:PyJWT._merge_options", 4).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:PyJWT._validate_claims", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/api_jwt.py:PyJWT.decode_complete", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/jwk_set_cache.py:JWKSetCache.is_expired", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:PyJWKClient.fetch_data", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:PyJWKClient.get_jwk_set", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:PyJWKClient.get_signing_key", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/jwks_client.py:PyJWKClient.get_signing_keys", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/utils.py:base64url_decode", 5).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/utils.py:der_to_raw_signature", 1).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/utils.py:force_bytes", 11).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/utils.py:from_base64url_uint", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/utils.py:number_to_bytes", 2).
+pkg_via(pypi, "pyjwt", "2.15.1", "jwt/utils.py:raw_to_der_signature", 1).
+pkg_load_effect(pypi, "pyjwt", "2.15.1", env_read).
+pkg_load_effect(pypi, "pyjwt", "2.15.1", os_info).
+pkg_load_effect(pypi, "pyjwt", "2.15.1", stdout).

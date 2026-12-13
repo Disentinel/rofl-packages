@@ -1,0 +1,68 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of python-dateutil 4.0.0 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "dateutil/parser", "parser", clock).
+api_effect(python, "dateutil/parser", "parserinfo", clock).
+api_none(python, "dateutil/parser", "ParserError").
+api_none(python, "dateutil/parser", "UnknownTimezoneWarning").
+api_none(python, "dateutil/parser", "isoparser").
+api_none(python, "dateutil/parser.isoparser", "parse_tzstr").
+api_none(python, "dateutil/parser.parserinfo", "ampm").
+api_none(python, "dateutil/parser.parserinfo", "convertyear").
+api_none(python, "dateutil/parser.parserinfo", "hms").
+api_none(python, "dateutil/parser.parserinfo", "jump").
+api_none(python, "dateutil/parser.parserinfo", "month").
+api_none(python, "dateutil/parser.parserinfo", "pertain").
+api_none(python, "dateutil/parser.parserinfo", "utczone").
+api_none(python, "dateutil/parser.parserinfo", "validate").
+api_none(python, "dateutil/parser.parserinfo", "weekday").
+api_none(python, "dateutil/parser/isoparser", "isoparser").
+api_none(python, "dateutil/parser/isoparser.isoparser", "parse_tzstr").
+api_none(python, "dateutil/relativedelta", "weekday").
+api_none(python, "dateutil/relativedelta.relativedelta", "normalized").
+api_none(python, "dateutil/relativedelta.relativedelta", "weeks").
+api_none(python, "dateutil/rrule", "weekday").
+api_none(python, "dateutil/rrule", "weekdaybase").
+api_none(python, "dateutil/rrule.rrule", "after").
+api_none(python, "dateutil/rrule.rrule", "before").
+api_none(python, "dateutil/rrule.rrule", "count").
+api_none(python, "dateutil/rrule.rrule", "xafter").
+api_none(python, "dateutil/rrule.rrulebase", "after").
+api_none(python, "dateutil/rrule.rrulebase", "before").
+api_none(python, "dateutil/rrule.rrulebase", "count").
+api_none(python, "dateutil/rrule.rrulebase", "xafter").
+api_none(python, "dateutil/rrule.rruleset", "after").
+api_none(python, "dateutil/rrule.rruleset", "before").
+api_none(python, "dateutil/rrule.rruleset", "count").
+api_none(python, "dateutil/rrule.rruleset", "xafter").
+api_none(python, "dateutil/tz", "DeprecatedTzFormatWarning").
+api_none(python, "dateutil/tz/tz", "DeprecatedTzKeyWarning").
+api_none(python, "dateutil/tz/tz", "tzlocal").
+api_none(python, "dateutil/tz/tz", "tzoffset").
+api_none(python, "dateutil/tz/tz", "tzrangebase").
+api_none(python, "dateutil/tz/tz.tzfile", "dst").
+api_none(python, "dateutil/tz/tz.tzfile", "is_ambiguous").
+api_none(python, "dateutil/tz/tz.tzfile", "key").
+api_none(python, "dateutil/tz/tz.tzfile", "tzname").
+api_none(python, "dateutil/tz/tz.tzfile", "utcoffset").
+api_none(python, "dateutil/tz/tz.tzoffset", "dst").
+api_none(python, "dateutil/tz/tz.tzoffset", "fromutc").
+api_none(python, "dateutil/tz/tz.tzoffset", "is_ambiguous").
+api_none(python, "dateutil/tz/tz.tzoffset", "tzname").
+api_none(python, "dateutil/tz/tz.tzoffset", "utcoffset").
+api_none(python, "dateutil/tz/tz.tzutc", "dst").
+api_none(python, "dateutil/tz/tz.tzutc", "fromutc").
+api_none(python, "dateutil/tz/tz.tzutc", "is_ambiguous").
+api_none(python, "dateutil/tz/tz.tzutc", "tzname").
+api_none(python, "dateutil/tz/tz.tzutc", "utcoffset").
+api_none(python, "dateutil/tz/tz.tzwin", "display").
+api_none(python, "dateutil/tz/tz.tzwinlocal", "display").
+api_none(python, "dateutil/tz/win", "tzrangebase").
+api_none(python, "dateutil/tz/win", "tzwinbase").
+api_none(python, "dateutil/tz/win.tzwin", "display").
+api_none(python, "dateutil/tz/win.tzwinbase", "display").
+api_none(python, "dateutil/tz/win.tzwinlocal", "display").
+api_none(python, "dateutil/utils", "within_delta").
+api_none(python, "dateutil/zoneinfo/rebuild", "RebuildDeprecationWarning").

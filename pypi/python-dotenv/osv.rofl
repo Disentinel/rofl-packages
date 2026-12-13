@@ -1,0 +1,13 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "python-dotenv", "1.2.4", 2, 20261213).
+advisory(pypi, "python-dotenv", "GHSA-mf9w-mj56-hr94", moderate, "python-dotenv: Symlink following in set_key allows arbitrary file overwrite via cross-device rename fallback").
+advisory_alias("GHSA-mf9w-mj56-hr94", "CVE-2026-28684").
+advisory_alias("GHSA-mf9w-mj56-hr94", "PYSEC-2026-2270").
+advisory_range("GHSA-mf9w-mj56-hr94", "python-dotenv", "0", "1.2.2").
+advisory(pypi, "python-dotenv", "PYSEC-2026-2270", unrated, "python-dotenv reads key-value pairs from a .env file and can set them as environment variables. Prior to version 1.2.2, `set_key()` and `unset_key()` in python-dotenv follow symbolic links when rewrit").
+advisory_alias("PYSEC-2026-2270", "CVE-2026-28684").
+advisory_alias("PYSEC-2026-2270", "GHSA-mf9w-mj56-hr94").
+advisory_range("PYSEC-2026-2270", "python-dotenv", "0", "1.2.2").

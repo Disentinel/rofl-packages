@@ -1,0 +1,25 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of digest 0.11.3 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "digest::CtOutput", "as_bytes").
+api_none(rust, "digest::CtOutput", "fmt").
+api_none(rust, "digest::CtOutput", "from").
+api_none(rust, "digest::CtOutput", "into_bytes").
+api_none(rust, "digest::CtOutput", "new").
+api_none(rust, "digest::InvalidBufferSize", "fmt").
+api_none(rust, "digest::InvalidOutputSize", "fmt").
+api_none(rust, "digest::MacError", "fmt").
+api_none(rust, "digest::Update", "chain").
+api_none(rust, "digest::XofFixedWrapper", "clone").
+api_none(rust, "digest::XofFixedWrapper", "default").
+api_none(rust, "digest::XofFixedWrapper", "finalize_xof").
+api_none(rust, "digest::XofFixedWrapper", "finalize_xof_reset").
+api_none(rust, "digest::XofFixedWrapper", "fmt").
+api_none(rust, "digest::XofFixedWrapper", "update").
+api_none(rust, "digest::XofReader", "read_boxed").
+api_none(rust, "digest::block_api::CtOutWrapper", "clone").
+api_none(rust, "digest::block_api::CtOutWrapper", "reset").
+api_none(rust, "digest::block_api::CtOutWrapper", "update_blocks").
+api_none(rust, "digest::dev", "feed_rand_16mib").

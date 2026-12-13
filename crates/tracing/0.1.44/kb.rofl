@@ -1,0 +1,65 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read tracing 0.1.44:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "tracing", "0.1.44", "tracing", 84, 29, 20261213).
+pkg_depends(crates, "tracing", "0.1.44", "log").
+pkg_depends(crates, "tracing", "0.1.44", "pin-project-lite").
+pkg_depends(crates, "tracing", "0.1.44", "tracing-attributes").
+pkg_depends(crates, "tracing", "0.1.44", "tracing-core").
+pkg_dep_as(crates, "tracing", "log", "log").
+pkg_dep_as(crates, "tracing", "pin-project-lite", "pin_project_lite").
+pkg_dep_as(crates, "tracing", "tracing-attributes", "tracing_attributes").
+pkg_dep_as(crates, "tracing", "tracing-core", "tracing_core").
+pkg_derived_with(crates, "tracing", "0.1.44", "log/0.4.35/effects.rofl").
+pkg_derived_with(crates, "tracing", "0.1.44", "pin-project-lite/0.2.19/effects.rofl").
+pkg_derived_with(crates, "tracing", "0.1.44", "tracing-core/0.1.37/effects.rofl").
+pkg_open_at(crates, "tracing", "0.1.44", "", "if_log_enabled!", 4).
+pkg_open_at(crates, "tracing", "0.1.44", "", "level_to_log!", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "args", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "as_field", 4).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "build", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "builder", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "callsite", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "clone_span", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "current_span", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "enabled", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "finish", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "get_default", 10).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "into_inner", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "is_always", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "is_empty", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "level", 4).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "module_path", 3).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "new", 3).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "project", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "read", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "set_default", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "set_global_default", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "target", 4).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "try_close", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "value_set", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "?", "with_default", 1).
+pkg_open_at(crates, "tracing", "0.1.44", "self", "project", 2).
+pkg_open_at(crates, "tracing", "0.1.44", "self", "project_ref", 1).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Inner::clone", 3).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Inner::follows_from", 2).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Inner::id", 2).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Inner::new", 2).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Inner::record", 2).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::child_of_with", 2).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::current", 4).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::do_enter", 4).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::do_exit", 3).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::enter", 4).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::field", 5).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::log", 5).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::make_with", 6).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::new_root_with", 2).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::new_with", 2).
+pkg_via(crates, "tracing", "0.1.44", "tracing::span::Span::record_all", 2).

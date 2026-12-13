@@ -1,0 +1,54 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read synstructure 0.14.0:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "synstructure", "0.14.0", "synstructure", 48, 29, 20261213).
+pkg_depends(crates, "synstructure", "0.14.0", "proc-macro2").
+pkg_depends(crates, "synstructure", "0.14.0", "quote").
+pkg_depends(crates, "synstructure", "0.14.0", "syn").
+pkg_dep_as(crates, "synstructure", "proc-macro2", "proc_macro2").
+pkg_dep_as(crates, "synstructure", "quote", "quote").
+pkg_dep_as(crates, "synstructure", "syn", "syn").
+pkg_derived_with(crates, "synstructure", "0.14.0", "proc-macro2/1.0.107/effects.rofl").
+pkg_derived_with(crates, "synstructure", "0.14.0", "quote/1.0.47/effects.rofl").
+pkg_derived_with(crates, "synstructure", "0.14.0", "syn/3.0.10/effects.rofl").
+pkg_open_at(crates, "synstructure", "0.14.0", "", "quote!", 12).
+pkg_open_at(crates, "synstructure", "0.14.0", "", "quote_spanned!", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "?", "clone", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "?", "expect", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "?", "into_token_stream", 4).
+pkg_open_at(crates, "synstructure", "0.14.0", "?", "surround", 3).
+pkg_open_at(crates, "synstructure", "0.14.0", "?", "to_compile_error", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "?", "to_tokens", 8).
+pkg_open_at(crates, "synstructure", "0.14.0", "Error", "new_spanned", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "Parser", "parse2", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "TypeParamBound", "Trait", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "WherePredicate", "Type", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "punctuated::Pair", "End", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::Error", "new_spanned", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::TypeParamBound", "Trait", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::WherePredicate", "Type", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::parse::Parser", "parse2", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::punctuated::Pair", "End", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::token", "Brace", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::token", "Paren", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::token::Brace", "default", 2).
+pkg_open_at(crates, "synstructure", "0.14.0", "syn::token::Paren", "default", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "token", "Brace", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "token", "Paren", 1).
+pkg_open_at(crates, "synstructure", "0.14.0", "token::Brace", "default", 2).
+pkg_open_at(crates, "synstructure", "0.14.0", "token::Paren", "default", 1).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::BindingInfo::pat", 1).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::Result::into_result", 1).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::Structure::gen_impl_parse", 1).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::Structure::impl_internal", 4).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::Structure::try_new", 1).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::VariantInfo::each", 1).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::VariantInfo::fold", 1).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::VariantInfo::new", 1).
+pkg_via(crates, "synstructure", "0.14.0", "synstructure::VariantInfo::pat", 3).

@@ -1,0 +1,93 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read filelock 4.5.3:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "filelock", "4.5.3", "filelock-4.5.3-py3-none-any.whl", 523, 299, 20261213).
+pkg_module(pypi, "filelock", "4.5.3", "filelock").
+pkg_module(pypi, "filelock", "4.5.3", "filelock/asyncio").
+pkg_module(pypi, "filelock", "4.5.3", "filelock/version").
+pkg_open_at(pypi, "filelock", "4.5.3", "concurrent/futures", "Future", 2).
+pkg_open_at(pypi, "filelock", "4.5.3", "concurrent/futures", "ThreadPoolExecutor", 2).
+pkg_open_at(pypi, "filelock", "4.5.3", "concurrent/futures.Future", "done", 2).
+pkg_open_at(pypi, "filelock", "4.5.3", "contextlib", "nullcontext", 17).
+pkg_open_at(pypi, "filelock", "4.5.3", "inspect", "currentframe", 17).
+pkg_open_at(pypi, "filelock", "4.5.3", "os", "close", 6).
+pkg_open_at(pypi, "filelock", "4.5.3", "os", "fspath", 22).
+pkg_open_at(pypi, "filelock", "4.5.3", "os", "strerror", 3).
+pkg_open_at(pypi, "filelock", "4.5.3", "pending", "done", 3).
+pkg_unplaced_at(pypi, "filelock", "4.5.3", "filelock/_async_lock/_lock.py:169", 12).
+pkg_unplaced_at(pypi, "filelock", "4.5.3", "filelock/_async_lock/_release.py:113", 12).
+pkg_unplaced_at(pypi, "filelock", "4.5.3", "filelock/_core/_lock.py:133", 14).
+pkg_unplaced_at(pypi, "filelock", "4.5.3", "filelock/_native/_unix.py:449", 3).
+pkg_unplaced_at(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_async.py:79", 1).
+pkg_unplaced_at(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_lock.py:257", 1).
+pkg_unplaced_at(pypi, "filelock", "4.5.3", "filelock/_sqlite/_async.py:58", 1).
+pkg_unplaced_at(pypi, "filelock", "4.5.3", "filelock/_sqlite/_lock.py:145", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_async_lock/_lock.py:BaseAsyncFileLock._acquire_with_admission", 12).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_async_lock/_release.py:AsyncRelease._release_serialized", 12).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_async_lock/_transitions.py:AsyncTransitionGate._leave", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_async_lock/_transitions.py:AsyncTransitionGate._wait_for_turn", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_acquire.py:LockAcquisition._acquire_level", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_acquire.py:LockAcquisition._check_acquisition_state", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_acquire.py:LockAcquisition._raise_if_inherited", 19).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_acquire.py:LockAcquisition._resolve_lock_path", 20).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_acquire.py:LockAcquisition._transition_admission", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_acquire.py:LockAcquisition._undo_in_flight_acquire", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_fork.py:ensure_current_process", 58).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_fork.py:fork_transition", 4).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_fork.py:register_fork_object", 22).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_lock.py:BaseFileLock.__init__", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_release.py:LockRelease._release_current", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_release.py:LockRelease._release_thread_holds", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_release.py:LockRelease._retry_interrupted_release", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_release.py:LockRelease.release", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_settings.py:resolve_lifetime", 19).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_settings.py:resolve_poll_interval", 34).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_settings.py:resolve_timeout", 15).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_settings.py:seconds", 23).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_state.py:FileLockContext.acquire_wait", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_core/_state.py:on_this_stack", 17).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_identity/_process.py:owner_is_current_process", 7).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_native/_unix.py:UnixFileLock._soft_fallback_for_path", 6).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_native/_unix.py:UnixFileLock._soft_marker", 6).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_native/_windows.py:lock_fd_nonblocking", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_native/_windows.py:unlock_fd", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_exclusive/_lock.py:SoftFileLock._holder_content", 6).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_exclusive/_marker.py:MarkerSoftFileLock._read_owner", 12).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_async.py:AsyncSoftReadWriteLock._acquire", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_async.py:AsyncSoftReadWriteLock._raise_if_unusable", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_async.py:AsyncSoftReadWriteLock.acquire_read", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_async.py:AsyncSoftReadWriteLock.acquire_write", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_heartbeat.py:validate_intervals", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_lock.py:SoftReadWriteLock.__init__", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_lock.py:SoftReadWriteLock._acquire", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_lock.py:SoftReadWriteLock._release", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_lock.py:SoftReadWriteLock.acquire_read", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_lock.py:SoftReadWriteLock.acquire_write", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_lock.py:SoftReadWriteLock.release", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_read_write/_storage.py:OsFiles.__init__", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_strict/_directories.py:open_claim_directory", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_strict/_directories.py:pin_claim_directory", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_strict/_publication.py:unlink_in_directory", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_strict/_release.py:TimedReleaseLock._release_with_timeout", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_strict/_release.py:_release_timeout", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_strict/_scan.py:read_existing_claims", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_soft/_strict/_sentinel.py:inspect_lock_path", 3).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_async.py:AsyncReadWriteLock._acquire", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_async.py:AsyncReadWriteLock._raise_if_unusable", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_async.py:AsyncReadWriteLock.acquire_read", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_async.py:AsyncReadWriteLock.acquire_write", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_connection.py:ForkSafeConnection.close", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_lock.py:ReadWriteLock.__init__", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_lock.py:ReadWriteLock._acquire", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_lock.py:ReadWriteLock._release", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_lock.py:ReadWriteLock.acquire_read", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_lock.py:ReadWriteLock.acquire_write", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_lock.py:ReadWriteLock.release", 2).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_transactions.py:DatabaseTransaction.__init__", 1).
+pkg_via(pypi, "filelock", "4.5.3", "filelock/_sqlite/_transactions.py:DatabaseTransaction._open_waiting", 1).
+pkg_load_effect(pypi, "filelock", "4.5.3", stderr).

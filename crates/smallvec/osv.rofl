@@ -1,0 +1,57 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "smallvec", "1.16.6", 11, 20261213).
+advisory(crates, "smallvec", "GHSA-43w2-9j62-hq99", "critical", "Buffer overflow in SmallVec::insert_many").
+advisory_alias("GHSA-43w2-9j62-hq99", "CVE-2021-25900").
+advisory_alias("GHSA-43w2-9j62-hq99", "RUSTSEC-2021-0003").
+advisory_range("GHSA-43w2-9j62-hq99", "smallvec", "0.6.3", "0.6.14").
+advisory_range("GHSA-43w2-9j62-hq99", "smallvec", "1.0.0", "1.6.1").
+advisory(crates, "smallvec", "GHSA-55m5-whcv-c49c", "high", "Use of Uninitialized Resource in smallvec").
+advisory_alias("GHSA-55m5-whcv-c49c", "CVE-2018-25023").
+advisory_alias("GHSA-55m5-whcv-c49c", "GHSA-66p5-j55p-32r9").
+advisory_alias("GHSA-55m5-whcv-c49c", "RUSTSEC-2018-0018").
+advisory_range("GHSA-55m5-whcv-c49c", "smallvec", "0", "0.6.13").
+advisory(crates, "smallvec", "GHSA-66p5-j55p-32r9", "moderate", "smallvec creates uninitialized value of any type").
+advisory_alias("GHSA-66p5-j55p-32r9", "CVE-2018-25023").
+advisory_alias("GHSA-66p5-j55p-32r9", "GHSA-55m5-whcv-c49c").
+advisory_alias("GHSA-66p5-j55p-32r9", "RUSTSEC-2018-0018").
+advisory_range("GHSA-66p5-j55p-32r9", "smallvec", "0", "0.6.13").
+advisory(crates, "smallvec", "GHSA-69gw-hgj3-45m7", "critical", "Memory corruption in smallvec").
+advisory_alias("GHSA-69gw-hgj3-45m7", "CVE-2019-15554").
+advisory_alias("GHSA-69gw-hgj3-45m7", "RUSTSEC-2019-0012").
+advisory_range("GHSA-69gw-hgj3-45m7", "smallvec", "0.6.3", "0.6.10").
+advisory(crates, "smallvec", "GHSA-mm7v-vpv8-xfc3", "critical", "Double free in smallvec").
+advisory_alias("GHSA-mm7v-vpv8-xfc3", "CVE-2019-15551").
+advisory_alias("GHSA-mm7v-vpv8-xfc3", "RUSTSEC-2019-0009").
+advisory_range("GHSA-mm7v-vpv8-xfc3", "smallvec", "0.6.5", "0.6.10").
+advisory(crates, "smallvec", "GHSA-rxr4-x558-x7hw", "critical", "Double free in smallvec").
+advisory_alias("GHSA-rxr4-x558-x7hw", "CVE-2018-20991").
+advisory_alias("GHSA-rxr4-x558-x7hw", "RUSTSEC-2018-0003").
+advisory_range("GHSA-rxr4-x558-x7hw", "smallvec", "0.3.2", "0.6.3").
+advisory(crates, "smallvec", "RUSTSEC-2018-0003", "unrated", "Possible double free during unwinding in SmallVec::insert_many").
+advisory_alias("RUSTSEC-2018-0003", "CVE-2018-20991").
+advisory_alias("RUSTSEC-2018-0003", "GHSA-rxr4-x558-x7hw").
+advisory_range("RUSTSEC-2018-0003", "smallvec", "0.3.2", "0.3.4").
+advisory_range("RUSTSEC-2018-0003", "smallvec", "0.4.0-0", "0.4.5").
+advisory_range("RUSTSEC-2018-0003", "smallvec", "0.5.0-0", "0.5.1").
+advisory_range("RUSTSEC-2018-0003", "smallvec", "0.6.0-0", "0.6.3").
+advisory(crates, "smallvec", "RUSTSEC-2018-0018", "unrated", "smallvec creates uninitialized value of any type").
+advisory_alias("RUSTSEC-2018-0018", "CVE-2018-25023").
+advisory_alias("RUSTSEC-2018-0018", "GHSA-55m5-whcv-c49c").
+advisory_alias("RUSTSEC-2018-0018", "GHSA-66p5-j55p-32r9").
+advisory_range("RUSTSEC-2018-0018", "smallvec", "0.0.0-0", "0.6.13").
+advisory(crates, "smallvec", "RUSTSEC-2019-0009", "unrated", "Double-free and use-after-free in SmallVec::grow()").
+advisory_alias("RUSTSEC-2019-0009", "CVE-2019-15551").
+advisory_alias("RUSTSEC-2019-0009", "GHSA-mm7v-vpv8-xfc3").
+advisory_range("RUSTSEC-2019-0009", "smallvec", "0.6.5", "0.6.10").
+advisory(crates, "smallvec", "RUSTSEC-2019-0012", "unrated", "Memory corruption in SmallVec::grow()").
+advisory_alias("RUSTSEC-2019-0012", "CVE-2019-15554").
+advisory_alias("RUSTSEC-2019-0012", "GHSA-69gw-hgj3-45m7").
+advisory_range("RUSTSEC-2019-0012", "smallvec", "0.6.3", "0.6.10").
+advisory(crates, "smallvec", "RUSTSEC-2021-0003", "unrated", "Buffer overflow in SmallVec::insert_many").
+advisory_alias("RUSTSEC-2021-0003", "CVE-2021-25900").
+advisory_alias("RUSTSEC-2021-0003", "GHSA-43w2-9j62-hq99").
+advisory_range("RUSTSEC-2021-0003", "smallvec", "0.6.3", "0.6.14").
+advisory_range("RUSTSEC-2021-0003", "smallvec", "1.0.0", "1.6.1").

@@ -1,0 +1,69 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "numpy", "2.5.5", 16, 20261213).
+advisory(pypi, "numpy", "GHSA-2fc2-6r4j-p65h", high, "Numpy arbitrary file write via symlink attack").
+advisory_alias("GHSA-2fc2-6r4j-p65h", "CVE-2014-1859").
+advisory_alias("GHSA-2fc2-6r4j-p65h", "PYSEC-2018-34").
+advisory_range("GHSA-2fc2-6r4j-p65h", "numpy", "0", "1.8.1").
+advisory(pypi, "numpy", "GHSA-5545-2q6w-2gh6", high, "NumPy NULL Pointer Dereference").
+advisory_alias("GHSA-5545-2q6w-2gh6", "CVE-2021-41495").
+advisory_alias("GHSA-5545-2q6w-2gh6", "PYSEC-2021-856").
+advisory_range("GHSA-5545-2q6w-2gh6", "numpy", "0", "1.19").
+advisory(pypi, "numpy", "GHSA-6p56-wp2h-9hxr", moderate, "NumPy Buffer Overflow (Disputed)").
+advisory_alias("GHSA-6p56-wp2h-9hxr", "CVE-2021-33430").
+advisory_alias("GHSA-6p56-wp2h-9hxr", "PYSEC-2021-854").
+advisory_range("GHSA-6p56-wp2h-9hxr", "numpy", "1.9.0", "1.21").
+advisory(pypi, "numpy", "GHSA-9fq2-x9r6-wfmf", critical, "Numpy Deserialization of Untrusted Data").
+advisory_alias("GHSA-9fq2-x9r6-wfmf", "CVE-2019-6446").
+advisory_alias("GHSA-9fq2-x9r6-wfmf", "PYSEC-2019-108").
+advisory_range("GHSA-9fq2-x9r6-wfmf", "numpy", "0", "1.16.3").
+advisory(pypi, "numpy", "GHSA-cw6w-4rcx-xphc", high, "Arbitrary file write in NumPy").
+advisory_alias("GHSA-cw6w-4rcx-xphc", "CVE-2014-1858").
+advisory_alias("GHSA-cw6w-4rcx-xphc", "PYSEC-2018-33").
+advisory_range("GHSA-cw6w-4rcx-xphc", "numpy", "0", "1.8.1").
+advisory(pypi, "numpy", "GHSA-f7c7-j99h-c22f", moderate, "Buffer Copy without Checking Size of Input in NumPy").
+advisory_alias("GHSA-f7c7-j99h-c22f", "CVE-2021-41496").
+advisory_alias("GHSA-f7c7-j99h-c22f", "PYSEC-2021-857").
+advisory_range("GHSA-f7c7-j99h-c22f", "numpy", "0", "1.19").
+advisory(pypi, "numpy", "GHSA-fpfv-jqm9-f5jm", moderate, "Incorrect Comparison in NumPy").
+advisory_alias("GHSA-fpfv-jqm9-f5jm", "CVE-2021-34141").
+advisory_alias("GHSA-fpfv-jqm9-f5jm", "PYSEC-2021-855").
+advisory_range("GHSA-fpfv-jqm9-f5jm", "numpy", "0", "1.22").
+advisory(pypi, "numpy", "GHSA-frgw-fgh6-9g52", high, "Numpy missing input validation").
+advisory_alias("GHSA-frgw-fgh6-9g52", "CVE-2017-12852").
+advisory_alias("GHSA-frgw-fgh6-9g52", "PYSEC-2017-1").
+advisory_range("GHSA-frgw-fgh6-9g52", "numpy", "0", "1.13.3").
+advisory(pypi, "numpy", "PYSEC-2017-1", unrated, "The numpy.pad function in Numpy 1.13.1 and older versions is missing input validation. An empty list or ndarray will stick into an infinite loop, which can allow attackers to cause a DoS attack.").
+advisory_alias("PYSEC-2017-1", "CVE-2017-12852").
+advisory_alias("PYSEC-2017-1", "GHSA-frgw-fgh6-9g52").
+advisory_range("PYSEC-2017-1", "numpy", "0", "1.13.3").
+advisory(pypi, "numpy", "PYSEC-2018-33", unrated, "__init__.py in f2py in NumPy before 1.8.1 allows local users to write to arbitrary files via a symlink attack on a temporary file.").
+advisory_alias("PYSEC-2018-33", "CVE-2014-1858").
+advisory_alias("PYSEC-2018-33", "GHSA-cw6w-4rcx-xphc").
+advisory_range("PYSEC-2018-33", "numpy", "0", "1.8.1").
+advisory(pypi, "numpy", "PYSEC-2018-34", unrated, "(1) core/tests/test_memmap.py, (2) core/tests/test_multiarray.py, (3) f2py/f2py2e.py, and (4) lib/tests/test_io.py in NumPy before 1.8.1 allow local users to write to arbitrary files via a symlink att").
+advisory_alias("PYSEC-2018-34", "CVE-2014-1859").
+advisory_alias("PYSEC-2018-34", "GHSA-2fc2-6r4j-p65h").
+advisory_range("PYSEC-2018-34", "numpy", "0", "1.8.1").
+advisory(pypi, "numpy", "PYSEC-2019-108", unrated, "** DISPUTED **   An issue was discovered in NumPy 1.16.0 and earlier. It uses the pickle Python module unsafely, which allows remote attackers to execute arbitrary code via a crafted serialized object").
+advisory_alias("PYSEC-2019-108", "CVE-2019-6446").
+advisory_alias("PYSEC-2019-108", "GHSA-9fq2-x9r6-wfmf").
+advisory_range("PYSEC-2019-108", "numpy", "0", "1.16.1").
+advisory(pypi, "numpy", "PYSEC-2021-854", unrated, "A Buffer Overflow vulnerability exists in NumPy 1.9.x in the PyArray_NewFromDescr_int function of ctors.c when specifying arrays of large dimensions (over 32) from Python code, which could let a malic").
+advisory_alias("PYSEC-2021-854", "CVE-2021-33430").
+advisory_alias("PYSEC-2021-854", "GHSA-6p56-wp2h-9hxr").
+advisory_range("PYSEC-2021-854", "numpy", "1.9.0", "1.10.0").
+advisory(pypi, "numpy", "PYSEC-2021-855", unrated, "Incomplete string comparison in the numpy.core component in NumPy1.9.x, which allows attackers to fail the APIs via constructing specific string objects.").
+advisory_alias("PYSEC-2021-855", "CVE-2021-34141").
+advisory_alias("PYSEC-2021-855", "GHSA-fpfv-jqm9-f5jm").
+advisory_range("PYSEC-2021-855", "numpy", "1.9.0", "1.10.0").
+advisory(pypi, "numpy", "PYSEC-2021-856", unrated, "Null Pointer Dereference vulnerability exists in numpy.sort in NumPy &lt and 1.19 in the PyArray_DescrNew function due to missing return-value validation, which allows attackers to conduct DoS attacks").
+advisory_alias("PYSEC-2021-856", "CVE-2021-41495").
+advisory_alias("PYSEC-2021-856", "GHSA-5545-2q6w-2gh6").
+advisory_range("PYSEC-2021-856", "numpy", "0", "1.19.1").
+advisory(pypi, "numpy", "PYSEC-2021-857", unrated, "Buffer overflow in the array_from_pyobj function of fortranobject.c in NumPy < 1.19, which allows attackers to conduct a Denial of Service attacks by carefully constructing an array with negative valu").
+advisory_alias("PYSEC-2021-857", "CVE-2021-41496").
+advisory_alias("PYSEC-2021-857", "GHSA-f7c7-j99h-c22f").
+advisory_range("PYSEC-2021-857", "numpy", "0", "1.19.0").

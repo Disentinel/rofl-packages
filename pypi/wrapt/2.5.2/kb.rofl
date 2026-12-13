@@ -1,0 +1,60 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read wrapt 2.5.2:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "wrapt", "2.5.2", "wrapt-2.5.2-py3-none-any.whl", 130, 75, 20261213).
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/arguments").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/caching").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/decorators").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/doc").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/exceptions").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/importer").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/patches").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/proxies").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/signature").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/synchronization").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/weakrefs").
+pkg_module(pypi, "wrapt", "2.5.2", "wrapt/wrappers").
+pkg_open_at(pypi, "wrapt", "2.5.2", "importlib", "entry_points", 2).
+pkg_open_at(pypi, "wrapt", "2.5.2", "importlib", "import_module", 2).
+pkg_open_at(pypi, "wrapt", "2.5.2", "importlib.entry_points", "get", 2).
+pkg_open_at(pypi, "wrapt", "2.5.2", "importlib/util", "find_spec", 2).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "Parameter", 2).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "Signature", 2).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "getmro", 4).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "isasyncgenfunction", 4).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "isbuiltin", 8).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "isclass", 12).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "iscoroutinefunction", 4).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "isfunction", 8).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "isgeneratorfunction", 4).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "ismethod", 8).
+pkg_open_at(pypi, "wrapt", "2.5.2", "inspect", "ismodule", 2).
+pkg_open_at(pypi, "wrapt", "2.5.2", "sys", "get", 3).
+pkg_open_at(pypi, "wrapt", "2.5.2", "sys", "insert", 3).
+pkg_open_at(pypi, "wrapt", "2.5.2", "vars", "get", 2).
+pkg_unplaced_at(pypi, "wrapt", "2.5.2", "wrapt/caching.py:234", 2).
+pkg_unplaced_at(pypi, "wrapt", "2.5.2", "wrapt/patches.py:223", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/decorators.py:decorator", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/decorators.py:decorator._build", 4).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/doc.py:with_doc._decorator", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/importer.py:register_post_import_hook", 4).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/patches.py:resolve_owner", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/patches.py:resolve_path", 8).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/patches.py:resolve_path.lookup_attribute", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/patches.py:unwrap_object", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/patches.py:wrap_function_wrapper", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/patches.py:wrap_object", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/signature.py:with_signature._decorator", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/synchronization.py:_AsyncFunctionWrapper.__init__", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/synchronization.py:_SyncFunctionWrapper.__init__", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/synchronization.py:_synchronized_is_async_callable", 4).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/synchronization.py:_synchronized_is_async_lock", 4).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/synchronization.py:mark_as_async._decorator", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/synchronization.py:mark_as_sync._decorator", 2).
+pkg_via(pypi, "wrapt", "2.5.2", "wrapt/wrappers.py:FunctionWrapper.__init__", 6).

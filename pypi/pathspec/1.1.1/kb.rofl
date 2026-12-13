@@ -1,0 +1,59 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read pathspec 1.1.1:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "pathspec", "1.1.1", "pathspec-1.1.1-py3-none-any.whl", 149, 91, 20261213).
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/backend").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/gitignore").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/pathspec").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/pattern").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/util").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/patterns").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/patterns/gitwildmatch").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/patterns/gitignore").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/patterns/gitignore/base").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/patterns/gitignore/basic").
+pkg_module(pypi, "pathspec", "1.1.1", "pathspec/patterns/gitignore/spec").
+pkg_open_at(pypi, "pathspec", "1.1.1", "AnyStr", "decode", 14).
+pkg_open_at(pypi, "pathspec", "1.1.1", "AnyStr", "endswith", 6).
+pkg_open_at(pypi, "pathspec", "1.1.1", "AnyStr", "rstrip", 6).
+pkg_open_at(pypi, "pathspec", "1.1.1", "AnyStr", "split", 6).
+pkg_open_at(pypi, "pathspec", "1.1.1", "AnyStr", "startswith", 6).
+pkg_open_at(pypi, "pathspec", "1.1.1", "os", "fspath", 2).
+pkg_open_at(pypi, "pathspec", "1.1.1", "os.fspath", "replace", 2).
+pkg_open_at(pypi, "pathspec", "1.1.1", "os.fspath", "startswith", 2).
+pkg_open_at(pypi, "pathspec", "1.1.1", "regex", "search", 11).
+pkg_open_at(pypi, "pathspec", "1.1.1", "stat", "S_ISDIR", 2).
+pkg_open_at(pypi, "pathspec", "1.1.1", "stat", "S_ISLNK", 2).
+pkg_open_at(pypi, "pathspec", "1.1.1", "stat", "S_ISREG", 2).
+pkg_open_at(pypi, "pathspec", "1.1.1", "super", "from_lines", 2).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:175", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:202", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:235", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:317", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:327", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:380", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:406", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:440", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:480", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:526", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:115", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:125", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:158", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:455", 1).
+pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:82", 1).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:PathSpec.check_files", 1).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:PathSpec.match_entries", 1).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:PathSpec.match_files", 1).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:PathSpec.match_tree_files", 1).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/patterns/gitignore/spec.py:GitIgnoreSpecPattern.pattern_to_regex", 2).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/util.py:_iter_tree_entries_next", 1).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/util.py:_iter_tree_files_next", 1).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/util.py:iter_tree_files", 2).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/util.py:match_file", 2).
+pkg_via(pypi, "pathspec", "1.1.1", "pathspec/util.py:normalize_file", 6).

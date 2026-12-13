@@ -1,0 +1,13 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "zerovec", "0.11.9", 2, 20261213).
+advisory(crates, "zerovec", "GHSA-xrv3-jmcp-374j", "moderate", "zerovec incorrectly uses `#[repr(packed)]`").
+advisory_alias("GHSA-xrv3-jmcp-374j", "RUSTSEC-2024-0347").
+advisory_range("GHSA-xrv3-jmcp-374j", "zerovec", "0.10.0", "0.10.4").
+advisory_range("GHSA-xrv3-jmcp-374j", "zerovec", "0", "0.9.7").
+advisory(crates, "zerovec", "RUSTSEC-2024-0347", "unrated", "Incorrect usage of `#[repr(packed)]`").
+advisory_alias("RUSTSEC-2024-0347", "GHSA-xrv3-jmcp-374j").
+advisory_range("RUSTSEC-2024-0347", "zerovec", "0.0.0-0", "0.9.7").
+advisory_range("RUSTSEC-2024-0347", "zerovec", "0.10.0", "0.10.4").

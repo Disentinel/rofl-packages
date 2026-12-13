@@ -1,0 +1,168 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "filelock", "4.5.2", 53, 20261213).
+advisory(pypi, "filelock", "GHSA-22wc-j8c9-7gxg", moderate, "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap").
+advisory_alias("GHSA-22wc-j8c9-7gxg", "CVE-2026-144395").
+advisory_range("GHSA-22wc-j8c9-7gxg", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-2g95-wg33-c5x2", moderate, "filelock: SoftFileLock evicts a fresh lock file whose watched age another local user's pre-dated file passed on through inode reuse").
+advisory_alias("GHSA-2g95-wg33-c5x2", "CVE-2026-112906").
+advisory_range("GHSA-2g95-wg33-c5x2", "filelock", "4.1.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-386w-3w6q-9c53", low, "FileLock on Unix lets two processes hold one lock after another user removes the lock file").
+advisory_alias("GHSA-386w-3w6q-9c53", "CVE-2026-144405").
+advisory_range("GHSA-386w-3w6q-9c53", "filelock", "3.13.2", "4.2.12").
+advisory(pypi, "filelock", "GHSA-567q-5qvw-pf92", low, "filelock: On Windows an oplock on a soft lock's marker holds SoftFileLock.acquire() past its timeout and blocks the stale break").
+advisory_alias("GHSA-567q-5qvw-pf92", "CVE-2026-112907").
+advisory_range("GHSA-567q-5qvw-pf92", "filelock", "3.22.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-57mc-wxv7-332q", low, "filelock: Read-handle oplock stalls unrelated async tasks on Windows").
+advisory_alias("GHSA-57mc-wxv7-332q", "CVE-2026-144339").
+advisory_range("GHSA-57mc-wxv7-332q", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-5qxg-3g64-7g62", low, "filelock: Shared-directory entries delay read-write locks beyond timeout").
+advisory_alias("GHSA-5qxg-3g64-7g62", "CVE-2026-144338").
+advisory_range("GHSA-5qxg-3g64-7g62", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-6627-m3xw-93mp", moderate, "filelock: StrictSoftFileLock creates its claim directories without the lock mode, so another local user with a write bit on them can end a live hold").
+advisory_alias("GHSA-6627-m3xw-93mp", "CVE-2026-112908").
+advisory_range("GHSA-6627-m3xw-93mp", "filelock", "3.30.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-69hj-f68j-2879", moderate, "filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path").
+advisory_alias("GHSA-69hj-f68j-2879", "CVE-2026-112909").
+advisory_range("GHSA-69hj-f68j-2879", "filelock", "0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-69rv-9gxw-r2jh", low, "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record").
+advisory_alias("GHSA-69rv-9gxw-r2jh", "CVE-2026-144351").
+advisory_range("GHSA-69rv-9gxw-r2jh", "filelock", "4.2.1", "4.3.0").
+advisory(pypi, "filelock", "GHSA-6hxh-7x44-pwfg", low, "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout").
+advisory_alias("GHSA-6hxh-7x44-pwfg", "CVE-2026-144389").
+advisory_range("GHSA-6hxh-7x44-pwfg", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-6w8w-m5rc-xhvp", low, "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal").
+advisory_alias("GHSA-6w8w-m5rc-xhvp", "CVE-2026-144403").
+advisory_range("GHSA-6w8w-m5rc-xhvp", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-7mx6-8qvh-pvc4", low, "filelock: Linux overflow UID can admit attacker-owned lock trees").
+advisory_alias("GHSA-7mx6-8qvh-pvc4", "CVE-2026-144382").
+advisory_range("GHSA-7mx6-8qvh-pvc4", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-8f2v-28m2-26xx", low, "filelock: Temporary-directory exhaustion can expose files through strict lock publication").
+advisory_alias("GHSA-8f2v-28m2-26xx", "CVE-2026-144388").
+advisory_range("GHSA-8f2v-28m2-26xx", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-8gxc-gmm5-cjc4", low, "filelock: Failed async release can unlock under a later holder").
+advisory_alias("GHSA-8gxc-gmm5-cjc4", "CVE-2026-144383").
+advisory_range("GHSA-8gxc-gmm5-cjc4", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-8mx5-7m5m-r77g", moderate, "filelock: WindowsFileLock ignores mode: a 0o600 lock file and the ReadWriteLock database inherit the directory ACL").
+advisory_alias("GHSA-8mx5-7m5m-r77g", "CVE-2026-112910").
+advisory_range("GHSA-8mx5-7m5m-r77g", "filelock", "3.10.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-9c4x-gm8v-wgc4", moderate, "filelock: StrictSoftFileLock and SoftReadWriteLock adopt a protocol directory another user created first, losing mutual exclusion").
+advisory_alias("GHSA-9c4x-gm8v-wgc4", "CVE-2026-112911").
+advisory_range("GHSA-9c4x-gm8v-wgc4", "filelock", "3.30.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-9j6q-wvj5-jgjg", low, "filelock: Symlink swap during SoftFileLock's writability check leaks whether a path exists and is writable by the lock taker").
+advisory_alias("GHSA-9j6q-wvj5-jgjg", "CVE-2026-112912").
+advisory_range("GHSA-9j6q-wvj5-jgjg", "filelock", "3.32.6", "4.2.1").
+advisory(pypi, "filelock", "GHSA-9vhv-jxww-xfm5", low, "filelock: ReadWriteLock on Windows acts on SQLite side files another local user places beside its database").
+advisory_alias("GHSA-9vhv-jxww-xfm5", "CVE-2026-112913").
+advisory_range("GHSA-9vhv-jxww-xfm5", "filelock", "3.20.4", "4.2.1").
+advisory(pypi, "filelock", "GHSA-c7vg-7rqj-fjhq", moderate, "filelock: Untrusted lock waits can stall release of private async locks").
+advisory_alias("GHSA-c7vg-7rqj-fjhq", "CVE-2026-144340").
+advisory_range("GHSA-c7vg-7rqj-fjhq", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-crv4-6mhj-j5jh", moderate, "filelock: SoftFileLock stale-break restore follows a swapped-in symbolic link and hard-links a file of the user running the lock into the lock directory").
+advisory_alias("GHSA-crv4-6mhj-j5jh", "CVE-2026-112914").
+advisory_range("GHSA-crv4-6mhj-j5jh", "filelock", "4.1.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-cwqr-hh33-gh44", moderate, "filelock ReadWriteLock: a crafted lock database makes every acquire stall or hang regardless of timeout").
+advisory_alias("GHSA-cwqr-hh33-gh44", "CVE-2026-112915").
+advisory_range("GHSA-cwqr-hh33-gh44", "filelock", "3.20.4", "4.2.1").
+advisory(pypi, "filelock", "GHSA-cx2x-xp53-fq3w", moderate, "filelock: Failed async lock construction disables fork resets for other locks").
+advisory_alias("GHSA-cx2x-xp53-fq3w", "CVE-2026-144335").
+advisory_range("GHSA-cx2x-xp53-fq3w", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-f37p-fqrx-f498", low, "filelock: Read-only oplock can hold strict lock acquisition past its timeout").
+advisory_alias("GHSA-f37p-fqrx-f498", "CVE-2026-144392").
+advisory_range("GHSA-f37p-fqrx-f498", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-f65c-c2qh-wf3m", low, "filelock: Planted claims delay bounded StrictSoftFileLock acquires").
+advisory_alias("GHSA-f65c-c2qh-wf3m", "CVE-2026-144333").
+advisory_range("GHSA-f65c-c2qh-wf3m", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-fff3-xpx8-wvvv", low, "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse").
+advisory_alias("GHSA-fff3-xpx8-wvvv", "CVE-2026-144394").
+advisory_range("GHSA-fff3-xpx8-wvvv", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-fj95-fr6c-h845", moderate, "filelock: SoftReadWriteLock holder refresh writes through a hard link and hangs on a named pipe that another local user renames over its record").
+advisory_alias("GHSA-fj95-fr6c-h845", "CVE-2026-112934").
+advisory_range("GHSA-fj95-fr6c-h845", "filelock", "4.0.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-fmp2-7mgr-gp5h", moderate, "filelock: Planted Windows path prevents private soft-lock recovery").
+advisory_alias("GHSA-fmp2-7mgr-gp5h", "CVE-2026-144334").
+advisory_range("GHSA-fmp2-7mgr-gp5h", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-fq56-3cx3-fjxp", moderate, "filelock: SoftFileLock stale-lock break removes a live lock file on a reused inode number and admits two holders").
+advisory_alias("GHSA-fq56-3cx3-fjxp", "CVE-2026-112935").
+advisory_range("GHSA-fq56-3cx3-fjxp", "filelock", "3.22.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-gqj6-5294-r46r", low, "filelock: Strict soft lock can chmod unrelated directory").
+advisory_alias("GHSA-gqj6-5294-r46r", "CVE-2026-144381").
+advisory_range("GHSA-gqj6-5294-r46r", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-gvhc-qmqx-22pq", low, "filelock: SoftFileLock recovery can admit two holders through a live break name").
+advisory_alias("GHSA-gvhc-qmqx-22pq", "CVE-2026-144350").
+advisory_range("GHSA-gvhc-qmqx-22pq", "filelock", "4.2.1", "4.3.0").
+advisory(pypi, "filelock", "GHSA-h4mc-mqxc-5vrm", low, "filelock: Soft locks admit overlapping holders with a foreign procfs mount").
+advisory_alias("GHSA-h4mc-mqxc-5vrm", "CVE-2026-144384").
+advisory_range("GHSA-h4mc-mqxc-5vrm", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-hjx8-83j4-9x3q", low, "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal").
+advisory_alias("GHSA-hjx8-83j4-9x3q", "CVE-2026-144353").
+advisory_range("GHSA-hjx8-83j4-9x3q", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-j77v-qg7h-37qr", low, "filelock: SoftReadWriteLock timeout overrun on growing generation log").
+advisory_alias("GHSA-j77v-qg7h-37qr", "CVE-2026-144387").
+advisory_range("GHSA-j77v-qg7h-37qr", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-j8f7-rjxc-mr56", moderate, "filelock: ReadWriteLock follows a symlink at the lock path into SQLite").
+advisory_alias("GHSA-j8f7-rjxc-mr56", "CVE-2026-112936").
+advisory_range("GHSA-j8f7-rjxc-mr56", "filelock", "3.20.4", "4.0.9").
+advisory(pypi, "filelock", "GHSA-jcf5-mpj4-xfg8", moderate, "filelock: ReadWriteLock can remove unrelated empty directories").
+advisory_alias("GHSA-jcf5-mpj4-xfg8", "CVE-2026-144349").
+advisory_range("GHSA-jcf5-mpj4-xfg8", "filelock", "4.2.1", "4.3.0").
+advisory(pypi, "filelock", "GHSA-jcqr-c9r9-vgjh", low, "filelock: Read-only local account can stall strict lock acquisition on Windows").
+advisory_alias("GHSA-jcqr-c9r9-vgjh", "CVE-2026-144342").
+advisory_range("GHSA-jcqr-c9r9-vgjh", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-jqc4-5cvw-7w85", moderate, "filelock: ReadWriteLock on the hard-link route deletes any directory another user renames onto its .filelock-* link directory name").
+advisory_alias("GHSA-jqc4-5cvw-7w85", "CVE-2026-112937").
+advisory_range("GHSA-jqc4-5cvw-7w85", "filelock", "4.1.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-jw9g-h6rh-jp8v", low, "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree").
+advisory_alias("GHSA-jw9g-h6rh-jp8v", "CVE-2026-144393").
+advisory_range("GHSA-jw9g-h6rh-jp8v", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-m462-7rxw-wvpg", moderate, "filelock: StrictSoftFileLock follows a symbolic link swapped in at <path>.filelock and creates claim files in a directory another local user chooses").
+advisory_alias("GHSA-m462-7rxw-wvpg", "CVE-2026-112938").
+advisory_range("GHSA-m462-7rxw-wvpg", "filelock", "3.30.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-q5j8-xrw5-8mhf", low, "filelock: Writable strict sentinel can admit a soft lock beside its holder").
+advisory_alias("GHSA-q5j8-xrw5-8mhf", "CVE-2026-144391").
+advisory_range("GHSA-q5j8-xrw5-8mhf", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-qg3h-xpfc-449f", low, "filelock: Crafted lock database delays free ReadWriteLock acquisition").
+advisory_alias("GHSA-qg3h-xpfc-449f", "CVE-2026-144336").
+advisory_range("GHSA-qg3h-xpfc-449f", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-qhq2-c99f-cqjv", low, "filelock: Read-only handles can strand strict lock claims on Windows").
+advisory_alias("GHSA-qhq2-c99f-cqjv", "CVE-2026-144404").
+advisory_range("GHSA-qhq2-c99f-cqjv", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-qmgc-5h2g-mvrw", moderate, "filelock Time-of-Check-Time-of-Use (TOCTOU) Symlink Vulnerability in SoftFileLock").
+advisory_alias("GHSA-qmgc-5h2g-mvrw", "CVE-2026-22701").
+advisory_alias("GHSA-qmgc-5h2g-mvrw", "PYSEC-2026-1374").
+advisory_range("GHSA-qmgc-5h2g-mvrw", "filelock", "0", "3.20.3").
+advisory(pypi, "filelock", "GHSA-rfpc-qcw5-3pc4", moderate, "filelock: SoftFileLock removes a live holder's marker when another user forges the PID in a writable marker").
+advisory_alias("GHSA-rfpc-qcw5-3pc4", "CVE-2026-112939").
+advisory_range("GHSA-rfpc-qcw5-3pc4", "filelock", "3.22.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-v4x8-3wr5-3wq8", high, "filelock ReadWriteLock: SQLite reopens the lock database by name, so a planted symlink or journal file makes the lock user's process overwrite or unlink its own files").
+advisory_alias("GHSA-v4x8-3wr5-3wq8", "CVE-2026-112940").
+advisory_range("GHSA-v4x8-3wr5-3wq8", "filelock", "3.20.4", "4.2.1").
+advisory(pypi, "filelock", "GHSA-v72p-9mx4-gh3c", low, "filelock: ReadWriteLock write holds overlap on read-only SQLite header").
+advisory_alias("GHSA-v72p-9mx4-gh3c", "CVE-2026-144352").
+advisory_range("GHSA-v72p-9mx4-gh3c", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-vggp-mrgc-7g8j", low, "filelock: ReadWriteLock write holds overlap after WAL header race").
+advisory_alias("GHSA-vggp-mrgc-7g8j", "CVE-2026-144385").
+advisory_range("GHSA-vggp-mrgc-7g8j", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-w853-jp5j-5j7f", moderate, "filelock has a TOCTOU race condition which allows symlink attacks during lock file creation").
+advisory_alias("GHSA-w853-jp5j-5j7f", "CVE-2025-68146").
+advisory_alias("GHSA-w853-jp5j-5j7f", "PYSEC-2026-1375").
+advisory_range("GHSA-w853-jp5j-5j7f", "filelock", "0", "3.20.1").
+advisory(pypi, "filelock", "GHSA-wfhq-q4j2-c37m", low, "filelock: SoftReadWriteLock follows a lock tree swapped in after its first acquire and writes lock records into directories of the user running the lock").
+advisory_alias("GHSA-wfhq-q4j2-c37m", "CVE-2026-112941").
+advisory_range("GHSA-wfhq-q4j2-c37m", "filelock", "4.1.0", "4.2.1").
+advisory(pypi, "filelock", "GHSA-x3f4-g3q6-f985", low, "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse").
+advisory_alias("GHSA-x3f4-g3q6-f985", "CVE-2026-144386").
+advisory_range("GHSA-x3f4-g3q6-f985", "filelock", "0", "4.3.0").
+advisory(pypi, "filelock", "GHSA-x9cq-qqfm-8972", low, "filelock: Readable database oplock delays async cancellation on Windows").
+advisory_alias("GHSA-x9cq-qqfm-8972", "CVE-2026-144341").
+advisory_range("GHSA-x9cq-qqfm-8972", "filelock", "4.2.12", "4.3.0").
+advisory(pypi, "filelock", "PYSEC-2026-1374", unrated, "filelock Time-of-Check-Time-of-Use (TOCTOU) Symlink Vulnerability in SoftFileLock").
+advisory_alias("PYSEC-2026-1374", "CVE-2026-22701").
+advisory_alias("PYSEC-2026-1374", "GHSA-qmgc-5h2g-mvrw").
+advisory_range("PYSEC-2026-1374", "filelock", "0", "3.20.3").
+advisory(pypi, "filelock", "PYSEC-2026-1375", unrated, "filelock has a TOCTOU race condition which allows symlink attacks during lock file creation").
+advisory_alias("PYSEC-2026-1375", "CVE-2025-68146").
+advisory_alias("PYSEC-2026-1375", "GHSA-w853-jp5j-5j7f").
+advisory_range("PYSEC-2026-1375", "filelock", "0", "3.20.1").

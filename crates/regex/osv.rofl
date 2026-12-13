@@ -1,0 +1,13 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "regex", "1.13.2", 2, 20261213).
+advisory(crates, "regex", "GHSA-m5pq-gvj9-9vr8", "high", "Rust's regex crate vulnerable to regular expression denial of service").
+advisory_alias("GHSA-m5pq-gvj9-9vr8", "CVE-2022-24713").
+advisory_alias("GHSA-m5pq-gvj9-9vr8", "RUSTSEC-2022-0013").
+advisory_range("GHSA-m5pq-gvj9-9vr8", "regex", "0", "1.5.5").
+advisory(crates, "regex", "RUSTSEC-2022-0013", "unrated", "Regexes with large repetitions on empty sub-expressions take a very long time to parse").
+advisory_alias("RUSTSEC-2022-0013", "CVE-2022-24713").
+advisory_alias("RUSTSEC-2022-0013", "GHSA-m5pq-gvj9-9vr8").
+advisory_range("RUSTSEC-2022-0013", "regex", "0.0.0-0", "1.5.5").

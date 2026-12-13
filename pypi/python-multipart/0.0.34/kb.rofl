@@ -1,0 +1,57 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read python-multipart 0.0.34:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "python-multipart", "0.0.34", "python_multipart-0.0.34-py3-none-any.whl", 93, 60, 20261213).
+pkg_module(pypi, "python-multipart", "0.0.34", "multipart").
+pkg_module(pypi, "python-multipart", "0.0.34", "multipart/decoders").
+pkg_module(pypi, "python-multipart", "0.0.34", "multipart/exceptions").
+pkg_module(pypi, "python-multipart", "0.0.34", "multipart/multipart").
+pkg_module(pypi, "python-multipart", "0.0.34", "python_multipart").
+pkg_module(pypi, "python-multipart", "0.0.34", "python_multipart/decoders").
+pkg_module(pypi, "python-multipart", "0.0.34", "python_multipart/exceptions").
+pkg_module(pypi, "python-multipart", "0.0.34", "python_multipart/multipart").
+pkg_open_at(pypi, "python-multipart", "0.0.34", "BufferedRandom", "seek", 1).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "io.BytesIO", "close", 2).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "io.BytesIO", "flush", 1).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "io.BytesIO", "seek", 1).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "io.BytesIO", "write", 1).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "logging", "getLogger", 4).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "logging.getLogger", "error", 1).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "logging.getLogger", "info", 1).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "logging.getLogger", "warning", 4).
+pkg_open_at(pypi, "python-multipart", "0.0.34", "typing.cast", "get", 1).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/decoders.py:112", 2).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/decoders.py:153", 2).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/decoders.py:164", 2).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/decoders.py:177", 2).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/decoders.py:182", 2).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/decoders.py:78", 2).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/decoders.py:95", 2).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:1942", 1).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:1947", 1).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:1952", 1).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:297", 1).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:299", 1).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:301", 1).
+pkg_unplaced_at(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:302", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:BaseParser.__init__", 3).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:File._get_disk_file", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:File.flush_to_disk", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:File.on_data", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:File.on_end", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:FormParser.__init__", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:FormParser.finalize", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:FormParser.write", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:MultipartParser.__init__", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:MultipartParser._internal_write", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:OctetStreamParser.__init__", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:QuerystringParser.__init__", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:QuerystringParser._internal_write", 1).
+pkg_via(pypi, "python-multipart", "0.0.34", "python_multipart/multipart.py:create_form_parser", 1).
+pkg_load_effect(pypi, "python-multipart", "0.0.34", disk_meta).
+pkg_load_effect(pypi, "python-multipart", "0.0.34", stderr).

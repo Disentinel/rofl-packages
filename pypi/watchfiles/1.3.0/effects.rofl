@@ -1,0 +1,36 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of watchfiles 1.3.0 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "watchfiles/cli", "resolve_path", disk_meta).
+api_effect(python, "watchfiles/run", "set_tty", disk_read).
+api_effect(python, "watchfiles/run", "split_cmd", os_info).
+api_none(python, "watchfiles", "BaseFilter").
+api_none(python, "watchfiles", "Change").
+api_none(python, "watchfiles", "DefaultFilter").
+api_none(python, "watchfiles", "PythonFilter").
+api_none(python, "watchfiles.Change", "raw_str").
+api_none(python, "watchfiles/cli", "BaseFilter").
+api_none(python, "watchfiles/cli", "Change").
+api_none(python, "watchfiles/cli", "DefaultFilter").
+api_none(python, "watchfiles/cli", "PythonFilter").
+api_none(python, "watchfiles/cli", "detect_target_type").
+api_none(python, "watchfiles/cli.Change", "raw_str").
+api_none(python, "watchfiles/filters", "BaseFilter").
+api_none(python, "watchfiles/filters", "Change").
+api_none(python, "watchfiles/filters", "DefaultFilter").
+api_none(python, "watchfiles/filters", "PythonFilter").
+api_none(python, "watchfiles/filters.Change", "raw_str").
+api_none(python, "watchfiles/main", "AbstractEvent").
+api_none(python, "watchfiles/main", "Change").
+api_none(python, "watchfiles/main", "DefaultFilter").
+api_none(python, "watchfiles/main.AbstractEvent", "is_set").
+api_none(python, "watchfiles/main.Change", "raw_str").
+api_none(python, "watchfiles/run", "Change").
+api_none(python, "watchfiles/run", "CombinedProcess").
+api_none(python, "watchfiles/run", "DefaultFilter").
+api_none(python, "watchfiles/run", "detect_target_type").
+api_none(python, "watchfiles/run.Change", "raw_str").
+api_none(python, "watchfiles/run.CombinedProcess", "exitcode").
+api_none(python, "watchfiles/run.CombinedProcess", "pid").

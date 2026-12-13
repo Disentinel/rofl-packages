@@ -1,0 +1,19 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "socket2", "0.6.7", 2, 20261213).
+advisory(crates, "socket2", "GHSA-458v-4hrf-g3m4", "moderate", "socket2 invalidly assumes the memory layout of std::net::SocketAddr").
+advisory_alias("GHSA-458v-4hrf-g3m4", "CVE-2020-35919").
+advisory_alias("GHSA-458v-4hrf-g3m4", "CVE-2020-35920").
+advisory_alias("GHSA-458v-4hrf-g3m4", "GHSA-c79c-gwph-gqfm").
+advisory_alias("GHSA-458v-4hrf-g3m4", "RUSTSEC-2020-0078").
+advisory_alias("GHSA-458v-4hrf-g3m4", "RUSTSEC-2020-0079").
+advisory_range("GHSA-458v-4hrf-g3m4", "socket2", "0", "0.3.16").
+advisory(crates, "socket2", "RUSTSEC-2020-0079", "unrated", "`socket2` invalidly assumes the memory layout of std::net::SocketAddr").
+advisory_alias("RUSTSEC-2020-0079", "CVE-2020-35919").
+advisory_alias("RUSTSEC-2020-0079", "CVE-2020-35920").
+advisory_alias("RUSTSEC-2020-0079", "GHSA-458v-4hrf-g3m4").
+advisory_alias("RUSTSEC-2020-0079", "GHSA-c79c-gwph-gqfm").
+advisory_alias("RUSTSEC-2020-0079", "RUSTSEC-2020-0078").
+advisory_range("RUSTSEC-2020-0079", "socket2", "0.0.0-0", "0.3.16").

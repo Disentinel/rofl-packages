@@ -1,0 +1,317 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read rustls 0.23.49:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "rustls", "0.23.49", "rustls", 460, 284, 20261213).
+pkg_depends(crates, "rustls", "0.23.49", "aws-lc-rs").
+pkg_depends(crates, "rustls", "0.23.49", "brotli").
+pkg_depends(crates, "rustls", "0.23.49", "brotli-decompressor").
+pkg_depends(crates, "rustls", "0.23.49", "hashbrown").
+pkg_depends(crates, "rustls", "0.23.49", "log").
+pkg_depends(crates, "rustls", "0.23.49", "once_cell").
+pkg_depends(crates, "rustls", "0.23.49", "ring").
+pkg_depends(crates, "rustls", "0.23.49", "rustls-pki-types").
+pkg_depends(crates, "rustls", "0.23.49", "rustls-webpki").
+pkg_depends(crates, "rustls", "0.23.49", "subtle").
+pkg_depends(crates, "rustls", "0.23.49", "zeroize").
+pkg_depends(crates, "rustls", "0.23.49", "zlib-rs").
+pkg_dep_as(crates, "rustls", "aws-lc-rs", "aws_lc_rs").
+pkg_dep_as(crates, "rustls", "brotli", "brotli").
+pkg_dep_as(crates, "rustls", "brotli-decompressor", "brotli_decompressor").
+pkg_dep_as(crates, "rustls", "hashbrown", "hashbrown").
+pkg_dep_as(crates, "rustls", "log", "log").
+pkg_dep_as(crates, "rustls", "once_cell", "once_cell").
+pkg_dep_as(crates, "rustls", "ring", "ring").
+pkg_dep_as(crates, "rustls", "rustls-pki-types", "pki_types").
+pkg_dep_as(crates, "rustls", "rustls-webpki", "webpki").
+pkg_dep_as(crates, "rustls", "subtle", "subtle").
+pkg_dep_as(crates, "rustls", "zeroize", "zeroize").
+pkg_dep_as(crates, "rustls", "zlib-rs", "zlib_rs").
+pkg_derived_with(crates, "rustls", "0.23.49", "hashbrown/0.17.2/effects.rofl").
+pkg_derived_with(crates, "rustls", "0.23.49", "log/0.4.35/effects.rofl").
+pkg_derived_with(crates, "rustls", "0.23.49", "once_cell/1.21.4/effects.rofl").
+pkg_open_at(crates, "rustls", "0.23.49", "", "debug!", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "", "trace!", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "", "warn!", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "alert", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "algorithm", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "as_ref", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "as_secs", 4).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "build", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "check_quic", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "complete", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "complete_io", 3).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "dangerous_extract_secrets", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "decrypt", 4).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "encode", 7).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "encrypt", 4).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "export_keying_material", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "finish", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "fips", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "for_client", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "for_server", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "get_sni_str", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "group", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "into", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "is_early_data_accepted", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "key_generator", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "lock", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "make_mutex", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "map", 3).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "map_err", 5).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "new", 15).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "open", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "process_new_packets", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "public_key", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "quic_transport_parameters", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "read", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "read_hs", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "read_hs_in_space", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "read_tls", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "reader", 4).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "refresh_traffic_keys", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "reject_early_data", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "saturating_add", 4).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "seal", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "secret_pkcs1_der", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "secret_pkcs8_der", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "set_buffer_limit", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "to_array", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "to_owned", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "unwrap", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "verify_for_usage", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "verify_is_valid_for_subject_name", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "verify_signature", 3).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "with_depth", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "with_expiration_policy", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "with_status_policy", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "write", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "write_hs", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "write_tls", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "writer", 3).
+pkg_open_at(crates, "rustls", "0.23.49", "?", "zero_rtt_keys", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "CipherSuite", "read", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "ContentType", "Unknown", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "ContentType::ApplicationData", "into", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "DistinguishedName", "in_sequence", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "DnsName", "try_from", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "EchVersion", "read", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "EchVersion::V18", "encode", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "ErrorKind::WriteZero", "into", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "HpkeAead", "read", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "HpkeKdf", "read", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "HpkeKem", "read", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "NonZeroUsize", "new", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "ProtocolVersion", "read", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "ProtocolVersion::TLSv1_2", "to_array", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "RsaKeyPair", "from_der", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "RsaKeyPair", "from_pkcs8", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "SignatureScheme", "read", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "StdMutex", "new", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "SubjectPublicKeyInfoDer", "from", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "UnixTime", "now", 13).
+pkg_open_at(crates, "rustls", "0.23.49", "Zeroizing", "new", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "alloc", "format!", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "core::num::NonZeroUsize", "new", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "pki_types::DnsName", "try_from", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "pki_types::SubjectPublicKeyInfoDer", "from", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "pki_types::UnixTime", "now", 13).
+pkg_open_at(crates, "rustls", "0.23.49", "std::io::ErrorKind::WriteZero", "into", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "webpki", "anchor_from_trusted_cert", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "webpki::EndEntityCert", "try_from", 3).
+pkg_open_at(crates, "rustls", "0.23.49", "webpki::KeyUsage", "client_auth", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "webpki::RawPublicKeyEntity", "try_from", 1).
+pkg_open_at(crates, "rustls", "0.23.49", "webpki::RevocationOptionsBuilder", "new", 2).
+pkg_open_at(crates, "rustls", "0.23.49", "zeroize::Zeroizing", "new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::builder::ConfigBuilder::with_protocol_versions", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::common_state::CommonState::eager_send_close_notify", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::common_state::CommonState::send_fatal_alert", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::common_state::CommonState::send_warning_alert_no_log", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::common_state::CommonState::write_plaintext", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::conn::ConnectionCommon::process_new_packets", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::conn::ConnectionCommon::write_tls", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::conn::ConnectionCore::process_new_packets", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::conn::connection::ConnectionCommon::send_plaintext", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::conn::connection::ConnectionCommon::write", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::conn::connection::ConnectionCommon::write_vectored", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::conn::unbuffered::UnbufferedConnectionCommon::process_tls_records_common", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ActiveKeyExchange::complete_for_tls_version", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::CryptoProvider::get_default_or_install_from_crate_features", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::AwsLcRs::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::AwsLcRs::load_private_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::default_kx_groups", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::default_provider", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::hpke::HpkeAwsLcRs::setup_opener", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::hpke::HpkeAwsLcRs::setup_sealer", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::hpke::Opener::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::hpke::Sealer::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::hpke::Sealer::test_only_new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::pq::hybrid::ActiveHybrid::complete", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::pq::hybrid::Hybrid::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::pq::hybrid::Hybrid::start", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::pq::mlkem::Active::complete", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::pq::mlkem::MlKem::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::pq::mlkem::MlKem::start", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::EcdsaSigningKey::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::EcdsaSigningKey::public_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::Ed25519SigningKey::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::Ed25519SigningKey::public_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::PqdsaSigningKey::from_pkcs8", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::PqdsaSigningKey::public_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::RsaSigningKey::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::RsaSigningKey::public_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::any_ecdsa_type", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::sign::any_eddsa_type", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls12::GcmAlgorithm::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls12::Tls12Prf::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls13::Aes128GcmAead::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls13::Aes128GcmAead::key_len", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls13::Aes256GcmAead::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls13::Aes256GcmAead::key_len", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls13::AwsLcHkdf::extract_from_secret", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls13::AwsLcHkdf::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls13::AwsLcHkdfExpander::expand_slice", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::aws_lc_rs::tls13::Chacha20Poly1305Aead::key_len", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::hmac::Key::sign", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::Ring::load_private_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::hmac::Hmac::hash_output_len", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::hmac::Hmac::with_key", 7).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::hmac::Key::sign_concat", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::hmac::Key::tag_len", 3).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::kx::KeyExchange::complete", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::kx::KxGroup::start", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::sign::EcdsaSigningKey::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::sign::EcdsaSigningKey::public_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::sign::Ed25519SigningKey::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::sign::Ed25519SigningKey::public_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::sign::RsaSigningKey::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::sign::RsaSigningKey::public_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::sign::any_ecdsa_type", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::sign::any_eddsa_type", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::tls13::Aes128GcmAead::key_len", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::tls13::Aes256GcmAead::key_len", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::tls13::Chacha20Poly1305Aead::key_len", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::tls13::RingHkdf::extract_from_secret", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::ring::tls13::RingHkdfExpander::expand_slice", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::signer::CertifiedKey::keys_match", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::signer::public_key_to_spki", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::static_default::install_default", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::tls12::prf", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::tls13::HkdfExpanderUsingHmac::expand_slice", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::tls13::HkdfExpanderUsingHmac::expand_unchecked", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::tls13::HkdfUsingHmac::extract_from_secret", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::crypto::tls13::HkdfUsingHmac::extract_prk_from_secret", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::enums::SignatureScheme::supported_in_tls13", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::key_log_file::KeyLogFileInner::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::key_log_file::KeyLogFileInner::try_write", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::lock::no_std_lock::Mutex::lock", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::lock::no_std_lock::Mutex::new", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::lock::std_lock::Mutex::lock", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::lock::std_lock::Mutex::new", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::alert::AlertMessagePayload::encode", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::alert::AlertMessagePayload::read", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::base::PayloadU16::encode", 5).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::base::PayloadU8::encode", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::base::PayloadU8::encode_slice", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::ccs::ChangeCipherSpecPayload::encode", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::codec::Codec::get_encoding", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::codec::Vec::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::codec::u32::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CertificateEntry::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CertificateExtensions::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CertificatePayloadTls13::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CertificateRequestExtensions::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CertificateRequestPayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CertificateRequestPayloadTls13::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CertificateStatus::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CertificateStatusRequest::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ClientDhParams::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ClientEcdhParams::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ClientExtensions::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ClientHelloPayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ClientTicketRequest::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::CompressedCertificatePayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::EcParameters::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::EchConfigContents::encode", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::EchConfigContents::read", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::EchConfigExtension::encode", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::EchConfigPayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::EncryptedClientHello::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::EncryptedClientHelloOuter::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::HandshakeMessagePayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::HandshakeMessagePayload::read_version", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::HelloRetryRequest::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::HelloRetryRequestExtensions::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::HpkeKeyConfig::encode", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::HpkeKeyConfig::read", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::HpkeSymmetricCipherSuite::encode", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::KeyShareEntry::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::NewSessionTicketExtensions::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::NewSessionTicketPayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::NewSessionTicketPayloadTls13::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::OcspCertificateStatusRequest::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::PresharedKeyIdentity::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::PresharedKeyOffer::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::PskKeyExchangeModes::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ServerDhParams::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ServerEcdhParams::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ServerEncryptedClientHello::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ServerExtensions::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ServerHelloPayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ServerKeyExchangePayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ServerNamePayload::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::ServerTicketRequestHint::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::SingleProtocolName::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::SupportedEcPointFormats::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::handshake::SupportedProtocolVersions::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::message::MessagePayload::encode", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::message::MessagePayload::handshake", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::message::MessagePayload::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::message::inbound::unpad_tls13_payload", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::message::outbound::read_opaque_message_header", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::msgs::persist::ServerSessionValue::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::quic::DirectionalKeys::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::quic::Keys::initial", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::quic::Keys::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::quic::PacketKeySet::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::quic::Quic::write_hs", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::quic::Secrets::update", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::quic::connection::ClientConnection::new_with_alpn", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::quic::connection::ConnectionCommon::read_hs", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::stream::Stream::complete_prior_io", 3).
+pkg_via(crates, "rustls", "0.23.49", "rustls::stream::Stream::consume", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::stream::Stream::fill_buf", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::stream::Stream::flush", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::stream::Stream::prepare_read", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::stream::Stream::read", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::stream::Stream::read_buf", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::stream::Stream::write", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::suites::SupportedCipherSuite::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::ticketer::TicketRotator::maybe_roll", 4).
+pkg_via(crates, "rustls", "0.23.49", "rustls::ticketer::TicketRotator::new", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::ticketer::TicketSwitcher::maybe_roll", 4).
+pkg_via(crates, "rustls", "0.23.49", "rustls::time_provider::DefaultTimeProvider::current_time", 6).
+pkg_via(crates, "rustls", "0.23.49", "rustls::tls12::Tls12CipherSuite::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::tls13::Tls13CipherSuite::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::tls13::key_schedule::hkdf_expand_label", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::tls13::key_schedule::hkdf_expand_label_aead_key", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::tls13::key_schedule::hkdf_expand_label_block", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::vecbuf::ChunkVecBuffer::read", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::vecbuf::ChunkVecBuffer::write_to", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::verify::DigitallySignedStruct::encode", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::client_verifier::ClientCertVerifierBuilder::new", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::client_verifier::WebPkiClientVerifier::builder_with_provider", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::parse_crls", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::pki_error", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::verify::ParsedCertificate::try_from", 3).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::verify::WebPkiSupportedAlgorithms::convert_scheme", 3).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::verify::WebPkiSupportedAlgorithms::fips", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::verify::verify_server_cert_signed_by_trust_anchor_impl", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::verify::verify_server_name", 1).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::verify::verify_tls12_signature", 2).
+pkg_via(crates, "rustls", "0.23.49", "rustls::webpki::verify::verify_tls13_signature", 2).

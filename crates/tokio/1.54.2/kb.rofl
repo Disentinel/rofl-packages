@@ -1,0 +1,604 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read tokio 1.54.2:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "tokio", "1.54.2", "tokio", 1437, 591, 20261213).
+pkg_depends(crates, "tokio", "1.54.2", "backtrace").
+pkg_depends(crates, "tokio", "1.54.2", "bytes").
+pkg_depends(crates, "tokio", "1.54.2", "io-uring").
+pkg_depends(crates, "tokio", "1.54.2", "libc").
+pkg_depends(crates, "tokio", "1.54.2", "mio").
+pkg_depends(crates, "tokio", "1.54.2", "parking_lot").
+pkg_depends(crates, "tokio", "1.54.2", "pin-project-lite").
+pkg_depends(crates, "tokio", "1.54.2", "signal-hook-registry").
+pkg_depends(crates, "tokio", "1.54.2", "slab").
+pkg_depends(crates, "tokio", "1.54.2", "socket2").
+pkg_depends(crates, "tokio", "1.54.2", "tokio-macros").
+pkg_depends(crates, "tokio", "1.54.2", "tracing").
+pkg_depends(crates, "tokio", "1.54.2", "windows-sys").
+pkg_dep_as(crates, "tokio", "backtrace", "backtrace").
+pkg_dep_as(crates, "tokio", "bytes", "bytes").
+pkg_dep_as(crates, "tokio", "io-uring", "io_uring").
+pkg_dep_as(crates, "tokio", "libc", "libc").
+pkg_dep_as(crates, "tokio", "mio", "mio").
+pkg_dep_as(crates, "tokio", "parking_lot", "parking_lot").
+pkg_dep_as(crates, "tokio", "pin-project-lite", "pin_project_lite").
+pkg_dep_as(crates, "tokio", "signal-hook-registry", "signal_hook_registry").
+pkg_dep_as(crates, "tokio", "slab", "slab").
+pkg_dep_as(crates, "tokio", "socket2", "socket2").
+pkg_dep_as(crates, "tokio", "tokio-macros", "tokio_macros").
+pkg_dep_as(crates, "tokio", "tracing", "tracing").
+pkg_dep_as(crates, "tokio", "windows-sys", "windows_sys").
+pkg_derived_with(crates, "tokio", "1.54.2", "bytes/1.12.2/effects.rofl").
+pkg_derived_with(crates, "tokio", "1.54.2", "libc/0.2.191/effects.rofl").
+pkg_derived_with(crates, "tokio", "1.54.2", "mio/1.2.6/effects.rofl").
+pkg_derived_with(crates, "tokio", "1.54.2", "parking_lot/0.13.0/effects.rofl").
+pkg_derived_with(crates, "tokio", "1.54.2", "pin-project-lite/0.2.19/effects.rofl").
+pkg_derived_with(crates, "tokio", "1.54.2", "slab/0.4.12/effects.rofl").
+pkg_derived_with(crates, "tokio", "1.54.2", "socket2/0.6.7/effects.rofl").
+pkg_derived_with(crates, "tokio", "1.54.2", "tracing/0.1.44/effects.rofl").
+pkg_derived_with(crates, "tokio", "1.54.2", "windows-sys/0.101.0/effects.rofl").
+pkg_open_at(crates, "tokio", "1.54.2", "", "trace_poll_op!", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "CreateFileW", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "CreateNamedPipeW", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "SetNamedPipeHandleState", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "accept", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "access_mode", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "all", 44).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "any", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "as_ptr", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "as_raw_handle", 9).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "as_raw_socket", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "assume_ready", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "async_io", 21).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "available_permits", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "bind", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "bind_device", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "borrow_raw", 10).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "broadcast", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "clear_readiness", 6).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "clock", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "connect", 5).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "connect_mio", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "create", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "create_new", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "creation_flags", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "ctrl_break", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "ctrl_c", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "ctrl_close", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "ctrl_logoff", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "ctrl_shutdown", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "custom_flags", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "decrement", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "driver", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "drop", 12).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "enter", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "from_raw_handle", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "from_raw_socket", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "gid", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "id", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "in_scope", 39).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "init", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "into", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "into_inner", 7).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "into_raw_handle", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "into_stdio", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "is_ok", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "listen", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "local_addr", 10).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "lock", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "metadata", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "mode", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "new", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "new_mandatory", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "next", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "nodelay", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "not", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "now", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "peek", 5).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "peer_addr", 7).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_flush", 6).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_read", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_read_deferred", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_read_priv", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_read_ready", 10).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_recv", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_shutdown", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_write", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_write_deferred", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_write_priv", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_write_ready", 8).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_write_vectored", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_write_vectored_deferred", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "poll_write_vectored_priv", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "project", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "put_bytes", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "raw_arg", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "read", 9).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "readable", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "readiness", 9).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "ready", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "recv", 7).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "recv_from", 6).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "rename", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "reset", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "resolve", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "reuse_address", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "reuse_port", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "security_qos_flags", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "send", 7).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "send_to", 5).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "set_reuse_address", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "set_reuse_port", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "set_tclass_v6", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "set_tcp_nodelay", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "set_tcp_quickack", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "set_tos_v4", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "set_ttl", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "shutdown", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "shutdown_std", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "signal", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "spawn", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "take_error", 5).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "tclass_v6", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "tcp_nodelay", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "tcp_quickack", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "time", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "tos_v4", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "try_acquire", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "try_io", 41).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "try_read_vectored", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "try_wait", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "try_write_vectored", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "ttl", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "uid", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "unwrap_or_else", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "writable", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "?", "write", 6).
+pkg_open_at(crates, "tokio", "1.54.2", "AsRawFd", "as_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "BorrowedFd", "borrow_raw", 14).
+pkg_open_at(crates, "tokio", "1.54.2", "CURRENT", "with", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "DirBuilder", "new", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "DirBuilderExt", "mode", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "OwnedFd", "from_raw_fd", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "PollEvented", "new", 7).
+pkg_open_at(crates, "tokio", "1.54.2", "Registration", "new_with_interest_and_handle", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "StdCommand", "new", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "StdFile", "from", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "StdFile", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "StdFile", "from_raw_handle", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "StdOpenOptions", "new", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "StdSocketAddr", "from_abstract_name", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "StdSocketAddr", "from_pathname", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "Stdio", "piped", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "TcpListener", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "TcpListener", "from_raw_socket", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "TcpStream", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "TcpStream", "from_raw_socket", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "UdpSocket", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "UdpSocket", "from_raw_socket", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "UnixDatagram", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "UnixStream", "connect_mio", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "UnixStream", "new_accepted", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "i32", "try_from", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "imp", "stdio", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::TcpListener", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::TcpListener", "from_std", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::TcpStream", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::TcpStream", "from_std", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UdpSocket", "from_std", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixDatagram", "bind", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixDatagram", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixDatagram", "from_std", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixDatagram", "pair", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixDatagram", "unbound", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixListener", "bind_addr", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixListener", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixListener", "from_std", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::net::UnixStream", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio::unix", "SourceFd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio_pipe", "new", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio_pipe::Receiver", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "mio_pipe::Sender", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "net::UnixListener", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "os_impl", "ctrl_c", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "panic", "AssertUnwindSafe", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "acquire", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "acquire_many_owned", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "acquire_owned", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "get_mut", 5).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "lock_owned", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_elapsed", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_flush", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_notified", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_read_deferred", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_read_priv", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_write", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_write_deferred", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_write_priv", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_write_vectored_deferred", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "poll_write_vectored_priv", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "project", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "shutdown_std", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "tick", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self", "with", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self::c", "get", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "self::inner", "get_mut", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "self::inner", "poll_read_priv", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "self::inner", "poll_write_priv", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "self::inner", "poll_write_vectored_priv", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "self::inner", "shutdown_std", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "self::io", "poll_read", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "self::io", "poll_write", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "self::io", "poll_write_vectored", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "self::ll_sem", "acquire", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "self::ll_sem", "try_acquire", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "self::raw", "try_read_output", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self::read", "lock", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self::resource_span", "clone", 8).
+pkg_open_at(crates, "tokio", "1.54.2", "self::s", "acquire", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "self::s", "try_acquire", 3).
+pkg_open_at(crates, "tokio", "1.54.2", "self::state", "load", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "self::write", "lock", 4).
+pkg_open_at(crates, "tokio", "1.54.2", "semaphore::Semaphore", "new", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "socket2::SockAddr", "unix", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "socket2::SockRef", "from", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "socket2::Socket", "from_raw_fd", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "socket2::Socket", "from_raw_socket", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "std::mem", "transmute", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "std::os::unix::fs", "symlink", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "std::os::unix::net::UnixListener", "from_raw_fd", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "std::os::windows::fs", "symlink_dir", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "std::os::windows::fs", "symlink_file", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "std::panic", "AssertUnwindSafe", 1).
+pkg_open_at(crates, "tokio", "1.54.2", "std::task", "ready!", 2).
+pkg_open_at(crates, "tokio", "1.54.2", "tracing", "trace!", 39).
+pkg_open_at(crates, "tokio", "1.54.2", "tracing", "trace_span!", 7).
+pkg_via(crates, "tokio", "1.54.2", "tokio::blocking::spawn_mandatory_blocking", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::asyncify", 26).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::File::from_std", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::File::options", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::File::set_len", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::File::set_permissions", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::File::set_times", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::File::sync_all", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::File::sync_data", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::File::try_clone", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::Inner::complete_inflight", 6).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file::Inner::poll_read_inner", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::file_times::FileTimes::into_std", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::mocks::spawn_blocking", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::mocks::spawn_mandatory_blocking", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::open_options::OpenOptions::create", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::open_options::OpenOptions::create_new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::open_options::OpenOptions::new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::open_options::OpenOptions::open", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::open_options::OpenOptions::open_inner", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::open_options::OpenOptions::read", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::open_options::OpenOptions::write", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::read::read_spawn_blocking", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::read_dir::DirEntry::file_type", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::read_dir::ReadDir::next_chunk", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::read_dir::ReadDir::poll_next_entry", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::read_uring::read_uring", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::rename::rename_blocking", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::try_exists::try_exists_spawn_blocking", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::try_exists::try_exists_uring", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::write::write_spawn_blocking", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::fs::write::write_uring", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::future::block_on::block_on", 15).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::async_fd::AsyncFd::ready", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::async_fd::AsyncFd::ready_mut", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::async_fd::AsyncFd::register", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::async_fd::AsyncFd::register_with_interest", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::async_fd::AsyncFd::take_inner", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::async_fd::AsyncFdReadyGuard::clear_ready", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::async_fd::AsyncFdReadyMutGuard::clear_ready", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::stderr::Stderr::as_raw_handle", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::stdin::Stdin::as_raw_handle", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::stdout::Stdout::as_raw_handle", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::util::copy_bidirectional::copy_bidirectional_impl", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::util::mem::Wakers::wake", 6).
+pkg_via(crates, "tokio", "1.54.2", "tokio::io::util::poll_proceed_and_make_progress", 12).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::mocked::sync::Mutex::new", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::mocked::sync::RwLock::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::std::atomic_usize::AtomicUsize::new", 5).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::std::mutex::Mutex::lock", 9).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::std::parking_lot::Mutex::const_new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::std::parking_lot::Mutex::new", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::std::parking_lot::RwLock::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::std::rwlock::RwLock::read", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::loom::std::rwlock::RwLock::write", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::listener::TcpListener::as_raw_socket", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::listener::TcpListener::from_std", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::socket::TcpSocket::as_raw_socket", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::socket::TcpSocket::from_raw_fd", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::socket::TcpSocket::from_raw_socket", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::socket::TcpSocket::new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::socket::TcpSocket::set_tos_v4", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::socket::TcpSocket::tos_v4", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::split::ReadHalf::poll_peek", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::split_owned::OwnedReadHalf::poll_peek", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::split_owned::reunite", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::as_raw_socket", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::from_std", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::local_addr", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::new_accepted", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::peer_addr", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::poll_peek", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::readable", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::ready", 6).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::shutdown_std", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::try_read", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::try_read_vectored", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::try_write", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::try_write_vectored", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::tcp::stream::TcpStream::writable", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::as_raw_socket", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::as_socket", 6).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::bind_addr", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::from_std", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::peek_from", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::peek_sender_inner", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::ready", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::send_to_addr", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::set_tos_v4", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::udp::UdpSocket::tos_v4", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::datagram::socket::UnixDatagram::from_mio", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::datagram::socket::UnixDatagram::from_std", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::datagram::socket::UnixDatagram::new", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::datagram::socket::UnixDatagram::ready", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::listener::UnixListener::bind_addr", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::listener::UnixListener::from_std", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::listener::UnixListener::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::OpenOptions::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::OpenOptions::open", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Receiver::from_file_unchecked", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Receiver::from_mio", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Receiver::from_owned_fd", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Receiver::from_owned_fd_unchecked", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Receiver::into_nonblocking_fd", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Receiver::ready", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Sender::from_file_unchecked", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Sender::from_mio", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Sender::from_owned_fd", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Sender::from_owned_fd_unchecked", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Sender::into_nonblocking_fd", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::Sender::ready", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::get_file_flags", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::is_pipe", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::set_blocking", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::pipe::set_nonblocking", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::socket::UnixSocket::new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::socket::UnixSocket::ty", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::unix::split_owned::reunite", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::ClientOptions::open_with_security_attributes_raw", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::NamedPipeClient::as_raw_handle", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::NamedPipeClient::from_raw_handle", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::NamedPipeClient::ready", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::NamedPipeServer::as_raw_handle", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::NamedPipeServer::from_raw_handle", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::NamedPipeServer::ready", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::ServerOptions::create_with_security_attributes_raw", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::net::windows::named_pipe::named_pipe_info", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::process::Child::wait", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::process::Child::wait_with_output", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::process::Command::spawn", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::Timer::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::blocking::pool::BlockingPool::shutdown", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::blocking::pool::Spawner::spawn_blocking", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::blocking::pool::Spawner::spawn_blocking_inner", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::blocking::pool::spawn_blocking", 6).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::blocking::pool::spawn_mandatory_blocking", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::builder::Builder::build", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::builder::Builder::build_current_thread_local_runtime", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::builder::Builder::build_current_thread_runtime", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::builder::Builder::build_local", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::builder::Builder::build_threaded_runtime", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::context::defer", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::context::thread_id", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::context::thread_rng_n", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::context::worker_index", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::handle::Handle::block_on_inner", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::handle::Handle::spawn", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::handle::Handle::spawn_blocking", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::handle::Handle::spawn_local_named", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::handle::Handle::spawn_named", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::handle::spawn_thread", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::io::driver::uring::Handle::check_and_init", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::io::registration::Registration::poll_read_io", 8).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::io::registration::Registration::poll_write_io", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::local_runtime::runtime::LocalRuntime::block_on_inner", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::local_runtime::runtime::LocalRuntime::shutdown_timeout", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::runtime::Runtime::block_on", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::runtime::Runtime::block_on_inner", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::runtime::Runtime::shutdown_timeout", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::runtime::display_eq", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::Handle::driver", 5).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::Handle::injection_queue_depth", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::Handle::num_alive_tasks", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::Handle::shutdown", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::block_in_place::block_in_place", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::current_thread::CurrentThread::shutdown", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::current_thread::Handle::dump", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::multi_thread::MultiThread::shutdown", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::scheduler::multi_thread::handle::taskdump::Handle::dump", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::core::Header::get_id", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::harness::RawTask::remote_abort", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::join::JoinHandle::abort", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::join::JoinHandle::id", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::join::JoinHandle::poll", 9).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::list::LocalOwnedTasks::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::raw::RawTask::drop_join_handle_slow", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::trace::Trace::capture", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::trace::Trace::fmt", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::runtime::task::trace::trace_leaf", 23).
+pkg_via(crates, "tokio", "1.54.2", "tokio::signal::RxFuture::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::signal::RxFuture::poll_recv", 6).
+pkg_via(crates, "tokio", "1.54.2", "tokio::signal::RxFuture::recv", 6).
+pkg_via(crates, "tokio", "1.54.2", "tokio::signal::unix::Signal::poll_recv", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::signal::unix::signal_with_handle", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::barrier::Barrier::wait_internal", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::batch_semaphore::Semaphore::acquire", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::batch_semaphore::Semaphore::close", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::batch_semaphore::Semaphore::const_new", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::batch_semaphore::Semaphore::new", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::batch_semaphore::Semaphore::release", 17).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::broadcast::Receiver::len", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::broadcast::Receiver::recv_ref", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::broadcast::Sender::close_channel", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::broadcast::Sender::new_with_receiver_count", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::broadcast::Shared::notify_rx", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::broadcast::new_receiver", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::bounded::Permit::send", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::bounded::Receiver::recv", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::bounded::Receiver::recv_many", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::bounded::Sender::reserve", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::bounded::Sender::reserve_inner", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::bounded::Sender::send", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Rx::close", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Rx::is_closed", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Rx::recv", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Rx::recv_many", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Rx::try_recv", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Semaphore::add_permit", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Semaphore::add_permits", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Semaphore::close", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Semaphore::is_closed", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Semaphore::is_idle", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Tx::closed", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Tx::is_closed", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Tx::send", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::Tx::wake_rx", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::chan::channel", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::unbounded::UnboundedReceiver::poll_recv", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::unbounded::UnboundedReceiver::recv", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mpsc::unbounded::UnboundedReceiver::recv_many", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mutex::MappedMutexGuard::skip_drop", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mutex::Mutex::acquire", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mutex::Mutex::lock", 6).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mutex::Mutex::new", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mutex::Mutex::try_lock", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mutex::MutexGuard::skip_drop", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mutex::OwnedMappedMutexGuard::skip_drop", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::mutex::OwnedMutexGuard::skip_drop", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::Notified::poll", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::NotifiedProject::drop_notified", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::Notify::const_new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::Notify::lock_waiter_list", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::Notify::new", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::Notify::notified", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::Notify::notify_waiters", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::Notify::notify_with_strategy", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::NotifyGuard::notify_waiters", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::notify::Waiter::new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::once_cell::OnceCell::from", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::once_cell::OnceCell::get", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::once_cell::OnceCell::get_unchecked", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::once_cell::OnceCell::into_inner", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::once_cell::OnceCell::new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::once_cell::OnceCell::new_with", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::once_cell::OnceCell::set_value", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::oneshot::Inner::close", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::oneshot::Inner::complete", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::oneshot::Sender::poll_closed", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::oneshot::Task::set_task", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::oneshot::Task::will_wake", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::RwLock::new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::RwLock::read", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::RwLock::try_read", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::RwLock::write", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::owned_read_guard::OwnedRwLockReadGuard::skip_drop", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::owned_write_guard::OwnedRwLockWriteGuard::map", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::owned_write_guard::OwnedRwLockWriteGuard::skip_drop", 5).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::owned_write_guard_mapped::OwnedRwLockMappedWriteGuard::skip_drop", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::read_guard::RwLockReadGuard::skip_drop", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::write_guard::RwLockWriteGuard::map", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::write_guard::RwLockWriteGuard::skip_drop", 5).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::rwlock::write_guard_mapped::RwLockMappedWriteGuard::skip_drop", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::semaphore::Semaphore::acquire", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::semaphore::Semaphore::acquire_many", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::semaphore::Semaphore::add_permits", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::semaphore::Semaphore::const_new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::semaphore::Semaphore::const_new_closed", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::semaphore::Semaphore::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::semaphore::Semaphore::new_closed", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::set_once::SetOnce::from", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::set_once::SetOnce::get", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::set_once::SetOnce::get_unchecked", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::set_once::SetOnce::new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::set_once::SetOnce::new_with", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::task::atomic_waker::AtomicWaker::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::task::atomic_waker::AtomicWaker::register_by_ref", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::Receiver::wait_for_inner", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::Sender::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::Sender::send_if_modified", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::Sender::send_modify", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::Sender::send_replace", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::big_notify::BigNotify::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::big_notify::BigNotify::notify_waiters", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::changed_impl", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::channel", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::sync::watch::state::AtomicState::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::builder::Builder::spawn", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::builder::Builder::spawn_blocking", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::builder::Builder::spawn_blocking_on", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::builder::Builder::spawn_local", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::builder::Builder::spawn_local_on", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::builder::Builder::spawn_on", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::coop::inc_budget_forced_yield_count", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::coop::poll_budget_available", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::coop::poll_proceed", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::coop::register_waker", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::join_set::JoinSet::abort_all", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::join_set::JoinSet::insert", 18).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::join_set::JoinSet::join_next", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::join_set::JoinSet::new", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::join_set::JoinSet::poll_join_next", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::join_set::JoinSet::poll_join_next_with_id", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::join_set::JoinSet::spawn", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::LocalSet::new", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::LocalSet::spawn_local", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::LocalSet::spawn_named", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::LocalSet::with_if_possible", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::LocalState::close_and_shutdown_all", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::LocalState::owned_is_empty", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::LocalState::take_local_queue", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::spawn_local", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::local::spawn_local_inner", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::spawn::spawn", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::spawn::spawn_inner", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::task_local::LocalKey::scope_inner", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::task::yield_now::yield_now", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::clock::Clock::pause", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::clock::with_clock", 3).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::instant::Instant::now", 8).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::instant::variant::now", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::interval::Interval::poll_tick", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::interval::internal_interval_at", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::sleep::Sleep::new_timeout", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::sleep::Sleep::poll", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::sleep::Sleep::reset", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::sleep::Sleep::reset_without_timer", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::time::timeout::timeout", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::as_ref::upgrade", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::atomic_cell::AtomicCell::swap", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::blocking_check::check_socket_for_blocking", 5).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::idle_notified_set::EntryInOneOfTheLists::remove", 8).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::idle_notified_set::IdleNotifiedSet::drain", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::idle_notified_set::IdleNotifiedSet::for_each", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::idle_notified_set::IdleNotifiedSet::new", 2).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::idle_notified_set::IdleNotifiedSet::pop_notified", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::idle_notified_set::IdleNotifiedSet::try_pop_notified", 4).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::linked_list::LinkedList::pop_back", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::linked_list::LinkedList::push_front", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::linked_list::LinkedList::remove", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::rc_cell::RcCell::set", 1).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::trace::SpawnMeta::new_unnamed", 10).
+pkg_via(crates, "tokio", "1.54.2", "tokio::util::trace::async_op", 13).

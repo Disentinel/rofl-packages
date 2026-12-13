@@ -1,0 +1,57 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pyasn1", "0.6.5", 14, 20261213).
+advisory(pypi, "pyasn1", "GHSA-2qm8-x737-gmw5", high, "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding").
+advisory_alias("GHSA-2qm8-x737-gmw5", "CVE-2026-119196").
+advisory_range("GHSA-2qm8-x737-gmw5", "pyasn1", "0", "0.6.5").
+advisory(pypi, "pyasn1", "GHSA-63vm-454h-vhhq", high, "pyasn1 has a DoS vulnerability in decoder").
+advisory_alias("GHSA-63vm-454h-vhhq", "CVE-2026-23490").
+advisory_alias("GHSA-63vm-454h-vhhq", "PYSEC-2026-1810").
+advisory_range("GHSA-63vm-454h-vhhq", "pyasn1", "0.6.1", "0.6.2").
+advisory(pypi, "pyasn1", "GHSA-8ppf-4f7h-5ppj", high, "pyasn1: Quadratic complexity in OBJECT IDENTIFIER and RELATIVE-OID processing allows denial of service").
+advisory_alias("GHSA-8ppf-4f7h-5ppj", "CVE-2026-59885").
+advisory_alias("GHSA-8ppf-4f7h-5ppj", "PYSEC-2026-3456").
+advisory_range("GHSA-8ppf-4f7h-5ppj", "pyasn1", "0", "0.6.4").
+advisory(pypi, "pyasn1", "GHSA-9m75-vc3g-4x39", high, "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding").
+advisory_alias("GHSA-9m75-vc3g-4x39", "CVE-2026-119195").
+advisory_range("GHSA-9m75-vc3g-4x39", "pyasn1", "0", "0.6.5").
+advisory(pypi, "pyasn1", "GHSA-fm9c-5rcf-2q5p", high, "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding").
+advisory_alias("GHSA-fm9c-5rcf-2q5p", "CVE-2026-119194").
+advisory_range("GHSA-fm9c-5rcf-2q5p", "pyasn1", "0.3.3", "0.6.5").
+advisory(pypi, "pyasn1", "GHSA-hm4w-wwcw-mr6r", high, "pyasn1: Uncontrolled resource consumption when converting decoded REAL values").
+advisory_alias("GHSA-hm4w-wwcw-mr6r", "CVE-2026-59886").
+advisory_alias("GHSA-hm4w-wwcw-mr6r", "PYSEC-2026-3457").
+advisory_range("GHSA-hm4w-wwcw-mr6r", "pyasn1", "0", "0.6.4").
+advisory(pypi, "pyasn1", "GHSA-jr27-m4p2-rc6r", high, "Denial of Service in pyasn1 via Unbounded Recursion").
+advisory_alias("GHSA-jr27-m4p2-rc6r", "CVE-2026-30922").
+advisory_alias("GHSA-jr27-m4p2-rc6r", "PYSEC-2026-2263").
+advisory_range("GHSA-jr27-m4p2-rc6r", "pyasn1", "0", "0.6.3").
+advisory(pypi, "pyasn1", "GHSA-m4p7-r5rc-7g4j", high, "pyasn1 BER/CER/DER decoder denial of service via unbounded long-form tag IDs").
+advisory_alias("GHSA-m4p7-r5rc-7g4j", "CVE-2026-59884").
+advisory_alias("GHSA-m4p7-r5rc-7g4j", "PYSEC-2026-3455").
+advisory_range("GHSA-m4p7-r5rc-7g4j", "pyasn1", "0", "0.6.4").
+advisory(pypi, "pyasn1", "GHSA-mm57-4v3p-rchx", high, "pyasn1 has quadratic-complexity denial of service in binary REAL decoding").
+advisory_alias("GHSA-mm57-4v3p-rchx", "CVE-2026-119197").
+advisory_range("GHSA-mm57-4v3p-rchx", "pyasn1", "0", "0.6.5").
+advisory(pypi, "pyasn1", "PYSEC-2026-1810", unrated, "pyasn1 has a DoS vulnerability in decoder").
+advisory_alias("PYSEC-2026-1810", "CVE-2026-23490").
+advisory_alias("PYSEC-2026-1810", "GHSA-63vm-454h-vhhq").
+advisory_range("PYSEC-2026-1810", "pyasn1", "0.6.1", "0.6.2").
+advisory(pypi, "pyasn1", "PYSEC-2026-2263", unrated, "pyasn1 is a generic ASN.1 library for Python. Prior to 0.6.3, the `pyasn1` library is vulnerable to a Denial of Service (DoS) attack caused by uncontrolled recursion when decoding ASN.1 data with deep").
+advisory_alias("PYSEC-2026-2263", "CVE-2026-30922").
+advisory_alias("PYSEC-2026-2263", "GHSA-jr27-m4p2-rc6r").
+advisory_range("PYSEC-2026-2263", "pyasn1", "0", "0.6.3").
+advisory(pypi, "pyasn1", "PYSEC-2026-3455", unrated, "pyasn1 is a generic ASN.1 library for Python. Prior to 0.6.4, the BER decoder shared by the CER and DER codecs parses long-form tags by accumulating continuation octets without an upper bound on the t").
+advisory_alias("PYSEC-2026-3455", "CVE-2026-59884").
+advisory_alias("PYSEC-2026-3455", "GHSA-m4p7-r5rc-7g4j").
+advisory_range("PYSEC-2026-3455", "pyasn1", "0", "0.6.4").
+advisory(pypi, "pyasn1", "PYSEC-2026-3456", unrated, "pyasn1 is a generic ASN.1 library for Python. Prior to 0.6.4, the BER, CER, and DER decoders process OBJECT IDENTIFIER and RELATIVE-OID values in quadratic time relative to the number of arcs, so a sm").
+advisory_alias("PYSEC-2026-3456", "CVE-2026-59885").
+advisory_alias("PYSEC-2026-3456", "GHSA-8ppf-4f7h-5ppj").
+advisory_range("PYSEC-2026-3456", "pyasn1", "0", "0.6.4").
+advisory(pypi, "pyasn1", "PYSEC-2026-3457", unrated, "pyasn1 is a generic ASN.1 library for Python. Prior to 0.6.4, the univ.Real type converted its mantissa, base, and exponent value to a Python float using exact big-integer exponentiation. A BER, CER, ").
+advisory_alias("PYSEC-2026-3457", "CVE-2026-59886").
+advisory_alias("PYSEC-2026-3457", "GHSA-hm4w-wwcw-mr6r").
+advisory_range("PYSEC-2026-3457", "pyasn1", "0", "0.6.4").

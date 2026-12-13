@@ -1,0 +1,23 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of futures-task 0.3.34 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "futures_task", "noop_waker").
+api_none(rust, "futures_task", "noop_waker_ref").
+api_none(rust, "futures_task", "waker").
+api_none(rust, "futures_task", "waker_ref").
+api_none(rust, "futures_task::ArcWake", "wake").
+api_none(rust, "futures_task::FutureObj", "fmt").
+api_none(rust, "futures_task::FutureObj", "poll").
+api_none(rust, "futures_task::LocalFutureObj", "fmt").
+api_none(rust, "futures_task::LocalFutureObj", "into_future_obj").
+api_none(rust, "futures_task::LocalFutureObj", "poll").
+api_none(rust, "futures_task::LocalSpawn", "status_local").
+api_none(rust, "futures_task::Spawn", "status").
+api_none(rust, "futures_task::SpawnError", "fmt").
+api_none(rust, "futures_task::SpawnError", "is_shutdown").
+api_none(rust, "futures_task::SpawnError", "shutdown").
+api_none(rust, "futures_task::WakerRef", "deref").
+api_none(rust, "futures_task::WakerRef", "new").
+api_none(rust, "futures_task::WakerRef", "new_unowned").

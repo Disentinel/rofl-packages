@@ -1,0 +1,41 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read idna 3.22:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "idna", "3.22", "idna-3.22-py3-none-any.whl", 74, 40, 20261213).
+pkg_module(pypi, "idna", "3.22", "idna").
+pkg_module(pypi, "idna", "3.22", "idna/cli").
+pkg_module(pypi, "idna", "3.22", "idna/codec").
+pkg_module(pypi, "idna", "3.22", "idna/compat").
+pkg_module(pypi, "idna", "3.22", "idna/core").
+pkg_module(pypi, "idna", "3.22", "idna/idnadata").
+pkg_module(pypi, "idna", "3.22", "idna/intranges").
+pkg_module(pypi, "idna", "3.22", "idna/package_data").
+pkg_module(pypi, "idna", "3.22", "idna/uts46data").
+pkg_open_at(pypi, "idna", "3.22", "codecs", "CodecInfo", 1).
+pkg_open_at(pypi, "idna", "3.22", "super", "reset", 2).
+pkg_open_at(pypi, "idna", "3.22", "sys.stdin", "isatty", 1).
+pkg_unplaced_at(pypi, "idna", "3.22", "idna/codec.py:253", 1).
+pkg_unplaced_at(pypi, "idna", "3.22", "idna/codec.py:257", 1).
+pkg_unplaced_at(pypi, "idna", "3.22", "idna/codec.py:45", 3).
+pkg_unplaced_at(pypi, "idna", "3.22", "idna/core.py:464", 2).
+pkg_unplaced_at(pypi, "idna", "3.22", "idna/core.py:578", 3).
+pkg_unplaced_at(pypi, "idna", "3.22", "idna/core.py:598", 3).
+pkg_via(pypi, "idna", "3.22", "idna/cli.py:_build_parser", 1).
+pkg_via(pypi, "idna", "3.22", "idna/cli.py:_convert_one", 1).
+pkg_via(pypi, "idna", "3.22", "idna/cli.py:_looks_like_alabel", 1).
+pkg_via(pypi, "idna", "3.22", "idna/codec.py:IncrementalEncoder.reset", 1).
+pkg_via(pypi, "idna", "3.22", "idna/core.py:_check_bidi_domain", 10).
+pkg_via(pypi, "idna", "3.22", "idna/core.py:alabel", 5).
+pkg_via(pypi, "idna", "3.22", "idna/core.py:check_label", 6).
+pkg_via(pypi, "idna", "3.22", "idna/core.py:decode", 4).
+pkg_via(pypi, "idna", "3.22", "idna/core.py:encode", 4).
+pkg_via(pypi, "idna", "3.22", "idna/core.py:ulabel", 8).
+pkg_load_effect(pypi, "idna", "3.22", proc_exit).
+pkg_load_effect(pypi, "idna", "3.22", stderr).
+pkg_load_effect(pypi, "idna", "3.22", stdin).
+pkg_load_effect(pypi, "idna", "3.22", stdout).

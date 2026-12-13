@@ -1,0 +1,15 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "httpcore2", "2.18.1", 2, 20261213).
+advisory(pypi, "httpcore2", "GHSA-7mj9-2mp8-4m2p", high, "HTTPX2: Secure WebSocket traffic sent without TLS through SOCKS proxies").
+advisory_alias("GHSA-7mj9-2mp8-4m2p", "CVE-2026-84381").
+advisory_alias("GHSA-7mj9-2mp8-4m2p", "PYSEC-2026-3844").
+advisory_alias("GHSA-7mj9-2mp8-4m2p", "PYSEC-2026-3845").
+advisory_range("GHSA-7mj9-2mp8-4m2p", "httpcore2", "0", "2.10.0").
+advisory(pypi, "httpcore2", "PYSEC-2026-3844", unrated, "HTTPX2: Secure WebSocket traffic sent without TLS through SOCKS proxies").
+advisory_alias("PYSEC-2026-3844", "CVE-2026-84381").
+advisory_alias("PYSEC-2026-3844", "GHSA-7mj9-2mp8-4m2p").
+advisory_alias("PYSEC-2026-3844", "PYSEC-2026-3845").
+advisory_range("PYSEC-2026-3844", "httpcore2", "0", "2.10.0").

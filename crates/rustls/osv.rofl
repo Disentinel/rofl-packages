@@ -1,0 +1,70 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "rustls", "0.23.49", 14, 20261213).
+advisory(crates, "rustls", "GHSA-2mjx-qc3c-rqvc", "moderate", "Rustls: TLS 1.3 handshake messages incorrectly accepted across encryption level boundaries").
+advisory_alias("GHSA-2mjx-qc3c-rqvc", "CVE-2026-123613").
+advisory_alias("GHSA-2mjx-qc3c-rqvc", "RUSTSEC-2026-0285").
+advisory_range("GHSA-2mjx-qc3c-rqvc", "rustls", "0.23.13", "0.23.45").
+advisory(crates, "rustls", "GHSA-6g7w-8wpp-frhj", "high", "Denial of Service Vulnerability in Rustls Library").
+advisory_alias("GHSA-6g7w-8wpp-frhj", "CVE-2024-32650").
+advisory_alias("GHSA-6g7w-8wpp-frhj", "RUSTSEC-2024-0336").
+advisory_range("GHSA-6g7w-8wpp-frhj", "rustls", "0.23.0", "0.23.5").
+advisory_range("GHSA-6g7w-8wpp-frhj", "rustls", "0.22.0", "0.22.4").
+advisory_range("GHSA-6g7w-8wpp-frhj", "rustls", "0.21.0", "0.21.11").
+advisory(crates, "rustls", "GHSA-c8m5-c952-6cm4", "moderate", "Rustls: Session Debug formatting exposes TLS master secrets and resumption PSKs").
+advisory_alias("GHSA-c8m5-c952-6cm4", "CVE-2026-123609").
+advisory_alias("GHSA-c8m5-c952-6cm4", "RUSTSEC-2026-0346").
+advisory_range("GHSA-c8m5-c952-6cm4", "rustls", "0", "0.23.46").
+advisory_range("GHSA-c8m5-c952-6cm4", "rustls", "0.24.0-dev.1", "0.24.0-dev.2").
+advisory(crates, "rustls", "GHSA-h2v8-394m-p7vv", "low", "Rustls: Brotli certificate decompression can allocate an attacker-controlled amount of memory up to 1 GiB before authentication.").
+advisory_alias("GHSA-h2v8-394m-p7vv", "CVE-2026-123610").
+advisory_alias("GHSA-h2v8-394m-p7vv", "RUSTSEC-2026-0348").
+advisory_range("GHSA-h2v8-394m-p7vv", "rustls", "0", "0.23.46").
+advisory_range("GHSA-h2v8-394m-p7vv", "rustls", "0.24.0-dev.1", "0.24.0-dev.2").
+advisory(crates, "rustls", "GHSA-qg5g-gv98-5ffh", "moderate", "rustls network-reachable panic in `Acceptor::accept`").
+advisory_alias("GHSA-qg5g-gv98-5ffh", "CVE-2024-11738").
+advisory_alias("GHSA-qg5g-gv98-5ffh", "RUSTSEC-2024-0399").
+advisory_range("GHSA-qg5g-gv98-5ffh", "rustls", "0.23.13", "0.23.18").
+advisory(crates, "rustls", "GHSA-vp88-798v-h67f", "low", "rustls: ECH rejection can expose buffered application data to authenticated outer server before `ech_required` alert").
+advisory_alias("GHSA-vp88-798v-h67f", "CVE-2026-123612").
+advisory_alias("GHSA-vp88-798v-h67f", "RUSTSEC-2026-0347").
+advisory_range("GHSA-vp88-798v-h67f", "rustls", "0.23.44", "0.23.46").
+advisory_range("GHSA-vp88-798v-h67f", "rustls", "0.24.0-dev.1", "0.24.0-dev.2").
+advisory(crates, "rustls", "GHSA-w44r-93j7-qv28", "low", "rustls: An unauthenticated ServerHello poisons the per-name key-exchange record, so later ClientHellos carry only a classical X25519 share").
+advisory_alias("GHSA-w44r-93j7-qv28", "CVE-2026-123611").
+advisory_alias("GHSA-w44r-93j7-qv28", "RUSTSEC-2026-0349").
+advisory_range("GHSA-w44r-93j7-qv28", "rustls", "0", "0.23.46").
+advisory_range("GHSA-w44r-93j7-qv28", "rustls", "0.24.0-dev.1", "0.24.0-dev.2").
+advisory(crates, "rustls", "RUSTSEC-2024-0336", "unrated", "`rustls::ConnectionCommon::complete_io` could fall into an infinite loop based on network input").
+advisory_alias("RUSTSEC-2024-0336", "CVE-2024-32650").
+advisory_alias("RUSTSEC-2024-0336", "GHSA-6g7w-8wpp-frhj").
+advisory_range("RUSTSEC-2024-0336", "rustls", "0.0.0-0", "0.21.11").
+advisory_range("RUSTSEC-2024-0336", "rustls", "0.22.0", "0.22.4").
+advisory_range("RUSTSEC-2024-0336", "rustls", "0.23.0", "0.23.5").
+advisory(crates, "rustls", "RUSTSEC-2024-0399", "unrated", "rustls network-reachable panic in `Acceptor::accept`").
+advisory_alias("RUSTSEC-2024-0399", "CVE-2024-11738").
+advisory_alias("RUSTSEC-2024-0399", "GHSA-qg5g-gv98-5ffh").
+advisory_range("RUSTSEC-2024-0399", "rustls", "0.23.0", "0.23.0").
+advisory_range("RUSTSEC-2024-0399", "rustls", "0.23.13", "0.23.18").
+advisory(crates, "rustls", "RUSTSEC-2026-0285", "unrated", "TLS 1.3 handshake messages incorrectly accepted across encryption level boundaries").
+advisory_alias("RUSTSEC-2026-0285", "CVE-2026-123613").
+advisory_alias("RUSTSEC-2026-0285", "GHSA-2mjx-qc3c-rqvc").
+advisory_range("RUSTSEC-2026-0285", "rustls", "0.23.13", "0.23.45").
+advisory(crates, "rustls", "RUSTSEC-2026-0346", "unrated", "`Debug` impls for client session values expose TLS secrets").
+advisory_alias("RUSTSEC-2026-0346", "CVE-2026-123609").
+advisory_alias("RUSTSEC-2026-0346", "GHSA-c8m5-c952-6cm4").
+advisory_range("RUSTSEC-2026-0346", "rustls", "0.21.0", "0.23.46").
+advisory(crates, "rustls", "RUSTSEC-2026-0347", "unrated", "Buffered application data sent to outer server after ECH rejection").
+advisory_alias("RUSTSEC-2026-0347", "CVE-2026-123612").
+advisory_alias("RUSTSEC-2026-0347", "GHSA-vp88-798v-h67f").
+advisory_range("RUSTSEC-2026-0347", "rustls", "0.23.44", "0.23.46").
+advisory(crates, "rustls", "RUSTSEC-2026-0348", "unrated", "Brotli certificate decompression can allocate up to 1 GiB before authentication").
+advisory_alias("RUSTSEC-2026-0348", "CVE-2026-123610").
+advisory_alias("RUSTSEC-2026-0348", "GHSA-h2v8-394m-p7vv").
+advisory_range("RUSTSEC-2026-0348", "rustls", "0.23.9", "0.23.46").
+advisory(crates, "rustls", "RUSTSEC-2026-0349", "unrated", "Unauthenticated ServerHello can downgrade later connections to classical key exchange").
+advisory_alias("RUSTSEC-2026-0349", "CVE-2026-123611").
+advisory_alias("RUSTSEC-2026-0349", "GHSA-w44r-93j7-qv28").
+advisory_range("RUSTSEC-2026-0349", "rustls", "0.0.0-0", "0.23.46").

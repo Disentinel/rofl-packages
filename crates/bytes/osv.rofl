@@ -1,0 +1,13 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "bytes", "1.12.2", 2, 20261213).
+advisory(crates, "bytes", "GHSA-434x-w66g-qw3r", "moderate", "bytes has integer overflow in BytesMut::reserve").
+advisory_alias("GHSA-434x-w66g-qw3r", "CVE-2026-25541").
+advisory_alias("GHSA-434x-w66g-qw3r", "RUSTSEC-2026-0007").
+advisory_range("GHSA-434x-w66g-qw3r", "bytes", "1.2.1", "1.11.1").
+advisory(crates, "bytes", "RUSTSEC-2026-0007", "unrated", "Integer overflow in `BytesMut::reserve`").
+advisory_alias("RUSTSEC-2026-0007", "CVE-2026-25541").
+advisory_alias("RUSTSEC-2026-0007", "GHSA-434x-w66g-qw3r").
+advisory_range("RUSTSEC-2026-0007", "bytes", "1.2.1", "1.11.1").

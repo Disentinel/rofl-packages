@@ -1,0 +1,29 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read proc-macro2 1.0.107:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "proc-macro2", "1.0.107", "proc_macro2", 95, 74, 20261213).
+pkg_depends(crates, "proc-macro2", "1.0.107", "unicode-ident").
+pkg_dep_as(crates, "proc-macro2", "unicode-ident", "unicode_ident").
+pkg_derived_with(crates, "proc-macro2", "1.0.107", "unicode-ident/1.0.27/effects.rofl").
+pkg_open_at(crates, "proc-macro2", "1.0.107", "?", "Compiler", 3).
+pkg_open_at(crates, "proc-macro2", "1.0.107", "?", "f32_suffixed", 1).
+pkg_open_at(crates, "proc-macro2", "1.0.107", "?", "f64_suffixed", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::detection::unforce_fallback", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::extra::DelimSpan::join", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::Ident::new_checked", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::Ident::new_raw_checked", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::Literal::byte_character", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::Literal::byte_string", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::Literal::c_string", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::Literal::from_str_checked", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::Literal::string", 1).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::TokenStream::extend", 2).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::TokenStream::from", 2).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::fallback::TokenStream::from_str_checked", 2).
+pkg_via(crates, "proc-macro2", "1.0.107", "proc_macro2::rustc_literal_escaper::unescape_byte_str", 1).

@@ -1,0 +1,21 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "markdown-it-py", "4.3.0", 4, 20261213).
+advisory(pypi, "markdown-it-py", "GHSA-jrwr-5x3p-hvc3", high, "markdown-it-py Denial of Service vulnerability in the command line interface").
+advisory_alias("GHSA-jrwr-5x3p-hvc3", "CVE-2023-26302").
+advisory_alias("GHSA-jrwr-5x3p-hvc3", "PYSEC-2023-23").
+advisory_range("GHSA-jrwr-5x3p-hvc3", "markdown-it-py", "0", "2.2.0").
+advisory(pypi, "markdown-it-py", "GHSA-vrjv-mxr7-vjf8", high, "markdown-it-py Denial of Service vulnerability").
+advisory_alias("GHSA-vrjv-mxr7-vjf8", "CVE-2023-26303").
+advisory_alias("GHSA-vrjv-mxr7-vjf8", "PYSEC-2023-24").
+advisory_range("GHSA-vrjv-mxr7-vjf8", "markdown-it-py", "0", "2.2.0").
+advisory(pypi, "markdown-it-py", "PYSEC-2023-23", unrated, "Denial of service could be caused to the command line interface of markdown-it-py, before v2.2.0, if an attacker was allowed to use invalid UTF-8 characters as input.").
+advisory_alias("PYSEC-2023-23", "CVE-2023-26302").
+advisory_alias("PYSEC-2023-23", "GHSA-jrwr-5x3p-hvc3").
+advisory_range("PYSEC-2023-23", "markdown-it-py", "0", "2.2.0").
+advisory(pypi, "markdown-it-py", "PYSEC-2023-24", unrated, "Denial of service could be caused to markdown-it-py, before v2.2.0, if an attacker was allowed to force null assertions with specially crafted input.").
+advisory_alias("PYSEC-2023-24", "CVE-2023-26303").
+advisory_alias("PYSEC-2023-24", "GHSA-vrjv-mxr7-vjf8").
+advisory_range("PYSEC-2023-24", "markdown-it-py", "0", "2.2.0").

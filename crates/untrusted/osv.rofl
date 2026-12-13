@@ -1,0 +1,13 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "untrusted", "0.9.0", 2, 20261213).
+advisory(crates, "untrusted", "GHSA-wq8f-46ww-6c2h", "high", "Integer underflow in untrusted").
+advisory_alias("GHSA-wq8f-46ww-6c2h", "CVE-2018-20989").
+advisory_alias("GHSA-wq8f-46ww-6c2h", "RUSTSEC-2018-0001").
+advisory_range("GHSA-wq8f-46ww-6c2h", "untrusted", "0", "0.6.2").
+advisory(crates, "untrusted", "RUSTSEC-2018-0001", "unrated", "An integer underflow could lead to panic").
+advisory_alias("RUSTSEC-2018-0001", "CVE-2018-20989").
+advisory_alias("RUSTSEC-2018-0001", "GHSA-wq8f-46ww-6c2h").
+advisory_range("RUSTSEC-2018-0001", "untrusted", "0.0.0-0", "0.6.2").
