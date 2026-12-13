@@ -1,0 +1,87 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "starlette", "1.10.0", 20, 20261213).
+advisory(pypi, "starlette", "GHSA-2c2j-9gv5-cj73", moderate, "Starlette has possible denial-of-service vector when parsing large files in multipart forms").
+advisory_alias("GHSA-2c2j-9gv5-cj73", "CVE-2025-54121").
+advisory_alias("GHSA-2c2j-9gv5-cj73", "PYSEC-2026-1941").
+advisory_range("GHSA-2c2j-9gv5-cj73", "starlette", "0", "0.47.2").
+advisory(pypi, "starlette", "GHSA-74m5-2c7w-9w3x", high, "MultipartParser denial of service with too many fields or files").
+advisory_alias("GHSA-74m5-2c7w-9w3x", "CVE-2023-30798").
+advisory_alias("GHSA-74m5-2c7w-9w3x", "PYSEC-2023-48").
+advisory_range("GHSA-74m5-2c7w-9w3x", "starlette", "0", "0.25.0").
+advisory(pypi, "starlette", "GHSA-7f5h-v6xp-fcq8", high, "Starlette vulnerable to O(n^2) DoS via Range header merging in ``starlette.responses.FileResponse``").
+advisory_alias("GHSA-7f5h-v6xp-fcq8", "CVE-2025-62727").
+advisory_alias("GHSA-7f5h-v6xp-fcq8", "PYSEC-2026-1942").
+advisory_range("GHSA-7f5h-v6xp-fcq8", "starlette", "0.39.0", "0.49.1").
+advisory(pypi, "starlette", "GHSA-82w8-qh3p-5jfq", high, "Starlette: request.form() limits silently ignored for application/x-www-form-urlencoded enable DoS").
+advisory_alias("GHSA-82w8-qh3p-5jfq", "CVE-2026-54283").
+advisory_alias("GHSA-82w8-qh3p-5jfq", "PYSEC-2026-249").
+advisory_range("GHSA-82w8-qh3p-5jfq", "starlette", "0.4.1", "1.3.1").
+advisory(pypi, "starlette", "GHSA-86qp-5c8j-p5mr", moderate, "Starlette has missing Host header validation that poisons request.url.path, bypassing path-based security checks").
+advisory_alias("GHSA-86qp-5c8j-p5mr", "CVE-2026-48710").
+advisory_alias("GHSA-86qp-5c8j-p5mr", "PYSEC-2026-161").
+advisory_alias("GHSA-86qp-5c8j-p5mr", "X41-2026-002").
+advisory_range("GHSA-86qp-5c8j-p5mr", "starlette", "0", "1.0.1").
+advisory(pypi, "starlette", "GHSA-f96h-pmfr-66vw", high, "Starlette Denial of service (DoS) via multipart/form-data").
+advisory_alias("GHSA-f96h-pmfr-66vw", "CVE-2024-47874").
+advisory_alias("GHSA-f96h-pmfr-66vw", "PYSEC-2026-1943").
+advisory_range("GHSA-f96h-pmfr-66vw", "starlette", "0", "0.40.0").
+advisory(pypi, "starlette", "GHSA-jp82-jpqv-5vv3", low, "Starlette: Unvalidated request path concatenated into authority poisons request.url.hostname").
+advisory_alias("GHSA-jp82-jpqv-5vv3", "CVE-2026-54282").
+advisory_alias("GHSA-jp82-jpqv-5vv3", "PYSEC-2026-248").
+advisory_range("GHSA-jp82-jpqv-5vv3", "starlette", "0", "1.3.0").
+advisory(pypi, "starlette", "GHSA-v5gw-mw7f-84px", moderate, "Starlette has Path Traversal vulnerability in StaticFiles").
+advisory_alias("GHSA-v5gw-mw7f-84px", "CVE-2023-29159").
+advisory_alias("GHSA-v5gw-mw7f-84px", "PYSEC-2023-83").
+advisory_range("GHSA-v5gw-mw7f-84px", "starlette", "0.13.5", "0.27.0").
+advisory(pypi, "starlette", "GHSA-wqp7-x3pw-xc5r", high, "Starlette: SSRF and NTLM credential theft via UNC paths in StaticFiles on Windows").
+advisory_alias("GHSA-wqp7-x3pw-xc5r", "CVE-2026-48818").
+advisory_alias("GHSA-wqp7-x3pw-xc5r", "PYSEC-2026-2281").
+advisory_range("GHSA-wqp7-x3pw-xc5r", "starlette", "0", "1.1.0").
+advisory(pypi, "starlette", "GHSA-x746-7m8f-x49c", moderate, "Starlette: Arbitrary HTTP method dispatched to `HTTPEndpoint` attributes via `getattr`").
+advisory_alias("GHSA-x746-7m8f-x49c", "CVE-2026-48817").
+advisory_alias("GHSA-x746-7m8f-x49c", "PYSEC-2026-2280").
+advisory_range("GHSA-x746-7m8f-x49c", "starlette", "0", "1.1.0").
+advisory(pypi, "starlette", "PYSEC-2023-48", unrated, "There MultipartParser usage in Encode's Starlette python framework before versions 0.25.0 allows an unauthenticated and remote attacker to specify any number of form fields or files which can cause ex").
+advisory_alias("PYSEC-2023-48", "CVE-2023-30798").
+advisory_alias("PYSEC-2023-48", "GHSA-74m5-2c7w-9w3x").
+advisory_range("PYSEC-2023-48", "starlette", "0", "0.25.0").
+advisory(pypi, "starlette", "PYSEC-2023-83", unrated, "Directory traversal vulnerability in Starlette versions 0.13.5 and later and prior to 0.27.0 allows a remote unauthenticated attacker to view files in a web service which was built using Starlette.").
+advisory_alias("PYSEC-2023-83", "CVE-2023-29159").
+advisory_alias("PYSEC-2023-83", "GHSA-v5gw-mw7f-84px").
+advisory_range("PYSEC-2023-83", "starlette", "0.13.5", "0.27.0").
+advisory(pypi, "starlette", "PYSEC-2026-161", unrated, "BadHost: Missing Host header validation poisons request.url.path, bypassing path-based security checks").
+advisory_alias("PYSEC-2026-161", "CVE-2026-48710").
+advisory_alias("PYSEC-2026-161", "GHSA-86qp-5c8j-p5mr").
+advisory_alias("PYSEC-2026-161", "X41-2026-002").
+advisory_range("PYSEC-2026-161", "starlette", "0", "1.0.1").
+advisory(pypi, "starlette", "PYSEC-2026-1941", unrated, "Starlette has possible denial-of-service vector when parsing large files in multipart forms").
+advisory_alias("PYSEC-2026-1941", "CVE-2025-54121").
+advisory_alias("PYSEC-2026-1941", "GHSA-2c2j-9gv5-cj73").
+advisory_range("PYSEC-2026-1941", "starlette", "0", "0.47.2").
+advisory(pypi, "starlette", "PYSEC-2026-1942", unrated, "Starlette vulnerable to O(n^2) DoS via Range header merging in ``starlette.responses.FileResponse``").
+advisory_alias("PYSEC-2026-1942", "CVE-2025-62727").
+advisory_alias("PYSEC-2026-1942", "GHSA-7f5h-v6xp-fcq8").
+advisory_range("PYSEC-2026-1942", "starlette", "0.39.0", "0.49.1").
+advisory(pypi, "starlette", "PYSEC-2026-1943", unrated, "Starlette Denial of service (DoS) via multipart/form-data").
+advisory_alias("PYSEC-2026-1943", "CVE-2024-47874").
+advisory_alias("PYSEC-2026-1943", "GHSA-f96h-pmfr-66vw").
+advisory_range("PYSEC-2026-1943", "starlette", "0", "0.40.0").
+advisory(pypi, "starlette", "PYSEC-2026-2280", unrated, "Starlette is a lightweight ASGI framework/toolkit. In versions 1.0.1 and below, when dispatching a request, HTTPEndpoint selects the handler by lowercasing the HTTP method and looking it up as an attr").
+advisory_alias("PYSEC-2026-2280", "CVE-2026-48817").
+advisory_alias("PYSEC-2026-2280", "GHSA-x746-7m8f-x49c").
+advisory_range("PYSEC-2026-2280", "starlette", "0", "1.1.0").
+advisory(pypi, "starlette", "PYSEC-2026-2281", unrated, "Starlette is a lightweight ASGI framework/toolkit. In versions 1.0.1 and earlier, StaticFiles on Windows is vulnerable to SSRF. An UNC path such as \\\\attacker.com\\share can cause os.path.realpath to i").
+advisory_alias("PYSEC-2026-2281", "CVE-2026-48818").
+advisory_alias("PYSEC-2026-2281", "GHSA-wqp7-x3pw-xc5r").
+advisory_range("PYSEC-2026-2281", "starlette", "0", "1.1.0").
+advisory(pypi, "starlette", "PYSEC-2026-248", unrated, "Starlette is a lightweight ASGI framework/toolkit. Prior to 1.3.0, the HTTP request path is not validated before being used to reconstruct request.url. Because request.url is rebuilt by concatenating ").
+advisory_alias("PYSEC-2026-248", "CVE-2026-54282").
+advisory_alias("PYSEC-2026-248", "GHSA-jp82-jpqv-5vv3").
+advisory_range("PYSEC-2026-248", "starlette", "0", "1.3.0").
+advisory(pypi, "starlette", "PYSEC-2026-249", unrated, "Starlette is a lightweight ASGI framework/toolkit. From 0.4.1 until 1.3.1, request.form() accepts max_fields and max_part_size to bound resource consumption while parsing form data. These limits are e").
+advisory_alias("PYSEC-2026-249", "CVE-2026-54283").
+advisory_alias("PYSEC-2026-249", "GHSA-82w8-qh3p-5jfq").
+advisory_range("PYSEC-2026-249", "starlette", "0.4.1", "1.3.1").

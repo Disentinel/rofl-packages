@@ -1,0 +1,29 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "sqlalchemy", "2.1.10", 6, 20261213).
+advisory(pypi, "sqlalchemy", "GHSA-38fc-9xqv-7f7q", critical, "SQLAlchemy is vulnerable to SQL Injection via group_by parameter ").
+advisory_alias("GHSA-38fc-9xqv-7f7q", "CVE-2019-7548").
+advisory_alias("GHSA-38fc-9xqv-7f7q", "PYSEC-2019-124").
+advisory_range("GHSA-38fc-9xqv-7f7q", "sqlalchemy", "0", "1.2.19").
+advisory(pypi, "sqlalchemy", "GHSA-887w-45rq-vxgf", critical, "SQLAlchemy vulnerable to SQL Injection via order_by parameter").
+advisory_alias("GHSA-887w-45rq-vxgf", "CVE-2019-7164").
+advisory_alias("GHSA-887w-45rq-vxgf", "PYSEC-2019-123").
+advisory_range("GHSA-887w-45rq-vxgf", "sqlalchemy", "0", "1.3.0b3").
+advisory(pypi, "sqlalchemy", "GHSA-hfg2-wf6j-x53p", critical, "SQLAlchemy vulnerable to SQL injection").
+advisory_alias("GHSA-hfg2-wf6j-x53p", "CVE-2012-0805").
+advisory_alias("GHSA-hfg2-wf6j-x53p", "PYSEC-2012-9").
+advisory_range("GHSA-hfg2-wf6j-x53p", "sqlalchemy", "0", "0.7.0b4").
+advisory(pypi, "sqlalchemy", "PYSEC-2012-9", unrated, "Multiple SQL injection vulnerabilities in SQLAlchemy before 0.7.0b4, as used in Keystone, allow remote attackers to execute arbitrary SQL commands via the (1) limit or (2) offset keyword to the select").
+advisory_alias("PYSEC-2012-9", "CVE-2012-0805").
+advisory_alias("PYSEC-2012-9", "GHSA-hfg2-wf6j-x53p").
+advisory_range("PYSEC-2012-9", "sqlalchemy", "0", "0.7.0").
+advisory(pypi, "sqlalchemy", "PYSEC-2019-123", unrated, "SQLAlchemy before 1.3.0b3 allows SQL Injection via the order_by parameter. The fix (commit 30307c4) was applied only to the main branch and was never backported to the 1.2.x release line; all 1.2.x ve").
+advisory_alias("PYSEC-2019-123", "CVE-2019-7164").
+advisory_alias("PYSEC-2019-123", "GHSA-887w-45rq-vxgf").
+advisory_range("PYSEC-2019-123", "sqlalchemy", "0", "1.3.0b3").
+advisory(pypi, "sqlalchemy", "PYSEC-2019-124", unrated, "SQLAlchemy 1.2.17 has SQL Injection when the group_by parameter can be controlled.").
+advisory_alias("PYSEC-2019-124", "CVE-2019-7548").
+advisory_alias("PYSEC-2019-124", "GHSA-38fc-9xqv-7f7q").
+advisory_range("PYSEC-2019-124", "sqlalchemy", "0", "1.2.18").

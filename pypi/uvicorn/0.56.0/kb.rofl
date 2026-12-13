@@ -1,0 +1,386 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read uvicorn 0.56.0:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "uvicorn", "0.56.0", "uvicorn-0.56.0-py3-none-any.whl", 989, 415, 20261213).
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/config").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/importer").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/logging").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/main").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/server").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/workers").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/lifespan").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/lifespan/off").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/lifespan/on").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/loops").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/loops/asyncio").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/loops/auto").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/loops/uvloop").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/loops/zuvloop").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/middleware").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/middleware/asgi2").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/middleware/message_logger").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/middleware/proxy_headers").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/middleware/wsgi").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/utils").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/auto").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/auto_zttp_impl").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/flow_control").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/auto").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_impl").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/statreload").
+pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/watchfilesreload").
+pkg_depends(pypi, "uvicorn", "0.56.0", "click").
+pkg_depends(pypi, "uvicorn", "0.56.0", "h11").
+pkg_derived_with(pypi, "uvicorn", "0.56.0", "click/8.5.1/effects.rofl").
+pkg_derived_with(pypi, "uvicorn", "0.56.0", "h11/0.16.0/effects.rofl").
+pkg_open_at(pypi, "uvicorn", "0.56.0", "ASGISendEvent", "get", 12).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "Any", "copy", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "Any", "get", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "Any", "partition", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "Headers", "get_all", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "Headers", "raw_items", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "LifespanSendMessage", "get", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "Path", "is_absolute", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "Path", "is_dir", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "Path", "resolve", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "WWWScope", "get", 8).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "contextvars", "Context", 9).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "copy.copy", "getMessage", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "h11", "Connection", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "h11", "EndOfMessage", 4).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "h11", "InformationalResponse", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "h11", "Response", 4).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "h11.Connection", "next_event", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "h11.Connection", "send", 12).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "h11.Connection", "start_next_cycle", 6).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "httptools", "HttpRequestParser", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "httptools", "parse_url", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "httptools.HttpRequestParser", "feed_data", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "httptools.HttpRequestParser", "get_http_version", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "httptools.HttpRequestParser", "get_method", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "httptools.HttpRequestParser", "set_dangerous_leniencies", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "httptools.HttpRequestParser", "should_keep_alive", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "httptools.HttpRequestParser", "should_upgrade", 9).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "importlib", "import_module", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "inspect", "isclass", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "inspect", "isfunction", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "io", "StringIO", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "multiprocessing", "Pipe", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "multiprocessing.get_context", "Process", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "os", "fspath", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "os.fspath", "endswith", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "pathlib.Path", "is_socket", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "pathlib.Path.cwd", "glob", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "signal", "siginterrupt", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket", "fromfd", 24).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket", "socket", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket.fromfd", "close", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket.fromfd", "getsockname", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket.fromfd", "set_inheritable", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket.fromfd", "setsockopt", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket.socket", "close", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket.socket", "getsockname", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket.socket", "set_inheritable", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "socket.socket", "setsockopt", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl", "SSLContext", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl", "VerifyMode", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl.SSLContext", "load_cert_chain", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl.SSLContext", "load_verify_locations", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl.SSLContext", "set_alpn_protocols", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl.SSLContext", "set_ciphers", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "super", "connection_lost", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "super", "connection_made", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "super", "formatMessage", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "sys", "insert", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "sys.stderr", "isatty", 1).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "sys.stdin", "fileno", 2).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "sys.stdout", "isatty", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "token", "lower", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "token", "strip", 5).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "token.lower", "strip", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "typing.cast", "close", 27).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "typing.cast", "is_closing", 12).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "typing.cast", "pause_reading", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "typing.cast", "resume_reading", 6).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "typing.cast", "write", 30).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "watchfiles", "watch", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "websockets/datastructures", "Headers", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "websockets/datastructures.Headers", "setdefault", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "websockets/extensions/permessage_deflate", "ServerPerMessageDeflateFactory", 5).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "websockets/http11", "Response", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto", "AcceptConnection", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto", "CloseConnection", 12).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto", "Message", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto", "Ping", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto", "RejectConnection", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto", "RejectData", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto", "WSConnection", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto.WSConnection", "events", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto.WSConnection", "receive_data", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto.WSConnection", "send", 27).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto.events", "RejectConnection", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto.events", "RejectData", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "wsproto/extensions", "PerMessageDeflate", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "yaml", "safe_load", 19).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp", "Connection", 6).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "close", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "data_to_send", 6).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "end_message", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "has_pending_send", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "initiate_connection", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "next_event", 9).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "receive_data", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "receive_event", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "send_data", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "send_response", 3).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "start_next_cycle", 6).
+pkg_open_at(pypi, "uvicorn", "0.56.0", "zttp.Connection", "stream", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/_compat.py:30", 2).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/middleware/wsgi.py:152", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/middleware/wsgi.py:155", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/flow_control.py:24", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/flow_control.py:29", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/flow_control.py:34", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/flow_control.py:43", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/flow_control.py:54", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:133", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:202", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:260", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:262", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:271", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:276", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:299", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:301", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:333", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:355", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:361", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:461", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:496", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:509", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:516", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:525", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:533", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:538", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:540", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:134", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:208", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:210", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:215", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:216", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:225", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:304", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:323", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:342", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:367", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:373", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:470", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:518", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:529", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:549", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:578", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:580", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:120", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:180", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:279", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:280", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:290", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:349", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:355", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:465", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:577", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:579", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:108", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:214", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:216", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:224", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:256", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:258", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:285", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:310", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:316", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:418", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:541", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:543", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_impl.py:178", 2).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_impl.py:237", 2).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_impl.py:288", 2).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_impl.py:335", 2).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:163", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:183", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:229", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:246", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:286", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:308", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:352", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:367", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:386", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:396", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:405", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:437", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:466", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:481", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:514", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:523", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:551", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:198", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:257", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:267", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:268", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:271", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:468", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:499", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:116", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:191", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:268", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:292", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:308", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:86", 5).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:100", 7).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:106", 8).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:107", 8).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:56", 8).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:84", 8).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:96", 7).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:97", 7).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:118", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:124", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:167", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:171", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:192", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:193", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:281", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:282", 3).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:60", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:77", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:80", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:91", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:99", 1).
+pkg_unplaced_at(pypi, "uvicorn", "0.56.0", "uvicorn/workers.py:104", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/_compat.py:asyncio_run", 7).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/_subprocess.py:get_subprocess", 16).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/config.py:Config.__init__", 4).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/config.py:Config.bind_socket", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/config.py:Config.configure_logging", 19).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/config.py:Config.load", 23).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/config.py:Config.load_app", 21).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/config.py:create_ssl_context", 19).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/config.py:is_dir", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/config.py:resolve_reload_patterns", 19).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/importer.py:import_from_string", 57).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/logging.py:ColourizedFormatter.formatMessage", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/main.py:run", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/middleware/proxy_headers.py:ProxyHeadersMiddleware.__init__", 19).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/middleware/proxy_headers.py:_TrustedHosts.__init__", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/auto_zttp_impl.py:AutoZttpProtocol._switch", 4).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:H11Protocol._should_upgrade", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:H11Protocol.handle_events", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:H11Protocol.handle_websocket_upgrade", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:H11Protocol.send_400_response", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:RequestResponseCycle.send", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/h11_impl.py:RequestResponseCycle.send_500_response", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:HttpToolsProtocol._should_upgrade", 12).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:HttpToolsProtocol._start_asgi_task", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:HttpToolsProtocol.handle_websocket_upgrade", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:HttpToolsProtocol.send_400_response", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:RequestResponseCycle.send", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/httptools_impl.py:RequestResponseCycle.send_500_response", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:RequestResponseCycle.run_asgi", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:RequestResponseCycle.send", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:RequestResponseCycle.send_500_response", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol._close_connection", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol.events", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol.flush", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol.handle_events", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol.handle_idle", 12).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol.handle_request", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol.handle_rst_stream", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol.on_stream_closed", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_h2_impl.py:ZttpH2Protocol.resume_reading_if_idle", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:RequestResponseCycle.send", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:RequestResponseCycle.send_500_response", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:ZttpProtocol._should_upgrade", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:ZttpProtocol.handle_events", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:ZttpProtocol.handle_remote_protocol_error", 9).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:ZttpProtocol.handle_websocket_upgrade", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/http/zttp_impl.py:ZttpProtocol.send_400_response", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/utils.py:get_client_addr", 12).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_impl.py:WebSocketProtocol.run_asgi", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_impl.py:WebSocketProtocol.send_500_response", 4).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_bytes", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_close", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_connect", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_cont", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_events", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_handshake_exception", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_parser_exception", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_ping", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.handle_text", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.run_asgi", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.send_500_response", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/websockets_sansio_impl.py:WebSocketsSansIOProtocol.send_receive_event_to_app", 9).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:WSProtocol.handle_close", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:WSProtocol.handle_connect", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:WSProtocol.handle_events", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:WSProtocol.handle_message", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:WSProtocol.handle_ping", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:WSProtocol.run_asgi", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/protocols/websockets/wsproto_impl.py:WSProtocol.send_500_response", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:Server._serve", 5).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:Server.on_tick", 5).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:Server.run", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:Server.serve", 5).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/server.py:Server.startup._share_socket", 5).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:BaseReload.restart", 11).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:BaseReload.run", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:BaseReload.shutdown", 8).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/basereload.py:BaseReload.startup", 8).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Multiprocess.init_processes", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Multiprocess.join_all", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Multiprocess.keep_subprocess_alive", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Multiprocess.restart_all", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Multiprocess.run", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Multiprocess.terminate_all", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.__init__", 12).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process._healthcheck", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.is_alive", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.is_ready", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.join", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.kill", 6).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.ping", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.pong", 1).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.start", 12).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.wait_until_ready", 3).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/watchfilesreload.py:WatchFilesReload.__init__", 2).
+pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/workers.py:UvicornWorker._serve", 2).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", clock).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", disk_delete).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", disk_meta).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", disk_read).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", disk_write).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", env_read).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", env_write).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", net_listen).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", os_info).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", proc_exit).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", proc_signal).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", stderr).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", stdin).
+pkg_load_effect(pypi, "uvicorn", "0.56.0", stdout).

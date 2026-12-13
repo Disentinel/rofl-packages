@@ -8,7 +8,13 @@ ROFL facts, one directory per package and version, as DefinitelyTyped keeps type
     npm/<name>/<version>/effects.rofl  api_effect / api_none rows of @js, derived by the JS model from the package's own code
     npm/<name>/<version>/kb.rofl     how far the model read it: members, what keeps a member open, what it was read with
 
-Nothing here is written by hand. `rofl/scanners/npm_kb.py` (Disentinel/rofl) writes it: `top`, `osv`, `derive`.
+    pypi/top/top.rofl                the most downloaded projects of PyPI, dated (hugovk/top-pypi-packages, 30 days)
+    pypi/<name>/osv.rofl             the project's advisories from OSV (ecosystem PyPI)
+    pypi/<name>/<version>/effects.rofl  api_effect / api_none rows of @python, derived from the project's own wheel
+    pypi/<name>/<version>/kb.rofl    how far @python read it: members, and counted, what keeps the open ones open
+
+Nothing here is written by hand. `rofl/scanners/npm_kb.py` and `rofl/scanners/pypi_kb.py` (Disentinel/rofl) write
+it: `top`, `osv`, `derive`.
 A member gets a row only where the model proves it; a member it cannot close has no row and kb.rofl says why.
 
 ## How a world reads it
@@ -21,6 +27,9 @@ for the packages of its lockfile:
     uses(js).
     scan_root(js, "src").
     packages(npm, "package-lock.json", "enox://rofl.enox.dev/packages.rofl.enox.dev").
+
+and a Python world `uses(python).` with `packages(pypi, "uv.lock", ...)` (poetry.lock, pylock.toml or a pinned
+requirements file too): pypi/requests/2.34.2 is the book `pypi.requests.2.34.2`.
 
 The engine reads each package and version of the lockfile from the node, every batch's signature checked, kept under
 ~/.cache/rofl/enox and answered from there when the node is out of reach; `pkg_in_lock(npm, Name, Version)` says

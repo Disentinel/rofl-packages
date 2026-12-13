@@ -1,0 +1,36 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read pycparser 3.12:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "pycparser", "3.12", "pycparser-3.12-py3-none-any.whl", 268, 152, 20261213).
+pkg_module(pypi, "pycparser", "3.12", "pycparser").
+pkg_module(pypi, "pycparser", "3.12", "pycparser/ast_transforms").
+pkg_module(pypi, "pycparser", "3.12", "pycparser/c_ast").
+pkg_module(pypi, "pycparser", "3.12", "pycparser/c_generator").
+pkg_module(pypi, "pycparser", "3.12", "pycparser/c_lexer").
+pkg_module(pypi, "pycparser", "3.12", "pycparser/c_parser").
+pkg_unplaced_at(pypi, "pycparser", "3.12", "pycparser/c_ast.py:139", 61).
+pkg_unplaced_at(pypi, "pycparser", "3.12", "pycparser/c_generator.py:40", 1).
+pkg_unplaced_at(pypi, "pycparser", "3.12", "pycparser/c_generator.py:46", 1).
+pkg_unplaced_at(pypi, "pycparser", "3.12", "pycparser/c_parser.py:114", 1).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._generate_attributes", 9).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._generate_body", 3).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._generate_decl", 1).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._generate_stmt", 8).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._generate_struct_union_enum", 3).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._generate_type", 8).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._parenthesize_if", 2).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._parenthesize_unless_simple", 5).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._visit_decl_group", 1).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator._visit_expr", 23).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator.visit", 15).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_generator.py:CGenerator.visit_Decl", 1).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_lexer.py:CLexer._handle_ppline", 2).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_lexer.py:CLexer._match_token", 2).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_parser.py:CParser._parse_translation_unit_or_empty", 1).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_parser.py:CParser._peek", 1).
+pkg_via(pypi, "pycparser", "3.12", "pycparser/c_parser.py:CParser.parse", 1).

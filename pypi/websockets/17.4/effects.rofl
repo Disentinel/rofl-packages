@@ -1,0 +1,1156 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of websockets 17.4 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "websockets", "PayloadTooBig", stderr).
+api_effect(python, "websockets.ConnectionClosed", "code", stderr).
+api_effect(python, "websockets.ConnectionClosed", "reason", stderr).
+api_effect(python, "websockets.ConnectionClosedError", "code", stderr).
+api_effect(python, "websockets.ConnectionClosedError", "reason", stderr).
+api_effect(python, "websockets.ConnectionClosedOK", "code", stderr).
+api_effect(python, "websockets.ConnectionClosedOK", "reason", stderr).
+api_effect(python, "websockets.Request", "exception", stderr).
+api_effect(python, "websockets.Response", "exception", stderr).
+api_effect(python, "websockets/asyncio/client", "backoff", random).
+api_effect(python, "websockets/asyncio/client.Response", "exception", stderr).
+api_effect(python, "websockets/asyncio/connection.ConnectionClosed", "code", stderr).
+api_effect(python, "websockets/asyncio/connection.ConnectionClosed", "reason", stderr).
+api_effect(python, "websockets/asyncio/connection.ConnectionClosedOK", "code", stderr).
+api_effect(python, "websockets/asyncio/connection.ConnectionClosedOK", "reason", stderr).
+api_effect(python, "websockets/asyncio/connection.Request", "exception", stderr).
+api_effect(python, "websockets/asyncio/connection.Response", "exception", stderr).
+api_effect(python, "websockets/asyncio/router.Request", "exception", stderr).
+api_effect(python, "websockets/asyncio/router.Response", "exception", stderr).
+api_effect(python, "websockets/asyncio/server.Request", "exception", stderr).
+api_effect(python, "websockets/asyncio/server.Response", "exception", stderr).
+api_effect(python, "websockets/cli", "print_during_input", stdout).
+api_effect(python, "websockets/cli", "print_incoming_messages", stdout).
+api_effect(python, "websockets/cli", "print_over_input", stdout).
+api_effect(python, "websockets/cli.ConnectionClosed", "code", stderr).
+api_effect(python, "websockets/cli.ConnectionClosed", "reason", stderr).
+api_effect(python, "websockets/client", "backoff", random).
+api_effect(python, "websockets/client", "generate_key", random).
+api_effect(python, "websockets/client.Request", "exception", stderr).
+api_effect(python, "websockets/client.Response", "exception", stderr).
+api_effect(python, "websockets/exceptions", "PayloadTooBig", stderr).
+api_effect(python, "websockets/exceptions.ConnectionClosed", "code", stderr).
+api_effect(python, "websockets/exceptions.ConnectionClosed", "reason", stderr).
+api_effect(python, "websockets/exceptions.ConnectionClosedError", "code", stderr).
+api_effect(python, "websockets/exceptions.ConnectionClosedError", "reason", stderr).
+api_effect(python, "websockets/exceptions.ConnectionClosedOK", "code", stderr).
+api_effect(python, "websockets/exceptions.ConnectionClosedOK", "reason", stderr).
+api_effect(python, "websockets/extensions/permessage_deflate", "PayloadTooBig", stderr).
+api_effect(python, "websockets/frames", "PayloadTooBig", stderr).
+api_effect(python, "websockets/http11.Request", "exception", stderr).
+api_effect(python, "websockets/http11.Response", "exception", stderr).
+api_effect(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "host", stderr).
+api_effect(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "port", stderr).
+api_effect(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "secure", stderr).
+api_effect(python, "websockets/legacy/auth.WebSocketServerProtocol", "host", stderr).
+api_effect(python, "websockets/legacy/auth.WebSocketServerProtocol", "port", stderr).
+api_effect(python, "websockets/legacy/auth.WebSocketServerProtocol", "process_request", stderr).
+api_effect(python, "websockets/legacy/auth.WebSocketServerProtocol", "secure", stderr).
+api_effect(python, "websockets/legacy/client", "build_request", random).
+api_effect(python, "websockets/legacy/client.WebSocketClientProtocol", "host", stderr).
+api_effect(python, "websockets/legacy/client.WebSocketClientProtocol", "port", stderr).
+api_effect(python, "websockets/legacy/client.WebSocketClientProtocol", "secure", stderr).
+api_effect(python, "websockets/legacy/client.WebSocketCommonProtocol", "host", stderr).
+api_effect(python, "websockets/legacy/client.WebSocketCommonProtocol", "port", stderr).
+api_effect(python, "websockets/legacy/client.WebSocketCommonProtocol", "secure", stderr).
+api_effect(python, "websockets/legacy/framing", "PayloadTooBig", stderr).
+api_effect(python, "websockets/legacy/handshake", "build_request", random).
+api_effect(python, "websockets/legacy/handshake", "generate_key", random).
+api_effect(python, "websockets/legacy/protocol", "PayloadTooBig", stderr).
+api_effect(python, "websockets/legacy/protocol.ConnectionClosed", "code", stderr).
+api_effect(python, "websockets/legacy/protocol.ConnectionClosed", "reason", stderr).
+api_effect(python, "websockets/legacy/protocol.ConnectionClosedError", "code", stderr).
+api_effect(python, "websockets/legacy/protocol.ConnectionClosedError", "reason", stderr).
+api_effect(python, "websockets/legacy/protocol.ConnectionClosedOK", "code", stderr).
+api_effect(python, "websockets/legacy/protocol.ConnectionClosedOK", "reason", stderr).
+api_effect(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "host", stderr).
+api_effect(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "port", stderr).
+api_effect(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "secure", stderr).
+api_effect(python, "websockets/legacy/server.WebSocketCommonProtocol", "host", stderr).
+api_effect(python, "websockets/legacy/server.WebSocketCommonProtocol", "port", stderr).
+api_effect(python, "websockets/legacy/server.WebSocketCommonProtocol", "secure", stderr).
+api_effect(python, "websockets/legacy/server.WebSocketServerProtocol", "host", stderr).
+api_effect(python, "websockets/legacy/server.WebSocketServerProtocol", "port", stderr).
+api_effect(python, "websockets/legacy/server.WebSocketServerProtocol", "process_request", stderr).
+api_effect(python, "websockets/legacy/server.WebSocketServerProtocol", "secure", stderr).
+api_effect(python, "websockets/protocol", "PayloadTooBig", stderr).
+api_effect(python, "websockets/protocol.ConnectionClosed", "code", stderr).
+api_effect(python, "websockets/protocol.ConnectionClosed", "reason", stderr).
+api_effect(python, "websockets/protocol.ConnectionClosedError", "code", stderr).
+api_effect(python, "websockets/protocol.ConnectionClosedError", "reason", stderr).
+api_effect(python, "websockets/protocol.ConnectionClosedOK", "code", stderr).
+api_effect(python, "websockets/protocol.ConnectionClosedOK", "reason", stderr).
+api_effect(python, "websockets/protocol.Request", "exception", stderr).
+api_effect(python, "websockets/protocol.Response", "exception", stderr).
+api_effect(python, "websockets/server.Request", "exception", stderr).
+api_effect(python, "websockets/server.Response", "exception", stderr).
+api_effect(python, "websockets/sync/client", "Deadline", clock).
+api_effect(python, "websockets/sync/client", "backoff", random).
+api_effect(python, "websockets/sync/client.ClientConnection", "maybe_raise_legacy_warning", stderr).
+api_effect(python, "websockets/sync/client.ClientConnection", "start_keepalive", thread_start).
+api_effect(python, "websockets/sync/client.Connection", "start_keepalive", thread_start).
+api_effect(python, "websockets/sync/client.Deadline", "timeout", clock).
+api_effect(python, "websockets/sync/client.Response", "exception", stderr).
+api_effect(python, "websockets/sync/connection", "Deadline", clock).
+api_effect(python, "websockets/sync/connection.Connection", "start_keepalive", thread_start).
+api_effect(python, "websockets/sync/connection.ConnectionClosed", "code", stderr).
+api_effect(python, "websockets/sync/connection.ConnectionClosed", "reason", stderr).
+api_effect(python, "websockets/sync/connection.ConnectionClosedOK", "code", stderr).
+api_effect(python, "websockets/sync/connection.ConnectionClosedOK", "reason", stderr).
+api_effect(python, "websockets/sync/connection.Deadline", "timeout", clock).
+api_effect(python, "websockets/sync/connection.Request", "exception", stderr).
+api_effect(python, "websockets/sync/connection.Response", "exception", stderr).
+api_effect(python, "websockets/sync/messages", "Deadline", clock).
+api_effect(python, "websockets/sync/messages.Deadline", "timeout", clock).
+api_effect(python, "websockets/sync/router.Request", "exception", stderr).
+api_effect(python, "websockets/sync/router.Response", "exception", stderr).
+api_effect(python, "websockets/sync/router.ServerConnection", "start_keepalive", thread_start).
+api_effect(python, "websockets/sync/server", "Deadline", clock).
+api_effect(python, "websockets/sync/server.Connection", "start_keepalive", thread_start).
+api_effect(python, "websockets/sync/server.Deadline", "timeout", clock).
+api_effect(python, "websockets/sync/server.Request", "exception", stderr).
+api_effect(python, "websockets/sync/server.Response", "exception", stderr).
+api_effect(python, "websockets/sync/server.ServerConnection", "start_keepalive", thread_start).
+api_effect(python, "websockets/sync/utils", "Deadline", clock).
+api_effect(python, "websockets/sync/utils.Deadline", "timeout", clock).
+api_effect(python, "websockets/trio/client", "backoff", random).
+api_effect(python, "websockets/trio/client.Response", "exception", stderr).
+api_effect(python, "websockets/trio/connection.ConnectionClosed", "code", stderr).
+api_effect(python, "websockets/trio/connection.ConnectionClosed", "reason", stderr).
+api_effect(python, "websockets/trio/connection.ConnectionClosedOK", "code", stderr).
+api_effect(python, "websockets/trio/connection.ConnectionClosedOK", "reason", stderr).
+api_effect(python, "websockets/trio/connection.Request", "exception", stderr).
+api_effect(python, "websockets/trio/connection.Response", "exception", stderr).
+api_effect(python, "websockets/trio/router.Request", "exception", stderr).
+api_effect(python, "websockets/trio/router.Response", "exception", stderr).
+api_effect(python, "websockets/trio/server.Request", "exception", stderr).
+api_effect(python, "websockets/trio/server.Response", "exception", stderr).
+api_effect(python, "websockets/utils", "generate_key", random).
+api_none(python, "websockets", "Close").
+api_none(python, "websockets", "CloseCode").
+api_none(python, "websockets", "ConcurrencyError").
+api_none(python, "websockets", "ConnectionClosed").
+api_none(python, "websockets", "ConnectionClosedError").
+api_none(python, "websockets", "ConnectionClosedOK").
+api_none(python, "websockets", "DuplicateParameter").
+api_none(python, "websockets", "Frame").
+api_none(python, "websockets", "HeaderLineTooLong").
+api_none(python, "websockets", "InvalidHandshake").
+api_none(python, "websockets", "InvalidHeader").
+api_none(python, "websockets", "InvalidHeaderFormat").
+api_none(python, "websockets", "InvalidHeaderValue").
+api_none(python, "websockets", "InvalidMessage").
+api_none(python, "websockets", "InvalidMethod").
+api_none(python, "websockets", "InvalidOrigin").
+api_none(python, "websockets", "InvalidParameterName").
+api_none(python, "websockets", "InvalidParameterValue").
+api_none(python, "websockets", "InvalidProtocol").
+api_none(python, "websockets", "InvalidProxy").
+api_none(python, "websockets", "InvalidProxyMessage").
+api_none(python, "websockets", "InvalidProxyStatus").
+api_none(python, "websockets", "InvalidState").
+api_none(python, "websockets", "InvalidStatus").
+api_none(python, "websockets", "InvalidURI").
+api_none(python, "websockets", "InvalidUpgrade").
+api_none(python, "websockets", "MultipleValuesError").
+api_none(python, "websockets", "NegotiationError").
+api_none(python, "websockets", "Opcode").
+api_none(python, "websockets", "ProtocolError").
+api_none(python, "websockets", "ProxyError").
+api_none(python, "websockets", "Request").
+api_none(python, "websockets", "RequestLineTooLong").
+api_none(python, "websockets", "Response").
+api_none(python, "websockets", "Router").
+api_none(python, "websockets", "SecurityError").
+api_none(python, "websockets", "Side").
+api_none(python, "websockets", "State").
+api_none(python, "websockets", "StatusLineTooLong").
+api_none(python, "websockets", "TooManyFragments").
+api_none(python, "websockets", "TooManyHeaders").
+api_none(python, "websockets", "WebSocketException").
+api_none(python, "websockets", "basic_auth").
+api_none(python, "websockets", "lazy_import").
+api_none(python, "websockets.ClientConnection", "close_code").
+api_none(python, "websockets.ClientConnection", "close_exc").
+api_none(python, "websockets.ClientConnection", "close_reason").
+api_none(python, "websockets.ClientConnection", "connection_made").
+api_none(python, "websockets.ClientConnection", "drain").
+api_none(python, "websockets.ClientConnection", "local_address").
+api_none(python, "websockets.ClientConnection", "pause_writing").
+api_none(python, "websockets.ClientConnection", "remote_address").
+api_none(python, "websockets.ClientConnection", "resume_writing").
+api_none(python, "websockets.ClientConnection", "set_connection_exc").
+api_none(python, "websockets.ClientConnection", "state").
+api_none(python, "websockets.ClientConnection", "subprotocol").
+api_none(python, "websockets.ClientConnection", "wait_closed").
+api_none(python, "websockets.ClientProtocol", "close_code").
+api_none(python, "websockets.ClientProtocol", "close_exc").
+api_none(python, "websockets.ClientProtocol", "close_expected").
+api_none(python, "websockets.ClientProtocol", "close_reason").
+api_none(python, "websockets.ClientProtocol", "data_to_send").
+api_none(python, "websockets.ClientProtocol", "events_received").
+api_none(python, "websockets.Close", "check").
+api_none(python, "websockets.Frame", "check").
+api_none(python, "websockets.Headers", "clear").
+api_none(python, "websockets.Headers", "raw_items").
+api_none(python, "websockets.Headers", "serialize").
+api_none(python, "websockets.PayloadTooBig", "set_current_size").
+api_none(python, "websockets.Protocol", "close_code").
+api_none(python, "websockets.Protocol", "close_exc").
+api_none(python, "websockets.Protocol", "close_expected").
+api_none(python, "websockets.Protocol", "close_reason").
+api_none(python, "websockets.Protocol", "data_to_send").
+api_none(python, "websockets.Protocol", "events_received").
+api_none(python, "websockets.Router", "get_server_name").
+api_none(python, "websockets.Server", "connections").
+api_none(python, "websockets.Server", "sockets").
+api_none(python, "websockets.Server", "wait_closed").
+api_none(python, "websockets.ServerConnection", "close_code").
+api_none(python, "websockets.ServerConnection", "close_exc").
+api_none(python, "websockets.ServerConnection", "close_reason").
+api_none(python, "websockets.ServerConnection", "drain").
+api_none(python, "websockets.ServerConnection", "local_address").
+api_none(python, "websockets.ServerConnection", "pause_writing").
+api_none(python, "websockets.ServerConnection", "remote_address").
+api_none(python, "websockets.ServerConnection", "resume_writing").
+api_none(python, "websockets.ServerConnection", "set_connection_exc").
+api_none(python, "websockets.ServerConnection", "state").
+api_none(python, "websockets.ServerConnection", "subprotocol").
+api_none(python, "websockets.ServerConnection", "wait_closed").
+api_none(python, "websockets.ServerProtocol", "close_code").
+api_none(python, "websockets.ServerProtocol", "close_exc").
+api_none(python, "websockets.ServerProtocol", "close_expected").
+api_none(python, "websockets.ServerProtocol", "close_reason").
+api_none(python, "websockets.ServerProtocol", "data_to_send").
+api_none(python, "websockets.ServerProtocol", "events_received").
+api_none(python, "websockets.ServerProtocol", "select_subprotocol").
+api_none(python, "websockets/asyncio/client", "ClientExtensionFactory").
+api_none(python, "websockets/asyncio/client", "InvalidProxyMessage").
+api_none(python, "websockets/asyncio/client", "InvalidProxyStatus").
+api_none(python, "websockets/asyncio/client", "InvalidStatus").
+api_none(python, "websockets/asyncio/client", "Proxy").
+api_none(python, "websockets/asyncio/client", "ProxyError").
+api_none(python, "websockets/asyncio/client", "Response").
+api_none(python, "websockets/asyncio/client", "SecurityError").
+api_none(python, "websockets/asyncio/client", "StreamReader").
+api_none(python, "websockets/asyncio/client", "WebSocketURI").
+api_none(python, "websockets/asyncio/client", "enable_client_permessage_deflate").
+api_none(python, "websockets/asyncio/client", "process_exception").
+api_none(python, "websockets/asyncio/client", "validate_subprotocols").
+api_none(python, "websockets/asyncio/client.ClientConnection", "close_code").
+api_none(python, "websockets/asyncio/client.ClientConnection", "close_exc").
+api_none(python, "websockets/asyncio/client.ClientConnection", "close_reason").
+api_none(python, "websockets/asyncio/client.ClientConnection", "connection_made").
+api_none(python, "websockets/asyncio/client.ClientConnection", "drain").
+api_none(python, "websockets/asyncio/client.ClientConnection", "local_address").
+api_none(python, "websockets/asyncio/client.ClientConnection", "pause_writing").
+api_none(python, "websockets/asyncio/client.ClientConnection", "remote_address").
+api_none(python, "websockets/asyncio/client.ClientConnection", "resume_writing").
+api_none(python, "websockets/asyncio/client.ClientConnection", "set_connection_exc").
+api_none(python, "websockets/asyncio/client.ClientConnection", "state").
+api_none(python, "websockets/asyncio/client.ClientConnection", "subprotocol").
+api_none(python, "websockets/asyncio/client.ClientConnection", "wait_closed").
+api_none(python, "websockets/asyncio/client.ClientExtensionFactory", "get_request_params").
+api_none(python, "websockets/asyncio/client.ClientExtensionFactory", "process_response_params").
+api_none(python, "websockets/asyncio/client.ClientProtocol", "close_code").
+api_none(python, "websockets/asyncio/client.ClientProtocol", "close_exc").
+api_none(python, "websockets/asyncio/client.ClientProtocol", "close_expected").
+api_none(python, "websockets/asyncio/client.ClientProtocol", "close_reason").
+api_none(python, "websockets/asyncio/client.ClientProtocol", "data_to_send").
+api_none(python, "websockets/asyncio/client.ClientProtocol", "events_received").
+api_none(python, "websockets/asyncio/client.Connection", "close_code").
+api_none(python, "websockets/asyncio/client.Connection", "close_exc").
+api_none(python, "websockets/asyncio/client.Connection", "close_reason").
+api_none(python, "websockets/asyncio/client.Connection", "connection_made").
+api_none(python, "websockets/asyncio/client.Connection", "drain").
+api_none(python, "websockets/asyncio/client.Connection", "local_address").
+api_none(python, "websockets/asyncio/client.Connection", "pause_writing").
+api_none(python, "websockets/asyncio/client.Connection", "remote_address").
+api_none(python, "websockets/asyncio/client.Connection", "resume_writing").
+api_none(python, "websockets/asyncio/client.Connection", "set_connection_exc").
+api_none(python, "websockets/asyncio/client.Connection", "state").
+api_none(python, "websockets/asyncio/client.Connection", "subprotocol").
+api_none(python, "websockets/asyncio/client.Connection", "wait_closed").
+api_none(python, "websockets/asyncio/client.HTTPProxyConnection", "run_parser").
+api_none(python, "websockets/asyncio/client.Headers", "clear").
+api_none(python, "websockets/asyncio/client.Headers", "raw_items").
+api_none(python, "websockets/asyncio/client.Headers", "serialize").
+api_none(python, "websockets/asyncio/client.Proxy", "user_info").
+api_none(python, "websockets/asyncio/client.StreamReader", "at_eof").
+api_none(python, "websockets/asyncio/client.StreamReader", "discard").
+api_none(python, "websockets/asyncio/client.StreamReader", "feed_data").
+api_none(python, "websockets/asyncio/client.StreamReader", "feed_eof").
+api_none(python, "websockets/asyncio/client.StreamReader", "read_exact").
+api_none(python, "websockets/asyncio/client.StreamReader", "read_line").
+api_none(python, "websockets/asyncio/client.StreamReader", "read_to_eof").
+api_none(python, "websockets/asyncio/client.WebSocketURI", "resource_name").
+api_none(python, "websockets/asyncio/client.WebSocketURI", "user_info").
+api_none(python, "websockets/asyncio/connection", "Assembler").
+api_none(python, "websockets/asyncio/connection", "CloseCode").
+api_none(python, "websockets/asyncio/connection", "ConcurrencyError").
+api_none(python, "websockets/asyncio/connection", "ConnectionClosed").
+api_none(python, "websockets/asyncio/connection", "ConnectionClosedOK").
+api_none(python, "websockets/asyncio/connection", "Frame").
+api_none(python, "websockets/asyncio/connection", "ProtocolError").
+api_none(python, "websockets/asyncio/connection", "Request").
+api_none(python, "websockets/asyncio/connection", "Response").
+api_none(python, "websockets/asyncio/connection", "State").
+api_none(python, "websockets/asyncio/connection", "TooManyFragments").
+api_none(python, "websockets/asyncio/connection.Assembler", "maybe_pause").
+api_none(python, "websockets/asyncio/connection.Assembler", "maybe_resume").
+api_none(python, "websockets/asyncio/connection.Connection", "close_code").
+api_none(python, "websockets/asyncio/connection.Connection", "close_exc").
+api_none(python, "websockets/asyncio/connection.Connection", "close_reason").
+api_none(python, "websockets/asyncio/connection.Connection", "connection_made").
+api_none(python, "websockets/asyncio/connection.Connection", "drain").
+api_none(python, "websockets/asyncio/connection.Connection", "local_address").
+api_none(python, "websockets/asyncio/connection.Connection", "pause_writing").
+api_none(python, "websockets/asyncio/connection.Connection", "remote_address").
+api_none(python, "websockets/asyncio/connection.Connection", "resume_writing").
+api_none(python, "websockets/asyncio/connection.Connection", "set_connection_exc").
+api_none(python, "websockets/asyncio/connection.Connection", "state").
+api_none(python, "websockets/asyncio/connection.Connection", "subprotocol").
+api_none(python, "websockets/asyncio/connection.Connection", "wait_closed").
+api_none(python, "websockets/asyncio/connection.Frame", "check").
+api_none(python, "websockets/asyncio/connection.Protocol", "close_code").
+api_none(python, "websockets/asyncio/connection.Protocol", "close_exc").
+api_none(python, "websockets/asyncio/connection.Protocol", "close_expected").
+api_none(python, "websockets/asyncio/connection.Protocol", "close_reason").
+api_none(python, "websockets/asyncio/connection.Protocol", "data_to_send").
+api_none(python, "websockets/asyncio/connection.Protocol", "events_received").
+api_none(python, "websockets/asyncio/messages", "Assembler").
+api_none(python, "websockets/asyncio/messages", "ConcurrencyError").
+api_none(python, "websockets/asyncio/messages", "Frame").
+api_none(python, "websockets/asyncio/messages", "SimpleQueue").
+api_none(python, "websockets/asyncio/messages", "TooManyFragments").
+api_none(python, "websockets/asyncio/messages.Assembler", "maybe_pause").
+api_none(python, "websockets/asyncio/messages.Assembler", "maybe_resume").
+api_none(python, "websockets/asyncio/messages.Frame", "check").
+api_none(python, "websockets/asyncio/messages.SimpleQueue", "abort").
+api_none(python, "websockets/asyncio/messages.SimpleQueue", "get").
+api_none(python, "websockets/asyncio/messages.SimpleQueue", "put").
+api_none(python, "websockets/asyncio/messages.SimpleQueue", "put_back").
+api_none(python, "websockets/asyncio/router", "Request").
+api_none(python, "websockets/asyncio/router", "Response").
+api_none(python, "websockets/asyncio/router", "Router").
+api_none(python, "websockets/asyncio/router.Router", "get_server_name").
+api_none(python, "websockets/asyncio/router.Server", "connections").
+api_none(python, "websockets/asyncio/router.Server", "sockets").
+api_none(python, "websockets/asyncio/router.Server", "wait_closed").
+api_none(python, "websockets/asyncio/router.ServerConnection", "close_code").
+api_none(python, "websockets/asyncio/router.ServerConnection", "close_exc").
+api_none(python, "websockets/asyncio/router.ServerConnection", "close_reason").
+api_none(python, "websockets/asyncio/router.ServerConnection", "drain").
+api_none(python, "websockets/asyncio/router.ServerConnection", "local_address").
+api_none(python, "websockets/asyncio/router.ServerConnection", "pause_writing").
+api_none(python, "websockets/asyncio/router.ServerConnection", "remote_address").
+api_none(python, "websockets/asyncio/router.ServerConnection", "resume_writing").
+api_none(python, "websockets/asyncio/router.ServerConnection", "set_connection_exc").
+api_none(python, "websockets/asyncio/router.ServerConnection", "state").
+api_none(python, "websockets/asyncio/router.ServerConnection", "subprotocol").
+api_none(python, "websockets/asyncio/router.ServerConnection", "wait_closed").
+api_none(python, "websockets/asyncio/server", "CloseCode").
+api_none(python, "websockets/asyncio/server", "InvalidHeader").
+api_none(python, "websockets/asyncio/server", "Request").
+api_none(python, "websockets/asyncio/server", "Response").
+api_none(python, "websockets/asyncio/server", "ServerExtensionFactory").
+api_none(python, "websockets/asyncio/server", "basic_auth").
+api_none(python, "websockets/asyncio/server", "build_www_authenticate_basic").
+api_none(python, "websockets/asyncio/server", "enable_server_permessage_deflate").
+api_none(python, "websockets/asyncio/server", "get_socket_name").
+api_none(python, "websockets/asyncio/server", "is_credentials").
+api_none(python, "websockets/asyncio/server", "validate_subprotocols").
+api_none(python, "websockets/asyncio/server.Connection", "close_code").
+api_none(python, "websockets/asyncio/server.Connection", "close_exc").
+api_none(python, "websockets/asyncio/server.Connection", "close_reason").
+api_none(python, "websockets/asyncio/server.Connection", "connection_made").
+api_none(python, "websockets/asyncio/server.Connection", "drain").
+api_none(python, "websockets/asyncio/server.Connection", "local_address").
+api_none(python, "websockets/asyncio/server.Connection", "pause_writing").
+api_none(python, "websockets/asyncio/server.Connection", "remote_address").
+api_none(python, "websockets/asyncio/server.Connection", "resume_writing").
+api_none(python, "websockets/asyncio/server.Connection", "set_connection_exc").
+api_none(python, "websockets/asyncio/server.Connection", "state").
+api_none(python, "websockets/asyncio/server.Connection", "subprotocol").
+api_none(python, "websockets/asyncio/server.Connection", "wait_closed").
+api_none(python, "websockets/asyncio/server.Server", "connections").
+api_none(python, "websockets/asyncio/server.Server", "sockets").
+api_none(python, "websockets/asyncio/server.Server", "wait_closed").
+api_none(python, "websockets/asyncio/server.ServerConnection", "close_code").
+api_none(python, "websockets/asyncio/server.ServerConnection", "close_exc").
+api_none(python, "websockets/asyncio/server.ServerConnection", "close_reason").
+api_none(python, "websockets/asyncio/server.ServerConnection", "drain").
+api_none(python, "websockets/asyncio/server.ServerConnection", "local_address").
+api_none(python, "websockets/asyncio/server.ServerConnection", "pause_writing").
+api_none(python, "websockets/asyncio/server.ServerConnection", "remote_address").
+api_none(python, "websockets/asyncio/server.ServerConnection", "resume_writing").
+api_none(python, "websockets/asyncio/server.ServerConnection", "set_connection_exc").
+api_none(python, "websockets/asyncio/server.ServerConnection", "state").
+api_none(python, "websockets/asyncio/server.ServerConnection", "subprotocol").
+api_none(python, "websockets/asyncio/server.ServerConnection", "wait_closed").
+api_none(python, "websockets/asyncio/server.ServerExtensionFactory", "process_request_params").
+api_none(python, "websockets/asyncio/server.ServerProtocol", "close_code").
+api_none(python, "websockets/asyncio/server.ServerProtocol", "close_exc").
+api_none(python, "websockets/asyncio/server.ServerProtocol", "close_expected").
+api_none(python, "websockets/asyncio/server.ServerProtocol", "close_reason").
+api_none(python, "websockets/asyncio/server.ServerProtocol", "data_to_send").
+api_none(python, "websockets/asyncio/server.ServerProtocol", "events_received").
+api_none(python, "websockets/asyncio/server.ServerProtocol", "select_subprotocol").
+api_none(python, "websockets/cli", "Close").
+api_none(python, "websockets/cli", "ConnectionClosed").
+api_none(python, "websockets/cli", "escape").
+api_none(python, "websockets/cli.ClientConnection", "close_code").
+api_none(python, "websockets/cli.ClientConnection", "close_exc").
+api_none(python, "websockets/cli.ClientConnection", "close_reason").
+api_none(python, "websockets/cli.ClientConnection", "connection_made").
+api_none(python, "websockets/cli.ClientConnection", "drain").
+api_none(python, "websockets/cli.ClientConnection", "local_address").
+api_none(python, "websockets/cli.ClientConnection", "pause_writing").
+api_none(python, "websockets/cli.ClientConnection", "remote_address").
+api_none(python, "websockets/cli.ClientConnection", "resume_writing").
+api_none(python, "websockets/cli.ClientConnection", "set_connection_exc").
+api_none(python, "websockets/cli.ClientConnection", "state").
+api_none(python, "websockets/cli.ClientConnection", "subprotocol").
+api_none(python, "websockets/cli.ClientConnection", "wait_closed").
+api_none(python, "websockets/cli.Close", "check").
+api_none(python, "websockets/client", "InvalidHandshake").
+api_none(python, "websockets/client", "InvalidHeader").
+api_none(python, "websockets/client", "InvalidHeaderValue").
+api_none(python, "websockets/client", "InvalidMessage").
+api_none(python, "websockets/client", "InvalidStatus").
+api_none(python, "websockets/client", "InvalidUpgrade").
+api_none(python, "websockets/client", "MultipleValuesError").
+api_none(python, "websockets/client", "NegotiationError").
+api_none(python, "websockets/client", "Request").
+api_none(python, "websockets/client", "Response").
+api_none(python, "websockets/client", "State").
+api_none(python, "websockets/client", "StatusLineTooLong").
+api_none(python, "websockets/client", "WebSocketURI").
+api_none(python, "websockets/client", "build_extension").
+api_none(python, "websockets/client", "build_host").
+api_none(python, "websockets/client", "build_subprotocol").
+api_none(python, "websockets/client", "lazy_import").
+api_none(python, "websockets/client", "process_exception").
+api_none(python, "websockets/client.ClientConnection", "close_code").
+api_none(python, "websockets/client.ClientConnection", "close_exc").
+api_none(python, "websockets/client.ClientConnection", "close_expected").
+api_none(python, "websockets/client.ClientConnection", "close_reason").
+api_none(python, "websockets/client.ClientConnection", "data_to_send").
+api_none(python, "websockets/client.ClientConnection", "events_received").
+api_none(python, "websockets/client.ClientProtocol", "close_code").
+api_none(python, "websockets/client.ClientProtocol", "close_exc").
+api_none(python, "websockets/client.ClientProtocol", "close_expected").
+api_none(python, "websockets/client.ClientProtocol", "close_reason").
+api_none(python, "websockets/client.ClientProtocol", "data_to_send").
+api_none(python, "websockets/client.ClientProtocol", "events_received").
+api_none(python, "websockets/client.Headers", "clear").
+api_none(python, "websockets/client.Headers", "raw_items").
+api_none(python, "websockets/client.Headers", "serialize").
+api_none(python, "websockets/client.Protocol", "close_code").
+api_none(python, "websockets/client.Protocol", "close_exc").
+api_none(python, "websockets/client.Protocol", "close_expected").
+api_none(python, "websockets/client.Protocol", "close_reason").
+api_none(python, "websockets/client.Protocol", "data_to_send").
+api_none(python, "websockets/client.Protocol", "events_received").
+api_none(python, "websockets/client.WebSocketURI", "resource_name").
+api_none(python, "websockets/client.WebSocketURI", "user_info").
+api_none(python, "websockets/connection", "Side").
+api_none(python, "websockets/connection", "State").
+api_none(python, "websockets/connection.Connection", "close_code").
+api_none(python, "websockets/connection.Connection", "close_exc").
+api_none(python, "websockets/connection.Connection", "close_expected").
+api_none(python, "websockets/connection.Connection", "close_reason").
+api_none(python, "websockets/connection.Connection", "data_to_send").
+api_none(python, "websockets/connection.Connection", "events_received").
+api_none(python, "websockets/datastructures", "InvalidHeaderValue").
+api_none(python, "websockets/datastructures", "MultipleValuesError").
+api_none(python, "websockets/datastructures.Headers", "clear").
+api_none(python, "websockets/datastructures.Headers", "raw_items").
+api_none(python, "websockets/datastructures.Headers", "serialize").
+api_none(python, "websockets/datastructures.SupportsKeysAndGetItem", "keys").
+api_none(python, "websockets/exceptions", "ConcurrencyError").
+api_none(python, "websockets/exceptions", "ConnectionClosed").
+api_none(python, "websockets/exceptions", "ConnectionClosedError").
+api_none(python, "websockets/exceptions", "ConnectionClosedOK").
+api_none(python, "websockets/exceptions", "DuplicateParameter").
+api_none(python, "websockets/exceptions", "HeaderLineTooLong").
+api_none(python, "websockets/exceptions", "InvalidHandshake").
+api_none(python, "websockets/exceptions", "InvalidHeader").
+api_none(python, "websockets/exceptions", "InvalidHeaderFormat").
+api_none(python, "websockets/exceptions", "InvalidHeaderValue").
+api_none(python, "websockets/exceptions", "InvalidMessage").
+api_none(python, "websockets/exceptions", "InvalidMethod").
+api_none(python, "websockets/exceptions", "InvalidOrigin").
+api_none(python, "websockets/exceptions", "InvalidParameterName").
+api_none(python, "websockets/exceptions", "InvalidParameterValue").
+api_none(python, "websockets/exceptions", "InvalidProtocol").
+api_none(python, "websockets/exceptions", "InvalidProxy").
+api_none(python, "websockets/exceptions", "InvalidProxyMessage").
+api_none(python, "websockets/exceptions", "InvalidProxyStatus").
+api_none(python, "websockets/exceptions", "InvalidState").
+api_none(python, "websockets/exceptions", "InvalidStatus").
+api_none(python, "websockets/exceptions", "InvalidURI").
+api_none(python, "websockets/exceptions", "InvalidUpgrade").
+api_none(python, "websockets/exceptions", "NegotiationError").
+api_none(python, "websockets/exceptions", "ProtocolError").
+api_none(python, "websockets/exceptions", "ProxyError").
+api_none(python, "websockets/exceptions", "RequestLineTooLong").
+api_none(python, "websockets/exceptions", "SecurityError").
+api_none(python, "websockets/exceptions", "StatusLineTooLong").
+api_none(python, "websockets/exceptions", "TooManyFragments").
+api_none(python, "websockets/exceptions", "TooManyHeaders").
+api_none(python, "websockets/exceptions", "WebSocketException").
+api_none(python, "websockets/exceptions", "lazy_import").
+api_none(python, "websockets/exceptions.PayloadTooBig", "set_current_size").
+api_none(python, "websockets/extensions/base", "ClientExtensionFactory").
+api_none(python, "websockets/extensions/base", "Extension").
+api_none(python, "websockets/extensions/base", "Frame").
+api_none(python, "websockets/extensions/base", "ServerExtensionFactory").
+api_none(python, "websockets/extensions/base.ClientExtensionFactory", "get_request_params").
+api_none(python, "websockets/extensions/base.ClientExtensionFactory", "process_response_params").
+api_none(python, "websockets/extensions/base.Extension", "decode").
+api_none(python, "websockets/extensions/base.Extension", "encode").
+api_none(python, "websockets/extensions/base.Frame", "check").
+api_none(python, "websockets/extensions/base.ServerExtensionFactory", "process_request_params").
+api_none(python, "websockets/extensions/permessage_deflate", "ClientExtensionFactory").
+api_none(python, "websockets/extensions/permessage_deflate", "ClientPerMessageDeflateFactory").
+api_none(python, "websockets/extensions/permessage_deflate", "DuplicateParameter").
+api_none(python, "websockets/extensions/permessage_deflate", "Extension").
+api_none(python, "websockets/extensions/permessage_deflate", "Frame").
+api_none(python, "websockets/extensions/permessage_deflate", "InvalidParameterName").
+api_none(python, "websockets/extensions/permessage_deflate", "InvalidParameterValue").
+api_none(python, "websockets/extensions/permessage_deflate", "NegotiationError").
+api_none(python, "websockets/extensions/permessage_deflate", "PerMessageDeflate").
+api_none(python, "websockets/extensions/permessage_deflate", "ProtocolError").
+api_none(python, "websockets/extensions/permessage_deflate", "ServerExtensionFactory").
+api_none(python, "websockets/extensions/permessage_deflate", "ServerPerMessageDeflateFactory").
+api_none(python, "websockets/extensions/permessage_deflate", "enable_client_permessage_deflate").
+api_none(python, "websockets/extensions/permessage_deflate", "enable_server_permessage_deflate").
+api_none(python, "websockets/extensions/permessage_deflate.ClientExtensionFactory", "get_request_params").
+api_none(python, "websockets/extensions/permessage_deflate.ClientExtensionFactory", "process_response_params").
+api_none(python, "websockets/extensions/permessage_deflate.ClientPerMessageDeflateFactory", "process_response_params").
+api_none(python, "websockets/extensions/permessage_deflate.Extension", "decode").
+api_none(python, "websockets/extensions/permessage_deflate.Extension", "encode").
+api_none(python, "websockets/extensions/permessage_deflate.Frame", "check").
+api_none(python, "websockets/extensions/permessage_deflate.PayloadTooBig", "set_current_size").
+api_none(python, "websockets/extensions/permessage_deflate.ServerExtensionFactory", "process_request_params").
+api_none(python, "websockets/frames", "Close").
+api_none(python, "websockets/frames", "CloseCode").
+api_none(python, "websockets/frames", "Frame").
+api_none(python, "websockets/frames", "Opcode").
+api_none(python, "websockets/frames", "ProtocolError").
+api_none(python, "websockets/frames", "apply_mask").
+api_none(python, "websockets/frames.Close", "check").
+api_none(python, "websockets/frames.Frame", "check").
+api_none(python, "websockets/frames.PayloadTooBig", "set_current_size").
+api_none(python, "websockets/headers", "InvalidHeaderFormat").
+api_none(python, "websockets/headers", "InvalidHeaderValue").
+api_none(python, "websockets/headers", "build_extension").
+api_none(python, "websockets/headers", "build_extension_item").
+api_none(python, "websockets/headers", "build_host").
+api_none(python, "websockets/headers", "build_quoted_string").
+api_none(python, "websockets/headers", "build_subprotocol").
+api_none(python, "websockets/headers", "build_www_authenticate_basic").
+api_none(python, "websockets/headers", "parse_OWS").
+api_none(python, "websockets/headers", "parse_connection_option").
+api_none(python, "websockets/headers", "parse_end").
+api_none(python, "websockets/headers", "parse_extension_item_param").
+api_none(python, "websockets/headers", "parse_quoted_string").
+api_none(python, "websockets/headers", "parse_subprotocol_item").
+api_none(python, "websockets/headers", "parse_token").
+api_none(python, "websockets/headers", "parse_token68").
+api_none(python, "websockets/headers", "parse_upgrade_protocol").
+api_none(python, "websockets/headers", "peek_ahead").
+api_none(python, "websockets/headers", "validate_subprotocols").
+api_none(python, "websockets/http11", "HeaderLineTooLong").
+api_none(python, "websockets/http11", "Request").
+api_none(python, "websockets/http11", "RequestLineTooLong").
+api_none(python, "websockets/http11", "Response").
+api_none(python, "websockets/http11", "SecurityError").
+api_none(python, "websockets/http11", "StatusLineTooLong").
+api_none(python, "websockets/http11", "TooManyHeaders").
+api_none(python, "websockets/http11.Headers", "clear").
+api_none(python, "websockets/http11.Headers", "raw_items").
+api_none(python, "websockets/http11.Headers", "serialize").
+api_none(python, "websockets/imports", "lazy_import").
+api_none(python, "websockets/legacy/auth", "InvalidHeader").
+api_none(python, "websockets/legacy/auth", "basic_auth_protocol_factory").
+api_none(python, "websockets/legacy/auth", "build_www_authenticate_basic").
+api_none(python, "websockets/legacy/auth", "is_credentials").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "abort_pings").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "check_credentials").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "close_code").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "close_reason").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "closed").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "connection_closed_exc").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "ensure_open").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "local_address").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "open").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "pause_writing").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "recv").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "remote_address").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "resume_writing").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "select_subprotocol").
+api_none(python, "websockets/legacy/auth.BasicAuthWebSocketServerProtocol", "wait_closed").
+api_none(python, "websockets/legacy/auth.Headers", "clear").
+api_none(python, "websockets/legacy/auth.Headers", "raw_items").
+api_none(python, "websockets/legacy/auth.Headers", "serialize").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "abort_pings").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "close_code").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "close_reason").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "closed").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "connection_closed_exc").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "ensure_open").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "local_address").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "open").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "pause_writing").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "recv").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "remote_address").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "resume_writing").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "select_subprotocol").
+api_none(python, "websockets/legacy/auth.WebSocketServerProtocol", "wait_closed").
+api_none(python, "websockets/legacy/client", "InvalidHeader").
+api_none(python, "websockets/legacy/client", "InvalidHeaderValue").
+api_none(python, "websockets/legacy/client", "InvalidMessage").
+api_none(python, "websockets/legacy/client", "InvalidStatusCode").
+api_none(python, "websockets/legacy/client", "NegotiationError").
+api_none(python, "websockets/legacy/client", "RedirectHandshake").
+api_none(python, "websockets/legacy/client", "SecurityError").
+api_none(python, "websockets/legacy/client", "WebSocketURI").
+api_none(python, "websockets/legacy/client", "build_extension").
+api_none(python, "websockets/legacy/client", "build_host").
+api_none(python, "websockets/legacy/client", "build_subprotocol").
+api_none(python, "websockets/legacy/client", "enable_client_permessage_deflate").
+api_none(python, "websockets/legacy/client", "validate_subprotocols").
+api_none(python, "websockets/legacy/client.Headers", "clear").
+api_none(python, "websockets/legacy/client.Headers", "raw_items").
+api_none(python, "websockets/legacy/client.Headers", "serialize").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "abort_pings").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "close_code").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "close_reason").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "closed").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "connection_closed_exc").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "connection_made").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "ensure_open").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "local_address").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "open").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "pause_writing").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "recv").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "remote_address").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "resume_writing").
+api_none(python, "websockets/legacy/client.WebSocketClientProtocol", "wait_closed").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "abort_pings").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "close_code").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "close_reason").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "closed").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "connection_closed_exc").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "connection_made").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "ensure_open").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "local_address").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "open").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "pause_writing").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "recv").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "remote_address").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "resume_writing").
+api_none(python, "websockets/legacy/client.WebSocketCommonProtocol", "wait_closed").
+api_none(python, "websockets/legacy/client.WebSocketURI", "resource_name").
+api_none(python, "websockets/legacy/client.WebSocketURI", "user_info").
+api_none(python, "websockets/legacy/exceptions", "InvalidHandshake").
+api_none(python, "websockets/legacy/exceptions", "InvalidMessage").
+api_none(python, "websockets/legacy/exceptions", "InvalidStatusCode").
+api_none(python, "websockets/legacy/exceptions", "RedirectHandshake").
+api_none(python, "websockets/legacy/exceptions", "WebSocketProtocolError").
+api_none(python, "websockets/legacy/framing", "Close").
+api_none(python, "websockets/legacy/framing", "ProtocolError").
+api_none(python, "websockets/legacy/framing", "apply_mask").
+api_none(python, "websockets/legacy/framing.Close", "check").
+api_none(python, "websockets/legacy/framing.Frame", "new_frame").
+api_none(python, "websockets/legacy/framing.PayloadTooBig", "set_current_size").
+api_none(python, "websockets/legacy/handshake", "InvalidHeader").
+api_none(python, "websockets/legacy/handshake", "InvalidHeaderValue").
+api_none(python, "websockets/legacy/handshake", "InvalidUpgrade").
+api_none(python, "websockets/legacy/handshake", "MultipleValuesError").
+api_none(python, "websockets/legacy/handshake.Headers", "clear").
+api_none(python, "websockets/legacy/handshake.Headers", "raw_items").
+api_none(python, "websockets/legacy/handshake.Headers", "serialize").
+api_none(python, "websockets/legacy/http", "SecurityError").
+api_none(python, "websockets/legacy/http", "d").
+api_none(python, "websockets/legacy/http", "read_line").
+api_none(python, "websockets/legacy/http.Headers", "clear").
+api_none(python, "websockets/legacy/http.Headers", "raw_items").
+api_none(python, "websockets/legacy/http.Headers", "serialize").
+api_none(python, "websockets/legacy/protocol", "Close").
+api_none(python, "websockets/legacy/protocol", "CloseCode").
+api_none(python, "websockets/legacy/protocol", "ConnectionClosed").
+api_none(python, "websockets/legacy/protocol", "ConnectionClosedError").
+api_none(python, "websockets/legacy/protocol", "ConnectionClosedOK").
+api_none(python, "websockets/legacy/protocol", "InvalidState").
+api_none(python, "websockets/legacy/protocol", "Opcode").
+api_none(python, "websockets/legacy/protocol", "ProtocolError").
+api_none(python, "websockets/legacy/protocol", "State").
+api_none(python, "websockets/legacy/protocol", "TooManyFragments").
+api_none(python, "websockets/legacy/protocol.Close", "check").
+api_none(python, "websockets/legacy/protocol.Frame", "new_frame").
+api_none(python, "websockets/legacy/protocol.Headers", "clear").
+api_none(python, "websockets/legacy/protocol.Headers", "raw_items").
+api_none(python, "websockets/legacy/protocol.Headers", "serialize").
+api_none(python, "websockets/legacy/protocol.PayloadTooBig", "set_current_size").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "abort_pings").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "close_code").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "close_reason").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "closed").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "connection_closed_exc").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "connection_made").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "ensure_open").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "local_address").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "open").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "pause_writing").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "recv").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "remote_address").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "resume_writing").
+api_none(python, "websockets/legacy/protocol.WebSocketCommonProtocol", "wait_closed").
+api_none(python, "websockets/legacy/server", "InvalidHandshake").
+api_none(python, "websockets/legacy/server", "InvalidHeader").
+api_none(python, "websockets/legacy/server", "InvalidMessage").
+api_none(python, "websockets/legacy/server", "InvalidOrigin").
+api_none(python, "websockets/legacy/server", "InvalidUpgrade").
+api_none(python, "websockets/legacy/server", "MultipleValuesError").
+api_none(python, "websockets/legacy/server", "NegotiationError").
+api_none(python, "websockets/legacy/server", "State").
+api_none(python, "websockets/legacy/server", "build_extension").
+api_none(python, "websockets/legacy/server", "enable_server_permessage_deflate").
+api_none(python, "websockets/legacy/server", "validate_subprotocols").
+api_none(python, "websockets/legacy/server.Headers", "clear").
+api_none(python, "websockets/legacy/server.Headers", "raw_items").
+api_none(python, "websockets/legacy/server.Headers", "serialize").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "abort_pings").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "close_code").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "close_reason").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "closed").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "connection_closed_exc").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "connection_made").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "ensure_open").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "local_address").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "open").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "pause_writing").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "recv").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "remote_address").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "resume_writing").
+api_none(python, "websockets/legacy/server.WebSocketCommonProtocol", "wait_closed").
+api_none(python, "websockets/legacy/server.WebSocketServer", "register").
+api_none(python, "websockets/legacy/server.WebSocketServer", "sockets").
+api_none(python, "websockets/legacy/server.WebSocketServer", "unregister").
+api_none(python, "websockets/legacy/server.WebSocketServer", "wait_closed").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "abort_pings").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "close_code").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "close_reason").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "closed").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "connection_closed_exc").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "ensure_open").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "local_address").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "open").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "pause_writing").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "recv").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "remote_address").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "resume_writing").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "select_subprotocol").
+api_none(python, "websockets/legacy/server.WebSocketServerProtocol", "wait_closed").
+api_none(python, "websockets/protocol", "Close").
+api_none(python, "websockets/protocol", "CloseCode").
+api_none(python, "websockets/protocol", "ConnectionClosed").
+api_none(python, "websockets/protocol", "ConnectionClosedError").
+api_none(python, "websockets/protocol", "ConnectionClosedOK").
+api_none(python, "websockets/protocol", "Frame").
+api_none(python, "websockets/protocol", "InvalidState").
+api_none(python, "websockets/protocol", "ProtocolError").
+api_none(python, "websockets/protocol", "Request").
+api_none(python, "websockets/protocol", "Response").
+api_none(python, "websockets/protocol", "Side").
+api_none(python, "websockets/protocol", "State").
+api_none(python, "websockets/protocol", "StreamReader").
+api_none(python, "websockets/protocol.Close", "check").
+api_none(python, "websockets/protocol.Frame", "check").
+api_none(python, "websockets/protocol.PayloadTooBig", "set_current_size").
+api_none(python, "websockets/protocol.Protocol", "close_code").
+api_none(python, "websockets/protocol.Protocol", "close_exc").
+api_none(python, "websockets/protocol.Protocol", "close_expected").
+api_none(python, "websockets/protocol.Protocol", "close_reason").
+api_none(python, "websockets/protocol.Protocol", "data_to_send").
+api_none(python, "websockets/protocol.Protocol", "events_received").
+api_none(python, "websockets/protocol.StreamReader", "at_eof").
+api_none(python, "websockets/protocol.StreamReader", "discard").
+api_none(python, "websockets/protocol.StreamReader", "feed_data").
+api_none(python, "websockets/protocol.StreamReader", "feed_eof").
+api_none(python, "websockets/protocol.StreamReader", "read_exact").
+api_none(python, "websockets/protocol.StreamReader", "read_line").
+api_none(python, "websockets/protocol.StreamReader", "read_to_eof").
+api_none(python, "websockets/proxy", "InvalidProxy").
+api_none(python, "websockets/proxy", "Proxy").
+api_none(python, "websockets/proxy", "WebSocketURI").
+api_none(python, "websockets/proxy", "build_host").
+api_none(python, "websockets/proxy.Headers", "clear").
+api_none(python, "websockets/proxy.Headers", "raw_items").
+api_none(python, "websockets/proxy.Headers", "serialize").
+api_none(python, "websockets/proxy.Proxy", "user_info").
+api_none(python, "websockets/proxy.WebSocketURI", "resource_name").
+api_none(python, "websockets/proxy.WebSocketURI", "user_info").
+api_none(python, "websockets/server", "HeaderLineTooLong").
+api_none(python, "websockets/server", "InvalidHandshake").
+api_none(python, "websockets/server", "InvalidHeader").
+api_none(python, "websockets/server", "InvalidHeaderValue").
+api_none(python, "websockets/server", "InvalidMessage").
+api_none(python, "websockets/server", "InvalidMethod").
+api_none(python, "websockets/server", "InvalidOrigin").
+api_none(python, "websockets/server", "InvalidProtocol").
+api_none(python, "websockets/server", "InvalidUpgrade").
+api_none(python, "websockets/server", "MultipleValuesError").
+api_none(python, "websockets/server", "NegotiationError").
+api_none(python, "websockets/server", "Request").
+api_none(python, "websockets/server", "RequestLineTooLong").
+api_none(python, "websockets/server", "Response").
+api_none(python, "websockets/server", "State").
+api_none(python, "websockets/server", "TooManyHeaders").
+api_none(python, "websockets/server", "build_extension").
+api_none(python, "websockets/server", "lazy_import").
+api_none(python, "websockets/server.Headers", "clear").
+api_none(python, "websockets/server.Headers", "raw_items").
+api_none(python, "websockets/server.Headers", "serialize").
+api_none(python, "websockets/server.Protocol", "close_code").
+api_none(python, "websockets/server.Protocol", "close_exc").
+api_none(python, "websockets/server.Protocol", "close_expected").
+api_none(python, "websockets/server.Protocol", "close_reason").
+api_none(python, "websockets/server.Protocol", "data_to_send").
+api_none(python, "websockets/server.Protocol", "events_received").
+api_none(python, "websockets/server.ServerConnection", "close_code").
+api_none(python, "websockets/server.ServerConnection", "close_exc").
+api_none(python, "websockets/server.ServerConnection", "close_expected").
+api_none(python, "websockets/server.ServerConnection", "close_reason").
+api_none(python, "websockets/server.ServerConnection", "data_to_send").
+api_none(python, "websockets/server.ServerConnection", "events_received").
+api_none(python, "websockets/server.ServerConnection", "select_subprotocol").
+api_none(python, "websockets/server.ServerProtocol", "close_code").
+api_none(python, "websockets/server.ServerProtocol", "close_exc").
+api_none(python, "websockets/server.ServerProtocol", "close_expected").
+api_none(python, "websockets/server.ServerProtocol", "close_reason").
+api_none(python, "websockets/server.ServerProtocol", "data_to_send").
+api_none(python, "websockets/server.ServerProtocol", "events_received").
+api_none(python, "websockets/server.ServerProtocol", "select_subprotocol").
+api_none(python, "websockets/streams", "StreamReader").
+api_none(python, "websockets/streams.StreamReader", "at_eof").
+api_none(python, "websockets/streams.StreamReader", "discard").
+api_none(python, "websockets/streams.StreamReader", "feed_data").
+api_none(python, "websockets/streams.StreamReader", "feed_eof").
+api_none(python, "websockets/streams.StreamReader", "read_exact").
+api_none(python, "websockets/streams.StreamReader", "read_line").
+api_none(python, "websockets/streams.StreamReader", "read_to_eof").
+api_none(python, "websockets/sync/client", "ClientExtensionFactory").
+api_none(python, "websockets/sync/client", "InvalidProxyMessage").
+api_none(python, "websockets/sync/client", "InvalidProxyStatus").
+api_none(python, "websockets/sync/client", "InvalidStatus").
+api_none(python, "websockets/sync/client", "Proxy").
+api_none(python, "websockets/sync/client", "ProxyError").
+api_none(python, "websockets/sync/client", "Response").
+api_none(python, "websockets/sync/client", "SecurityError").
+api_none(python, "websockets/sync/client", "StreamReader").
+api_none(python, "websockets/sync/client", "WebSocketURI").
+api_none(python, "websockets/sync/client", "enable_client_permessage_deflate").
+api_none(python, "websockets/sync/client", "process_exception").
+api_none(python, "websockets/sync/client", "validate_subprotocols").
+api_none(python, "websockets/sync/client.ClientConnection", "close_code").
+api_none(python, "websockets/sync/client.ClientConnection", "close_exc").
+api_none(python, "websockets/sync/client.ClientConnection", "close_reason").
+api_none(python, "websockets/sync/client.ClientConnection", "local_address").
+api_none(python, "websockets/sync/client.ClientConnection", "remote_address").
+api_none(python, "websockets/sync/client.ClientConnection", "state").
+api_none(python, "websockets/sync/client.ClientConnection", "subprotocol").
+api_none(python, "websockets/sync/client.ClientConnection", "wait_closed").
+api_none(python, "websockets/sync/client.ClientExtensionFactory", "get_request_params").
+api_none(python, "websockets/sync/client.ClientExtensionFactory", "process_response_params").
+api_none(python, "websockets/sync/client.ClientProtocol", "close_code").
+api_none(python, "websockets/sync/client.ClientProtocol", "close_exc").
+api_none(python, "websockets/sync/client.ClientProtocol", "close_expected").
+api_none(python, "websockets/sync/client.ClientProtocol", "close_reason").
+api_none(python, "websockets/sync/client.ClientProtocol", "data_to_send").
+api_none(python, "websockets/sync/client.ClientProtocol", "events_received").
+api_none(python, "websockets/sync/client.Connection", "close_code").
+api_none(python, "websockets/sync/client.Connection", "close_exc").
+api_none(python, "websockets/sync/client.Connection", "close_reason").
+api_none(python, "websockets/sync/client.Connection", "local_address").
+api_none(python, "websockets/sync/client.Connection", "maybe_raise_legacy_warning").
+api_none(python, "websockets/sync/client.Connection", "remote_address").
+api_none(python, "websockets/sync/client.Connection", "state").
+api_none(python, "websockets/sync/client.Connection", "subprotocol").
+api_none(python, "websockets/sync/client.Connection", "wait_closed").
+api_none(python, "websockets/sync/client.Headers", "clear").
+api_none(python, "websockets/sync/client.Headers", "raw_items").
+api_none(python, "websockets/sync/client.Headers", "serialize").
+api_none(python, "websockets/sync/client.Proxy", "user_info").
+api_none(python, "websockets/sync/client.StreamReader", "at_eof").
+api_none(python, "websockets/sync/client.StreamReader", "discard").
+api_none(python, "websockets/sync/client.StreamReader", "feed_data").
+api_none(python, "websockets/sync/client.StreamReader", "feed_eof").
+api_none(python, "websockets/sync/client.StreamReader", "read_exact").
+api_none(python, "websockets/sync/client.StreamReader", "read_line").
+api_none(python, "websockets/sync/client.StreamReader", "read_to_eof").
+api_none(python, "websockets/sync/client.WebSocketURI", "resource_name").
+api_none(python, "websockets/sync/client.WebSocketURI", "user_info").
+api_none(python, "websockets/sync/connection", "Assembler").
+api_none(python, "websockets/sync/connection", "CloseCode").
+api_none(python, "websockets/sync/connection", "ConcurrencyError").
+api_none(python, "websockets/sync/connection", "ConnectionClosed").
+api_none(python, "websockets/sync/connection", "ConnectionClosedOK").
+api_none(python, "websockets/sync/connection", "Frame").
+api_none(python, "websockets/sync/connection", "ProtocolError").
+api_none(python, "websockets/sync/connection", "Request").
+api_none(python, "websockets/sync/connection", "Response").
+api_none(python, "websockets/sync/connection", "State").
+api_none(python, "websockets/sync/connection", "TooManyFragments").
+api_none(python, "websockets/sync/connection.Assembler", "close").
+api_none(python, "websockets/sync/connection.Assembler", "get_next_frame").
+api_none(python, "websockets/sync/connection.Connection", "close_code").
+api_none(python, "websockets/sync/connection.Connection", "close_exc").
+api_none(python, "websockets/sync/connection.Connection", "close_reason").
+api_none(python, "websockets/sync/connection.Connection", "local_address").
+api_none(python, "websockets/sync/connection.Connection", "maybe_raise_legacy_warning").
+api_none(python, "websockets/sync/connection.Connection", "remote_address").
+api_none(python, "websockets/sync/connection.Connection", "state").
+api_none(python, "websockets/sync/connection.Connection", "subprotocol").
+api_none(python, "websockets/sync/connection.Connection", "wait_closed").
+api_none(python, "websockets/sync/connection.Frame", "check").
+api_none(python, "websockets/sync/connection.Protocol", "close_code").
+api_none(python, "websockets/sync/connection.Protocol", "close_exc").
+api_none(python, "websockets/sync/connection.Protocol", "close_expected").
+api_none(python, "websockets/sync/connection.Protocol", "close_reason").
+api_none(python, "websockets/sync/connection.Protocol", "data_to_send").
+api_none(python, "websockets/sync/connection.Protocol", "events_received").
+api_none(python, "websockets/sync/messages", "Assembler").
+api_none(python, "websockets/sync/messages", "ConcurrencyError").
+api_none(python, "websockets/sync/messages", "Frame").
+api_none(python, "websockets/sync/messages", "TooManyFragments").
+api_none(python, "websockets/sync/messages.Assembler", "close").
+api_none(python, "websockets/sync/messages.Assembler", "get_next_frame").
+api_none(python, "websockets/sync/messages.Frame", "check").
+api_none(python, "websockets/sync/router", "Request").
+api_none(python, "websockets/sync/router", "Response").
+api_none(python, "websockets/sync/router", "Router").
+api_none(python, "websockets/sync/router.Router", "get_server_name").
+api_none(python, "websockets/sync/router.Server", "connections").
+api_none(python, "websockets/sync/router.ServerConnection", "close_code").
+api_none(python, "websockets/sync/router.ServerConnection", "close_exc").
+api_none(python, "websockets/sync/router.ServerConnection", "close_reason").
+api_none(python, "websockets/sync/router.ServerConnection", "local_address").
+api_none(python, "websockets/sync/router.ServerConnection", "maybe_raise_legacy_warning").
+api_none(python, "websockets/sync/router.ServerConnection", "remote_address").
+api_none(python, "websockets/sync/router.ServerConnection", "state").
+api_none(python, "websockets/sync/router.ServerConnection", "subprotocol").
+api_none(python, "websockets/sync/router.ServerConnection", "wait_closed").
+api_none(python, "websockets/sync/server", "CloseCode").
+api_none(python, "websockets/sync/server", "InvalidHeader").
+api_none(python, "websockets/sync/server", "Request").
+api_none(python, "websockets/sync/server", "Response").
+api_none(python, "websockets/sync/server", "ServerExtensionFactory").
+api_none(python, "websockets/sync/server", "basic_auth").
+api_none(python, "websockets/sync/server", "build_www_authenticate_basic").
+api_none(python, "websockets/sync/server", "enable_server_permessage_deflate").
+api_none(python, "websockets/sync/server", "get_socket_name").
+api_none(python, "websockets/sync/server", "is_credentials").
+api_none(python, "websockets/sync/server", "validate_subprotocols").
+api_none(python, "websockets/sync/server.Connection", "close_code").
+api_none(python, "websockets/sync/server.Connection", "close_exc").
+api_none(python, "websockets/sync/server.Connection", "close_reason").
+api_none(python, "websockets/sync/server.Connection", "local_address").
+api_none(python, "websockets/sync/server.Connection", "maybe_raise_legacy_warning").
+api_none(python, "websockets/sync/server.Connection", "remote_address").
+api_none(python, "websockets/sync/server.Connection", "state").
+api_none(python, "websockets/sync/server.Connection", "subprotocol").
+api_none(python, "websockets/sync/server.Connection", "wait_closed").
+api_none(python, "websockets/sync/server.Server", "connections").
+api_none(python, "websockets/sync/server.ServerConnection", "close_code").
+api_none(python, "websockets/sync/server.ServerConnection", "close_exc").
+api_none(python, "websockets/sync/server.ServerConnection", "close_reason").
+api_none(python, "websockets/sync/server.ServerConnection", "local_address").
+api_none(python, "websockets/sync/server.ServerConnection", "maybe_raise_legacy_warning").
+api_none(python, "websockets/sync/server.ServerConnection", "remote_address").
+api_none(python, "websockets/sync/server.ServerConnection", "state").
+api_none(python, "websockets/sync/server.ServerConnection", "subprotocol").
+api_none(python, "websockets/sync/server.ServerConnection", "wait_closed").
+api_none(python, "websockets/sync/server.ServerExtensionFactory", "process_request_params").
+api_none(python, "websockets/sync/server.ServerProtocol", "close_code").
+api_none(python, "websockets/sync/server.ServerProtocol", "close_exc").
+api_none(python, "websockets/sync/server.ServerProtocol", "close_expected").
+api_none(python, "websockets/sync/server.ServerProtocol", "close_reason").
+api_none(python, "websockets/sync/server.ServerProtocol", "data_to_send").
+api_none(python, "websockets/sync/server.ServerProtocol", "events_received").
+api_none(python, "websockets/sync/server.ServerProtocol", "select_subprotocol").
+api_none(python, "websockets/trio/client", "ClientExtensionFactory").
+api_none(python, "websockets/trio/client", "InvalidProxyMessage").
+api_none(python, "websockets/trio/client", "InvalidProxyStatus").
+api_none(python, "websockets/trio/client", "InvalidStatus").
+api_none(python, "websockets/trio/client", "Proxy").
+api_none(python, "websockets/trio/client", "ProxyError").
+api_none(python, "websockets/trio/client", "Response").
+api_none(python, "websockets/trio/client", "SecurityError").
+api_none(python, "websockets/trio/client", "StreamReader").
+api_none(python, "websockets/trio/client", "WebSocketURI").
+api_none(python, "websockets/trio/client", "enable_client_permessage_deflate").
+api_none(python, "websockets/trio/client", "process_exception").
+api_none(python, "websockets/trio/client", "race_events").
+api_none(python, "websockets/trio/client", "validate_subprotocols").
+api_none(python, "websockets/trio/client.ClientConnection", "close_code").
+api_none(python, "websockets/trio/client.ClientConnection", "close_exc").
+api_none(python, "websockets/trio/client.ClientConnection", "close_reason").
+api_none(python, "websockets/trio/client.ClientConnection", "local_address").
+api_none(python, "websockets/trio/client.ClientConnection", "pause_reading").
+api_none(python, "websockets/trio/client.ClientConnection", "remote_address").
+api_none(python, "websockets/trio/client.ClientConnection", "resume_reading").
+api_none(python, "websockets/trio/client.ClientConnection", "set_connection_exc").
+api_none(python, "websockets/trio/client.ClientConnection", "start_keepalive").
+api_none(python, "websockets/trio/client.ClientConnection", "state").
+api_none(python, "websockets/trio/client.ClientConnection", "subprotocol").
+api_none(python, "websockets/trio/client.ClientConnection", "wait_closed").
+api_none(python, "websockets/trio/client.ClientExtensionFactory", "get_request_params").
+api_none(python, "websockets/trio/client.ClientExtensionFactory", "process_response_params").
+api_none(python, "websockets/trio/client.ClientProtocol", "close_code").
+api_none(python, "websockets/trio/client.ClientProtocol", "close_exc").
+api_none(python, "websockets/trio/client.ClientProtocol", "close_expected").
+api_none(python, "websockets/trio/client.ClientProtocol", "close_reason").
+api_none(python, "websockets/trio/client.ClientProtocol", "data_to_send").
+api_none(python, "websockets/trio/client.ClientProtocol", "events_received").
+api_none(python, "websockets/trio/client.Connection", "close_code").
+api_none(python, "websockets/trio/client.Connection", "close_exc").
+api_none(python, "websockets/trio/client.Connection", "close_reason").
+api_none(python, "websockets/trio/client.Connection", "local_address").
+api_none(python, "websockets/trio/client.Connection", "pause_reading").
+api_none(python, "websockets/trio/client.Connection", "remote_address").
+api_none(python, "websockets/trio/client.Connection", "resume_reading").
+api_none(python, "websockets/trio/client.Connection", "set_connection_exc").
+api_none(python, "websockets/trio/client.Connection", "start_keepalive").
+api_none(python, "websockets/trio/client.Connection", "state").
+api_none(python, "websockets/trio/client.Connection", "subprotocol").
+api_none(python, "websockets/trio/client.Connection", "wait_closed").
+api_none(python, "websockets/trio/client.Headers", "clear").
+api_none(python, "websockets/trio/client.Headers", "raw_items").
+api_none(python, "websockets/trio/client.Headers", "serialize").
+api_none(python, "websockets/trio/client.Proxy", "user_info").
+api_none(python, "websockets/trio/client.StreamReader", "at_eof").
+api_none(python, "websockets/trio/client.StreamReader", "discard").
+api_none(python, "websockets/trio/client.StreamReader", "feed_data").
+api_none(python, "websockets/trio/client.StreamReader", "feed_eof").
+api_none(python, "websockets/trio/client.StreamReader", "read_exact").
+api_none(python, "websockets/trio/client.StreamReader", "read_line").
+api_none(python, "websockets/trio/client.StreamReader", "read_to_eof").
+api_none(python, "websockets/trio/client.WebSocketURI", "resource_name").
+api_none(python, "websockets/trio/client.WebSocketURI", "user_info").
+api_none(python, "websockets/trio/connection", "Assembler").
+api_none(python, "websockets/trio/connection", "CloseCode").
+api_none(python, "websockets/trio/connection", "ConcurrencyError").
+api_none(python, "websockets/trio/connection", "ConnectionClosed").
+api_none(python, "websockets/trio/connection", "ConnectionClosedOK").
+api_none(python, "websockets/trio/connection", "Frame").
+api_none(python, "websockets/trio/connection", "ProtocolError").
+api_none(python, "websockets/trio/connection", "Request").
+api_none(python, "websockets/trio/connection", "Response").
+api_none(python, "websockets/trio/connection", "State").
+api_none(python, "websockets/trio/connection", "TooManyFragments").
+api_none(python, "websockets/trio/connection.Assembler", "maybe_pause").
+api_none(python, "websockets/trio/connection.Assembler", "maybe_resume").
+api_none(python, "websockets/trio/connection.Assembler", "put").
+api_none(python, "websockets/trio/connection.Connection", "close_code").
+api_none(python, "websockets/trio/connection.Connection", "close_exc").
+api_none(python, "websockets/trio/connection.Connection", "close_reason").
+api_none(python, "websockets/trio/connection.Connection", "local_address").
+api_none(python, "websockets/trio/connection.Connection", "pause_reading").
+api_none(python, "websockets/trio/connection.Connection", "remote_address").
+api_none(python, "websockets/trio/connection.Connection", "resume_reading").
+api_none(python, "websockets/trio/connection.Connection", "set_connection_exc").
+api_none(python, "websockets/trio/connection.Connection", "start_keepalive").
+api_none(python, "websockets/trio/connection.Connection", "state").
+api_none(python, "websockets/trio/connection.Connection", "subprotocol").
+api_none(python, "websockets/trio/connection.Connection", "wait_closed").
+api_none(python, "websockets/trio/connection.Frame", "check").
+api_none(python, "websockets/trio/connection.Protocol", "close_code").
+api_none(python, "websockets/trio/connection.Protocol", "close_exc").
+api_none(python, "websockets/trio/connection.Protocol", "close_expected").
+api_none(python, "websockets/trio/connection.Protocol", "close_reason").
+api_none(python, "websockets/trio/connection.Protocol", "data_to_send").
+api_none(python, "websockets/trio/connection.Protocol", "events_received").
+api_none(python, "websockets/trio/messages", "Assembler").
+api_none(python, "websockets/trio/messages", "ConcurrencyError").
+api_none(python, "websockets/trio/messages", "Frame").
+api_none(python, "websockets/trio/messages", "TooManyFragments").
+api_none(python, "websockets/trio/messages.Assembler", "maybe_pause").
+api_none(python, "websockets/trio/messages.Assembler", "maybe_resume").
+api_none(python, "websockets/trio/messages.Assembler", "put").
+api_none(python, "websockets/trio/messages.Frame", "check").
+api_none(python, "websockets/trio/router", "Request").
+api_none(python, "websockets/trio/router", "Response").
+api_none(python, "websockets/trio/router", "Router").
+api_none(python, "websockets/trio/router.Router", "get_server_name").
+api_none(python, "websockets/trio/router.Server", "connections").
+api_none(python, "websockets/trio/router.ServerConnection", "close_code").
+api_none(python, "websockets/trio/router.ServerConnection", "close_exc").
+api_none(python, "websockets/trio/router.ServerConnection", "close_reason").
+api_none(python, "websockets/trio/router.ServerConnection", "local_address").
+api_none(python, "websockets/trio/router.ServerConnection", "pause_reading").
+api_none(python, "websockets/trio/router.ServerConnection", "remote_address").
+api_none(python, "websockets/trio/router.ServerConnection", "resume_reading").
+api_none(python, "websockets/trio/router.ServerConnection", "set_connection_exc").
+api_none(python, "websockets/trio/router.ServerConnection", "start_keepalive").
+api_none(python, "websockets/trio/router.ServerConnection", "state").
+api_none(python, "websockets/trio/router.ServerConnection", "subprotocol").
+api_none(python, "websockets/trio/router.ServerConnection", "wait_closed").
+api_none(python, "websockets/trio/server", "CloseCode").
+api_none(python, "websockets/trio/server", "Request").
+api_none(python, "websockets/trio/server", "Response").
+api_none(python, "websockets/trio/server", "ServerExtensionFactory").
+api_none(python, "websockets/trio/server", "basic_auth").
+api_none(python, "websockets/trio/server", "enable_server_permessage_deflate").
+api_none(python, "websockets/trio/server", "get_socket_name").
+api_none(python, "websockets/trio/server", "race_events").
+api_none(python, "websockets/trio/server", "validate_subprotocols").
+api_none(python, "websockets/trio/server.Connection", "close_code").
+api_none(python, "websockets/trio/server.Connection", "close_exc").
+api_none(python, "websockets/trio/server.Connection", "close_reason").
+api_none(python, "websockets/trio/server.Connection", "local_address").
+api_none(python, "websockets/trio/server.Connection", "pause_reading").
+api_none(python, "websockets/trio/server.Connection", "remote_address").
+api_none(python, "websockets/trio/server.Connection", "resume_reading").
+api_none(python, "websockets/trio/server.Connection", "set_connection_exc").
+api_none(python, "websockets/trio/server.Connection", "start_keepalive").
+api_none(python, "websockets/trio/server.Connection", "state").
+api_none(python, "websockets/trio/server.Connection", "subprotocol").
+api_none(python, "websockets/trio/server.Connection", "wait_closed").
+api_none(python, "websockets/trio/server.Server", "connections").
+api_none(python, "websockets/trio/server.ServerConnection", "close_code").
+api_none(python, "websockets/trio/server.ServerConnection", "close_exc").
+api_none(python, "websockets/trio/server.ServerConnection", "close_reason").
+api_none(python, "websockets/trio/server.ServerConnection", "local_address").
+api_none(python, "websockets/trio/server.ServerConnection", "pause_reading").
+api_none(python, "websockets/trio/server.ServerConnection", "remote_address").
+api_none(python, "websockets/trio/server.ServerConnection", "resume_reading").
+api_none(python, "websockets/trio/server.ServerConnection", "set_connection_exc").
+api_none(python, "websockets/trio/server.ServerConnection", "start_keepalive").
+api_none(python, "websockets/trio/server.ServerConnection", "state").
+api_none(python, "websockets/trio/server.ServerConnection", "subprotocol").
+api_none(python, "websockets/trio/server.ServerConnection", "wait_closed").
+api_none(python, "websockets/trio/server.ServerExtensionFactory", "process_request_params").
+api_none(python, "websockets/trio/server.ServerProtocol", "close_code").
+api_none(python, "websockets/trio/server.ServerProtocol", "close_exc").
+api_none(python, "websockets/trio/server.ServerProtocol", "close_expected").
+api_none(python, "websockets/trio/server.ServerProtocol", "close_reason").
+api_none(python, "websockets/trio/server.ServerProtocol", "data_to_send").
+api_none(python, "websockets/trio/server.ServerProtocol", "events_received").
+api_none(python, "websockets/trio/server.ServerProtocol", "select_subprotocol").
+api_none(python, "websockets/trio/utils", "jockey").
+api_none(python, "websockets/trio/utils", "race_events").
+api_none(python, "websockets/uri", "InvalidURI").
+api_none(python, "websockets/uri", "WebSocketURI").
+api_none(python, "websockets/uri.WebSocketURI", "resource_name").
+api_none(python, "websockets/uri.WebSocketURI", "user_info").
+api_none(python, "websockets/utils", "apply_mask").
+api_none(python, "websockets/utils", "get_socket_name").

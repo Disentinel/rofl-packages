@@ -1,0 +1,228 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read cffi 2.1.1:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "cffi", "2.1.1", "cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", 364, 142, 20261213).
+pkg_module(pypi, "cffi", "2.1.1", "cffi").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/api").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/backend_ctypes").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/cffi_opcode").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/commontypes").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/cparser").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/error").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/ffiplatform").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/gen_src").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/lock").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/model").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/pkgconfig").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/recompiler").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/setuptools_ext").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/vengine_cpy").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/vengine_gen").
+pkg_module(pypi, "cffi", "2.1.1", "cffi/verifier").
+pkg_depends(pypi, "cffi", "2.1.1", "pycparser").
+pkg_derived_with(pypi, "cffi", "2.1.1", "pycparser/3.12/effects.rofl").
+pkg_open_at(pypi, "cffi", "2.1.1", "BArg", "_get_c_name", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "__slots__", "append", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "__warningregistry__", "clear", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "_cffi_backend", "_get_types", 2).
+pkg_open_at(pypi, "cffi", "2.1.1", "_cffi_backend", "set_ffi", 2).
+pkg_open_at(pypi, "cffi", "2.1.1", "arg", "_get_c_name", 3).
+pkg_open_at(pypi, "cffi", "2.1.1", "argparse.ArgumentParser", "error", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "argparse.ArgumentParser", "exit", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "argparse.ArgumentParser", "parse_args", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "cStringIO", "StringIO", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "cStringIO.StringIO", "getvalue", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "c_field", "as_field_python_expr", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "compile", "", 3).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "CDLL", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "CFUNCTYPE", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "POINTER", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "addressof", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "c_void_p", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "cast", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "get_errno", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "memmove", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "pointer", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "set_errno", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "ctypes", "sizeof", 2).
+pkg_open_at(pypi, "cffi", "2.1.1", "eval", "", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "exec", "", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "hex", "lstrip", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "io", "StringIO", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "io.StringIO", "getvalue", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "op", "as_python_bytes", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "os.basename", "endswith", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "os.basename", "split", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "os.environ.copy", "items", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "re.match", "end", 2).
+pkg_open_at(pypi, "cffi", "2.1.1", "re.match", "group", 2).
+pkg_open_at(pypi, "cffi", "2.1.1", "super", "write", 2).
+pkg_open_at(pypi, "cffi", "2.1.1", "sys", "getdlopenflags", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "sys", "getfilesystemencoding", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "sys", "setdlopenflags", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "tp", "get_cached_btype", 3).
+pkg_open_at(pypi, "cffi", "2.1.1", "tuple", "append", 1).
+pkg_open_at(pypi, "cffi", "2.1.1", "type", "__addressof__", 2).
+pkg_open_at(pypi, "cffi", "2.1.1", "type", "__cffi_close__", 2).
+pkg_open_at(pypi, "cffi", "2.1.1", "type", "_to_ctypes", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:195", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:212", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:214", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:222", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:260", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:278", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:293", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:311", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:328", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:358", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:375", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:408", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:412", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:424", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:461", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:476", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:489", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:501", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:527", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:537", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:540", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/api.py:659", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1000", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1003", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1051", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1062", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1069", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1093", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1104", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1113", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:1116", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:519", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:521", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:585", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:586", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:613", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:836", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:858", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:971", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:981", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:988", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:991", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:995", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/commontypes.py:46", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:221", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:243", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:246", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:271", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:274", 2).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:309", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:321", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:374", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:40", 18).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:426", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:436", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:438", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:439", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:444", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:448", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:452", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:462", 3).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:505", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:521", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:549", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:550", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/model.py:597", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:1525", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:1532", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:26", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:29", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:353", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:354", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:374", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:44", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/recompiler.py:56", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/setuptools_ext.py:43", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/setuptools_ext.py:67", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/vengine_cpy.py:103", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/vengine_cpy.py:142", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/vengine_cpy.py:179", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/vengine_gen.py:62", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/vengine_gen.py:70", 1).
+pkg_unplaced_at(pypi, "cffi", "2.1.1", "cffi/verifier.py:45", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/_cffi_gen_src.py:exec_python", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/_cffi_gen_src.py:read_sources", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/_imp_emulation.py:find_module", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/_imp_emulation.py:load_dynamic", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:FFI._cdef", 4).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:FFI._get_cached_btype", 4).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:FFI._pointer_to", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:FFI._typeof", 18).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:FFI._typeoffsetof", 4).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:FFI.callback.callback_decorator_wrap", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:FFI.cast", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:FFI.cdef", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:_builtin_function_type", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/api.py:_make_ffi_library", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:CTypesBackend._new_struct_or_union", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:CTypesBackend.cast", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/backend_ctypes.py:CTypesData._fix_class", 5).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/cparser.py:Parser._convert_pycparser_error", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/cparser.py:Parser._get_type_and_quals", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/cparser.py:Parser._internal_parse", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/cparser.py:Parser._parse", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/cparser.py:Parser.parse_type_and_quals", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/ffiplatform.py:_flatten", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/ffiplatform.py:compile", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/ffiplatform.py:flatten", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:ArrayType.__init__", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:ArrayType.build_backend_type", 15).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:BaseFunctionType.__init__", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:BaseTypeByIdentity._get_c_name", 41).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:BaseTypeByIdentity.get_cached_btype", 5).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:EnumType.build_backend_type", 15).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:EnumType.build_baseinttype", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:EnumType.check_not_partial", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:FunctionPtrType.build_backend_type", 15).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:NamedPointerType.__init__", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:PointerType.__init__", 5).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:PointerType.build_backend_type", 15).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:PrimitiveType.build_backend_type", 15).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:StructOrUnion.build_backend_type", 15).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:StructOrUnion.check_not_partial", 3).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:StructOrUnion.enumfields", 3).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:StructOrUnion.finish_backend_type", 3).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:VoidType.build_backend_type", 15).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/model.py:global_cache", 11).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/pkgconfig.py:flags_from_pkgconfig", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/pkgconfig.py:flags_from_pkgconfig.kwargs", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:Recompiler._add_missing_struct_unions", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:Recompiler._print_string_literal_in_array", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:Recompiler._prnt", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:Recompiler._to_py", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:Recompiler.write_c_source_to_f", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:Recompiler.write_py_source_to_f", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:_make_c_or_py_source", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:make_c_source", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:make_py_source", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/recompiler.py:recompile", 8).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/setuptools_ext.py:_add_c_module", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/setuptools_ext.py:add_cffi_module", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/setuptools_ext.py:execfile", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/vengine_cpy.py:VCPythonEngine._generate_setup_custom", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/vengine_cpy.py:VCPythonEngine._prnt", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/vengine_gen.py:VGenericEngine._prnt", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/verifier.py:Verifier.__init__", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/verifier.py:Verifier._compile_module", 2).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/verifier.py:Verifier._load_library", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/verifier.py:Verifier._locate_module", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/verifier.py:Verifier._write_source", 4).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/verifier.py:Verifier.get_module_name", 1).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/verifier.py:_caller_dir_pycache", 4).
+pkg_via(pypi, "cffi", "2.1.1", "cffi/verifier.py:_get_so_suffixes", 2).
+pkg_load_effect(pypi, "cffi", "2.1.1", disk_meta).
+pkg_load_effect(pypi, "cffi", "2.1.1", disk_write).
+pkg_load_effect(pypi, "cffi", "2.1.1", stdout).

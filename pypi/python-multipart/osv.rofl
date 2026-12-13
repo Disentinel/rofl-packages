@@ -1,0 +1,81 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "python-multipart", "0.0.34", 18, 20261213).
+advisory(pypi, "python-multipart", "GHSA-2jv5-9r88-3w3p", high, "python-multipart vulnerable to Content-Type Header ReDoS").
+advisory_alias("GHSA-2jv5-9r88-3w3p", "CVE-2024-24762").
+advisory_alias("GHSA-2jv5-9r88-3w3p", "GHSA-qf9m-vfgh-m389").
+advisory_alias("GHSA-2jv5-9r88-3w3p", "PYSEC-2024-38").
+advisory_alias("GHSA-2jv5-9r88-3w3p", "PYSEC-2026-1850").
+advisory_range("GHSA-2jv5-9r88-3w3p", "python-multipart", "0", "0.0.7").
+advisory(pypi, "python-multipart", "GHSA-59g5-xgcq-4qw3", high, "Denial of service (DoS) via deformation `multipart/form-data` boundary").
+advisory_alias("GHSA-59g5-xgcq-4qw3", "CVE-2024-53981").
+advisory_alias("GHSA-59g5-xgcq-4qw3", "PYSEC-2026-1851").
+advisory_range("GHSA-59g5-xgcq-4qw3", "python-multipart", "0", "0.0.18").
+advisory(pypi, "python-multipart", "GHSA-5rvq-cxj2-64vf", high, "python-multipart: Quadratic-time querystring parsing with semicolon separators causes CPU denial of service").
+advisory_alias("GHSA-5rvq-cxj2-64vf", "CVE-2026-53539").
+advisory_alias("GHSA-5rvq-cxj2-64vf", "PYSEC-2026-3036").
+advisory_range("GHSA-5rvq-cxj2-64vf", "python-multipart", "0", "0.0.30").
+advisory(pypi, "python-multipart", "GHSA-6jv3-5f52-599m", low, "python-multipart: Semicolon treated as querystring field separator enables parameter smuggling").
+advisory_alias("GHSA-6jv3-5f52-599m", "CVE-2026-53538").
+advisory_alias("GHSA-6jv3-5f52-599m", "PYSEC-2026-3037").
+advisory_range("GHSA-6jv3-5f52-599m", "python-multipart", "0", "0.0.30").
+advisory(pypi, "python-multipart", "GHSA-mj87-hwqh-73pj", moderate, "python-multipart affected by Denial of Service via large multipart preamble or epilogue data").
+advisory_alias("GHSA-mj87-hwqh-73pj", "CVE-2026-40347").
+advisory_alias("GHSA-mj87-hwqh-73pj", "PYSEC-2026-3038").
+advisory_range("GHSA-mj87-hwqh-73pj", "python-multipart", "0", "0.0.26").
+advisory(pypi, "python-multipart", "GHSA-pp6c-gr5w-3c5g", high, "python-multipart has Denial of Service via unbounded multipart part headers").
+advisory_alias("GHSA-pp6c-gr5w-3c5g", "CVE-2026-42561").
+advisory_alias("GHSA-pp6c-gr5w-3c5g", "PYSEC-2026-3039").
+advisory_range("GHSA-pp6c-gr5w-3c5g", "python-multipart", "0", "0.0.27").
+advisory(pypi, "python-multipart", "GHSA-v9pg-7xvm-68hf", low, "python-multipart: Negative Content-Length in parse_form buffers the entire body in memory").
+advisory_alias("GHSA-v9pg-7xvm-68hf", "CVE-2026-53540").
+advisory_alias("GHSA-v9pg-7xvm-68hf", "PYSEC-2026-3040").
+advisory_range("GHSA-v9pg-7xvm-68hf", "python-multipart", "0", "0.0.31").
+advisory(pypi, "python-multipart", "GHSA-vffw-93wf-4j4q", low, "python-multipart: Content-Disposition parameter smuggling via RFC 2231/5987 extended parameters").
+advisory_alias("GHSA-vffw-93wf-4j4q", "CVE-2026-53537").
+advisory_alias("GHSA-vffw-93wf-4j4q", "PYSEC-2026-3041").
+advisory_range("GHSA-vffw-93wf-4j4q", "python-multipart", "0", "0.0.30").
+advisory(pypi, "python-multipart", "GHSA-wp53-j4wj-2cfg", high, "Python-Multipart has Arbitrary File Write via Non-Default Configuration").
+advisory_alias("GHSA-wp53-j4wj-2cfg", "CVE-2026-24486").
+advisory_alias("GHSA-wp53-j4wj-2cfg", "PYSEC-2026-1852").
+advisory_range("GHSA-wp53-j4wj-2cfg", "python-multipart", "0", "0.0.22").
+advisory(pypi, "python-multipart", "PYSEC-2026-1850", unrated, "python-multipart vulnerable to Content-Type Header ReDoS").
+advisory_alias("PYSEC-2026-1850", "CVE-2024-24762").
+advisory_alias("PYSEC-2026-1850", "GHSA-2jv5-9r88-3w3p").
+advisory_alias("PYSEC-2026-1850", "GHSA-qf9m-vfgh-m389").
+advisory_alias("PYSEC-2026-1850", "PYSEC-2024-38").
+advisory_range("PYSEC-2026-1850", "python-multipart", "0", "0.0.7").
+advisory(pypi, "python-multipart", "PYSEC-2026-1851", unrated, "Denial of service (DoS) via deformation `multipart/form-data` boundary").
+advisory_alias("PYSEC-2026-1851", "CVE-2024-53981").
+advisory_alias("PYSEC-2026-1851", "GHSA-59g5-xgcq-4qw3").
+advisory_range("PYSEC-2026-1851", "python-multipart", "0", "0.0.18").
+advisory(pypi, "python-multipart", "PYSEC-2026-1852", unrated, "Python-Multipart has Arbitrary File Write via Non-Default Configuration").
+advisory_alias("PYSEC-2026-1852", "CVE-2026-24486").
+advisory_alias("PYSEC-2026-1852", "GHSA-wp53-j4wj-2cfg").
+advisory_range("PYSEC-2026-1852", "python-multipart", "0", "0.0.22").
+advisory(pypi, "python-multipart", "PYSEC-2026-3036", unrated, "python-multipart: Quadratic-time querystring parsing with semicolon separators causes CPU denial of service").
+advisory_alias("PYSEC-2026-3036", "CVE-2026-53539").
+advisory_alias("PYSEC-2026-3036", "GHSA-5rvq-cxj2-64vf").
+advisory_range("PYSEC-2026-3036", "python-multipart", "0", "0.0.30").
+advisory(pypi, "python-multipart", "PYSEC-2026-3037", unrated, "python-multipart: Semicolon treated as querystring field separator enables parameter smuggling").
+advisory_alias("PYSEC-2026-3037", "CVE-2026-53538").
+advisory_alias("PYSEC-2026-3037", "GHSA-6jv3-5f52-599m").
+advisory_range("PYSEC-2026-3037", "python-multipart", "0", "0.0.30").
+advisory(pypi, "python-multipart", "PYSEC-2026-3038", unrated, "python-multipart affected by Denial of Service via large multipart preamble or epilogue data").
+advisory_alias("PYSEC-2026-3038", "CVE-2026-40347").
+advisory_alias("PYSEC-2026-3038", "GHSA-mj87-hwqh-73pj").
+advisory_range("PYSEC-2026-3038", "python-multipart", "0", "0.0.26").
+advisory(pypi, "python-multipart", "PYSEC-2026-3039", unrated, "python-multipart has Denial of Service via unbounded multipart part headers").
+advisory_alias("PYSEC-2026-3039", "CVE-2026-42561").
+advisory_alias("PYSEC-2026-3039", "GHSA-pp6c-gr5w-3c5g").
+advisory_range("PYSEC-2026-3039", "python-multipart", "0", "0.0.27").
+advisory(pypi, "python-multipart", "PYSEC-2026-3040", unrated, "python-multipart: Negative Content-Length in parse_form buffers the entire body in memory").
+advisory_alias("PYSEC-2026-3040", "CVE-2026-53540").
+advisory_alias("PYSEC-2026-3040", "GHSA-v9pg-7xvm-68hf").
+advisory_range("PYSEC-2026-3040", "python-multipart", "0", "0.0.31").
+advisory(pypi, "python-multipart", "PYSEC-2026-3041", unrated, "python-multipart: Content-Disposition parameter smuggling via RFC 2231/5987 extended parameters").
+advisory_alias("PYSEC-2026-3041", "CVE-2026-53537").
+advisory_alias("PYSEC-2026-3041", "GHSA-vffw-93wf-4j4q").
+advisory_range("PYSEC-2026-3041", "python-multipart", "0", "0.0.30").

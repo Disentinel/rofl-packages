@@ -1,0 +1,13 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "psutil", "7.2.2", 2, 20261213).
+advisory(pypi, "psutil", "GHSA-qfc5-mcwq-26q8", high, "Double Free in psutil").
+advisory_alias("GHSA-qfc5-mcwq-26q8", "CVE-2019-18874").
+advisory_alias("GHSA-qfc5-mcwq-26q8", "PYSEC-2019-41").
+advisory_range("GHSA-qfc5-mcwq-26q8", "psutil", "0", "5.6.6").
+advisory(pypi, "psutil", "PYSEC-2019-41", unrated, "psutil (aka python-psutil) through 5.6.5 can have a double free. This occurs because of refcount mishandling within a while or for loop that converts system data into a Python object.").
+advisory_alias("PYSEC-2019-41", "CVE-2019-18874").
+advisory_alias("PYSEC-2019-41", "GHSA-qfc5-mcwq-26q8").
+advisory_range("PYSEC-2019-41", "psutil", "0", "5.6.6").

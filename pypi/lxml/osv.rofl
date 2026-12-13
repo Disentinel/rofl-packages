@@ -1,0 +1,61 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "lxml", "6.2.1", 14, 20261213).
+advisory(pypi, "lxml", "GHSA-55x5-fj6c-h6m8", moderate, "lxml's HTML Cleaner allows crafted and SVG embedded scripts to pass through").
+advisory_alias("GHSA-55x5-fj6c-h6m8", "CVE-2021-43818").
+advisory_alias("GHSA-55x5-fj6c-h6m8", "PYSEC-2021-852").
+advisory_range("GHSA-55x5-fj6c-h6m8", "lxml", "0", "4.6.5").
+advisory(pypi, "lxml", "GHSA-57qw-cc2g-pv5p", moderate, "lxml Cross-site Scripting Via Control Characters").
+advisory_alias("GHSA-57qw-cc2g-pv5p", "CVE-2014-3146").
+advisory_alias("GHSA-57qw-cc2g-pv5p", "PYSEC-2014-9").
+advisory_range("GHSA-57qw-cc2g-pv5p", "lxml", "0", "3.3.5").
+advisory(pypi, "lxml", "GHSA-jq4v-f5q6-mjqq", moderate, "lxml vulnerable to Cross-Site Scripting ").
+advisory_alias("GHSA-jq4v-f5q6-mjqq", "CVE-2021-28957").
+advisory_alias("GHSA-jq4v-f5q6-mjqq", "PYSEC-2021-19").
+advisory_range("GHSA-jq4v-f5q6-mjqq", "lxml", "0", "4.6.3").
+advisory(pypi, "lxml", "GHSA-pgww-xf46-h92r", moderate, "lxml vulnerable to Cross-site Scripting").
+advisory_alias("GHSA-pgww-xf46-h92r", "CVE-2020-27783").
+advisory_alias("GHSA-pgww-xf46-h92r", "PYSEC-2020-62").
+advisory_range("GHSA-pgww-xf46-h92r", "lxml", "0", "4.6.2").
+advisory(pypi, "lxml", "GHSA-vfmq-68hx-4jfw", high, "lxml: Default configuration of iterparse() and ETCompatXMLParser() allows XXE to local files").
+advisory_alias("GHSA-vfmq-68hx-4jfw", "CVE-2026-41066").
+advisory_alias("GHSA-vfmq-68hx-4jfw", "PYSEC-2026-87").
+advisory_range("GHSA-vfmq-68hx-4jfw", "lxml", "0", "6.1.0").
+advisory(pypi, "lxml", "GHSA-wrxv-2j5q-m38w", moderate, "lxml NULL Pointer Dereference allows attackers to cause a denial of service").
+advisory_alias("GHSA-wrxv-2j5q-m38w", "CVE-2022-2309").
+advisory_alias("GHSA-wrxv-2j5q-m38w", "PYSEC-2022-230").
+advisory_range("GHSA-wrxv-2j5q-m38w", "lxml", "0", "4.9.1").
+advisory(pypi, "lxml", "GHSA-xp26-p53h-6h2p", moderate, "Improper Neutralization of Input During Web Page Generation in LXML").
+advisory_alias("GHSA-xp26-p53h-6h2p", "CVE-2018-19787").
+advisory_alias("GHSA-xp26-p53h-6h2p", "PYSEC-2018-12").
+advisory_range("GHSA-xp26-p53h-6h2p", "lxml", "0", "4.2.5").
+advisory(pypi, "lxml", "PYSEC-2014-9", unrated, "Incomplete blacklist vulnerability in the lxml.html.clean module in lxml before 3.3.5 allows remote attackers to conduct cross-site scripting (XSS) attacks via control characters in the link scheme to").
+advisory_alias("PYSEC-2014-9", "CVE-2014-3146").
+advisory_alias("PYSEC-2014-9", "GHSA-57qw-cc2g-pv5p").
+advisory_range("PYSEC-2014-9", "lxml", "0", "3.3.5").
+advisory(pypi, "lxml", "PYSEC-2018-12", unrated, "An issue was discovered in lxml before 4.2.5. lxml/html/clean.py in the lxml.html.clean module does not remove javascript: URLs that use escaping, allowing a remote attacker to conduct XSS attacks, as").
+advisory_alias("PYSEC-2018-12", "CVE-2018-19787").
+advisory_alias("PYSEC-2018-12", "GHSA-xp26-p53h-6h2p").
+advisory_range("PYSEC-2018-12", "lxml", "0", "4.2.5").
+advisory(pypi, "lxml", "PYSEC-2020-62", unrated, "A XSS vulnerability was discovered in python-lxml's clean module. The module's parser didn't properly imitate browsers, which caused different behaviors between the sanitizer and the user's page. A re").
+advisory_alias("PYSEC-2020-62", "CVE-2020-27783").
+advisory_alias("PYSEC-2020-62", "GHSA-pgww-xf46-h92r").
+advisory_range("PYSEC-2020-62", "lxml", "1.2", "4.6.2").
+advisory(pypi, "lxml", "PYSEC-2021-19", unrated, "An XSS vulnerability was discovered in python-lxml's clean module versions before 4.6.3. When disabling the safe_attrs_only and forms arguments, the Cleaner class does not remove the formaction attrib").
+advisory_alias("PYSEC-2021-19", "CVE-2021-28957").
+advisory_alias("PYSEC-2021-19", "GHSA-jq4v-f5q6-mjqq").
+advisory_range("PYSEC-2021-19", "lxml", "0", "4.6.3").
+advisory(pypi, "lxml", "PYSEC-2021-852", unrated, "lxml is a library for processing XML and HTML in the Python language. Prior to version 4.6.5, the HTML Cleaner in lxml.html lets certain crafted script content pass through, as well as script content ").
+advisory_alias("PYSEC-2021-852", "CVE-2021-43818").
+advisory_alias("PYSEC-2021-852", "GHSA-55x5-fj6c-h6m8").
+advisory_range("PYSEC-2021-852", "lxml", "0", "4.6.5").
+advisory(pypi, "lxml", "PYSEC-2022-230", unrated, "NULL Pointer Dereference allows attackers to cause a denial of service (or application crash). This only applies when lxml is used together with libxml2 2.9.10 through 2.9.14. libxml2 2.9.9 and earlie").
+advisory_alias("PYSEC-2022-230", "CVE-2022-2309").
+advisory_alias("PYSEC-2022-230", "GHSA-wrxv-2j5q-m38w").
+advisory_range("PYSEC-2022-230", "lxml", "0", "4.9.1").
+advisory(pypi, "lxml", "PYSEC-2026-87", unrated, "lxml is a library for processing XML and HTML in the Python language. Prior to 6.1.0, using either of the two parsers in the default configuration (with resolve_entities=True) allows untrusted XML inp").
+advisory_alias("PYSEC-2026-87", "CVE-2026-41066").
+advisory_alias("PYSEC-2026-87", "GHSA-vfmq-68hx-4jfw").
+advisory_range("PYSEC-2026-87", "lxml", "0", "6.1.0").

@@ -1,0 +1,8 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pandas", "3.1.2", 1, 20261213).
+advisory(pypi, "pandas", "PYSEC-2020-73", unrated, "** DISPUTED ** pandas through 1.0.3 can unserialize and execute commands from an untrusted file that is passed to the read_pickle() function, if __reduce__ makes an os.system call. NOTE: third parties").
+advisory_alias("PYSEC-2020-73", "CVE-2020-13091").
+advisory_range("PYSEC-2020-73", "pandas", "0", "1.0.4").

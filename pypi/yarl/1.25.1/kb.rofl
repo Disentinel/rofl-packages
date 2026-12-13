@@ -1,0 +1,46 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read yarl 1.25.1:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "yarl", "1.25.1", "yarl-1.25.1-py3-none-any.whl", 59, 40, 20261213).
+pkg_module(pypi, "yarl", "1.25.1", "yarl").
+pkg_depends(pypi, "yarl", "1.25.1", "idna").
+pkg_depends(pypi, "yarl", "1.25.1", "multidict").
+pkg_depends(pypi, "yarl", "1.25.1", "propcache").
+pkg_derived_with(pypi, "yarl", "1.25.1", "idna/3.22/effects.rofl").
+pkg_derived_with(pypi, "yarl", "1.25.1", "multidict/7.2.1/effects.rofl").
+pkg_derived_with(pypi, "yarl", "1.25.1", "propcache/0.5.4/effects.rofl").
+pkg_open_at(pypi, "yarl", "1.25.1", "codecs", "lookup", 1).
+pkg_open_at(pypi, "yarl", "1.25.1", "multidict", "MultiDict", 2).
+pkg_open_at(pypi, "yarl", "1.25.1", "multidict.MultiDict", "update", 1).
+pkg_open_at(pypi, "yarl", "1.25.1", "raw", "replace", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1067", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1461", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1502", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1540", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1571", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1733", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1734", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1735", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1742", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1743", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1744", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1745", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1746", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1788", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1789", 1).
+pkg_unplaced_at(pypi, "yarl", "1.25.1", "yarl/_url.py:1790", 1).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_parse.py:query_to_pairs", 1).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_path.py:normalize_path", 3).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_query.py:get_str_query", 3).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_query.py:get_str_query_from_iterable", 1).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_query.py:get_str_query_from_sequence_iterable", 1).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_quoters.py:human_quote", 1).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_url.py:URL._make_child", 1).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_url.py:URL.with_query", 1).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_url.py:_encode_host", 2).
+pkg_via(pypi, "yarl", "1.25.1", "yarl/_url.py:_idna_decode", 1).

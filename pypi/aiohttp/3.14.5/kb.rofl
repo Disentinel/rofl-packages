@@ -1,0 +1,908 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read aiohttp 3.14.5:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "aiohttp", "3.14.5", "aiohttp-3.14.5-py3-none-any.whl", 9909, 5691, 20261213).
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/abc").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/client").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/client_exceptions").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/client_middleware_digest_auth").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/client_middlewares").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/connector").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/formdata").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/hdrs").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/helpers").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/http").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/http_exceptions").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/http_websocket").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/log").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/multipart").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/payload").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/payload_streamer").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/resolver").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/streams").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/tcp_helpers").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/tracing").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/typedefs").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_app").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_exceptions").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_fileresponse").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_log").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_middlewares").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_request").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_response").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_routedef").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_server").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws").
+pkg_module(pypi, "aiohttp", "3.14.5", "aiohttp/worker").
+pkg_depends(pypi, "aiohttp", "3.14.5", "aiohappyeyeballs").
+pkg_depends(pypi, "aiohttp", "3.14.5", "aiosignal").
+pkg_depends(pypi, "aiohttp", "3.14.5", "async-timeout").
+pkg_depends(pypi, "aiohttp", "3.14.5", "attrs").
+pkg_depends(pypi, "aiohttp", "3.14.5", "frozenlist").
+pkg_depends(pypi, "aiohttp", "3.14.5", "multidict").
+pkg_depends(pypi, "aiohttp", "3.14.5", "propcache").
+pkg_depends(pypi, "aiohttp", "3.14.5", "typing-extensions").
+pkg_depends(pypi, "aiohttp", "3.14.5", "yarl").
+pkg_derived_with(pypi, "aiohttp", "3.14.5", "aiohappyeyeballs/2.7.1/effects.rofl").
+pkg_derived_with(pypi, "aiohttp", "3.14.5", "aiosignal/1.4.0/effects.rofl").
+pkg_derived_with(pypi, "aiohttp", "3.14.5", "attrs/26.1.0/effects.rofl").
+pkg_derived_with(pypi, "aiohttp", "3.14.5", "frozenlist/1.8.0/effects.rofl").
+pkg_derived_with(pypi, "aiohttp", "3.14.5", "multidict/7.2.1/effects.rofl").
+pkg_derived_with(pypi, "aiohttp", "3.14.5", "propcache/0.5.4/effects.rofl").
+pkg_derived_with(pypi, "aiohttp", "3.14.5", "typing-extensions/4.16.0/effects.rofl").
+pkg_derived_with(pypi, "aiohttp", "3.14.5", "yarl/1.25.1/effects.rofl").
+pkg_open_at(pypi, "aiohttp", "3.14.5", "Any", "get_extra_info", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "Buffer", "cast", 4).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "PathLike", "is_dir", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "PathLike", "replace", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "SimpleCookie", "values", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "URL", "extend_query", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "URL", "with_fragment", 16).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "URL", "with_user", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "_AsyncIterable", "__aiter__", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "aiodns", "DNSResolver", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "aiodns.DNSResolver", "cancel", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "aiodns.DNSResolver", "getaddrinfo", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "aiodns.DNSResolver", "getnameinfo", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "aiosignal.Signal", "append", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "aiosignal.Signal", "freeze", 13).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "argparse.ArgumentParser", "error", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "argparse.ArgumentParser", "exit", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "argparse.ArgumentParser", "parse_known_args", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "async_timeout", "timeout", 15).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "async_timeout", "timeout_at", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "CancelledError", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "IncompleteReadError", 14).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "Lock", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "Task", 30).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "all_tasks", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "create_task", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "current_task", 26).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "gather", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "get_event_loop", 46).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "get_running_loop", 69).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "iscoroutinefunction", 4).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "isfuture", 9).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "new_event_loop", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "set_event_loop", 9).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "set_event_loop_policy", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "shield", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "timeout", 15).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio", "timeout_at", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.Task", "add_done_callback", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.Task", "cancel", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.Task", "done", 11).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.create_task", "add_done_callback", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.create_task", "cancel", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.create_task", "done", 11).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "add_signal_handler", 9).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "close", 4).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "create_future", 18).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "create_server", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "create_unix_server", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "get_debug", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "is_closed", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "run_in_executor", 4).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_event_loop", "start_serving_pipe", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_running_loop", "create_future", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_running_loop", "remove_signal_handler", 9).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_running_loop", "run_in_executor", 19).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.get_running_loop", "time", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.new_event_loop", "add_signal_handler", 4).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.new_event_loop", "close", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.new_event_loop", "create_task", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.new_event_loop", "get_debug", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.new_event_loop", "run_until_complete", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "asyncio.new_event_loop", "shutdown_asyncgens", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "attr", "evolve", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotli", "Decompressor", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotli.Decompressor", "decompress", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotli.Decompressor", "flush", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotli.Decompressor", "is_finished", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotli.Decompressor", "process", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotlicffi", "Decompressor", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotlicffi.Decompressor", "decompress", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotlicffi.Decompressor", "flush", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotlicffi.Decompressor", "is_finished", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "brotlicffi.Decompressor", "process", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "codecs", "lookup", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "conn", "shutdown", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "conn_value", "split", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "data", "rstrip", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "data.rstrip", "decode", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "datetime", "datetime", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "field", "decode_iter", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "field", "get", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "field", "get_charset", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "field", "read_chunk", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "field.get", "startswith", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "gc", "collect", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "http/cookies.Morsel", "__setstate__", 7).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "importlib", "import_module", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "inspect", "currentframe", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "inspect", "isasyncgenfunction", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "inspect", "iscoroutinefunction", 7).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "inspect", "isgeneratorfunction", 4).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "list", "items", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "logging", "StreamHandler", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "logging", "basicConfig", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "lookup_factory", "", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "match", "group", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "morsel", "OutputString", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict", "MultiDict", 37).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDict", "add", 9).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDict", "copy", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDict", "extend", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDict", "get", 334).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDict", "items", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDict", "pop", 334).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDict", "update", 8).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDictProxy", "get", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.CIMultiDictProxy", "items", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.MultiDict", "add", 34).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "multidict.MultiDict", "get", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "netrc", "netrc", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "notify", "", 4).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "os.normpath", "replace", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "os.normpath", "startswith", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "part", "close", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "part", "strip", 9).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "pathlib.Path", "relative_to", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "proxy_headers", "items", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "re.match", "groups", 10).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "signal", "siginterrupt", 4).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "socket", "socket", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "socket.socket", "getsockname", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "socket.socket", "setsockopt", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "super", "feed_data", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "super", "init_process", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "super", "set_exception", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "sys", "_getframe", 26).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "t", "cancelling", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "task", "cancelling", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "time", "strftime", 158).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "token", "isascii", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "token", "lower", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "traceback", "extract_stack", 26).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "traceback", "format_exc", 5).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "tracker", "_attempt_finished", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "tuple", "__new__", 12).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "tuple", "pop", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "unittest.mock", "PropertyMock", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "url", "origin", 3).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "urllib/request.getproxies", "items", 1).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "uvloop", "EventLoopPolicy", 2).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "yarl", "query_to_pairs", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "yarl.URL", "build", 38).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "yarl.URL", "join", 6).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "yarl.URL.build", "join", 21).
+pkg_open_at(pypi, "aiohttp", "3.14.5", "yarl.URL.build", "with_query", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:225", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:239", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:251", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:268", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:271", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:417", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:420", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/helpers.py:140", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/helpers.py:143", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/helpers.py:145", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/writer.py:129", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/writer.py:263", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/abc.py:138", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/abc.py:216", 13).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/abc.py:51", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:139", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:66", 14).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:73", 11).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client.py:1593", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client.py:447", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client.py:497", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_exceptions.py:266", 11).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:103", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:140", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:145", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:162", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:334", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:359", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:365", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:390", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:392", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:400", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:79", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:94", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1217", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1381", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1400", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1405", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1501", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:151", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1575", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1594", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1610", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1618", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1623", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1624", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1632", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:164", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1640", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:166", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:170", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:1731", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:590", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:650", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:745", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:763", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:810", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:902", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:904", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:919", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:922", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:949", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:963", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:982", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:280", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:286", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:289", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:295", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:300", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:307", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:339", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:348", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:351", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:356", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:360", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:366", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:369", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:374", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:379", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:425", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:427", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:140", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:143", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:146", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:149", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:314", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:317", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:358", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:388", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:394", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:410", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:412", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:508", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:512", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:1085", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:1100", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:1104", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:190", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:203", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:210", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:215", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:357", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:656", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:664", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:668", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:674", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:686", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:687", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:235", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:276", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:281", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:355", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:359", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:360", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:361", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:727", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:765", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/formdata.py:101", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:127", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:168", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:237", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:401", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:420", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:482", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:490", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:492", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:495", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:650", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:653", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:809", 35).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:818", 35).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:822", 35).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:827", 35).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:833", 8).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:867", 9).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_exceptions.py:93", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1010", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1018", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1021", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1066", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1080", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1100", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1112", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1151", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1161", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1165", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1166", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1171", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1176", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1179", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1255", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1262", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1266", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1276", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1279", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:1282", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:213", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:235", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:249", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:261", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:330", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:339", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:345", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:349", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:407", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:422", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:543", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:569", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:625", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:648", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:652", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:659", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:689", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:703", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:721", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:725", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:751", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:759", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:764", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:775", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:832", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:863", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:966", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:967", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:982", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:983", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:180", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:279", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:281", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:283", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:285", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:296", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:305", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:320", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:345", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1022", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1056", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1063", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1074", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1138", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1139", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1153", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1156", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1159", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1160", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1163", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1166", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1189", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1192", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1250", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1257", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1262", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1276", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1278", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:1280", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:212", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:260", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:266", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:267", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:276", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:304", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:380", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:386", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:482", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:496", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:516", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:524", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:536", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:634", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:636", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:644", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:653", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:693", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:694", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:727", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:760", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:791", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:792", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:795", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:798", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:809", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:950", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:1094", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:111", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:1115", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:126", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:128", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:135", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:371", 11).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:436", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:453", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:744", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:820", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:864", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:894", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:918", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:934", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:949", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:206", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:207", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:208", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:209", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/resolver.py:124", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/resolver.py:164", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/resolver.py:169", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/resolver.py:173", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/resolver.py:175", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/resolver.py:223", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/resolver.py:85", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:194", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:211", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:213", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:229", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:235", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:237", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:301", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:340", 14).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:451", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:519", 12).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:618", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:752", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:767", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tcp_helpers.py:14", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tcp_helpers.py:25", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:130", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:198", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:312", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:342", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:513", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:515", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:516", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:517", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:545", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:585", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:591", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:651", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:730", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:338", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:347", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:356", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:369", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:382", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:395", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:402", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:407", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:412", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:417", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:422", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:427", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:432", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:437", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:442", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/tracing.py:449", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:253", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:292", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:294", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:311", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:325", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:382", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:465", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:472", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:480", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:483", 10).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_fileresponse.py:260", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_log.py:231", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_log.py:78", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:278", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:289", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:300", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:339", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:365", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:389", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:407", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:415", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:429", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:446", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:461", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:488", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:532", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:541", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:545", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:548", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:643", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:701", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:712", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:715", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:726", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:730", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:762", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:787", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:792", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:867", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:891", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:274", 11).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:418", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:438", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:501", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:593", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:601", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:61", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:639", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:647", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:655", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:670", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:681", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:722", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:727", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:739", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:740", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:751", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:754", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:769", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:813", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:842", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:856", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:925", 21).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:253", 158).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:565", 156).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:575", 158).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:587", 16).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:701", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:762", 140).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:815", 140).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:817", 140).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_routedef.py:205", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_routedef.py:38", 8).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_routedef.py:90", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:292", 9).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:322", 9).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:328", 9).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:330", 9).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:413", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:74", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:77", 11).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:79", 11).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:81", 11).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_server.py:67", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_server.py:72", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1031", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1044", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1045", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1111", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1115", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1136", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1141", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1257", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:1268", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:270", 5).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:351", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:374", 6).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:547", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:594", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:604", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:766", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:767", 3).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:784", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:827", 4).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:878", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:880", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:881", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:919", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:923", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:995", 1).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:283", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:459", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:467", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:473", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:481", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:488", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:497", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:544", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:548", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:565", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:575", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:650", 2).
+pkg_unplaced_at(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:652", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:_apply_cookie_attributes", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:_parse_quoted_pair", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:parse_cookie_header", 27).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:parse_set_cookie_headers", 17).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_cookie_helpers.py:preserve_morsel_with_coded_value", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/writer.py:WebSocketWriter._send_compressed_frame_async_locked", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/writer.py:WebSocketWriter._send_compressed_frame_sync", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/writer.py:WebSocketWriter._write_websocket_frame", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/_websocket/writer.py:WebSocketWriter.send_frame", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/abc.py:AbstractCookieJar.__init__", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:BaseProtocol._pause_reading_for_buffer", 13).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:BaseProtocol._pause_transport_reading", 11).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:BaseProtocol._resume_transport_reading", 11).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:BaseProtocol.connection_lost", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:BaseProtocol.connection_made", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:BaseProtocol.pause_reading", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/base_protocol.py:BaseProtocol.resume_reading", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client.py:ClientSession.__init__", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client.py:ClientSession._request", 42).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client.py:ClientSession._ws_connect", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:ResponseHandler._drain_tail", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:ResponseHandler._reschedule_timeout", 9).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:ResponseHandler.data_received", 14).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_proto.py:ResponseHandler.set_exception", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest._update_body", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_auth", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_auto_headers", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_body_from_data", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_content_encoding", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_cookies", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_expect_continue", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_headers", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_host", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_transfer_encoding", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.update_version", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientRequest.write_bytes", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientResponse._notify_content", 20).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientResponse._release_connection", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientResponse._wait_released", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientResponse.close", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientResponse.get_encoding", 20).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientResponse.read", 20).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:ClientResponse.release", 20).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_reqrep.py:_merge_ssl_params", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:ClientWebSocketResponse._set_closed", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:ClientWebSocketResponse._set_closing", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:ClientWebSocketResponse.close", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:ClientWebSocketResponse.pong", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:ClientWebSocketResponse.receive", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:ClientWebSocketResponse.receive_str", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:ClientWebSocketResponse.send_bytes", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/client_ws.py:ClientWebSocketResponse.send_str", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:BrotliDecompressor.__init__", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:ZLibCompressor.__init__", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:ZLibCompressor.compress_sync", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:ZLibDecompressor.__init__", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:ZLibDecompressor._new_decompressor", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:ZSTDDecompressor.__init__", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/compression_utils.py:ZSTDDecompressor._new_decompressor", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:BaseConnector.__init__", 9).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:BaseConnector._cleanup_closed", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:BaseConnector._close", 9).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:BaseConnector._get", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:BaseConnector._release_acquired", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:BaseConnector._update_proxy_auth_header_and_build_proxy_req", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:BaseConnector._wait_for_available_connection", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:BaseConnector.close", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:Connection.__init__", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:TCPConnector.__init__", 7).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/connector.py:_wait_for_close", 9).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar.__init__", 7).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar._delete_cookies", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar._do_expiration", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar._filter_cookies_within_limits", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar._load_json_data", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar._morsel_entry", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar._new_loading_jar", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar._update_cookies", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/cookiejar.py:CookieJar.clear", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/formdata.py:FormData.__init__", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/formdata.py:FormData.add_field", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/formdata.py:FormData.add_fields", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:HeadersMixin._parse_content_type", 70).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:TimeoutHandle.register", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:_basic_auth_no_warn", 18).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:basicauth_from_netrc", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:ceil_timeout", 22).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:content_disposition_header", 34).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:encode_basic_auth", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:netrc_from_env", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:parse_http_date", 221).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:parse_mimetype", 21).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:proxies_from_env", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:set_exception", 35).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:set_result", 63).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/helpers.py:strip_auth_from_url", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_exceptions.py:InvalidHeader.__init__", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:DeflateBuffer.__init__", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:DeflateBuffer.feed_eof", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:HttpParser.feed_data.get_content_length", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:HttpPayloadParser.__init__", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_parser.py:_is_supported_upgrade", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:StreamWriter._send_headers_with_payload", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:StreamWriter._write", 16).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:StreamWriter._write_chunked_payload", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:StreamWriter._writelines", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:StreamWriter.drain", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:StreamWriter.enable_compression", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:StreamWriter.set_eof", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:StreamWriter.write_headers", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/http_writer.py:_py_serialize_headers", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader._apply_content_transfer_decoding", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader._decode_content", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader._decode_content_async", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader._read_chunk_from_length", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader._read_chunk_from_stream", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader.decode_iter", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader.get_charset", 9).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader.read", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:BodyPartReader.read_chunk", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartPayloadWriter.enable_compression", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartPayloadWriter.write", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartPayloadWriter.write_eof", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartReader.__init__", 21).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartReader._get_part_reader", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartReader._maybe_release_last_part", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartReader._read_boundary", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartReader._read_headers", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartReader._read_until_first_boundary", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartReader.fetch_next_part", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartReader.next", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartResponseWrapper.release", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartWriter.__init__", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:MultipartWriter.append_payload", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:content_disposition_filename", 16).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/multipart.py:parse_content_disposition", 19).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:AsyncIterablePayload.__init__", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:BytesIOPayload.write_with_length", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:BytesPayload.__init__", 7).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:IOBasePayload.__init__", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:IOBasePayload._close", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:IOBasePayload.write_with_length", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:JsonPayload.__init__", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:Payload.__init__", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:Payload.set_content_disposition", 7).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:PayloadRegistry.get", 149).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:PayloadRegistry.register", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:StringPayload.__init__", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/payload.py:get_payload", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:_passthrough_loop_context", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:_runtime_warning_context", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:aiohttp_client.finalize", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:aiohttp_raw_server.finalize", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/pytest_plugin.py:aiohttp_server.finalize", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:StreamReader.__init__", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:StreamReader._read_nowait", 48).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:StreamReader._read_nowait_chunk", 26).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:StreamReader._wait", 50).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:StreamReader.feed_eof", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:StreamReader.read", 26).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:StreamReader.readany", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/streams.py:StreamReader.readuntil", 12).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/tcp_helpers.py:tcp_keepalive", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/tcp_helpers.py:tcp_nodelay", 9).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:AioHTTPTestCase.get_client", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:AioHTTPTestCase.setUpAsync", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:AioHTTPTestCase.tearDownAsync", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:TestClient.__init__", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:TestClient._request", 16).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:TestClient._ws_connect", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:_create_app_mock", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:get_port_socket", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:loop_context", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:setup_test_loop", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/test_utils.py:teardown_test_loop", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web.py:_cancel_tasks", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web.py:_run_app", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web.py:run_app", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:Application._add_subapp", 20).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:Application._make_handler", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_app.py:Application.pre_freeze", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_exceptions.py:HTTPException.__init__", 35).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_exceptions.py:HTTPMethodNotAllowed.__init__", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_exceptions.py:HTTPRequestEntityTooLarge.__init__", 42).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_fileresponse.py:FileResponse._not_modified", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_fileresponse.py:FileResponse._precondition_failed", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_fileresponse.py:FileResponse._prepare_open_file", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_log.py:AccessLogger._format_line", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:RequestHandler._handle_request", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:RequestHandler._resume_reading_if_drained", 15).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:RequestHandler.data_received", 11).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:RequestHandler.force_close", 15).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:RequestHandler.log_access", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:RequestHandler.log_debug", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:RequestHandler.log_exception", 15).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_protocol.py:RequestHandler.start", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:BaseRequest._finish", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:BaseRequest.clone", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:BaseRequest.multipart", 21).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:BaseRequest.read", 42).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:BaseRequest.text", 21).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_request.py:_too_many_fields", 21).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:Response.__init__", 123).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:Response.write_eof", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:StreamResponse.__init__", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:StreamResponse._set_status", 171).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:StreamResponse._start", 153).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:StreamResponse.prepare", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:StreamResponse.set_cookie", 158).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:StreamResponse.set_status", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_response.py:StreamResponse.write_eof", 145).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:BaseSite.start", 9).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:SockSite.__init__", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_runner.py:SockSite.start", 6).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:AbstractRoute.__init__", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:DynamicResource.__init__", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:MatchInfoError.__init__", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:PrefixResource.__init__", 5).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:PrefixedSubAppResource._add_prefix_to_resources", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:Resource.add_route", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:ResourceRoute.__init__", 10).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:RoutesView.__init__", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:StaticResource.__init__", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:SystemRoute.__init__", 1).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:UrlDispatcher.add_resource", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:UrlDispatcher.add_route", 30).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:UrlDispatcher.add_static", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:UrlDispatcher.index_resource", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:UrlDispatcher.register_resource", 8).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:_quote_path", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_urldispatcher.py:_requote_path", 3).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse._close_transport", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse._handshake", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse._post_start", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse._pre_start", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse._set_closed", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse._set_closing", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse._set_code_close_transport", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse.close", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse.pong", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse.receive", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse.receive_str", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse.send_bytes", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/web_ws.py:WebSocketResponse.send_str", 2).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/worker.py:GunicornWebWorker._notify_waiter_done", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/worker.py:GunicornWebWorker._run", 4).
+pkg_via(pypi, "aiohttp", "3.14.5", "aiohttp/worker.py:GunicornWebWorker.init_process", 2).
+pkg_load_effect(pypi, "aiohttp", "3.14.5", clock).
+pkg_load_effect(pypi, "aiohttp", "3.14.5", disk_write).
+pkg_load_effect(pypi, "aiohttp", "3.14.5", env_read).
+pkg_load_effect(pypi, "aiohttp", "3.14.5", os_info).
+pkg_load_effect(pypi, "aiohttp", "3.14.5", sleep).
+pkg_load_effect(pypi, "aiohttp", "3.14.5", stderr).

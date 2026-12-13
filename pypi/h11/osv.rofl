@@ -1,0 +1,13 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "h11", "0.16.0", 2, 20261213).
+advisory(pypi, "h11", "GHSA-vqfr-h8mv-ghfj", critical, "h11 accepts some malformed Chunked-Encoding bodies").
+advisory_alias("GHSA-vqfr-h8mv-ghfj", "CVE-2025-43859").
+advisory_alias("GHSA-vqfr-h8mv-ghfj", "PYSEC-2026-348").
+advisory_range("GHSA-vqfr-h8mv-ghfj", "h11", "0", "0.16.0").
+advisory(pypi, "h11", "PYSEC-2026-348", unrated, "h11 accepts some malformed Chunked-Encoding bodies").
+advisory_alias("PYSEC-2026-348", "CVE-2025-43859").
+advisory_alias("PYSEC-2026-348", "GHSA-vqfr-h8mv-ghfj").
+advisory_range("PYSEC-2026-348", "h11", "0", "0.16.0").

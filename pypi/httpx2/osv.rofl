@@ -1,0 +1,47 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "httpx2", "2.18.1", 10, 20261213).
+advisory(pypi, "httpx2", "GHSA-7mj9-2mp8-4m2p", high, "HTTPX2: Secure WebSocket traffic sent without TLS through SOCKS proxies").
+advisory_alias("GHSA-7mj9-2mp8-4m2p", "CVE-2026-84381").
+advisory_alias("GHSA-7mj9-2mp8-4m2p", "PYSEC-2026-3844").
+advisory_alias("GHSA-7mj9-2mp8-4m2p", "PYSEC-2026-3845").
+advisory_range("GHSA-7mj9-2mp8-4m2p", "httpx2", "2.6.0", "2.10.0").
+advisory(pypi, "httpx2", "GHSA-8xx6-hgc6-gc2m", high, "HTTPX2: Streaming response decompression does not bound peak memory (decompression amplification)").
+advisory_alias("GHSA-8xx6-hgc6-gc2m", "CVE-2026-84382").
+advisory_alias("GHSA-8xx6-hgc6-gc2m", "PYSEC-2026-3846").
+advisory_range("GHSA-8xx6-hgc6-gc2m", "httpx2", "0", "2.12.0").
+advisory(pypi, "httpx2", "GHSA-f2fp-rgf2-35cp", moderate, "HTTPX2: Quadratic SSE line buffering can cause CPU denial of service").
+advisory_alias("GHSA-f2fp-rgf2-35cp", "CVE-2026-84378").
+advisory_alias("GHSA-f2fp-rgf2-35cp", "PYSEC-2026-3847").
+advisory_range("GHSA-f2fp-rgf2-35cp", "httpx2", "2.5.0", "2.10.0").
+advisory(pypi, "httpx2", "GHSA-h4x7-gw46-3wm6", moderate, "HTTPX2: Multipart part header injection via unvalidated file Content-Type and custom headers").
+advisory_alias("GHSA-h4x7-gw46-3wm6", "CVE-2026-84379").
+advisory_alias("GHSA-h4x7-gw46-3wm6", "PYSEC-2026-3848").
+advisory_range("GHSA-h4x7-gw46-3wm6", "httpx2", "0", "2.11.0").
+advisory(pypi, "httpx2", "GHSA-pf96-p4fj-6566", moderate, "HTTPX2: Conflicting Content-Length and Transfer-Encoding headers can be auto-generated").
+advisory_alias("GHSA-pf96-p4fj-6566", "CVE-2026-84380").
+advisory_alias("GHSA-pf96-p4fj-6566", "PYSEC-2026-3849").
+advisory_range("GHSA-pf96-p4fj-6566", "httpx2", "0", "2.11.0").
+advisory(pypi, "httpx2", "PYSEC-2026-3845", unrated, "HTTPX2: Secure WebSocket traffic sent without TLS through SOCKS proxies").
+advisory_alias("PYSEC-2026-3845", "CVE-2026-84381").
+advisory_alias("PYSEC-2026-3845", "GHSA-7mj9-2mp8-4m2p").
+advisory_alias("PYSEC-2026-3845", "PYSEC-2026-3844").
+advisory_range("PYSEC-2026-3845", "httpx2", "2.6.0", "2.10.0").
+advisory(pypi, "httpx2", "PYSEC-2026-3846", unrated, "HTTPX2: Streaming response decompression does not bound peak memory (decompression amplification)").
+advisory_alias("PYSEC-2026-3846", "CVE-2026-84382").
+advisory_alias("PYSEC-2026-3846", "GHSA-8xx6-hgc6-gc2m").
+advisory_range("PYSEC-2026-3846", "httpx2", "0", "2.12.0").
+advisory(pypi, "httpx2", "PYSEC-2026-3847", unrated, "HTTPX2: Quadratic SSE line buffering can cause CPU denial of service").
+advisory_alias("PYSEC-2026-3847", "CVE-2026-84378").
+advisory_alias("PYSEC-2026-3847", "GHSA-f2fp-rgf2-35cp").
+advisory_range("PYSEC-2026-3847", "httpx2", "2.5.0", "2.10.0").
+advisory(pypi, "httpx2", "PYSEC-2026-3848", unrated, "HTTPX2: Multipart part header injection via unvalidated file Content-Type and custom headers").
+advisory_alias("PYSEC-2026-3848", "CVE-2026-84379").
+advisory_alias("PYSEC-2026-3848", "GHSA-h4x7-gw46-3wm6").
+advisory_range("PYSEC-2026-3848", "httpx2", "0", "2.11.0").
+advisory(pypi, "httpx2", "PYSEC-2026-3849", unrated, "HTTPX2: Conflicting Content-Length and Transfer-Encoding headers can be auto-generated").
+advisory_alias("PYSEC-2026-3849", "CVE-2026-84380").
+advisory_alias("PYSEC-2026-3849", "GHSA-pf96-p4fj-6566").
+advisory_range("PYSEC-2026-3849", "httpx2", "0", "2.11.0").

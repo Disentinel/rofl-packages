@@ -1,0 +1,13 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pytest", "9.2.0", 2, 20261213).
+advisory(pypi, "pytest", "GHSA-6w46-j5rx-g56g", moderate, "pytest has vulnerable tmpdir handling").
+advisory_alias("GHSA-6w46-j5rx-g56g", "CVE-2025-71176").
+advisory_alias("GHSA-6w46-j5rx-g56g", "PYSEC-2026-1845").
+advisory_range("GHSA-6w46-j5rx-g56g", "pytest", "0", "9.0.3").
+advisory(pypi, "pytest", "PYSEC-2026-1845", unrated, "pytest has vulnerable tmpdir handling").
+advisory_alias("PYSEC-2026-1845", "CVE-2025-71176").
+advisory_alias("PYSEC-2026-1845", "GHSA-6w46-j5rx-g56g").
+advisory_range("PYSEC-2026-1845", "pytest", "0", "9.0.3").

@@ -1,0 +1,21 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "websockets", "17.4", 4, 20261213).
+advisory(pypi, "websockets", "GHSA-6g87-ff9q-v847", high, "websockets is vulnerable to denial of service by memory exhaustion").
+advisory_alias("GHSA-6g87-ff9q-v847", "CVE-2018-1000518").
+advisory_alias("GHSA-6g87-ff9q-v847", "PYSEC-2018-79").
+advisory_range("GHSA-6g87-ff9q-v847", "websockets", "4.0", "5.0").
+advisory(pypi, "websockets", "GHSA-8ch4-58qp-g3mp", high, "Observable Timing Discrepancy in aaugustin websockets library").
+advisory_alias("GHSA-8ch4-58qp-g3mp", "CVE-2021-33880").
+advisory_alias("GHSA-8ch4-58qp-g3mp", "PYSEC-2021-95").
+advisory_range("GHSA-8ch4-58qp-g3mp", "websockets", "0", "9.1").
+advisory(pypi, "websockets", "PYSEC-2018-79", unrated, "aaugustin websockets version 4 contains a CWE-409: Improper Handling of Highly Compressed Data (Data Amplification) vulnerability in Servers and clients, unless configured with compression=None that c").
+advisory_alias("PYSEC-2018-79", "CVE-2018-1000518").
+advisory_alias("PYSEC-2018-79", "GHSA-6g87-ff9q-v847").
+advisory_range("PYSEC-2018-79", "websockets", "0", "5.0").
+advisory(pypi, "websockets", "PYSEC-2021-95", unrated, "The aaugustin websockets library before 9.1 for Python has an Observable Timing Discrepancy on servers when HTTP Basic Authentication is enabled with basic_auth_protocol_factory(credentials=...). An a").
+advisory_alias("PYSEC-2021-95", "CVE-2021-33880").
+advisory_alias("PYSEC-2021-95", "GHSA-8ch4-58qp-g3mp").
+advisory_range("PYSEC-2021-95", "websockets", "0", "9.1").

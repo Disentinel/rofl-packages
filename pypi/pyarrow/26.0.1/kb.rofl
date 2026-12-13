@@ -1,0 +1,173 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read pyarrow 26.0.1:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "pyarrow", "26.0.1", "pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl", 280, 188, 20261213).
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/acero").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/benchmark").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/cffi").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/compute").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/csv").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/cuda").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/dataset").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/feather").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/flight").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/fs").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/ipc").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/json").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/jvm").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/orc").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/substrait").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/types").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/util").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/interchange").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/buffer").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/column").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/dataframe").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/parquet").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/encryption").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/vendored").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/docscrape").
+pkg_module(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/version").
+pkg_open_at(pypi, "pyarrow", "26.0.1", "ColumnObject", "get_buffers", 3).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "ColumnObject", "size", 3).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "DataFrameObject", "__dataframe__", 2).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "DataFrameObject", "column_names", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "DataFrameObject", "get_column_by_name", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "concurrent.futures", "ThreadPoolExecutor", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "concurrent.futures.ThreadPoolExecutor", "submit", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "contextlib", "closing", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "contextlib", "nullcontext", 2).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "contextlib.closing", "getsockname", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "contextlib.closing", "setsockopt", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "entry", "getKey", 2).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "entry", "getValue", 2).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "inspect", "getdoc", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "inspect", "getmembers", 2).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "inspect", "isclass", 3).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "inspect", "isdatadescriptor", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "inspect", "ismodule", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "inspect", "signature", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "numpy", "isnan", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "pandas.DataFrame", "_from_mgr", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "pandas/api/internals", "create_dataframe_from_blocks", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "pandas/core/internals", "BlockManager", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "pydoc", "getdoc", 2).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "re.match", "group", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "setuptools_scm/git", "parse", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "socket", "socket", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "socket.socket", "getsockname", 1).
+pkg_open_at(pypi, "pyarrow", "26.0.1", "socket.socket", "setsockopt", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/compute.py:458", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/compute.py:460", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/compute.py:464", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/compute.py:564", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/compute.py:566", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/dataset.py:569", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/feather.py:194", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/feather.py:73", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/fs.py:253", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/ipc.py:258", 2).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/jvm.py:306", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:103", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:108", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:113", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:118", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:123", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:128", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:168", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:187", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:289", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:296", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:303", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:45", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:50", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:55", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:60", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:65", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:70", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:75", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:80", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:87", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:92", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:98", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:583", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:587", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:592", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1119", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1218", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1225", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1232", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1237", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1250", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1466", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1962", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:1969", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:2391", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:2443", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:2495", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:332", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:439", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:489", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:536", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:599", 1).
+pkg_unplaced_at(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:686", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/__init__.py:_module_is_available", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/dataset.py:_ensure_write_partitioning", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/dataset.py:_filesystem_dataset", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/dataset.py:dataset", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/dataset.py:write_dataset", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/feather.py:FeatherDataset.read_table", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/feather.py:FeatherDataset.validate_schemas", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/feather.py:_read_table_internal", 3).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/fs.py:_ensure_filesystem", 3).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/fs.py:_resolve_filesystem_and_path", 10).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe.py:_from_dataframe", 2).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe.py:bool_column_to_array", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe.py:buffers_to_array", 3).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe.py:categorical_column_to_dictionary", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe.py:column_to_array", 2).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe.py:map_date_type", 2).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe.py:parse_datetime_format_str", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/interchange/from_dataframe.py:validity_buffer_nan_sentinel", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/jvm.py:array", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/jvm.py:field", 2).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/jvm.py:schema", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:ORCFile.read", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/orc.py:ORCWriter.write", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:_column_name_to_strings", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:_deserialize_column_index", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:_get_columns_to_convert", 2).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:_get_extension_dtypes", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:_reconstruct_block", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:_reconstruct_index", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:construct_metadata", 2).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:dataframe_to_arrays.convert_column", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/pandas_compat.py:get_column_metadata", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:ParquetDataset.__init__", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:ParquetDataset._get_common_pandas_metadata", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:ParquetDataset.read", 2).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:ParquetFile.__init__", 3).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:ParquetWriter.__init__", 2).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:ParquetWriter.close", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:ParquetWriter.write_batch", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:ParquetWriter.write_table", 3).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:read_metadata", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/parquet/core.py:read_table", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/util.py:_download_urllib", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/docscrape.py:ClassDoc.__init__", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/docscrape.py:FunctionDoc.__init__", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/docscrape.py:NumpyDocString.__init__", 3).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/docscrape.py:NumpyDocString._parse", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/docscrape.py:ObjDoc.__init__", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/version.py:Version.__init__", 1).
+pkg_via(pypi, "pyarrow", "26.0.1", "pyarrow/vendored/version.py:_parse_local_version", 1).
+pkg_load_effect(pypi, "pyarrow", "26.0.1", stderr).

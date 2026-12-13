@@ -1,0 +1,98 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read httpcore 1.0.9:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "httpcore", "1.0.9", "httpcore-1.0.9-py3-none-any.whl", 213, 132, 20261213).
+pkg_module(pypi, "httpcore", "1.0.9", "httpcore").
+pkg_depends(pypi, "httpcore", "1.0.9", "certifi").
+pkg_depends(pypi, "httpcore", "1.0.9", "h11").
+pkg_derived_with(pypi, "httpcore", "1.0.9", "certifi/2026.11.20/effects.rofl").
+pkg_derived_with(pypi, "httpcore", "1.0.9", "h11/0.16.0/effects.rofl").
+pkg_open_at(pypi, "httpcore", "1.0.9", "certifi", "where", 1).
+pkg_open_at(pypi, "httpcore", "1.0.9", "h11", "Connection", 2).
+pkg_open_at(pypi, "httpcore", "1.0.9", "h2", "H2Connection", 2).
+pkg_open_at(pypi, "httpcore", "1.0.9", "h2.H2Connection", "close_connection", 2).
+pkg_open_at(pypi, "httpcore", "1.0.9", "h2.H2Connection", "get_next_available_stream_id", 2).
+pkg_open_at(pypi, "httpcore", "1.0.9", "socket", "socket", 1).
+pkg_open_at(pypi, "httpcore", "1.0.9", "socket.create_connection", "setsockopt", 1).
+pkg_open_at(pypi, "httpcore", "1.0.9", "socket.socket", "setsockopt", 1).
+pkg_open_at(pypi, "httpcore", "1.0.9", "socket.socket", "settimeout", 1).
+pkg_open_at(pypi, "httpcore", "1.0.9", "ssl", "create_default_context", 1).
+pkg_open_at(pypi, "httpcore", "1.0.9", "ssl.create_default_context", "load_verify_locations", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:103", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:173", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:185", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:190", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:195", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:200", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:205", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:80", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:83", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/connection_pool.py:236", 3).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/http11.py:258", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/http11.py:283", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:129", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:131", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:429", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/interfaces.py:47", 7).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/interfaces.py:49", 7).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_async/interfaces.py:81", 7).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_backends/anyio.py:115", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_backends/anyio.py:146", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_backends/trio.py:159", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_models.py:454", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_models.py:493", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:103", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:173", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:185", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:190", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:195", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:200", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:205", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:83", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/http11.py:258", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/http11.py:283", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:129", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:131", 1).
+pkg_unplaced_at(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:429", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/connection.py:AsyncHTTPConnection._connect", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/connection_pool.py:AsyncConnectionPool._assign_requests_to_connections", 3).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/connection_pool.py:AsyncConnectionPool._close_connections", 6).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/connection_pool.py:AsyncPoolRequest.wait_for_connection", 3).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http11.py:AsyncHTTP11Connection.__init__", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http11.py:AsyncHTTP11Connection._receive_response_headers", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http11.py:AsyncHTTP11Connection._response_closed", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http11.py:AsyncHTTP11Connection._send_request_body", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http11.py:AsyncHTTP11Connection._send_request_headers", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:AsyncHTTP2Connection.__init__", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:AsyncHTTP2Connection._receive_response", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:AsyncHTTP2Connection._response_closed", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:AsyncHTTP2Connection._send_connection_init", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:AsyncHTTP2Connection._send_request_body", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:AsyncHTTP2Connection._send_request_headers", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_async/http2.py:AsyncHTTP2Connection.aclose", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_exceptions.py:map_exceptions", 6).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_models.py:Response.close", 14).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection.py:HTTPConnection._connect", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection_pool.py:ConnectionPool._assign_requests_to_connections", 3).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection_pool.py:ConnectionPool._close_connections", 6).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/connection_pool.py:PoolRequest.wait_for_connection", 3).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http11.py:HTTP11Connection.__init__", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http11.py:HTTP11Connection._receive_response_headers", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http11.py:HTTP11Connection._response_closed", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http11.py:HTTP11Connection._send_request_body", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http11.py:HTTP11Connection._send_request_headers", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:HTTP2Connection.__init__", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:HTTP2Connection._receive_response", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:HTTP2Connection._response_closed", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:HTTP2Connection._send_connection_init", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:HTTP2Connection._send_request_body", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:HTTP2Connection._send_request_headers", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/http2.py:HTTP2Connection.close", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/interfaces.py:RequestInterface.request", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_sync/interfaces.py:RequestInterface.stream", 1).
+pkg_via(pypi, "httpcore", "1.0.9", "httpcore/_synchronization.py:AsyncShieldCancellation.__init__", 2).

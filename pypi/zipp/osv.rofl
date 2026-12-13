@@ -1,0 +1,13 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "zipp", "4.1.2", 2, 20261213).
+advisory(pypi, "zipp", "GHSA-jfmj-5v4g-7637", moderate, "zipp Denial of Service vulnerability").
+advisory_alias("GHSA-jfmj-5v4g-7637", "CVE-2024-5569").
+advisory_alias("GHSA-jfmj-5v4g-7637", "PYSEC-2026-2074").
+advisory_range("GHSA-jfmj-5v4g-7637", "zipp", "0", "3.19.1").
+advisory(pypi, "zipp", "PYSEC-2026-2074", unrated, "zipp Denial of Service vulnerability").
+advisory_alias("PYSEC-2026-2074", "CVE-2024-5569").
+advisory_alias("PYSEC-2026-2074", "GHSA-jfmj-5v4g-7637").
+advisory_range("PYSEC-2026-2074", "zipp", "0", "3.19.1").
