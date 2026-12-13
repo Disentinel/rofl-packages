@@ -102,6 +102,9 @@ api_effect(javascript, "postcss.Node", "after", os_info). api_effect(typescript,
 api_effect(javascript, "postcss.Node", "before", disk_meta). api_effect(typescript, "postcss.Node", "before", disk_meta).
 api_effect(javascript, "postcss.Node", "before", disk_read). api_effect(typescript, "postcss.Node", "before", disk_read).
 api_effect(javascript, "postcss.Node", "before", os_info). api_effect(typescript, "postcss.Node", "before", os_info).
+api_effect(javascript, "postcss.Node", "clone", disk_meta). api_effect(typescript, "postcss.Node", "clone", disk_meta).
+api_effect(javascript, "postcss.Node", "clone", disk_read). api_effect(typescript, "postcss.Node", "clone", disk_read).
+api_effect(javascript, "postcss.Node", "clone", os_info). api_effect(typescript, "postcss.Node", "clone", os_info).
 api_effect(javascript, "postcss.Node", "cloneAfter", disk_meta). api_effect(typescript, "postcss.Node", "cloneAfter", disk_meta).
 api_effect(javascript, "postcss.Node", "cloneAfter", disk_read). api_effect(typescript, "postcss.Node", "cloneAfter", disk_read).
 api_effect(javascript, "postcss.Node", "cloneAfter", os_info). api_effect(typescript, "postcss.Node", "cloneAfter", os_info).
@@ -155,7 +158,6 @@ api_none(javascript, "postcss.Input", "toJSON"). api_none(typescript, "postcss.I
 api_none(javascript, "postcss.Node", "addToError"). api_none(typescript, "postcss.Node", "addToError").
 api_none(javascript, "postcss.Node", "assign"). api_none(typescript, "postcss.Node", "assign").
 api_none(javascript, "postcss.Node", "cleanRaws"). api_none(typescript, "postcss.Node", "cleanRaws").
-api_none(javascript, "postcss.Node", "clone"). api_none(typescript, "postcss.Node", "clone").
 api_none(javascript, "postcss.Node", "getProxyProcessor"). api_none(typescript, "postcss.Node", "getProxyProcessor").
 api_none(javascript, "postcss.Node", "markClean"). api_none(typescript, "postcss.Node", "markClean").
 api_none(javascript, "postcss.Node", "markDirty"). api_none(typescript, "postcss.Node", "markDirty").

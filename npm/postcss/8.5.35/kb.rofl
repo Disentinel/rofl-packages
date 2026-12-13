@@ -4,7 +4,7 @@
 -- was read with; pkg_open(npm, Name, Version, Member, Root, Key): the outside call no row says that keeps the
 -- member open; pkg_unplaced(npm, Name, Version, Member, File, Line): a call the model could not place;
 -- pkg_load_effect: what loading the entry does; pkg_no_entry: no JS entry (types or a binary only).
-pkg_derived(npm, "postcss", "8.5.35", "lib/postcss.js", 100, 46, 20261212).
+pkg_derived(npm, "postcss", "8.5.35", "lib/postcss.js", 100, 45, 20261213).
 pkg_depends(npm, "postcss", "8.5.35", "nanoid").
 pkg_depends(npm, "postcss", "8.5.35", "picocolors").
 pkg_depends(npm, "postcss", "8.5.35", "source-map-js").
@@ -255,6 +255,14 @@ pkg_open(npm, "postcss", "8.5.35", "Node.before", "source-map-js.SourceMapGenera
 pkg_open(npm, "postcss", "8.5.35", "Node.before", "source-map-js.SourceMapGenerator", "setSourceContent").
 pkg_open(npm, "postcss", "8.5.35", "Node.before", "source-map-js.SourceMapGenerator.fromSourceMap", "addMapping").
 pkg_open(npm, "postcss", "8.5.35", "Node.before", "source-map-js.SourceMapGenerator.fromSourceMap", "setSourceContent").
+pkg_open(npm, "postcss", "8.5.35", "Node.clone", "nanoid/non-secure", "nanoid").
+pkg_open(npm, "postcss", "8.5.35", "Node.clone", "source-map-js.SourceMapConsumer", "originalPositionFor").
+pkg_open(npm, "postcss", "8.5.35", "Node.clone", "source-map-js.SourceMapConsumer", "sourceContentFor").
+pkg_open(npm, "postcss", "8.5.35", "Node.clone", "source-map-js.SourceMapGenerator", "addMapping").
+pkg_open(npm, "postcss", "8.5.35", "Node.clone", "source-map-js.SourceMapGenerator", "fromSourceMap").
+pkg_open(npm, "postcss", "8.5.35", "Node.clone", "source-map-js.SourceMapGenerator", "setSourceContent").
+pkg_open(npm, "postcss", "8.5.35", "Node.clone", "source-map-js.SourceMapGenerator.fromSourceMap", "addMapping").
+pkg_open(npm, "postcss", "8.5.35", "Node.clone", "source-map-js.SourceMapGenerator.fromSourceMap", "setSourceContent").
 pkg_open(npm, "postcss", "8.5.35", "Node.cloneAfter", "nanoid/non-secure", "nanoid").
 pkg_open(npm, "postcss", "8.5.35", "Node.cloneAfter", "source-map-js.SourceMapConsumer", "originalPositionFor").
 pkg_open(npm, "postcss", "8.5.35", "Node.cloneAfter", "source-map-js.SourceMapConsumer", "sourceContentFor").

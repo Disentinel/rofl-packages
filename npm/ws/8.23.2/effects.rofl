@@ -15,6 +15,11 @@ api_effect(javascript, "ws", "ping", random). api_effect(typescript, "ws", "ping
 api_effect(javascript, "ws", "pong", random). api_effect(typescript, "ws", "pong", random).
 api_effect(javascript, "ws", "send", random). api_effect(typescript, "ws", "send", random).
 api_effect(javascript, "ws.PerMessageDeflate", "cleanup", random). api_effect(typescript, "ws.PerMessageDeflate", "cleanup", random).
+api_effect(javascript, "ws.Receiver", "_write", sleep). api_effect(typescript, "ws.Receiver", "_write", sleep).
+api_effect(javascript, "ws.Receiver", "controlMessage", sleep). api_effect(typescript, "ws.Receiver", "controlMessage", sleep).
+api_effect(javascript, "ws.Receiver", "dataMessage", sleep). api_effect(typescript, "ws.Receiver", "dataMessage", sleep).
+api_effect(javascript, "ws.Receiver", "getData", sleep). api_effect(typescript, "ws.Receiver", "getData", sleep).
+api_effect(javascript, "ws.Receiver", "startLoop", sleep). api_effect(typescript, "ws.Receiver", "startLoop", sleep).
 api_effect(javascript, "ws.Sender", "close", random). api_effect(typescript, "ws.Sender", "close", random).
 api_effect(javascript, "ws.Sender", "dequeue", random). api_effect(typescript, "ws.Sender", "dequeue", random).
 api_effect(javascript, "ws.Sender", "dispatch", random). api_effect(typescript, "ws.Sender", "dispatch", random).
