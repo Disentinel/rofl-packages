@@ -5,11 +5,21 @@
 -- program writes it, (Type, Method), (Type, "") its construction.
 api_effect(csharp, "ClientConnection", "TryGetLocatorAsUri", os_info).
 api_effect(csharp, "MultiPartFormContent", "WriteTo", clock).
+api_effect(csharp, "MultiPartFormContent", "WriteTo", disk_delete).
+api_effect(csharp, "MultiPartFormContent", "WriteTo", disk_write).
+api_effect(csharp, "MultiPartFormContent", "WriteTo", net_request).
 api_effect(csharp, "MultiPartFormContent", "WriteTo", os_info).
 api_effect(csharp, "MultiPartFormContent", "WriteTo", sleep).
+api_effect(csharp, "MultiPartFormContent", "WriteTo", stderr).
+api_effect(csharp, "MultiPartFormContent", "WriteTo", stdout).
 api_effect(csharp, "MultiPartFormContent", "WriteToAsync", clock).
+api_effect(csharp, "MultiPartFormContent", "WriteToAsync", disk_delete).
+api_effect(csharp, "MultiPartFormContent", "WriteToAsync", disk_write).
+api_effect(csharp, "MultiPartFormContent", "WriteToAsync", net_request).
 api_effect(csharp, "MultiPartFormContent", "WriteToAsync", os_info).
 api_effect(csharp, "MultiPartFormContent", "WriteToAsync", sleep).
+api_effect(csharp, "MultiPartFormContent", "WriteToAsync", stderr).
+api_effect(csharp, "MultiPartFormContent", "WriteToAsync", stdout).
 api_none(csharp, "ApiKeyAuthenticationPolicy", "CreateBasicAuthorizationPolicy").
 api_none(csharp, "ApiKeyAuthenticationPolicy", "CreateBearerAuthorizationPolicy").
 api_none(csharp, "ApiKeyAuthenticationPolicy", "CreateHeaderApiKeyPolicy").

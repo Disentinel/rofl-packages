@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "pipelines.sockets.unofficial", "2.2.16", "https://github.com/mgravell/Pipelines.Sockets.Unofficial 551f244bb90364e137f58c79a260cb916a63192a nuspec src/Pipelines.Sockets.Unofficial/Pipelines.Sockets.Unofficial.csproj", 115, 45, 20261213).
+pkg_derived(nuget, "pipelines.sockets.unofficial", "2.2.16", "https://github.com/mgravell/Pipelines.Sockets.Unofficial 551f244bb90364e137f58c79a260cb916a63192a nuspec src/Pipelines.Sockets.Unofficial/Pipelines.Sockets.Unofficial.csproj", 115, 47, 20261213).
 pkg_type(nuget, "pipelines.sockets.unofficial", "2.2.16", "Pipelines/Sockets/Unofficial", "ConnectionAbortedException").
 pkg_type(nuget, "pipelines.sockets.unofficial", "2.2.16", "Pipelines/Sockets/Unofficial", "ConnectionResetException").
 pkg_type(nuget, "pipelines.sockets.unofficial", "2.2.16", "Pipelines/Sockets/Unofficial", "DebugCounters").
@@ -49,9 +49,6 @@ pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "RuntimeHelpers", "
 pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "SequencePosition", "GetInteger", 2).
 pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "SequencePosition", "GetObject", 2).
 pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "Socket", "", 1).
-pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "Socket", "Close", 1).
-pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "Socket", "Dispose", 2).
-pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "Socket", "Shutdown", 1).
 pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "Task", "Run", 1).
 pkg_open_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "ThreadPool", "Schedule", 1).
 pkg_unplaced_at(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/Arenas/Allocator.cs:24", 3).
@@ -135,12 +132,10 @@ pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketConnection.cs:SocketConnection.Create", 1).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketConnection.cs:SocketConnection.SetRecommendedClientOptions", 1).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketConnection.cs:SocketConnection.SocketConnection", 1).
-pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketServer.cs:SocketServer.Dispose", 1).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketServer.cs:SocketServer.FireAndForget", 1).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketServer.cs:SocketServer.Listen", 1).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketServer.cs:SocketServer.ListenForConnectionsAsync", 1).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketServer.cs:SocketServer.StartOnScheduler", 1).
-pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/SocketServer.cs:SocketServer.Stop", 1).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/StreamConnection.AsyncStreamPipe.cs:StreamConnection.AsyncStreamPipe.AsyncStreamPipe", 3).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/StreamConnection.cs:StreamConnection.GetReader", 1).
 pkg_via(nuget, "pipelines.sockets.unofficial", "2.2.16", "src/Pipelines.Sockets.Unofficial/Threading/MutexSlim.cs:MutexSlim.TakeWithTimeout", 1).

@@ -48,62 +48,214 @@ api_effect(csharp, "ConnectionSendingMessagesEvent", "", clock).
 api_effect(csharp, "ConnectionSendingMessagesFailedEvent", "", clock).
 api_effect(csharp, "ConnectionSentMessagesEvent", "", clock).
 api_effect(csharp, "DelegatingStream", "BeginRead", clock).
-api_effect(csharp, "DelegatingStream", "BeginRead", os_info).
+api_effect(csharp, "DelegatingStream", "BeginRead", disk_write).
+api_effect(csharp, "DelegatingStream", "BeginRead", net_request).
 api_effect(csharp, "DelegatingStream", "BeginRead", sleep).
 api_effect(csharp, "DelegatingStream", "BeginWrite", clock).
-api_effect(csharp, "DelegatingStream", "BeginWrite", os_info).
+api_effect(csharp, "DelegatingStream", "BeginWrite", disk_write).
+api_effect(csharp, "DelegatingStream", "BeginWrite", net_request).
 api_effect(csharp, "DelegatingStream", "BeginWrite", sleep).
+api_effect(csharp, "DelegatingStream", "Close", clock).
+api_effect(csharp, "DelegatingStream", "Close", disk_delete).
+api_effect(csharp, "DelegatingStream", "Close", disk_write).
+api_effect(csharp, "DelegatingStream", "Close", net_request).
+api_effect(csharp, "DelegatingStream", "Close", os_info).
+api_effect(csharp, "DelegatingStream", "Close", sleep).
+api_effect(csharp, "DelegatingStream", "Close", stderr).
+api_effect(csharp, "DelegatingStream", "Close", stdout).
 api_effect(csharp, "DelegatingStream", "CopyToAsync", clock).
-api_effect(csharp, "DelegatingStream", "CopyToAsync", os_info).
+api_effect(csharp, "DelegatingStream", "CopyToAsync", disk_write).
+api_effect(csharp, "DelegatingStream", "CopyToAsync", net_request).
 api_effect(csharp, "DelegatingStream", "CopyToAsync", sleep).
+api_effect(csharp, "DelegatingStream", "EndRead", clock).
+api_effect(csharp, "DelegatingStream", "EndRead", sleep).
+api_effect(csharp, "DelegatingStream", "EndWrite", clock).
+api_effect(csharp, "DelegatingStream", "EndWrite", sleep).
+api_effect(csharp, "DelegatingStream", "Flush", clock).
+api_effect(csharp, "DelegatingStream", "Flush", disk_write).
+api_effect(csharp, "DelegatingStream", "Flush", net_request).
+api_effect(csharp, "DelegatingStream", "Flush", sleep).
+api_effect(csharp, "DelegatingStream", "FlushAsync", clock).
+api_effect(csharp, "DelegatingStream", "FlushAsync", disk_write).
+api_effect(csharp, "DelegatingStream", "FlushAsync", net_request).
+api_effect(csharp, "DelegatingStream", "FlushAsync", sleep).
+api_effect(csharp, "DelegatingStream", "Read", clock).
+api_effect(csharp, "DelegatingStream", "Read", disk_read).
+api_effect(csharp, "DelegatingStream", "Read", disk_write).
+api_effect(csharp, "DelegatingStream", "Read", net_request).
+api_effect(csharp, "DelegatingStream", "Read", sleep).
 api_effect(csharp, "DelegatingStream", "ReadAsync", clock).
-api_effect(csharp, "DelegatingStream", "ReadAsync", os_info).
+api_effect(csharp, "DelegatingStream", "ReadAsync", disk_write).
+api_effect(csharp, "DelegatingStream", "ReadAsync", net_request).
 api_effect(csharp, "DelegatingStream", "ReadAsync", sleep).
+api_effect(csharp, "DelegatingStream", "ReadByte", clock).
+api_effect(csharp, "DelegatingStream", "ReadByte", disk_read).
+api_effect(csharp, "DelegatingStream", "ReadByte", disk_write).
+api_effect(csharp, "DelegatingStream", "ReadByte", net_request).
+api_effect(csharp, "DelegatingStream", "ReadByte", sleep).
+api_effect(csharp, "DelegatingStream", "ReadByte", stdin).
+api_effect(csharp, "DelegatingStream", "Seek", clock).
+api_effect(csharp, "DelegatingStream", "Seek", disk_write).
+api_effect(csharp, "DelegatingStream", "Seek", net_request).
+api_effect(csharp, "DelegatingStream", "Seek", sleep).
+api_effect(csharp, "DelegatingStream", "SetLength", clock).
+api_effect(csharp, "DelegatingStream", "SetLength", disk_write).
+api_effect(csharp, "DelegatingStream", "SetLength", net_request).
+api_effect(csharp, "DelegatingStream", "SetLength", sleep).
+api_effect(csharp, "DelegatingStream", "Write", clock).
+api_effect(csharp, "DelegatingStream", "Write", disk_write).
+api_effect(csharp, "DelegatingStream", "Write", net_request).
+api_effect(csharp, "DelegatingStream", "Write", sleep).
 api_effect(csharp, "DelegatingStream", "WriteAsync", clock).
-api_effect(csharp, "DelegatingStream", "WriteAsync", os_info).
+api_effect(csharp, "DelegatingStream", "WriteAsync", disk_write).
+api_effect(csharp, "DelegatingStream", "WriteAsync", net_request).
 api_effect(csharp, "DelegatingStream", "WriteAsync", sleep).
+api_effect(csharp, "DelegatingStream", "WriteByte", clock).
+api_effect(csharp, "DelegatingStream", "WriteByte", disk_write).
+api_effect(csharp, "DelegatingStream", "WriteByte", net_request).
+api_effect(csharp, "DelegatingStream", "WriteByte", os_info).
+api_effect(csharp, "DelegatingStream", "WriteByte", sleep).
+api_effect(csharp, "DelegatingStream", "WriteByte", stderr).
+api_effect(csharp, "DelegatingStream", "WriteByte", stdout).
 api_effect(csharp, "GridFSDownloadStream", "BeginRead", clock).
-api_effect(csharp, "GridFSDownloadStream", "BeginRead", os_info).
+api_effect(csharp, "GridFSDownloadStream", "BeginRead", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "BeginRead", net_request).
 api_effect(csharp, "GridFSDownloadStream", "BeginRead", sleep).
 api_effect(csharp, "GridFSDownloadStream", "BeginWrite", clock).
-api_effect(csharp, "GridFSDownloadStream", "BeginWrite", os_info).
+api_effect(csharp, "GridFSDownloadStream", "BeginWrite", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "BeginWrite", net_request).
 api_effect(csharp, "GridFSDownloadStream", "BeginWrite", sleep).
+api_effect(csharp, "GridFSDownloadStream", "Close", clock).
+api_effect(csharp, "GridFSDownloadStream", "Close", disk_delete).
+api_effect(csharp, "GridFSDownloadStream", "Close", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "Close", net_request).
+api_effect(csharp, "GridFSDownloadStream", "Close", os_info).
+api_effect(csharp, "GridFSDownloadStream", "Close", sleep).
+api_effect(csharp, "GridFSDownloadStream", "Close", stderr).
+api_effect(csharp, "GridFSDownloadStream", "Close", stdout).
 api_effect(csharp, "GridFSDownloadStream", "CopyToAsync", clock).
-api_effect(csharp, "GridFSDownloadStream", "CopyToAsync", os_info).
+api_effect(csharp, "GridFSDownloadStream", "CopyToAsync", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "CopyToAsync", net_request).
 api_effect(csharp, "GridFSDownloadStream", "CopyToAsync", sleep).
+api_effect(csharp, "GridFSDownloadStream", "EndRead", clock).
+api_effect(csharp, "GridFSDownloadStream", "EndRead", sleep).
+api_effect(csharp, "GridFSDownloadStream", "EndWrite", clock).
+api_effect(csharp, "GridFSDownloadStream", "EndWrite", sleep).
+api_effect(csharp, "GridFSDownloadStream", "Flush", clock).
+api_effect(csharp, "GridFSDownloadStream", "Flush", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "Flush", net_request).
+api_effect(csharp, "GridFSDownloadStream", "Flush", sleep).
+api_effect(csharp, "GridFSDownloadStream", "FlushAsync", clock).
+api_effect(csharp, "GridFSDownloadStream", "FlushAsync", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "FlushAsync", net_request).
+api_effect(csharp, "GridFSDownloadStream", "FlushAsync", sleep).
+api_effect(csharp, "GridFSDownloadStream", "Read", clock).
+api_effect(csharp, "GridFSDownloadStream", "Read", disk_read).
+api_effect(csharp, "GridFSDownloadStream", "Read", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "Read", net_request).
+api_effect(csharp, "GridFSDownloadStream", "Read", sleep).
 api_effect(csharp, "GridFSDownloadStream", "ReadAsync", clock).
-api_effect(csharp, "GridFSDownloadStream", "ReadAsync", os_info).
+api_effect(csharp, "GridFSDownloadStream", "ReadAsync", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "ReadAsync", net_request).
 api_effect(csharp, "GridFSDownloadStream", "ReadAsync", sleep).
+api_effect(csharp, "GridFSDownloadStream", "ReadByte", clock).
+api_effect(csharp, "GridFSDownloadStream", "ReadByte", disk_read).
+api_effect(csharp, "GridFSDownloadStream", "ReadByte", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "ReadByte", net_request).
+api_effect(csharp, "GridFSDownloadStream", "ReadByte", sleep).
+api_effect(csharp, "GridFSDownloadStream", "ReadByte", stdin).
+api_effect(csharp, "GridFSDownloadStream", "Seek", clock).
+api_effect(csharp, "GridFSDownloadStream", "Seek", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "Seek", net_request).
+api_effect(csharp, "GridFSDownloadStream", "Seek", sleep).
+api_effect(csharp, "GridFSDownloadStream", "SetLength", clock).
+api_effect(csharp, "GridFSDownloadStream", "SetLength", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "SetLength", net_request).
+api_effect(csharp, "GridFSDownloadStream", "SetLength", sleep).
+api_effect(csharp, "GridFSDownloadStream", "Write", clock).
+api_effect(csharp, "GridFSDownloadStream", "Write", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "Write", net_request).
+api_effect(csharp, "GridFSDownloadStream", "Write", sleep).
 api_effect(csharp, "GridFSDownloadStream", "WriteAsync", clock).
-api_effect(csharp, "GridFSDownloadStream", "WriteAsync", os_info).
+api_effect(csharp, "GridFSDownloadStream", "WriteAsync", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "WriteAsync", net_request).
 api_effect(csharp, "GridFSDownloadStream", "WriteAsync", sleep).
+api_effect(csharp, "GridFSDownloadStream", "WriteByte", clock).
+api_effect(csharp, "GridFSDownloadStream", "WriteByte", disk_write).
+api_effect(csharp, "GridFSDownloadStream", "WriteByte", net_request).
+api_effect(csharp, "GridFSDownloadStream", "WriteByte", os_info).
+api_effect(csharp, "GridFSDownloadStream", "WriteByte", sleep).
+api_effect(csharp, "GridFSDownloadStream", "WriteByte", stderr).
+api_effect(csharp, "GridFSDownloadStream", "WriteByte", stdout).
 api_effect(csharp, "GridFSUploadStream", "BeginRead", clock).
-api_effect(csharp, "GridFSUploadStream", "BeginRead", os_info).
+api_effect(csharp, "GridFSUploadStream", "BeginRead", disk_write).
+api_effect(csharp, "GridFSUploadStream", "BeginRead", net_request).
 api_effect(csharp, "GridFSUploadStream", "BeginRead", sleep).
 api_effect(csharp, "GridFSUploadStream", "BeginWrite", clock).
-api_effect(csharp, "GridFSUploadStream", "BeginWrite", os_info).
+api_effect(csharp, "GridFSUploadStream", "BeginWrite", disk_write).
+api_effect(csharp, "GridFSUploadStream", "BeginWrite", net_request).
 api_effect(csharp, "GridFSUploadStream", "BeginWrite", sleep).
 api_effect(csharp, "GridFSUploadStream", "CopyToAsync", clock).
-api_effect(csharp, "GridFSUploadStream", "CopyToAsync", os_info).
+api_effect(csharp, "GridFSUploadStream", "CopyToAsync", disk_write).
+api_effect(csharp, "GridFSUploadStream", "CopyToAsync", net_request).
 api_effect(csharp, "GridFSUploadStream", "CopyToAsync", sleep).
+api_effect(csharp, "GridFSUploadStream", "EndRead", clock).
+api_effect(csharp, "GridFSUploadStream", "EndRead", sleep).
+api_effect(csharp, "GridFSUploadStream", "EndWrite", clock).
+api_effect(csharp, "GridFSUploadStream", "EndWrite", sleep).
+api_effect(csharp, "GridFSUploadStream", "Flush", clock).
+api_effect(csharp, "GridFSUploadStream", "Flush", disk_write).
+api_effect(csharp, "GridFSUploadStream", "Flush", net_request).
+api_effect(csharp, "GridFSUploadStream", "Flush", sleep).
+api_effect(csharp, "GridFSUploadStream", "FlushAsync", clock).
+api_effect(csharp, "GridFSUploadStream", "FlushAsync", disk_write).
+api_effect(csharp, "GridFSUploadStream", "FlushAsync", net_request).
+api_effect(csharp, "GridFSUploadStream", "FlushAsync", sleep).
+api_effect(csharp, "GridFSUploadStream", "Read", clock).
+api_effect(csharp, "GridFSUploadStream", "Read", disk_read).
+api_effect(csharp, "GridFSUploadStream", "Read", disk_write).
+api_effect(csharp, "GridFSUploadStream", "Read", net_request).
+api_effect(csharp, "GridFSUploadStream", "Read", sleep).
 api_effect(csharp, "GridFSUploadStream", "ReadAsync", clock).
-api_effect(csharp, "GridFSUploadStream", "ReadAsync", os_info).
+api_effect(csharp, "GridFSUploadStream", "ReadAsync", disk_write).
+api_effect(csharp, "GridFSUploadStream", "ReadAsync", net_request).
 api_effect(csharp, "GridFSUploadStream", "ReadAsync", sleep).
+api_effect(csharp, "GridFSUploadStream", "ReadByte", clock).
+api_effect(csharp, "GridFSUploadStream", "ReadByte", disk_read).
+api_effect(csharp, "GridFSUploadStream", "ReadByte", disk_write).
+api_effect(csharp, "GridFSUploadStream", "ReadByte", net_request).
+api_effect(csharp, "GridFSUploadStream", "ReadByte", sleep).
+api_effect(csharp, "GridFSUploadStream", "ReadByte", stdin).
+api_effect(csharp, "GridFSUploadStream", "Seek", clock).
+api_effect(csharp, "GridFSUploadStream", "Seek", disk_write).
+api_effect(csharp, "GridFSUploadStream", "Seek", net_request).
+api_effect(csharp, "GridFSUploadStream", "Seek", sleep).
+api_effect(csharp, "GridFSUploadStream", "SetLength", clock).
+api_effect(csharp, "GridFSUploadStream", "SetLength", disk_write).
+api_effect(csharp, "GridFSUploadStream", "SetLength", net_request).
+api_effect(csharp, "GridFSUploadStream", "SetLength", sleep).
+api_effect(csharp, "GridFSUploadStream", "Write", clock).
+api_effect(csharp, "GridFSUploadStream", "Write", disk_write).
+api_effect(csharp, "GridFSUploadStream", "Write", net_request).
+api_effect(csharp, "GridFSUploadStream", "Write", sleep).
 api_effect(csharp, "GridFSUploadStream", "WriteAsync", clock).
-api_effect(csharp, "GridFSUploadStream", "WriteAsync", os_info).
+api_effect(csharp, "GridFSUploadStream", "WriteAsync", disk_write).
+api_effect(csharp, "GridFSUploadStream", "WriteAsync", net_request).
 api_effect(csharp, "GridFSUploadStream", "WriteAsync", sleep).
-api_effect(csharp, "MongoCollectionSettings", "ToString", os_info).
-api_effect(csharp, "MongoDatabaseSettings", "ToString", os_info).
+api_effect(csharp, "GridFSUploadStream", "WriteByte", clock).
+api_effect(csharp, "GridFSUploadStream", "WriteByte", disk_write).
+api_effect(csharp, "GridFSUploadStream", "WriteByte", net_request).
+api_effect(csharp, "GridFSUploadStream", "WriteByte", os_info).
+api_effect(csharp, "GridFSUploadStream", "WriteByte", sleep).
+api_effect(csharp, "GridFSUploadStream", "WriteByte", stderr).
+api_effect(csharp, "GridFSUploadStream", "WriteByte", stdout).
 api_effect(csharp, "MongoServerAddress", "Parse", os_info).
 api_effect(csharp, "MongoServerAddress", "TryParse", os_info).
 api_effect(csharp, "MongoUtils", "ToCamelCase", os_info).
 api_effect(csharp, "PositionDocumentsWindowBoundary", "ToString", os_info).
-api_effect(csharp, "PriorityServerSelector", "ToString", os_info).
 api_effect(csharp, "RandomServerSelector", "SelectServers", random).
-api_effect(csharp, "SemaphoreSlimRequest", "", os_info).
+api_effect(csharp, "SemaphoreSlimRequest", "", clock).
 api_effect(csharp, "SemaphoreSlimRequest", "", sleep).
-api_effect(csharp, "SemaphoreSlimRequest", "Dispose", os_info).
-api_effect(csharp, "SemaphoreSlimRequest", "Dispose", proc_exit).
 api_effect(csharp, "SemaphoreSlimRequest", "Dispose", sleep).
 api_effect(csharp, "ServerClosedEvent", "", clock).
 api_effect(csharp, "ServerClosingEvent", "", clock).
@@ -113,7 +265,6 @@ api_effect(csharp, "ServerHeartbeatStartedEvent", "", clock).
 api_effect(csharp, "ServerHeartbeatSucceededEvent", "", clock).
 api_effect(csharp, "ServerOpenedEvent", "", clock).
 api_effect(csharp, "ServerOpeningEvent", "", clock).
-api_effect(csharp, "WriteConcern", "ToString", os_info).
 api_none(csharp, "AggregateBucketAutoGranularity", "").
 api_none(csharp, "AggregateBucketAutoOptions", "").
 api_none(csharp, "AggregateBucketAutoResult", "").
@@ -342,17 +493,6 @@ api_none(csharp, "DeferredAsyncCursor", "ToEnumerable").
 api_none(csharp, "DelegateServerSelector", "").
 api_none(csharp, "DelegateServerSelector", "SelectServers").
 api_none(csharp, "DelegateServerSelector", "ToString").
-api_none(csharp, "DelegatingStream", "Close").
-api_none(csharp, "DelegatingStream", "EndRead").
-api_none(csharp, "DelegatingStream", "EndWrite").
-api_none(csharp, "DelegatingStream", "Flush").
-api_none(csharp, "DelegatingStream", "FlushAsync").
-api_none(csharp, "DelegatingStream", "Read").
-api_none(csharp, "DelegatingStream", "ReadByte").
-api_none(csharp, "DelegatingStream", "Seek").
-api_none(csharp, "DelegatingStream", "SetLength").
-api_none(csharp, "DelegatingStream", "Write").
-api_none(csharp, "DelegatingStream", "WriteByte").
 api_none(csharp, "DeleteManyModel", "").
 api_none(csharp, "DeleteManyModel", "ThrowIfNotValid").
 api_none(csharp, "DeleteOneModel", "").
@@ -561,17 +701,6 @@ api_none(csharp, "GridFSChunkException", "HasErrorLabel").
 api_none(csharp, "GridFSChunkException", "RemoveErrorLabel").
 api_none(csharp, "GridFSDownloadByNameOptions", "").
 api_none(csharp, "GridFSDownloadOptions", "").
-api_none(csharp, "GridFSDownloadStream", "Close").
-api_none(csharp, "GridFSDownloadStream", "EndRead").
-api_none(csharp, "GridFSDownloadStream", "EndWrite").
-api_none(csharp, "GridFSDownloadStream", "Flush").
-api_none(csharp, "GridFSDownloadStream", "FlushAsync").
-api_none(csharp, "GridFSDownloadStream", "Read").
-api_none(csharp, "GridFSDownloadStream", "ReadByte").
-api_none(csharp, "GridFSDownloadStream", "Seek").
-api_none(csharp, "GridFSDownloadStream", "SetLength").
-api_none(csharp, "GridFSDownloadStream", "Write").
-api_none(csharp, "GridFSDownloadStream", "WriteByte").
 api_none(csharp, "GridFSException", "").
 api_none(csharp, "GridFSException", "AddErrorLabel").
 api_none(csharp, "GridFSException", "HasErrorLabel").
@@ -587,16 +716,6 @@ api_none(csharp, "GridFSUploadStream", "Abort").
 api_none(csharp, "GridFSUploadStream", "AbortAsync").
 api_none(csharp, "GridFSUploadStream", "Close").
 api_none(csharp, "GridFSUploadStream", "CloseAsync").
-api_none(csharp, "GridFSUploadStream", "EndRead").
-api_none(csharp, "GridFSUploadStream", "EndWrite").
-api_none(csharp, "GridFSUploadStream", "Flush").
-api_none(csharp, "GridFSUploadStream", "FlushAsync").
-api_none(csharp, "GridFSUploadStream", "Read").
-api_none(csharp, "GridFSUploadStream", "ReadByte").
-api_none(csharp, "GridFSUploadStream", "Seek").
-api_none(csharp, "GridFSUploadStream", "SetLength").
-api_none(csharp, "GridFSUploadStream", "Write").
-api_none(csharp, "GridFSUploadStream", "WriteByte").
 api_none(csharp, "HelloResult", "").
 api_none(csharp, "HelloResult", "Equals").
 api_none(csharp, "HintForFindAndModifyFeature", "").

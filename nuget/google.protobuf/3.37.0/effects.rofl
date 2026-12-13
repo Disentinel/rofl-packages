@@ -3,9 +3,31 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "ByteString", "FromStream", clock).
+api_effect(csharp, "ByteString", "FromStream", disk_read).
+api_effect(csharp, "ByteString", "FromStream", disk_write).
+api_effect(csharp, "ByteString", "FromStream", net_request).
+api_effect(csharp, "ByteString", "FromStream", os_info).
+api_effect(csharp, "ByteString", "FromStream", sleep).
+api_effect(csharp, "ByteString", "FromStream", stderr).
+api_effect(csharp, "ByteString", "FromStream", stdin).
+api_effect(csharp, "ByteString", "FromStream", stdout).
 api_effect(csharp, "ByteString", "FromStreamAsync", clock).
-api_effect(csharp, "ByteString", "FromStreamAsync", os_info).
+api_effect(csharp, "ByteString", "FromStreamAsync", disk_write).
+api_effect(csharp, "ByteString", "FromStreamAsync", net_request).
 api_effect(csharp, "ByteString", "FromStreamAsync", sleep).
+api_effect(csharp, "ByteString", "WriteTo", clock).
+api_effect(csharp, "ByteString", "WriteTo", disk_write).
+api_effect(csharp, "ByteString", "WriteTo", net_request).
+api_effect(csharp, "ByteString", "WriteTo", sleep).
+api_effect(csharp, "CodedInputStream", "Dispose", clock).
+api_effect(csharp, "CodedInputStream", "Dispose", disk_delete).
+api_effect(csharp, "CodedInputStream", "Dispose", disk_write).
+api_effect(csharp, "CodedInputStream", "Dispose", net_request).
+api_effect(csharp, "CodedInputStream", "Dispose", os_info).
+api_effect(csharp, "CodedInputStream", "Dispose", sleep).
+api_effect(csharp, "CodedInputStream", "Dispose", stderr).
+api_effect(csharp, "CodedInputStream", "Dispose", stdout).
 api_none(csharp, "Any", "").
 api_none(csharp, "Any", "GetTypeName").
 api_none(csharp, "Any", "Is").
@@ -14,20 +36,17 @@ api_none(csharp, "BoolValue", "").
 api_none(csharp, "ByteString", "CopyTo").
 api_none(csharp, "ByteString", "Equals").
 api_none(csharp, "ByteString", "FromBase64").
-api_none(csharp, "ByteString", "FromStream").
 api_none(csharp, "ByteString", "GetEnumerator").
 api_none(csharp, "ByteString", "GetHashCode").
 api_none(csharp, "ByteString", "ToBase64").
 api_none(csharp, "ByteString", "ToByteArray").
 api_none(csharp, "ByteString", "ToString").
 api_none(csharp, "ByteString", "ToStringUtf8").
-api_none(csharp, "ByteString", "WriteTo").
 api_none(csharp, "BytesValue", "").
 api_none(csharp, "CSharpFeatures", "").
 api_none(csharp, "CodeGeneratorRequest", "").
 api_none(csharp, "CodeGeneratorResponse", "").
 api_none(csharp, "CodedInputStream", "").
-api_none(csharp, "CodedInputStream", "Dispose").
 api_none(csharp, "CodedOutputStream", "").
 api_none(csharp, "CodedOutputStream", "CheckNoSpaceLeft").
 api_none(csharp, "CodedOutputStream", "ComputeBoolSize").

@@ -3,6 +3,14 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "SocketServer", "Dispose", clock).
+api_effect(csharp, "SocketServer", "Dispose", disk_delete).
+api_effect(csharp, "SocketServer", "Dispose", net_request).
+api_effect(csharp, "SocketServer", "Dispose", sleep).
+api_effect(csharp, "SocketServer", "Stop", clock).
+api_effect(csharp, "SocketServer", "Stop", disk_delete).
+api_effect(csharp, "SocketServer", "Stop", net_request).
+api_effect(csharp, "SocketServer", "Stop", sleep).
 api_none(csharp, "Allocator", "").
 api_none(csharp, "AllocatorFactory", "").
 api_none(csharp, "Arena", "").

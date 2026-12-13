@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "dnsclient", "1.8.0", "https://github.com/MichaCo/DnsClient.NET f1e7ca33d713dc3bc70e7b3664aa3a2b6c090d5d nuspec src/DnsClient/DnsClient.csproj", 177, 65, 20261213).
+pkg_derived(nuget, "dnsclient", "1.8.0", "https://github.com/MichaCo/DnsClient.NET f1e7ca33d713dc3bc70e7b3664aa3a2b6c090d5d nuspec src/DnsClient/DnsClient.csproj", 177, 64, 20261213).
 pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsDatagramReader").
 pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQueryAndServerOptions").
 pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQueryAndServerSettings").
@@ -86,6 +86,7 @@ pkg_open_at(nuget, "dnsclient", "1.8.0", "byte", "ToString", 1).
 pkg_open_at(nuget, "dnsclient", "1.8.0", "nameServers", "ToList", 1).
 pkg_open_at(nuget, "dnsclient", "1.8.0", "p", "Equals", 1).
 pkg_open_at(nuget, "dnsclient", "1.8.0", "response", "ToString", 1).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "string", "Join", 8).
 pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsDatagramReader.cs:220", 1).
 pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:438", 2).
 pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:464", 2).
@@ -172,6 +173,7 @@ pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQue
 pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:DnsQueryAndServerSettings.Equals", 1).
 pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:DnsQuerySettings.Equals", 1).
 pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:LookupClientSettings.Equals", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsResponseHeader.cs:DnsResponseHeader.ToString", 2).
 pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:LoggerExtensions.Log", 7).
 pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/StringBuilderObjectPool.cs:ObjectPoolProviderExtensions.CreateStringBuilderPool", 1).
 pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/StringBuilderObjectPool.cs:StringBuilderObjectPool.Get", 3).

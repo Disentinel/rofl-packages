@@ -123,6 +123,29 @@ api_effect(csharp, "JsonConvert", "ToSingle", os_info).
 api_effect(csharp, "JsonConvert", "ToUInt16", os_info).
 api_effect(csharp, "JsonConvert", "ToUInt32", os_info).
 api_effect(csharp, "JsonConvert", "ToUInt64", os_info).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", clock).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", disk_read).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", disk_write).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", net_request).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", os_info).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", sleep).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", stderr).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", stdin).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", stdout).
+api_effect(csharp, "JsonWriter", "Close", clock).
+api_effect(csharp, "JsonWriter", "Close", disk_write).
+api_effect(csharp, "JsonWriter", "Close", net_request).
+api_effect(csharp, "JsonWriter", "Close", os_info).
+api_effect(csharp, "JsonWriter", "Close", sleep).
+api_effect(csharp, "JsonWriter", "Close", stderr).
+api_effect(csharp, "JsonWriter", "Close", stdout).
+api_effect(csharp, "JsonWriter", "Flush", clock).
+api_effect(csharp, "JsonWriter", "Flush", disk_write).
+api_effect(csharp, "JsonWriter", "Flush", net_request).
+api_effect(csharp, "JsonWriter", "Flush", os_info).
+api_effect(csharp, "JsonWriter", "Flush", sleep).
+api_effect(csharp, "JsonWriter", "Flush", stderr).
+api_effect(csharp, "JsonWriter", "Flush", stdout).
 api_effect(csharp, "KeyValuePairSerializer", "GetDiscriminatorConvention", sleep).
 api_effect(csharp, "LazyBsonArraySerializer", "GetDiscriminatorConvention", sleep).
 api_effect(csharp, "LazyBsonDocumentSerializer", "GetDiscriminatorConvention", sleep).
@@ -755,15 +778,12 @@ api_none(csharp, "JsonConvert", "ToBoolean").
 api_none(csharp, "JsonReader", "").
 api_none(csharp, "JsonReader", "Close").
 api_none(csharp, "JsonReader", "GetBookmark").
-api_none(csharp, "JsonReader", "IsAtEndOfFile").
 api_none(csharp, "JsonReader", "PopSettings").
 api_none(csharp, "JsonReaderSettings", "").
 api_none(csharp, "JsonReaderSettings", "Clone").
 api_none(csharp, "JsonReaderSettings", "Freeze").
 api_none(csharp, "JsonToken", "").
 api_none(csharp, "JsonWriter", "").
-api_none(csharp, "JsonWriter", "Close").
-api_none(csharp, "JsonWriter", "Flush").
 api_none(csharp, "JsonWriter", "PopElementNameValidator").
 api_none(csharp, "JsonWriter", "PopSettings").
 api_none(csharp, "JsonWriter", "PushElementNameValidator").

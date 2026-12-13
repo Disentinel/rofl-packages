@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "https://github.com/domaindrivendev/Swashbuckle.AspNetCore 5e0111cb0742acd1fea0cbbf32d2aa5e8b67a3cb nuspec src/Swashbuckle.AspNetCore.SwaggerGen/Swashbuckle.AspNetCore.SwaggerGen.csproj", 118, 80, 20261213).
+pkg_derived(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "https://github.com/domaindrivendev/Swashbuckle.AspNetCore 5e0111cb0742acd1fea0cbbf32d2aa5e8b67a3cb nuspec src/Swashbuckle.AspNetCore.SwaggerGen/Swashbuckle.AspNetCore.SwaggerGen.csproj", 118, 77, 20261213).
 pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Microsoft/Extensions/DependencyInjection", "SwaggerGenOptionsExtensions").
 pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Microsoft/Extensions/DependencyInjection", "SwaggerGenServiceCollectionExtensions").
 pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/Annotations", "SwaggerIgnoreAttribute").
@@ -66,6 +66,7 @@ pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "possibleBaseT
 pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "possibleBaseTypes", "Any", 1).
 pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "possibleTypes", "Any", 1).
 pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "properties", "TryGetValue", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "string", "Join", 1).
 pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "typeNode", "SelectFirstChild", 1).
 pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/Annotations/SwaggerIgnoreAttribute.cs:13", 1).
 pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerApplicationConvention.cs:5", 1).
@@ -133,6 +134,8 @@ pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.A
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/MethodInfoExtensions.cs:MethodInfoExtensions.GetUnderlyingGenericTypeMethod", 1).
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsDocumentHelper.cs:XmlCommentsDocumentHelper.CreateMemberDictionary", 1).
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsExampleHelper.cs:XmlCommentsExampleHelper.Create", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsNodeNameHelper.cs:XmlCommentsNodeNameHelper.GetMemberNameForType", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsNodeNameHelper.cs:XmlCommentsNodeNameHelper.QualifiedNameFor", 3).
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsOperationFilter.cs:XmlCommentsOperationFilter.ApplyControllerTags", 1).
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsOperationFilter.cs:XmlCommentsOperationFilter.ApplyMethodTags", 1).
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsParameterFilter.cs:XmlCommentsParameterFilter.ApplyParamTags", 1).
@@ -143,3 +146,4 @@ pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.A
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsSchemaFilter.cs:XmlCommentsSchemaFilter.ApplyMemberTags", 1).
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsSchemaFilter.cs:XmlCommentsSchemaFilter.ApplyTypeTags", 1).
 pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsTextHelper.cs:XmlCommentsTextHelper.Humanize", 2).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsTextHelper.cs:XmlCommentsTextHelper.NormalizeIndentation", 1).

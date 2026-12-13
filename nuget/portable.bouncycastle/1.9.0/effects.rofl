@@ -3,34 +3,1187 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "AgreementUtilities", "GetBasicAgreement", os_info).
+api_effect(csharp, "AgreementUtilities", "GetRawAgreement", os_info).
+api_effect(csharp, "AnssiNamedCurves", "GetByName", os_info).
+api_effect(csharp, "AnssiNamedCurves", "GetOid", os_info).
+api_effect(csharp, "ArmoredInputStream", "", clock).
+api_effect(csharp, "ArmoredInputStream", "", disk_read).
+api_effect(csharp, "ArmoredInputStream", "", disk_write).
+api_effect(csharp, "ArmoredInputStream", "", net_request).
+api_effect(csharp, "ArmoredInputStream", "", sleep).
+api_effect(csharp, "ArmoredInputStream", "", stdin).
+api_effect(csharp, "ArmoredInputStream", "Read", clock).
+api_effect(csharp, "ArmoredInputStream", "Read", disk_read).
+api_effect(csharp, "ArmoredInputStream", "Read", disk_write).
+api_effect(csharp, "ArmoredInputStream", "Read", net_request).
+api_effect(csharp, "ArmoredInputStream", "Read", sleep).
+api_effect(csharp, "ArmoredInputStream", "Read", stdin).
+api_effect(csharp, "ArmoredInputStream", "ReadByte", clock).
+api_effect(csharp, "ArmoredInputStream", "ReadByte", disk_read).
+api_effect(csharp, "ArmoredInputStream", "ReadByte", disk_write).
+api_effect(csharp, "ArmoredInputStream", "ReadByte", net_request).
+api_effect(csharp, "ArmoredInputStream", "ReadByte", sleep).
+api_effect(csharp, "ArmoredInputStream", "ReadByte", stdin).
+api_effect(csharp, "ArmoredOutputStream", "BeginClearText", clock).
+api_effect(csharp, "ArmoredOutputStream", "BeginClearText", disk_write).
+api_effect(csharp, "ArmoredOutputStream", "BeginClearText", net_request).
+api_effect(csharp, "ArmoredOutputStream", "BeginClearText", sleep).
+api_effect(csharp, "Asn1InputStream", "Flush", clock).
+api_effect(csharp, "Asn1InputStream", "Flush", disk_write).
+api_effect(csharp, "Asn1InputStream", "Flush", net_request).
+api_effect(csharp, "Asn1InputStream", "Flush", sleep).
+api_effect(csharp, "Asn1InputStream", "Read", clock).
+api_effect(csharp, "Asn1InputStream", "Read", disk_read).
+api_effect(csharp, "Asn1InputStream", "Read", disk_write).
+api_effect(csharp, "Asn1InputStream", "Read", net_request).
+api_effect(csharp, "Asn1InputStream", "Read", sleep).
+api_effect(csharp, "Asn1InputStream", "ReadByte", clock).
+api_effect(csharp, "Asn1InputStream", "ReadByte", disk_read).
+api_effect(csharp, "Asn1InputStream", "ReadByte", disk_write).
+api_effect(csharp, "Asn1InputStream", "ReadByte", net_request).
+api_effect(csharp, "Asn1InputStream", "ReadByte", sleep).
+api_effect(csharp, "Asn1InputStream", "ReadByte", stdin).
+api_effect(csharp, "Asn1InputStream", "Seek", clock).
+api_effect(csharp, "Asn1InputStream", "Seek", disk_write).
+api_effect(csharp, "Asn1InputStream", "Seek", net_request).
+api_effect(csharp, "Asn1InputStream", "Seek", sleep).
+api_effect(csharp, "Asn1InputStream", "SetLength", clock).
+api_effect(csharp, "Asn1InputStream", "SetLength", disk_write).
+api_effect(csharp, "Asn1InputStream", "SetLength", net_request).
+api_effect(csharp, "Asn1InputStream", "SetLength", sleep).
+api_effect(csharp, "Asn1InputStream", "Write", clock).
+api_effect(csharp, "Asn1InputStream", "Write", disk_write).
+api_effect(csharp, "Asn1InputStream", "Write", net_request).
+api_effect(csharp, "Asn1InputStream", "Write", sleep).
+api_effect(csharp, "Asn1InputStream", "WriteByte", clock).
+api_effect(csharp, "Asn1InputStream", "WriteByte", disk_write).
+api_effect(csharp, "Asn1InputStream", "WriteByte", net_request).
+api_effect(csharp, "Asn1InputStream", "WriteByte", os_info).
+api_effect(csharp, "Asn1InputStream", "WriteByte", sleep).
+api_effect(csharp, "Asn1InputStream", "WriteByte", stderr).
+api_effect(csharp, "Asn1InputStream", "WriteByte", stdout).
+api_effect(csharp, "Asn1OutputStream", "Flush", clock).
+api_effect(csharp, "Asn1OutputStream", "Flush", disk_write).
+api_effect(csharp, "Asn1OutputStream", "Flush", net_request).
+api_effect(csharp, "Asn1OutputStream", "Flush", sleep).
+api_effect(csharp, "Asn1OutputStream", "Read", clock).
+api_effect(csharp, "Asn1OutputStream", "Read", disk_read).
+api_effect(csharp, "Asn1OutputStream", "Read", disk_write).
+api_effect(csharp, "Asn1OutputStream", "Read", net_request).
+api_effect(csharp, "Asn1OutputStream", "Read", sleep).
+api_effect(csharp, "Asn1OutputStream", "ReadByte", clock).
+api_effect(csharp, "Asn1OutputStream", "ReadByte", disk_read).
+api_effect(csharp, "Asn1OutputStream", "ReadByte", disk_write).
+api_effect(csharp, "Asn1OutputStream", "ReadByte", net_request).
+api_effect(csharp, "Asn1OutputStream", "ReadByte", sleep).
+api_effect(csharp, "Asn1OutputStream", "ReadByte", stdin).
+api_effect(csharp, "Asn1OutputStream", "Seek", clock).
+api_effect(csharp, "Asn1OutputStream", "Seek", disk_write).
+api_effect(csharp, "Asn1OutputStream", "Seek", net_request).
+api_effect(csharp, "Asn1OutputStream", "Seek", sleep).
+api_effect(csharp, "Asn1OutputStream", "SetLength", clock).
+api_effect(csharp, "Asn1OutputStream", "SetLength", disk_write).
+api_effect(csharp, "Asn1OutputStream", "SetLength", net_request).
+api_effect(csharp, "Asn1OutputStream", "SetLength", sleep).
+api_effect(csharp, "Asn1OutputStream", "Write", clock).
+api_effect(csharp, "Asn1OutputStream", "Write", disk_write).
+api_effect(csharp, "Asn1OutputStream", "Write", net_request).
+api_effect(csharp, "Asn1OutputStream", "Write", sleep).
+api_effect(csharp, "Asn1OutputStream", "WriteByte", clock).
+api_effect(csharp, "Asn1OutputStream", "WriteByte", disk_write).
+api_effect(csharp, "Asn1OutputStream", "WriteByte", net_request).
+api_effect(csharp, "Asn1OutputStream", "WriteByte", os_info).
+api_effect(csharp, "Asn1OutputStream", "WriteByte", sleep).
+api_effect(csharp, "Asn1OutputStream", "WriteByte", stderr).
+api_effect(csharp, "Asn1OutputStream", "WriteByte", stdout).
+api_effect(csharp, "Base64", "Decode", clock).
+api_effect(csharp, "Base64", "Decode", disk_write).
+api_effect(csharp, "Base64", "Decode", net_request).
+api_effect(csharp, "Base64", "Decode", sleep).
+api_effect(csharp, "Base64", "Encode", clock).
+api_effect(csharp, "Base64", "Encode", disk_write).
+api_effect(csharp, "Base64", "Encode", net_request).
+api_effect(csharp, "Base64", "Encode", sleep).
+api_effect(csharp, "Base64Encoder", "Decode", clock).
+api_effect(csharp, "Base64Encoder", "Decode", disk_write).
+api_effect(csharp, "Base64Encoder", "Decode", net_request).
+api_effect(csharp, "Base64Encoder", "Decode", os_info).
+api_effect(csharp, "Base64Encoder", "Decode", sleep).
+api_effect(csharp, "Base64Encoder", "Decode", stderr).
+api_effect(csharp, "Base64Encoder", "Decode", stdout).
+api_effect(csharp, "Base64Encoder", "DecodeString", clock).
+api_effect(csharp, "Base64Encoder", "DecodeString", disk_write).
+api_effect(csharp, "Base64Encoder", "DecodeString", net_request).
+api_effect(csharp, "Base64Encoder", "DecodeString", os_info).
+api_effect(csharp, "Base64Encoder", "DecodeString", sleep).
+api_effect(csharp, "Base64Encoder", "DecodeString", stderr).
+api_effect(csharp, "Base64Encoder", "DecodeString", stdout).
 api_effect(csharp, "BasicOcspRespGenerator", "AddResponse", clock).
+api_effect(csharp, "BcpgInputStream", "NextPacketTag", clock).
+api_effect(csharp, "BcpgInputStream", "NextPacketTag", disk_read).
+api_effect(csharp, "BcpgInputStream", "NextPacketTag", disk_write).
+api_effect(csharp, "BcpgInputStream", "NextPacketTag", net_request).
+api_effect(csharp, "BcpgInputStream", "NextPacketTag", sleep).
+api_effect(csharp, "BcpgInputStream", "NextPacketTag", stdin).
+api_effect(csharp, "BcpgInputStream", "Read", clock).
+api_effect(csharp, "BcpgInputStream", "Read", disk_read).
+api_effect(csharp, "BcpgInputStream", "Read", disk_write).
+api_effect(csharp, "BcpgInputStream", "Read", net_request).
+api_effect(csharp, "BcpgInputStream", "Read", sleep).
+api_effect(csharp, "BcpgInputStream", "ReadAll", clock).
+api_effect(csharp, "BcpgInputStream", "ReadAll", disk_read).
+api_effect(csharp, "BcpgInputStream", "ReadAll", disk_write).
+api_effect(csharp, "BcpgInputStream", "ReadAll", net_request).
+api_effect(csharp, "BcpgInputStream", "ReadAll", sleep).
+api_effect(csharp, "BcpgInputStream", "ReadByte", clock).
+api_effect(csharp, "BcpgInputStream", "ReadByte", disk_read).
+api_effect(csharp, "BcpgInputStream", "ReadByte", disk_write).
+api_effect(csharp, "BcpgInputStream", "ReadByte", net_request).
+api_effect(csharp, "BcpgInputStream", "ReadByte", sleep).
+api_effect(csharp, "BcpgInputStream", "ReadByte", stdin).
+api_effect(csharp, "BcpgInputStream", "ReadFully", clock).
+api_effect(csharp, "BcpgInputStream", "ReadFully", disk_read).
+api_effect(csharp, "BcpgInputStream", "ReadFully", disk_write).
+api_effect(csharp, "BcpgInputStream", "ReadFully", net_request).
+api_effect(csharp, "BcpgInputStream", "ReadFully", sleep).
+api_effect(csharp, "BcpgOutputStream", "", clock).
+api_effect(csharp, "BcpgOutputStream", "", disk_write).
+api_effect(csharp, "BcpgOutputStream", "", net_request).
+api_effect(csharp, "BcpgOutputStream", "", os_info).
+api_effect(csharp, "BcpgOutputStream", "", sleep).
+api_effect(csharp, "BcpgOutputStream", "", stderr).
+api_effect(csharp, "BcpgOutputStream", "", stdout).
+api_effect(csharp, "BcpgOutputStream", "Finish", clock).
+api_effect(csharp, "BcpgOutputStream", "Finish", disk_write).
+api_effect(csharp, "BcpgOutputStream", "Finish", net_request).
+api_effect(csharp, "BcpgOutputStream", "Finish", os_info).
+api_effect(csharp, "BcpgOutputStream", "Finish", sleep).
+api_effect(csharp, "BcpgOutputStream", "Finish", stderr).
+api_effect(csharp, "BcpgOutputStream", "Finish", stdout).
+api_effect(csharp, "BcpgOutputStream", "Flush", clock).
+api_effect(csharp, "BcpgOutputStream", "Flush", disk_write).
+api_effect(csharp, "BcpgOutputStream", "Flush", net_request).
+api_effect(csharp, "BcpgOutputStream", "Flush", sleep).
+api_effect(csharp, "BcpgOutputStream", "Write", clock).
+api_effect(csharp, "BcpgOutputStream", "Write", disk_write).
+api_effect(csharp, "BcpgOutputStream", "Write", net_request).
+api_effect(csharp, "BcpgOutputStream", "Write", os_info).
+api_effect(csharp, "BcpgOutputStream", "Write", sleep).
+api_effect(csharp, "BcpgOutputStream", "Write", stderr).
+api_effect(csharp, "BcpgOutputStream", "Write", stdout).
+api_effect(csharp, "BcpgOutputStream", "WriteByte", clock).
+api_effect(csharp, "BcpgOutputStream", "WriteByte", disk_write).
+api_effect(csharp, "BcpgOutputStream", "WriteByte", net_request).
+api_effect(csharp, "BcpgOutputStream", "WriteByte", os_info).
+api_effect(csharp, "BcpgOutputStream", "WriteByte", sleep).
+api_effect(csharp, "BcpgOutputStream", "WriteByte", stderr).
+api_effect(csharp, "BcpgOutputStream", "WriteByte", stdout).
+api_effect(csharp, "BerGenerator", "Close", clock).
+api_effect(csharp, "BerGenerator", "Close", disk_write).
+api_effect(csharp, "BerGenerator", "Close", net_request).
+api_effect(csharp, "BerGenerator", "Close", os_info).
+api_effect(csharp, "BerGenerator", "Close", sleep).
+api_effect(csharp, "BerGenerator", "Close", stderr).
+api_effect(csharp, "BerGenerator", "Close", stdout).
+api_effect(csharp, "BerOctetStringGenerator", "", clock).
+api_effect(csharp, "BerOctetStringGenerator", "", disk_write).
+api_effect(csharp, "BerOctetStringGenerator", "", net_request).
+api_effect(csharp, "BerOctetStringGenerator", "", os_info).
+api_effect(csharp, "BerOctetStringGenerator", "", sleep).
+api_effect(csharp, "BerOctetStringGenerator", "", stderr).
+api_effect(csharp, "BerOctetStringGenerator", "", stdout).
+api_effect(csharp, "BerOctetStringGenerator", "Close", clock).
+api_effect(csharp, "BerOctetStringGenerator", "Close", disk_write).
+api_effect(csharp, "BerOctetStringGenerator", "Close", net_request).
+api_effect(csharp, "BerOctetStringGenerator", "Close", os_info).
+api_effect(csharp, "BerOctetStringGenerator", "Close", sleep).
+api_effect(csharp, "BerOctetStringGenerator", "Close", stderr).
+api_effect(csharp, "BerOctetStringGenerator", "Close", stdout).
+api_effect(csharp, "BerOutputStream", "Flush", clock).
+api_effect(csharp, "BerOutputStream", "Flush", disk_write).
+api_effect(csharp, "BerOutputStream", "Flush", net_request).
+api_effect(csharp, "BerOutputStream", "Flush", sleep).
+api_effect(csharp, "BerOutputStream", "Read", clock).
+api_effect(csharp, "BerOutputStream", "Read", disk_read).
+api_effect(csharp, "BerOutputStream", "Read", disk_write).
+api_effect(csharp, "BerOutputStream", "Read", net_request).
+api_effect(csharp, "BerOutputStream", "Read", sleep).
+api_effect(csharp, "BerOutputStream", "ReadByte", clock).
+api_effect(csharp, "BerOutputStream", "ReadByte", disk_read).
+api_effect(csharp, "BerOutputStream", "ReadByte", disk_write).
+api_effect(csharp, "BerOutputStream", "ReadByte", net_request).
+api_effect(csharp, "BerOutputStream", "ReadByte", sleep).
+api_effect(csharp, "BerOutputStream", "ReadByte", stdin).
+api_effect(csharp, "BerOutputStream", "Seek", clock).
+api_effect(csharp, "BerOutputStream", "Seek", disk_write).
+api_effect(csharp, "BerOutputStream", "Seek", net_request).
+api_effect(csharp, "BerOutputStream", "Seek", sleep).
+api_effect(csharp, "BerOutputStream", "SetLength", clock).
+api_effect(csharp, "BerOutputStream", "SetLength", disk_write).
+api_effect(csharp, "BerOutputStream", "SetLength", net_request).
+api_effect(csharp, "BerOutputStream", "SetLength", sleep).
+api_effect(csharp, "BerOutputStream", "Write", clock).
+api_effect(csharp, "BerOutputStream", "Write", disk_write).
+api_effect(csharp, "BerOutputStream", "Write", net_request).
+api_effect(csharp, "BerOutputStream", "Write", sleep).
+api_effect(csharp, "BerOutputStream", "WriteByte", clock).
+api_effect(csharp, "BerOutputStream", "WriteByte", disk_write).
+api_effect(csharp, "BerOutputStream", "WriteByte", net_request).
+api_effect(csharp, "BerOutputStream", "WriteByte", os_info).
+api_effect(csharp, "BerOutputStream", "WriteByte", sleep).
+api_effect(csharp, "BerOutputStream", "WriteByte", stderr).
+api_effect(csharp, "BerOutputStream", "WriteByte", stdout).
+api_effect(csharp, "BerSequenceGenerator", "", clock).
+api_effect(csharp, "BerSequenceGenerator", "", disk_write).
+api_effect(csharp, "BerSequenceGenerator", "", net_request).
+api_effect(csharp, "BerSequenceGenerator", "", os_info).
+api_effect(csharp, "BerSequenceGenerator", "", sleep).
+api_effect(csharp, "BerSequenceGenerator", "", stderr).
+api_effect(csharp, "BerSequenceGenerator", "", stdout).
+api_effect(csharp, "BerSequenceGenerator", "Close", clock).
+api_effect(csharp, "BerSequenceGenerator", "Close", disk_write).
+api_effect(csharp, "BerSequenceGenerator", "Close", net_request).
+api_effect(csharp, "BerSequenceGenerator", "Close", os_info).
+api_effect(csharp, "BerSequenceGenerator", "Close", sleep).
+api_effect(csharp, "BerSequenceGenerator", "Close", stderr).
+api_effect(csharp, "BerSequenceGenerator", "Close", stdout).
+api_effect(csharp, "BerSetGenerator", "", clock).
+api_effect(csharp, "BerSetGenerator", "", disk_write).
+api_effect(csharp, "BerSetGenerator", "", net_request).
+api_effect(csharp, "BerSetGenerator", "", os_info).
+api_effect(csharp, "BerSetGenerator", "", sleep).
+api_effect(csharp, "BerSetGenerator", "", stderr).
+api_effect(csharp, "BerSetGenerator", "", stdout).
+api_effect(csharp, "BerSetGenerator", "Close", clock).
+api_effect(csharp, "BerSetGenerator", "Close", disk_write).
+api_effect(csharp, "BerSetGenerator", "Close", net_request).
+api_effect(csharp, "BerSetGenerator", "Close", os_info).
+api_effect(csharp, "BerSetGenerator", "Close", sleep).
+api_effect(csharp, "BerSetGenerator", "Close", stderr).
+api_effect(csharp, "BerSetGenerator", "Close", stdout).
+api_effect(csharp, "ByteQueue", "CopyTo", clock).
+api_effect(csharp, "ByteQueue", "CopyTo", disk_write).
+api_effect(csharp, "ByteQueue", "CopyTo", net_request).
+api_effect(csharp, "ByteQueue", "CopyTo", sleep).
+api_effect(csharp, "CBZip2InputStream", "", clock).
+api_effect(csharp, "CBZip2InputStream", "", disk_delete).
+api_effect(csharp, "CBZip2InputStream", "", disk_read).
+api_effect(csharp, "CBZip2InputStream", "", disk_write).
+api_effect(csharp, "CBZip2InputStream", "", net_request).
+api_effect(csharp, "CBZip2InputStream", "", os_info).
+api_effect(csharp, "CBZip2InputStream", "", sleep).
+api_effect(csharp, "CBZip2InputStream", "", stderr).
+api_effect(csharp, "CBZip2InputStream", "", stdin).
+api_effect(csharp, "CBZip2InputStream", "", stdout).
+api_effect(csharp, "CBZip2InputStream", "Read", clock).
+api_effect(csharp, "CBZip2InputStream", "Read", disk_delete).
+api_effect(csharp, "CBZip2InputStream", "Read", disk_read).
+api_effect(csharp, "CBZip2InputStream", "Read", disk_write).
+api_effect(csharp, "CBZip2InputStream", "Read", net_request).
+api_effect(csharp, "CBZip2InputStream", "Read", os_info).
+api_effect(csharp, "CBZip2InputStream", "Read", sleep).
+api_effect(csharp, "CBZip2InputStream", "Read", stderr).
+api_effect(csharp, "CBZip2InputStream", "Read", stdin).
+api_effect(csharp, "CBZip2InputStream", "Read", stdout).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", clock).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", disk_delete).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", disk_read).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", disk_write).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", net_request).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", os_info).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", sleep).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", stderr).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", stdin).
+api_effect(csharp, "CBZip2InputStream", "ReadByte", stdout).
+api_effect(csharp, "CBZip2OutputStream", "", clock).
+api_effect(csharp, "CBZip2OutputStream", "", disk_write).
+api_effect(csharp, "CBZip2OutputStream", "", net_request).
+api_effect(csharp, "CBZip2OutputStream", "", os_info).
+api_effect(csharp, "CBZip2OutputStream", "", sleep).
+api_effect(csharp, "CBZip2OutputStream", "", stderr).
+api_effect(csharp, "CBZip2OutputStream", "", stdout).
+api_effect(csharp, "CBZip2OutputStream", "Flush", clock).
+api_effect(csharp, "CBZip2OutputStream", "Flush", disk_write).
+api_effect(csharp, "CBZip2OutputStream", "Flush", net_request).
+api_effect(csharp, "CBZip2OutputStream", "Flush", sleep).
+api_effect(csharp, "CipherStream", "Flush", clock).
+api_effect(csharp, "CipherStream", "Flush", disk_write).
+api_effect(csharp, "CipherStream", "Flush", net_request).
+api_effect(csharp, "CipherStream", "Flush", sleep).
+api_effect(csharp, "CipherUtilities", "GetObjectIdentifier", os_info).
+api_effect(csharp, "CmsAuthenticatedDataParser", "Close", clock).
+api_effect(csharp, "CmsAuthenticatedDataParser", "Close", disk_delete).
+api_effect(csharp, "CmsAuthenticatedDataParser", "Close", disk_write).
+api_effect(csharp, "CmsAuthenticatedDataParser", "Close", net_request).
+api_effect(csharp, "CmsAuthenticatedDataParser", "Close", os_info).
+api_effect(csharp, "CmsAuthenticatedDataParser", "Close", sleep).
+api_effect(csharp, "CmsAuthenticatedDataParser", "Close", stderr).
+api_effect(csharp, "CmsAuthenticatedDataParser", "Close", stdout).
+api_effect(csharp, "CmsCompressedDataParser", "Close", clock).
+api_effect(csharp, "CmsCompressedDataParser", "Close", disk_delete).
+api_effect(csharp, "CmsCompressedDataParser", "Close", disk_write).
+api_effect(csharp, "CmsCompressedDataParser", "Close", net_request).
+api_effect(csharp, "CmsCompressedDataParser", "Close", os_info).
+api_effect(csharp, "CmsCompressedDataParser", "Close", sleep).
+api_effect(csharp, "CmsCompressedDataParser", "Close", stderr).
+api_effect(csharp, "CmsCompressedDataParser", "Close", stdout).
+api_effect(csharp, "CmsContentInfoParser", "Close", clock).
+api_effect(csharp, "CmsContentInfoParser", "Close", disk_delete).
+api_effect(csharp, "CmsContentInfoParser", "Close", disk_write).
+api_effect(csharp, "CmsContentInfoParser", "Close", net_request).
+api_effect(csharp, "CmsContentInfoParser", "Close", os_info).
+api_effect(csharp, "CmsContentInfoParser", "Close", sleep).
+api_effect(csharp, "CmsContentInfoParser", "Close", stderr).
+api_effect(csharp, "CmsContentInfoParser", "Close", stdout).
+api_effect(csharp, "CmsEnvelopedDataParser", "Close", clock).
+api_effect(csharp, "CmsEnvelopedDataParser", "Close", disk_delete).
+api_effect(csharp, "CmsEnvelopedDataParser", "Close", disk_write).
+api_effect(csharp, "CmsEnvelopedDataParser", "Close", net_request).
+api_effect(csharp, "CmsEnvelopedDataParser", "Close", os_info).
+api_effect(csharp, "CmsEnvelopedDataParser", "Close", sleep).
+api_effect(csharp, "CmsEnvelopedDataParser", "Close", stderr).
+api_effect(csharp, "CmsEnvelopedDataParser", "Close", stdout).
+api_effect(csharp, "CmsProcessableByteArray", "Write", clock).
+api_effect(csharp, "CmsProcessableByteArray", "Write", disk_write).
+api_effect(csharp, "CmsProcessableByteArray", "Write", net_request).
+api_effect(csharp, "CmsProcessableByteArray", "Write", sleep).
 api_effect(csharp, "CmsProcessableFile", "GetInputStream", disk_read).
 api_effect(csharp, "CmsProcessableFile", "GetInputStream", disk_write).
+api_effect(csharp, "CmsProcessableFile", "Write", clock).
+api_effect(csharp, "CmsProcessableFile", "Write", disk_delete).
 api_effect(csharp, "CmsProcessableFile", "Write", disk_read).
+api_effect(csharp, "CmsProcessableFile", "Write", disk_write).
+api_effect(csharp, "CmsProcessableFile", "Write", net_request).
+api_effect(csharp, "CmsProcessableFile", "Write", os_info).
+api_effect(csharp, "CmsProcessableFile", "Write", sleep).
+api_effect(csharp, "CmsProcessableFile", "Write", stderr).
+api_effect(csharp, "CmsProcessableFile", "Write", stdout).
+api_effect(csharp, "CmsProcessableInputStream", "Write", clock).
+api_effect(csharp, "CmsProcessableInputStream", "Write", disk_delete).
+api_effect(csharp, "CmsProcessableInputStream", "Write", disk_read).
+api_effect(csharp, "CmsProcessableInputStream", "Write", disk_write).
+api_effect(csharp, "CmsProcessableInputStream", "Write", net_request).
+api_effect(csharp, "CmsProcessableInputStream", "Write", os_info).
+api_effect(csharp, "CmsProcessableInputStream", "Write", sleep).
+api_effect(csharp, "CmsProcessableInputStream", "Write", stderr).
+api_effect(csharp, "CmsProcessableInputStream", "Write", stdout).
+api_effect(csharp, "CmsSignedDataParser", "Close", clock).
+api_effect(csharp, "CmsSignedDataParser", "Close", disk_delete).
+api_effect(csharp, "CmsSignedDataParser", "Close", disk_write).
+api_effect(csharp, "CmsSignedDataParser", "Close", net_request).
+api_effect(csharp, "CmsSignedDataParser", "Close", os_info).
+api_effect(csharp, "CmsSignedDataParser", "Close", sleep).
+api_effect(csharp, "CmsSignedDataParser", "Close", stderr).
+api_effect(csharp, "CmsSignedDataParser", "Close", stdout).
+api_effect(csharp, "CmsTypedStream", "Drain", clock).
+api_effect(csharp, "CmsTypedStream", "Drain", disk_delete).
+api_effect(csharp, "CmsTypedStream", "Drain", disk_read).
+api_effect(csharp, "CmsTypedStream", "Drain", disk_write).
+api_effect(csharp, "CmsTypedStream", "Drain", net_request).
+api_effect(csharp, "CmsTypedStream", "Drain", os_info).
+api_effect(csharp, "CmsTypedStream", "Drain", sleep).
+api_effect(csharp, "CmsTypedStream", "Drain", stderr).
+api_effect(csharp, "CmsTypedStream", "Drain", stdout).
 api_effect(csharp, "CryptoApiEntropySourceProvider", "", random).
 api_effect(csharp, "CryptoApiRandomGenerator", "", random).
 api_effect(csharp, "CryptoApiRandomGenerator", "NextBytes", random).
+api_effect(csharp, "CustomNamedCurves", "GetByName", os_info).
+api_effect(csharp, "CustomNamedCurves", "GetOid", os_info).
 api_effect(csharp, "DateTimeObject", "ToString", os_info).
 api_effect(csharp, "DateTimeUtilities", "CurrentUnixMs", clock).
+api_effect(csharp, "DerOutputStream", "Flush", clock).
+api_effect(csharp, "DerOutputStream", "Flush", disk_write).
+api_effect(csharp, "DerOutputStream", "Flush", net_request).
+api_effect(csharp, "DerOutputStream", "Flush", sleep).
+api_effect(csharp, "DerOutputStream", "Read", clock).
+api_effect(csharp, "DerOutputStream", "Read", disk_read).
+api_effect(csharp, "DerOutputStream", "Read", disk_write).
+api_effect(csharp, "DerOutputStream", "Read", net_request).
+api_effect(csharp, "DerOutputStream", "Read", sleep).
+api_effect(csharp, "DerOutputStream", "ReadByte", clock).
+api_effect(csharp, "DerOutputStream", "ReadByte", disk_read).
+api_effect(csharp, "DerOutputStream", "ReadByte", disk_write).
+api_effect(csharp, "DerOutputStream", "ReadByte", net_request).
+api_effect(csharp, "DerOutputStream", "ReadByte", sleep).
+api_effect(csharp, "DerOutputStream", "ReadByte", stdin).
+api_effect(csharp, "DerOutputStream", "Seek", clock).
+api_effect(csharp, "DerOutputStream", "Seek", disk_write).
+api_effect(csharp, "DerOutputStream", "Seek", net_request).
+api_effect(csharp, "DerOutputStream", "Seek", sleep).
+api_effect(csharp, "DerOutputStream", "SetLength", clock).
+api_effect(csharp, "DerOutputStream", "SetLength", disk_write).
+api_effect(csharp, "DerOutputStream", "SetLength", net_request).
+api_effect(csharp, "DerOutputStream", "SetLength", sleep).
+api_effect(csharp, "DerOutputStream", "Write", clock).
+api_effect(csharp, "DerOutputStream", "Write", disk_write).
+api_effect(csharp, "DerOutputStream", "Write", net_request).
+api_effect(csharp, "DerOutputStream", "Write", sleep).
+api_effect(csharp, "DerOutputStream", "WriteByte", clock).
+api_effect(csharp, "DerOutputStream", "WriteByte", disk_write).
+api_effect(csharp, "DerOutputStream", "WriteByte", net_request).
+api_effect(csharp, "DerOutputStream", "WriteByte", os_info).
+api_effect(csharp, "DerOutputStream", "WriteByte", sleep).
+api_effect(csharp, "DerOutputStream", "WriteByte", stderr).
+api_effect(csharp, "DerOutputStream", "WriteByte", stdout).
+api_effect(csharp, "DerSequenceGenerator", "Close", clock).
+api_effect(csharp, "DerSequenceGenerator", "Close", disk_read).
+api_effect(csharp, "DerSequenceGenerator", "Close", disk_write).
+api_effect(csharp, "DerSequenceGenerator", "Close", net_request).
+api_effect(csharp, "DerSequenceGenerator", "Close", os_info).
+api_effect(csharp, "DerSequenceGenerator", "Close", sleep).
+api_effect(csharp, "DerSequenceGenerator", "Close", stderr).
+api_effect(csharp, "DerSequenceGenerator", "Close", stdout).
+api_effect(csharp, "DerSetGenerator", "Close", clock).
+api_effect(csharp, "DerSetGenerator", "Close", disk_read).
+api_effect(csharp, "DerSetGenerator", "Close", disk_write).
+api_effect(csharp, "DerSetGenerator", "Close", net_request).
+api_effect(csharp, "DerSetGenerator", "Close", os_info).
+api_effect(csharp, "DerSetGenerator", "Close", sleep).
+api_effect(csharp, "DerSetGenerator", "Close", stderr).
+api_effect(csharp, "DerSetGenerator", "Close", stdout).
 api_effect(csharp, "DerUtcTime", "", clock).
 api_effect(csharp, "DerUtcTime", "", os_info).
 api_effect(csharp, "DerUtcTime", "ToAdjustedDateTime", clock).
 api_effect(csharp, "DerUtcTime", "ToAdjustedDateTime", os_info).
 api_effect(csharp, "DerUtcTime", "ToDateTime", clock).
 api_effect(csharp, "DerUtcTime", "ToDateTime", os_info).
+api_effect(csharp, "DigestStream", "Flush", clock).
+api_effect(csharp, "DigestStream", "Flush", disk_write).
+api_effect(csharp, "DigestStream", "Flush", net_request).
+api_effect(csharp, "DigestStream", "Flush", sleep).
+api_effect(csharp, "DigestStream", "Seek", clock).
+api_effect(csharp, "DigestStream", "Seek", disk_write).
+api_effect(csharp, "DigestStream", "Seek", net_request).
+api_effect(csharp, "DigestStream", "Seek", sleep).
+api_effect(csharp, "DigestStream", "SetLength", clock).
+api_effect(csharp, "DigestStream", "SetLength", disk_write).
+api_effect(csharp, "DigestStream", "SetLength", net_request).
+api_effect(csharp, "DigestStream", "SetLength", sleep).
+api_effect(csharp, "DigestUtilities", "GetObjectIdentifier", os_info).
+api_effect(csharp, "ECDHPublicBcpgKey", "", clock).
+api_effect(csharp, "ECDHPublicBcpgKey", "", disk_read).
+api_effect(csharp, "ECDHPublicBcpgKey", "", disk_write).
+api_effect(csharp, "ECDHPublicBcpgKey", "", net_request).
+api_effect(csharp, "ECDHPublicBcpgKey", "", sleep).
+api_effect(csharp, "ECDHPublicBcpgKey", "", stdin).
+api_effect(csharp, "ECKeyPairGenerator", "", os_info).
+api_effect(csharp, "ECNamedCurveTable", "GetOid", os_info).
+api_effect(csharp, "Ed25519PublicKeyParameters", "", clock).
+api_effect(csharp, "Ed25519PublicKeyParameters", "", disk_read).
+api_effect(csharp, "Ed25519PublicKeyParameters", "", disk_write).
+api_effect(csharp, "Ed25519PublicKeyParameters", "", net_request).
+api_effect(csharp, "Ed25519PublicKeyParameters", "", sleep).
+api_effect(csharp, "Ed448PublicKeyParameters", "", clock).
+api_effect(csharp, "Ed448PublicKeyParameters", "", disk_read).
+api_effect(csharp, "Ed448PublicKeyParameters", "", disk_write).
+api_effect(csharp, "Ed448PublicKeyParameters", "", net_request).
+api_effect(csharp, "Ed448PublicKeyParameters", "", sleep).
+api_effect(csharp, "EmbeddedSignature", "Encode", clock).
+api_effect(csharp, "EmbeddedSignature", "Encode", disk_write).
+api_effect(csharp, "EmbeddedSignature", "Encode", net_request).
+api_effect(csharp, "EmbeddedSignature", "Encode", os_info).
+api_effect(csharp, "EmbeddedSignature", "Encode", sleep).
+api_effect(csharp, "EmbeddedSignature", "Encode", stderr).
+api_effect(csharp, "EmbeddedSignature", "Encode", stdout).
+api_effect(csharp, "Exportable", "Encode", clock).
+api_effect(csharp, "Exportable", "Encode", disk_write).
+api_effect(csharp, "Exportable", "Encode", net_request).
+api_effect(csharp, "Exportable", "Encode", os_info).
+api_effect(csharp, "Exportable", "Encode", sleep).
+api_effect(csharp, "Exportable", "Encode", stderr).
+api_effect(csharp, "Exportable", "Encode", stdout).
+api_effect(csharp, "Features", "Encode", clock).
+api_effect(csharp, "Features", "Encode", disk_write).
+api_effect(csharp, "Features", "Encode", net_request).
+api_effect(csharp, "Features", "Encode", os_info).
+api_effect(csharp, "Features", "Encode", sleep).
+api_effect(csharp, "Features", "Encode", stderr).
+api_effect(csharp, "Features", "Encode", stdout).
+api_effect(csharp, "FilterStream", "Flush", clock).
+api_effect(csharp, "FilterStream", "Flush", disk_write).
+api_effect(csharp, "FilterStream", "Flush", net_request).
+api_effect(csharp, "FilterStream", "Flush", sleep).
+api_effect(csharp, "FilterStream", "Read", clock).
+api_effect(csharp, "FilterStream", "Read", disk_read).
+api_effect(csharp, "FilterStream", "Read", disk_write).
+api_effect(csharp, "FilterStream", "Read", net_request).
+api_effect(csharp, "FilterStream", "Read", sleep).
+api_effect(csharp, "FilterStream", "ReadByte", clock).
+api_effect(csharp, "FilterStream", "ReadByte", disk_read).
+api_effect(csharp, "FilterStream", "ReadByte", disk_write).
+api_effect(csharp, "FilterStream", "ReadByte", net_request).
+api_effect(csharp, "FilterStream", "ReadByte", sleep).
+api_effect(csharp, "FilterStream", "ReadByte", stdin).
+api_effect(csharp, "FilterStream", "Seek", clock).
+api_effect(csharp, "FilterStream", "Seek", disk_write).
+api_effect(csharp, "FilterStream", "Seek", net_request).
+api_effect(csharp, "FilterStream", "Seek", sleep).
+api_effect(csharp, "FilterStream", "SetLength", clock).
+api_effect(csharp, "FilterStream", "SetLength", disk_write).
+api_effect(csharp, "FilterStream", "SetLength", net_request).
+api_effect(csharp, "FilterStream", "SetLength", sleep).
+api_effect(csharp, "FilterStream", "Write", clock).
+api_effect(csharp, "FilterStream", "Write", disk_write).
+api_effect(csharp, "FilterStream", "Write", net_request).
+api_effect(csharp, "FilterStream", "Write", sleep).
+api_effect(csharp, "FilterStream", "WriteByte", clock).
+api_effect(csharp, "FilterStream", "WriteByte", disk_write).
+api_effect(csharp, "FilterStream", "WriteByte", net_request).
+api_effect(csharp, "FilterStream", "WriteByte", os_info).
+api_effect(csharp, "FilterStream", "WriteByte", sleep).
+api_effect(csharp, "FilterStream", "WriteByte", stderr).
+api_effect(csharp, "FilterStream", "WriteByte", stdout).
 api_effect(csharp, "FpeFf1Engine", "", env_read).
+api_effect(csharp, "FpeFf1Engine", "", os_info).
 api_effect(csharp, "FpeFf3_1Engine", "", env_read).
+api_effect(csharp, "FpeFf3_1Engine", "", os_info).
+api_effect(csharp, "GMNamedCurves", "GetByName", os_info).
+api_effect(csharp, "GMNamedCurves", "GetOid", os_info).
 api_effect(csharp, "GenTimeAccuracy", "ToString", os_info).
+api_effect(csharp, "GeneratorUtilities", "GetKeyGenerator", os_info).
+api_effect(csharp, "GeneratorUtilities", "GetKeyPairGenerator", os_info).
+api_effect(csharp, "HeartbeatExtension", "Encode", clock).
+api_effect(csharp, "HeartbeatExtension", "Encode", disk_write).
+api_effect(csharp, "HeartbeatExtension", "Encode", net_request).
+api_effect(csharp, "HeartbeatExtension", "Encode", os_info).
+api_effect(csharp, "HeartbeatExtension", "Encode", sleep).
+api_effect(csharp, "HeartbeatExtension", "Encode", stderr).
+api_effect(csharp, "HeartbeatExtension", "Encode", stdout).
+api_effect(csharp, "Hex", "Decode", clock).
+api_effect(csharp, "Hex", "Decode", disk_write).
+api_effect(csharp, "Hex", "Decode", net_request).
+api_effect(csharp, "Hex", "Decode", sleep).
+api_effect(csharp, "HexEncoder", "Decode", clock).
+api_effect(csharp, "HexEncoder", "Decode", disk_write).
+api_effect(csharp, "HexEncoder", "Decode", net_request).
+api_effect(csharp, "HexEncoder", "Decode", sleep).
+api_effect(csharp, "HexEncoder", "DecodeString", clock).
+api_effect(csharp, "HexEncoder", "DecodeString", disk_write).
+api_effect(csharp, "HexEncoder", "DecodeString", net_request).
+api_effect(csharp, "HexEncoder", "DecodeString", sleep).
 api_effect(csharp, "IPAddress", "IsValid", os_info).
 api_effect(csharp, "IPAddress", "IsValidIPv4", os_info).
 api_effect(csharp, "IPAddress", "IsValidIPv4WithNetmask", os_info).
 api_effect(csharp, "IPAddress", "IsValidIPv6", os_info).
 api_effect(csharp, "IPAddress", "IsValidIPv6WithNetmask", os_info).
 api_effect(csharp, "IPAddress", "IsValidWithNetMask", os_info).
+api_effect(csharp, "ImageAttrib", "Encode", clock).
+api_effect(csharp, "ImageAttrib", "Encode", disk_write).
+api_effect(csharp, "ImageAttrib", "Encode", net_request).
+api_effect(csharp, "ImageAttrib", "Encode", os_info).
+api_effect(csharp, "ImageAttrib", "Encode", sleep).
+api_effect(csharp, "ImageAttrib", "Encode", stderr).
+api_effect(csharp, "ImageAttrib", "Encode", stdout).
+api_effect(csharp, "IssuerKeyId", "Encode", clock).
+api_effect(csharp, "IssuerKeyId", "Encode", disk_write).
+api_effect(csharp, "IssuerKeyId", "Encode", net_request).
+api_effect(csharp, "IssuerKeyId", "Encode", os_info).
+api_effect(csharp, "IssuerKeyId", "Encode", sleep).
+api_effect(csharp, "IssuerKeyId", "Encode", stderr).
+api_effect(csharp, "IssuerKeyId", "Encode", stdout).
+api_effect(csharp, "KeyExpirationTime", "Encode", clock).
+api_effect(csharp, "KeyExpirationTime", "Encode", disk_write).
+api_effect(csharp, "KeyExpirationTime", "Encode", net_request).
+api_effect(csharp, "KeyExpirationTime", "Encode", os_info).
+api_effect(csharp, "KeyExpirationTime", "Encode", sleep).
+api_effect(csharp, "KeyExpirationTime", "Encode", stderr).
+api_effect(csharp, "KeyExpirationTime", "Encode", stdout).
+api_effect(csharp, "KeyFlags", "Encode", clock).
+api_effect(csharp, "KeyFlags", "Encode", disk_write).
+api_effect(csharp, "KeyFlags", "Encode", net_request).
+api_effect(csharp, "KeyFlags", "Encode", os_info).
+api_effect(csharp, "KeyFlags", "Encode", sleep).
+api_effect(csharp, "KeyFlags", "Encode", stderr).
+api_effect(csharp, "KeyFlags", "Encode", stdout).
+api_effect(csharp, "LazyAsn1InputStream", "Flush", clock).
+api_effect(csharp, "LazyAsn1InputStream", "Flush", disk_write).
+api_effect(csharp, "LazyAsn1InputStream", "Flush", net_request).
+api_effect(csharp, "LazyAsn1InputStream", "Flush", sleep).
+api_effect(csharp, "LazyAsn1InputStream", "Read", clock).
+api_effect(csharp, "LazyAsn1InputStream", "Read", disk_read).
+api_effect(csharp, "LazyAsn1InputStream", "Read", disk_write).
+api_effect(csharp, "LazyAsn1InputStream", "Read", net_request).
+api_effect(csharp, "LazyAsn1InputStream", "Read", sleep).
+api_effect(csharp, "LazyAsn1InputStream", "ReadByte", clock).
+api_effect(csharp, "LazyAsn1InputStream", "ReadByte", disk_read).
+api_effect(csharp, "LazyAsn1InputStream", "ReadByte", disk_write).
+api_effect(csharp, "LazyAsn1InputStream", "ReadByte", net_request).
+api_effect(csharp, "LazyAsn1InputStream", "ReadByte", sleep).
+api_effect(csharp, "LazyAsn1InputStream", "ReadByte", stdin).
+api_effect(csharp, "LazyAsn1InputStream", "Seek", clock).
+api_effect(csharp, "LazyAsn1InputStream", "Seek", disk_write).
+api_effect(csharp, "LazyAsn1InputStream", "Seek", net_request).
+api_effect(csharp, "LazyAsn1InputStream", "Seek", sleep).
+api_effect(csharp, "LazyAsn1InputStream", "SetLength", clock).
+api_effect(csharp, "LazyAsn1InputStream", "SetLength", disk_write).
+api_effect(csharp, "LazyAsn1InputStream", "SetLength", net_request).
+api_effect(csharp, "LazyAsn1InputStream", "SetLength", sleep).
+api_effect(csharp, "LazyAsn1InputStream", "Write", clock).
+api_effect(csharp, "LazyAsn1InputStream", "Write", disk_write).
+api_effect(csharp, "LazyAsn1InputStream", "Write", net_request).
+api_effect(csharp, "LazyAsn1InputStream", "Write", sleep).
+api_effect(csharp, "LazyAsn1InputStream", "WriteByte", clock).
+api_effect(csharp, "LazyAsn1InputStream", "WriteByte", disk_write).
+api_effect(csharp, "LazyAsn1InputStream", "WriteByte", net_request).
+api_effect(csharp, "LazyAsn1InputStream", "WriteByte", os_info).
+api_effect(csharp, "LazyAsn1InputStream", "WriteByte", sleep).
+api_effect(csharp, "LazyAsn1InputStream", "WriteByte", stderr).
+api_effect(csharp, "LazyAsn1InputStream", "WriteByte", stdout).
+api_effect(csharp, "MPInteger", "Encode", clock).
+api_effect(csharp, "MPInteger", "Encode", disk_write).
+api_effect(csharp, "MPInteger", "Encode", net_request).
+api_effect(csharp, "MPInteger", "Encode", os_info).
+api_effect(csharp, "MPInteger", "Encode", sleep).
+api_effect(csharp, "MPInteger", "Encode", stderr).
+api_effect(csharp, "MPInteger", "Encode", stdout).
+api_effect(csharp, "MacStream", "Flush", clock).
+api_effect(csharp, "MacStream", "Flush", disk_write).
+api_effect(csharp, "MacStream", "Flush", net_request).
+api_effect(csharp, "MacStream", "Flush", sleep).
+api_effect(csharp, "MacStream", "Seek", clock).
+api_effect(csharp, "MacStream", "Seek", disk_write).
+api_effect(csharp, "MacStream", "Seek", net_request).
+api_effect(csharp, "MacStream", "Seek", sleep).
+api_effect(csharp, "MacStream", "SetLength", clock).
+api_effect(csharp, "MacStream", "SetLength", disk_write).
+api_effect(csharp, "MacStream", "SetLength", net_request).
+api_effect(csharp, "MacStream", "SetLength", sleep).
+api_effect(csharp, "MarkerPacket", "", clock).
+api_effect(csharp, "MarkerPacket", "", disk_read).
+api_effect(csharp, "MarkerPacket", "", disk_write).
+api_effect(csharp, "MarkerPacket", "", net_request).
+api_effect(csharp, "MarkerPacket", "", sleep).
+api_effect(csharp, "NistNamedCurves", "GetByName", os_info).
+api_effect(csharp, "NistNamedCurves", "GetOid", os_info).
+api_effect(csharp, "NotationData", "Encode", clock).
+api_effect(csharp, "NotationData", "Encode", disk_write).
+api_effect(csharp, "NotationData", "Encode", net_request).
+api_effect(csharp, "NotationData", "Encode", os_info).
+api_effect(csharp, "NotationData", "Encode", sleep).
+api_effect(csharp, "NotationData", "Encode", stderr).
+api_effect(csharp, "NotationData", "Encode", stdout).
+api_effect(csharp, "NullDigest", "DoFinal", clock).
+api_effect(csharp, "NullDigest", "DoFinal", disk_write).
+api_effect(csharp, "NullDigest", "DoFinal", net_request).
+api_effect(csharp, "NullDigest", "DoFinal", sleep).
+api_effect(csharp, "ParameterUtilities", "GetCanonicalAlgorithmName", os_info).
+api_effect(csharp, "PbeUtilities", "GetObjectIdentifier", os_info).
+api_effect(csharp, "PbeUtilities", "IsOpenSsl", os_info).
+api_effect(csharp, "PbeUtilities", "IsPbeAlgorithm", os_info).
+api_effect(csharp, "PbeUtilities", "IsPkcs12", os_info).
+api_effect(csharp, "PbeUtilities", "IsPkcs5Scheme1", os_info).
+api_effect(csharp, "PbeUtilities", "IsPkcs5Scheme2", os_info).
+api_effect(csharp, "PemReader", "ReadPemObject", clock).
+api_effect(csharp, "PemReader", "ReadPemObject", disk_read).
+api_effect(csharp, "PemReader", "ReadPemObject", disk_write).
+api_effect(csharp, "PemReader", "ReadPemObject", net_request).
+api_effect(csharp, "PemReader", "ReadPemObject", os_info).
+api_effect(csharp, "PemReader", "ReadPemObject", sleep).
+api_effect(csharp, "PemReader", "ReadPemObject", stderr).
+api_effect(csharp, "PemReader", "ReadPemObject", stdin).
+api_effect(csharp, "PemReader", "ReadPemObject", stdout).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", clock).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", disk_delete).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", disk_read).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", disk_write).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", net_request).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", os_info).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", sleep).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", stderr).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", stdin).
+api_effect(csharp, "PgpCompressedData", "GetDataStream", stdout).
+api_effect(csharp, "PgpCompressedDataGenerator", "Close", clock).
+api_effect(csharp, "PgpCompressedDataGenerator", "Close", disk_delete).
+api_effect(csharp, "PgpCompressedDataGenerator", "Close", disk_write).
+api_effect(csharp, "PgpCompressedDataGenerator", "Close", net_request).
+api_effect(csharp, "PgpCompressedDataGenerator", "Close", os_info).
+api_effect(csharp, "PgpCompressedDataGenerator", "Close", sleep).
+api_effect(csharp, "PgpCompressedDataGenerator", "Close", stderr).
+api_effect(csharp, "PgpCompressedDataGenerator", "Close", stdout).
+api_effect(csharp, "PgpCompressedDataGenerator", "Open", clock).
+api_effect(csharp, "PgpCompressedDataGenerator", "Open", disk_write).
+api_effect(csharp, "PgpCompressedDataGenerator", "Open", net_request).
+api_effect(csharp, "PgpCompressedDataGenerator", "Open", os_info).
+api_effect(csharp, "PgpCompressedDataGenerator", "Open", sleep).
+api_effect(csharp, "PgpCompressedDataGenerator", "Open", stderr).
+api_effect(csharp, "PgpCompressedDataGenerator", "Open", stdout).
+api_effect(csharp, "PgpLiteralDataGenerator", "Close", clock).
+api_effect(csharp, "PgpLiteralDataGenerator", "Close", disk_write).
+api_effect(csharp, "PgpLiteralDataGenerator", "Close", net_request).
+api_effect(csharp, "PgpLiteralDataGenerator", "Close", os_info).
+api_effect(csharp, "PgpLiteralDataGenerator", "Close", sleep).
+api_effect(csharp, "PgpLiteralDataGenerator", "Close", stderr).
+api_effect(csharp, "PgpLiteralDataGenerator", "Close", stdout).
+api_effect(csharp, "PgpLiteralDataGenerator", "Open", clock).
+api_effect(csharp, "PgpLiteralDataGenerator", "Open", disk_write).
+api_effect(csharp, "PgpLiteralDataGenerator", "Open", net_request).
+api_effect(csharp, "PgpLiteralDataGenerator", "Open", os_info).
+api_effect(csharp, "PgpLiteralDataGenerator", "Open", sleep).
+api_effect(csharp, "PgpLiteralDataGenerator", "Open", stderr).
+api_effect(csharp, "PgpLiteralDataGenerator", "Open", stdout).
+api_effect(csharp, "PgpPublicKeyRingBundle", "Contains", os_info).
+api_effect(csharp, "PgpPublicKeyRingBundle", "GetKeyRings", os_info).
+api_effect(csharp, "PgpPublicKeyRingBundle", "GetPublicKey", os_info).
+api_effect(csharp, "PgpPublicKeyRingBundle", "GetPublicKeyRing", os_info).
+api_effect(csharp, "PgpSecretKeyRingBundle", "Contains", os_info).
+api_effect(csharp, "PgpSecretKeyRingBundle", "GetKeyRings", os_info).
+api_effect(csharp, "PgpSecretKeyRingBundle", "GetSecretKey", os_info).
+api_effect(csharp, "PgpSecretKeyRingBundle", "GetSecretKeyRing", os_info).
+api_effect(csharp, "PgpUtilities", "GetDecoderStream", clock).
+api_effect(csharp, "PgpUtilities", "GetDecoderStream", disk_read).
+api_effect(csharp, "PgpUtilities", "GetDecoderStream", disk_write).
+api_effect(csharp, "PgpUtilities", "GetDecoderStream", net_request).
+api_effect(csharp, "PgpUtilities", "GetDecoderStream", sleep).
+api_effect(csharp, "PgpUtilities", "GetDecoderStream", stdin).
+api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", clock).
+api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", disk_delete).
 api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", disk_read).
+api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", disk_write).
+api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", net_request).
+api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", os_info).
+api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", sleep).
+api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", stderr).
+api_effect(csharp, "PgpUtilities", "WriteFileToLiteralData", stdout).
+api_effect(csharp, "PreferredAlgorithms", "Encode", clock).
+api_effect(csharp, "PreferredAlgorithms", "Encode", disk_write).
+api_effect(csharp, "PreferredAlgorithms", "Encode", net_request).
+api_effect(csharp, "PreferredAlgorithms", "Encode", os_info).
+api_effect(csharp, "PreferredAlgorithms", "Encode", sleep).
+api_effect(csharp, "PreferredAlgorithms", "Encode", stderr).
+api_effect(csharp, "PreferredAlgorithms", "Encode", stdout).
+api_effect(csharp, "PrimaryUserId", "Encode", clock).
+api_effect(csharp, "PrimaryUserId", "Encode", disk_write).
+api_effect(csharp, "PrimaryUserId", "Encode", net_request).
+api_effect(csharp, "PrimaryUserId", "Encode", os_info).
+api_effect(csharp, "PrimaryUserId", "Encode", sleep).
+api_effect(csharp, "PrimaryUserId", "Encode", stderr).
+api_effect(csharp, "PrimaryUserId", "Encode", stdout).
+api_effect(csharp, "PushbackStream", "Flush", clock).
+api_effect(csharp, "PushbackStream", "Flush", disk_write).
+api_effect(csharp, "PushbackStream", "Flush", net_request).
+api_effect(csharp, "PushbackStream", "Flush", sleep).
+api_effect(csharp, "PushbackStream", "Seek", clock).
+api_effect(csharp, "PushbackStream", "Seek", disk_write).
+api_effect(csharp, "PushbackStream", "Seek", net_request).
+api_effect(csharp, "PushbackStream", "Seek", sleep).
+api_effect(csharp, "PushbackStream", "SetLength", clock).
+api_effect(csharp, "PushbackStream", "SetLength", disk_write).
+api_effect(csharp, "PushbackStream", "SetLength", net_request).
+api_effect(csharp, "PushbackStream", "SetLength", sleep).
+api_effect(csharp, "PushbackStream", "Write", clock).
+api_effect(csharp, "PushbackStream", "Write", disk_write).
+api_effect(csharp, "PushbackStream", "Write", net_request).
+api_effect(csharp, "PushbackStream", "Write", sleep).
+api_effect(csharp, "PushbackStream", "WriteByte", clock).
+api_effect(csharp, "PushbackStream", "WriteByte", disk_write).
+api_effect(csharp, "PushbackStream", "WriteByte", net_request).
+api_effect(csharp, "PushbackStream", "WriteByte", os_info).
+api_effect(csharp, "PushbackStream", "WriteByte", sleep).
+api_effect(csharp, "PushbackStream", "WriteByte", stderr).
+api_effect(csharp, "PushbackStream", "WriteByte", stdout).
+api_effect(csharp, "Revocable", "Encode", clock).
+api_effect(csharp, "Revocable", "Encode", disk_write).
+api_effect(csharp, "Revocable", "Encode", net_request).
+api_effect(csharp, "Revocable", "Encode", os_info).
+api_effect(csharp, "Revocable", "Encode", sleep).
+api_effect(csharp, "Revocable", "Encode", stderr).
+api_effect(csharp, "Revocable", "Encode", stdout).
+api_effect(csharp, "RevocationKey", "Encode", clock).
+api_effect(csharp, "RevocationKey", "Encode", disk_write).
+api_effect(csharp, "RevocationKey", "Encode", net_request).
+api_effect(csharp, "RevocationKey", "Encode", os_info).
+api_effect(csharp, "RevocationKey", "Encode", sleep).
+api_effect(csharp, "RevocationKey", "Encode", stderr).
+api_effect(csharp, "RevocationKey", "Encode", stdout).
+api_effect(csharp, "RevocationReason", "Encode", clock).
+api_effect(csharp, "RevocationReason", "Encode", disk_write).
+api_effect(csharp, "RevocationReason", "Encode", net_request).
+api_effect(csharp, "RevocationReason", "Encode", os_info).
+api_effect(csharp, "RevocationReason", "Encode", sleep).
+api_effect(csharp, "RevocationReason", "Encode", stderr).
+api_effect(csharp, "RevocationReason", "Encode", stdout).
+api_effect(csharp, "S2k", "Encode", clock).
+api_effect(csharp, "S2k", "Encode", disk_write).
+api_effect(csharp, "S2k", "Encode", net_request).
+api_effect(csharp, "S2k", "Encode", os_info).
+api_effect(csharp, "S2k", "Encode", sleep).
+api_effect(csharp, "S2k", "Encode", stderr).
+api_effect(csharp, "S2k", "Encode", stdout).
+api_effect(csharp, "SecNamedCurves", "GetByName", os_info).
+api_effect(csharp, "SecNamedCurves", "GetOid", os_info).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Encode", clock).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Encode", disk_write).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Encode", net_request).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Encode", os_info).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Encode", sleep).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Encode", stderr).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Encode", stdout).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Parse", clock).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Parse", disk_read).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Parse", disk_write).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Parse", net_request).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Parse", sleep).
+api_effect(csharp, "SignatureAndHashAlgorithm", "Parse", stdin).
+api_effect(csharp, "SignatureCreationTime", "Encode", clock).
+api_effect(csharp, "SignatureCreationTime", "Encode", disk_write).
+api_effect(csharp, "SignatureCreationTime", "Encode", net_request).
+api_effect(csharp, "SignatureCreationTime", "Encode", os_info).
+api_effect(csharp, "SignatureCreationTime", "Encode", sleep).
+api_effect(csharp, "SignatureCreationTime", "Encode", stderr).
+api_effect(csharp, "SignatureCreationTime", "Encode", stdout).
+api_effect(csharp, "SignatureExpirationTime", "Encode", clock).
+api_effect(csharp, "SignatureExpirationTime", "Encode", disk_write).
+api_effect(csharp, "SignatureExpirationTime", "Encode", net_request).
+api_effect(csharp, "SignatureExpirationTime", "Encode", os_info).
+api_effect(csharp, "SignatureExpirationTime", "Encode", sleep).
+api_effect(csharp, "SignatureExpirationTime", "Encode", stderr).
+api_effect(csharp, "SignatureExpirationTime", "Encode", stdout).
+api_effect(csharp, "SignatureSubpacket", "Encode", clock).
+api_effect(csharp, "SignatureSubpacket", "Encode", disk_write).
+api_effect(csharp, "SignatureSubpacket", "Encode", net_request).
+api_effect(csharp, "SignatureSubpacket", "Encode", os_info).
+api_effect(csharp, "SignatureSubpacket", "Encode", sleep).
+api_effect(csharp, "SignatureSubpacket", "Encode", stderr).
+api_effect(csharp, "SignatureSubpacket", "Encode", stdout).
+api_effect(csharp, "SignerStream", "Flush", clock).
+api_effect(csharp, "SignerStream", "Flush", disk_write).
+api_effect(csharp, "SignerStream", "Flush", net_request).
+api_effect(csharp, "SignerStream", "Flush", sleep).
+api_effect(csharp, "SignerStream", "Seek", clock).
+api_effect(csharp, "SignerStream", "Seek", disk_write).
+api_effect(csharp, "SignerStream", "Seek", net_request).
+api_effect(csharp, "SignerStream", "Seek", sleep).
+api_effect(csharp, "SignerStream", "SetLength", clock).
+api_effect(csharp, "SignerStream", "SetLength", disk_write).
+api_effect(csharp, "SignerStream", "SetLength", net_request).
+api_effect(csharp, "SignerStream", "SetLength", sleep).
+api_effect(csharp, "SignerUserId", "Encode", clock).
+api_effect(csharp, "SignerUserId", "Encode", disk_write).
+api_effect(csharp, "SignerUserId", "Encode", net_request).
+api_effect(csharp, "SignerUserId", "Encode", os_info).
+api_effect(csharp, "SignerUserId", "Encode", sleep).
+api_effect(csharp, "SignerUserId", "Encode", stderr).
+api_effect(csharp, "SignerUserId", "Encode", stdout).
+api_effect(csharp, "SignerUtilities", "GetObjectIdentifier", os_info).
+api_effect(csharp, "Streams", "Drain", clock).
+api_effect(csharp, "Streams", "Drain", disk_read).
+api_effect(csharp, "Streams", "Drain", disk_write).
+api_effect(csharp, "Streams", "Drain", net_request).
+api_effect(csharp, "Streams", "Drain", sleep).
+api_effect(csharp, "Streams", "PipeAll", clock).
+api_effect(csharp, "Streams", "PipeAll", disk_read).
+api_effect(csharp, "Streams", "PipeAll", disk_write).
+api_effect(csharp, "Streams", "PipeAll", net_request).
+api_effect(csharp, "Streams", "PipeAll", sleep).
+api_effect(csharp, "Streams", "PipeAllLimited", clock).
+api_effect(csharp, "Streams", "PipeAllLimited", disk_read).
+api_effect(csharp, "Streams", "PipeAllLimited", disk_write).
+api_effect(csharp, "Streams", "PipeAllLimited", net_request).
+api_effect(csharp, "Streams", "PipeAllLimited", sleep).
+api_effect(csharp, "Streams", "ReadAll", clock).
+api_effect(csharp, "Streams", "ReadAll", disk_read).
+api_effect(csharp, "Streams", "ReadAll", disk_write).
+api_effect(csharp, "Streams", "ReadAll", net_request).
+api_effect(csharp, "Streams", "ReadAll", sleep).
+api_effect(csharp, "Streams", "ReadAllLimited", clock).
+api_effect(csharp, "Streams", "ReadAllLimited", disk_read).
+api_effect(csharp, "Streams", "ReadAllLimited", disk_write).
+api_effect(csharp, "Streams", "ReadAllLimited", net_request).
+api_effect(csharp, "Streams", "ReadAllLimited", sleep).
+api_effect(csharp, "Streams", "ReadFully", clock).
+api_effect(csharp, "Streams", "ReadFully", disk_read).
+api_effect(csharp, "Streams", "ReadFully", disk_write).
+api_effect(csharp, "Streams", "ReadFully", net_request).
+api_effect(csharp, "Streams", "ReadFully", sleep).
+api_effect(csharp, "Streams", "WriteBufTo", clock).
+api_effect(csharp, "Streams", "WriteBufTo", disk_write).
+api_effect(csharp, "Streams", "WriteBufTo", net_request).
+api_effect(csharp, "Streams", "WriteBufTo", sleep).
+api_effect(csharp, "Streams", "WriteZeroes", clock).
+api_effect(csharp, "Streams", "WriteZeroes", disk_write).
+api_effect(csharp, "Streams", "WriteZeroes", net_request).
+api_effect(csharp, "Streams", "WriteZeroes", sleep).
+api_effect(csharp, "SymmetricKeyEncSessionPacket", "", clock).
+api_effect(csharp, "SymmetricKeyEncSessionPacket", "", disk_read).
+api_effect(csharp, "SymmetricKeyEncSessionPacket", "", disk_write).
+api_effect(csharp, "SymmetricKeyEncSessionPacket", "", net_request).
+api_effect(csharp, "SymmetricKeyEncSessionPacket", "", sleep).
+api_effect(csharp, "SymmetricKeyEncSessionPacket", "", stdin).
+api_effect(csharp, "TeeInputStream", "Read", clock).
+api_effect(csharp, "TeeInputStream", "Read", disk_read).
+api_effect(csharp, "TeeInputStream", "Read", disk_write).
+api_effect(csharp, "TeeInputStream", "Read", net_request).
+api_effect(csharp, "TeeInputStream", "Read", sleep).
+api_effect(csharp, "TeeInputStream", "ReadByte", clock).
+api_effect(csharp, "TeeInputStream", "ReadByte", disk_read).
+api_effect(csharp, "TeeInputStream", "ReadByte", disk_write).
+api_effect(csharp, "TeeInputStream", "ReadByte", net_request).
+api_effect(csharp, "TeeInputStream", "ReadByte", os_info).
+api_effect(csharp, "TeeInputStream", "ReadByte", sleep).
+api_effect(csharp, "TeeInputStream", "ReadByte", stderr).
+api_effect(csharp, "TeeInputStream", "ReadByte", stdin).
+api_effect(csharp, "TeeInputStream", "ReadByte", stdout).
+api_effect(csharp, "TeeOutputStream", "Write", clock).
+api_effect(csharp, "TeeOutputStream", "Write", disk_write).
+api_effect(csharp, "TeeOutputStream", "Write", net_request).
+api_effect(csharp, "TeeOutputStream", "Write", sleep).
+api_effect(csharp, "TeeOutputStream", "WriteByte", clock).
+api_effect(csharp, "TeeOutputStream", "WriteByte", disk_write).
+api_effect(csharp, "TeeOutputStream", "WriteByte", net_request).
+api_effect(csharp, "TeeOutputStream", "WriteByte", os_info).
+api_effect(csharp, "TeeOutputStream", "WriteByte", sleep).
+api_effect(csharp, "TeeOutputStream", "WriteByte", stderr).
+api_effect(csharp, "TeeOutputStream", "WriteByte", stdout).
+api_effect(csharp, "TeleTrusTNamedCurves", "GetByName", os_info).
+api_effect(csharp, "TeleTrusTNamedCurves", "GetOid", os_info).
 api_effect(csharp, "Times", "NanoTime", clock).
+api_effect(csharp, "TlsDHUtilities", "WriteDHParameters", clock).
+api_effect(csharp, "TlsDHUtilities", "WriteDHParameters", disk_write).
+api_effect(csharp, "TlsDHUtilities", "WriteDHParameters", net_request).
+api_effect(csharp, "TlsDHUtilities", "WriteDHParameters", os_info).
+api_effect(csharp, "TlsDHUtilities", "WriteDHParameters", sleep).
+api_effect(csharp, "TlsDHUtilities", "WriteDHParameters", stderr).
+api_effect(csharp, "TlsDHUtilities", "WriteDHParameters", stdout).
+api_effect(csharp, "TlsEccUtilities", "WriteECParameter", clock).
+api_effect(csharp, "TlsEccUtilities", "WriteECParameter", disk_write).
+api_effect(csharp, "TlsEccUtilities", "WriteECParameter", net_request).
+api_effect(csharp, "TlsEccUtilities", "WriteECParameter", os_info).
+api_effect(csharp, "TlsEccUtilities", "WriteECParameter", sleep).
+api_effect(csharp, "TlsEccUtilities", "WriteECParameter", stderr).
+api_effect(csharp, "TlsEccUtilities", "WriteECParameter", stdout).
+api_effect(csharp, "TlsUtilities", "ReadAllOrNothing", clock).
+api_effect(csharp, "TlsUtilities", "ReadAllOrNothing", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadAllOrNothing", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadAllOrNothing", net_request).
+api_effect(csharp, "TlsUtilities", "ReadAllOrNothing", sleep).
+api_effect(csharp, "TlsUtilities", "ReadFully", clock).
+api_effect(csharp, "TlsUtilities", "ReadFully", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadFully", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadFully", net_request).
+api_effect(csharp, "TlsUtilities", "ReadFully", sleep).
+api_effect(csharp, "TlsUtilities", "ReadUint16", clock).
+api_effect(csharp, "TlsUtilities", "ReadUint16", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadUint16", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadUint16", net_request).
+api_effect(csharp, "TlsUtilities", "ReadUint16", sleep).
+api_effect(csharp, "TlsUtilities", "ReadUint16", stdin).
+api_effect(csharp, "TlsUtilities", "ReadUint16Array", clock).
+api_effect(csharp, "TlsUtilities", "ReadUint16Array", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadUint16Array", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadUint16Array", net_request).
+api_effect(csharp, "TlsUtilities", "ReadUint16Array", sleep).
+api_effect(csharp, "TlsUtilities", "ReadUint16Array", stdin).
+api_effect(csharp, "TlsUtilities", "ReadUint24", clock).
+api_effect(csharp, "TlsUtilities", "ReadUint24", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadUint24", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadUint24", net_request).
+api_effect(csharp, "TlsUtilities", "ReadUint24", sleep).
+api_effect(csharp, "TlsUtilities", "ReadUint24", stdin).
+api_effect(csharp, "TlsUtilities", "ReadUint32", clock).
+api_effect(csharp, "TlsUtilities", "ReadUint32", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadUint32", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadUint32", net_request).
+api_effect(csharp, "TlsUtilities", "ReadUint32", sleep).
+api_effect(csharp, "TlsUtilities", "ReadUint32", stdin).
+api_effect(csharp, "TlsUtilities", "ReadUint48", clock).
+api_effect(csharp, "TlsUtilities", "ReadUint48", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadUint48", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadUint48", net_request).
+api_effect(csharp, "TlsUtilities", "ReadUint48", sleep).
+api_effect(csharp, "TlsUtilities", "ReadUint48", stdin).
+api_effect(csharp, "TlsUtilities", "ReadUint8", clock).
+api_effect(csharp, "TlsUtilities", "ReadUint8", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadUint8", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadUint8", net_request).
+api_effect(csharp, "TlsUtilities", "ReadUint8", sleep).
+api_effect(csharp, "TlsUtilities", "ReadUint8", stdin).
+api_effect(csharp, "TlsUtilities", "ReadUint8Array", clock).
+api_effect(csharp, "TlsUtilities", "ReadUint8Array", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadUint8Array", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadUint8Array", net_request).
+api_effect(csharp, "TlsUtilities", "ReadUint8Array", sleep).
+api_effect(csharp, "TlsUtilities", "ReadUint8Array", stdin).
+api_effect(csharp, "TlsUtilities", "ReadVersionRaw", clock).
+api_effect(csharp, "TlsUtilities", "ReadVersionRaw", disk_read).
+api_effect(csharp, "TlsUtilities", "ReadVersionRaw", disk_write).
+api_effect(csharp, "TlsUtilities", "ReadVersionRaw", net_request).
+api_effect(csharp, "TlsUtilities", "ReadVersionRaw", sleep).
+api_effect(csharp, "TlsUtilities", "ReadVersionRaw", stdin).
 api_effect(csharp, "TlsUtilities", "WriteGmtUnixTime", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint16", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint16", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteUint16", net_request).
+api_effect(csharp, "TlsUtilities", "WriteUint16", os_info).
+api_effect(csharp, "TlsUtilities", "WriteUint16", sleep).
+api_effect(csharp, "TlsUtilities", "WriteUint16", stderr).
+api_effect(csharp, "TlsUtilities", "WriteUint16", stdout).
+api_effect(csharp, "TlsUtilities", "WriteUint16Array", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint16Array", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteUint16Array", net_request).
+api_effect(csharp, "TlsUtilities", "WriteUint16Array", os_info).
+api_effect(csharp, "TlsUtilities", "WriteUint16Array", sleep).
+api_effect(csharp, "TlsUtilities", "WriteUint16Array", stderr).
+api_effect(csharp, "TlsUtilities", "WriteUint16Array", stdout).
+api_effect(csharp, "TlsUtilities", "WriteUint24", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint24", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteUint24", net_request).
+api_effect(csharp, "TlsUtilities", "WriteUint24", os_info).
+api_effect(csharp, "TlsUtilities", "WriteUint24", sleep).
+api_effect(csharp, "TlsUtilities", "WriteUint24", stderr).
+api_effect(csharp, "TlsUtilities", "WriteUint24", stdout).
+api_effect(csharp, "TlsUtilities", "WriteUint32", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint32", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteUint32", net_request).
+api_effect(csharp, "TlsUtilities", "WriteUint32", os_info).
+api_effect(csharp, "TlsUtilities", "WriteUint32", sleep).
+api_effect(csharp, "TlsUtilities", "WriteUint32", stderr).
+api_effect(csharp, "TlsUtilities", "WriteUint32", stdout).
+api_effect(csharp, "TlsUtilities", "WriteUint48", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint48", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteUint48", net_request).
+api_effect(csharp, "TlsUtilities", "WriteUint48", os_info).
+api_effect(csharp, "TlsUtilities", "WriteUint48", sleep).
+api_effect(csharp, "TlsUtilities", "WriteUint48", stderr).
+api_effect(csharp, "TlsUtilities", "WriteUint48", stdout).
+api_effect(csharp, "TlsUtilities", "WriteUint64", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint64", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteUint64", net_request).
+api_effect(csharp, "TlsUtilities", "WriteUint64", os_info).
+api_effect(csharp, "TlsUtilities", "WriteUint64", sleep).
+api_effect(csharp, "TlsUtilities", "WriteUint64", stderr).
+api_effect(csharp, "TlsUtilities", "WriteUint64", stdout).
+api_effect(csharp, "TlsUtilities", "WriteUint8", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint8", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteUint8", net_request).
+api_effect(csharp, "TlsUtilities", "WriteUint8", os_info).
+api_effect(csharp, "TlsUtilities", "WriteUint8", sleep).
+api_effect(csharp, "TlsUtilities", "WriteUint8", stderr).
+api_effect(csharp, "TlsUtilities", "WriteUint8", stdout).
+api_effect(csharp, "TlsUtilities", "WriteUint8Array", clock).
+api_effect(csharp, "TlsUtilities", "WriteUint8Array", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteUint8Array", net_request).
+api_effect(csharp, "TlsUtilities", "WriteUint8Array", os_info).
+api_effect(csharp, "TlsUtilities", "WriteUint8Array", sleep).
+api_effect(csharp, "TlsUtilities", "WriteUint8Array", stderr).
+api_effect(csharp, "TlsUtilities", "WriteUint8Array", stdout).
+api_effect(csharp, "TlsUtilities", "WriteVersion", clock).
+api_effect(csharp, "TlsUtilities", "WriteVersion", disk_write).
+api_effect(csharp, "TlsUtilities", "WriteVersion", net_request).
+api_effect(csharp, "TlsUtilities", "WriteVersion", os_info).
+api_effect(csharp, "TlsUtilities", "WriteVersion", sleep).
+api_effect(csharp, "TlsUtilities", "WriteVersion", stderr).
+api_effect(csharp, "TlsUtilities", "WriteVersion", stdout).
+api_effect(csharp, "TrustPacket", "", clock).
+api_effect(csharp, "TrustPacket", "", disk_read).
+api_effect(csharp, "TrustPacket", "", disk_write).
+api_effect(csharp, "TrustPacket", "", net_request).
+api_effect(csharp, "TrustPacket", "", sleep).
+api_effect(csharp, "TrustPacket", "", stdin).
+api_effect(csharp, "TrustSignature", "Encode", clock).
+api_effect(csharp, "TrustSignature", "Encode", disk_write).
+api_effect(csharp, "TrustSignature", "Encode", net_request).
+api_effect(csharp, "TrustSignature", "Encode", os_info).
+api_effect(csharp, "TrustSignature", "Encode", sleep).
+api_effect(csharp, "TrustSignature", "Encode", stderr).
+api_effect(csharp, "TrustSignature", "Encode", stdout).
+api_effect(csharp, "UrlBase64Encoder", "Decode", clock).
+api_effect(csharp, "UrlBase64Encoder", "Decode", disk_write).
+api_effect(csharp, "UrlBase64Encoder", "Decode", net_request).
+api_effect(csharp, "UrlBase64Encoder", "Decode", os_info).
+api_effect(csharp, "UrlBase64Encoder", "Decode", sleep).
+api_effect(csharp, "UrlBase64Encoder", "Decode", stderr).
+api_effect(csharp, "UrlBase64Encoder", "Decode", stdout).
+api_effect(csharp, "UrlBase64Encoder", "DecodeString", clock).
+api_effect(csharp, "UrlBase64Encoder", "DecodeString", disk_write).
+api_effect(csharp, "UrlBase64Encoder", "DecodeString", net_request).
+api_effect(csharp, "UrlBase64Encoder", "DecodeString", os_info).
+api_effect(csharp, "UrlBase64Encoder", "DecodeString", sleep).
+api_effect(csharp, "UrlBase64Encoder", "DecodeString", stderr).
+api_effect(csharp, "UrlBase64Encoder", "DecodeString", stdout).
+api_effect(csharp, "UserAttributePacket", "", clock).
+api_effect(csharp, "UserAttributePacket", "", disk_read).
+api_effect(csharp, "UserAttributePacket", "", disk_write).
+api_effect(csharp, "UserAttributePacket", "", net_request).
+api_effect(csharp, "UserAttributePacket", "", sleep).
+api_effect(csharp, "UserAttributePacket", "", stdin).
+api_effect(csharp, "UserAttributeSubpacket", "Encode", clock).
+api_effect(csharp, "UserAttributeSubpacket", "Encode", disk_write).
+api_effect(csharp, "UserAttributeSubpacket", "Encode", net_request).
+api_effect(csharp, "UserAttributeSubpacket", "Encode", os_info).
+api_effect(csharp, "UserAttributeSubpacket", "Encode", sleep).
+api_effect(csharp, "UserAttributeSubpacket", "Encode", stderr).
+api_effect(csharp, "UserAttributeSubpacket", "Encode", stdout).
+api_effect(csharp, "UserAttributeSubpacketsParser", "ReadPacket", clock).
+api_effect(csharp, "UserAttributeSubpacketsParser", "ReadPacket", disk_read).
+api_effect(csharp, "UserAttributeSubpacketsParser", "ReadPacket", disk_write).
+api_effect(csharp, "UserAttributeSubpacketsParser", "ReadPacket", net_request).
+api_effect(csharp, "UserAttributeSubpacketsParser", "ReadPacket", sleep).
+api_effect(csharp, "UserAttributeSubpacketsParser", "ReadPacket", stdin).
+api_effect(csharp, "UserIdPacket", "", clock).
+api_effect(csharp, "UserIdPacket", "", disk_read).
+api_effect(csharp, "UserIdPacket", "", disk_write).
+api_effect(csharp, "UserIdPacket", "", net_request).
+api_effect(csharp, "UserIdPacket", "", sleep).
+api_effect(csharp, "WrappedGeneratorStream", "Flush", clock).
+api_effect(csharp, "WrappedGeneratorStream", "Flush", disk_write).
+api_effect(csharp, "WrappedGeneratorStream", "Flush", net_request).
+api_effect(csharp, "WrappedGeneratorStream", "Flush", sleep).
+api_effect(csharp, "WrappedGeneratorStream", "Read", clock).
+api_effect(csharp, "WrappedGeneratorStream", "Read", disk_read).
+api_effect(csharp, "WrappedGeneratorStream", "Read", disk_write).
+api_effect(csharp, "WrappedGeneratorStream", "Read", net_request).
+api_effect(csharp, "WrappedGeneratorStream", "Read", sleep).
+api_effect(csharp, "WrappedGeneratorStream", "ReadByte", clock).
+api_effect(csharp, "WrappedGeneratorStream", "ReadByte", disk_read).
+api_effect(csharp, "WrappedGeneratorStream", "ReadByte", disk_write).
+api_effect(csharp, "WrappedGeneratorStream", "ReadByte", net_request).
+api_effect(csharp, "WrappedGeneratorStream", "ReadByte", sleep).
+api_effect(csharp, "WrappedGeneratorStream", "ReadByte", stdin).
+api_effect(csharp, "WrappedGeneratorStream", "Seek", clock).
+api_effect(csharp, "WrappedGeneratorStream", "Seek", disk_write).
+api_effect(csharp, "WrappedGeneratorStream", "Seek", net_request).
+api_effect(csharp, "WrappedGeneratorStream", "Seek", sleep).
+api_effect(csharp, "WrappedGeneratorStream", "SetLength", clock).
+api_effect(csharp, "WrappedGeneratorStream", "SetLength", disk_write).
+api_effect(csharp, "WrappedGeneratorStream", "SetLength", net_request).
+api_effect(csharp, "WrappedGeneratorStream", "SetLength", sleep).
+api_effect(csharp, "WrappedGeneratorStream", "Write", clock).
+api_effect(csharp, "WrappedGeneratorStream", "Write", disk_write).
+api_effect(csharp, "WrappedGeneratorStream", "Write", net_request).
+api_effect(csharp, "WrappedGeneratorStream", "Write", sleep).
+api_effect(csharp, "WrappedGeneratorStream", "WriteByte", clock).
+api_effect(csharp, "WrappedGeneratorStream", "WriteByte", disk_write).
+api_effect(csharp, "WrappedGeneratorStream", "WriteByte", net_request).
+api_effect(csharp, "WrappedGeneratorStream", "WriteByte", os_info).
+api_effect(csharp, "WrappedGeneratorStream", "WriteByte", sleep).
+api_effect(csharp, "WrappedGeneratorStream", "WriteByte", stderr).
+api_effect(csharp, "WrappedGeneratorStream", "WriteByte", stdout).
+api_effect(csharp, "X25519PublicKeyParameters", "", clock).
+api_effect(csharp, "X25519PublicKeyParameters", "", disk_read).
+api_effect(csharp, "X25519PublicKeyParameters", "", disk_write).
+api_effect(csharp, "X25519PublicKeyParameters", "", net_request).
+api_effect(csharp, "X25519PublicKeyParameters", "", sleep).
+api_effect(csharp, "X448PublicKeyParameters", "", clock).
+api_effect(csharp, "X448PublicKeyParameters", "", disk_read).
+api_effect(csharp, "X448PublicKeyParameters", "", disk_write).
+api_effect(csharp, "X448PublicKeyParameters", "", net_request).
+api_effect(csharp, "X448PublicKeyParameters", "", sleep).
 api_effect(csharp, "X509V2AttributeCertificate", "CheckValidity", clock).
+api_effect(csharp, "X962NamedCurves", "GetByName", os_info).
+api_effect(csharp, "X962NamedCurves", "GetOid", os_info).
+api_effect(csharp, "ZDeflaterOutputStream", "Flush", clock).
+api_effect(csharp, "ZDeflaterOutputStream", "Flush", disk_write).
+api_effect(csharp, "ZDeflaterOutputStream", "Flush", net_request).
+api_effect(csharp, "ZDeflaterOutputStream", "Flush", sleep).
+api_effect(csharp, "ZInflaterInputStream", "Flush", clock).
+api_effect(csharp, "ZInflaterInputStream", "Flush", disk_write).
+api_effect(csharp, "ZInflaterInputStream", "Flush", net_request).
+api_effect(csharp, "ZInflaterInputStream", "Flush", sleep).
+api_effect(csharp, "ZOutputStream", "Flush", clock).
+api_effect(csharp, "ZOutputStream", "Flush", disk_write).
+api_effect(csharp, "ZOutputStream", "Flush", net_request).
+api_effect(csharp, "ZOutputStream", "Flush", sleep).
 api_none(csharp, "AbstractECLookupTable", "").
 api_none(csharp, "AbstractECMultiplier", "").
 api_none(csharp, "AbstractF2mCurve", "Configure").
@@ -192,8 +1345,6 @@ api_none(csharp, "AesLightEngine", "ProcessBlock").
 api_none(csharp, "AesLightEngine", "Reset").
 api_none(csharp, "AesWrapEngine", "").
 api_none(csharp, "AgreementUtilities", "GetAlgorithmName").
-api_none(csharp, "AgreementUtilities", "GetBasicAgreement").
-api_none(csharp, "AgreementUtilities", "GetRawAgreement").
 api_none(csharp, "AlertDescription", "").
 api_none(csharp, "AlertDescription", "GetName").
 api_none(csharp, "AlertDescription", "GetText").
@@ -201,28 +1352,22 @@ api_none(csharp, "AlertLevel", "").
 api_none(csharp, "AlertLevel", "GetName").
 api_none(csharp, "AlertLevel", "GetText").
 api_none(csharp, "AlgorithmIdentifierFactory", "").
-api_none(csharp, "AnssiNamedCurves", "GetByName").
 api_none(csharp, "AnssiNamedCurves", "GetByOid").
 api_none(csharp, "AnssiNamedCurves", "GetName").
-api_none(csharp, "AnssiNamedCurves", "GetOid").
 api_none(csharp, "AriaEngine", "").
 api_none(csharp, "AriaEngine", "GetBlockSize").
 api_none(csharp, "AriaEngine", "ProcessBlock").
 api_none(csharp, "AriaEngine", "Reset").
-api_none(csharp, "ArmoredInputStream", "").
 api_none(csharp, "ArmoredInputStream", "Flush").
 api_none(csharp, "ArmoredInputStream", "GetArmorHeaderLine").
 api_none(csharp, "ArmoredInputStream", "GetArmorHeaders").
 api_none(csharp, "ArmoredInputStream", "IsClearText").
 api_none(csharp, "ArmoredInputStream", "IsEndOfStream").
-api_none(csharp, "ArmoredInputStream", "Read").
-api_none(csharp, "ArmoredInputStream", "ReadByte").
 api_none(csharp, "ArmoredInputStream", "Seek").
 api_none(csharp, "ArmoredInputStream", "SetDetectMissingCrc").
 api_none(csharp, "ArmoredInputStream", "SetLength").
 api_none(csharp, "ArmoredInputStream", "Write").
 api_none(csharp, "ArmoredOutputStream", "AddHeader").
-api_none(csharp, "ArmoredOutputStream", "BeginClearText").
 api_none(csharp, "ArmoredOutputStream", "EndClearText").
 api_none(csharp, "ArmoredOutputStream", "Flush").
 api_none(csharp, "ArmoredOutputStream", "Read").
@@ -252,13 +1397,6 @@ api_none(csharp, "Asn1DigestFactory", "CreateCalculator").
 api_none(csharp, "Asn1Encodable", "").
 api_none(csharp, "Asn1Exception", "").
 api_none(csharp, "Asn1InputStream", "").
-api_none(csharp, "Asn1InputStream", "Flush").
-api_none(csharp, "Asn1InputStream", "Read").
-api_none(csharp, "Asn1InputStream", "ReadByte").
-api_none(csharp, "Asn1InputStream", "Seek").
-api_none(csharp, "Asn1InputStream", "SetLength").
-api_none(csharp, "Asn1InputStream", "Write").
-api_none(csharp, "Asn1InputStream", "WriteByte").
 api_none(csharp, "Asn1Null", "ToAsn1Object").
 api_none(csharp, "Asn1Null", "ToString").
 api_none(csharp, "Asn1Object", "").
@@ -268,13 +1406,6 @@ api_none(csharp, "Asn1OctetString", "GetOctets").
 api_none(csharp, "Asn1OctetString", "ToAsn1Object").
 api_none(csharp, "Asn1OutputStream", "").
 api_none(csharp, "Asn1OutputStream", "Create").
-api_none(csharp, "Asn1OutputStream", "Flush").
-api_none(csharp, "Asn1OutputStream", "Read").
-api_none(csharp, "Asn1OutputStream", "ReadByte").
-api_none(csharp, "Asn1OutputStream", "Seek").
-api_none(csharp, "Asn1OutputStream", "SetLength").
-api_none(csharp, "Asn1OutputStream", "Write").
-api_none(csharp, "Asn1OutputStream", "WriteByte").
 api_none(csharp, "Asn1ParsingException", "").
 api_none(csharp, "Asn1Sequence", "ToAsn1Object").
 api_none(csharp, "Asn1StreamParser", "").
@@ -319,12 +1450,8 @@ api_none(csharp, "BCObjectIdentifiers", "").
 api_none(csharp, "BCrypt", "Generate").
 api_none(csharp, "BCrypt", "PasswordToByteArray").
 api_none(csharp, "BZip2Constants", "").
-api_none(csharp, "Base64", "Decode").
-api_none(csharp, "Base64", "Encode").
 api_none(csharp, "Base64", "ToBase64String").
 api_none(csharp, "Base64Encoder", "").
-api_none(csharp, "Base64Encoder", "Decode").
-api_none(csharp, "Base64Encoder", "DecodeString").
 api_none(csharp, "BaseInputStream", "Flush").
 api_none(csharp, "BaseInputStream", "Seek").
 api_none(csharp, "BaseInputStream", "SetLength").
@@ -429,58 +1556,34 @@ api_none(csharp, "BcX448", "").
 api_none(csharp, "BcX448Domain", "").
 api_none(csharp, "BcX448Domain", "CreateECDH").
 api_none(csharp, "BcpgInputStream", "Flush").
-api_none(csharp, "BcpgInputStream", "NextPacketTag").
-api_none(csharp, "BcpgInputStream", "Read").
-api_none(csharp, "BcpgInputStream", "ReadAll").
-api_none(csharp, "BcpgInputStream", "ReadByte").
-api_none(csharp, "BcpgInputStream", "ReadFully").
 api_none(csharp, "BcpgInputStream", "Seek").
 api_none(csharp, "BcpgInputStream", "SetLength").
 api_none(csharp, "BcpgInputStream", "Write").
 api_none(csharp, "BcpgObject", "").
-api_none(csharp, "BcpgOutputStream", "").
-api_none(csharp, "BcpgOutputStream", "Finish").
-api_none(csharp, "BcpgOutputStream", "Flush").
 api_none(csharp, "BcpgOutputStream", "Read").
 api_none(csharp, "BcpgOutputStream", "Seek").
 api_none(csharp, "BcpgOutputStream", "SetLength").
-api_none(csharp, "BcpgOutputStream", "Write").
-api_none(csharp, "BcpgOutputStream", "WriteByte").
 api_none(csharp, "BerApplicationSpecific", "").
 api_none(csharp, "BerApplicationSpecific", "GetContents").
 api_none(csharp, "BerApplicationSpecific", "IsConstructed").
 api_none(csharp, "BerApplicationSpecific", "ToAsn1Object").
 api_none(csharp, "BerBitString", "ToAsn1Object").
-api_none(csharp, "BerGenerator", "Close").
 api_none(csharp, "BerGenerator", "GetRawOutputStream").
 api_none(csharp, "BerNull", "ToAsn1Object").
 api_none(csharp, "BerNull", "ToString").
 api_none(csharp, "BerOctetString", "GetOctetStream").
 api_none(csharp, "BerOctetString", "GetOctets").
 api_none(csharp, "BerOctetString", "ToAsn1Object").
-api_none(csharp, "BerOctetStringGenerator", "").
-api_none(csharp, "BerOctetStringGenerator", "Close").
 api_none(csharp, "BerOctetStringGenerator", "GetOctetOutputStream").
 api_none(csharp, "BerOctetStringGenerator", "GetRawOutputStream").
 api_none(csharp, "BerOctetStringParser", "GetOctetStream").
 api_none(csharp, "BerOutputStream", "").
-api_none(csharp, "BerOutputStream", "Flush").
-api_none(csharp, "BerOutputStream", "Read").
-api_none(csharp, "BerOutputStream", "ReadByte").
-api_none(csharp, "BerOutputStream", "Seek").
-api_none(csharp, "BerOutputStream", "SetLength").
-api_none(csharp, "BerOutputStream", "Write").
-api_none(csharp, "BerOutputStream", "WriteByte").
 api_none(csharp, "BerSequence", "").
 api_none(csharp, "BerSequence", "FromVector").
 api_none(csharp, "BerSequence", "ToAsn1Object").
-api_none(csharp, "BerSequenceGenerator", "").
-api_none(csharp, "BerSequenceGenerator", "Close").
 api_none(csharp, "BerSequenceGenerator", "GetRawOutputStream").
 api_none(csharp, "BerSet", "").
 api_none(csharp, "BerSet", "FromVector").
-api_none(csharp, "BerSetGenerator", "").
-api_none(csharp, "BerSetGenerator", "Close").
 api_none(csharp, "BerSetGenerator", "GetRawOutputStream").
 api_none(csharp, "BerTaggedObject", "").
 api_none(csharp, "BerTaggedObject", "IsEmpty").
@@ -548,7 +1651,6 @@ api_none(csharp, "BufferedStreamCipher", "GetUpdateOutputSize").
 api_none(csharp, "BulkCipherAlgorithm", "").
 api_none(csharp, "ByteQueue", "").
 api_none(csharp, "ByteQueue", "AddData").
-api_none(csharp, "ByteQueue", "CopyTo").
 api_none(csharp, "ByteQueue", "NextTwoPow").
 api_none(csharp, "ByteQueue", "Read").
 api_none(csharp, "ByteQueue", "ReadFrom").
@@ -579,15 +1681,10 @@ api_none(csharp, "ByteQueueStream", "Write").
 api_none(csharp, "ByteQueueStream", "WriteByte").
 api_none(csharp, "Bytes", "").
 api_none(csharp, "CAKeyUpdAnnContent", "ToAsn1Object").
-api_none(csharp, "CBZip2InputStream", "").
 api_none(csharp, "CBZip2InputStream", "Flush").
-api_none(csharp, "CBZip2InputStream", "Read").
-api_none(csharp, "CBZip2InputStream", "ReadByte").
 api_none(csharp, "CBZip2InputStream", "Seek").
 api_none(csharp, "CBZip2InputStream", "SetLength").
 api_none(csharp, "CBZip2InputStream", "Write").
-api_none(csharp, "CBZip2OutputStream", "").
-api_none(csharp, "CBZip2OutputStream", "Flush").
 api_none(csharp, "CBZip2OutputStream", "Read").
 api_none(csharp, "CBZip2OutputStream", "Seek").
 api_none(csharp, "CBZip2OutputStream", "SetLength").
@@ -724,14 +1821,12 @@ api_none(csharp, "ChannelBinding", "").
 api_none(csharp, "CipherKeyGenerator", "").
 api_none(csharp, "CipherKeyGenerator", "Init").
 api_none(csharp, "CipherStream", "").
-api_none(csharp, "CipherStream", "Flush").
 api_none(csharp, "CipherStream", "Seek").
 api_none(csharp, "CipherStream", "SetLength").
 api_none(csharp, "CipherSuite", "").
 api_none(csharp, "CipherSuite", "IsScsv").
 api_none(csharp, "CipherType", "").
 api_none(csharp, "CipherUtilities", "GetAlgorithmName").
-api_none(csharp, "CipherUtilities", "GetObjectIdentifier").
 api_none(csharp, "ClientAuthenticationType", "").
 api_none(csharp, "ClientCertificateType", "").
 api_none(csharp, "ClientCertificateType", "GetName").
@@ -746,7 +1841,6 @@ api_none(csharp, "CmsAttributes", "").
 api_none(csharp, "CmsAuthenticatedData", "GetRecipientInfos").
 api_none(csharp, "CmsAuthenticatedDataGenerator", "").
 api_none(csharp, "CmsAuthenticatedDataGenerator", "AddRecipientInfoGenerator").
-api_none(csharp, "CmsAuthenticatedDataParser", "Close").
 api_none(csharp, "CmsAuthenticatedDataParser", "GetRecipientInfos").
 api_none(csharp, "CmsAuthenticatedDataStreamGenerator", "").
 api_none(csharp, "CmsAuthenticatedDataStreamGenerator", "AddRecipientInfoGenerator").
@@ -756,15 +1850,12 @@ api_none(csharp, "CmsAuthenticatedGenerator", "").
 api_none(csharp, "CmsAuthenticatedGenerator", "AddRecipientInfoGenerator").
 api_none(csharp, "CmsCompressedDataGenerator", "").
 api_none(csharp, "CmsCompressedDataParser", "").
-api_none(csharp, "CmsCompressedDataParser", "Close").
 api_none(csharp, "CmsCompressedDataStreamGenerator", "").
 api_none(csharp, "CmsCompressedDataStreamGenerator", "SetBufferSize").
 api_none(csharp, "CmsContentEncryptorBuilder", "").
-api_none(csharp, "CmsContentInfoParser", "Close").
 api_none(csharp, "CmsEnvelopedData", "GetRecipientInfos").
 api_none(csharp, "CmsEnvelopedDataGenerator", "").
 api_none(csharp, "CmsEnvelopedDataGenerator", "AddRecipientInfoGenerator").
-api_none(csharp, "CmsEnvelopedDataParser", "Close").
 api_none(csharp, "CmsEnvelopedDataParser", "GetRecipientInfos").
 api_none(csharp, "CmsEnvelopedDataStreamGenerator", "").
 api_none(csharp, "CmsEnvelopedDataStreamGenerator", "AddRecipientInfoGenerator").
@@ -777,18 +1868,15 @@ api_none(csharp, "CmsPbeKey", "GetEncoded").
 api_none(csharp, "CmsPbeKey", "GetSalt").
 api_none(csharp, "CmsProcessableByteArray", "").
 api_none(csharp, "CmsProcessableByteArray", "GetInputStream").
-api_none(csharp, "CmsProcessableByteArray", "Write").
 api_none(csharp, "CmsProcessableFile", "").
 api_none(csharp, "CmsProcessableFile", "GetContent").
 api_none(csharp, "CmsProcessableInputStream", "").
 api_none(csharp, "CmsProcessableInputStream", "GetContent").
 api_none(csharp, "CmsProcessableInputStream", "GetInputStream").
-api_none(csharp, "CmsProcessableInputStream", "Write").
 api_none(csharp, "CmsSignedDataGenerator", "").
 api_none(csharp, "CmsSignedDataGenerator", "AddSignerInfoGenerator").
 api_none(csharp, "CmsSignedDataGenerator", "AddSigners").
 api_none(csharp, "CmsSignedDataGenerator", "GetGeneratedDigests").
-api_none(csharp, "CmsSignedDataParser", "Close").
 api_none(csharp, "CmsSignedDataParser", "GetSignedContent").
 api_none(csharp, "CmsSignedDataStreamGenerator", "").
 api_none(csharp, "CmsSignedDataStreamGenerator", "AddSigners").
@@ -798,7 +1886,6 @@ api_none(csharp, "CmsSignedGenerator", "AddSigners").
 api_none(csharp, "CmsSignedGenerator", "GetGeneratedDigests").
 api_none(csharp, "CmsStreamException", "").
 api_none(csharp, "CmsTypedStream", "").
-api_none(csharp, "CmsTypedStream", "Drain").
 api_none(csharp, "CollectionUtilities", "").
 api_none(csharp, "CollectionUtilities", "AddRange").
 api_none(csharp, "CollectionUtilities", "ReadOnly").
@@ -849,10 +1936,8 @@ api_none(csharp, "CryptoProObjectIdentifiers", "").
 api_none(csharp, "CryptoSignatureAlgorithm", "").
 api_none(csharp, "CtsBlockCipher", "GetOutputSize").
 api_none(csharp, "CtsBlockCipher", "GetUpdateOutputSize").
-api_none(csharp, "CustomNamedCurves", "GetByName").
 api_none(csharp, "CustomNamedCurves", "GetByOid").
 api_none(csharp, "CustomNamedCurves", "GetName").
-api_none(csharp, "CustomNamedCurves", "GetOid").
 api_none(csharp, "DHAgreement", "").
 api_none(csharp, "DHBasicAgreement", "").
 api_none(csharp, "DHBasicAgreement", "GetFieldSize").
@@ -1038,13 +2123,6 @@ api_none(csharp, "DerOctetString", "GetOctets").
 api_none(csharp, "DerOctetString", "ToAsn1Object").
 api_none(csharp, "DerOctetStringParser", "GetOctetStream").
 api_none(csharp, "DerOutputStream", "").
-api_none(csharp, "DerOutputStream", "Flush").
-api_none(csharp, "DerOutputStream", "Read").
-api_none(csharp, "DerOutputStream", "ReadByte").
-api_none(csharp, "DerOutputStream", "Seek").
-api_none(csharp, "DerOutputStream", "SetLength").
-api_none(csharp, "DerOutputStream", "Write").
-api_none(csharp, "DerOutputStream", "WriteByte").
 api_none(csharp, "DerPrintableString", "").
 api_none(csharp, "DerPrintableString", "GetOctets").
 api_none(csharp, "DerPrintableString", "GetString").
@@ -1054,10 +2132,8 @@ api_none(csharp, "DerSequence", "").
 api_none(csharp, "DerSequence", "FromVector").
 api_none(csharp, "DerSequence", "ToAsn1Object").
 api_none(csharp, "DerSequenceGenerator", "").
-api_none(csharp, "DerSequenceGenerator", "Close").
 api_none(csharp, "DerSequenceGenerator", "GetRawOutputStream").
 api_none(csharp, "DerSetGenerator", "").
-api_none(csharp, "DerSetGenerator", "Close").
 api_none(csharp, "DerSetGenerator", "GetRawOutputStream").
 api_none(csharp, "DerStringBase", "ToAsn1Object").
 api_none(csharp, "DerT61String", "").
@@ -1113,13 +2189,9 @@ api_none(csharp, "DigestSink", "Read").
 api_none(csharp, "DigestSink", "Seek").
 api_none(csharp, "DigestSink", "SetLength").
 api_none(csharp, "DigestStream", "").
-api_none(csharp, "DigestStream", "Flush").
 api_none(csharp, "DigestStream", "ReadDigest").
-api_none(csharp, "DigestStream", "Seek").
-api_none(csharp, "DigestStream", "SetLength").
 api_none(csharp, "DigestStream", "WriteDigest").
 api_none(csharp, "DigestUtilities", "GetAlgorithmName").
-api_none(csharp, "DigestUtilities", "GetObjectIdentifier").
 api_none(csharp, "DigitallySigned", "").
 api_none(csharp, "DirectoryString", "").
 api_none(csharp, "DirectoryString", "ToAsn1Object").
@@ -1184,7 +2256,6 @@ api_none(csharp, "ECDHCBasicAgreement", "GetFieldSize").
 api_none(csharp, "ECDHCBasicAgreement", "Init").
 api_none(csharp, "ECDHKekGenerator", "").
 api_none(csharp, "ECDHKekGenerator", "Init").
-api_none(csharp, "ECDHPublicBcpgKey", "").
 api_none(csharp, "ECDHWithKdfBasicAgreement", "").
 api_none(csharp, "ECDHWithKdfBasicAgreement", "GetFieldSize").
 api_none(csharp, "ECDHWithKdfBasicAgreement", "Init").
@@ -1199,7 +2270,6 @@ api_none(csharp, "ECGost3410NamedCurves", "GetOid").
 api_none(csharp, "ECGost3410ParamSetParameters", "ToAsn1Object").
 api_none(csharp, "ECGost3410Parameters", "ValidatePrivateScalar").
 api_none(csharp, "ECGost3410Signer", "").
-api_none(csharp, "ECKeyPairGenerator", "").
 api_none(csharp, "ECMqvBasicAgreement", "").
 api_none(csharp, "ECMqvBasicAgreement", "GetFieldSize").
 api_none(csharp, "ECMqvBasicAgreement", "Init").
@@ -1209,7 +2279,6 @@ api_none(csharp, "ECMqvWithKdfBasicAgreement", "Init").
 api_none(csharp, "ECNRSigner", "").
 api_none(csharp, "ECNamedCurveTable", "").
 api_none(csharp, "ECNamedCurveTable", "GetName").
-api_none(csharp, "ECNamedCurveTable", "GetOid").
 api_none(csharp, "ECNamedDomainParameters", "ValidatePrivateScalar").
 api_none(csharp, "ECPoint", "GetZCoord").
 api_none(csharp, "ECPoint", "GetZCoords").
@@ -1237,7 +2306,6 @@ api_none(csharp, "Ed25519KeyPairGenerator", "Init").
 api_none(csharp, "Ed25519PrivateKeyParameters", "Encode").
 api_none(csharp, "Ed25519PrivateKeyParameters", "Equals").
 api_none(csharp, "Ed25519PrivateKeyParameters", "GetHashCode").
-api_none(csharp, "Ed25519PublicKeyParameters", "").
 api_none(csharp, "Ed25519PublicKeyParameters", "Encode").
 api_none(csharp, "Ed25519PublicKeyParameters", "Equals").
 api_none(csharp, "Ed25519PublicKeyParameters", "GetHashCode").
@@ -1252,7 +2320,6 @@ api_none(csharp, "Ed448KeyPairGenerator", "Init").
 api_none(csharp, "Ed448PrivateKeyParameters", "Encode").
 api_none(csharp, "Ed448PrivateKeyParameters", "Equals").
 api_none(csharp, "Ed448PrivateKeyParameters", "GetHashCode").
-api_none(csharp, "Ed448PublicKeyParameters", "").
 api_none(csharp, "Ed448PublicKeyParameters", "Encode").
 api_none(csharp, "Ed448PublicKeyParameters", "Equals").
 api_none(csharp, "Ed448PublicKeyParameters", "GetHashCode").
@@ -1272,7 +2339,6 @@ api_none(csharp, "ElGamalParametersGenerator", "Init").
 api_none(csharp, "ElGamalPrivateKeyParameters", "").
 api_none(csharp, "ElGamalPublicKeyParameters", "").
 api_none(csharp, "EmbeddedSignature", "").
-api_none(csharp, "EmbeddedSignature", "Encode").
 api_none(csharp, "EmbeddedSignature", "Equals").
 api_none(csharp, "EmbeddedSignature", "GetHashCode").
 api_none(csharp, "EmbeddedSignature", "IsCritical").
@@ -1303,7 +2369,6 @@ api_none(csharp, "EtsiQCObjectIdentifiers", "").
 api_none(csharp, "Evidence", "").
 api_none(csharp, "Evidence", "ToAsn1Object").
 api_none(csharp, "Exportable", "").
-api_none(csharp, "Exportable", "Encode").
 api_none(csharp, "Exportable", "Equals").
 api_none(csharp, "Exportable", "GetHashCode").
 api_none(csharp, "Exportable", "IsCritical").
@@ -1339,20 +2404,12 @@ api_none(csharp, "F2mPoint", "GetZCoords").
 api_none(csharp, "F2mPoint", "IsNormalized").
 api_none(csharp, "F2mPoint", "ToString").
 api_none(csharp, "Features", "").
-api_none(csharp, "Features", "Encode").
 api_none(csharp, "Features", "Equals").
 api_none(csharp, "Features", "GetHashCode").
 api_none(csharp, "Features", "IsCritical").
 api_none(csharp, "Features", "IsLongLength").
 api_none(csharp, "Features", "SupportsFeature").
 api_none(csharp, "FilterStream", "").
-api_none(csharp, "FilterStream", "Flush").
-api_none(csharp, "FilterStream", "Read").
-api_none(csharp, "FilterStream", "ReadByte").
-api_none(csharp, "FilterStream", "Seek").
-api_none(csharp, "FilterStream", "SetLength").
-api_none(csharp, "FilterStream", "Write").
-api_none(csharp, "FilterStream", "WriteByte").
 api_none(csharp, "FiniteFieldDheGroup", "").
 api_none(csharp, "FiniteFieldDheGroup", "IsValid").
 api_none(csharp, "FiniteFields", "").
@@ -1374,10 +2431,8 @@ api_none(csharp, "FpPoint", "").
 api_none(csharp, "FpPoint", "GetZCoords").
 api_none(csharp, "FpPoint", "IsNormalized").
 api_none(csharp, "FpPoint", "ToString").
-api_none(csharp, "GMNamedCurves", "GetByName").
 api_none(csharp, "GMNamedCurves", "GetByOid").
 api_none(csharp, "GMNamedCurves", "GetName").
-api_none(csharp, "GMNamedCurves", "GetOid").
 api_none(csharp, "GMObjectIdentifiers", "").
 api_none(csharp, "GMac", "").
 api_none(csharp, "GMac", "GetMacSize").
@@ -1403,8 +2458,6 @@ api_none(csharp, "GeneralNames", "ToAsn1Object").
 api_none(csharp, "GeneralNames", "ToString").
 api_none(csharp, "GeneralPkiMessage", "ToAsn1Structure").
 api_none(csharp, "GeneralSecurityException", "").
-api_none(csharp, "GeneratorUtilities", "GetKeyGenerator").
-api_none(csharp, "GeneratorUtilities", "GetKeyPairGenerator").
 api_none(csharp, "GenericKey", "").
 api_none(csharp, "GenericSigner", "").
 api_none(csharp, "GlvMultiplier", "").
@@ -1480,7 +2533,6 @@ api_none(csharp, "HashSet", "Contains").
 api_none(csharp, "HashSet", "Remove").
 api_none(csharp, "HashSet", "RemoveAll").
 api_none(csharp, "HeartbeatExtension", "").
-api_none(csharp, "HeartbeatExtension", "Encode").
 api_none(csharp, "HeartbeatMessage", "").
 api_none(csharp, "HeartbeatMessageType", "").
 api_none(csharp, "HeartbeatMessageType", "GetName").
@@ -1490,11 +2542,8 @@ api_none(csharp, "HeartbeatMode", "").
 api_none(csharp, "HeartbeatMode", "GetName").
 api_none(csharp, "HeartbeatMode", "GetText").
 api_none(csharp, "HeartbeatMode", "IsValid").
-api_none(csharp, "Hex", "Decode").
 api_none(csharp, "Hex", "DecodeStrict").
 api_none(csharp, "HexEncoder", "").
-api_none(csharp, "HexEncoder", "Decode").
-api_none(csharp, "HexEncoder", "DecodeString").
 api_none(csharp, "HexTranslator", "").
 api_none(csharp, "HexTranslator", "Decode").
 api_none(csharp, "HexTranslator", "Encode").
@@ -1534,7 +2583,6 @@ api_none(csharp, "IetfAttrSyntax", "GetValues").
 api_none(csharp, "IetfUtilities", "").
 api_none(csharp, "IetfUtilities", "StripInternalSpaces").
 api_none(csharp, "ImageAttrib", "").
-api_none(csharp, "ImageAttrib", "Encode").
 api_none(csharp, "ImageAttrib", "Equals").
 api_none(csharp, "ImageAttrib", "GetData").
 api_none(csharp, "ImageAttrib", "GetImageData").
@@ -1568,7 +2616,6 @@ api_none(csharp, "IsoTrailers", "GetTrailer").
 api_none(csharp, "IsoTrailers", "NoTrailerAvailable").
 api_none(csharp, "IssuerAndSerialNumber", "ToAsn1Object").
 api_none(csharp, "IssuerKeyId", "").
-api_none(csharp, "IssuerKeyId", "Encode").
 api_none(csharp, "IssuerKeyId", "Equals").
 api_none(csharp, "IssuerKeyId", "GetHashCode").
 api_none(csharp, "IssuerKeyId", "IsCritical").
@@ -1621,13 +2668,11 @@ api_none(csharp, "KeyDerivationFunc", "").
 api_none(csharp, "KeyException", "").
 api_none(csharp, "KeyExchangeAlgorithm", "").
 api_none(csharp, "KeyExpirationTime", "").
-api_none(csharp, "KeyExpirationTime", "Encode").
 api_none(csharp, "KeyExpirationTime", "Equals").
 api_none(csharp, "KeyExpirationTime", "GetHashCode").
 api_none(csharp, "KeyExpirationTime", "IsCritical").
 api_none(csharp, "KeyExpirationTime", "IsLongLength").
 api_none(csharp, "KeyFlags", "").
-api_none(csharp, "KeyFlags", "Encode").
 api_none(csharp, "KeyFlags", "Equals").
 api_none(csharp, "KeyFlags", "GetHashCode").
 api_none(csharp, "KeyFlags", "IsCritical").
@@ -1647,13 +2692,6 @@ api_none(csharp, "KeyUsage", "").
 api_none(csharp, "KeyUsage", "ToAsn1Object").
 api_none(csharp, "KisaObjectIdentifiers", "").
 api_none(csharp, "LazyAsn1InputStream", "").
-api_none(csharp, "LazyAsn1InputStream", "Flush").
-api_none(csharp, "LazyAsn1InputStream", "Read").
-api_none(csharp, "LazyAsn1InputStream", "ReadByte").
-api_none(csharp, "LazyAsn1InputStream", "Seek").
-api_none(csharp, "LazyAsn1InputStream", "SetLength").
-api_none(csharp, "LazyAsn1InputStream", "Write").
-api_none(csharp, "LazyAsn1InputStream", "WriteByte").
 api_none(csharp, "LdsSecurityObject", "GetDatagroupHash").
 api_none(csharp, "LdsVersionInfo", "").
 api_none(csharp, "LdsVersionInfo", "GetLdsVersion").
@@ -1692,7 +2730,6 @@ api_none(csharp, "MD4Digest", "GetByteLength").
 api_none(csharp, "MD4Digest", "GetDigestSize").
 api_none(csharp, "MD5Digest", "GetByteLength").
 api_none(csharp, "MD5Digest", "GetDigestSize").
-api_none(csharp, "MPInteger", "Encode").
 api_none(csharp, "MQVuserKeyingMaterial", "").
 api_none(csharp, "MacAlgorithm", "").
 api_none(csharp, "MacAlgorithm", "GetName").
@@ -1704,13 +2741,9 @@ api_none(csharp, "MacSink", "Read").
 api_none(csharp, "MacSink", "Seek").
 api_none(csharp, "MacSink", "SetLength").
 api_none(csharp, "MacStream", "").
-api_none(csharp, "MacStream", "Flush").
 api_none(csharp, "MacStream", "ReadMac").
-api_none(csharp, "MacStream", "Seek").
-api_none(csharp, "MacStream", "SetLength").
 api_none(csharp, "MacStream", "WriteMac").
 api_none(csharp, "MacUtilities", "GetAlgorithmName").
-api_none(csharp, "MarkerPacket", "").
 api_none(csharp, "MaxBytesExceededException", "").
 api_none(csharp, "MaxFragmentLength", "").
 api_none(csharp, "MaxFragmentLength", "IsValid").
@@ -1785,10 +2818,8 @@ api_none(csharp, "NetscapeRevocationUrl", "IsIA5String").
 api_none(csharp, "NetscapeRevocationUrl", "ToAsn1Object").
 api_none(csharp, "NetscapeRevocationUrl", "ToString").
 api_none(csharp, "NewSessionTicket", "").
-api_none(csharp, "NistNamedCurves", "GetByName").
 api_none(csharp, "NistNamedCurves", "GetByOid").
 api_none(csharp, "NistNamedCurves", "GetName").
-api_none(csharp, "NistNamedCurves", "GetOid").
 api_none(csharp, "NoSuchAlgorithmException", "").
 api_none(csharp, "NoSuchStoreException", "").
 api_none(csharp, "NoekeonEngine", "").
@@ -1796,7 +2827,6 @@ api_none(csharp, "NoekeonEngine", "GetBlockSize").
 api_none(csharp, "NoekeonEngine", "ProcessBlock").
 api_none(csharp, "NoekeonEngine", "Reset").
 api_none(csharp, "NonMemoableDigest", "").
-api_none(csharp, "NotationData", "Encode").
 api_none(csharp, "NotationData", "Equals").
 api_none(csharp, "NotationData", "GetHashCode").
 api_none(csharp, "NotationData", "GetNotationName").
@@ -1809,7 +2839,6 @@ api_none(csharp, "NsriObjectIdentifiers", "").
 api_none(csharp, "NttObjectIdentifiers", "").
 api_none(csharp, "NullDigest", "").
 api_none(csharp, "NullDigest", "BlockUpdate").
-api_none(csharp, "NullDigest", "DoFinal").
 api_none(csharp, "NullDigest", "GetByteLength").
 api_none(csharp, "NullDigest", "GetDigestSize").
 api_none(csharp, "NullDigest", "Reset").
@@ -1884,7 +2913,6 @@ api_none(csharp, "Packet", "").
 api_none(csharp, "PaddedBufferedBlockCipher", "GetOutputSize").
 api_none(csharp, "PaddedBufferedBlockCipher", "GetUpdateOutputSize").
 api_none(csharp, "ParallelHash", "GetDigestSize").
-api_none(csharp, "ParameterUtilities", "GetCanonicalAlgorithmName").
 api_none(csharp, "ParametersWithID", "GetID").
 api_none(csharp, "ParametersWithRandom", "GetRandom").
 api_none(csharp, "ParametersWithSBox", "").
@@ -1900,12 +2928,6 @@ api_none(csharp, "PbeParametersGenerator", "Pkcs12PasswordToBytes").
 api_none(csharp, "PbeParametersGenerator", "Pkcs5PasswordToUtf8Bytes").
 api_none(csharp, "PbeS2Parameters", "ToAsn1Object").
 api_none(csharp, "PbeUtilities", "GetEncodingName").
-api_none(csharp, "PbeUtilities", "GetObjectIdentifier").
-api_none(csharp, "PbeUtilities", "IsOpenSsl").
-api_none(csharp, "PbeUtilities", "IsPbeAlgorithm").
-api_none(csharp, "PbeUtilities", "IsPkcs12").
-api_none(csharp, "PbeUtilities", "IsPkcs5Scheme1").
-api_none(csharp, "PbeUtilities", "IsPkcs5Scheme2").
 api_none(csharp, "Pbkdf2Params", "GetSalt").
 api_none(csharp, "PbmParameter", "ToAsn1Object").
 api_none(csharp, "PemException", "").
@@ -1916,16 +2938,12 @@ api_none(csharp, "PemHeader", "GetHashCode").
 api_none(csharp, "PemHeader", "ToString").
 api_none(csharp, "PemObject", "").
 api_none(csharp, "PemObject", "Generate").
-api_none(csharp, "PemReader", "ReadPemObject").
 api_none(csharp, "PemWriter", "").
 api_none(csharp, "PemWriter", "GetOutputSize").
 api_none(csharp, "PersonalData", "").
 api_none(csharp, "Pfx", "").
-api_none(csharp, "PgpCompressedData", "GetDataStream").
 api_none(csharp, "PgpCompressedData", "GetInputStream").
 api_none(csharp, "PgpCompressedDataGenerator", "").
-api_none(csharp, "PgpCompressedDataGenerator", "Close").
-api_none(csharp, "PgpCompressedDataGenerator", "Open").
 api_none(csharp, "PgpDataValidationException", "").
 api_none(csharp, "PgpEncryptedData", "GetInputStream").
 api_none(csharp, "PgpEncryptedData", "IsIntegrityProtected").
@@ -1937,8 +2955,6 @@ api_none(csharp, "PgpKeyValidationException", "").
 api_none(csharp, "PgpLiteralData", "GetDataStream").
 api_none(csharp, "PgpLiteralData", "GetInputStream").
 api_none(csharp, "PgpLiteralDataGenerator", "").
-api_none(csharp, "PgpLiteralDataGenerator", "Close").
-api_none(csharp, "PgpLiteralDataGenerator", "Open").
 api_none(csharp, "PgpObjectFactory", "").
 api_none(csharp, "PgpOnePassSignatureList", "Get").
 api_none(csharp, "PgpPad", "UnpadSessionData").
@@ -1957,18 +2973,10 @@ api_none(csharp, "PgpPublicKeyEncryptedData", "GetInputStream").
 api_none(csharp, "PgpPublicKeyEncryptedData", "IsIntegrityProtected").
 api_none(csharp, "PgpPublicKeyRing", "GetPublicKey").
 api_none(csharp, "PgpPublicKeyRing", "GetPublicKeys").
-api_none(csharp, "PgpPublicKeyRingBundle", "Contains").
-api_none(csharp, "PgpPublicKeyRingBundle", "GetKeyRings").
-api_none(csharp, "PgpPublicKeyRingBundle", "GetPublicKey").
-api_none(csharp, "PgpPublicKeyRingBundle", "GetPublicKeyRing").
 api_none(csharp, "PgpSecretKeyRing", "GetExtraPublicKeys").
 api_none(csharp, "PgpSecretKeyRing", "GetPublicKey").
 api_none(csharp, "PgpSecretKeyRing", "GetSecretKey").
 api_none(csharp, "PgpSecretKeyRing", "GetSecretKeys").
-api_none(csharp, "PgpSecretKeyRingBundle", "Contains").
-api_none(csharp, "PgpSecretKeyRingBundle", "GetKeyRings").
-api_none(csharp, "PgpSecretKeyRingBundle", "GetSecretKey").
-api_none(csharp, "PgpSecretKeyRingBundle", "GetSecretKeyRing").
 api_none(csharp, "PgpSignature", "GetCreationTime").
 api_none(csharp, "PgpSignature", "GetHashedSubPackets").
 api_none(csharp, "PgpSignature", "GetUnhashedSubPackets").
@@ -2018,7 +3026,6 @@ api_none(csharp, "PgpUserAttributeSubpacketVector", "GetSubpacket").
 api_none(csharp, "PgpUserAttributeSubpacketVectorGenerator", "").
 api_none(csharp, "PgpUserAttributeSubpacketVectorGenerator", "Generate").
 api_none(csharp, "PgpUserAttributeSubpacketVectorGenerator", "SetImageAttribute").
-api_none(csharp, "PgpUtilities", "GetDecoderStream").
 api_none(csharp, "PgpUtilities", "GetDigestName").
 api_none(csharp, "PgpUtilities", "GetKeySize").
 api_none(csharp, "PgpUtilities", "GetSignatureName").
@@ -2174,7 +3181,6 @@ api_none(csharp, "PopoPrivKey", "ToAsn1Object").
 api_none(csharp, "PopoSigningKey", "").
 api_none(csharp, "PopoSigningKeyInput", "").
 api_none(csharp, "PreferredAlgorithms", "").
-api_none(csharp, "PreferredAlgorithms", "Encode").
 api_none(csharp, "PreferredAlgorithms", "Equals").
 api_none(csharp, "PreferredAlgorithms", "GetHashCode").
 api_none(csharp, "PreferredAlgorithms", "GetPreferences").
@@ -2184,7 +3190,6 @@ api_none(csharp, "PrfAlgorithm", "").
 api_none(csharp, "PrfAlgorithm", "GetName").
 api_none(csharp, "PrfAlgorithm", "GetText").
 api_none(csharp, "PrimaryUserId", "").
-api_none(csharp, "PrimaryUserId", "Encode").
 api_none(csharp, "PrimaryUserId", "Equals").
 api_none(csharp, "PrimaryUserId", "GetHashCode").
 api_none(csharp, "PrimaryUserId", "IsCritical").
@@ -2311,12 +3316,7 @@ api_none(csharp, "PublicKeyPacket", "GetTime").
 api_none(csharp, "PublicSubkeyPacket", "").
 api_none(csharp, "PublicSubkeyPacket", "GetTime").
 api_none(csharp, "PushbackStream", "").
-api_none(csharp, "PushbackStream", "Flush").
-api_none(csharp, "PushbackStream", "Seek").
-api_none(csharp, "PushbackStream", "SetLength").
 api_none(csharp, "PushbackStream", "Unread").
-api_none(csharp, "PushbackStream", "Write").
-api_none(csharp, "PushbackStream", "WriteByte").
 api_none(csharp, "QCStatement", "").
 api_none(csharp, "RC2Engine", "").
 api_none(csharp, "RC2Engine", "GetBlockSize").
@@ -2375,7 +3375,6 @@ api_none(csharp, "RevReqContent", "").
 api_none(csharp, "RevReqContent", "ToAsn1Object").
 api_none(csharp, "ReversedWindowGenerator", "").
 api_none(csharp, "Revocable", "").
-api_none(csharp, "Revocable", "Encode").
 api_none(csharp, "Revocable", "Equals").
 api_none(csharp, "Revocable", "GetHashCode").
 api_none(csharp, "Revocable", "IsCritical").
@@ -2388,13 +3387,11 @@ api_none(csharp, "RevocationDetailsBuilder", "SetIssuer").
 api_none(csharp, "RevocationDetailsBuilder", "SetPublicKey").
 api_none(csharp, "RevocationDetailsBuilder", "SetSubject").
 api_none(csharp, "RevocationKey", "").
-api_none(csharp, "RevocationKey", "Encode").
 api_none(csharp, "RevocationKey", "Equals").
 api_none(csharp, "RevocationKey", "GetHashCode").
 api_none(csharp, "RevocationKey", "IsCritical").
 api_none(csharp, "RevocationKey", "IsLongLength").
 api_none(csharp, "RevocationReason", "").
-api_none(csharp, "RevocationReason", "Encode").
 api_none(csharp, "RevocationReason", "Equals").
 api_none(csharp, "RevocationReason", "GetHashCode").
 api_none(csharp, "RevocationReason", "IsCritical").
@@ -2440,7 +3437,6 @@ api_none(csharp, "RsaPrivateCrtKeyParameters", "GetHashCode").
 api_none(csharp, "RsaPrivateKeyStructure", "").
 api_none(csharp, "RsaPublicKeyStructure", "").
 api_none(csharp, "S2k", "").
-api_none(csharp, "S2k", "Encode").
 api_none(csharp, "S2k", "GetIterationCount").
 api_none(csharp, "SCrypt", "").
 api_none(csharp, "SM2KeyExchange", "Init").
@@ -2464,10 +3460,8 @@ api_none(csharp, "ScaleXPointMap", "").
 api_none(csharp, "ScaleYNegateXPointMap", "").
 api_none(csharp, "ScaleYPointMap", "").
 api_none(csharp, "ScvpReqRes", "").
-api_none(csharp, "SecNamedCurves", "GetByName").
 api_none(csharp, "SecNamedCurves", "GetByOid").
 api_none(csharp, "SecNamedCurves", "GetName").
-api_none(csharp, "SecNamedCurves", "GetOid").
 api_none(csharp, "SecObjectIdentifiers", "").
 api_none(csharp, "SecretKeyPacket", "GetSecretKeyData").
 api_none(csharp, "SecretSubkeyPacket", "").
@@ -2541,14 +3535,11 @@ api_none(csharp, "SignatureAlgorithm", "GetClientCertificateType").
 api_none(csharp, "SignatureAlgorithm", "GetName").
 api_none(csharp, "SignatureAlgorithm", "GetText").
 api_none(csharp, "SignatureAndHashAlgorithm", "").
-api_none(csharp, "SignatureAndHashAlgorithm", "Encode").
 api_none(csharp, "SignatureAndHashAlgorithm", "Equals").
 api_none(csharp, "SignatureAndHashAlgorithm", "GetHashCode").
 api_none(csharp, "SignatureAndHashAlgorithm", "GetInstance").
-api_none(csharp, "SignatureAndHashAlgorithm", "Parse").
 api_none(csharp, "SignatureAndHashAlgorithm", "ToString").
 api_none(csharp, "SignatureCreationTime", "").
-api_none(csharp, "SignatureCreationTime", "Encode").
 api_none(csharp, "SignatureCreationTime", "Equals").
 api_none(csharp, "SignatureCreationTime", "GetHashCode").
 api_none(csharp, "SignatureCreationTime", "GetTime").
@@ -2556,7 +3547,6 @@ api_none(csharp, "SignatureCreationTime", "IsCritical").
 api_none(csharp, "SignatureCreationTime", "IsLongLength").
 api_none(csharp, "SignatureException", "").
 api_none(csharp, "SignatureExpirationTime", "").
-api_none(csharp, "SignatureExpirationTime", "Encode").
 api_none(csharp, "SignatureExpirationTime", "Equals").
 api_none(csharp, "SignatureExpirationTime", "GetHashCode").
 api_none(csharp, "SignatureExpirationTime", "IsCritical").
@@ -2577,7 +3567,6 @@ api_none(csharp, "SignatureScheme", "GetSignatureAndHashAlgorithm").
 api_none(csharp, "SignatureScheme", "IsECDsa").
 api_none(csharp, "SignatureScheme", "IsPrivate").
 api_none(csharp, "SignatureScheme", "IsRsaPss").
-api_none(csharp, "SignatureSubpacket", "Encode").
 api_none(csharp, "SignatureSubpacket", "Equals").
 api_none(csharp, "SignatureSubpacket", "GetHashCode").
 api_none(csharp, "SignatureSubpacket", "IsCritical").
@@ -2601,20 +3590,15 @@ api_none(csharp, "SignerSink", "Read").
 api_none(csharp, "SignerSink", "Seek").
 api_none(csharp, "SignerSink", "SetLength").
 api_none(csharp, "SignerStream", "").
-api_none(csharp, "SignerStream", "Flush").
 api_none(csharp, "SignerStream", "ReadSigner").
-api_none(csharp, "SignerStream", "Seek").
-api_none(csharp, "SignerStream", "SetLength").
 api_none(csharp, "SignerStream", "WriteSigner").
 api_none(csharp, "SignerUserId", "").
-api_none(csharp, "SignerUserId", "Encode").
 api_none(csharp, "SignerUserId", "Equals").
 api_none(csharp, "SignerUserId", "GetHashCode").
 api_none(csharp, "SignerUserId", "GetId").
 api_none(csharp, "SignerUserId", "IsCritical").
 api_none(csharp, "SignerUserId", "IsLongLength").
 api_none(csharp, "SignerUtilities", "GetEncodingName").
-api_none(csharp, "SignerUtilities", "GetObjectIdentifier").
 api_none(csharp, "SigningCertificateV2", "").
 api_none(csharp, "SimpleAttributeTableGenerator", "").
 api_none(csharp, "SimpleAttributeTableGenerator", "GetAttributes").
@@ -2739,14 +3723,6 @@ api_none(csharp, "SrpTlsServer", "ShouldUseGmtUnixTime").
 api_none(csharp, "SrtpProtectionProfile", "").
 api_none(csharp, "StandardDsaEncoding", "").
 api_none(csharp, "StreamOverflowException", "").
-api_none(csharp, "Streams", "Drain").
-api_none(csharp, "Streams", "PipeAll").
-api_none(csharp, "Streams", "PipeAllLimited").
-api_none(csharp, "Streams", "ReadAll").
-api_none(csharp, "Streams", "ReadAllLimited").
-api_none(csharp, "Streams", "ReadFully").
-api_none(csharp, "Streams", "WriteBufTo").
-api_none(csharp, "Streams", "WriteZeroes").
 api_none(csharp, "Strings", "").
 api_none(csharp, "Strings", "FromAsciiByteArray").
 api_none(csharp, "Strings", "FromByteArray").
@@ -2764,7 +3740,6 @@ api_none(csharp, "SupplementalDataType", "").
 api_none(csharp, "SymmetricEncDataPacket", "").
 api_none(csharp, "SymmetricEncDataPacket", "GetInputStream").
 api_none(csharp, "SymmetricEncIntegrityPacket", "GetInputStream").
-api_none(csharp, "SymmetricKeyEncSessionPacket", "").
 api_none(csharp, "SymmetricKeyEncSessionPacket", "GetSecKeyData").
 api_none(csharp, "Tables1kGcmExponentiator", "").
 api_none(csharp, "Tables1kGcmExponentiator", "Init").
@@ -2793,8 +3768,6 @@ api_none(csharp, "TeaEngine", "ProcessBlock").
 api_none(csharp, "TeaEngine", "Reset").
 api_none(csharp, "TeeInputStream", "").
 api_none(csharp, "TeeInputStream", "Flush").
-api_none(csharp, "TeeInputStream", "Read").
-api_none(csharp, "TeeInputStream", "ReadByte").
 api_none(csharp, "TeeInputStream", "Seek").
 api_none(csharp, "TeeInputStream", "SetLength").
 api_none(csharp, "TeeInputStream", "Write").
@@ -2803,12 +3776,8 @@ api_none(csharp, "TeeOutputStream", "Flush").
 api_none(csharp, "TeeOutputStream", "Read").
 api_none(csharp, "TeeOutputStream", "Seek").
 api_none(csharp, "TeeOutputStream", "SetLength").
-api_none(csharp, "TeeOutputStream", "Write").
-api_none(csharp, "TeeOutputStream", "WriteByte").
-api_none(csharp, "TeleTrusTNamedCurves", "GetByName").
 api_none(csharp, "TeleTrusTNamedCurves", "GetByOid").
 api_none(csharp, "TeleTrusTNamedCurves", "GetName").
-api_none(csharp, "TeleTrusTNamedCurves", "GetOid").
 api_none(csharp, "ThreadedSeedGenerator", "").
 api_none(csharp, "ThreefishEngine", "").
 api_none(csharp, "ThreefishEngine", "GetBlockSize").
@@ -2872,7 +3841,6 @@ api_none(csharp, "TlsDHUtilities", "GetParametersForDHEGroup").
 api_none(csharp, "TlsDHUtilities", "GetStandardGroupForDHParameters").
 api_none(csharp, "TlsDHUtilities", "IsDHCipherSuite").
 api_none(csharp, "TlsDHUtilities", "IsDheCipherSuite").
-api_none(csharp, "TlsDHUtilities", "WriteDHParameters").
 api_none(csharp, "TlsDHanonKeyExchange", "").
 api_none(csharp, "TlsDHanonKeyExchange", "GetClientCertificateTypes").
 api_none(csharp, "TlsDHanonKeyExchange", "Init").
@@ -2914,7 +3882,6 @@ api_none(csharp, "TlsEccUtilities", "IsEccCipherSuite").
 api_none(csharp, "TlsEccUtilities", "IsSupportedNamedCurve").
 api_none(csharp, "TlsEccUtilities", "SerializeECFieldElement").
 api_none(csharp, "TlsEccUtilities", "ValidateECPublicKey").
-api_none(csharp, "TlsEccUtilities", "WriteECParameter").
 api_none(csharp, "TlsEncodeResult", "").
 api_none(csharp, "TlsException", "").
 api_none(csharp, "TlsExtensionsUtilities", "").
@@ -3058,34 +4025,13 @@ api_none(csharp, "TlsUtilities", "IsValidUint48").
 api_none(csharp, "TlsUtilities", "IsValidUint64").
 api_none(csharp, "TlsUtilities", "IsValidUint8").
 api_none(csharp, "TlsUtilities", "IsValidVersionForCipherSuite").
-api_none(csharp, "TlsUtilities", "ReadAllOrNothing").
-api_none(csharp, "TlsUtilities", "ReadFully").
 api_none(csharp, "TlsUtilities", "ReadInt32").
-api_none(csharp, "TlsUtilities", "ReadUint16").
-api_none(csharp, "TlsUtilities", "ReadUint16Array").
-api_none(csharp, "TlsUtilities", "ReadUint24").
-api_none(csharp, "TlsUtilities", "ReadUint32").
-api_none(csharp, "TlsUtilities", "ReadUint48").
-api_none(csharp, "TlsUtilities", "ReadUint8").
-api_none(csharp, "TlsUtilities", "ReadUint8Array").
-api_none(csharp, "TlsUtilities", "ReadVersionRaw").
 api_none(csharp, "TlsUtilities", "VectorOfOne").
-api_none(csharp, "TlsUtilities", "WriteUint16").
-api_none(csharp, "TlsUtilities", "WriteUint16Array").
-api_none(csharp, "TlsUtilities", "WriteUint24").
-api_none(csharp, "TlsUtilities", "WriteUint32").
-api_none(csharp, "TlsUtilities", "WriteUint48").
-api_none(csharp, "TlsUtilities", "WriteUint64").
-api_none(csharp, "TlsUtilities", "WriteUint8").
-api_none(csharp, "TlsUtilities", "WriteUint8Array").
-api_none(csharp, "TlsUtilities", "WriteVersion").
 api_none(csharp, "TnepresEngine", "").
 api_none(csharp, "TnepresEngine", "GetBlockSize").
 api_none(csharp, "TnepresEngine", "Reset").
 api_none(csharp, "TrustAnchor", "ToString").
-api_none(csharp, "TrustPacket", "").
 api_none(csharp, "TrustSignature", "").
-api_none(csharp, "TrustSignature", "Encode").
 api_none(csharp, "TrustSignature", "Equals").
 api_none(csharp, "TrustSignature", "GetHashCode").
 api_none(csharp, "TrustSignature", "IsCritical").
@@ -3140,17 +4086,11 @@ api_none(csharp, "UnsupportedPacketVersionException", "").
 api_none(csharp, "UrlAndHash", "").
 api_none(csharp, "UrlBase64", "").
 api_none(csharp, "UrlBase64Encoder", "").
-api_none(csharp, "UrlBase64Encoder", "Decode").
-api_none(csharp, "UrlBase64Encoder", "DecodeString").
 api_none(csharp, "UseSrtpData", "").
-api_none(csharp, "UserAttributePacket", "").
 api_none(csharp, "UserAttributePacket", "GetSubpackets").
-api_none(csharp, "UserAttributeSubpacket", "Encode").
 api_none(csharp, "UserAttributeSubpacket", "Equals").
 api_none(csharp, "UserAttributeSubpacket", "GetData").
 api_none(csharp, "UserAttributeSubpacketsParser", "").
-api_none(csharp, "UserAttributeSubpacketsParser", "ReadPacket").
-api_none(csharp, "UserIdPacket", "").
 api_none(csharp, "UserIdPacket", "GetId").
 api_none(csharp, "UserMappingType", "").
 api_none(csharp, "V1TbsCertificateGenerator", "").
@@ -3219,13 +4159,6 @@ api_none(csharp, "WhirlpoolDigest", "GetDigestSize").
 api_none(csharp, "WhirlpoolDigest", "Reset").
 api_none(csharp, "WhirlpoolDigest", "Update").
 api_none(csharp, "WrappedGeneratorStream", "").
-api_none(csharp, "WrappedGeneratorStream", "Flush").
-api_none(csharp, "WrappedGeneratorStream", "Read").
-api_none(csharp, "WrappedGeneratorStream", "ReadByte").
-api_none(csharp, "WrappedGeneratorStream", "Seek").
-api_none(csharp, "WrappedGeneratorStream", "SetLength").
-api_none(csharp, "WrappedGeneratorStream", "Write").
-api_none(csharp, "WrappedGeneratorStream", "WriteByte").
 api_none(csharp, "WrapperUtilities", "GetAlgorithmName").
 api_none(csharp, "X25519", "").
 api_none(csharp, "X25519Agreement", "").
@@ -3263,7 +4196,6 @@ api_none(csharp, "X25519KeyPairGenerator", "Init").
 api_none(csharp, "X25519PrivateKeyParameters", "Encode").
 api_none(csharp, "X25519PrivateKeyParameters", "Equals").
 api_none(csharp, "X25519PrivateKeyParameters", "GetHashCode").
-api_none(csharp, "X25519PublicKeyParameters", "").
 api_none(csharp, "X25519PublicKeyParameters", "Encode").
 api_none(csharp, "X25519PublicKeyParameters", "Equals").
 api_none(csharp, "X25519PublicKeyParameters", "GetHashCode").
@@ -3302,7 +4234,6 @@ api_none(csharp, "X448KeyPairGenerator", "Init").
 api_none(csharp, "X448PrivateKeyParameters", "Encode").
 api_none(csharp, "X448PrivateKeyParameters", "Equals").
 api_none(csharp, "X448PrivateKeyParameters", "GetHashCode").
-api_none(csharp, "X448PublicKeyParameters", "").
 api_none(csharp, "X448PublicKeyParameters", "Encode").
 api_none(csharp, "X448PublicKeyParameters", "Equals").
 api_none(csharp, "X448PublicKeyParameters", "GetHashCode").
@@ -3371,10 +4302,8 @@ api_none(csharp, "X923Padding", "Init").
 api_none(csharp, "X923Padding", "PadCount").
 api_none(csharp, "X931SecureRandomBuilder", "SetDateTimeVector").
 api_none(csharp, "X931Signer", "").
-api_none(csharp, "X962NamedCurves", "GetByName").
 api_none(csharp, "X962NamedCurves", "GetByOid").
 api_none(csharp, "X962NamedCurves", "GetName").
-api_none(csharp, "X962NamedCurves", "GetOid").
 api_none(csharp, "X962Parameters", "ToAsn1Object").
 api_none(csharp, "X9ECParameters", "GetSeed").
 api_none(csharp, "X9ECParametersHolder", "").
@@ -3394,12 +4323,10 @@ api_none(csharp, "XteaEngine", "ProcessBlock").
 api_none(csharp, "XteaEngine", "Reset").
 api_none(csharp, "ZDeflaterOutputStream", "").
 api_none(csharp, "ZDeflaterOutputStream", "End").
-api_none(csharp, "ZDeflaterOutputStream", "Flush").
 api_none(csharp, "ZDeflaterOutputStream", "Read").
 api_none(csharp, "ZDeflaterOutputStream", "Seek").
 api_none(csharp, "ZDeflaterOutputStream", "SetLength").
 api_none(csharp, "ZInflaterInputStream", "").
-api_none(csharp, "ZInflaterInputStream", "Flush").
 api_none(csharp, "ZInflaterInputStream", "Seek").
 api_none(csharp, "ZInflaterInputStream", "SetLength").
 api_none(csharp, "ZInflaterInputStream", "Write").
@@ -3411,7 +4338,6 @@ api_none(csharp, "ZInputStream", "SetLength").
 api_none(csharp, "ZInputStream", "Write").
 api_none(csharp, "ZOutputStream", "").
 api_none(csharp, "ZOutputStream", "End").
-api_none(csharp, "ZOutputStream", "Flush").
 api_none(csharp, "ZOutputStream", "Read").
 api_none(csharp, "ZOutputStream", "Seek").
 api_none(csharp, "ZOutputStream", "SetLength").

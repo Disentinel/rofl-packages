@@ -11,12 +11,13 @@ api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", clock).
 api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", disk_read).
 api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", disk_write).
 api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", env_read).
+api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", net_request).
 api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", os_info).
+api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", sleep).
 api_effect(csharp, "DeletedState", "", clock).
 api_effect(csharp, "EnqueuedState", "", clock).
 api_effect(csharp, "EnqueuedState", "SerializeData", os_info).
 api_effect(csharp, "FailedState", "", clock).
-api_effect(csharp, "HtmlHelper", "FormatProperties", os_info).
 api_effect(csharp, "HtmlHelper", "HtmlEncode", os_info).
 api_effect(csharp, "HtmlHelper", "JobId", os_info).
 api_effect(csharp, "HtmlHelper", "JobIdLink", os_info).
@@ -24,7 +25,6 @@ api_effect(csharp, "HtmlHelper", "LocalTime", os_info).
 api_effect(csharp, "HtmlHelper", "MomentTitle", os_info).
 api_effect(csharp, "HtmlHelper", "QueueLabel", os_info).
 api_effect(csharp, "HtmlHelper", "RelativeTime", os_info).
-api_effect(csharp, "HtmlHelper", "ServerId", os_info).
 api_effect(csharp, "HtmlHelper", "StateLabel", os_info).
 api_effect(csharp, "JobHelper", "DeserializeDateTime", clock).
 api_effect(csharp, "JobHelper", "DeserializeDateTime", os_info).

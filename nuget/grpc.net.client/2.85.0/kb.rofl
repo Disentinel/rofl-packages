@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "grpc.net.client", "2.85.0", "https://github.com/grpc/grpc-dotnet a7767e28a2c2f4e89a17e9efb95f75e8a82637d0 nuspec src/Grpc.Net.Client/Grpc.Net.Client.csproj", 59, 41, 20261213).
+pkg_derived(nuget, "grpc.net.client", "2.85.0", "https://github.com/grpc/grpc-dotnet a7767e28a2c2f4e89a17e9efb95f75e8a82637d0 nuspec src/Grpc.Net.Client/Grpc.Net.Client.csproj", 59, 40, 20261213).
 pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client", "GrpcChannel").
 pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client", "GrpcChannelOptions").
 pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "BalancerAddress").
@@ -54,6 +54,7 @@ pkg_open_at(nuget, "grpc.net.client", "2.85.0", "GC", "SuppressFinalize", 2).
 pkg_open_at(nuget, "grpc.net.client", "2.85.0", "GetType", "", 2).
 pkg_open_at(nuget, "grpc.net.client", "2.85.0", "Status", "", 1).
 pkg_open_at(nuget, "grpc.net.client", "2.85.0", "Task", "Run", 2).
+pkg_open_at(nuget, "grpc.net.client", "2.85.0", "string", "Join", 1).
 pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/DnsResolver.cs:202", 1).
 pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/DnsResolver.cs:204", 1).
 pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/LoadBalancer.cs:57", 1).

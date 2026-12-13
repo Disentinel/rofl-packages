@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "castle.core", "5.2.1", "https://github.com/castleproject/Core 4d62205a258dcdf4c14452b37840d6a2d64cf813 nuspec src/Castle.Core/Castle.Core.csproj", 1100, 483, 20261213).
+pkg_derived(nuget, "castle.core", "5.2.1", "https://github.com/castleproject/Core 4d62205a258dcdf4c14452b37840d6a2d64cf813 nuspec src/Castle.Core/Castle.Core.csproj", 1100, 482, 20261213).
 pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "AbstractDictionaryAdapter").
 pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "AbstractDictionaryAdapterVisitor").
 pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "BindingList").
@@ -274,6 +274,7 @@ pkg_open_at(nuget, "castle.core", "5.2.1", "key", "ToString", 1).
 pkg_open_at(nuget, "castle.core", "5.2.1", "object", "GetType", 9).
 pkg_open_at(nuget, "castle.core", "5.2.1", "remove", "ShouldRemove", 1).
 pkg_open_at(nuget, "castle.core", "5.2.1", "string", "Concat", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "string", "Join", 1).
 pkg_open_at(nuget, "castle.core", "5.2.1", "w", "Close", 1).
 pkg_open_at(nuget, "castle.core", "5.2.1", "w", "Flush", 1).
 pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteBase64", 1).

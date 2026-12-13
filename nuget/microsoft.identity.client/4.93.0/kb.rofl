@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "microsoft.identity.client", "4.93.0", "https://github.com/AzureAD/microsoft-authentication-library-for-dotnet d7cbc6fd0a12c136f822bc38db743ba467bc588e nuspec src/client/Microsoft.Identity.Client/Microsoft.Identity.Client.csproj", 515, 268, 20261213).
+pkg_derived(nuget, "microsoft.identity.client", "4.93.0", "https://github.com/AzureAD/microsoft-authentication-library-for-dotnet d7cbc6fd0a12c136f822bc38db743ba467bc588e nuspec src/client/Microsoft.Identity.Client/Microsoft.Identity.Client.csproj", 515, 300, 20261213).
 pkg_type(nuget, "microsoft.identity.client", "4.93.0", "Microsoft/Identity/Client", "AbstractAcquireTokenParameterBuilder").
 pkg_type(nuget, "microsoft.identity.client", "4.93.0", "Microsoft/Identity/Client", "AbstractApplicationBuilder").
 pkg_type(nuget, "microsoft.identity.client", "4.93.0", "Microsoft/Identity/Client", "AbstractClientAppBaseAcquireTokenParameterBuilder").
@@ -153,6 +153,7 @@ pkg_open_at(nuget, "microsoft.identity.client", "4.93.0", "data", "Add", 1).
 pkg_open_at(nuget, "microsoft.identity.client", "4.93.0", "pca", "IsEmbeddedWebViewAvailable", 1).
 pkg_open_at(nuget, "microsoft.identity.client", "4.93.0", "pca", "IsProofOfPossessionSupportedByClient", 1).
 pkg_open_at(nuget, "microsoft.identity.client", "4.93.0", "pca", "IsUserInteractive", 1).
+pkg_open_at(nuget, "microsoft.identity.client", "4.93.0", "string", "Join", 1).
 pkg_open_at(nuget, "microsoft.identity.client", "4.93.0", "v", "Trim", 1).
 pkg_unplaced_at(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/ApiConfig/AbstractAcquireTokenParameterBuilder.cs:300", 16).
 pkg_unplaced_at(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/ApiConfig/AbstractClientAppBaseAcquireTokenParameterBuilder.cs:33", 3).
@@ -241,13 +242,9 @@ pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Iden
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/ApiConfig/GetAuthorizationRequestUrlParameterBuilder.cs:GetAuthorizationRequestUrlParameterBuilder.ExecuteAsync", 1).
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AbstractApplicationBuilder.cs:AbstractApplicationBuilder.WithAuthority", 3).
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AbstractApplicationBuilder.cs:AbstractApplicationBuilder.WithExtraQueryParameters", 3).
-pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AuthorityInfo.cs:AuthorityInfo.AuthorityInfo", 32).
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AuthorityInfo.cs:AuthorityInfo.AuthorityInfoHelper.CreateAuthorityWithTenant", 16).
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AuthorityInfo.cs:AuthorityInfo.FromAadAuthority", 19).
-pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AuthorityInfo.cs:AuthorityInfo.FromAdfsAuthority", 3).
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AuthorityInfo.cs:AuthorityInfo.FromAuthorityUri", 32).
-pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AuthorityInfo.cs:AuthorityInfo.FromB2CAuthority", 3).
-pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/AuthorityInfo.cs:AuthorityInfo.FromGenericAuthority", 2).
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/ConfidentialClientApplicationBuilder.cs:ConfidentialClientApplicationBuilder.BuildConcrete", 1).
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/ConfidentialClientApplicationBuilder.cs:ConfidentialClientApplicationBuilder.WithOidcAuthority", 1).
 pkg_via(nuget, "microsoft.identity.client", "4.93.0", "src/client/Microsoft.Identity.Client/AppConfig/ManagedIdentityApplicationBuilder.cs:ManagedIdentityApplicationBuilder.BuildConcrete", 1).

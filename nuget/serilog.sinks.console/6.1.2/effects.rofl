@@ -3,10 +3,24 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "AnsiConsoleTheme", "Reset", clock).
+api_effect(csharp, "AnsiConsoleTheme", "Reset", disk_write).
+api_effect(csharp, "AnsiConsoleTheme", "Reset", net_request).
+api_effect(csharp, "AnsiConsoleTheme", "Reset", os_info).
+api_effect(csharp, "AnsiConsoleTheme", "Reset", sleep).
+api_effect(csharp, "AnsiConsoleTheme", "Reset", stderr).
+api_effect(csharp, "AnsiConsoleTheme", "Reset", stdout).
+api_effect(csharp, "AnsiConsoleTheme", "Set", clock).
+api_effect(csharp, "AnsiConsoleTheme", "Set", disk_write).
+api_effect(csharp, "AnsiConsoleTheme", "Set", net_request).
+api_effect(csharp, "AnsiConsoleTheme", "Set", os_info).
+api_effect(csharp, "AnsiConsoleTheme", "Set", sleep).
+api_effect(csharp, "AnsiConsoleTheme", "Set", stderr).
+api_effect(csharp, "AnsiConsoleTheme", "Set", stdout).
 api_effect(csharp, "SystemConsoleTheme", "Reset", os_info).
+api_effect(csharp, "SystemConsoleTheme", "Reset", stderr).
+api_effect(csharp, "SystemConsoleTheme", "Reset", stdout).
 api_none(csharp, "AnsiConsoleTheme", "").
-api_none(csharp, "AnsiConsoleTheme", "Reset").
-api_none(csharp, "AnsiConsoleTheme", "Set").
 api_none(csharp, "ConsoleTheme", "").
 api_none(csharp, "SystemConsoleTheme", "").
 api_none(csharp, "SystemConsoleTheme", "Set").

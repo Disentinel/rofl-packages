@@ -3,6 +3,20 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "JsonTextWriter", "Flush", clock).
+api_effect(csharp, "JsonTextWriter", "Flush", disk_write).
+api_effect(csharp, "JsonTextWriter", "Flush", net_request).
+api_effect(csharp, "JsonTextWriter", "Flush", os_info).
+api_effect(csharp, "JsonTextWriter", "Flush", sleep).
+api_effect(csharp, "JsonTextWriter", "Flush", stderr).
+api_effect(csharp, "JsonTextWriter", "Flush", stdout).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", clock).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", disk_write).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", net_request).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", os_info).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", sleep).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", stderr).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", stdout).
 api_none(csharp, "BinaryConverter", "").
 api_none(csharp, "BinaryConverter", "CanConvert").
 api_none(csharp, "BsonObjectId", "").
@@ -149,8 +163,6 @@ api_none(csharp, "JsonSerializer", "").
 api_none(csharp, "JsonSerializerSettings", "").
 api_none(csharp, "JsonStringContract", "").
 api_none(csharp, "JsonTextReader", "HasLineInfo").
-api_none(csharp, "JsonTextWriter", "Flush").
-api_none(csharp, "JsonTextWriter", "WriteRaw").
 api_none(csharp, "JsonValidatingReader", "").
 api_none(csharp, "JsonWriter", "WriteRaw").
 api_none(csharp, "JsonWriterException", "").

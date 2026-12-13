@@ -4,12 +4,19 @@
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
 api_effect(csharp, "RecyclableMemoryStream", "", random).
+api_effect(csharp, "RecyclableMemoryStream", "CopyTo", clock).
+api_effect(csharp, "RecyclableMemoryStream", "CopyTo", disk_write).
+api_effect(csharp, "RecyclableMemoryStream", "CopyTo", net_request).
+api_effect(csharp, "RecyclableMemoryStream", "CopyTo", sleep).
 api_effect(csharp, "RecyclableMemoryStream", "CopyToAsync", clock).
-api_effect(csharp, "RecyclableMemoryStream", "CopyToAsync", os_info).
+api_effect(csharp, "RecyclableMemoryStream", "CopyToAsync", disk_write).
+api_effect(csharp, "RecyclableMemoryStream", "CopyToAsync", net_request).
 api_effect(csharp, "RecyclableMemoryStream", "CopyToAsync", sleep).
-api_none(csharp, "RecyclableMemoryStream", "CopyTo").
+api_effect(csharp, "RecyclableMemoryStream", "WriteTo", clock).
+api_effect(csharp, "RecyclableMemoryStream", "WriteTo", disk_write).
+api_effect(csharp, "RecyclableMemoryStream", "WriteTo", net_request).
+api_effect(csharp, "RecyclableMemoryStream", "WriteTo", sleep).
 api_none(csharp, "RecyclableMemoryStream", "ReadByte").
 api_none(csharp, "RecyclableMemoryStream", "SafeReadByte").
 api_none(csharp, "RecyclableMemoryStream", "Seek").
 api_none(csharp, "RecyclableMemoryStream", "ToString").
-api_none(csharp, "RecyclableMemoryStream", "WriteTo").

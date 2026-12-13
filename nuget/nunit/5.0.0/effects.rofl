@@ -50,12 +50,33 @@ api_effect(csharp, "ExactCountConstraint", "ToString", os_info).
 api_effect(csharp, "ExactTypeConstraint", "ToString", os_info).
 api_effect(csharp, "ExceptionTypeConstraint", "ToString", os_info).
 api_effect(csharp, "FalseConstraint", "ToString", os_info).
+api_effect(csharp, "FileOrDirectoryExistsConstraint", "ApplyTo", disk_meta).
 api_effect(csharp, "FileOrDirectoryExistsConstraint", "ToString", os_info).
 api_effect(csharp, "GreaterThanConstraint", "ToString", os_info).
 api_effect(csharp, "GreaterThanOrEqualConstraint", "ToString", os_info).
 api_effect(csharp, "IndexerConstraint", "ToString", os_info).
 api_effect(csharp, "InstanceOfTypeConstraint", "ToString", os_info).
+api_effect(csharp, "InternalTraceWriter", "Flush", clock).
+api_effect(csharp, "InternalTraceWriter", "Flush", disk_write).
+api_effect(csharp, "InternalTraceWriter", "Flush", net_request).
+api_effect(csharp, "InternalTraceWriter", "Flush", os_info).
+api_effect(csharp, "InternalTraceWriter", "Flush", sleep).
+api_effect(csharp, "InternalTraceWriter", "Flush", stderr).
+api_effect(csharp, "InternalTraceWriter", "Flush", stdout).
+api_effect(csharp, "InternalTraceWriter", "Write", clock).
+api_effect(csharp, "InternalTraceWriter", "Write", disk_write).
+api_effect(csharp, "InternalTraceWriter", "Write", net_request).
+api_effect(csharp, "InternalTraceWriter", "Write", os_info).
+api_effect(csharp, "InternalTraceWriter", "Write", sleep).
+api_effect(csharp, "InternalTraceWriter", "Write", stderr).
+api_effect(csharp, "InternalTraceWriter", "Write", stdout).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", clock).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", disk_write).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", net_request).
 api_effect(csharp, "InternalTraceWriter", "WriteLine", os_info).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", sleep).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", stderr).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", stdout).
 api_effect(csharp, "LessThanConstraint", "ToString", os_info).
 api_effect(csharp, "LessThanOrEqualConstraint", "ToString", os_info).
 api_effect(csharp, "MaxTimeCommand", "", clock).
@@ -96,8 +117,20 @@ api_effect(csharp, "TestCaseResult", "RecordAssertion", sleep).
 api_effect(csharp, "TestCaseResult", "RecordTestCompletion", os_info).
 api_effect(csharp, "TestCaseResult", "RecordTestCompletion", sleep).
 api_effect(csharp, "TestCaseResult", "SetResult", sleep).
+api_effect(csharp, "TestContext", "Write", clock).
+api_effect(csharp, "TestContext", "Write", disk_write).
+api_effect(csharp, "TestContext", "Write", net_request).
 api_effect(csharp, "TestContext", "Write", os_info).
+api_effect(csharp, "TestContext", "Write", sleep).
+api_effect(csharp, "TestContext", "Write", stderr).
+api_effect(csharp, "TestContext", "Write", stdout).
+api_effect(csharp, "TestContext", "WriteLine", clock).
+api_effect(csharp, "TestContext", "WriteLine", disk_write).
+api_effect(csharp, "TestContext", "WriteLine", net_request).
 api_effect(csharp, "TestContext", "WriteLine", os_info).
+api_effect(csharp, "TestContext", "WriteLine", sleep).
+api_effect(csharp, "TestContext", "WriteLine", stderr).
+api_effect(csharp, "TestContext", "WriteLine", stdout).
 api_effect(csharp, "TestResult", "", os_info).
 api_effect(csharp, "TestResult", "RecordAssertion", sleep).
 api_effect(csharp, "TestResult", "RecordTestCompletion", os_info).
@@ -108,15 +141,26 @@ api_effect(csharp, "TestSuiteResult", "RecordAssertion", sleep).
 api_effect(csharp, "TestSuiteResult", "RecordTestCompletion", os_info).
 api_effect(csharp, "TestSuiteResult", "RecordTestCompletion", sleep).
 api_effect(csharp, "TestSuiteResult", "SetResult", sleep).
+api_effect(csharp, "TextCapture", "Write", clock).
+api_effect(csharp, "TextCapture", "Write", disk_write).
+api_effect(csharp, "TextCapture", "Write", net_request).
+api_effect(csharp, "TextCapture", "Write", os_info).
+api_effect(csharp, "TextCapture", "Write", sleep).
+api_effect(csharp, "TextCapture", "Write", stderr).
+api_effect(csharp, "TextCapture", "Write", stdout).
+api_effect(csharp, "TextCapture", "WriteLine", clock).
+api_effect(csharp, "TextCapture", "WriteLine", disk_write).
+api_effect(csharp, "TextCapture", "WriteLine", net_request).
 api_effect(csharp, "TextCapture", "WriteLine", os_info).
+api_effect(csharp, "TextCapture", "WriteLine", sleep).
+api_effect(csharp, "TextCapture", "WriteLine", stderr).
+api_effect(csharp, "TextCapture", "WriteLine", stdout).
 api_effect(csharp, "TheoryResultCommand", "", sleep).
 api_effect(csharp, "ThrowsConstraint", "ToString", os_info).
 api_effect(csharp, "ThrowsExceptionConstraint", "ToString", os_info).
 api_effect(csharp, "ThrowsNothingConstraint", "ToString", os_info).
 api_effect(csharp, "TrueConstraint", "ToString", os_info).
 api_effect(csharp, "TypeConstraint", "ToString", os_info).
-api_effect(csharp, "TypeNameDifferenceResolver", "FullyShortenTypeName", os_info).
-api_effect(csharp, "TypeNameDifferenceResolver", "ReconstructGenericTypeName", os_info).
 api_effect(csharp, "UniqueItemsConstraint", "ToString", os_info).
 api_effect(csharp, "WhiteSpaceConstraint", "ToString", os_info).
 api_effect(csharp, "WorkItem", "WaitForCompletion", clock).
@@ -279,7 +323,6 @@ api_none(csharp, "ExecutionHookMethodsAttribute", "BeforeTestHook").
 api_none(csharp, "ExplicitAttribute", "").
 api_none(csharp, "FalseConstraint", "").
 api_none(csharp, "FileOrDirectoryExistsConstraint", "").
-api_none(csharp, "FileOrDirectoryExistsConstraint", "ApplyTo").
 api_none(csharp, "FixtureLifeCycleAttribute", "").
 api_none(csharp, "FixtureLifeCycleAttribute", "ApplyToTest").
 api_none(csharp, "FrameworkController", "InitializeLifetimeService").
@@ -300,8 +343,6 @@ api_none(csharp, "InstanceOfTypeConstraint", "").
 api_none(csharp, "InsteadOperator", "").
 api_none(csharp, "InsteadOperator", "ApplyOperator").
 api_none(csharp, "InternalTrace", "GetLogger").
-api_none(csharp, "InternalTraceWriter", "Flush").
-api_none(csharp, "InternalTraceWriter", "Write").
 api_none(csharp, "Interval", "").
 api_none(csharp, "InvalidDataSourceException", "").
 api_none(csharp, "InvalidTestFixtureException", "").
@@ -549,7 +590,6 @@ api_none(csharp, "TestSuiteResult", "InitializeLifetimeService").
 api_none(csharp, "TestWorker", "").
 api_none(csharp, "TestWorker", "Cancel").
 api_none(csharp, "TextCapture", "").
-api_none(csharp, "TextCapture", "Write").
 api_none(csharp, "TheoryAttribute", "").
 api_none(csharp, "ThreadUtility", "Abort").
 api_none(csharp, "ThreadUtility", "Delay").
@@ -568,9 +608,7 @@ api_none(csharp, "TypeHelper", "FindPrimaryEnumerableInterfaceGenericTypeArgumen
 api_none(csharp, "TypeHelper", "IsNumeric").
 api_none(csharp, "TypeNameDifferenceResolver", "").
 api_none(csharp, "TypeNameDifferenceResolver", "GetGenericTypeName").
-api_none(csharp, "TypeNameDifferenceResolver", "GetShortenedGenericTypes").
 api_none(csharp, "TypeNameDifferenceResolver", "IsTypeGeneric").
-api_none(csharp, "TypeNameDifferenceResolver", "ShortenTypeNames").
 api_none(csharp, "TypeWrapper", "").
 api_none(csharp, "TypeWrapper", "GetConstructor").
 api_none(csharp, "TypeWrapper", "GetGenericTypeDefinition").

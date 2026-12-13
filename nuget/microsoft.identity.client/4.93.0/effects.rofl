@@ -3,24 +3,50 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
-api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithClaimsFromClient", os_info).
+api_effect(csharp, "AbstractAcquireTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AbstractAcquireTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AbstractClientAppBaseAcquireTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AbstractClientAppBaseAcquireTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilder", "WithB2CAuthority", os_info).
 api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithClaimsFromClient", sleep).
-api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithExtraClientAssertionClaims", os_info).
 api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithExtraClientAssertionClaims", sleep).
-api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithFmiPathForClientAssertion", os_info).
 api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithFmiPathForClientAssertion", sleep).
-api_effect(csharp, "AbstractManagedIdentityAcquireTokenParameterBuilder", "WithExtraQueryParameters", os_info).
 api_effect(csharp, "AbstractManagedIdentityAcquireTokenParameterBuilder", "WithExtraQueryParameters", sleep).
-api_effect(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithExtraQueryParameters", os_info).
+api_effect(csharp, "AbstractPublicClientAcquireTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AbstractPublicClientAcquireTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByIntegratedWindowsAuthParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByIntegratedWindowsAuthParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByRefreshTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByRefreshTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUsernamePasswordParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUsernamePasswordParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenForClientParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenForClientParameterBuilder", "WithB2CAuthority", os_info).
 api_effect(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithExtraQueryParameters", sleep).
 api_effect(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithMtlsProofOfPossession", os_info).
 api_effect(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithRequestOverMtls", os_info).
-api_effect(csharp, "BaseAbstractAcquireTokenParameterBuilder", "WithExtraQueryParameters", os_info).
+api_effect(csharp, "AcquireTokenInteractiveParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenInteractiveParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenSilentParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenSilentParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenWithDeviceCodeParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenWithDeviceCodeParameterBuilder", "WithB2CAuthority", os_info).
 api_effect(csharp, "BaseAbstractAcquireTokenParameterBuilder", "WithExtraQueryParameters", sleep).
-api_effect(csharp, "ConfidentialClientApplicationBuilder", "WithClientAssertion", os_info).
 api_effect(csharp, "ConfidentialClientApplicationBuilder", "WithClientAssertion", sleep).
-api_effect(csharp, "ConfidentialClientApplicationBuilder", "WithClientClaims", os_info).
 api_effect(csharp, "ConfidentialClientApplicationBuilder", "WithClientClaims", sleep).
+api_effect(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "MacMainThreadScheduler", "Instance", sleep).
+api_effect(csharp, "MacMainThreadScheduler", "RunOnMainThreadAsync", sleep).
 api_effect(csharp, "ManagedIdentityPopExtensions", "WithMtlsProofOfPossession", os_info).
 api_effect(csharp, "ManagedIdentityPopExtensions", "WithRequestOverMtls", os_info).
 api_effect(csharp, "TraceTelemetryConfig", "", random).
@@ -198,10 +224,8 @@ api_none(csharp, "KerberosSupplementalTicketManager", "GetKerberosTicketFromWind
 api_none(csharp, "KerberosSupplementalTicketManager", "GetKrbCred").
 api_none(csharp, "KerberosSupplementalTicketManager", "SaveToWindowsTicketCache").
 api_none(csharp, "KnownCloudMetadata", "GetByAuthorityHost").
-api_none(csharp, "MacMainThreadScheduler", "Instance").
 api_none(csharp, "MacMainThreadScheduler", "IsCurrentlyOnMainThread").
 api_none(csharp, "MacMainThreadScheduler", "IsRunning").
-api_none(csharp, "MacMainThreadScheduler", "RunOnMainThreadAsync").
 api_none(csharp, "MacMainThreadScheduler", "Stop").
 api_none(csharp, "ManagedIdentityApplication", "AcquireTokenForManagedIdentity").
 api_none(csharp, "ManagedIdentityApplicationBuilder", "Create").

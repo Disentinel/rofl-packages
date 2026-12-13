@@ -4,6 +4,7 @@
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
 api_effect(csharp, "RuleProperties", "ValidateDescriptionName", os_info).
+api_effect(csharp, "ServiceBusConnectionStringProperties", "Parse", os_info).
 api_effect(csharp, "ServiceBusMessage", "ToString", os_info).
 api_effect(csharp, "ServiceBusReceivedMessage", "ToString", os_info).
 api_none(csharp, "CorrelationRuleFilter", "").

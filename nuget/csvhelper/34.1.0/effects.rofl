@@ -3,7 +3,6 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
-api_effect(csharp, "CsvRecordMember", "ToString", os_info).
 api_none(csharp, "CsvBooleanValuesAttribute", "").
 api_none(csharp, "CsvColumnAttribute", "").
 api_none(csharp, "CsvConstantAttribute", "").

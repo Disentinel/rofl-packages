@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "restsharp", "114.1.0", "https://github.com/restsharp/RestSharp e24f076f217c1397844a2b87e0ba6027804988bb nuspec src/RestSharp/RestSharp.csproj", 259, 99, 20261213).
+pkg_derived(nuget, "restsharp", "114.1.0", "https://github.com/restsharp/RestSharp e24f076f217c1397844a2b87e0ba6027804988bb nuspec src/RestSharp/RestSharp.csproj", 259, 96, 20261213).
 pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "BodyParameter").
 pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "BuildUriExtensions").
 pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "ContentType").
@@ -75,6 +75,7 @@ pkg_open_at(nuget, "restsharp", "114.1.0", "Enum", "GetValues", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "Enum", "IsDefined", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "Enum", "ToObject", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "GetType", "", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "HttpClient", "Dispose", 3).
 pkg_open_at(nuget, "restsharp", "114.1.0", "JsonSerializer", "Serialize", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "ReferenceEquals", "", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "T", "", 1).
@@ -129,6 +130,7 @@ pkg_open_at(nuget, "restsharp", "114.1.0", "request.RemoveParameter", "AddParame
 pkg_open_at(nuget, "restsharp", "114.1.0", "response", "GetException", 2).
 pkg_open_at(nuget, "restsharp", "114.1.0", "serializerConfig", "UseSerializer", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "string", "IsEmpty", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "string", "Join", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "uri", "MergeBaseUrlAndResource", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "v", "ToString", 1).
 pkg_open_at(nuget, "restsharp", "114.1.0", "v.ToString", "GetNameVariants", 1).

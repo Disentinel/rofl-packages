@@ -4,6 +4,11 @@
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
 api_effect(csharp, "AmqpSymbol", "Equals", os_info).
+api_effect(csharp, "BufferListStream", "ReadStream", clock).
+api_effect(csharp, "BufferListStream", "ReadStream", disk_read).
+api_effect(csharp, "BufferListStream", "ReadStream", disk_write).
+api_effect(csharp, "BufferListStream", "ReadStream", net_request).
+api_effect(csharp, "BufferListStream", "ReadStream", sleep).
 api_none(csharp, "Accepted", "").
 api_none(csharp, "Accepted", "ToString").
 api_none(csharp, "Address", "").
@@ -113,7 +118,6 @@ api_none(csharp, "Begin", "").
 api_none(csharp, "Begin", "ToString").
 api_none(csharp, "BufferListStream", "").
 api_none(csharp, "BufferListStream", "Flush").
-api_none(csharp, "BufferListStream", "ReadStream").
 api_none(csharp, "BufferListStream", "SetLength").
 api_none(csharp, "BufferListStream", "Write").
 api_none(csharp, "ByteBuffer", "AddReference").

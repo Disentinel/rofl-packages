@@ -524,6 +524,7 @@ pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "selectExp
 pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "shapedQueryExpression", "UpdateQueryExpression", 1).
 pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "shapedQueryExpression.UpdateQueryExpression", "UpdateShaperExpression", 1).
 pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "sqlExpression", "MakeArrayType", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "string", "Join", 1).
 pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "traversal", "Last", 1).
 pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "type1", "GetType", 1).
 pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "type2", "GetType", 1).
@@ -1262,6 +1263,8 @@ pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG
 pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.NewArray", 1).
 pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.Overlaps", 2).
 pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.Create", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GenerateSchemaFilter", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GenerateTableFilter", 1).
 pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GetCollations", 1).
 pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GetEnums", 1).
 pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GetExtensions", 1).

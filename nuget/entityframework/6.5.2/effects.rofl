@@ -11,9 +11,42 @@ api_effect(csharp, "EntityKeyMember", "ToString", os_info).
 api_effect(csharp, "HierarchyId", "", os_info).
 api_effect(csharp, "HierarchyId", "GetRoot", os_info).
 api_effect(csharp, "HierarchyId", "Parse", os_info).
+api_effect(csharp, "IndentedTextWriter", "Close", clock).
+api_effect(csharp, "IndentedTextWriter", "Close", disk_delete).
+api_effect(csharp, "IndentedTextWriter", "Close", disk_write).
+api_effect(csharp, "IndentedTextWriter", "Close", net_request).
+api_effect(csharp, "IndentedTextWriter", "Close", os_info).
+api_effect(csharp, "IndentedTextWriter", "Close", sleep).
+api_effect(csharp, "IndentedTextWriter", "Close", stderr).
+api_effect(csharp, "IndentedTextWriter", "Close", stdout).
+api_effect(csharp, "IndentedTextWriter", "Flush", clock).
+api_effect(csharp, "IndentedTextWriter", "Flush", disk_write).
+api_effect(csharp, "IndentedTextWriter", "Flush", net_request).
+api_effect(csharp, "IndentedTextWriter", "Flush", os_info).
+api_effect(csharp, "IndentedTextWriter", "Flush", sleep).
+api_effect(csharp, "IndentedTextWriter", "Flush", stderr).
+api_effect(csharp, "IndentedTextWriter", "Flush", stdout).
+api_effect(csharp, "IndentedTextWriter", "Write", clock).
+api_effect(csharp, "IndentedTextWriter", "Write", disk_write).
+api_effect(csharp, "IndentedTextWriter", "Write", net_request).
 api_effect(csharp, "IndentedTextWriter", "Write", os_info).
+api_effect(csharp, "IndentedTextWriter", "Write", sleep).
+api_effect(csharp, "IndentedTextWriter", "Write", stderr).
+api_effect(csharp, "IndentedTextWriter", "Write", stdout).
+api_effect(csharp, "IndentedTextWriter", "WriteLine", clock).
+api_effect(csharp, "IndentedTextWriter", "WriteLine", disk_write).
+api_effect(csharp, "IndentedTextWriter", "WriteLine", net_request).
 api_effect(csharp, "IndentedTextWriter", "WriteLine", os_info).
+api_effect(csharp, "IndentedTextWriter", "WriteLine", sleep).
+api_effect(csharp, "IndentedTextWriter", "WriteLine", stderr).
+api_effect(csharp, "IndentedTextWriter", "WriteLine", stdout).
+api_effect(csharp, "IndentedTextWriter", "WriteLineNoTabs", clock).
+api_effect(csharp, "IndentedTextWriter", "WriteLineNoTabs", disk_write).
+api_effect(csharp, "IndentedTextWriter", "WriteLineNoTabs", net_request).
 api_effect(csharp, "IndentedTextWriter", "WriteLineNoTabs", os_info).
+api_effect(csharp, "IndentedTextWriter", "WriteLineNoTabs", sleep).
+api_effect(csharp, "IndentedTextWriter", "WriteLineNoTabs", stderr).
+api_effect(csharp, "IndentedTextWriter", "WriteLineNoTabs", stdout).
 api_effect(csharp, "ItemCollection", "GetItems", sleep).
 api_effect(csharp, "MappingItemCollection", "GetItems", sleep).
 api_effect(csharp, "MaxLengthAttribute", "FormatErrorMessage", os_info).
@@ -453,9 +486,7 @@ api_none(csharp, "HistoryRow", "").
 api_none(csharp, "IdKeyDiscoveryConvention", "").
 api_none(csharp, "IncludeMetadataConvention", "").
 api_none(csharp, "IndentedTextWriter", "").
-api_none(csharp, "IndentedTextWriter", "Close").
 api_none(csharp, "IndentedTextWriter", "CurrentIndentation").
-api_none(csharp, "IndentedTextWriter", "Flush").
 api_none(csharp, "IndexAnnotationSerializer", "").
 api_none(csharp, "IndexConfiguration", "HasName").
 api_none(csharp, "IndexConfiguration", "IsClustered").

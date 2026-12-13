@@ -4,6 +4,7 @@
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
 api_effect(csharp, "NpgsqlNestedDataReader", "GetOrdinal", os_info).
+api_effect(csharp, "NpgsqlSnakeCaseNameTranslator", "ConvertToSnakeCase", os_info).
 api_effect(csharp, "NpgsqlTsQuery", "Parse", os_info).
 api_effect(csharp, "NpgsqlTsQueryAnd", "Parse", os_info).
 api_effect(csharp, "NpgsqlTsQueryBinOp", "Parse", os_info).
@@ -12,7 +13,6 @@ api_effect(csharp, "NpgsqlTsQueryFollowedBy", "Parse", os_info).
 api_effect(csharp, "NpgsqlTsQueryLexeme", "Parse", os_info).
 api_effect(csharp, "NpgsqlTsQueryNot", "Parse", os_info).
 api_effect(csharp, "NpgsqlTsQueryOr", "Parse", os_info).
-api_effect(csharp, "NpgsqlTsVector", "ToString", os_info).
 api_none(csharp, "BindContext", "").
 api_none(csharp, "BindContext", "CreateUnchecked").
 api_none(csharp, "BufferRequirements", "Combine").
@@ -191,7 +191,6 @@ api_none(csharp, "NpgsqlSlimDataSourceBuilder", "UseRootCertificatesCallback").
 api_none(csharp, "NpgsqlSlimDataSourceBuilder", "UseSslClientAuthenticationOptionsCallback").
 api_none(csharp, "NpgsqlSlimDataSourceBuilder", "UseUserCertificateValidationCallback").
 api_none(csharp, "NpgsqlSnakeCaseNameTranslator", "").
-api_none(csharp, "NpgsqlSnakeCaseNameTranslator", "ConvertToSnakeCase").
 api_none(csharp, "NpgsqlTid", "Deconstruct").
 api_none(csharp, "NpgsqlTid", "Equals").
 api_none(csharp, "NpgsqlTid", "GetHashCode").

@@ -3,14 +3,64 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "CountingQuietTextWriter", "Flush", clock).
+api_effect(csharp, "CountingQuietTextWriter", "Flush", disk_write).
+api_effect(csharp, "CountingQuietTextWriter", "Flush", net_request).
+api_effect(csharp, "CountingQuietTextWriter", "Flush", os_info).
+api_effect(csharp, "CountingQuietTextWriter", "Flush", sleep).
+api_effect(csharp, "CountingQuietTextWriter", "Flush", stderr).
+api_effect(csharp, "CountingQuietTextWriter", "Flush", stdout).
 api_effect(csharp, "LogLog", "", clock).
 api_effect(csharp, "Logger", "GetAppender", sleep).
 api_effect(csharp, "LoggingEvent", "", clock).
+api_effect(csharp, "ProtectCloseTextWriter", "Flush", clock).
+api_effect(csharp, "ProtectCloseTextWriter", "Flush", disk_write).
+api_effect(csharp, "ProtectCloseTextWriter", "Flush", net_request).
+api_effect(csharp, "ProtectCloseTextWriter", "Flush", os_info).
+api_effect(csharp, "ProtectCloseTextWriter", "Flush", sleep).
+api_effect(csharp, "ProtectCloseTextWriter", "Flush", stderr).
+api_effect(csharp, "ProtectCloseTextWriter", "Flush", stdout).
+api_effect(csharp, "ProtectCloseTextWriter", "Write", clock).
+api_effect(csharp, "ProtectCloseTextWriter", "Write", disk_write).
+api_effect(csharp, "ProtectCloseTextWriter", "Write", net_request).
 api_effect(csharp, "ProtectCloseTextWriter", "Write", os_info).
+api_effect(csharp, "ProtectCloseTextWriter", "Write", sleep).
+api_effect(csharp, "ProtectCloseTextWriter", "Write", stderr).
+api_effect(csharp, "ProtectCloseTextWriter", "Write", stdout).
+api_effect(csharp, "QuietTextWriter", "Flush", clock).
+api_effect(csharp, "QuietTextWriter", "Flush", disk_write).
+api_effect(csharp, "QuietTextWriter", "Flush", net_request).
+api_effect(csharp, "QuietTextWriter", "Flush", os_info).
+api_effect(csharp, "QuietTextWriter", "Flush", sleep).
+api_effect(csharp, "QuietTextWriter", "Flush", stderr).
+api_effect(csharp, "QuietTextWriter", "Flush", stdout).
 api_effect(csharp, "ReaderWriterLock", "AcquireReaderLock", sleep).
 api_effect(csharp, "ReaderWriterLock", "AcquireWriterLock", sleep).
+api_effect(csharp, "ReaderWriterLock", "ReleaseReaderLock", sleep).
+api_effect(csharp, "ReaderWriterLock", "ReleaseWriterLock", sleep).
 api_effect(csharp, "RootLogger", "GetAppender", sleep).
+api_effect(csharp, "TextWriterAdapter", "Close", clock).
+api_effect(csharp, "TextWriterAdapter", "Close", disk_delete).
+api_effect(csharp, "TextWriterAdapter", "Close", disk_write).
+api_effect(csharp, "TextWriterAdapter", "Close", net_request).
+api_effect(csharp, "TextWriterAdapter", "Close", os_info).
+api_effect(csharp, "TextWriterAdapter", "Close", sleep).
+api_effect(csharp, "TextWriterAdapter", "Close", stderr).
+api_effect(csharp, "TextWriterAdapter", "Close", stdout).
+api_effect(csharp, "TextWriterAdapter", "Flush", clock).
+api_effect(csharp, "TextWriterAdapter", "Flush", disk_write).
+api_effect(csharp, "TextWriterAdapter", "Flush", net_request).
+api_effect(csharp, "TextWriterAdapter", "Flush", os_info).
+api_effect(csharp, "TextWriterAdapter", "Flush", sleep).
+api_effect(csharp, "TextWriterAdapter", "Flush", stderr).
+api_effect(csharp, "TextWriterAdapter", "Flush", stdout).
+api_effect(csharp, "TextWriterAdapter", "Write", clock).
+api_effect(csharp, "TextWriterAdapter", "Write", disk_write).
+api_effect(csharp, "TextWriterAdapter", "Write", net_request).
 api_effect(csharp, "TextWriterAdapter", "Write", os_info).
+api_effect(csharp, "TextWriterAdapter", "Write", sleep).
+api_effect(csharp, "TextWriterAdapter", "Write", stderr).
+api_effect(csharp, "TextWriterAdapter", "Write", stdout).
 api_effect(csharp, "TimeEvaluator", "IsTriggeringEvent", clock).
 api_effect(csharp, "Transform", "MaskXmlInvalidCharacters", os_info).
 api_none(csharp, "AbsoluteTimeDateFormatter", "").
@@ -65,7 +115,6 @@ api_none(csharp, "ContextPropertiesBase", "").
 api_none(csharp, "ConversionNotSupportedException", "").
 api_none(csharp, "ConverterInfo", "").
 api_none(csharp, "CountingQuietTextWriter", "").
-api_none(csharp, "CountingQuietTextWriter", "Flush").
 api_none(csharp, "CyclicBuffer", "").
 api_none(csharp, "CyclicBuffer", "Clear").
 api_none(csharp, "CyclicBuffer", "PopAll").
@@ -220,8 +269,6 @@ api_none(csharp, "PropertyFilter", "ActivateOptions").
 api_none(csharp, "ProtectCloseTextWriter", "").
 api_none(csharp, "ProtectCloseTextWriter", "Attach").
 api_none(csharp, "ProtectCloseTextWriter", "Close").
-api_none(csharp, "ProtectCloseTextWriter", "Flush").
-api_none(csharp, "QuietTextWriter", "Flush").
 api_none(csharp, "RandomStringPatternConverter", "").
 api_none(csharp, "RandomStringPatternConverter", "SetNext").
 api_none(csharp, "RawLayoutConverter", "").
@@ -236,8 +283,6 @@ api_none(csharp, "ReadOnlyPropertiesDictionary", "ContainsKey").
 api_none(csharp, "ReadOnlyPropertiesDictionary", "Remove").
 api_none(csharp, "ReadOnlyPropertiesDictionary", "TryGetValue").
 api_none(csharp, "ReaderWriterLock", "").
-api_none(csharp, "ReaderWriterLock", "ReleaseReaderLock").
-api_none(csharp, "ReaderWriterLock", "ReleaseWriterLock").
 api_none(csharp, "RemoteSyslogAppender", "ClearFilters").
 api_none(csharp, "RemoteSyslogAppender", "Close").
 api_none(csharp, "RemoteSyslogAppender", "GeneratePriority").
@@ -270,8 +315,6 @@ api_none(csharp, "SystemStringFormat", "").
 api_none(csharp, "TelnetAppender", "").
 api_none(csharp, "TelnetAppender", "ClearFilters").
 api_none(csharp, "TelnetAppender", "Close").
-api_none(csharp, "TextWriterAdapter", "Close").
-api_none(csharp, "TextWriterAdapter", "Flush").
 api_none(csharp, "TextWriterAppender", "").
 api_none(csharp, "TextWriterAppender", "ActivateOptions").
 api_none(csharp, "TextWriterAppender", "ClearFilters").

@@ -3,6 +3,7 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "TelemetryConfiguration", "CreateDefault", sleep).
 api_none(csharp, "AvailabilityTelemetry", "").
 api_none(csharp, "DependencyTelemetry", "").
 api_none(csharp, "EventTelemetry", "").
@@ -19,6 +20,5 @@ api_none(csharp, "TelemetryClient", "").
 api_none(csharp, "TelemetryClient", "IsEnabled").
 api_none(csharp, "TelemetryConfiguration", "").
 api_none(csharp, "TelemetryConfiguration", "ConfigureOpenTelemetryBuilder").
-api_none(csharp, "TelemetryConfiguration", "CreateDefault").
 api_none(csharp, "TelemetryContext", "").
 api_none(csharp, "TraceTelemetry", "").

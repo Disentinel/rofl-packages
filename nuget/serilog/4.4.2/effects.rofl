@@ -3,7 +3,13 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", clock).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", disk_write).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", net_request).
 api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", os_info).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", sleep).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", stderr).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", stdout).
 api_none(csharp, "Alignment", "").
 api_none(csharp, "BatchingOptions", "").
 api_none(csharp, "JsonFormatter", "").

@@ -11,7 +11,8 @@ api_effect(csharp, "FileDataStore", "ClearAsync", disk_meta).
 api_effect(csharp, "FileDataStore", "ClearAsync", disk_write).
 api_effect(csharp, "FileDataStore", "DeleteAsync", disk_delete).
 api_effect(csharp, "FileDataStore", "DeleteAsync", disk_meta).
-api_effect(csharp, "VersionHeaderBuilder", "ToString", os_info).
+api_effect(csharp, "NullDataStore", "GetAsync", sleep).
+api_effect(csharp, "VersionHeaderBuilder", "AppendDotNetEnvironment", sleep).
 api_none(csharp, "BatchRequest", "").
 api_none(csharp, "BatchRequest", "Queue").
 api_none(csharp, "ClientServiceRequest", "").
@@ -21,12 +22,10 @@ api_none(csharp, "MediaDownloader", "").
 api_none(csharp, "NullDataStore", "").
 api_none(csharp, "NullDataStore", "ClearAsync").
 api_none(csharp, "NullDataStore", "DeleteAsync").
-api_none(csharp, "NullDataStore", "GetAsync").
 api_none(csharp, "NullDataStore", "StoreAsync").
 api_none(csharp, "PageStreamer", "").
 api_none(csharp, "ResumableUpload", "GetProgress").
 api_none(csharp, "ResumableUploadOptions", "").
 api_none(csharp, "VersionHeaderBuilder", "").
-api_none(csharp, "VersionHeaderBuilder", "AppendDotNetEnvironment").
 api_none(csharp, "VersionHeaderBuilder", "AppendVersion").
 api_none(csharp, "VersionHeaderBuilder", "Clone").

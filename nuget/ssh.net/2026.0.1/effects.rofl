@@ -3,14 +3,11 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
-api_effect(csharp, "FailureMessage", "ToString", os_info).
 api_effect(csharp, "ForwardedPortRemote", "", dns).
 api_effect(csharp, "SftpFile", "ToString", os_info).
 api_effect(csharp, "SshCommand", "EndExecute", clock).
-api_effect(csharp, "SshCommand", "EndExecute", os_info).
 api_effect(csharp, "SshCommand", "EndExecute", sleep).
 api_effect(csharp, "TaskToAsyncResult", "End", clock).
-api_effect(csharp, "TaskToAsyncResult", "End", os_info).
 api_effect(csharp, "TaskToAsyncResult", "End", sleep).
 api_none(csharp, "Algorithm", "").
 api_none(csharp, "AuthenticationBannerEventArgs", "").
@@ -49,6 +46,7 @@ api_none(csharp, "EcdsaKey", "ToString").
 api_none(csharp, "EndOfWriteRequestInfo", "").
 api_none(csharp, "ExceptionEventArgs", "").
 api_none(csharp, "FailureMessage", "").
+api_none(csharp, "FailureMessage", "ToString").
 api_none(csharp, "ForwardedPortDynamic", "").
 api_none(csharp, "ForwardedPortLocal", "").
 api_none(csharp, "GlobalRequestMessage", "").

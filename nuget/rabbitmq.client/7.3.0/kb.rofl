@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "rabbitmq.client", "7.3.0", "https://github.com/rabbitmq/rabbitmq-dotnet-client 04db999754ef756a370a63633dee2a75bd44d882 nuspec projects/RabbitMQ.Client/RabbitMQ.Client.csproj", 175, 145, 20261213).
+pkg_derived(nuget, "rabbitmq.client", "7.3.0", "https://github.com/rabbitmq/rabbitmq-dotnet-client 04db999754ef756a370a63633dee2a75bd44d882 nuspec projects/RabbitMQ.Client/RabbitMQ.Client.csproj", 175, 149, 20261213).
 pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "AmqpTcpEndpoint").
 pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "AmqpTimestamp").
 pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "AsyncDefaultBasicConsumer").
@@ -92,9 +92,7 @@ pkg_depends(nuget, "rabbitmq.client", "7.3.0", "system.threading.channels").
 pkg_depends(nuget, "rabbitmq.client", "7.3.0", "system.threading.ratelimiting").
 pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "ConcurrencyLimiter", "", 1).
 pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "ConcurrencyLimiter", "GetStatistics", 1).
-pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "NetworkStream", "", 1).
 pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "Socket", "", 2).
-pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "Socket", "Dispose", 1).
 pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "endpoint", "CloneWithSsl", 1).
 pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "inner", "ToString", 1).
 pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/BinaryTableValue.cs:68", 1).
@@ -164,7 +162,6 @@ pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Rea
 pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:97", 1).
 pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:98", 1).
 pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:99", 1).
-pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/TcpClientAdapter.cs:31", 1).
 pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ConnectionFactory.cs:ConnectionFactory.CreateConfig", 1).
 pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ConnectionFactory.cs:ConnectionFactory.CreateConnectionAsync", 1).
 pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:IChannelExtensions.BasicConsumeAsync", 1).
@@ -183,4 +180,3 @@ pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/Connec
 pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/RabbitMQActivitySource.cs:RabbitMQActivitySource.OpenConnection", 1).
 pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/RabbitMQActivitySource.cs:RabbitMQActivitySource.OpenTcpConnection", 2).
 pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/WireFormatting.Read.cs:WireFormatting.ReadDictionary", 1).
-pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/TcpClientAdapter.cs:TcpClientAdapter.Dispose", 1).

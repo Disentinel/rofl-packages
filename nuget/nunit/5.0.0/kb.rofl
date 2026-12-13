@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "nunit", "5.0.0", "https://github.com/nunit/nunit 110e911227972b606241cd5782a7c8a51d2c8f9d tag v5.0.0 src/NUnitFramework/framework/nunit.framework.csproj", 1368, 586, 20261213).
+pkg_derived(nuget, "nunit", "5.0.0", "https://github.com/nunit/nunit 110e911227972b606241cd5782a7c8a51d2c8f9d tag v5.0.0 src/NUnitFramework/framework/nunit.framework.csproj", 1368, 582, 20261213).
 pkg_type(nuget, "nunit", "5.0.0", "NUnit", "FrameworkPackageSettings").
 pkg_type(nuget, "nunit", "5.0.0", "NUnit/Compatibility", "AttributeHelper").
 pkg_type(nuget, "nunit", "5.0.0", "NUnit/Compatibility", "LongLivedMarshalByRefObject").
@@ -350,6 +350,7 @@ pkg_open_at(nuget, "nunit", "5.0.0", "SetUpFixture", "ApplyAttributesToTest", 1)
 pkg_open_at(nuget, "nunit", "5.0.0", "SetUpFixture", "MakeInvalid", 1).
 pkg_open_at(nuget, "nunit", "5.0.0", "SpinWait", "", 2).
 pkg_open_at(nuget, "nunit", "5.0.0", "StreamWriter", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "String", "Join", 1).
 pkg_open_at(nuget, "nunit", "5.0.0", "System", "Assert", 1).
 pkg_open_at(nuget, "nunit", "5.0.0", "System", "Capture", 1).
 pkg_open_at(nuget, "nunit", "5.0.0", "System.Capture", "Throw", 1).
@@ -406,6 +407,7 @@ pkg_open_at(nuget, "nunit", "5.0.0", "parms", "Add", 1).
 pkg_open_at(nuget, "nunit", "5.0.0", "properties", "Select", 2).
 pkg_open_at(nuget, "nunit", "5.0.0", "properties", "ToDictionary", 2).
 pkg_open_at(nuget, "nunit", "5.0.0", "stackTrace", "Contains", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "string", "Join", 3).
 pkg_open_at(nuget, "nunit", "5.0.0", "testFixtureParameters", "DeduceTypeArgumentsFromArguments", 1).
 pkg_open_at(nuget, "nunit", "5.0.0", "type", "CanDeduceTypeArgsFromArgs", 1).
 pkg_open_at(nuget, "nunit", "5.0.0", "type", "FullName", 1).
@@ -1071,8 +1073,12 @@ pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ThreadUt
 pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:TypeHelper.GetDisplayName", 1).
 pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:TypeHelper.GetTypeArgumentsFromArguments", 3).
 pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:TypeHelper.TryGetBestCommonType", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.FullyShortenTypeName", 2).
 pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.GetShortenedGenericParams", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.GetShortenedGenericTypes", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.ReconstructGenericTypeName", 2).
 pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.ResolveTypeNameDifference", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.ShortenTypeNames", 2).
 pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ValueGenerator.cs:ValueGenerator.Create", 1).
 pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ValueGenerator.cs:ValueGenerator.CreateStep", 1).
 pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ValueGenerator.cs:ValueGenerator.GenerateRange", 1).

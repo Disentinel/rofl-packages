@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "mongodb.driver", "3.14.1", "https://github.com/mongodb/mongo-csharp-driver 8d8853da216509e175127e9e91e61f58658df3c9 nuspec src/MongoDB.Driver/MongoDB.Driver.csproj", 2427, 1259, 20261213).
+pkg_derived(nuget, "mongodb.driver", "3.14.1", "https://github.com/mongodb/mongo-csharp-driver 8d8853da216509e175127e9e91e61f58658df3c9 nuspec src/MongoDB.Driver/MongoDB.Driver.csproj", 2427, 1255, 20261213).
 pkg_type(nuget, "mongodb.driver", "3.14.1", "MongoDB/Driver", "AggregateBucketAutoGranularity").
 pkg_type(nuget, "mongodb.driver", "3.14.1", "MongoDB/Driver", "AggregateBucketAutoOptions").
 pkg_type(nuget, "mongodb.driver", "3.14.1", "MongoDB/Driver", "AggregateBucketAutoResult").
@@ -655,6 +655,7 @@ pkg_open_at(nuget, "mongodb.driver", "3.14.1", "s", "With", 2).
 pkg_open_at(nuget, "mongodb.driver", "3.14.1", "s", "WithInternal", 2).
 pkg_open_at(nuget, "mongodb.driver", "3.14.1", "ssl", "With", 2).
 pkg_open_at(nuget, "mongodb.driver", "3.14.1", "stage", "ToJson", 7).
+pkg_open_at(nuget, "mongodb.driver", "3.14.1", "string", "Join", 17).
 pkg_open_at(nuget, "mongodb.driver", "3.14.1", "t", "ToString", 1).
 pkg_open_at(nuget, "mongodb.driver", "3.14.1", "x", "GetParameters", 1).
 pkg_open_at(nuget, "mongodb.driver", "3.14.1", "x", "ToString", 1).
@@ -1662,6 +1663,7 @@ pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoClientSettin
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoClientSettings.cs:MongoClientSettings.ToString", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoCollectionSettings.cs:MongoCollectionSettings.Freeze", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoCollectionSettings.cs:MongoCollectionSettings.GetHashCode", 1).
+pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoCollectionSettings.cs:MongoCollectionSettings.ToString", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoCredential.cs:MongoCredential.CreateRawOidcCredential", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoCredential.cs:MongoCredential.Equals", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoCredential.cs:MongoCredential.FromComponents", 5).
@@ -1669,6 +1671,7 @@ pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoDBRef.cs:Mon
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoDatabase.cs:MongoDatabase.MongoDatabase", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoDatabaseSettings.cs:MongoDatabaseSettings.Freeze", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoDatabaseSettings.cs:MongoDatabaseSettings.GetHashCode", 1).
+pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoDatabaseSettings.cs:MongoDatabaseSettings.ToString", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoIdentity.cs:MongoIdentity.Equals", 6).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoServerAddress.cs:MongoServerAddress.Equals", 1).
 pkg_via(nuget, "mongodb.driver", "3.14.1", "src/MongoDB.Driver/MongoUrl.cs:MongoUrl.Create", 1).

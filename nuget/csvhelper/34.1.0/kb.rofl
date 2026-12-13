@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "csvhelper", "34.1.0", "https://github.com/JoshClose/CsvHelper b4151b6dbafc90de35a3016ba96218ecc4e6f88c nuspec src/CsvHelper/CsvHelper.csproj", 147, 40, 20261213).
+pkg_derived(nuget, "csvhelper", "34.1.0", "https://github.com/JoshClose/CsvHelper b4151b6dbafc90de35a3016ba96218ecc4e6f88c nuspec src/CsvHelper/CsvHelper.csproj", 147, 39, 20261213).
 pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvBooleanValuesAttribute").
 pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvColumnAttribute").
 pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvConstantAttribute").
@@ -48,8 +48,10 @@ pkg_depends(nuget, "csvhelper", "34.1.0", "system.runtime.compilerservices.unsaf
 pkg_open_at(nuget, "csvhelper", "34.1.0", "DataTable", "", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "DbEnumerator", "", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "IFormatProvider", "AsSpan", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "ReadOnlySpan", "IndexOfAny", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "ReferenceEquals", "", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "RuntimeHelpers", "RunModuleConstructor", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "Utf8Formatter", "TryFormat", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "f", "GetType", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "f", "ToString", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "f.ToString", "AsSpan", 1).
@@ -58,6 +60,7 @@ pkg_open_at(nuget, "csvhelper", "34.1.0", "projection", "", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "reader", "Map", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "reader", "TryMap", 1).
 pkg_open_at(nuget, "csvhelper", "34.1.0", "separatorStream", "Attach", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "string", "Join", 1).
 pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:172", 1).
 pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:179", 1).
 pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:238", 1).
@@ -248,6 +251,7 @@ pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/CsvEnum.cs:CsvEnum
 pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/CsvStringPool.cs:CsvStringPool.Get", 1).
 pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/FloatFormatter.cs:FloatFormatter.TryFormat", 1).
 pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/RecordNesting.cs:RecordNesting.Enter", 3).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Polyfills/Extensions.cs:PolyfillExtensions.ContainsAny", 1).
 pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Polyfills/Extensions.cs:PolyfillStaticExtensions.ThrowIf", 2).
 pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Polyfills/MemoryMarshal.cs:MemoryMarshal.GetArrayDataReference", 3).
 pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Polyfills/MemoryMarshal.cs:MemoryMarshal.TryGetArray", 1).

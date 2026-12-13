@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "google.apis.auth", "1.79.0", "https://github.com/googleapis/google-api-dotnet-client bd83c50e3c8ad0cbd3fd737b047b9ab6a83ad714 nuspec Src/Support/Google.Apis.Auth/Google.Apis.Auth.csproj", 208, 64, 20261213).
+pkg_derived(nuget, "google.apis.auth", "1.79.0", "https://github.com/googleapis/google-api-dotnet-client bd83c50e3c8ad0cbd3fd737b047b9ab6a83ad714 nuspec Src/Support/Google.Apis.Auth/Google.Apis.Auth.csproj", 208, 62, 20261213).
 pkg_type(nuget, "google.apis.auth", "1.79.0", "Google/Apis/Auth", "GoogleJsonWebSignature").
 pkg_type(nuget, "google.apis.auth", "1.79.0", "Google/Apis/Auth", "InvalidJwtException").
 pkg_type(nuget, "google.apis.auth", "1.79.0", "Google/Apis/Auth", "JsonWebSignature").
@@ -85,8 +85,8 @@ pkg_open_at(nuget, "google.apis.auth", "1.79.0", "RequestBuilder", "BuildUri", 2
 pkg_open_at(nuget, "google.apis.auth", "1.79.0", "SHA256", "Create", 1).
 pkg_open_at(nuget, "google.apis.auth", "1.79.0", "SHA256.Create", "ComputeHash", 1).
 pkg_open_at(nuget, "google.apis.auth", "1.79.0", "Task", "Run", 2).
-pkg_open_at(nuget, "google.apis.auth", "1.79.0", "UriBuilder", "", 11).
 pkg_open_at(nuget, "google.apis.auth", "1.79.0", "provider", "GetOidcTokenAsync", 1).
+pkg_open_at(nuget, "google.apis.auth", "1.79.0", "string", "Join", 3).
 pkg_open_at(nuget, "google.apis.auth", "1.79.0", "string", "ThrowIfNullOrEmpty", 2).
 pkg_unplaced_at(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/AuthorizationCodeInstalledApp.cs:113", 1).
 pkg_unplaced_at(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/AuthorizationCodeInstalledApp.cs:74", 1).
@@ -166,12 +166,14 @@ pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/CredentialFactory.cs:CredentialFactory.FromStream", 1).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/CredentialFactory.cs:CredentialFactory.FromStreamAsync", 1).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/ExternalAccountCredential.cs:ExternalAccountCredential.RequestStsAccessTokenAsync", 5).
+pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/AuthorizationCodeFlow.cs:AuthorizationCodeFlow.CreateAuthorizationCodeTokenRequest", 3).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/AuthorizationCodeFlow.cs:AuthorizationCodeFlow.DeleteTokenAsync", 5).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/AuthorizationCodeFlow.cs:AuthorizationCodeFlow.ExchangeCodeForTokenAsync", 2).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/AuthorizationCodeFlow.cs:AuthorizationCodeFlow.FetchTokenAsync", 3).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/AuthorizationCodeFlow.cs:AuthorizationCodeFlow.StoreTokenAsync", 3).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/PkceGoogleAuthorizationCodeFlow.cs:PkceGoogleAuthorizationCodeFlow.AddCodeChallenge", 1).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/PkceGoogleAuthorizationCodeFlow.cs:PkceGoogleAuthorizationCodeFlow.CreateAuthorizationCodeRequest", 1).
+pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/PkceGoogleAuthorizationCodeFlow.cs:PkceGoogleAuthorizationCodeFlow.ExchangeCodeForTokenAsync", 1).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/Flows/PkceGoogleAuthorizationCodeFlow.cs:PkceGoogleAuthorizationCodeFlow.GenerateCodeVerifier", 1).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/GoogleAuthConsts.cs:GoogleAuthConsts.StripOAuth2TokenEndpointRecommendedPolicy", 1).
 pkg_via(nuget, "google.apis.auth", "1.79.0", "Src/Support/Google.Apis.Auth/OAuth2/GoogleClientSecrets.cs:GoogleClientSecrets.FromStream", 3).

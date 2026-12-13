@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "stackexchange.redis", "3.5.0", "https://github.com/seredis/StackExchange.Redis cf3ba8078581176aee48bcd0d6900c1fe737e047 nuspec src/StackExchange.Redis/StackExchange.Redis.csproj", 442, 271, 20261213).
+pkg_derived(nuget, "stackexchange.redis", "3.5.0", "https://github.com/seredis/StackExchange.Redis cf3ba8078581176aee48bcd0d6900c1fe737e047 nuspec src/StackExchange.Redis/StackExchange.Redis.csproj", 442, 267, 20261213).
 pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ArrayGrepRequest").
 pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ArrayInfo").
 pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "BacklogPolicy").
@@ -157,7 +157,6 @@ pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "IPEndPoint", "", 2).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "KeyEventPrefix", "IsCS", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "KeySpacePrefix", "IsCS", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "Math", "Pow", 1).
-pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "NetworkStream", "", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ReadOnlySequence", "CopyTo", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ReadOnlySpan", "IndexOf", 6).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ReadOnlySpan", "StartsWith", 1).
@@ -198,6 +197,7 @@ pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "prefixed", "ToInner", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "sentinel", "DisposeAsync", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "sentinel.DisposeAsync", "ForAwait", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "span", "CopyTo", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "string", "Join", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "subscription", "RecycleConnection", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "tunnel", "ToString", 1).
 pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "x", "AsRedisValue", 1).
@@ -374,6 +374,10 @@ pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Dependen
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/EndPointCollection.cs:EndPointCollection.Add", 1).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/EndPointCollection.cs:EndPointCollection.SetDefaultPorts", 1).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.FormatDouble", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.FormatInt64", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.FormatUInt64", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.MeasureInt64", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.MeasureUInt64", 2).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.ParseEndPoint", 2).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.ToString", 7).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.ToStringHostOnly", 1).
@@ -395,6 +399,7 @@ pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/MessageW
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/MessageWriter.cs:MessageWriter.RevertBlockBuffer", 2).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ReadOnlySequenceExtensions.cs:ReadOnlySequenceExtensions.StartsWith", 2).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.AppendAndAdvance", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.AppendDatabase", 2).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.BuildKeySpaceChannel", 6).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.Clone", 1).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.CreateKeyEvent", 2).
@@ -420,6 +425,7 @@ pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisVal
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.Digest", 3).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.Equals", 3).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.FromRaw", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.GetByteCount", 3).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.GetCharCount", 2).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.GetHashCode", 12).
 pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.RawSequence", 2).

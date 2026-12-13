@@ -14,6 +14,8 @@ api_effect(csharp, "DynamicApis", "HandleSubdirectoryRelativeReferences", disk_r
 api_effect(csharp, "EmailFormatValidator", "IsValid", os_info).
 api_effect(csharp, "HostnameFormatValidator", "IsValid", os_info).
 api_effect(csharp, "IpV4FormatValidator", "IsValid", os_info).
+api_effect(csharp, "IpV6FormatValidator", "IsValid", os_info).
+api_effect(csharp, "JsonReferenceResolver", "AddDocumentReference", disk_meta).
 api_effect(csharp, "JsonReferenceResolver", "ResolveFilePath", os_info).
 api_effect(csharp, "TimeFormatValidator", "IsValid", clock).
 api_effect(csharp, "TimeFormatValidator", "IsValid", os_info).
@@ -38,14 +40,12 @@ api_none(csharp, "GuidFormatValidator", "IsValid").
 api_none(csharp, "HostnameFormatValidator", "").
 api_none(csharp, "IpV4FormatValidator", "").
 api_none(csharp, "IpV6FormatValidator", "").
-api_none(csharp, "IpV6FormatValidator", "IsValid").
 api_none(csharp, "JsonExtensionObject", "").
 api_none(csharp, "JsonInheritanceAttribute", "").
 api_none(csharp, "JsonInheritanceConverterAttribute", "").
 api_none(csharp, "JsonReferenceBase", "").
 api_none(csharp, "JsonReferenceExtensions", "FindParentDocument").
 api_none(csharp, "JsonReferenceResolver", "").
-api_none(csharp, "JsonReferenceResolver", "AddDocumentReference").
 api_none(csharp, "JsonReferenceResolver", "CreateJsonReferenceResolverFactory").
 api_none(csharp, "JsonSchema", "CreateJsonSerializerContractResolver").
 api_none(csharp, "JsonSchema", "FindParentDocument").

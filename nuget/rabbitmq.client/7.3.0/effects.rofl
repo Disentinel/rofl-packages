@@ -5,10 +5,20 @@
 -- program writes it, (Type, Method), (Type, "") its construction.
 api_effect(csharp, "AmqpTcpEndpoint", "Parse", os_info).
 api_effect(csharp, "AmqpTcpEndpoint", "ParseMultiple", os_info).
-api_effect(csharp, "BasicCredentialsProvider", "GetCredentialsAsync", os_info).
 api_effect(csharp, "BasicCredentialsProvider", "GetCredentialsAsync", sleep).
 api_effect(csharp, "DefaultEndpointResolver", "All", random).
 api_effect(csharp, "ProtocolVersionMismatchException", "", os_info).
+api_effect(csharp, "TcpClientAdapter", "Close", clock).
+api_effect(csharp, "TcpClientAdapter", "Close", disk_delete).
+api_effect(csharp, "TcpClientAdapter", "Close", net_request).
+api_effect(csharp, "TcpClientAdapter", "Close", sleep).
+api_effect(csharp, "TcpClientAdapter", "ConnectAsync", clock).
+api_effect(csharp, "TcpClientAdapter", "ConnectAsync", net_connect).
+api_effect(csharp, "TcpClientAdapter", "ConnectAsync", sleep).
+api_effect(csharp, "TcpClientAdapter", "Dispose", clock).
+api_effect(csharp, "TcpClientAdapter", "Dispose", disk_delete).
+api_effect(csharp, "TcpClientAdapter", "Dispose", net_request).
+api_effect(csharp, "TcpClientAdapter", "Dispose", sleep).
 api_none(csharp, "AlreadyClosedException", "").
 api_none(csharp, "AmqpTcpEndpoint", "").
 api_none(csharp, "AmqpTcpEndpoint", "Clone").
@@ -144,6 +154,7 @@ api_none(csharp, "SslOption", "").
 api_none(csharp, "SyntaxErrorException", "").
 api_none(csharp, "TcpClientAdapter", "").
 api_none(csharp, "TcpClientAdapter", "GetMatchingHost").
+api_none(csharp, "TcpClientAdapter", "GetStream").
 api_none(csharp, "TopologyRecoveryException", "").
 api_none(csharp, "TopologyRecoveryExceptionHandler", "").
 api_none(csharp, "TopologyRecoveryFilter", "").

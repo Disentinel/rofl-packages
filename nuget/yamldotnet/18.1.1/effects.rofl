@@ -7,6 +7,24 @@ api_effect(csharp, "CamelCaseNamingConvention", "Apply", os_info).
 api_effect(csharp, "CamelCaseNamingConvention", "Reverse", os_info).
 api_effect(csharp, "HyphenatedNamingConvention", "Apply", os_info).
 api_effect(csharp, "HyphenatedNamingConvention", "Reverse", os_info).
+api_effect(csharp, "LookAheadBuffer", "Cache", clock).
+api_effect(csharp, "LookAheadBuffer", "Cache", disk_read).
+api_effect(csharp, "LookAheadBuffer", "Cache", disk_write).
+api_effect(csharp, "LookAheadBuffer", "Cache", net_request).
+api_effect(csharp, "LookAheadBuffer", "Cache", os_info).
+api_effect(csharp, "LookAheadBuffer", "Cache", sleep).
+api_effect(csharp, "LookAheadBuffer", "Cache", stderr).
+api_effect(csharp, "LookAheadBuffer", "Cache", stdin).
+api_effect(csharp, "LookAheadBuffer", "Cache", stdout).
+api_effect(csharp, "LookAheadBuffer", "Peek", clock).
+api_effect(csharp, "LookAheadBuffer", "Peek", disk_read).
+api_effect(csharp, "LookAheadBuffer", "Peek", disk_write).
+api_effect(csharp, "LookAheadBuffer", "Peek", net_request).
+api_effect(csharp, "LookAheadBuffer", "Peek", os_info).
+api_effect(csharp, "LookAheadBuffer", "Peek", sleep).
+api_effect(csharp, "LookAheadBuffer", "Peek", stderr).
+api_effect(csharp, "LookAheadBuffer", "Peek", stdin).
+api_effect(csharp, "LookAheadBuffer", "Peek", stdout).
 api_effect(csharp, "LowerCaseNamingConvention", "Apply", os_info).
 api_effect(csharp, "PascalCaseNamingConvention", "Apply", os_info).
 api_effect(csharp, "PascalCaseNamingConvention", "Reverse", os_info).
@@ -143,8 +161,6 @@ api_none(csharp, "LambdaObjectFactory", "ExecuteOnSerialized").
 api_none(csharp, "LambdaObjectFactory", "ExecuteOnSerializing").
 api_none(csharp, "LibYamlEventStream", "").
 api_none(csharp, "LookAheadBuffer", "").
-api_none(csharp, "LookAheadBuffer", "Cache").
-api_none(csharp, "LookAheadBuffer", "Peek").
 api_none(csharp, "LookAheadBuffer", "Skip").
 api_none(csharp, "LowerCaseNamingConvention", "Reverse").
 api_none(csharp, "MappingEnd", "").

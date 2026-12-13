@@ -6,15 +6,10 @@
 api_effect(csharp, "BitFieldEncoding", "ToString", os_info).
 api_effect(csharp, "BitFieldOffset", "ToString", os_info).
 api_effect(csharp, "ConnectionMultiplexer", "Wait", clock).
-api_effect(csharp, "ConnectionMultiplexer", "Wait", os_info).
 api_effect(csharp, "ConnectionMultiplexer", "Wait", sleep).
 api_effect(csharp, "ConnectionMultiplexer", "WaitAll", clock).
 api_effect(csharp, "ConnectionMultiplexer", "WaitAll", sleep).
 api_effect(csharp, "Expiration", "", os_info).
-api_effect(csharp, "KeyNotification", "GetKeyByteCount", os_info).
-api_effect(csharp, "RedisValue", "GetByteCount", os_info).
-api_effect(csharp, "RedisValue", "GetLongByteCount", os_info).
-api_effect(csharp, "RedisValue", "Length", os_info).
 api_effect(csharp, "SlotRange", "ToString", os_info).
 api_none(csharp, "ArrayGrepRequest", "").
 api_none(csharp, "ArrayGrepRequest", "AddPredicate").

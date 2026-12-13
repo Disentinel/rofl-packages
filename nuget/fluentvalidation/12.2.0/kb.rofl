@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "fluentvalidation", "12.2.0", "https://github.com/JeremySkinner/fluentvalidation 299ef377bde844af7d28b7aa21786a6853f930e3 nuspec src/FluentValidation/FluentValidation.csproj", 246, 120, 20261213).
+pkg_derived(nuget, "fluentvalidation", "12.2.0", "https://github.com/JeremySkinner/fluentvalidation 299ef377bde844af7d28b7aa21786a6853f930e3 nuspec src/FluentValidation/FluentValidation.csproj", 246, 117, 20261213).
 pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "AbstractValidator").
 pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "AssemblyScanner").
 pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "AsyncValidatorInvokedSynchronouslyException").
@@ -91,6 +91,7 @@ pkg_open_at(nuget, "fluentvalidation", "12.2.0", "object", "GetType", 1).
 pkg_open_at(nuget, "fluentvalidation", "12.2.0", "options", "ThrowOnFailures", 6).
 pkg_open_at(nuget, "fluentvalidation", "12.2.0", "propertyExpressions", "Select", 1).
 pkg_open_at(nuget, "fluentvalidation", "12.2.0", "propertyExpressions.Select", "ToArray", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "string", "Join", 4).
 pkg_open_at(nuget, "fluentvalidation", "12.2.0", "x", "Contains", 1).
 pkg_open_at(nuget, "fluentvalidation", "12.2.0", "x", "GetDisplayName", 1).
 pkg_open_at(nuget, "fluentvalidation", "12.2.0", "x", "GetExportedTypes", 1).
@@ -241,9 +242,11 @@ pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/Memb
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/MessageFormatter.cs:MessageFormatter.BuildMessage", 2).
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyChain.cs:PropertyChain.BuildPropertyPath", 2).
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyChain.cs:PropertyChain.PropertyChain", 3).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyChain.cs:PropertyChain.ToString", 1).
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyRule.cs:PropertyRule.Create", 2).
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RuleComponent.cs:RuleComponent.GetErrorMessage", 1).
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/TrackingCollection.cs:TrackingCollection.Add", 6).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Results/ValidationResult.cs:ValidationResult.ToString", 2).
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/TestValidationResult.cs:TestValidationResult.ShouldHaveValidationError", 1).
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.BuildErrorMessage", 2).
 pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.GetDependentRules", 1).

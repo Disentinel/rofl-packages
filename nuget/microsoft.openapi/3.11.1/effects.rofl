@@ -3,23 +3,106 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
-api_effect(csharp, "JsonPointer", "ToString", os_info).
+api_effect(csharp, "JsonNullSentinel", "IsJsonNullSentinel", clock).
+api_effect(csharp, "JsonNullSentinel", "IsJsonNullSentinel", disk_write).
+api_effect(csharp, "JsonNullSentinel", "IsJsonNullSentinel", net_request).
+api_effect(csharp, "JsonNullSentinel", "IsJsonNullSentinel", os_info).
+api_effect(csharp, "JsonNullSentinel", "IsJsonNullSentinel", sleep).
+api_effect(csharp, "JsonNullSentinel", "IsJsonNullSentinel", stderr).
+api_effect(csharp, "JsonNullSentinel", "IsJsonNullSentinel", stdout).
+api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", clock).
+api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", disk_write).
+api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", net_request).
 api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", os_info).
 api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", sleep).
+api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", stderr).
+api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", stdout).
 api_effect(csharp, "OpenApiValidator", "Enter", os_info).
 api_effect(csharp, "OpenApiVisitorBase", "Enter", os_info).
+api_effect(csharp, "OpenApiWriterBase", "FlushAsync", clock).
+api_effect(csharp, "OpenApiWriterBase", "FlushAsync", disk_write).
+api_effect(csharp, "OpenApiWriterBase", "FlushAsync", net_request).
 api_effect(csharp, "OpenApiWriterBase", "FlushAsync", os_info).
 api_effect(csharp, "OpenApiWriterBase", "FlushAsync", sleep).
+api_effect(csharp, "OpenApiWriterBase", "FlushAsync", stderr).
+api_effect(csharp, "OpenApiWriterBase", "FlushAsync", stdout).
+api_effect(csharp, "OpenApiWriterBase", "WriteIndentation", clock).
+api_effect(csharp, "OpenApiWriterBase", "WriteIndentation", disk_write).
+api_effect(csharp, "OpenApiWriterBase", "WriteIndentation", net_request).
+api_effect(csharp, "OpenApiWriterBase", "WriteIndentation", os_info).
+api_effect(csharp, "OpenApiWriterBase", "WriteIndentation", sleep).
+api_effect(csharp, "OpenApiWriterBase", "WriteIndentation", stderr).
+api_effect(csharp, "OpenApiWriterBase", "WriteIndentation", stdout).
+api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", clock).
+api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", net_request).
 api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", os_info).
 api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", stdout).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndArray", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndArray", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndArray", net_request).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndArray", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndArray", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndArray", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndArray", stdout).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndObject", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndObject", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndObject", net_request).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndObject", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndObject", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndObject", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WriteEndObject", stdout).
+api_effect(csharp, "OpenApiYamlWriter", "WriteIndentation", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteIndentation", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WriteIndentation", net_request).
+api_effect(csharp, "OpenApiYamlWriter", "WriteIndentation", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteIndentation", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteIndentation", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WriteIndentation", stdout).
+api_effect(csharp, "OpenApiYamlWriter", "WriteNull", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteNull", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WriteNull", net_request).
 api_effect(csharp, "OpenApiYamlWriter", "WriteNull", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteNull", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteNull", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WriteNull", stdout).
 api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", net_request).
 api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", stdout).
+api_effect(csharp, "OpenApiYamlWriter", "WriteRaw", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteRaw", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WriteRaw", net_request).
 api_effect(csharp, "OpenApiYamlWriter", "WriteRaw", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteRaw", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteRaw", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WriteRaw", stdout).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartArray", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartArray", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartArray", net_request).
 api_effect(csharp, "OpenApiYamlWriter", "WriteStartArray", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartArray", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartArray", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartArray", stdout).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartObject", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartObject", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartObject", net_request).
 api_effect(csharp, "OpenApiYamlWriter", "WriteStartObject", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartObject", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartObject", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartObject", stdout).
 api_effect(csharp, "OpenApiYamlWriter", "WriteValue", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteValue", disk_write).
+api_effect(csharp, "OpenApiYamlWriter", "WriteValue", net_request).
 api_effect(csharp, "OpenApiYamlWriter", "WriteValue", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteValue", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteValue", stderr).
+api_effect(csharp, "OpenApiYamlWriter", "WriteValue", stdout).
 api_effect(csharp, "OperationSearch", "Enter", os_info).
 api_none(csharp, "BodyExpression", "GetHashCode").
 api_none(csharp, "BodyExpression", "ToString").
@@ -33,7 +116,6 @@ api_none(csharp, "HeaderExpression", "").
 api_none(csharp, "HeaderExpression", "GetHashCode").
 api_none(csharp, "HeaderExpression", "ToString").
 api_none(csharp, "JsonNodeExtension", "").
-api_none(csharp, "JsonNullSentinel", "IsJsonNullSentinel").
 api_none(csharp, "JsonPointer", "").
 api_none(csharp, "JsonSchemaReference", "").
 api_none(csharp, "MethodExpression", "").
@@ -169,16 +251,12 @@ api_none(csharp, "OpenApiWorkspace", "GetDocumentId").
 api_none(csharp, "OpenApiWorkspace", "ResolveReference").
 api_none(csharp, "OpenApiWriterBase", "DecreaseIndentation").
 api_none(csharp, "OpenApiWriterBase", "IncreaseIndentation").
-api_none(csharp, "OpenApiWriterBase", "WriteIndentation").
 api_none(csharp, "OpenApiWriterException", "").
 api_none(csharp, "OpenApiWriterSettings", "").
 api_none(csharp, "OpenApiXml", "").
 api_none(csharp, "OpenApiYamlWriter", "").
 api_none(csharp, "OpenApiYamlWriter", "DecreaseIndentation").
 api_none(csharp, "OpenApiYamlWriter", "IncreaseIndentation").
-api_none(csharp, "OpenApiYamlWriter", "WriteEndArray").
-api_none(csharp, "OpenApiYamlWriter", "WriteEndObject").
-api_none(csharp, "OpenApiYamlWriter", "WriteIndentation").
 api_none(csharp, "OperationSearch", "").
 api_none(csharp, "OperationSearch", "Exit").
 api_none(csharp, "ParsingContext", "").

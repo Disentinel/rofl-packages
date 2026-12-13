@@ -3,10 +3,7 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
 -- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
 -- program writes it, (Type, Method), (Type, "") its construction.
-api_effect(csharp, "PropertyChain", "ToString", os_info).
 api_effect(csharp, "TestValidationResult", "ShouldNotHaveAnyValidationErrors", os_info).
-api_effect(csharp, "TestValidationResult", "ToString", os_info).
-api_effect(csharp, "ValidationResult", "ToString", os_info).
 api_none(csharp, "AbstractComparisonValidator", "GetComparisonValue").
 api_none(csharp, "AbstractValidator", "CreateDescriptor").
 api_none(csharp, "AbstractValidator", "GetEnumerator").

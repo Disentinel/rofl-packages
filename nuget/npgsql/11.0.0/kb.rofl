@@ -7,7 +7,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
 -- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
-pkg_derived(nuget, "npgsql", "11.0.0", "https://github.com/npgsql/npgsql 4d174200ed48e3e3ab16419dbf84dd655da59de6 nuspec src/Npgsql/Npgsql.csproj", 618, 300, 20261213).
+pkg_derived(nuget, "npgsql", "11.0.0", "https://github.com/npgsql/npgsql 4d174200ed48e3e3ab16419dbf84dd655da59de6 nuspec src/Npgsql/Npgsql.csproj", 618, 299, 20261213).
 pkg_type(nuget, "npgsql", "11.0.0", "Microsoft/Extensions/DependencyInjection", "NpgsqlServiceCollectionExtensions").
 pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlBatch").
 pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlBatchCommand").
@@ -216,6 +216,7 @@ pkg_open_at(nuget, "npgsql", "11.0.0", "pred", "", 1).
 pkg_open_at(nuget, "npgsql", "11.0.0", "providerT", "GetForValue", 1).
 pkg_open_at(nuget, "npgsql", "11.0.0", "query", "Equals", 2).
 pkg_open_at(nuget, "npgsql", "11.0.0", "string", "Concat", 4).
+pkg_open_at(nuget, "npgsql", "11.0.0", "string", "Join", 1).
 pkg_open_at(nuget, "npgsql", "11.0.0", "value", "Equals", 1).
 pkg_open_at(nuget, "npgsql", "11.0.0", "void", "GetAwaiter", 1).
 pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Converters/CastingConverter.cs:22", 1).
