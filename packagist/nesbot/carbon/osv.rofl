@@ -1,0 +1,15 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "nesbot/carbon", "3.15.2", 3, 20261213).
+advisory(packagist, "nesbot/carbon", "GHSA-2v85-79j8-g549", moderate, "Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string").
+advisory_alias("GHSA-2v85-79j8-g549", "CVE-2026-141398").
+advisory_range("GHSA-2v85-79j8-g549", "nesbot/carbon", "2.0.0", "3.15.2").
+advisory(packagist, "nesbot/carbon", "GHSA-5m4p-gmwq-gpww", moderate, "Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string)").
+advisory_alias("GHSA-5m4p-gmwq-gpww", "CVE-2026-140253").
+advisory_range("GHSA-5m4p-gmwq-gpww", "nesbot/carbon", "1.25.0", "3.15.2").
+advisory(packagist, "nesbot/carbon", "GHSA-j3f9-p6hm-5w6q", moderate, "Carbon has an arbitrary file include via unvalidated input passed to Carbon::setLocale").
+advisory_alias("GHSA-j3f9-p6hm-5w6q", "CVE-2025-22145").
+advisory_range("GHSA-j3f9-p6hm-5w6q", "nesbot/carbon", "3.0.0", "3.8.4").
+advisory_range("GHSA-j3f9-p6hm-5w6q", "nesbot/carbon", "0", "2.72.6").

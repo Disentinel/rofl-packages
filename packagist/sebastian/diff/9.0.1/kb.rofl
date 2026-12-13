@@ -1,0 +1,24 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read sebastian/diff 9.0.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "sebastian/diff", "9.0.1", "sebastian/diff 9.0.1 a2df6626c1baf31d5a88674882a3072f151b5a26", 33, 27, 20261213).
+pkg_module(packagist, "sebastian/diff", "9.0.1", "SebastianBergmann/Diff").
+pkg_module(packagist, "sebastian/diff", "9.0.1", "SebastianBergmann/Diff/Output").
+pkg_unplaced_at(packagist, "sebastian/diff", "9.0.1", "src/Differ.php:51", 1).
+pkg_unplaced_at(packagist, "sebastian/diff", "9.0.1", "src/Exception/ConfigurationException.php:21", 1).
+pkg_unplaced_at(packagist, "sebastian/diff", "9.0.1", "src/Exception/NoMiddleSnakeFoundException.php:21", 1).
+pkg_via(packagist, "sebastian/diff", "9.0.1", "src/Differ.php:Differ.diffToArray", 1).
+pkg_via(packagist, "sebastian/diff", "9.0.1", "src/Differ.php:Differ.getArrayDiffParted", 1).
+pkg_via(packagist, "sebastian/diff", "9.0.1", "src/Exception/ConfigurationException.php:ConfigurationException.__construct", 1).
+pkg_via(packagist, "sebastian/diff", "9.0.1", "src/MyersDiff.php:MyersDiff.calculate", 1).
+pkg_via(packagist, "sebastian/diff", "9.0.1", "src/MyersDiff.php:MyersDiff.diffRange", 1).
+pkg_via(packagist, "sebastian/diff", "9.0.1", "src/Output/StrictUnifiedDiffOutputBuilder.php:StrictUnifiedDiffOutputBuilder.__construct", 1).
+pkg_via(packagist, "sebastian/diff", "9.0.1", "src/Output/StrictUnifiedDiffOutputBuilder.php:StrictUnifiedDiffOutputBuilder.assertString", 1).
+pkg_via(packagist, "sebastian/diff", "9.0.1", "src/Output/StrictUnifiedDiffOutputBuilder.php:StrictUnifiedDiffOutputBuilder.assertStringOrNull", 1).

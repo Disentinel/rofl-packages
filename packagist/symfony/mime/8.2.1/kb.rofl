@@ -1,0 +1,186 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/mime 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/mime", "8.2.1", "symfony/mime v8.2.1 aac301a6dec12979b3165fa7586059c6e664d2a0", 642, 337, 20261213).
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/DependencyInjection/Loader/Configurator").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime/Crypto").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime/DependencyInjection").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime/Encoder").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime/Exception").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime/Header").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime/HtmlToTextConverter").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime/Part").
+pkg_module(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime/Part/Multipart").
+pkg_namespace(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Mime").
+pkg_depends(packagist, "symfony/mime", "8.2.1", "symfony/polyfill-intl-idn").
+pkg_depends(packagist, "symfony/mime", "8.2.1", "symfony/polyfill-mbstring").
+pkg_derived_with(packagist, "symfony/mime", "8.2.1", "symfony/polyfill-intl-idn/1.43.0/effects.rofl").
+pkg_derived_with(packagist, "symfony/mime", "8.2.1", "symfony/polyfill-mbstring/1.44.1/effects.rofl").
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "ContainerBuilder", "addCompilerPass", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "ContainerBuilder", "findDefinition", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "ContainerBuilder", "findTaggedServiceIds", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "ContainerBuilder", "has", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "ContainerBuilder", "registerForAutoconfiguration", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "ContainerConfigurator", "import", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "ContainerConfigurator", "services", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Clock.Clock", "get", 3).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "Symfony/Component/Clock.Clock.get", "now", 3).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "fopen", "valid", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "idn_to_ascii", "", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "service", "", 1).
+pkg_open_at(packagist, "symfony/mime", "8.2.1", "static", "addParameterizedHeader", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Address.php:88", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "DependencyInjection/AddMimeTypeGuesserPass.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "DraftEmail.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "DraftEmail.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "DraftEmail.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Exception/ExceptionInterface.php:17", 6).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:155", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:170", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:171", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:174", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:229", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:245", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:262", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:263", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:272", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:281", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:283", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:298", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:315", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:69", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/IdentificationHeader.php:102", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/MailboxListHeader.php:123", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/MailboxListHeader.php:161", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Header/MailboxListHeader.php:163", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "HtmlToTextConverter/LeagueHtmlToMarkdownConverter.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:102", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:128", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:132", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:142", 3).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:144", 3).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:152", 3).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:77", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:78", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:81", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:84", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:85", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:88", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:89", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:93", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:94", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:97", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Message.php:98", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "MessageConverter.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "MimeBundle.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "MimeBundle.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "MimeBundle.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "MimeTypes.php:102", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "MimeTypes.php:119", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "MimeTypes.php:123", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/AbstractMultipartPart.php:59", 8).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/AbstractMultipartPart.php:71", 8).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/AbstractMultipartPart.php:81", 8).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:41", 18).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:55", 6).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:62", 18).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:69", 18).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:74", 7).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/DataPart.php:32", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/DataPart.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/File.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/MessagePart.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/MessagePart.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/MessagePart.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/SMimePart.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/SMimePart.php:78", 1).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:126", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:146", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:152", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:157", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:162", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:164", 2).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:217", 3).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:221", 3).
+pkg_unplaced_at(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:54", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Address.php:Address.getEncodedAddress", 3).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/DkimSigner.php:DkimSigner.hashBody", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/PgpEncrypter.php:PgpEncrypter.resolveHiddenRecipients", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/PgpProcess.php:PgpProcess.checkRecipientKey", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/PgpProcess.php:PgpProcess.encrypt", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/PgpProcess.php:PgpProcess.execute", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/PgpProcess.php:PgpProcess.sign", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/PgpProcess.php:PgpProcess.storeKey", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/PgpSigner.php:PgpSigner.attachPublicKey", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Crypto/SMime.php:SMime.convertMessageToSMimePart", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Email.php:Email.addListAddressHeaderBody", 10).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Email.php:Email.ensureBodyValid", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Email.php:Email.generateBody", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Email.php:Email.getBody", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Email.php:Email.setHeaderBody", 10).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Email.php:Email.setListAddressHeaderBody", 10).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/AbstractHeader.php:AbstractHeader.createPhrase", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/AbstractHeader.php:AbstractHeader.encodeWords", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/AbstractHeader.php:AbstractHeader.toString", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/AbstractHeader.php:AbstractHeader.toTokens", 8).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.__construct", 14).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.add", 9).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.addParameterizedHeader", 23).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.addTextHeader", 4).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.checkHeaderClass", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.getHeaderBody", 22).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.setHeaderBody", 3).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.setHeaderParameter", 29).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.setMaxLineLength", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.toArray", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/Headers.php:Headers.toString", 42).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/MailboxListHeader.php:MailboxListHeader.createMailboxString", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/MailboxListHeader.php:MailboxListHeader.getAddressStrings", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/MailboxListHeader.php:MailboxListHeader.getAddresses", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/ParameterizedHeader.php:ParameterizedHeader.createParameter", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Header/UnstructuredHeader.php:UnstructuredHeader.getBodyAsString", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Message.php:Message.__construct", 34).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Message.php:Message.ensureValidity", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Message.php:Message.generateMessageId", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Message.php:Message.getPreparedHeaders", 7).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Message.php:Message.toIterable", 4).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Message.php:Message.toString", 3).
+pkg_via(packagist, "symfony/mime", "8.2.1", "MessageConverter.php:MessageConverter.createEmailFromAlternativePart", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "MessageConverter.php:MessageConverter.createEmailFromRelatedPart", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "MessageConverter.php:MessageConverter.createEmailFromTextPart", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "MimeTypes.php:MimeTypes.isGuesserSupported", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractMultipartPart.php:AbstractMultipartPart.__construct", 5).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractMultipartPart.php:AbstractMultipartPart.__unserialize", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:AbstractPart.__construct", 7).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:AbstractPart.__unserialize", 13).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:AbstractPart.asDebugString", 9).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:AbstractPart.getPreparedHeaders", 45).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:AbstractPart.setSubclassState", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:AbstractPart.toIterable", 4).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractPart.php:AbstractPart.toString", 5).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/AbstractPgpPart.php:AbstractPgpPart.__construct", 4).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/DataPart.php:DataPart.__construct", 13).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/MessagePart.php:MessagePart.__construct", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/MessagePart.php:MessagePart.getBody", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/Multipart/FormDataPart.php:FormDataPart.prepareFields", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/Multipart/PgpEncryptedPart.php:PgpEncryptedPart.__construct", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/Multipart/PgpSignedPart.php:PgpSignedPart.__construct", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/Multipart/RelatedPart.php:RelatedPart.prepareParts", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/PgpEncryptedInitializationPart.php:PgpEncryptedInitializationPart.__construct", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/PgpEncryptedMessagePart.php:PgpEncryptedMessagePart.__construct", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/PgpSignaturePart.php:PgpSignaturePart.__construct", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:TextPart.__construct", 17).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:TextPart.__serialize", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:TextPart.__unserialize", 1).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:TextPart.asDebugString", 2).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:TextPart.getBody", 5).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:TextPart.getEncoder", 4).
+pkg_via(packagist, "symfony/mime", "8.2.1", "Part/TextPart.php:TextPart.getPreparedHeaders", 2).

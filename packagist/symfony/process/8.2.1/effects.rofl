@@ -1,0 +1,146 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/process 8.2.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Symfony/Component/Process.ExecutableFinder", "find", disk_meta).
+api_effect(php, "Symfony/Component/Process.ExecutableFinder", "find", env_read).
+api_effect(php, "Symfony/Component/Process.ExecutableFinder", "find", proc_spawn).
+api_effect(php, "Symfony/Component/Process.PhpExecutableFinder", "find", disk_meta).
+api_effect(php, "Symfony/Component/Process.PhpExecutableFinder", "find", env_read).
+api_effect(php, "Symfony/Component/Process.PhpExecutableFinder", "find", proc_spawn).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "__clone", disk_read).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "__clone", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "addErrorOutput", clock).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "addErrorOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "addOutput", clock).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "addOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "clearErrorOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "clearOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "getWorkingDirectory", disk_meta).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "isPtySupported", proc_spawn).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "isTtySupported", disk_meta).
+api_effect(php, "Symfony/Component/Process.PhpProcess", "isTtySupported", os_info).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "__clone", disk_read).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "__clone", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "addErrorOutput", clock).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "addErrorOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "addOutput", clock).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "addOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "clearErrorOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "clearOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "getWorkingDirectory", disk_meta).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "isPtySupported", proc_spawn).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "isTtySupported", disk_meta).
+api_effect(php, "Symfony/Component/Process.PhpSubprocess", "isTtySupported", os_info).
+api_effect(php, "Symfony/Component/Process.Process", "__clone", disk_read).
+api_effect(php, "Symfony/Component/Process.Process", "__clone", disk_write).
+api_effect(php, "Symfony/Component/Process.Process", "addErrorOutput", clock).
+api_effect(php, "Symfony/Component/Process.Process", "addErrorOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.Process", "addOutput", clock).
+api_effect(php, "Symfony/Component/Process.Process", "addOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.Process", "clearErrorOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.Process", "clearOutput", disk_write).
+api_effect(php, "Symfony/Component/Process.Process", "getWorkingDirectory", disk_meta).
+api_effect(php, "Symfony/Component/Process.Process", "isPtySupported", proc_spawn).
+api_effect(php, "Symfony/Component/Process.Process", "isTtySupported", disk_meta).
+api_effect(php, "Symfony/Component/Process.Process", "isTtySupported", os_info).
+api_effect(php, "Symfony/Component/Process/Pipes", "WindowsPipes", disk_meta).
+api_effect(php, "Symfony/Component/Process/Pipes", "WindowsPipes", disk_read).
+api_effect(php, "Symfony/Component/Process/Pipes", "WindowsPipes", disk_write).
+api_effect(php, "Symfony/Component/Process/Pipes", "WindowsPipes", env_read).
+api_effect(php, "Symfony/Component/Process/Pipes.UnixPipes", "getDescriptors", disk_read).
+api_effect(php, "Symfony/Component/Process/Pipes.UnixPipes", "getDescriptors", disk_write).
+api_effect(php, "Symfony/Component/Process/Pipes.UnixPipes", "getDescriptors", proc_spawn).
+api_effect(php, "Symfony/Component/Process/Pipes.UnixPipes", "readAndWrite", disk_read).
+api_effect(php, "Symfony/Component/Process/Pipes.UnixPipes", "readAndWrite", disk_write).
+api_effect(php, "Symfony/Component/Process/Pipes.WindowsPipes", "__destruct", disk_write).
+api_effect(php, "Symfony/Component/Process/Pipes.WindowsPipes", "close", disk_write).
+api_effect(php, "Symfony/Component/Process/Pipes.WindowsPipes", "getDescriptors", disk_read).
+api_effect(php, "Symfony/Component/Process/Pipes.WindowsPipes", "getDescriptors", disk_write).
+api_effect(php, "Symfony/Component/Process/Pipes.WindowsPipes", "readAndWrite", disk_read).
+api_effect(php, "Symfony/Component/Process/Pipes.WindowsPipes", "readAndWrite", disk_write).
+api_effect(php, "Symfony/Component/Process/Pipes.WindowsPipes", "readAndWrite", sleep).
+api_none(php, "Symfony/Component/Process", "ExecutableFinder").
+api_none(php, "Symfony/Component/Process", "PhpExecutableFinder").
+api_none(php, "Symfony/Component/Process", "ProcessUtils").
+api_none(php, "Symfony/Component/Process.ExecutableFinder", "addSuffix").
+api_none(php, "Symfony/Component/Process.ExecutableFinder", "setSuffixes").
+api_none(php, "Symfony/Component/Process.InputStream", "close").
+api_none(php, "Symfony/Component/Process.InputStream", "isClosed").
+api_none(php, "Symfony/Component/Process.InputStream", "onEmpty").
+api_none(php, "Symfony/Component/Process.PhpExecutableFinder", "findArguments").
+api_none(php, "Symfony/Component/Process.PhpProcess", "__serialize").
+api_none(php, "Symfony/Component/Process.PhpProcess", "__unserialize").
+api_none(php, "Symfony/Component/Process.PhpProcess", "getEnv").
+api_none(php, "Symfony/Component/Process.PhpProcess", "getIdleTimeout").
+api_none(php, "Symfony/Component/Process.PhpProcess", "getInput").
+api_none(php, "Symfony/Component/Process.PhpProcess", "getLastOutputTime").
+api_none(php, "Symfony/Component/Process.PhpProcess", "getTimeout").
+api_none(php, "Symfony/Component/Process.PhpProcess", "isOutputDisabled").
+api_none(php, "Symfony/Component/Process.PhpProcess", "isPty").
+api_none(php, "Symfony/Component/Process.PhpProcess", "isStarted").
+api_none(php, "Symfony/Component/Process.PhpProcess", "isStdioInherited").
+api_none(php, "Symfony/Component/Process.PhpProcess", "isTty").
+api_none(php, "Symfony/Component/Process.PhpProcess", "setEnv").
+api_none(php, "Symfony/Component/Process.PhpProcess", "setPty").
+api_none(php, "Symfony/Component/Process.PhpProcess", "setWorkingDirectory").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "__serialize").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "__unserialize").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "getEnv").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "getIdleTimeout").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "getInput").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "getLastOutputTime").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "getTimeout").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "isOutputDisabled").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "isPty").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "isStarted").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "isStdioInherited").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "isTty").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "setEnv").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "setPty").
+api_none(php, "Symfony/Component/Process.PhpSubprocess", "setWorkingDirectory").
+api_none(php, "Symfony/Component/Process.Process", "__serialize").
+api_none(php, "Symfony/Component/Process.Process", "__unserialize").
+api_none(php, "Symfony/Component/Process.Process", "getEnv").
+api_none(php, "Symfony/Component/Process.Process", "getIdleTimeout").
+api_none(php, "Symfony/Component/Process.Process", "getInput").
+api_none(php, "Symfony/Component/Process.Process", "getLastOutputTime").
+api_none(php, "Symfony/Component/Process.Process", "getTimeout").
+api_none(php, "Symfony/Component/Process.Process", "isOutputDisabled").
+api_none(php, "Symfony/Component/Process.Process", "isPty").
+api_none(php, "Symfony/Component/Process.Process", "isStarted").
+api_none(php, "Symfony/Component/Process.Process", "isStdioInherited").
+api_none(php, "Symfony/Component/Process.Process", "isTty").
+api_none(php, "Symfony/Component/Process.Process", "setEnv").
+api_none(php, "Symfony/Component/Process.Process", "setPty").
+api_none(php, "Symfony/Component/Process.Process", "setWorkingDirectory").
+api_none(php, "Symfony/Component/Process.ProcessBundle", "getPath").
+api_none(php, "Symfony/Component/Process/Exception.ProcessFailedException", "getProcess").
+api_none(php, "Symfony/Component/Process/Exception.ProcessSignaledException", "getProcess").
+api_none(php, "Symfony/Component/Process/Exception.ProcessStartFailedException", "getProcess").
+api_none(php, "Symfony/Component/Process/Exception.ProcessTimedOutException", "getProcess").
+api_none(php, "Symfony/Component/Process/Exception.ProcessTimedOutException", "isGeneralTimeout").
+api_none(php, "Symfony/Component/Process/Exception.ProcessTimedOutException", "isIdleTimeout").
+api_none(php, "Symfony/Component/Process/Messenger", "RunProcessMessage").
+api_none(php, "Symfony/Component/Process/Messenger", "RunProcessMessageHandler").
+api_none(php, "Symfony/Component/Process/Messenger.RunProcessMessage", "__toString").
+api_none(php, "Symfony/Component/Process/Messenger.RunProcessMessage", "fromShellCommandline").
+api_none(php, "Symfony/Component/Process/Pipes", "AbstractPipes").
+api_none(php, "Symfony/Component/Process/Pipes", "UnixPipes").
+api_none(php, "Symfony/Component/Process/Pipes.AbstractPipes", "close").
+api_none(php, "Symfony/Component/Process/Pipes.AbstractPipes", "handleError").
+api_none(php, "Symfony/Component/Process/Pipes.UnixPipes", "__destruct").
+api_none(php, "Symfony/Component/Process/Pipes.UnixPipes", "__serialize").
+api_none(php, "Symfony/Component/Process/Pipes.UnixPipes", "__unserialize").
+api_none(php, "Symfony/Component/Process/Pipes.UnixPipes", "areOpen").
+api_none(php, "Symfony/Component/Process/Pipes.UnixPipes", "close").
+api_none(php, "Symfony/Component/Process/Pipes.UnixPipes", "getFiles").
+api_none(php, "Symfony/Component/Process/Pipes.UnixPipes", "handleError").
+api_none(php, "Symfony/Component/Process/Pipes.UnixPipes", "haveReadSupport").
+api_none(php, "Symfony/Component/Process/Pipes.WindowsPipes", "__serialize").
+api_none(php, "Symfony/Component/Process/Pipes.WindowsPipes", "__unserialize").
+api_none(php, "Symfony/Component/Process/Pipes.WindowsPipes", "areOpen").
+api_none(php, "Symfony/Component/Process/Pipes.WindowsPipes", "getFiles").
+api_none(php, "Symfony/Component/Process/Pipes.WindowsPipes", "handleError").
+api_none(php, "Symfony/Component/Process/Pipes.WindowsPipes", "haveReadSupport").

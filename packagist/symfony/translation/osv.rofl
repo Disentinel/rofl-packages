@@ -1,0 +1,7 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "symfony/translation", "8.2.1", 1, 20261213).
+advisory(packagist, "symfony/translation", "GHSA-f75p-x5vm-83qp", high, "symfony/translation XML Entity Expansion vulnerability").
+advisory_range("GHSA-f75p-x5vm-83qp", "symfony/translation", "2.0.0", "2.0.17").

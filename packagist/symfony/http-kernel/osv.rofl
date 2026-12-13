@@ -1,0 +1,54 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "symfony/http-kernel", "8.2.1", 9, 20261213).
+advisory(packagist, "symfony/http-kernel", "GHSA-5c58-w9xc-qcj9", moderate, "Symfony Vulnerable to PHP Eval Injection").
+advisory_alias("GHSA-5c58-w9xc-qcj9", "CVE-2015-2308").
+advisory_range("GHSA-5c58-w9xc-qcj9", "symfony/http-kernel", "2.0.0", "2.3.27").
+advisory_range("GHSA-5c58-w9xc-qcj9", "symfony/http-kernel", "2.4.0", "2.5.11").
+advisory_range("GHSA-5c58-w9xc-qcj9", "symfony/http-kernel", "2.6.0", "2.6.6").
+advisory(packagist, "symfony/http-kernel", "GHSA-6439-2f28-8p8q", high, "Symfony's HEAD Request Bypasses methods: ['GET'] Filter in #[IsGranted] / #[IsSignatureValid] / #[IsCsrfTokenValid]").
+advisory_alias("GHSA-6439-2f28-8p8q", "CVE-2026-45075").
+advisory_range("GHSA-6439-2f28-8p8q", "symfony/http-kernel", "7.4.0", "7.4.12").
+advisory_range("GHSA-6439-2f28-8p8q", "symfony/http-kernel", "8.0.0", "8.0.12").
+advisory(packagist, "symfony/http-kernel", "GHSA-754h-5r27-7x3r", high, "RCE in Symfony").
+advisory_alias("GHSA-754h-5r27-7x3r", "BIT-symfony-2020-15094").
+advisory_alias("GHSA-754h-5r27-7x3r", "CVE-2020-15094").
+advisory_range("GHSA-754h-5r27-7x3r", "symfony/http-kernel", "4.3.0", "4.4.13").
+advisory_range("GHSA-754h-5r27-7x3r", "symfony/http-kernel", "5.0.0", "5.1.5").
+advisory(packagist, "symfony/http-kernel", "GHSA-h7vf-5wrv-9fhv", moderate, "Symfony storing cookie headers in HttpCache").
+advisory_alias("GHSA-h7vf-5wrv-9fhv", "BIT-symfony-2022-24894").
+advisory_alias("GHSA-h7vf-5wrv-9fhv", "CVE-2022-24894").
+advisory_range("GHSA-h7vf-5wrv-9fhv", "symfony/http-kernel", "2.0.0", "4.4.50").
+advisory_range("GHSA-h7vf-5wrv-9fhv", "symfony/http-kernel", "5.0.0", "5.4.20").
+advisory_range("GHSA-h7vf-5wrv-9fhv", "symfony/http-kernel", "6.0.0", "6.0.20").
+advisory_range("GHSA-h7vf-5wrv-9fhv", "symfony/http-kernel", "6.1.0", "6.1.12").
+advisory_range("GHSA-h7vf-5wrv-9fhv", "symfony/http-kernel", "6.2.0", "6.2.6").
+advisory(packagist, "symfony/http-kernel", "GHSA-q3j3-w37x-hq2q", moderate, "Webcache Poisoning in symfony/http-kernel").
+advisory_alias("GHSA-q3j3-w37x-hq2q", "BIT-symfony-2021-41267").
+advisory_alias("GHSA-q3j3-w37x-hq2q", "CVE-2021-41267").
+advisory_range("GHSA-q3j3-w37x-hq2q", "symfony/http-kernel", "5.2.0", "5.3.12").
+advisory(packagist, "symfony/http-kernel", "GHSA-q8hg-pf8v-cxrv", high, "Symfony Http-Kernel has non-constant time comparison in UriSigner").
+advisory_alias("GHSA-q8hg-pf8v-cxrv", "CVE-2019-18887").
+advisory_range("GHSA-q8hg-pf8v-cxrv", "symfony/http-kernel", "2.2.0", "2.8.52").
+advisory_range("GHSA-q8hg-pf8v-cxrv", "symfony/http-kernel", "3.0.0", "3.4.35").
+advisory_range("GHSA-q8hg-pf8v-cxrv", "symfony/http-kernel", "4.0.0", "4.2.12").
+advisory_range("GHSA-q8hg-pf8v-cxrv", "symfony/http-kernel", "4.3.0", "4.3.8").
+advisory(packagist, "symfony/http-kernel", "GHSA-qmqw-mpqp-mr54", moderate, "Symfony Incorrect Access Control").
+advisory_alias("GHSA-qmqw-mpqp-mr54", "CVE-2015-4050").
+advisory_range("GHSA-qmqw-mpqp-mr54", "symfony/http-kernel", "2.3.19", "2.3.29").
+advisory_range("GHSA-qmqw-mpqp-mr54", "symfony/http-kernel", "2.5.4", "2.5.12").
+advisory_range("GHSA-qmqw-mpqp-mr54", "symfony/http-kernel", "2.6.0", "2.6.8").
+advisory_range("GHSA-qmqw-mpqp-mr54", "symfony/http-kernel", "2.4.9", "<=2.4.10").
+advisory(packagist, "symfony/http-kernel", "GHSA-wg5q-m2ww-f3c9", low, "Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request").
+advisory_alias("GHSA-wg5q-m2ww-f3c9", "CVE-2026-123339").
+advisory_range("GHSA-wg5q-m2ww-f3c9", "symfony/http-kernel", "0", "5.4.56").
+advisory_range("GHSA-wg5q-m2ww-f3c9", "symfony/http-kernel", "6.0.0", "6.4.50").
+advisory_range("GHSA-wg5q-m2ww-f3c9", "symfony/http-kernel", "7.0.0", "7.4.23").
+advisory_range("GHSA-wg5q-m2ww-f3c9", "symfony/http-kernel", "8.0.0", "8.1.11").
+advisory(packagist, "symfony/http-kernel", "GHSA-wvjv-p5rr-mmqm", high, "Symfony allows direct access of ESI URLs behind a trusted proxy").
+advisory_alias("GHSA-wvjv-p5rr-mmqm", "CVE-2014-5245").
+advisory_range("GHSA-wvjv-p5rr-mmqm", "symfony/http-kernel", "2.0.0", "2.3.19").
+advisory_range("GHSA-wvjv-p5rr-mmqm", "symfony/http-kernel", "2.4.0", "2.4.9").
+advisory_range("GHSA-wvjv-p5rr-mmqm", "symfony/http-kernel", "2.5.0", "2.5.4").

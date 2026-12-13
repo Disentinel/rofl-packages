@@ -1,0 +1,346 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of sebastian/type 7.0.2 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "SebastianBergmann/Type", "UnionType", proc_exit).
+api_effect(php, "SebastianBergmann/Type.CallableType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.CallableType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.FalseType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.FalseType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.GenericObjectType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.GenericObjectType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.IntersectionType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.IntersectionType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.IterableType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.IterableType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.MixedType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.MixedType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.NeverType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.NeverType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.NullType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.NullType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.ObjectType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.ObjectType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.SimpleType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.SimpleType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.StaticType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.StaticType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.TrueType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.TrueType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.Type", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.Type", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.TypeName", "fromQualifiedName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.TypeName", "fromReflection", proc_exit).
+api_effect(php, "SebastianBergmann/Type.UnionType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.UnionType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.UnknownType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.UnknownType", "fromValue", proc_exit).
+api_effect(php, "SebastianBergmann/Type.VoidType", "fromName", proc_exit).
+api_effect(php, "SebastianBergmann/Type.VoidType", "fromValue", proc_exit).
+api_none(php, "SebastianBergmann/Type", "CallableType").
+api_none(php, "SebastianBergmann/Type", "FalseType").
+api_none(php, "SebastianBergmann/Type", "GenericObjectType").
+api_none(php, "SebastianBergmann/Type", "IterableType").
+api_none(php, "SebastianBergmann/Type", "MixedType").
+api_none(php, "SebastianBergmann/Type", "NeverType").
+api_none(php, "SebastianBergmann/Type", "NullType").
+api_none(php, "SebastianBergmann/Type", "ObjectType").
+api_none(php, "SebastianBergmann/Type", "Parameter").
+api_none(php, "SebastianBergmann/Type", "ReflectionMapper").
+api_none(php, "SebastianBergmann/Type", "SimpleType").
+api_none(php, "SebastianBergmann/Type", "StaticType").
+api_none(php, "SebastianBergmann/Type", "TrueType").
+api_none(php, "SebastianBergmann/Type", "Type").
+api_none(php, "SebastianBergmann/Type", "TypeName").
+api_none(php, "SebastianBergmann/Type", "UnknownType").
+api_none(php, "SebastianBergmann/Type", "VoidType").
+api_none(php, "SebastianBergmann/Type.CallableType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.CallableType", "isCallable").
+api_none(php, "SebastianBergmann/Type.CallableType", "isFalse").
+api_none(php, "SebastianBergmann/Type.CallableType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.CallableType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.CallableType", "isIterable").
+api_none(php, "SebastianBergmann/Type.CallableType", "isMixed").
+api_none(php, "SebastianBergmann/Type.CallableType", "isNever").
+api_none(php, "SebastianBergmann/Type.CallableType", "isNull").
+api_none(php, "SebastianBergmann/Type.CallableType", "isObject").
+api_none(php, "SebastianBergmann/Type.CallableType", "isSimple").
+api_none(php, "SebastianBergmann/Type.CallableType", "isStatic").
+api_none(php, "SebastianBergmann/Type.CallableType", "isTrue").
+api_none(php, "SebastianBergmann/Type.CallableType", "isUnion").
+api_none(php, "SebastianBergmann/Type.CallableType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.CallableType", "isVoid").
+api_none(php, "SebastianBergmann/Type.CallableType", "name").
+api_none(php, "SebastianBergmann/Type.FalseType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.FalseType", "isCallable").
+api_none(php, "SebastianBergmann/Type.FalseType", "isFalse").
+api_none(php, "SebastianBergmann/Type.FalseType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.FalseType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.FalseType", "isIterable").
+api_none(php, "SebastianBergmann/Type.FalseType", "isMixed").
+api_none(php, "SebastianBergmann/Type.FalseType", "isNever").
+api_none(php, "SebastianBergmann/Type.FalseType", "isNull").
+api_none(php, "SebastianBergmann/Type.FalseType", "isObject").
+api_none(php, "SebastianBergmann/Type.FalseType", "isSimple").
+api_none(php, "SebastianBergmann/Type.FalseType", "isStatic").
+api_none(php, "SebastianBergmann/Type.FalseType", "isTrue").
+api_none(php, "SebastianBergmann/Type.FalseType", "isUnion").
+api_none(php, "SebastianBergmann/Type.FalseType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.FalseType", "isVoid").
+api_none(php, "SebastianBergmann/Type.FalseType", "name").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isAssignable").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isCallable").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isFalse").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isIterable").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isMixed").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isNever").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isNull").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isObject").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isSimple").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isStatic").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isTrue").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isUnion").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "isVoid").
+api_none(php, "SebastianBergmann/Type.GenericObjectType", "name").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isAssignable").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isCallable").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isFalse").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isIterable").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isMixed").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isNever").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isNull").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isObject").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isSimple").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isStatic").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isTrue").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isUnion").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "isVoid").
+api_none(php, "SebastianBergmann/Type.IntersectionType", "types").
+api_none(php, "SebastianBergmann/Type.IterableType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.IterableType", "isCallable").
+api_none(php, "SebastianBergmann/Type.IterableType", "isFalse").
+api_none(php, "SebastianBergmann/Type.IterableType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.IterableType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.IterableType", "isIterable").
+api_none(php, "SebastianBergmann/Type.IterableType", "isMixed").
+api_none(php, "SebastianBergmann/Type.IterableType", "isNever").
+api_none(php, "SebastianBergmann/Type.IterableType", "isNull").
+api_none(php, "SebastianBergmann/Type.IterableType", "isObject").
+api_none(php, "SebastianBergmann/Type.IterableType", "isSimple").
+api_none(php, "SebastianBergmann/Type.IterableType", "isStatic").
+api_none(php, "SebastianBergmann/Type.IterableType", "isTrue").
+api_none(php, "SebastianBergmann/Type.IterableType", "isUnion").
+api_none(php, "SebastianBergmann/Type.IterableType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.IterableType", "isVoid").
+api_none(php, "SebastianBergmann/Type.IterableType", "name").
+api_none(php, "SebastianBergmann/Type.MixedType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.MixedType", "asString").
+api_none(php, "SebastianBergmann/Type.MixedType", "isAssignable").
+api_none(php, "SebastianBergmann/Type.MixedType", "isCallable").
+api_none(php, "SebastianBergmann/Type.MixedType", "isFalse").
+api_none(php, "SebastianBergmann/Type.MixedType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.MixedType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.MixedType", "isIterable").
+api_none(php, "SebastianBergmann/Type.MixedType", "isMixed").
+api_none(php, "SebastianBergmann/Type.MixedType", "isNever").
+api_none(php, "SebastianBergmann/Type.MixedType", "isNull").
+api_none(php, "SebastianBergmann/Type.MixedType", "isObject").
+api_none(php, "SebastianBergmann/Type.MixedType", "isSimple").
+api_none(php, "SebastianBergmann/Type.MixedType", "isStatic").
+api_none(php, "SebastianBergmann/Type.MixedType", "isTrue").
+api_none(php, "SebastianBergmann/Type.MixedType", "isUnion").
+api_none(php, "SebastianBergmann/Type.MixedType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.MixedType", "isVoid").
+api_none(php, "SebastianBergmann/Type.MixedType", "name").
+api_none(php, "SebastianBergmann/Type.NeverType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.NeverType", "isAssignable").
+api_none(php, "SebastianBergmann/Type.NeverType", "isCallable").
+api_none(php, "SebastianBergmann/Type.NeverType", "isFalse").
+api_none(php, "SebastianBergmann/Type.NeverType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.NeverType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.NeverType", "isIterable").
+api_none(php, "SebastianBergmann/Type.NeverType", "isMixed").
+api_none(php, "SebastianBergmann/Type.NeverType", "isNever").
+api_none(php, "SebastianBergmann/Type.NeverType", "isNull").
+api_none(php, "SebastianBergmann/Type.NeverType", "isObject").
+api_none(php, "SebastianBergmann/Type.NeverType", "isSimple").
+api_none(php, "SebastianBergmann/Type.NeverType", "isStatic").
+api_none(php, "SebastianBergmann/Type.NeverType", "isTrue").
+api_none(php, "SebastianBergmann/Type.NeverType", "isUnion").
+api_none(php, "SebastianBergmann/Type.NeverType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.NeverType", "isVoid").
+api_none(php, "SebastianBergmann/Type.NeverType", "name").
+api_none(php, "SebastianBergmann/Type.NullType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.NullType", "asString").
+api_none(php, "SebastianBergmann/Type.NullType", "isAssignable").
+api_none(php, "SebastianBergmann/Type.NullType", "isCallable").
+api_none(php, "SebastianBergmann/Type.NullType", "isFalse").
+api_none(php, "SebastianBergmann/Type.NullType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.NullType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.NullType", "isIterable").
+api_none(php, "SebastianBergmann/Type.NullType", "isMixed").
+api_none(php, "SebastianBergmann/Type.NullType", "isNever").
+api_none(php, "SebastianBergmann/Type.NullType", "isNull").
+api_none(php, "SebastianBergmann/Type.NullType", "isObject").
+api_none(php, "SebastianBergmann/Type.NullType", "isSimple").
+api_none(php, "SebastianBergmann/Type.NullType", "isStatic").
+api_none(php, "SebastianBergmann/Type.NullType", "isTrue").
+api_none(php, "SebastianBergmann/Type.NullType", "isUnion").
+api_none(php, "SebastianBergmann/Type.NullType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.NullType", "isVoid").
+api_none(php, "SebastianBergmann/Type.NullType", "name").
+api_none(php, "SebastianBergmann/Type.ObjectType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.ObjectType", "className").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isCallable").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isFalse").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isIterable").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isMixed").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isNever").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isNull").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isObject").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isSimple").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isStatic").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isTrue").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isUnion").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.ObjectType", "isVoid").
+api_none(php, "SebastianBergmann/Type.ObjectType", "name").
+api_none(php, "SebastianBergmann/Type.Parameter", "name").
+api_none(php, "SebastianBergmann/Type.Parameter", "type").
+api_none(php, "SebastianBergmann/Type.SimpleType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isCallable").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isFalse").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isIterable").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isMixed").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isNever").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isNull").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isObject").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isSimple").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isStatic").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isTrue").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isUnion").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.SimpleType", "isVoid").
+api_none(php, "SebastianBergmann/Type.SimpleType", "name").
+api_none(php, "SebastianBergmann/Type.SimpleType", "value").
+api_none(php, "SebastianBergmann/Type.StaticType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.StaticType", "isCallable").
+api_none(php, "SebastianBergmann/Type.StaticType", "isFalse").
+api_none(php, "SebastianBergmann/Type.StaticType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.StaticType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.StaticType", "isIterable").
+api_none(php, "SebastianBergmann/Type.StaticType", "isMixed").
+api_none(php, "SebastianBergmann/Type.StaticType", "isNever").
+api_none(php, "SebastianBergmann/Type.StaticType", "isNull").
+api_none(php, "SebastianBergmann/Type.StaticType", "isObject").
+api_none(php, "SebastianBergmann/Type.StaticType", "isSimple").
+api_none(php, "SebastianBergmann/Type.StaticType", "isStatic").
+api_none(php, "SebastianBergmann/Type.StaticType", "isTrue").
+api_none(php, "SebastianBergmann/Type.StaticType", "isUnion").
+api_none(php, "SebastianBergmann/Type.StaticType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.StaticType", "isVoid").
+api_none(php, "SebastianBergmann/Type.StaticType", "name").
+api_none(php, "SebastianBergmann/Type.TrueType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.TrueType", "isCallable").
+api_none(php, "SebastianBergmann/Type.TrueType", "isFalse").
+api_none(php, "SebastianBergmann/Type.TrueType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.TrueType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.TrueType", "isIterable").
+api_none(php, "SebastianBergmann/Type.TrueType", "isMixed").
+api_none(php, "SebastianBergmann/Type.TrueType", "isNever").
+api_none(php, "SebastianBergmann/Type.TrueType", "isNull").
+api_none(php, "SebastianBergmann/Type.TrueType", "isObject").
+api_none(php, "SebastianBergmann/Type.TrueType", "isSimple").
+api_none(php, "SebastianBergmann/Type.TrueType", "isStatic").
+api_none(php, "SebastianBergmann/Type.TrueType", "isTrue").
+api_none(php, "SebastianBergmann/Type.TrueType", "isUnion").
+api_none(php, "SebastianBergmann/Type.TrueType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.TrueType", "isVoid").
+api_none(php, "SebastianBergmann/Type.TrueType", "name").
+api_none(php, "SebastianBergmann/Type.Type", "isCallable").
+api_none(php, "SebastianBergmann/Type.Type", "isFalse").
+api_none(php, "SebastianBergmann/Type.Type", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.Type", "isIntersection").
+api_none(php, "SebastianBergmann/Type.Type", "isIterable").
+api_none(php, "SebastianBergmann/Type.Type", "isMixed").
+api_none(php, "SebastianBergmann/Type.Type", "isNever").
+api_none(php, "SebastianBergmann/Type.Type", "isNull").
+api_none(php, "SebastianBergmann/Type.Type", "isObject").
+api_none(php, "SebastianBergmann/Type.Type", "isSimple").
+api_none(php, "SebastianBergmann/Type.Type", "isStatic").
+api_none(php, "SebastianBergmann/Type.Type", "isTrue").
+api_none(php, "SebastianBergmann/Type.Type", "isUnion").
+api_none(php, "SebastianBergmann/Type.Type", "isUnknown").
+api_none(php, "SebastianBergmann/Type.Type", "isVoid").
+api_none(php, "SebastianBergmann/Type.TypeName", "isNamespaced").
+api_none(php, "SebastianBergmann/Type.TypeName", "namespaceName").
+api_none(php, "SebastianBergmann/Type.TypeName", "qualifiedName").
+api_none(php, "SebastianBergmann/Type.TypeName", "simpleName").
+api_none(php, "SebastianBergmann/Type.UnionType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.UnionType", "containsIntersectionTypes").
+api_none(php, "SebastianBergmann/Type.UnionType", "isCallable").
+api_none(php, "SebastianBergmann/Type.UnionType", "isFalse").
+api_none(php, "SebastianBergmann/Type.UnionType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.UnionType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.UnionType", "isIterable").
+api_none(php, "SebastianBergmann/Type.UnionType", "isMixed").
+api_none(php, "SebastianBergmann/Type.UnionType", "isNever").
+api_none(php, "SebastianBergmann/Type.UnionType", "isNull").
+api_none(php, "SebastianBergmann/Type.UnionType", "isObject").
+api_none(php, "SebastianBergmann/Type.UnionType", "isSimple").
+api_none(php, "SebastianBergmann/Type.UnionType", "isStatic").
+api_none(php, "SebastianBergmann/Type.UnionType", "isTrue").
+api_none(php, "SebastianBergmann/Type.UnionType", "isUnion").
+api_none(php, "SebastianBergmann/Type.UnionType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.UnionType", "isVoid").
+api_none(php, "SebastianBergmann/Type.UnionType", "types").
+api_none(php, "SebastianBergmann/Type.UnknownType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.UnknownType", "asString").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isAssignable").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isCallable").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isFalse").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isIterable").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isMixed").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isNever").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isNull").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isObject").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isSimple").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isStatic").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isTrue").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isUnion").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.UnknownType", "isVoid").
+api_none(php, "SebastianBergmann/Type.UnknownType", "name").
+api_none(php, "SebastianBergmann/Type.VoidType", "allowsNull").
+api_none(php, "SebastianBergmann/Type.VoidType", "isAssignable").
+api_none(php, "SebastianBergmann/Type.VoidType", "isCallable").
+api_none(php, "SebastianBergmann/Type.VoidType", "isFalse").
+api_none(php, "SebastianBergmann/Type.VoidType", "isGenericObject").
+api_none(php, "SebastianBergmann/Type.VoidType", "isIntersection").
+api_none(php, "SebastianBergmann/Type.VoidType", "isIterable").
+api_none(php, "SebastianBergmann/Type.VoidType", "isMixed").
+api_none(php, "SebastianBergmann/Type.VoidType", "isNever").
+api_none(php, "SebastianBergmann/Type.VoidType", "isNull").
+api_none(php, "SebastianBergmann/Type.VoidType", "isObject").
+api_none(php, "SebastianBergmann/Type.VoidType", "isSimple").
+api_none(php, "SebastianBergmann/Type.VoidType", "isStatic").
+api_none(php, "SebastianBergmann/Type.VoidType", "isTrue").
+api_none(php, "SebastianBergmann/Type.VoidType", "isUnion").
+api_none(php, "SebastianBergmann/Type.VoidType", "isUnknown").
+api_none(php, "SebastianBergmann/Type.VoidType", "isVoid").
+api_none(php, "SebastianBergmann/Type.VoidType", "name").

@@ -1,0 +1,80 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/process 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/process", "8.2.1", "symfony/process v8.2.1 34dfb1675eb910775c77fed852e9d7195e95ea50", 252, 116, 20261213).
+pkg_module(packagist, "symfony/process", "8.2.1", "Symfony/Component/DependencyInjection/Loader/Configurator").
+pkg_module(packagist, "symfony/process", "8.2.1", "Symfony/Component/Process").
+pkg_module(packagist, "symfony/process", "8.2.1", "Symfony/Component/Process/Exception").
+pkg_module(packagist, "symfony/process", "8.2.1", "Symfony/Component/Process/Messenger").
+pkg_module(packagist, "symfony/process", "8.2.1", "Symfony/Component/Process/Pipes").
+pkg_namespace(packagist, "symfony/process", "8.2.1", "Symfony/Component/Process").
+pkg_open_at(packagist, "symfony/process", "8.2.1", "ContainerConfigurator", "import", 1).
+pkg_open_at(packagist, "symfony/process", "8.2.1", "ContainerConfigurator", "services", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Exception/ExceptionInterface.php:19", 3).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Exception/ProcessFailedException.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Exception/ProcessSignaledException.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Exception/ProcessStartFailedException.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Exception/ProcessTimedOutException.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Exception/ProcessTimedOutException.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Exception/ProcessTimedOutException.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Exception/RunProcessFailedException.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "InputStream.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Messenger/RunProcessMessageHandler.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Process.php:230", 3).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Process.php:458", 3).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Process.php:486", 3).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Process.php:495", 3).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Process.php:551", 3).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Process.php:559", 3).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "Process.php:560", 3).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "ProcessBundle.php:21", 1).
+pkg_unplaced_at(packagist, "symfony/process", "8.2.1", "ProcessUtils.php:50", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Exception/ProcessFailedException.php:ProcessFailedException.__construct", 4).
+pkg_via(packagist, "symfony/process", "8.2.1", "Exception/ProcessSignaledException.php:ProcessSignaledException.__construct", 3).
+pkg_via(packagist, "symfony/process", "8.2.1", "Exception/ProcessStartFailedException.php:ProcessStartFailedException.__construct", 2).
+pkg_via(packagist, "symfony/process", "8.2.1", "Exception/ProcessTimedOutException.php:ProcessTimedOutException.__construct", 3).
+pkg_via(packagist, "symfony/process", "8.2.1", "Exception/ProcessTimedOutException.php:ProcessTimedOutException.getExceededTimeout", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Exception/RunProcessFailedException.php:RunProcessFailedException.__construct", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "InputStream.php:InputStream.write", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Messenger/RunProcessContext.php:RunProcessContext.__construct", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "PhpProcess.php:PhpProcess.__construct", 3).
+pkg_via(packagist, "symfony/process", "8.2.1", "PhpSubprocess.php:PhpSubprocess.__construct", 3).
+pkg_via(packagist, "symfony/process", "8.2.1", "PhpSubprocess.php:PhpSubprocess.writeTmpIni", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.__construct", 54).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.buildShellCommandline", 4).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.checkTimeout", 10).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.close", 3).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.doSignal", 6).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.fromShellCommandline", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.getCommandLine", 5).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.getDescriptors", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.getErrorOutput", 2).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.getExitCode", 8).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.getExitCodeText", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.getOutput", 2).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.getTermSignal", 2).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.isRunning", 34).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.isSuccessful", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.prepareWindowsCommandLine", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.readPipes", 3).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.readPipesForOutput", 15).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.replacePlaceholders", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.requireProcessIsStarted", 6).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.requireProcessIsTerminated", 12).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.run", 3).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.setInput", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.setTimeout", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.start", 5).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.stop", 15).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.updateStatus", 19).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.validateTimeout", 6).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.validateWindowsEnvBlockSize", 1).
+pkg_via(packagist, "symfony/process", "8.2.1", "Process.php:Process.wait", 3).
+pkg_via(packagist, "symfony/process", "8.2.1", "ProcessUtils.php:ProcessUtils.validateInput", 4).

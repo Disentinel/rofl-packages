@@ -1,0 +1,2009 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of psy/psysh 0.12.24 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Psy.ConfigPaths", "ensureDir", disk_meta).
+api_effect(php, "Psy.ConfigPaths", "ensureDir", disk_write).
+api_effect(php, "Psy.ConfigPaths", "localConfigRoot", disk_meta).
+api_effect(php, "Psy.ConfigPaths", "projectRoot", disk_meta).
+api_effect(php, "Psy.ConfigPaths", "touchFileWithMkdir", disk_meta).
+api_effect(php, "Psy.ConfigPaths", "touchFileWithMkdir", disk_write).
+api_effect(php, "Psy.Configuration", "getInputInteractive", disk_meta).
+api_effect(php, "Psy.Configuration", "getInputInteractive", os_info).
+api_effect(php, "Psy.Configuration", "getLocalConfigFile", disk_meta).
+api_effect(php, "Psy.Configuration", "inputIsPiped", disk_meta).
+api_effect(php, "Psy.Configuration", "inputIsPiped", os_info).
+api_effect(php, "Psy.Configuration", "setHistoryFile", disk_meta).
+api_effect(php, "Psy.Configuration", "setHistoryFile", disk_write).
+api_effect(php, "Psy.ProjectTrust", "getLocalConfigRoot", disk_meta).
+api_effect(php, "Psy.ProjectTrust", "getLocalPsyshProjectRoot", disk_meta).
+api_effect(php, "Psy.ProjectTrust", "getLocalPsyshProjectRoot", disk_read).
+api_effect(php, "Psy.ProjectTrust", "getLocalPsyshProjectRoot", env_read).
+api_effect(php, "Psy.ProjectTrust", "getProjectRoot", disk_meta).
+api_effect(php, "Psy.ProjectTrust", "hasComposerAutoloadFiles", disk_meta).
+api_effect(php, "Psy.ProjectTrust", "normalizeProjectRoot", disk_meta).
+api_effect(php, "Psy.ProjectTrust", "shouldPromptForLocalPsyshBinary", env_read).
+api_effect(php, "Psy.SystemEnv", "get", env_read).
+api_effect(php, "Psy/Clipboard.CommandClipboardMethod", "copy", disk_read).
+api_effect(php, "Psy/Clipboard.CommandClipboardMethod", "copy", disk_write).
+api_effect(php, "Psy/Clipboard.CommandClipboardMethod", "copy", proc_spawn).
+api_effect(php, "Psy/CodeCleaner.RequirePass", "resolve", disk_meta).
+api_effect(php, "Psy/CodeCleaner.RequirePass", "resolve", env_write).
+api_effect(php, "Psy/Command.TimeitCommand", "markEnd", clock).
+api_effect(php, "Psy/Command.TimeitCommand", "markStart", clock).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "afterLoop", proc_signal).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "afterLoop", proc_spawn).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "afterRun", disk_write).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "afterRun", os_info).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "afterRun", proc_signal).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "afterRun", proc_spawn).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "beforeLoop", os_info).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "beforeLoop", proc_signal).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "beforeLoop", proc_spawn).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "disabledPcntlFunctions", env_read).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "disabledPosixFunctions", env_read).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "isPcntlSupported", env_read).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "isPosixSupported", env_read).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "isSupported", env_read).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "onExecute", os_info).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "onExecute", proc_signal).
+api_effect(php, "Psy/ExecutionLoop.ProcessForker", "onExecute", proc_spawn).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "afterLoop", disk_read).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "afterLoop", proc_signal).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "afterLoop", proc_spawn).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "afterRun", proc_spawn).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "beforeRun", os_info).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "beforeRun", proc_spawn).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "isSupported", env_read).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "onExecute", os_info).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "onExecute", proc_signal).
+api_effect(php, "Psy/ExecutionLoop.SignalHandler", "onExecute", proc_spawn).
+api_effect(php, "Psy/ExecutionLoop.UopzReloader", "isSupported", env_read).
+api_effect(php, "Psy/ManualUpdater.GitHubChecker", "getDownloadUrl", disk_read).
+api_effect(php, "Psy/ManualUpdater.GitHubChecker", "getLatest", disk_read).
+api_effect(php, "Psy/ManualUpdater.GitHubChecker", "isLatest", disk_read).
+api_effect(php, "Psy/ManualUpdater.Installer", "isDataDirWritable", disk_meta).
+api_effect(php, "Psy/Output.ProcOutputPager", "doWrite", disk_write).
+api_effect(php, "Psy/Output.ProcOutputPager", "doWrite", proc_spawn).
+api_effect(php, "Psy/Readline.GNUReadline", "readline", stdin).
+api_effect(php, "Psy/Readline.InteractiveReadline", "addHistory", clock).
+api_effect(php, "Psy/Readline.InteractiveReadline", "addHistory", disk_meta).
+api_effect(php, "Psy/Readline.InteractiveReadline", "addHistory", disk_read).
+api_effect(php, "Psy/Readline.InteractiveReadline", "addHistory", disk_write).
+api_effect(php, "Psy/Readline.InteractiveReadline", "clearHistory", disk_meta).
+api_effect(php, "Psy/Readline.InteractiveReadline", "clearHistory", disk_read).
+api_effect(php, "Psy/Readline.InteractiveReadline", "clearHistory", disk_write).
+api_effect(php, "Psy/Readline.InteractiveReadline", "isSupported", disk_meta).
+api_effect(php, "Psy/Readline.InteractiveReadline", "isSupported", os_info).
+api_effect(php, "Psy/Readline.InteractiveReadline", "isSupported", proc_spawn).
+api_effect(php, "Psy/Readline.InteractiveReadline", "readHistory", clock).
+api_effect(php, "Psy/Readline.InteractiveReadline", "readHistory", disk_meta).
+api_effect(php, "Psy/Readline.InteractiveReadline", "readHistory", disk_read).
+api_effect(php, "Psy/Readline.InteractiveReadline", "writeHistory", disk_meta).
+api_effect(php, "Psy/Readline.InteractiveReadline", "writeHistory", disk_read).
+api_effect(php, "Psy/Readline.InteractiveReadline", "writeHistory", disk_write).
+api_effect(php, "Psy/Readline.Libedit", "listHistory", disk_read).
+api_effect(php, "Psy/Readline.Libedit", "readline", stdin).
+api_effect(php, "Psy/Readline.Userland", "isSupported", disk_meta).
+api_effect(php, "Psy/Readline.Userland", "isSupported", disk_read).
+api_effect(php, "Psy/Readline/Hoa", "ConsoleTput", disk_meta).
+api_effect(php, "Psy/Readline/Hoa", "ConsoleTput", disk_read).
+api_effect(php, "Psy/Readline/Hoa", "Protocol", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.Console", "advancedInteraction", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.Console", "advancedInteraction", proc_spawn).
+api_effect(php, "Psy/Readline/Hoa.Console", "getMode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.Console", "getTput", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.Console", "getTput", disk_read).
+api_effect(php, "Psy/Readline/Hoa.Console", "isDirect", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.Console", "isPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.Console", "isRedirection", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.Console", "restoreInteraction", proc_spawn).
+api_effect(php, "Psy/Readline/Hoa.ConsoleProcessus", "execute", proc_spawn).
+api_effect(php, "Psy/Readline/Hoa.ConsoleProcessus", "locate", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.ConsoleTput", "getTerminfo", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.ConsoleTput", "isSupported", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.ConsoleTput", "isSupported", disk_read).
+api_effect(php, "Psy/Readline/Hoa.File", "changeGroup", disk_write).
+api_effect(php, "Psy/Readline/Hoa.File", "changeMode", disk_write).
+api_effect(php, "Psy/Readline/Hoa.File", "changeOwner", disk_write).
+api_effect(php, "Psy/Readline/Hoa.File", "clearAllStatisticCaches", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "clearStatisticCache", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "create", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "create", disk_write).
+api_effect(php, "Psy/Readline/Hoa.File", "getATime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "getCTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "getGroup", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "getINode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "getMTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "getOwner", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "getPermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "getReadablePermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "getRealPath", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isBlockSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isCaseSensitive", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isCharacterSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isDirectory", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isExecutable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isFIFOPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isFile", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isLink", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isReadable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isSocket", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isUnknown", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "isWritable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.File", "touch", clock).
+api_effect(php, "Psy/Readline/Hoa.File", "touch", disk_write).
+api_effect(php, "Psy/Readline/Hoa.File", "umask", os_info).
+api_effect(php, "Psy/Readline/Hoa.File", "umask", proc_state).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "changeGroup", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "changeMode", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "changeOwner", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "clearAllStatisticCaches", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "clearStatisticCache", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getATime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getCTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getGroup", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getINode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getMTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getOwner", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getPermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getReadablePermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "getRealPath", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isBlockSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isCaseSensitive", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isCharacterSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isDirectory", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isExecutable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isFIFOPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isFile", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isLink", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isReadable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isSocket", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isUnknown", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "isWritable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "touch", clock).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "touch", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "umask", os_info).
+api_effect(php, "Psy/Readline/Hoa.FileDirectory", "umask", proc_state).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "changeGroup", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "changeMode", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "changeOwner", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "clearAllStatisticCaches", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "clearStatisticCache", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getATime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getCTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getGroup", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getINode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getMTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getOwner", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getPermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getReadablePermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "getRealPath", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isBlockSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isCaseSensitive", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isCharacterSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isDirectory", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isExecutable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isFIFOPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isFile", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isLink", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isReadable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isSocket", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isUnknown", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "isWritable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "touch", clock).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "touch", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "umask", os_info).
+api_effect(php, "Psy/Readline/Hoa.FileGeneric", "umask", proc_state).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "changeGroup", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "changeMode", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "changeOwner", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "clearAllStatisticCaches", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "clearStatisticCache", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "create", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "create", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getATime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getCTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getGroup", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getINode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getMTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getOwner", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getReadablePermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getRealPath", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getStatistic", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "getTargetName", disk_read).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isBlockSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isCaseSensitive", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isCharacterSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isDirectory", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isExecutable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isFIFOPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isFile", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isLink", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isReadable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isSocket", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isUnknown", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "isWritable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "touch", clock).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "touch", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "umask", os_info).
+api_effect(php, "Psy/Readline/Hoa.FileLink", "umask", proc_state).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "changeGroup", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "changeMode", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "changeOwner", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "clearAllStatisticCaches", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "clearStatisticCache", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "create", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "create", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getATime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getCTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getGroup", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getINode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getMTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getOwner", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getReadablePermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getRealPath", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getStatistic", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "getTargetName", disk_read).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isBlockSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isCaseSensitive", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isCharacterSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isDirectory", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isExecutable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isFIFOPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isFile", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isLink", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isReadable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isSocket", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isUnknown", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "isWritable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "touch", clock).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "touch", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "umask", os_info).
+api_effect(php, "Psy/Readline/Hoa.FileLinkRead", "umask", proc_state).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "changeGroup", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "changeMode", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "changeOwner", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "clearAllStatisticCaches", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "clearStatisticCache", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "create", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "create", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getATime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getCTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getGroup", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getINode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getMTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getOwner", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getReadablePermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getRealPath", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getStatistic", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getTargetName", disk_read).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isBlockSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isCaseSensitive", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isCharacterSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isDirectory", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isExecutable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isFIFOPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isFile", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isLink", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isReadable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isSocket", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isUnknown", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isWritable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "touch", clock).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "touch", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "umask", os_info).
+api_effect(php, "Psy/Readline/Hoa.FileLinkReadWrite", "umask", proc_state).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "changeGroup", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "changeMode", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "changeOwner", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "clearAllStatisticCaches", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "clearStatisticCache", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "create", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "create", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getATime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getCTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getGroup", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getINode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getMTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getOwner", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getPermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getReadablePermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "getRealPath", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isBlockSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isCaseSensitive", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isCharacterSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isDirectory", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isExecutable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isFIFOPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isFile", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isLink", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isReadable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isSocket", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isUnknown", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "isWritable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "touch", clock).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "touch", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "umask", os_info).
+api_effect(php, "Psy/Readline/Hoa.FileRead", "umask", proc_state).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "changeGroup", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "changeMode", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "changeOwner", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "clearAllStatisticCaches", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "clearStatisticCache", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "create", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "create", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getATime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getCTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getGroup", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getINode", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getMTime", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getOwner", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getPermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getReadablePermissions", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "getRealPath", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isBlockSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isCaseSensitive", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isCharacterSpecial", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isDirectory", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isExecutable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isFIFOPipe", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isFile", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isLink", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isReadable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isSocket", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isUnknown", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "isWritable", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "touch", clock).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "touch", disk_write).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "umask", os_info).
+api_effect(php, "Psy/Readline/Hoa.FileReadWrite", "umask", proc_state).
+api_effect(php, "Psy/Readline/Hoa.Protocol", "getInstance", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.Protocol", "getRoot", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.ProtocolNode", "getRoot", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "getRoot", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "reach", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.ProtocolWrapper", "dir_readdir", disk_read).
+api_effect(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_flush", disk_write).
+api_effect(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_lock", disk_write).
+api_effect(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_read", disk_read).
+api_effect(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_stat", disk_meta).
+api_effect(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_truncate", disk_write).
+api_effect(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_write", disk_write).
+api_effect(php, "Psy/Readline/Hoa._Protocol", "getRoot", disk_meta).
+api_effect(php, "Psy/Readline/Interactive.Readline", "clearSuggestion", clock).
+api_effect(php, "Psy/Readline/Interactive.Readline", "clearSuggestion", disk_write).
+api_effect(php, "Psy/Readline/Interactive.Readline", "readNextKey", clock).
+api_effect(php, "Psy/Readline/Interactive.Readline", "readNextKey", disk_read).
+api_effect(php, "Psy/Readline/Interactive.Readline", "readNextKey", disk_write).
+api_effect(php, "Psy/Readline/Interactive.Readline", "readNextKey", sleep).
+api_effect(php, "Psy/Readline/Interactive.Terminal", "disableRawMode", proc_spawn).
+api_effect(php, "Psy/Readline/Interactive.Terminal", "enableRawMode", proc_spawn).
+api_effect(php, "Psy/Readline/Interactive.Terminal", "readKey", clock).
+api_effect(php, "Psy/Readline/Interactive.Terminal", "readKey", disk_read).
+api_effect(php, "Psy/Readline/Interactive.Terminal", "readKey", disk_write).
+api_effect(php, "Psy/Readline/Interactive.Terminal", "readKey", sleep).
+api_effect(php, "Psy/Readline/Interactive/Actions.AcceptSuggestionAction", "execute", clock).
+api_effect(php, "Psy/Readline/Interactive/Actions.AcceptSuggestionAction", "execute", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Actions.AcceptSuggestionWordAction", "execute", clock).
+api_effect(php, "Psy/Readline/Interactive/Actions.AcceptSuggestionWordAction", "execute", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Helper.DebugLog", "enable", disk_delete).
+api_effect(php, "Psy/Readline/Interactive/Helper.DebugLog", "enable", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Helper.DebugLog", "enable", env_read).
+api_effect(php, "Psy/Readline/Interactive/Helper.DebugLog", "log", clock).
+api_effect(php, "Psy/Readline/Interactive/Helper.DebugLog", "log", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Helper.DebugLog", "separator", clock).
+api_effect(php, "Psy/Readline/Interactive/Helper.DebugLog", "separator", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "add", clock).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "importFromFile", clock).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "importFromFile", disk_meta).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "importFromFile", disk_read).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "loadFromFile", clock).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "loadFromFile", disk_meta).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "loadFromFile", disk_read).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "saveToFile", disk_meta).
+api_effect(php, "Psy/Readline/Interactive/Input.History", "saveToFile", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Input.InputQueue", "read", clock).
+api_effect(php, "Psy/Readline/Interactive/Input.InputQueue", "read", disk_read).
+api_effect(php, "Psy/Readline/Interactive/Input.InputQueue", "read", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Input.InputQueue", "read", sleep).
+api_effect(php, "Psy/Readline/Interactive/Input.StdinReader", "hasPendingInput", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Input.StdinReader", "readKey", clock).
+api_effect(php, "Psy/Readline/Interactive/Input.StdinReader", "readKey", disk_read).
+api_effect(php, "Psy/Readline/Interactive/Input.StdinReader", "readKey", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Input.StdinReader", "readKey", sleep).
+api_effect(php, "Psy/Readline/Interactive/Input.StdinReader", "readPastedContent", clock).
+api_effect(php, "Psy/Readline/Interactive/Input.StdinReader", "readPastedContent", disk_read).
+api_effect(php, "Psy/Readline/Interactive/Input.StdinReader", "readPastedContent", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Suggestion", "FrecencyIndex", clock).
+api_effect(php, "Psy/Readline/Interactive/Suggestion", "FrecencyIndex", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Suggestion.SuggestionEngine", "clearCache", clock).
+api_effect(php, "Psy/Readline/Interactive/Suggestion.SuggestionEngine", "clearCache", disk_write).
+api_effect(php, "Psy/Readline/Interactive/Suggestion.SuggestionFilter", "score", clock).
+api_effect(php, "Psy/Readline/Interactive/Suggestion.SuggestionFilter", "score", disk_write).
+api_effect(php, "Psy/TabCompletion/AutoloadWarmer", "ComposerAutoloadWarmer", disk_meta).
+api_effect(php, "Psy/Util.DependencyChecker", "functionsAvailable", env_read).
+api_effect(php, "Psy/Util.DependencyChecker", "functionsDisabled", env_read).
+api_effect(php, "Psy/Util.TerminalColor", "computeInputFrameBackground", clock).
+api_effect(php, "Psy/Util.TerminalColor", "computeInputFrameBackground", disk_read).
+api_effect(php, "Psy/Util.TerminalColor", "computeInputFrameBackground", disk_write).
+api_effect(php, "Psy/Util.TerminalColor", "computeInputFrameBackground", proc_spawn).
+api_effect(php, "Psy/Util.TerminalColor", "computeInputFrameErrorBackground", clock).
+api_effect(php, "Psy/Util.TerminalColor", "computeInputFrameErrorBackground", disk_read).
+api_effect(php, "Psy/Util.TerminalColor", "computeInputFrameErrorBackground", disk_write).
+api_effect(php, "Psy/Util.TerminalColor", "computeInputFrameErrorBackground", proc_spawn).
+api_effect(php, "Psy/Util.TerminalColor", "queryTerminalColors", clock).
+api_effect(php, "Psy/Util.TerminalColor", "queryTerminalColors", disk_read).
+api_effect(php, "Psy/Util.TerminalColor", "queryTerminalColors", disk_write).
+api_effect(php, "Psy/Util.TerminalColor", "queryTerminalColors", proc_spawn).
+api_effect(php, "Psy/Util.Tty", "getWidth", disk_meta).
+api_effect(php, "Psy/Util.Tty", "getWidth", env_read).
+api_effect(php, "Psy/Util.Tty", "getWidth", os_info).
+api_effect(php, "Psy/Util.Tty", "getWidth", proc_spawn).
+api_effect(php, "Psy/Util.Tty", "isatty", disk_meta).
+api_effect(php, "Psy/Util.Tty", "isatty", os_info).
+api_effect(php, "Psy/Util.Tty", "supportsStty", disk_meta).
+api_effect(php, "Psy/Util.Tty", "supportsStty", os_info).
+api_effect(php, "Psy/Util.Tty", "supportsStty", proc_spawn).
+api_effect(php, "Psy/VersionUpdater", "Installer", env_read).
+api_effect(php, "Psy/VersionUpdater.GitHubChecker", "fetchLatestRelease", disk_read).
+api_effect(php, "Psy/VersionUpdater.GitHubChecker", "getLatest", disk_read).
+api_effect(php, "Psy/VersionUpdater.GitHubChecker", "isLatest", disk_read).
+api_effect(php, "Psy/VersionUpdater.Installer", "createBackup", disk_meta).
+api_effect(php, "Psy/VersionUpdater.Installer", "createBackup", disk_write).
+api_effect(php, "Psy/VersionUpdater.Installer", "isInstallLocationWritable", disk_meta).
+api_effect(php, "Psy/VersionUpdater.Installer", "isTempDirectoryWritable", disk_meta).
+api_effect(php, "Psy/VersionUpdater.Installer", "restoreFromBackup", disk_meta).
+api_effect(php, "Psy/VersionUpdater.Installer", "restoreFromBackup", disk_write).
+api_effect(php, "Psy/VersionUpdater.Installer", "restoreFromBackup", env_read).
+api_effect(php, "Psy/VersionUpdater.IntervalChecker", "fetchLatestRelease", clock).
+api_effect(php, "Psy/VersionUpdater.IntervalChecker", "fetchLatestRelease", disk_read).
+api_effect(php, "Psy/VersionUpdater.IntervalChecker", "fetchLatestRelease", disk_write).
+api_effect(php, "Psy/VersionUpdater.IntervalChecker", "getLatest", disk_read).
+api_effect(php, "Psy/VersionUpdater.IntervalChecker", "isLatest", disk_read).
+api_effect(php, "Psy/VersionUpdater/Downloader.CurlDownloader", "cleanup", disk_delete).
+api_effect(php, "Psy/VersionUpdater/Downloader.CurlDownloader", "cleanup", disk_meta).
+api_effect(php, "Psy/VersionUpdater/Downloader.CurlDownloader", "download", disk_read).
+api_effect(php, "Psy/VersionUpdater/Downloader.CurlDownloader", "download", disk_write).
+api_effect(php, "Psy/VersionUpdater/Downloader.CurlDownloader", "download", env_read).
+api_effect(php, "Psy/VersionUpdater/Downloader.CurlDownloader", "download", net_request).
+api_effect(php, "Psy/VersionUpdater/Downloader.Factory", "getDownloader", env_read).
+api_effect(php, "Psy/VersionUpdater/Downloader.FileDownloader", "cleanup", disk_delete).
+api_effect(php, "Psy/VersionUpdater/Downloader.FileDownloader", "cleanup", disk_meta).
+api_effect(php, "Psy/VersionUpdater/Downloader.FileDownloader", "download", disk_read).
+api_effect(php, "Psy/VersionUpdater/Downloader.FileDownloader", "download", disk_write).
+api_effect(php, "Psy/VersionUpdater/Downloader.FileDownloader", "download", env_read).
+api_none(php, "Psy", "ConfigPaths").
+api_none(php, "Psy", "Context").
+api_none(php, "Psy", "ParserFactory").
+api_none(php, "Psy", "ProjectTrust").
+api_none(php, "Psy", "ShellLogger").
+api_none(php, "Psy", "Sudo").
+api_none(php, "Psy", "SuperglobalsEnv").
+api_none(php, "Psy", "SystemEnv").
+api_none(php, "Psy", "sh").
+api_none(php, "Psy.CodeCleaner", "getAliasesByTypeForNamespace").
+api_none(php, "Psy.CodeCleaner", "getAliasesForNamespace").
+api_none(php, "Psy.CodeCleaner", "getMessages").
+api_none(php, "Psy.CodeCleaner", "getNamespace").
+api_none(php, "Psy.CodeCleaner", "log").
+api_none(php, "Psy.CodeCleaner", "yolo").
+api_none(php, "Psy.ConfigPaths", "overrideDirs").
+api_none(php, "Psy.Configuration", "clipboardCommand").
+api_none(php, "Psy.Configuration", "colorMode").
+api_none(php, "Psy.Configuration", "errorLoggingLevel").
+api_none(php, "Psy.Configuration", "forceArrayIndexes").
+api_none(php, "Psy.Configuration", "getConfigDir").
+api_none(php, "Psy.Configuration", "getDataDir").
+api_none(php, "Psy.Configuration", "getDefaultIncludes").
+api_none(php, "Psy.Configuration", "getEraseDuplicates").
+api_none(php, "Psy.Configuration", "getExceptionDetails").
+api_none(php, "Psy.Configuration", "getHistorySize").
+api_none(php, "Psy.Configuration", "getImplicitUse").
+api_none(php, "Psy.Configuration", "getLogger").
+api_none(php, "Psy.Configuration", "getOutputVerbosity").
+api_none(php, "Psy.Configuration", "getProjectTrustMode").
+api_none(php, "Psy.Configuration", "getPrompt").
+api_none(php, "Psy.Configuration", "getStartupMessage").
+api_none(php, "Psy.Configuration", "getTabCompletion").
+api_none(php, "Psy.Configuration", "getTabCompletionMatchers").
+api_none(php, "Psy.Configuration", "getUpdateCheck").
+api_none(php, "Psy.Configuration", "getUpdateManualCheck").
+api_none(php, "Psy.Configuration", "hasPcntl").
+api_none(php, "Psy.Configuration", "hasReadline").
+api_none(php, "Psy.Configuration", "interactiveMode").
+api_none(php, "Psy.Configuration", "rawOutput").
+api_none(php, "Psy.Configuration", "requireSemicolons").
+api_none(php, "Psy.Configuration", "semicolonsSuppressReturn").
+api_none(php, "Psy.Configuration", "setAutoCompleter").
+api_none(php, "Psy.Configuration", "setChecker").
+api_none(php, "Psy.Configuration", "setClipboard").
+api_none(php, "Psy.Configuration", "setClipboardCommand").
+api_none(php, "Psy.Configuration", "setCodeCleaner").
+api_none(php, "Psy.Configuration", "setColorMode").
+api_none(php, "Psy.Configuration", "setConfigDir").
+api_none(php, "Psy.Configuration", "setDataDir").
+api_none(php, "Psy.Configuration", "setDefaultIncludes").
+api_none(php, "Psy.Configuration", "setDefaultPager").
+api_none(php, "Psy.Configuration", "setEraseDuplicates").
+api_none(php, "Psy.Configuration", "setErrorLoggingLevel").
+api_none(php, "Psy.Configuration", "setExceptionDetails").
+api_none(php, "Psy.Configuration", "setForceArrayIndexes").
+api_none(php, "Psy.Configuration", "setForceWarmAutoload").
+api_none(php, "Psy.Configuration", "setHistorySize").
+api_none(php, "Psy.Configuration", "setImplicitUse").
+api_none(php, "Psy.Configuration", "setInteractiveMode").
+api_none(php, "Psy.Configuration", "setPager").
+api_none(php, "Psy.Configuration", "setPrompt").
+api_none(php, "Psy.Configuration", "setRawOutput").
+api_none(php, "Psy.Configuration", "setReadline").
+api_none(php, "Psy.Configuration", "setRequireSemicolons").
+api_none(php, "Psy.Configuration", "setRuntimeDir").
+api_none(php, "Psy.Configuration", "setSemicolonsSuppressReturn").
+api_none(php, "Psy.Configuration", "setStartupMessage").
+api_none(php, "Psy.Configuration", "setStrictTypes").
+api_none(php, "Psy.Configuration", "setTabCompletion").
+api_none(php, "Psy.Configuration", "setTrustProject").
+api_none(php, "Psy.Configuration", "setUpdateCheck").
+api_none(php, "Psy.Configuration", "setUpdateManualCheck").
+api_none(php, "Psy.Configuration", "setUseBracketedPaste").
+api_none(php, "Psy.Configuration", "setUseDeprecatedMultilineStrings").
+api_none(php, "Psy.Configuration", "setUseExperimentalReadline").
+api_none(php, "Psy.Configuration", "setUseOsc52Clipboard").
+api_none(php, "Psy.Configuration", "setUsePcntl").
+api_none(php, "Psy.Configuration", "setUseReadline").
+api_none(php, "Psy.Configuration", "setUseSuggestions").
+api_none(php, "Psy.Configuration", "setUseSyntaxHighlighting").
+api_none(php, "Psy.Configuration", "setUseTabCompletion").
+api_none(php, "Psy.Configuration", "setUseUnicode").
+api_none(php, "Psy.Configuration", "setWarnOnMultipleConfigs").
+api_none(php, "Psy.Configuration", "setYolo").
+api_none(php, "Psy.Configuration", "strictTypes").
+api_none(php, "Psy.Configuration", "useDeprecatedMultilineStrings").
+api_none(php, "Psy.Configuration", "useExperimentalReadline").
+api_none(php, "Psy.Configuration", "useOsc52Clipboard").
+api_none(php, "Psy.Configuration", "useReadline").
+api_none(php, "Psy.Configuration", "useSuggestions").
+api_none(php, "Psy.Configuration", "useSyntaxHighlighting").
+api_none(php, "Psy.Configuration", "useTabCompletion").
+api_none(php, "Psy.Configuration", "useUnicode").
+api_none(php, "Psy.Configuration", "verbosity").
+api_none(php, "Psy.Configuration", "warnOnMultipleConfigs").
+api_none(php, "Psy.Configuration", "yolo").
+api_none(php, "Psy.Context", "get").
+api_none(php, "Psy.Context", "getAll").
+api_none(php, "Psy.Context", "getBoundClass").
+api_none(php, "Psy.Context", "getBoundObject").
+api_none(php, "Psy.Context", "getCommandScopeVariables").
+api_none(php, "Psy.Context", "getLastException").
+api_none(php, "Psy.Context", "getLastStdout").
+api_none(php, "Psy.Context", "getReturnValue").
+api_none(php, "Psy.Context", "getSpecialVariables").
+api_none(php, "Psy.Context", "getUnusedCommandScopeVariableNames").
+api_none(php, "Psy.Context", "isSpecialVariableName").
+api_none(php, "Psy.Context", "setAll").
+api_none(php, "Psy.Context", "setBoundClass").
+api_none(php, "Psy.Context", "setBoundObject").
+api_none(php, "Psy.Context", "setCommandScopeVariables").
+api_none(php, "Psy.Context", "setLastException").
+api_none(php, "Psy.Context", "setLastStdout").
+api_none(php, "Psy.Context", "setReturnValue").
+api_none(php, "Psy.ExecutionClosure", "execute").
+api_none(php, "Psy.ExecutionLoopClosure", "execute").
+api_none(php, "Psy.ProjectTrust", "getForceTrust").
+api_none(php, "Psy.ProjectTrust", "getForceUntrust").
+api_none(php, "Psy.ProjectTrust", "getMode").
+api_none(php, "Psy.ProjectTrust", "setForceTrust").
+api_none(php, "Psy.ProjectTrust", "setForceUntrust").
+api_none(php, "Psy.ProjectTrust", "setMode").
+api_none(php, "Psy.ProjectTrust", "setModeFromEnv").
+api_none(php, "Psy.Shell", "addCompletionSources").
+api_none(php, "Psy.Shell", "clearPendingCodeBuffer").
+api_none(php, "Psy.Shell", "getBoundClass").
+api_none(php, "Psy.Shell", "getBoundObject").
+api_none(php, "Psy.Shell", "getCodeBuffer").
+api_none(php, "Psy.Shell", "getIncludes").
+api_none(php, "Psy.Shell", "getLastExecSuccess").
+api_none(php, "Psy.Shell", "getPendingCodeBuffer").
+api_none(php, "Psy.Shell", "getScopeVariable").
+api_none(php, "Psy.Shell", "getScopeVariableNames").
+api_none(php, "Psy.Shell", "getScopeVariables").
+api_none(php, "Psy.Shell", "getScopeVariablesDiff").
+api_none(php, "Psy.Shell", "getSpecialScopeVariables").
+api_none(php, "Psy.Shell", "getUnusedCommandScopeVariableNames").
+api_none(php, "Psy.Shell", "getVersion").
+api_none(php, "Psy.Shell", "getVersionHeader").
+api_none(php, "Psy.Shell", "hasCode").
+api_none(php, "Psy.Shell", "isIncluded").
+api_none(php, "Psy.Shell", "isPhar").
+api_none(php, "Psy.Shell", "resetCodeBuffer").
+api_none(php, "Psy.Shell", "setBoundClass").
+api_none(php, "Psy.Shell", "setBoundObject").
+api_none(php, "Psy.Shell", "setIncludes").
+api_none(php, "Psy.Shell", "setScopeVariables").
+api_none(php, "Psy.ShellLogger", "isCommandDisabled").
+api_none(php, "Psy.ShellLogger", "isExecuteDisabled").
+api_none(php, "Psy.ShellLogger", "isInputDisabled").
+api_none(php, "Psy.Sudo", "assignProperty").
+api_none(php, "Psy.Sudo", "callMethod").
+api_none(php, "Psy.Sudo", "callStatic").
+api_none(php, "Psy.Sudo", "fetchClassConst").
+api_none(php, "Psy.Sudo", "newInstance").
+api_none(php, "Psy.SuperglobalsEnv", "get").
+api_none(php, "Psy/Clipboard", "CommandClipboardMethod").
+api_none(php, "Psy/Clipboard", "NullClipboardMethod").
+api_none(php, "Psy/Clipboard", "Osc52ClipboardMethod").
+api_none(php, "Psy/CodeAnalysis", "BufferAnalysis").
+api_none(php, "Psy/CodeAnalysis.BufferAnalysis", "endsInOpenStringOrComment").
+api_none(php, "Psy/CodeAnalysis.BufferAnalysis", "getAst").
+api_none(php, "Psy/CodeAnalysis.BufferAnalysis", "getLastError").
+api_none(php, "Psy/CodeAnalysis.BufferAnalysis", "getTokenPositions").
+api_none(php, "Psy/CodeAnalysis.BufferAnalysis", "getTokens").
+api_none(php, "Psy/CodeAnalysis.BufferAnalysis", "hasBalancedBrackets").
+api_none(php, "Psy/CodeAnalysis.BufferAnalysis", "hasTrailingOperator").
+api_none(php, "Psy/CodeCleaner", "AbstractClassPass").
+api_none(php, "Psy/CodeCleaner", "AssignThisVariablePass").
+api_none(php, "Psy/CodeCleaner", "CallTimePassByReferencePass").
+api_none(php, "Psy/CodeCleaner", "CalledClassPass").
+api_none(php, "Psy/CodeCleaner", "CodeCleanerPass").
+api_none(php, "Psy/CodeCleaner", "EmptyArrayDimFetchPass").
+api_none(php, "Psy/CodeCleaner", "ExitPass").
+api_none(php, "Psy/CodeCleaner", "FinalClassPass").
+api_none(php, "Psy/CodeCleaner", "FunctionContextPass").
+api_none(php, "Psy/CodeCleaner", "FunctionReturnInWriteContextPass").
+api_none(php, "Psy/CodeCleaner", "ImplicitReturnPass").
+api_none(php, "Psy/CodeCleaner", "ImplicitUsePass").
+api_none(php, "Psy/CodeCleaner", "IssetPass").
+api_none(php, "Psy/CodeCleaner", "LabelContextPass").
+api_none(php, "Psy/CodeCleaner", "LeavePsyshAlonePass").
+api_none(php, "Psy/CodeCleaner", "ListPass").
+api_none(php, "Psy/CodeCleaner", "LoopContextPass").
+api_none(php, "Psy/CodeCleaner", "MagicConstantsPass").
+api_none(php, "Psy/CodeCleaner", "NamespaceAwarePass").
+api_none(php, "Psy/CodeCleaner", "NamespacePass").
+api_none(php, "Psy/CodeCleaner", "NoReturnValue").
+api_none(php, "Psy/CodeCleaner", "PassableByReferencePass").
+api_none(php, "Psy/CodeCleaner", "RequirePass").
+api_none(php, "Psy/CodeCleaner", "ReturnTypePass").
+api_none(php, "Psy/CodeCleaner", "StrictTypesPass").
+api_none(php, "Psy/CodeCleaner", "UseStatementPass").
+api_none(php, "Psy/CodeCleaner", "ValidClassNamePass").
+api_none(php, "Psy/CodeCleaner", "ValidConstructorPass").
+api_none(php, "Psy/CodeCleaner", "ValidFunctionNamePass").
+api_none(php, "Psy/CodeCleaner.CalledClassPass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.CalledClassPass", "leaveNode").
+api_none(php, "Psy/CodeCleaner.EmptyArrayDimFetchPass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.ExitPass", "leaveNode").
+api_none(php, "Psy/CodeCleaner.FinalClassPass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.FunctionContextPass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.FunctionContextPass", "leaveNode").
+api_none(php, "Psy/CodeCleaner.LabelContextPass", "afterTraverse").
+api_none(php, "Psy/CodeCleaner.LabelContextPass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.LabelContextPass", "leaveNode").
+api_none(php, "Psy/CodeCleaner.LeavePsyshAlonePass", "enterNode").
+api_none(php, "Psy/CodeCleaner.LoopContextPass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.LoopContextPass", "leaveNode").
+api_none(php, "Psy/CodeCleaner.NamespaceAwarePass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.NamespaceAwarePass", "setCleaner").
+api_none(php, "Psy/CodeCleaner.NamespacePass", "setCleaner").
+api_none(php, "Psy/CodeCleaner.NoReturnValue", "create").
+api_none(php, "Psy/CodeCleaner.ReturnTypePass", "leaveNode").
+api_none(php, "Psy/CodeCleaner.UseStatementPass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.UseStatementPass", "setCleaner").
+api_none(php, "Psy/CodeCleaner.ValidClassNamePass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.ValidClassNamePass", "leaveNode").
+api_none(php, "Psy/CodeCleaner.ValidClassNamePass", "setCleaner").
+api_none(php, "Psy/CodeCleaner.ValidConstructorPass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.ValidFunctionNamePass", "beforeTraverse").
+api_none(php, "Psy/CodeCleaner.ValidFunctionNamePass", "leaveNode").
+api_none(php, "Psy/CodeCleaner.ValidFunctionNamePass", "setCleaner").
+api_none(php, "Psy/Command.BufferCommand", "setReadline").
+api_none(php, "Psy/Command.ConfigCommand", "setConfiguration").
+api_none(php, "Psy/Command.CopyCommand", "setCodeCleaner").
+api_none(php, "Psy/Command.CopyCommand", "setConfiguration").
+api_none(php, "Psy/Command.CopyCommand", "setContext").
+api_none(php, "Psy/Command.DocCommand", "setCodeCleaner").
+api_none(php, "Psy/Command.DocCommand", "setConfiguration").
+api_none(php, "Psy/Command.DocCommand", "setContext").
+api_none(php, "Psy/Command.DocCommand", "supportsArgumentCompletion").
+api_none(php, "Psy/Command.DumpCommand", "setCodeCleaner").
+api_none(php, "Psy/Command.DumpCommand", "setContext").
+api_none(php, "Psy/Command.DumpCommand", "setPresenter").
+api_none(php, "Psy/Command.EditCommand", "setContext").
+api_none(php, "Psy/Command.HelpCommand", "setCommand").
+api_none(php, "Psy/Command.HelpCommand", "setCommandInput").
+api_none(php, "Psy/Command.HistoryCommand", "escape").
+api_none(php, "Psy/Command.HistoryCommand", "setReadline").
+api_none(php, "Psy/Command.ListCommand", "setCodeCleaner").
+api_none(php, "Psy/Command.ListCommand", "setContext").
+api_none(php, "Psy/Command.ListCommand", "setPresenter").
+api_none(php, "Psy/Command.ParseCommand", "setContext").
+api_none(php, "Psy/Command.ReflectingCommand", "setCodeCleaner").
+api_none(php, "Psy/Command.ReflectingCommand", "setContext").
+api_none(php, "Psy/Command.ShowCommand", "setCodeCleaner").
+api_none(php, "Psy/Command.ShowCommand", "setContext").
+api_none(php, "Psy/Command.SudoCommand", "setReadline").
+api_none(php, "Psy/Command.WtfCommand", "setContext").
+api_none(php, "Psy/Command.YoloCommand", "setReadline").
+api_none(php, "Psy/Command/Config.AbstractConfigCommand", "setConfiguration").
+api_none(php, "Psy/Command/Config.ConfigGetCommand", "setConfiguration").
+api_none(php, "Psy/Command/Config.ConfigListCommand", "asText").
+api_none(php, "Psy/Command/Config.ConfigListCommand", "setConfiguration").
+api_none(php, "Psy/Command/Config.ConfigSetCommand", "setConfiguration").
+api_none(php, "Psy/Command/ListCommand", "ClassConstantEnumerator").
+api_none(php, "Psy/Command/ListCommand", "ClassEnumerator").
+api_none(php, "Psy/Command/ListCommand", "ConstantEnumerator").
+api_none(php, "Psy/Command/ListCommand", "Enumerator").
+api_none(php, "Psy/Command/ListCommand", "FunctionEnumerator").
+api_none(php, "Psy/Command/ListCommand", "GlobalVariableEnumerator").
+api_none(php, "Psy/Command/ListCommand", "MethodEnumerator").
+api_none(php, "Psy/Command/ListCommand", "PropertyEnumerator").
+api_none(php, "Psy/Command/ListCommand", "VariableEnumerator").
+api_none(php, "Psy/Command/TimeitCommand", "TimeitVisitor").
+api_none(php, "Psy/Command/TimeitCommand.TimeitVisitor", "afterTraverse").
+api_none(php, "Psy/Command/TimeitCommand.TimeitVisitor", "beforeTraverse").
+api_none(php, "Psy/Command/TimeitCommand.TimeitVisitor", "leaveNode").
+api_none(php, "Psy/Completion", "AnalysisResult").
+api_none(php, "Psy/Completion", "CompletionKind").
+api_none(php, "Psy/Completion", "CompletionRequest").
+api_none(php, "Psy/Completion", "DeepestNodeVisitor").
+api_none(php, "Psy/Completion", "FuzzyMatcher").
+api_none(php, "Psy/Completion", "SymbolCatalog").
+api_none(php, "Psy/Completion.AnalysisResult", "withContext").
+api_none(php, "Psy/Completion.CompletionEngine", "addRefiner").
+api_none(php, "Psy/Completion.CompletionEngine", "addSource").
+api_none(php, "Psy/Completion.CompletionRequest", "getBuffer").
+api_none(php, "Psy/Completion.CompletionRequest", "getCursor").
+api_none(php, "Psy/Completion.CompletionRequest", "getMode").
+api_none(php, "Psy/Completion.CompletionRequest", "getReadlineInfo").
+api_none(php, "Psy/Completion.DeepestNodeVisitor", "enterNode").
+api_none(php, "Psy/Completion.DeepestNodeVisitor", "getDeepestNode").
+api_none(php, "Psy/Completion.FuzzyMatcher", "matches").
+api_none(php, "Psy/Completion.SymbolCatalog", "getAttributeClasses").
+api_none(php, "Psy/Completion.SymbolCatalog", "getClasses").
+api_none(php, "Psy/Completion.SymbolCatalog", "getConstants").
+api_none(php, "Psy/Completion.SymbolCatalog", "getFunctions").
+api_none(php, "Psy/Completion.SymbolCatalog", "getInterfaces").
+api_none(php, "Psy/Completion.SymbolCatalog", "getNamespaces").
+api_none(php, "Psy/Completion.SymbolCatalog", "getTraits").
+api_none(php, "Psy/Completion.SymbolCatalog", "getVersion").
+api_none(php, "Psy/Completion.TypeResolver", "resolveValue").
+api_none(php, "Psy/Completion/Refiner", "CommandSyntaxRefiner").
+api_none(php, "Psy/Completion/Refiner", "PartialInputRefiner").
+api_none(php, "Psy/Completion/Refiner.CommandSyntaxRefiner", "refine").
+api_none(php, "Psy/Completion/Refiner.PartialInputRefiner", "refine").
+api_none(php, "Psy/Completion/Source", "CatalogSource").
+api_none(php, "Psy/Completion/Source", "ClassConstantSource").
+api_none(php, "Psy/Completion/Source", "HistorySource").
+api_none(php, "Psy/Completion/Source", "KeywordSource").
+api_none(php, "Psy/Completion/Source", "MagicMethodSource").
+api_none(php, "Psy/Completion/Source", "MagicPropertySource").
+api_none(php, "Psy/Completion/Source", "MatcherAdapterSource").
+api_none(php, "Psy/Completion/Source", "MethodSource").
+api_none(php, "Psy/Completion/Source", "NamespaceSource").
+api_none(php, "Psy/Completion/Source", "ObjectMethodSource").
+api_none(php, "Psy/Completion/Source", "ObjectPropertySource").
+api_none(php, "Psy/Completion/Source", "PropertySource").
+api_none(php, "Psy/Completion/Source", "StaticMethodSource").
+api_none(php, "Psy/Completion/Source", "StaticPropertySource").
+api_none(php, "Psy/Completion/Source", "VariableSource").
+api_none(php, "Psy/Completion/Source.CatalogSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.CatalogSource", "getCompletions").
+api_none(php, "Psy/Completion/Source.ClassConstantSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.CommandArgumentSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.CommandOptionSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.CommandSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.CommandSource", "getCompletions").
+api_none(php, "Psy/Completion/Source.HistorySource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.HistorySource", "getCompletions").
+api_none(php, "Psy/Completion/Source.KeywordSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.KeywordSource", "getCompletions").
+api_none(php, "Psy/Completion/Source.MagicMethodSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.MagicPropertySource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.MatcherAdapterSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.MethodSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.NamespaceSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.NamespaceSource", "getCompletions").
+api_none(php, "Psy/Completion/Source.ObjectMethodSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.ObjectPropertySource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.PropertySource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.StaticMethodSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.StaticPropertySource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.VariableSource", "appliesToKind").
+api_none(php, "Psy/Completion/Source.VariableSource", "getCompletions").
+api_none(php, "Psy/Exception", "DeprecatedException").
+api_none(php, "Psy/Exception", "ErrorException").
+api_none(php, "Psy/Exception", "FatalErrorException").
+api_none(php, "Psy/Exception", "InterruptException").
+api_none(php, "Psy/Exception", "InvalidManualException").
+api_none(php, "Psy/Exception", "RuntimeException").
+api_none(php, "Psy/Exception", "UnexpectedTargetException").
+api_none(php, "Psy/Exception.BreakException", "getRawMessage").
+api_none(php, "Psy/Exception.DeprecatedException", "getRawMessage").
+api_none(php, "Psy/Exception.ErrorException", "fromError").
+api_none(php, "Psy/Exception.ErrorException", "getRawMessage").
+api_none(php, "Psy/Exception.ErrorException", "throwException").
+api_none(php, "Psy/Exception.FatalErrorException", "fromError").
+api_none(php, "Psy/Exception.FatalErrorException", "getRawMessage").
+api_none(php, "Psy/Exception.FatalErrorException", "throwException").
+api_none(php, "Psy/Exception.InterruptException", "getRawMessage").
+api_none(php, "Psy/Exception.InvalidManualException", "getManualFile").
+api_none(php, "Psy/Exception.InvalidManualException", "getRawMessage").
+api_none(php, "Psy/Exception.RuntimeException", "getRawMessage").
+api_none(php, "Psy/Exception.ThrowUpException", "fromThrowable").
+api_none(php, "Psy/Exception.UnexpectedTargetException", "getRawMessage").
+api_none(php, "Psy/Exception.UnexpectedTargetException", "getTarget").
+api_none(php, "Psy/ExecutionLoop", "AbstractListener").
+api_none(php, "Psy/ExecutionLoop", "ExecutionLoggingListener").
+api_none(php, "Psy/ExecutionLoop", "InputLoggingListener").
+api_none(php, "Psy/ExecutionLoop", "ProcessForker").
+api_none(php, "Psy/ExecutionLoop", "SignalHandler").
+api_none(php, "Psy/ExecutionLoop", "UopzReloaderVisitor").
+api_none(php, "Psy/ExecutionLoop.AbstractListener", "afterLoop").
+api_none(php, "Psy/ExecutionLoop.AbstractListener", "afterRun").
+api_none(php, "Psy/ExecutionLoop.AbstractListener", "beforeLoop").
+api_none(php, "Psy/ExecutionLoop.AbstractListener", "beforeRun").
+api_none(php, "Psy/ExecutionLoop.AbstractListener", "onExecute").
+api_none(php, "Psy/ExecutionLoop.AbstractListener", "onInput").
+api_none(php, "Psy/ExecutionLoop.ExecutionLoggingListener", "afterLoop").
+api_none(php, "Psy/ExecutionLoop.ExecutionLoggingListener", "afterRun").
+api_none(php, "Psy/ExecutionLoop.ExecutionLoggingListener", "beforeLoop").
+api_none(php, "Psy/ExecutionLoop.ExecutionLoggingListener", "beforeRun").
+api_none(php, "Psy/ExecutionLoop.ExecutionLoggingListener", "isSupported").
+api_none(php, "Psy/ExecutionLoop.ExecutionLoggingListener", "onInput").
+api_none(php, "Psy/ExecutionLoop.InputLoggingListener", "afterLoop").
+api_none(php, "Psy/ExecutionLoop.InputLoggingListener", "afterRun").
+api_none(php, "Psy/ExecutionLoop.InputLoggingListener", "beforeLoop").
+api_none(php, "Psy/ExecutionLoop.InputLoggingListener", "beforeRun").
+api_none(php, "Psy/ExecutionLoop.InputLoggingListener", "isSupported").
+api_none(php, "Psy/ExecutionLoop.InputLoggingListener", "onExecute").
+api_none(php, "Psy/ExecutionLoop.ProcessForker", "onInput").
+api_none(php, "Psy/ExecutionLoop.RunkitReloader", "afterLoop").
+api_none(php, "Psy/ExecutionLoop.RunkitReloader", "afterRun").
+api_none(php, "Psy/ExecutionLoop.RunkitReloader", "beforeLoop").
+api_none(php, "Psy/ExecutionLoop.RunkitReloader", "beforeRun").
+api_none(php, "Psy/ExecutionLoop.RunkitReloader", "isSupported").
+api_none(php, "Psy/ExecutionLoop.RunkitReloader", "onExecute").
+api_none(php, "Psy/ExecutionLoop.RunkitReloader", "setOutput").
+api_none(php, "Psy/ExecutionLoop.SignalHandler", "beforeLoop").
+api_none(php, "Psy/ExecutionLoop.SignalHandler", "onInput").
+api_none(php, "Psy/ExecutionLoop.UopzReloader", "afterLoop").
+api_none(php, "Psy/ExecutionLoop.UopzReloader", "afterRun").
+api_none(php, "Psy/ExecutionLoop.UopzReloader", "beforeLoop").
+api_none(php, "Psy/ExecutionLoop.UopzReloader", "beforeRun").
+api_none(php, "Psy/ExecutionLoop.UopzReloader", "onExecute").
+api_none(php, "Psy/ExecutionLoop.UopzReloader", "setOutput").
+api_none(php, "Psy/ExecutionLoop.UopzReloaderVisitor", "getWarnings").
+api_none(php, "Psy/ExecutionLoop.UopzReloaderVisitor", "hasSkips").
+api_none(php, "Psy/ExecutionLoop.UopzReloaderVisitor", "hasWarnings").
+api_none(php, "Psy/ExecutionLoop.UopzReloaderVisitor", "leaveNode").
+api_none(php, "Psy/Formatter", "CodeFormatter").
+api_none(php, "Psy/Formatter", "DocblockFormatter").
+api_none(php, "Psy/Formatter", "LinkFormatter").
+api_none(php, "Psy/Formatter", "ManualWrapper").
+api_none(php, "Psy/Formatter", "SignatureFormatter").
+api_none(php, "Psy/Formatter", "TraceFormatter").
+api_none(php, "Psy/Formatter.LinkFormatter", "encodeHrefForOsc8").
+api_none(php, "Psy/Formatter.LinkFormatter", "getPhpNetUrl").
+api_none(php, "Psy/Formatter.LinkFormatter", "setStyles").
+api_none(php, "Psy/Formatter.LinkFormatter", "styleWithHref").
+api_none(php, "Psy/Formatter.LinkFormatter", "supportsLinks").
+api_none(php, "Psy/Formatter.SignatureFormatter", "setManual").
+api_none(php, "Psy/Formatter.SignatureFormatter", "setManualDb").
+api_none(php, "Psy/Formatter.SignatureFormatter", "setStyles").
+api_none(php, "Psy/Input", "FilterOptions").
+api_none(php, "Psy/Input", "SilentInput").
+api_none(php, "Psy/Input.FilterOptions", "bind").
+api_none(php, "Psy/Input.FilterOptions", "getOptions").
+api_none(php, "Psy/Input.FilterOptions", "hasFilter").
+api_none(php, "Psy/Input.FilterOptions", "match").
+api_none(php, "Psy/Input.SilentInput", "__toString").
+api_none(php, "Psy/Logger", "CallbackLogger").
+api_none(php, "Psy/Logger.CallbackLogger", "log").
+api_none(php, "Psy/Manual", "V2Manual").
+api_none(php, "Psy/Manual.V2Manual", "get").
+api_none(php, "Psy/Manual.V2Manual", "getIds").
+api_none(php, "Psy/Manual.V2Manual", "getMeta").
+api_none(php, "Psy/Manual.V2Manual", "getVersion").
+api_none(php, "Psy/Manual.V3Manual", "getVersion").
+api_none(php, "Psy/ManualUpdater", "GitHubChecker").
+api_none(php, "Psy/ManualUpdater", "Installer").
+api_none(php, "Psy/ManualUpdater", "IntervalChecker").
+api_none(php, "Psy/ManualUpdater", "ManualUpdate").
+api_none(php, "Psy/ManualUpdater.Installer", "getInstallPath").
+api_none(php, "Psy/ManualUpdater.ManualUpdate", "setDownloader").
+api_none(php, "Psy/Output", "ShellOutputAdapter").
+api_none(php, "Psy/Output", "Theme").
+api_none(php, "Psy/Output.BuiltinOutputPager", "doWrite").
+api_none(php, "Psy/Output.PassthruPager", "close").
+api_none(php, "Psy/Output.ProcOutputPager", "close").
+api_none(php, "Psy/Output.ShellOutput", "consumeVisibleOutputWritten").
+api_none(php, "Psy/Output.ShellOutput", "setWriteListener").
+api_none(php, "Psy/Output.ShellOutput", "startPaging").
+api_none(php, "Psy/Output.Theme", "bufferPrompt").
+api_none(php, "Psy/Output.Theme", "compact").
+api_none(php, "Psy/Output.Theme", "equals").
+api_none(php, "Psy/Output.Theme", "getInlineStyles").
+api_none(php, "Psy/Output.Theme", "getName").
+api_none(php, "Psy/Output.Theme", "prompt").
+api_none(php, "Psy/Output.Theme", "replayPrompt").
+api_none(php, "Psy/Output.Theme", "returnValue").
+api_none(php, "Psy/Output.Theme", "setBufferPrompt").
+api_none(php, "Psy/Output.Theme", "setCompact").
+api_none(php, "Psy/Output.Theme", "setGrayFallback").
+api_none(php, "Psy/Output.Theme", "setPrompt").
+api_none(php, "Psy/Output.Theme", "setReplayPrompt").
+api_none(php, "Psy/Output.Theme", "setReturnValue").
+api_none(php, "Psy/Output.Theme", "setStyles").
+api_none(php, "Psy/Readline", "InteractiveReadline").
+api_none(php, "Psy/Readline", "Transient").
+api_none(php, "Psy/Readline.GNUReadline", "isSupported").
+api_none(php, "Psy/Readline.InteractiveReadline", "getHistory").
+api_none(php, "Psy/Readline.InteractiveReadline", "listHistory").
+api_none(php, "Psy/Readline.InteractiveReadline", "listSessionHistory").
+api_none(php, "Psy/Readline.InteractiveReadline", "redisplay").
+api_none(php, "Psy/Readline.InteractiveReadline", "setOutputWritten").
+api_none(php, "Psy/Readline.InteractiveReadline", "setRequireSemicolons").
+api_none(php, "Psy/Readline.InteractiveReadline", "setTheme").
+api_none(php, "Psy/Readline.InteractiveReadline", "setUseSuggestions").
+api_none(php, "Psy/Readline.InteractiveReadline", "setUseSyntaxHighlighting").
+api_none(php, "Psy/Readline.InteractiveReadline", "setUseUnicode").
+api_none(php, "Psy/Readline.InteractiveReadline", "supportsBracketedPaste").
+api_none(php, "Psy/Readline.LegacyReadline", "append").
+api_none(php, "Psy/Readline.LegacyReadline", "clearBuffer").
+api_none(php, "Psy/Readline.LegacyReadline", "getBuffer").
+api_none(php, "Psy/Readline.LegacyReadline", "hasBuffer").
+api_none(php, "Psy/Readline.LegacyReadline", "isSupported").
+api_none(php, "Psy/Readline.LegacyReadline", "setBufferPrompt").
+api_none(php, "Psy/Readline.LegacyReadline", "setOutput").
+api_none(php, "Psy/Readline.LegacyReadline", "setShell").
+api_none(php, "Psy/Readline.LegacyReadline", "supportsBracketedPaste").
+api_none(php, "Psy/Readline.Libedit", "isSupported").
+api_none(php, "Psy/Readline.Libedit", "supportsBracketedPaste").
+api_none(php, "Psy/Readline.Transient", "addHistory").
+api_none(php, "Psy/Readline.Transient", "clearHistory").
+api_none(php, "Psy/Readline.Transient", "isSupported").
+api_none(php, "Psy/Readline.Transient", "listHistory").
+api_none(php, "Psy/Readline.Transient", "readHistory").
+api_none(php, "Psy/Readline.Transient", "redisplay").
+api_none(php, "Psy/Readline.Transient", "supportsBracketedPaste").
+api_none(php, "Psy/Readline.Transient", "writeHistory").
+api_none(php, "Psy/Readline.Userland", "addHistory").
+api_none(php, "Psy/Readline.Userland", "bootstrapHoa").
+api_none(php, "Psy/Readline.Userland", "clearHistory").
+api_none(php, "Psy/Readline.Userland", "listHistory").
+api_none(php, "Psy/Readline.Userland", "readHistory").
+api_none(php, "Psy/Readline.Userland", "supportsBracketedPaste").
+api_none(php, "Psy/Readline.Userland", "writeHistory").
+api_none(php, "Psy/Readline/Hoa", "AutocompleterAggregate").
+api_none(php, "Psy/Readline/Hoa", "AutocompleterPath").
+api_none(php, "Psy/Readline/Hoa", "AutocompleterWord").
+api_none(php, "Psy/Readline/Hoa", "Console").
+api_none(php, "Psy/Readline/Hoa", "ConsoleCursor").
+api_none(php, "Psy/Readline/Hoa", "ConsoleException").
+api_none(php, "Psy/Readline/Hoa", "ConsoleOutput").
+api_none(php, "Psy/Readline/Hoa", "ConsoleWindow").
+api_none(php, "Psy/Readline/Hoa", "Event").
+api_none(php, "Psy/Readline/Hoa", "EventBucket").
+api_none(php, "Psy/Readline/Hoa", "EventException").
+api_none(php, "Psy/Readline/Hoa", "EventListener").
+api_none(php, "Psy/Readline/Hoa", "Exception").
+api_none(php, "Psy/Readline/Hoa", "ExceptionIdle").
+api_none(php, "Psy/Readline/Hoa", "FileDoesNotExistException").
+api_none(php, "Psy/Readline/Hoa", "FileException").
+api_none(php, "Psy/Readline/Hoa", "FileFinder").
+api_none(php, "Psy/Readline/Hoa", "ProtocolException").
+api_none(php, "Psy/Readline/Hoa", "ProtocolNode").
+api_none(php, "Psy/Readline/Hoa", "ProtocolNodeLibrary").
+api_none(php, "Psy/Readline/Hoa", "ProtocolWrapper").
+api_none(php, "Psy/Readline/Hoa", "Readline").
+api_none(php, "Psy/Readline/Hoa", "StreamContext").
+api_none(php, "Psy/Readline/Hoa", "StreamException").
+api_none(php, "Psy/Readline/Hoa", "Ustring").
+api_none(php, "Psy/Readline/Hoa", "Xcallable").
+api_none(php, "Psy/Readline/Hoa", "_Protocol").
+api_none(php, "Psy/Readline/Hoa.AutocompleterAggregate", "getAutocompleters").
+api_none(php, "Psy/Readline/Hoa.AutocompleterAggregate", "getWordDefinition").
+api_none(php, "Psy/Readline/Hoa.AutocompleterPath", "getDefaultIteratorFactory").
+api_none(php, "Psy/Readline/Hoa.AutocompleterPath", "getIteratorFactory").
+api_none(php, "Psy/Readline/Hoa.AutocompleterPath", "getRoot").
+api_none(php, "Psy/Readline/Hoa.AutocompleterPath", "getWordDefinition").
+api_none(php, "Psy/Readline/Hoa.AutocompleterPath", "setIteratorFactory").
+api_none(php, "Psy/Readline/Hoa.AutocompleterPath", "setRoot").
+api_none(php, "Psy/Readline/Hoa.AutocompleterWord", "complete").
+api_none(php, "Psy/Readline/Hoa.AutocompleterWord", "getWordDefinition").
+api_none(php, "Psy/Readline/Hoa.AutocompleterWord", "getWords").
+api_none(php, "Psy/Readline/Hoa.AutocompleterWord", "setWords").
+api_none(php, "Psy/Readline/Hoa.Console", "getOutput").
+api_none(php, "Psy/Readline/Hoa.Console", "isTmuxRunning").
+api_none(php, "Psy/Readline/Hoa.Console", "setInput").
+api_none(php, "Psy/Readline/Hoa.Console", "setOutput").
+api_none(php, "Psy/Readline/Hoa.Console", "setTput").
+api_none(php, "Psy/Readline/Hoa.ConsoleException", "getArguments").
+api_none(php, "Psy/Readline/Hoa.ConsoleException", "getBacktrace").
+api_none(php, "Psy/Readline/Hoa.ConsoleException", "getFormattedMessage").
+api_none(php, "Psy/Readline/Hoa.ConsoleException", "getFrom").
+api_none(php, "Psy/Readline/Hoa.ConsoleException", "getRawMessage").
+api_none(php, "Psy/Readline/Hoa.ConsoleException", "send").
+api_none(php, "Psy/Readline/Hoa.ConsoleInput", "getStream").
+api_none(php, "Psy/Readline/Hoa.ConsoleOutput", "considerMultiplexer").
+api_none(php, "Psy/Readline/Hoa.ConsoleOutput", "getStream").
+api_none(php, "Psy/Readline/Hoa.ConsoleOutput", "isMultiplexerConsidered").
+api_none(php, "Psy/Readline/Hoa.ConsoleOutput", "truncate").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "__toString").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getBasename").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getCommand").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getCommandLine").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getCwd").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getDirname").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getEnvironment").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getOptions").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getStream").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "getTimeout").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "isOpened").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.ConsoleProcessus", "setTimeout").
+api_none(php, "Psy/Readline/Hoa.ConsoleTput", "count").
+api_none(php, "Psy/Readline/Hoa.ConsoleTput", "get").
+api_none(php, "Psy/Readline/Hoa.ConsoleTput", "getInformations").
+api_none(php, "Psy/Readline/Hoa.ConsoleTput", "getTerm").
+api_none(php, "Psy/Readline/Hoa.ConsoleTput", "has").
+api_none(php, "Psy/Readline/Hoa.ConsoleWindow", "getInstance").
+api_none(php, "Psy/Readline/Hoa.Event", "eventExists").
+api_none(php, "Psy/Readline/Hoa.Event", "getEvent").
+api_none(php, "Psy/Readline/Hoa.Event", "isListened").
+api_none(php, "Psy/Readline/Hoa.Event", "notify").
+api_none(php, "Psy/Readline/Hoa.Event", "register").
+api_none(php, "Psy/Readline/Hoa.Event", "unregister").
+api_none(php, "Psy/Readline/Hoa.EventBucket", "getData").
+api_none(php, "Psy/Readline/Hoa.EventBucket", "getSource").
+api_none(php, "Psy/Readline/Hoa.EventBucket", "send").
+api_none(php, "Psy/Readline/Hoa.EventBucket", "setData").
+api_none(php, "Psy/Readline/Hoa.EventBucket", "setSource").
+api_none(php, "Psy/Readline/Hoa.EventException", "getArguments").
+api_none(php, "Psy/Readline/Hoa.EventException", "getBacktrace").
+api_none(php, "Psy/Readline/Hoa.EventException", "getFormattedMessage").
+api_none(php, "Psy/Readline/Hoa.EventException", "getFrom").
+api_none(php, "Psy/Readline/Hoa.EventException", "getRawMessage").
+api_none(php, "Psy/Readline/Hoa.EventException", "send").
+api_none(php, "Psy/Readline/Hoa.EventListener", "addIds").
+api_none(php, "Psy/Readline/Hoa.EventListener", "detachAll").
+api_none(php, "Psy/Readline/Hoa.EventListener", "fire").
+api_none(php, "Psy/Readline/Hoa.EventListener", "listenerExists").
+api_none(php, "Psy/Readline/Hoa.Exception", "getArguments").
+api_none(php, "Psy/Readline/Hoa.Exception", "getBacktrace").
+api_none(php, "Psy/Readline/Hoa.Exception", "getFormattedMessage").
+api_none(php, "Psy/Readline/Hoa.Exception", "getFrom").
+api_none(php, "Psy/Readline/Hoa.Exception", "getRawMessage").
+api_none(php, "Psy/Readline/Hoa.Exception", "send").
+api_none(php, "Psy/Readline/Hoa.ExceptionIdle", "getArguments").
+api_none(php, "Psy/Readline/Hoa.ExceptionIdle", "getBacktrace").
+api_none(php, "Psy/Readline/Hoa.ExceptionIdle", "getFormattedMessage").
+api_none(php, "Psy/Readline/Hoa.ExceptionIdle", "getFrom").
+api_none(php, "Psy/Readline/Hoa.ExceptionIdle", "getRawMessage").
+api_none(php, "Psy/Readline/Hoa.ExceptionIdle", "send").
+api_none(php, "Psy/Readline/Hoa.File", "__toString").
+api_none(php, "Psy/Readline/Hoa.File", "deleteBuffer").
+api_none(php, "Psy/Readline/Hoa.File", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.File", "getBasename").
+api_none(php, "Psy/Readline/Hoa.File", "getBufferLevel").
+api_none(php, "Psy/Readline/Hoa.File", "getBufferSize").
+api_none(php, "Psy/Readline/Hoa.File", "getDirname").
+api_none(php, "Psy/Readline/Hoa.File", "getExtension").
+api_none(php, "Psy/Readline/Hoa.File", "getFilename").
+api_none(php, "Psy/Readline/Hoa.File", "getMode").
+api_none(php, "Psy/Readline/Hoa.File", "getStream").
+api_none(php, "Psy/Readline/Hoa.File", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.File", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.File", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.File", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.File", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.File", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.File", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.File", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.File", "isOpened").
+api_none(php, "Psy/Readline/Hoa.File", "newBuffer").
+api_none(php, "Psy/Readline/Hoa.File", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.File", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.File", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "__toString").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getBasename").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getDirname").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getExtension").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getFilename").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getMode").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getStream").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "isOpened").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileDirectory", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.FileDoesNotExistException", "getArguments").
+api_none(php, "Psy/Readline/Hoa.FileDoesNotExistException", "getBacktrace").
+api_none(php, "Psy/Readline/Hoa.FileDoesNotExistException", "getFormattedMessage").
+api_none(php, "Psy/Readline/Hoa.FileDoesNotExistException", "getFrom").
+api_none(php, "Psy/Readline/Hoa.FileDoesNotExistException", "getRawMessage").
+api_none(php, "Psy/Readline/Hoa.FileDoesNotExistException", "send").
+api_none(php, "Psy/Readline/Hoa.FileException", "getArguments").
+api_none(php, "Psy/Readline/Hoa.FileException", "getBacktrace").
+api_none(php, "Psy/Readline/Hoa.FileException", "getFormattedMessage").
+api_none(php, "Psy/Readline/Hoa.FileException", "getFrom").
+api_none(php, "Psy/Readline/Hoa.FileException", "getRawMessage").
+api_none(php, "Psy/Readline/Hoa.FileException", "send").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "childFirst").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "directories").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "dots").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "files").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "filter").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "followSymlinks").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "getFirst").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "getFlags").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "getMaxDepth").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "getSplFileInfo").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "getTypes").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "in").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "links").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "maxDepth").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "name").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "notIn").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "setSplFileInfo").
+api_none(php, "Psy/Readline/Hoa.FileFinder", "sort").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "__toString").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getBasename").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getDirname").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getExtension").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getFilename").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getMode").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getStream").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "isOpened").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileGeneric", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.FileLink", "__toString").
+api_none(php, "Psy/Readline/Hoa.FileLink", "deleteBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLink", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getBasename").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getBufferLevel").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getDirname").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getExtension").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getFilename").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getMode").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getPermissions").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getStream").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.FileLink", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.FileLink", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.FileLink", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.FileLink", "isOpened").
+api_none(php, "Psy/Readline/Hoa.FileLink", "newBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLink", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.FileLink", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLink", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "__toString").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "deleteBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getBasename").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getBufferLevel").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getDirname").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getExtension").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getFilename").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getMode").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getPermissions").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getStream").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "isOpened").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "newBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLinkRead", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "__toString").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "deleteBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getBasename").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getBufferLevel").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getDirname").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getExtension").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getFilename").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getMode").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getPermissions").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getStream").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "isOpened").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "newBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileLinkReadWrite", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.FileRead", "__toString").
+api_none(php, "Psy/Readline/Hoa.FileRead", "deleteBuffer").
+api_none(php, "Psy/Readline/Hoa.FileRead", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getBasename").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getBufferLevel").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getDirname").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getExtension").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getFilename").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getMode").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getStream").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.FileRead", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.FileRead", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.FileRead", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.FileRead", "isOpened").
+api_none(php, "Psy/Readline/Hoa.FileRead", "newBuffer").
+api_none(php, "Psy/Readline/Hoa.FileRead", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.FileRead", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileRead", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "__toString").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "deleteBuffer").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getBasename").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getBufferLevel").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getDirname").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getExtension").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getFilename").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getMode").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getStream").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "isOpened").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "newBuffer").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.FileReadWrite", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.IteratorRecursiveDirectory", "getRelativePath").
+api_none(php, "Psy/Readline/Hoa.IteratorRecursiveDirectory", "setSplFileInfoClass").
+api_none(php, "Psy/Readline/Hoa.IteratorSplFileInfo", "getHash").
+api_none(php, "Psy/Readline/Hoa.IteratorSplFileInfo", "getRelativePath").
+api_none(php, "Psy/Readline/Hoa.IteratorSplFileInfo", "getRelativePathname").
+api_none(php, "Psy/Readline/Hoa.IteratorSplFileInfo", "setRelativePath").
+api_none(php, "Psy/Readline/Hoa.Protocol", "__toString").
+api_none(php, "Psy/Readline/Hoa.Protocol", "clearCache").
+api_none(php, "Psy/Readline/Hoa.Protocol", "getIterator").
+api_none(php, "Psy/Readline/Hoa.Protocol", "getName").
+api_none(php, "Psy/Readline/Hoa.Protocol", "offsetExists").
+api_none(php, "Psy/Readline/Hoa.Protocol", "offsetGet").
+api_none(php, "Psy/Readline/Hoa.Protocol", "offsetUnset").
+api_none(php, "Psy/Readline/Hoa.Protocol", "reach").
+api_none(php, "Psy/Readline/Hoa.Protocol", "reachId").
+api_none(php, "Psy/Readline/Hoa.Protocol", "setReach").
+api_none(php, "Psy/Readline/Hoa.ProtocolException", "getArguments").
+api_none(php, "Psy/Readline/Hoa.ProtocolException", "getBacktrace").
+api_none(php, "Psy/Readline/Hoa.ProtocolException", "getFormattedMessage").
+api_none(php, "Psy/Readline/Hoa.ProtocolException", "getFrom").
+api_none(php, "Psy/Readline/Hoa.ProtocolException", "getRawMessage").
+api_none(php, "Psy/Readline/Hoa.ProtocolException", "send").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "__toString").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "getIterator").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "getName").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "offsetExists").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "offsetGet").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "offsetUnset").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "reach").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "reachId").
+api_none(php, "Psy/Readline/Hoa.ProtocolNode", "setReach").
+api_none(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "__toString").
+api_none(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "getIterator").
+api_none(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "getName").
+api_none(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "offsetExists").
+api_none(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "offsetGet").
+api_none(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "offsetUnset").
+api_none(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "reachId").
+api_none(php, "Psy/Readline/Hoa.ProtocolNodeLibrary", "setReach").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "dir_closedir").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "dir_rewinddir").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "getStream").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_cast").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_close").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_eof").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_seek").
+api_none(php, "Psy/Readline/Hoa.ProtocolWrapper", "stream_tell").
+api_none(php, "Psy/Readline/Hoa.Readline", "addHistory").
+api_none(php, "Psy/Readline/Hoa.Readline", "addMapping").
+api_none(php, "Psy/Readline/Hoa.Readline", "addMappings").
+api_none(php, "Psy/Readline/Hoa.Readline", "appendLine").
+api_none(php, "Psy/Readline/Hoa.Readline", "clearHistory").
+api_none(php, "Psy/Readline/Hoa.Readline", "getAutocompleter").
+api_none(php, "Psy/Readline/Hoa.Readline", "getBuffer").
+api_none(php, "Psy/Readline/Hoa.Readline", "getHistory").
+api_none(php, "Psy/Readline/Hoa.Readline", "getLine").
+api_none(php, "Psy/Readline/Hoa.Readline", "getLineCurrent").
+api_none(php, "Psy/Readline/Hoa.Readline", "getLineLength").
+api_none(php, "Psy/Readline/Hoa.Readline", "getPrefix").
+api_none(php, "Psy/Readline/Hoa.Readline", "insertLine").
+api_none(php, "Psy/Readline/Hoa.Readline", "nextHistory").
+api_none(php, "Psy/Readline/Hoa.Readline", "previousHistory").
+api_none(php, "Psy/Readline/Hoa.Readline", "setAutocompleter").
+api_none(php, "Psy/Readline/Hoa.Readline", "setBuffer").
+api_none(php, "Psy/Readline/Hoa.Readline", "setLine").
+api_none(php, "Psy/Readline/Hoa.Readline", "setLineCurrent").
+api_none(php, "Psy/Readline/Hoa.Readline", "setLineLength").
+api_none(php, "Psy/Readline/Hoa.Readline", "setPrefix").
+api_none(php, "Psy/Readline/Hoa.Stream", "__toString").
+api_none(php, "Psy/Readline/Hoa.Stream", "disableStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.Stream", "getStream").
+api_none(php, "Psy/Readline/Hoa.Stream", "getStreamBufferSize").
+api_none(php, "Psy/Readline/Hoa.Stream", "getStreamContext").
+api_none(php, "Psy/Readline/Hoa.Stream", "getStreamHandler").
+api_none(php, "Psy/Readline/Hoa.Stream", "getStreamMetaData").
+api_none(php, "Psy/Readline/Hoa.Stream", "getStreamName").
+api_none(php, "Psy/Readline/Hoa.Stream", "getStreamWrapperName").
+api_none(php, "Psy/Readline/Hoa.Stream", "hasTimedOut").
+api_none(php, "Psy/Readline/Hoa.Stream", "isBorrowing").
+api_none(php, "Psy/Readline/Hoa.Stream", "isOpened").
+api_none(php, "Psy/Readline/Hoa.Stream", "setStreamBlocking").
+api_none(php, "Psy/Readline/Hoa.Stream", "setStreamBuffer").
+api_none(php, "Psy/Readline/Hoa.Stream", "setStreamTimeout").
+api_none(php, "Psy/Readline/Hoa.StreamContext", "contextExists").
+api_none(php, "Psy/Readline/Hoa.StreamContext", "getContext").
+api_none(php, "Psy/Readline/Hoa.StreamContext", "getId").
+api_none(php, "Psy/Readline/Hoa.StreamContext", "getInstance").
+api_none(php, "Psy/Readline/Hoa.StreamContext", "getOptions").
+api_none(php, "Psy/Readline/Hoa.StreamContext", "getParameters").
+api_none(php, "Psy/Readline/Hoa.StreamContext", "setOptions").
+api_none(php, "Psy/Readline/Hoa.StreamContext", "setParameters").
+api_none(php, "Psy/Readline/Hoa.StreamException", "getArguments").
+api_none(php, "Psy/Readline/Hoa.StreamException", "getBacktrace").
+api_none(php, "Psy/Readline/Hoa.StreamException", "getFormattedMessage").
+api_none(php, "Psy/Readline/Hoa.StreamException", "getFrom").
+api_none(php, "Psy/Readline/Hoa.StreamException", "getRawMessage").
+api_none(php, "Psy/Readline/Hoa.StreamException", "send").
+api_none(php, "Psy/Readline/Hoa.Ustring", "checkMbString").
+api_none(php, "Psy/Readline/Hoa.Ustring", "getCharWidth").
+api_none(php, "Psy/Readline/Hoa.Ustring", "isCharPrintable").
+api_none(php, "Psy/Readline/Hoa.Ustring", "toCode").
+api_none(php, "Psy/Readline/Hoa.Xcallable", "__toString").
+api_none(php, "Psy/Readline/Hoa.Xcallable", "from").
+api_none(php, "Psy/Readline/Hoa.Xcallable", "getHash").
+api_none(php, "Psy/Readline/Hoa._Protocol", "__toString").
+api_none(php, "Psy/Readline/Hoa._Protocol", "getIterator").
+api_none(php, "Psy/Readline/Hoa._Protocol", "getName").
+api_none(php, "Psy/Readline/Hoa._Protocol", "offsetExists").
+api_none(php, "Psy/Readline/Hoa._Protocol", "offsetGet").
+api_none(php, "Psy/Readline/Hoa._Protocol", "offsetUnset").
+api_none(php, "Psy/Readline/Hoa._Protocol", "reach").
+api_none(php, "Psy/Readline/Hoa._Protocol", "reachId").
+api_none(php, "Psy/Readline/Hoa._Protocol", "setReach").
+api_none(php, "Psy/Readline/Interactive", "HistorySearch").
+api_none(php, "Psy/Readline/Interactive", "InteractiveSession").
+api_none(php, "Psy/Readline/Interactive", "Terminal").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "enter").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "exit").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "getMatchCount").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "getQuery").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "getSelectedIndex").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "getSelectedMatch").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "isActive").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "onExit").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "saveBuffer").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "setTheme").
+api_none(php, "Psy/Readline/Interactive.HistorySearch", "updateQuery").
+api_none(php, "Psy/Readline/Interactive.InteractiveSession", "isActive").
+api_none(php, "Psy/Readline/Interactive.Pager", "getExitMode").
+api_none(php, "Psy/Readline/Interactive.Pager", "getLineCount").
+api_none(php, "Psy/Readline/Interactive.Pager", "getMatchCount").
+api_none(php, "Psy/Readline/Interactive.Pager", "getScrollOffset").
+api_none(php, "Psy/Readline/Interactive.Pager", "getSearchQuery").
+api_none(php, "Psy/Readline/Interactive.Pager", "isQuitting").
+api_none(php, "Psy/Readline/Interactive.Pager", "isSearchInputActive").
+api_none(php, "Psy/Readline/Interactive.Pager", "resetState").
+api_none(php, "Psy/Readline/Interactive.Readline", "cancelMultilineMode").
+api_none(php, "Psy/Readline/Interactive.Readline", "clearPreviousLines").
+api_none(php, "Psy/Readline/Interactive.Readline", "enterMultilineMode").
+api_none(php, "Psy/Readline/Interactive.Readline", "exitMultilineMode").
+api_none(php, "Psy/Readline/Interactive.Readline", "getCommandHighlighter").
+api_none(php, "Psy/Readline/Interactive.Readline", "getCurrentSuggestion").
+api_none(php, "Psy/Readline/Interactive.Readline", "getHistory").
+api_none(php, "Psy/Readline/Interactive.Readline", "getInputFrameOuterRowCount").
+api_none(php, "Psy/Readline/Interactive.Readline", "getSearch").
+api_none(php, "Psy/Readline/Interactive.Readline", "getSuggestionEngine").
+api_none(php, "Psy/Readline/Interactive.Readline", "getTabAction").
+api_none(php, "Psy/Readline/Interactive.Readline", "isInputFrameCompact").
+api_none(php, "Psy/Readline/Interactive.Readline", "isMultilineMode").
+api_none(php, "Psy/Readline/Interactive.Readline", "pushMode").
+api_none(php, "Psy/Readline/Interactive.Readline", "replayKey").
+api_none(php, "Psy/Readline/Interactive.Readline", "setContinueFrame").
+api_none(php, "Psy/Readline/Interactive.Readline", "setInputFrameError").
+api_none(php, "Psy/Readline/Interactive.Readline", "setLastSubmitEscapeRows").
+api_none(php, "Psy/Readline/Interactive.Readline", "setRequireSemicolons").
+api_none(php, "Psy/Readline/Interactive.Readline", "setTheme").
+api_none(php, "Psy/Readline/Interactive.Readline", "setUseSuggestions").
+api_none(php, "Psy/Readline/Interactive.Readline", "setUseSyntaxHighlighting").
+api_none(php, "Psy/Readline/Interactive.Terminal", "beginFrameRender").
+api_none(php, "Psy/Readline/Interactive.Terminal", "clearToEndOfLine").
+api_none(php, "Psy/Readline/Interactive.Terminal", "clearToEndOfScreen").
+api_none(php, "Psy/Readline/Interactive.Terminal", "endFrameRender").
+api_none(php, "Psy/Readline/Interactive.Terminal", "invalidateFrame").
+api_none(php, "Psy/Readline/Interactive.Terminal", "isAltScreenEnabled").
+api_none(php, "Psy/Readline/Interactive.Terminal", "isBracketedPasteEnabled").
+api_none(php, "Psy/Readline/Interactive.Terminal", "isCursorRowUnknown").
+api_none(php, "Psy/Readline/Interactive.Terminal", "isDirty").
+api_none(php, "Psy/Readline/Interactive.Terminal", "isMouseReportingEnabled").
+api_none(php, "Psy/Readline/Interactive.Terminal", "moveCursorDown").
+api_none(php, "Psy/Readline/Interactive.Terminal", "moveCursorToColumn").
+api_none(php, "Psy/Readline/Interactive.Terminal", "moveCursorUp").
+api_none(php, "Psy/Readline/Interactive.Terminal", "restoreCursor").
+api_none(php, "Psy/Readline/Interactive.Terminal", "saveCursor").
+api_none(php, "Psy/Readline/Interactive.Terminal", "setUseUnicode").
+api_none(php, "Psy/Readline/Interactive.Terminal", "useUnicode").
+api_none(php, "Psy/Readline/Interactive/Actions", "AcceptSuggestionAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "AcceptSuggestionWordAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "ClearBufferAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "ClearScreenAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "DedentLeadingIndentationAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "DeleteBackwardCharAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "DeleteBracketPairAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "DeleteForwardAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "ExitIfEmptyAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "ExpandHistoryOnTabAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "FallbackAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "HistoryExpansionAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "InsertCloseBracketAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "InsertIndentOnTabAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "InsertLineBreakAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "InsertLineBreakOnIncompleteStatementAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "InsertLineBreakOnUnclosedBracketsAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "InsertOpenBracketAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "InsertQuoteAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "KillLineAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "KillTokenAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "KillWholeLineAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "KillWordAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "MoveLeftAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "MoveRightAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "MoveToEndAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "MoveToStartAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "MoveTokenLeftAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "MoveTokenRightAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "MoveWordLeftAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "MoveWordRightAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "NextHistoryAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "PreviousHistoryAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "RejectSyntaxErrorAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "ReverseSearchAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "SelfInsertAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "SubmitLineAction").
+api_none(php, "Psy/Readline/Interactive/Actions", "TabAction").
+api_none(php, "Psy/Readline/Interactive/Actions.AcceptSuggestionAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.AcceptSuggestionWordAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.ClearBufferAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.ClearBufferAction", "resetTimer").
+api_none(php, "Psy/Readline/Interactive/Actions.ClearScreenAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.DedentLeadingIndentationAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.DedentLeadingIndentationAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.DeleteBackwardCharAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.DeleteBackwardCharAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.DeleteBracketPairAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.DeleteBracketPairAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.DeleteForwardAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.DeleteForwardAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.ExitIfEmptyAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.ExpandHistoryOnTabAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.ExpandHistoryOnTabAction", "setHistoryExpansion").
+api_none(php, "Psy/Readline/Interactive/Actions.HistoryExpansionAction", "detectExpansion").
+api_none(php, "Psy/Readline/Interactive/Actions.HistoryExpansionAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertCloseBracketAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertIndentOnTabAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertIndentOnTabAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertLineBreakAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertLineBreakOnIncompleteStatementAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertLineBreakOnUnclosedBracketsAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertOpenBracketAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertQuoteAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.InsertQuoteAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.KillLineAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.KillLineAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.KillTokenAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.KillWholeLineAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.KillWholeLineAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.KillWordAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.KillWordAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveLeftAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveLeftAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveRightAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveRightAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveToEndAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveToEndAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveToStartAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveToStartAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveTokenLeftAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveTokenRightAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveWordLeftAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveWordLeftAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveWordRightAction", "execute").
+api_none(php, "Psy/Readline/Interactive/Actions.MoveWordRightAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.NextHistoryAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.PreviousHistoryAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.RejectSyntaxErrorAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.ReverseSearchAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.SelfInsertAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.SubmitLineAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.TabAction", "getName").
+api_none(php, "Psy/Readline/Interactive/Actions.TabAction", "onExit").
+api_none(php, "Psy/Readline/Interactive/Actions.TabAction", "setCompleter").
+api_none(php, "Psy/Readline/Interactive/Actions.TabAction", "setInteractiveSelectionEnabled").
+api_none(php, "Psy/Readline/Interactive/Helper", "ArgumentExtractorVisitor").
+api_none(php, "Psy/Readline/Interactive/Helper", "BracketPair").
+api_none(php, "Psy/Readline/Interactive/Helper", "CommandHighlighter").
+api_none(php, "Psy/Readline/Interactive/Helper", "CurrentWord").
+api_none(php, "Psy/Readline/Interactive/Helper", "DebugLog").
+api_none(php, "Psy/Readline/Interactive/Helper", "TokenHelper").
+api_none(php, "Psy/Readline/Interactive/Helper.ArgumentExtractorVisitor", "getArguments").
+api_none(php, "Psy/Readline/Interactive/Helper.BracketPair", "getClosingBracket").
+api_none(php, "Psy/Readline/Interactive/Helper.BracketPair", "isInsideEmptyBrackets").
+api_none(php, "Psy/Readline/Interactive/Helper.BracketPair", "shouldAutoClose").
+api_none(php, "Psy/Readline/Interactive/Helper.BracketPair", "shouldDeletePair").
+api_none(php, "Psy/Readline/Interactive/Helper.BracketPair", "shouldSkipOver").
+api_none(php, "Psy/Readline/Interactive/Helper.CommandHighlighter", "hasCommand").
+api_none(php, "Psy/Readline/Interactive/Helper.CurrentWord", "extract").
+api_none(php, "Psy/Readline/Interactive/Helper.DebugLog", "getLogPath").
+api_none(php, "Psy/Readline/Interactive/Helper.DebugLog", "isEnabled").
+api_none(php, "Psy/Readline/Interactive/Helper.TokenHelper", "hasTrailingOperator").
+api_none(php, "Psy/Readline/Interactive/Input", "ClosureKeyBindings").
+api_none(php, "Psy/Readline/Interactive/Input", "History").
+api_none(php, "Psy/Readline/Interactive/Input", "IndentationPolicy").
+api_none(php, "Psy/Readline/Interactive/Input", "InputQueue").
+api_none(php, "Psy/Readline/Interactive/Input", "Key").
+api_none(php, "Psy/Readline/Interactive/Input", "KeyBindings").
+api_none(php, "Psy/Readline/Interactive/Input", "StatementCompletenessPolicy").
+api_none(php, "Psy/Readline/Interactive/Input", "StdinReader").
+api_none(php, "Psy/Readline/Interactive/Input", "TokenNavigationPolicy").
+api_none(php, "Psy/Readline/Interactive/Input", "VisualNavigationPolicy").
+api_none(php, "Psy/Readline/Interactive/Input", "WordNavigationPolicy").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "clear").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "dedent").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "deleteBackward").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "deleteForward").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "deleteNextWord").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "deletePreviousWord").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "deleteToEnd").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "deleteToStart").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "findNextWord").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "findPreviousWord").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getAfterCursor").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getBeforeCursor").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getCharAfterCursor").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getCharBeforeCursor").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getCurrentLineNumber").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getCurrentLineText").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getCursor").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getCursorPositionInLine").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getLength").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getLineCount").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "getText").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "insert").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "isEmpty").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "isOnFirstLine").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "isOnLastLine").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "moveCursorLeft").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "moveCursorRight").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "moveCursorToEnd").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "moveCursorToEndOfCurrentLine").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "moveCursorToStart").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "moveCursorToStartOfCurrentLine").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "moveToNextLine").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "moveToPreviousLine").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "setCursor").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "setText").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "spacesToNextTabStop").
+api_none(php, "Psy/Readline/Interactive/Input.Buffer", "spacesToPreviousTabStop").
+api_none(php, "Psy/Readline/Interactive/Input.ClosureKeyBindings", "bind").
+api_none(php, "Psy/Readline/Interactive/Input.ClosureKeyBindings", "get").
+api_none(php, "Psy/Readline/Interactive/Input.History", "clear").
+api_none(php, "Psy/Readline/Interactive/Input.History", "collapseToSingleLine").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getAll").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getCount").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getDisplayCommand").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getNext").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getPosition").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getPrevious").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getRevision").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getSearchTerm").
+api_none(php, "Psy/Readline/Interactive/Input.History", "getSessionCommands").
+api_none(php, "Psy/Readline/Interactive/Input.History", "isInHistory").
+api_none(php, "Psy/Readline/Interactive/Input.History", "isJsonHistoryLine").
+api_none(php, "Psy/Readline/Interactive/Input.History", "isSearchCaseSensitive").
+api_none(php, "Psy/Readline/Interactive/Input.History", "reset").
+api_none(php, "Psy/Readline/Interactive/Input.History", "saveTemporaryEntry").
+api_none(php, "Psy/Readline/Interactive/Input.History", "search").
+api_none(php, "Psy/Readline/Interactive/Input.History", "setSearchTerm").
+api_none(php, "Psy/Readline/Interactive/Input.IndentationPolicy", "dedent").
+api_none(php, "Psy/Readline/Interactive/Input.IndentationPolicy", "indent").
+api_none(php, "Psy/Readline/Interactive/Input.IndentationPolicy", "spacesToNextTabStop").
+api_none(php, "Psy/Readline/Interactive/Input.IndentationPolicy", "spacesToPreviousTabStop").
+api_none(php, "Psy/Readline/Interactive/Input.InputQueue", "replay").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "__toString").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "getType").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "getValue").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "isChar").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "isControl").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "isEof").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "isEscape").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "isMouse").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "isPaste").
+api_none(php, "Psy/Readline/Interactive/Input.Key", "normalized").
+api_none(php, "Psy/Readline/Interactive/Input.KeyBindings", "bind").
+api_none(php, "Psy/Readline/Interactive/Input.KeyBindings", "createDefault").
+api_none(php, "Psy/Readline/Interactive/Input.KeyBindings", "get").
+api_none(php, "Psy/Readline/Interactive/Input.KeyBindings", "getAll").
+api_none(php, "Psy/Readline/Interactive/Input.StdinReader", "getStream").
+api_none(php, "Psy/Readline/Interactive/Input.TokenNavigationPolicy", "findNextToken").
+api_none(php, "Psy/Readline/Interactive/Input.TokenNavigationPolicy", "findPreviousToken").
+api_none(php, "Psy/Readline/Interactive/Input.WordNavigationPolicy", "findNextWord").
+api_none(php, "Psy/Readline/Interactive/Input.WordNavigationPolicy", "findPreviousWord").
+api_none(php, "Psy/Readline/Interactive/Layout", "DisplayString").
+api_none(php, "Psy/Readline/Interactive/Layout", "SoftWrapCalculator").
+api_none(php, "Psy/Readline/Interactive/Layout.DisplayString", "stripAnsi").
+api_none(php, "Psy/Readline/Interactive/Layout.SoftWrapCalculator", "getTerminalWidth").
+api_none(php, "Psy/Readline/Interactive/Layout.SoftWrapCalculator", "normalizeColumn").
+api_none(php, "Psy/Readline/Interactive/Layout.SoftWrapCalculator", "rowCountForDisplayWidth").
+api_none(php, "Psy/Readline/Interactive/Layout.SoftWrapCalculator", "rowOffsetForAbsoluteColumn").
+api_none(php, "Psy/Readline/Interactive/Renderer", "Area").
+api_none(php, "Psy/Readline/Interactive/Renderer", "CompletionMenuWidget").
+api_none(php, "Psy/Readline/Interactive/Renderer", "Frame").
+api_none(php, "Psy/Readline/Interactive/Renderer", "FrameRenderer").
+api_none(php, "Psy/Readline/Interactive/Renderer", "HistorySearchOverlayWidget").
+api_none(php, "Psy/Readline/Interactive/Renderer", "InputFrameWidget").
+api_none(php, "Psy/Readline/Interactive/Renderer", "LineMetrics").
+api_none(php, "Psy/Readline/Interactive/Renderer", "LinesWidget").
+api_none(php, "Psy/Readline/Interactive/Renderer", "OverlayViewport").
+api_none(php, "Psy/Readline/Interactive/Renderer", "PagerWidget").
+api_none(php, "Psy/Readline/Interactive/Renderer.Area", "getHeight").
+api_none(php, "Psy/Readline/Interactive/Renderer.Area", "getWidth").
+api_none(php, "Psy/Readline/Interactive/Renderer.Frame", "appendLine").
+api_none(php, "Psy/Readline/Interactive/Renderer.Frame", "empty").
+api_none(php, "Psy/Readline/Interactive/Renderer.Frame", "getCursorColumn").
+api_none(php, "Psy/Readline/Interactive/Renderer.Frame", "getCursorRow").
+api_none(php, "Psy/Readline/Interactive/Renderer.Frame", "getLines").
+api_none(php, "Psy/Readline/Interactive/Renderer.Frame", "setCursor").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "clearHistoryLines").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "getCommandHighlighter").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "getInputFrameOuterRowCount").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "getLineMetrics").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "isCompactInputFrame").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "reset").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "setErrorMode").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "setOverlay").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "setTheme").
+api_none(php, "Psy/Readline/Interactive/Renderer.FrameRenderer", "setUseSyntaxHighlighting").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "clearHistoryLines").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "getCommandHighlighter").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "getOuterRowCount").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "getPromptForLine").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "isCompact").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "reset").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "setErrorMode").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "setRenderState").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "setTheme").
+api_none(php, "Psy/Readline/Interactive/Renderer.InputFrameWidget", "setUseSyntaxHighlighting").
+api_none(php, "Psy/Readline/Interactive/Renderer.LinesWidget", "render").
+api_none(php, "Psy/Readline/Interactive/Renderer.OverlayViewport", "setInputRowCount").
+api_none(php, "Psy/Readline/Interactive/Suggestion", "SuggestionFilter").
+api_none(php, "Psy/Readline/Interactive/Suggestion", "SuggestionResult").
+api_none(php, "Psy/Readline/Interactive/Suggestion", "WordExtractor").
+api_none(php, "Psy/Readline/Interactive/Suggestion.FrecencyIndex", "getAllScores").
+api_none(php, "Psy/Readline/Interactive/Suggestion.FrecencyIndex", "getScore").
+api_none(php, "Psy/Readline/Interactive/Suggestion.FrecencyIndex", "hasWord").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionFilter", "isValid").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionFilter", "setFrecencyIndex").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionResult", "applyToBuffer").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionResult", "forAppend").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionResult", "getAcceptText").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionResult", "getDisplayText").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionResult", "getReplaceEnd").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionResult", "getReplaceStart").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionResult", "getSource").
+api_none(php, "Psy/Readline/Interactive/Suggestion.SuggestionResult", "isAppendOnly").
+api_none(php, "Psy/Readline/Interactive/Suggestion.WordExtractor", "extractNormalizedIdentifiers").
+api_none(php, "Psy/Readline/Interactive/Suggestion/Source", "CallSignatureSource").
+api_none(php, "Psy/Readline/Interactive/Suggestion/Source", "ContextAwareSource").
+api_none(php, "Psy/Readline/Interactive/Suggestion/Source", "HistorySource").
+api_none(php, "Psy/Readline/Interactive/Suggestion/Source.CallSignatureSource", "getPriority").
+api_none(php, "Psy/Readline/Interactive/Suggestion/Source.ContextAwareSource", "getPriority").
+api_none(php, "Psy/Readline/Interactive/Suggestion/Source.HistorySource", "getPriority").
+api_none(php, "Psy/Readline/Interactive/Suggestion/Source.HistorySource", "getSuggestion").
+api_none(php, "Psy/Reflection", "ReflectionLanguageConstruct").
+api_none(php, "Psy/Reflection", "ReflectionLanguageConstructParameter").
+api_none(php, "Psy/Reflection", "ReflectionMagicMethod").
+api_none(php, "Psy/Reflection", "ReflectionMagicProperty").
+api_none(php, "Psy/Reflection", "ReflectionNamespace").
+api_none(php, "Psy/Reflection.ReflectionConstant", "__toString").
+api_none(php, "Psy/Reflection.ReflectionConstant", "getDocComment").
+api_none(php, "Psy/Reflection.ReflectionConstant", "getEndLine").
+api_none(php, "Psy/Reflection.ReflectionConstant", "getFileName").
+api_none(php, "Psy/Reflection.ReflectionConstant", "getName").
+api_none(php, "Psy/Reflection.ReflectionConstant", "getNamespaceName").
+api_none(php, "Psy/Reflection.ReflectionConstant", "getStartLine").
+api_none(php, "Psy/Reflection.ReflectionConstant", "getValue").
+api_none(php, "Psy/Reflection.ReflectionConstant", "inNamespace").
+api_none(php, "Psy/Reflection.ReflectionConstant", "isMagicConstant").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "__toString").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "export").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "getFileName").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "getName").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "getNames").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "getParameters").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "getReturnType").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "hasReturnType").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "isLanguageConstruct").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstruct", "returnsReference").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "getClass").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "getDefaultValue").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "getName").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "getType").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "hasType").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "isArray").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "isDefaultValueAvailable").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "isOptional").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "isPassedByReference").
+api_none(php, "Psy/Reflection.ReflectionLanguageConstructParameter", "isVariadic").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "__toString").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "export").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getDeclaringClass").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getDescription").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getDocComment").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getDocblockReturnType").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getModifiers").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getName").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getParameterString").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getParameters").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "getReturnType").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "hasReturnType").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "isAbstract").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "isFinal").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "isPrivate").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "isProtected").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "isPublic").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "isStatic").
+api_none(php, "Psy/Reflection.ReflectionMagicMethod", "returnsReference").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "__toString").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "export").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "getDeclaringClass").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "getDescription").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "getDocComment").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "getDocblockType").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "getModifiers").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "getName").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "getType").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "hasType").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "isDefault").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "isPrivate").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "isProtected").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "isPublic").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "isReadOnly").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "isStatic").
+api_none(php, "Psy/Reflection.ReflectionMagicProperty", "isWriteOnly").
+api_none(php, "Psy/Reflection.ReflectionNamespace", "__toString").
+api_none(php, "Psy/Reflection.ReflectionNamespace", "export").
+api_none(php, "Psy/Reflection.ReflectionNamespace", "getName").
+api_none(php, "Psy/Shell", "PendingInputState").
+api_none(php, "Psy/Shell.PendingInputState", "appendLine").
+api_none(php, "Psy/Shell.PendingInputState", "clear").
+api_none(php, "Psy/Shell.PendingInputState", "getPendingCode").
+api_none(php, "Psy/Shell.PendingInputState", "getPendingCodeBuffer").
+api_none(php, "Psy/Shell.PendingInputState", "hasCode").
+api_none(php, "Psy/Shell.PendingInputState", "hasValidCode").
+api_none(php, "Psy/Shell.PendingInputState", "pushCurrentCode").
+api_none(php, "Psy/Shell.PendingInputState", "restorePreviousCode").
+api_none(php, "Psy/Shell.PendingInputState", "setPendingCode").
+api_none(php, "Psy/Sudo", "SudoVisitor").
+api_none(php, "Psy/Sudo.SudoVisitor", "enterNode").
+api_none(php, "Psy/TabCompletion", "AutoCompleter").
+api_none(php, "Psy/TabCompletion.AutoCompleter", "addMatcher").
+api_none(php, "Psy/TabCompletion.AutoCompleter", "setCompletionEngine").
+api_none(php, "Psy/TabCompletion/Matcher", "AbstractContextAwareMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "AbstractDefaultParametersMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "AbstractMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "ClassAttributesMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "ClassMethodDefaultParametersMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "ClassMethodsMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "ClassNamesMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "ConstantsMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "FunctionDefaultParametersMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "FunctionsMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "KeywordsMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "MagicMethodsMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "MagicPropertiesMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "MongoClientMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "MongoDatabaseMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "ObjectAttributesMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "ObjectMethodDefaultParametersMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "ObjectMethodsMatcher").
+api_none(php, "Psy/TabCompletion/Matcher", "VariablesMatcher").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractContextAwareMatcher", "hasMatched").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractContextAwareMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractContextAwareMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractContextAwareMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractContextAwareMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractContextAwareMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractDefaultParametersMatcher", "hasMatched").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractDefaultParametersMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractDefaultParametersMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractDefaultParametersMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractDefaultParametersMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractDefaultParametersMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractMatcher", "hasMatched").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.AbstractMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.ClassAttributesMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.ClassAttributesMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.ClassAttributesMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.ClassAttributesMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodDefaultParametersMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodDefaultParametersMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodDefaultParametersMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodDefaultParametersMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodDefaultParametersMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodsMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodsMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodsMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.ClassMethodsMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.ClassNamesMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.ClassNamesMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.ClassNamesMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.ClassNamesMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.CommandsMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.CommandsMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.CommandsMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.CommandsMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.ConstantsMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.ConstantsMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.ConstantsMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.ConstantsMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionDefaultParametersMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionDefaultParametersMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionDefaultParametersMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionDefaultParametersMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionDefaultParametersMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionsMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionsMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionsMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.FunctionsMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.KeywordsMatcher", "getKeywords").
+api_none(php, "Psy/TabCompletion/Matcher.KeywordsMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.KeywordsMatcher", "isKeyword").
+api_none(php, "Psy/TabCompletion/Matcher.KeywordsMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.KeywordsMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.KeywordsMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.MagicMethodsMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.MagicMethodsMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.MagicMethodsMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.MagicMethodsMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.MagicMethodsMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.MagicPropertiesMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.MagicPropertiesMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.MagicPropertiesMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.MagicPropertiesMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.MagicPropertiesMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.MongoClientMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.MongoClientMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.MongoClientMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.MongoClientMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.MongoClientMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.MongoDatabaseMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.MongoDatabaseMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.MongoDatabaseMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.MongoDatabaseMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.MongoDatabaseMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectAttributesMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectAttributesMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectAttributesMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectAttributesMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectAttributesMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodDefaultParametersMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodDefaultParametersMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodDefaultParametersMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodDefaultParametersMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodDefaultParametersMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodsMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodsMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodsMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodsMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.ObjectMethodsMatcher", "startsWith").
+api_none(php, "Psy/TabCompletion/Matcher.VariablesMatcher", "hasSyntax").
+api_none(php, "Psy/TabCompletion/Matcher.VariablesMatcher", "isOperator").
+api_none(php, "Psy/TabCompletion/Matcher.VariablesMatcher", "needCompleteClass").
+api_none(php, "Psy/TabCompletion/Matcher.VariablesMatcher", "setContext").
+api_none(php, "Psy/TabCompletion/Matcher.VariablesMatcher", "startsWith").
+api_none(php, "Psy/Util", "DependencyChecker").
+api_none(php, "Psy/Util", "Json").
+api_none(php, "Psy/Util", "Mirror").
+api_none(php, "Psy/Util", "Str").
+api_none(php, "Psy/Util", "TerminalColor").
+api_none(php, "Psy/Util", "Tty").
+api_none(php, "Psy/Util.Docblock", "clearMagicCache").
+api_none(php, "Psy/Util.Docblock", "hasTag").
+api_none(php, "Psy/Util.Docblock", "isTagged").
+api_none(php, "Psy/Util.Docblock", "strTag").
+api_none(php, "Psy/Util.Docblock", "tag").
+api_none(php, "Psy/Util.Json", "encode").
+api_none(php, "Psy/Util.Str", "isValidClassName").
+api_none(php, "Psy/Util.Str", "unvis").
+api_none(php, "Psy/Util.TerminalColor", "blend").
+api_none(php, "Psy/Util.TerminalColor", "isLight").
+api_none(php, "Psy/Util.TerminalColor", "luminance").
+api_none(php, "Psy/Util.TerminalColor", "parseOscResponse").
+api_none(php, "Psy/Util.TerminalColor", "resetCache").
+api_none(php, "Psy/Util.TerminalColor", "toHex").
+api_none(php, "Psy/VarDumper", "Cloner").
+api_none(php, "Psy/VersionUpdater", "GitHubChecker").
+api_none(php, "Psy/VersionUpdater", "IntervalChecker").
+api_none(php, "Psy/VersionUpdater", "NoopChecker").
+api_none(php, "Psy/VersionUpdater", "SelfUpdate").
+api_none(php, "Psy/VersionUpdater.GitHubChecker", "setLatest").
+api_none(php, "Psy/VersionUpdater.Installer", "getBackupFilename").
+api_none(php, "Psy/VersionUpdater.Installer", "getTempDirectory").
+api_none(php, "Psy/VersionUpdater.IntervalChecker", "setLatest").
+api_none(php, "Psy/VersionUpdater.NoopChecker", "getLatest").
+api_none(php, "Psy/VersionUpdater.NoopChecker", "isLatest").
+api_none(php, "Psy/VersionUpdater.SelfUpdate", "setDownloader").
+api_none(php, "Psy/VersionUpdater/Downloader", "CurlDownloader").
+api_none(php, "Psy/VersionUpdater/Downloader", "Factory").
+api_none(php, "Psy/VersionUpdater/Downloader", "FileDownloader").
+api_none(php, "Psy/VersionUpdater/Downloader.CurlDownloader", "getFilename").
+api_none(php, "Psy/VersionUpdater/Downloader.CurlDownloader", "setTempDir").
+api_none(php, "Psy/VersionUpdater/Downloader.FileDownloader", "getFilename").
+api_none(php, "Psy/VersionUpdater/Downloader.FileDownloader", "setTempDir").

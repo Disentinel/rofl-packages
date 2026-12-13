@@ -1,0 +1,86 @@
+-- written by rofl/scanners/packagist_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem Packagist)
+-- says of this package: osv_checked(packagist, Name, LatestVersion, Advisories, Day), advisory(packagist,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) (""
+-- not fixed, "<=V" last affected), affects_latest(packagist, Name, Version, Id).
+osv_checked(packagist, "symfony/http-foundation", "8.2.1", 15, 20261213).
+advisory(packagist, "symfony/http-foundation", "GHSA-22pv-7v9j-hqxp", moderate, "Symfony Host Header Injection vulnerability in the HttpFoundation component").
+advisory_alias("GHSA-22pv-7v9j-hqxp", "CVE-2013-4752").
+advisory_range("GHSA-22pv-7v9j-hqxp", "symfony/http-foundation", "2.0.0", "2.0.24").
+advisory_range("GHSA-22pv-7v9j-hqxp", "symfony/http-foundation", "2.1.0", "2.1.12").
+advisory_range("GHSA-22pv-7v9j-hqxp", "symfony/http-foundation", "2.2.0", "2.2.5").
+advisory_range("GHSA-22pv-7v9j-hqxp", "symfony/http-foundation", "2.3.0", "2.3.3").
+advisory(packagist, "symfony/http-foundation", "GHSA-38cx-cq6f-5755", moderate, "Symfony: IpUtils::PRIVATE_SUBNETS Omits IPv6 Transition Forms (6to4, NAT64, Teredo, IPv4-compatible): SSRF Bypass in NoPrivateNetworkHttpClient").
+advisory_alias("GHSA-38cx-cq6f-5755", "CVE-2026-48736").
+advisory_range("GHSA-38cx-cq6f-5755", "symfony/http-foundation", "6.4.0", "6.4.41").
+advisory_range("GHSA-38cx-cq6f-5755", "symfony/http-foundation", "7.0.0", "7.4.13").
+advisory_range("GHSA-38cx-cq6f-5755", "symfony/http-foundation", "8.0.0", "8.0.13").
+advisory(packagist, "symfony/http-foundation", "GHSA-3rg7-wf37-54rm", high, "Symfony's incorrect parsing of PATH_INFO can lead to limited authorization bypass").
+advisory_alias("GHSA-3rg7-wf37-54rm", "CVE-2025-64500").
+advisory_range("GHSA-3rg7-wf37-54rm", "symfony/http-foundation", "0", "5.4.50").
+advisory_range("GHSA-3rg7-wf37-54rm", "symfony/http-foundation", "6.0.0", "6.4.29").
+advisory_range("GHSA-3rg7-wf37-54rm", "symfony/http-foundation", "7.0.0", "7.3.7").
+advisory(packagist, "symfony/http-foundation", "GHSA-83c3-qx27-2rwr", moderate, "Symfony Allows URI Restrictions Bypass Via Double-Encoded String").
+advisory_alias("GHSA-83c3-qx27-2rwr", "CVE-2012-6431").
+advisory_range("GHSA-83c3-qx27-2rwr", "symfony/http-foundation", "2.0.0", "2.0.19").
+advisory(packagist, "symfony/http-foundation", "GHSA-8wgj-6wx8-h5hq", moderate, "Symfony HTTP Foundation web cache poisoning").
+advisory_alias("GHSA-8wgj-6wx8-h5hq", "CVE-2018-14773").
+advisory_range("GHSA-8wgj-6wx8-h5hq", "symfony/http-foundation", "2.7.0", "2.7.49").
+advisory_range("GHSA-8wgj-6wx8-h5hq", "symfony/http-foundation", "2.8.0", "2.8.44").
+advisory_range("GHSA-8wgj-6wx8-h5hq", "symfony/http-foundation", "3.0.0", "3.3.18").
+advisory_range("GHSA-8wgj-6wx8-h5hq", "symfony/http-foundation", "3.4.0", "3.4.14").
+advisory_range("GHSA-8wgj-6wx8-h5hq", "symfony/http-foundation", "4.0.0", "4.0.14").
+advisory_range("GHSA-8wgj-6wx8-h5hq", "symfony/http-foundation", "4.1.0", "4.1.3").
+advisory(packagist, "symfony/http-foundation", "GHSA-h7v2-2qwg-h829", moderate, "Symfony has a security issue when parsing the Authorization header").
+advisory_alias("GHSA-h7v2-2qwg-h829", "CVE-2014-6061").
+advisory_range("GHSA-h7v2-2qwg-h829", "symfony/http-foundation", "2.0.0", "2.3.19").
+advisory_range("GHSA-h7v2-2qwg-h829", "symfony/http-foundation", "2.4.0", "2.4.9").
+advisory_range("GHSA-h7v2-2qwg-h829", "symfony/http-foundation", "2.5.0", "2.5.4").
+advisory(packagist, "symfony/http-foundation", "GHSA-mcx4-f5f5-4859", low, "Prevent cache poisoning via a Response Content-Type header in Symfony").
+advisory_alias("GHSA-mcx4-f5f5-4859", "BIT-symfony-2020-5255").
+advisory_alias("GHSA-mcx4-f5f5-4859", "CVE-2020-5255").
+advisory_range("GHSA-mcx4-f5f5-4859", "symfony/http-foundation", "4.4.0", "4.4.7").
+advisory_range("GHSA-mcx4-f5f5-4859", "symfony/http-foundation", "5.0.0", "5.0.7").
+advisory(packagist, "symfony/http-foundation", "GHSA-mrqx-rp3w-jpjp", low, "Symfony vulnerable to open redirect via browser-sanitized URLs").
+advisory_alias("GHSA-mrqx-rp3w-jpjp", "CVE-2024-50345").
+advisory_range("GHSA-mrqx-rp3w-jpjp", "symfony/http-foundation", "0", "5.4.46").
+advisory_range("GHSA-mrqx-rp3w-jpjp", "symfony/http-foundation", "6.0.0", "6.4.14").
+advisory_range("GHSA-mrqx-rp3w-jpjp", "symfony/http-foundation", "7.0.0", "7.1.7").
+advisory(packagist, "symfony/http-foundation", "GHSA-p684-f7fh-jv2j", moderate, "Symfony has unsafe methods in the Request class").
+advisory_alias("GHSA-p684-f7fh-jv2j", "CVE-2015-2309").
+advisory_range("GHSA-p684-f7fh-jv2j", "symfony/http-foundation", "2.0.0", "2.3.27").
+advisory_range("GHSA-p684-f7fh-jv2j", "symfony/http-foundation", "2.4.0", "2.5.11").
+advisory_range("GHSA-p684-f7fh-jv2j", "symfony/http-foundation", "2.6.0", "2.6.6").
+advisory(packagist, "symfony/http-foundation", "GHSA-r2rq-3h56-fqm4", moderate, "Symfony DoS").
+advisory_alias("GHSA-r2rq-3h56-fqm4", "CVE-2018-11386").
+advisory_range("GHSA-r2rq-3h56-fqm4", "symfony/http-foundation", "2.7.0", "2.7.48").
+advisory_range("GHSA-r2rq-3h56-fqm4", "symfony/http-foundation", "2.8.0", "2.8.41").
+advisory_range("GHSA-r2rq-3h56-fqm4", "symfony/http-foundation", "3.3.0", "3.3.17").
+advisory_range("GHSA-r2rq-3h56-fqm4", "symfony/http-foundation", "3.4.0", "3.4.11").
+advisory_range("GHSA-r2rq-3h56-fqm4", "symfony/http-foundation", "4.0.0", "4.0.11").
+advisory(packagist, "symfony/http-foundation", "GHSA-r925-mgvr-h9cc", high, "Symfony: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header").
+advisory_alias("GHSA-r925-mgvr-h9cc", "CVE-2026-108082").
+advisory_range("GHSA-r925-mgvr-h9cc", "symfony/http-foundation", "6.0.1", "6.4.46").
+advisory_range("GHSA-r925-mgvr-h9cc", "symfony/http-foundation", "7.0.0", "7.4.19").
+advisory_range("GHSA-r925-mgvr-h9cc", "symfony/http-foundation", "8.0.0", "8.1.7").
+advisory_range("GHSA-r925-mgvr-h9cc", "symfony/http-foundation", "4.1.0", "5.4.54").
+advisory(packagist, "symfony/http-foundation", "GHSA-v77v-x634-9m56", high, "Symfony vulnerable to denial of service via a malicious HTTP Host header").
+advisory_alias("GHSA-v77v-x634-9m56", "CVE-2014-5244").
+advisory_range("GHSA-v77v-x634-9m56", "symfony/http-foundation", "2.0.0", "2.3.19").
+advisory_range("GHSA-v77v-x634-9m56", "symfony/http-foundation", "2.4.0", "2.4.9").
+advisory_range("GHSA-v77v-x634-9m56", "symfony/http-foundation", "2.5.0", "2.5.4").
+advisory(packagist, "symfony/http-foundation", "GHSA-vfm6-r2gc-pwww", moderate, "Symfony2 security issue when the trust proxy mode is enabled").
+advisory_range("GHSA-vfm6-r2gc-pwww", "symfony/http-foundation", "2.0.0", "2.0.19").
+advisory_range("GHSA-vfm6-r2gc-pwww", "symfony/http-foundation", "2.1.0", "2.1.4").
+advisory(packagist, "symfony/http-foundation", "GHSA-x92h-wmg2-6hp7", critical, "Invalid HTTP method overrides allow possible XSS or other attacks in Symfony").
+advisory_alias("GHSA-x92h-wmg2-6hp7", "CVE-2019-10913").
+advisory_range("GHSA-x92h-wmg2-6hp7", "symfony/http-foundation", "2.7.0", "2.7.51").
+advisory_range("GHSA-x92h-wmg2-6hp7", "symfony/http-foundation", "2.8.0", "2.8.50").
+advisory_range("GHSA-x92h-wmg2-6hp7", "symfony/http-foundation", "3.0.0", "3.4.26").
+advisory_range("GHSA-x92h-wmg2-6hp7", "symfony/http-foundation", "4.0.0", "4.1.12").
+advisory_range("GHSA-x92h-wmg2-6hp7", "symfony/http-foundation", "4.2.0", "4.2.7").
+advisory(packagist, "symfony/http-foundation", "GHSA-xhh6-956q-4q69", high, "Argument injection in a MimeTypeGuesser in Symfony").
+advisory_alias("GHSA-xhh6-956q-4q69", "CVE-2019-18888").
+advisory_range("GHSA-xhh6-956q-4q69", "symfony/http-foundation", "2.0.0", "2.8.52").
+advisory_range("GHSA-xhh6-956q-4q69", "symfony/http-foundation", "3.0.0", "3.4.35").
+advisory_range("GHSA-xhh6-956q-4q69", "symfony/http-foundation", "4.0.0", "4.2.12").
+advisory_range("GHSA-xhh6-956q-4q69", "symfony/http-foundation", "4.3.0", "4.3.8").

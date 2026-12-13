@@ -1,0 +1,84 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read nette/schema 1.4.0:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "nette/schema", "1.4.0", "nette/schema v1.4.0 af9fa8a86bfca9b02b10346220db26e62ef942ec", 223, 117, 20261213).
+pkg_module(packagist, "nette/schema", "1.4.0", "Nette/Schema").
+pkg_module(packagist, "nette/schema", "1.4.0", "Nette/Schema/Elements").
+pkg_namespace(packagist, "nette/schema", "1.4.0", "Nette").
+pkg_depends(packagist, "nette/schema", "1.4.0", "nette/utils").
+pkg_derived_with(packagist, "nette/schema", "1.4.0", "nette/utils/4.1.6/effects.rofl").
+pkg_open_at(packagist, "nette/schema", "1.4.0", "Helpers", "getCastStrategy", 8).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "Helpers", "merge", 7).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "Helpers", "validatePattern", 6).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "Helpers", "validateRange", 7).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "Helpers", "validateType", 7).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "InvalidStateException", "", 6).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "Nette/Utils.Reflection", "expandClassName", 1).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "Nette/Utils.Reflection", "getPropertyDeclaringClass", 1).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "Nette/Utils.Validators", "is", 6).
+pkg_open_at(packagist, "nette/schema", "1.4.0", "TupleType", "", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/AnyOf.php:131", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/AnyOf.php:199", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/AnyOf.php:207", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Base.php:110", 8).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Base.php:153", 6).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Structure.php:150", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Structure.php:188", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Structure.php:214", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Structure.php:69", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/TupleType.php:55", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:102", 2).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:105", 2).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:305", 6).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:123", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:132", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:134", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:137", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:143", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:156", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:157", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:166", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:176", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:36", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Helpers.php:20", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Helpers.php:214", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Helpers.php:234", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Helpers.php:235", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Helpers.php:236", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Processor.php:41", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Processor.php:43", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Processor.php:64", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Processor.php:66", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Processor.php:70", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/Processor.php:88", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/ValidationException.php:23", 1).
+pkg_unplaced_at(packagist, "nette/schema", "1.4.0", "src/Schema/ValidationException.php:35", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/AnyOf.php:AnyOf.findAlternative", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Base.php:Base.castTo", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Base.php:Base.doDeprecation", 8).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Base.php:Base.doTransform", 8).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Structure.php:Structure.__construct", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Structure.php:Structure.complete", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Structure.php:Structure.validateItems", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.describe", 3).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.getParsed", 3).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.items", 3).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.mergeDefaults", 2).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.mergeValues", 6).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.normalizeItems", 6).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.pattern", 2).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.unionDeprecated", 22).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Elements/Type.php:Type.validateItems", 6).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Expect.php:Expect.from", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Helpers.php:Helpers.getCastStrategy", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Helpers.php:Helpers.getPropertyType", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Helpers.php:Helpers.parseAnnotation", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/JsonSchema.php:JsonSchema.build", 1).
+pkg_via(packagist, "nette/schema", "1.4.0", "src/Schema/Processor.php:Processor.throwErrors", 2).

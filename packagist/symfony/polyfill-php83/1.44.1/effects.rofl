@@ -1,0 +1,16 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/polyfill-php83 1.44.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "ldap_connect_wallet", "", net_connect).
+api_effect(php, "\\ldap_connect_wallet", "", net_connect).
+api_none(php, "ValueError", "").
+api_none(php, "\\ValueError", "").
+api_none(php, "stream_context_set_options", "").
+api_none(php, "\\stream_context_set_options", "").
+api_none(php, "Symfony/Polyfill/Php83", "Php83").
+api_none(php, "Symfony/Polyfill/Php83.Php83", "json_validate").
+api_none(php, "Symfony/Polyfill/Php83.Php83", "mb_str_pad").
+api_none(php, "Symfony/Polyfill/Php83.Php83", "str_decrement").
+api_none(php, "Symfony/Polyfill/Php83.Php83", "str_increment").

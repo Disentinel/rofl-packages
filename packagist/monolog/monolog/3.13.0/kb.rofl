@@ -1,0 +1,223 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read monolog/monolog 3.13.0:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "monolog/monolog", "3.13.0", "monolog/monolog 3.13.0 1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac", 1504, 1068, 20261213).
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog").
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog/Attribute").
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog/Formatter").
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog/Handler").
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog/Handler/Curl").
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog/Handler/FingersCrossed").
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog/Handler/Slack").
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog/Handler/SyslogUdp").
+pkg_module(packagist, "monolog/monolog", "3.13.0", "Monolog/Processor").
+pkg_namespace(packagist, "monolog/monolog", "3.13.0", "Monolog").
+pkg_depends(packagist, "monolog/monolog", "3.13.0", "psr/log").
+pkg_derived_with(packagist, "monolog/monolog", "3.13.0", "psr/log/3.0.2/effects.rofl").
+pkg_open_at(packagist, "monolog/monolog", "3.13.0", "Message", "hasAdditional", 1).
+pkg_open_at(packagist, "monolog/monolog", "3.13.0", "Message", "setAdditional", 1).
+pkg_open_at(packagist, "monolog/monolog", "3.13.0", "Message", "setShortMessage", 1).
+pkg_open_at(packagist, "monolog/monolog", "3.13.0", "Message", "setTimestamp", 1).
+pkg_open_at(packagist, "monolog/monolog", "3.13.0", "\\constant", "", 2).
+pkg_open_at(packagist, "monolog/monolog", "3.13.0", "json_encode", "toArray", 1).
+pkg_open_at(packagist, "monolog/monolog", "3.13.0", "self", "setUsername", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:288", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:295", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:296", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/FlowdockFormatter.php:43", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/FlowdockFormatter.php:54", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/FluentdFormatter.php:59", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/FluentdFormatter.php:70", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/GelfMessageFormatter.php:100", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/HtmlFormatter.php:88", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/RedactingFormatter.php:118", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/RedactingFormatter.php:129", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AbstractProcessingHandler.php:42", 45).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AbstractProcessingHandler.php:44", 45).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AmqpHandler.php:124", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/BufferHandler.php:115", 2).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/BufferHandler.php:136", 2).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/BufferHandler.php:146", 2).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/BufferHandler.php:160", 2).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/BufferHandler.php:62", 2).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/BufferHandler.php:97", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ChromePHPHandler.php:82", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ChromePHPHandler.php:91", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/DeduplicationHandler.php:96", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ElasticaHandler.php:123", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ElasticaHandler.php:94", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ElasticsearchHandler.php:119", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ElasticsearchHandler.php:150", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FallbackGroupHandler.php:36", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FallbackGroupHandler.php:61", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FilterHandler.php:126", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FilterHandler.php:144", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FilterHandler.php:173", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FilterHandler.php:188", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FilterHandler.php:199", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:118", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:136", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:140", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:153", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:163", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:222", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:237", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FlowdockHandler.php:75", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/GroupHandler.php:103", 3).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/GroupHandler.php:113", 2).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/GroupHandler.php:124", 3).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/GroupHandler.php:55", 3).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/GroupHandler.php:73", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/GroupHandler.php:93", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Handler.php:27", 46).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:108", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:122", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:131", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:49", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:57", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:65", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:73", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:82", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/HandlerWrapper.php:96", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/IFTTTHandler.php:73", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogMonsterHandler.php:129", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogMonsterHandler.php:132", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogMonsterHandler.php:143", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogMonsterHandler.php:172", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogMonsterHandler.php:187", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogglyHandler.php:132", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/MailHandler.php:33", 5).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/MailHandler.php:42", 5).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/OverflowHandler.php:103", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/OverflowHandler.php:109", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/OverflowHandler.php:120", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/OverflowHandler.php:134", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/OverflowHandler.php:82", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/PsrHandler.php:59", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/PsrHandler.php:66", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/RollbarHandler.php:110", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SamplingHandler.php:101", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SamplingHandler.php:116", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SamplingHandler.php:60", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SamplingHandler.php:70", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Slack/SlackRecord.php:125", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Slack/SlackRecord.php:91", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SlackHandler.php:179", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SlackHandler.php:187", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SlackWebhookHandler.php:117", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SlackWebhookHandler.php:125", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/TelegramBotHandler.php:226", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/WhatFailureGroupHandler.php:36", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/WhatFailureGroupHandler.php:60", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/WhatFailureGroupHandler.php:74", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/JsonSerializableDateTimeImmutable.php:38", 2).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/JsonSerializableDateTimeImmutable.php:41", 2).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/LogRecord.php:112", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/LogRecord.php:82", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:380", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:399", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:434", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:452", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:458", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:537", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Processor/ClosureContextProcessor.php:34", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Processor/GitProcessor.php:47", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Processor/IntrospectionProcessor.php:67", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Processor/MercurialProcessor.php:46", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Processor/PsrLogMessageProcessor.php:66", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/SignalHandler.php:110", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/SignalHandler.php:91", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Utils.php:76", 1).
+pkg_unplaced_at(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Utils.php:97", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:ErrorHandler.handleError", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:ErrorHandler.handleException", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:ErrorHandler.handleFatalError", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:ErrorHandler.registerErrorHandler", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:ErrorHandler.registerExceptionHandler", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/ErrorHandler.php:ErrorHandler.registerFatalHandler", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/ElasticaFormatter.php:ElasticaFormatter.getDocument", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/FlowdockFormatter.php:FlowdockFormatter.format", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/FluentdFormatter.php:FluentdFormatter.format", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/HtmlFormatter.php:HtmlFormatter.convertToString", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/HtmlFormatter.php:HtmlFormatter.format", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/JsonFormatter.php:JsonFormatter.formatBatchJson", 4).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/JsonFormatter.php:JsonFormatter.formatBatchNewlines", 4).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/JsonFormatter.php:JsonFormatter.normalizeRecord", 5).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/LineFormatter.php:LineFormatter.format", 3).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/MongoDBFormatter.php:MongoDBFormatter.format", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/MongoDBFormatter.php:MongoDBFormatter.formatArray", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/NormalizerFormatter.php:NormalizerFormatter.format", 10).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/NormalizerFormatter.php:NormalizerFormatter.normalize", 15).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/NormalizerFormatter.php:NormalizerFormatter.normalizeRecord", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/NormalizerFormatter.php:NormalizerFormatter.normalizeValue", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/RedactingFormatter.php:RedactingFormatter.collectSecrets", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/ScalarFormatter.php:ScalarFormatter.toScalar", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Formatter/WildfireFormatter.php:WildfireFormatter.normalize", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AbstractHandler.php:AbstractHandler.__construct", 35).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AbstractHandler.php:AbstractHandler.setLevel", 6).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AbstractProcessingHandler.php:AbstractProcessingHandler.handle", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AbstractProcessingHandler.php:AbstractProcessingHandler.reset", 3).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AbstractSyslogHandler.php:AbstractSyslogHandler.__construct", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/AmqpHandler.php:AmqpHandler.createAmqpMessage", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/BufferHandler.php:BufferHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/BufferHandler.php:BufferHandler.flush", 6).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ChromePHPHandler.php:ChromePHPHandler.send", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/DeduplicationHandler.php:DeduplicationHandler.buildDeduplicationStoreEntry", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/DeduplicationHandler.php:DeduplicationHandler.isDuplicate", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/DynamoDbHandler.php:DynamoDbHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ElasticsearchHandler.php:ElasticsearchHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ElasticsearchHandler.php:ElasticsearchHandler.bulkSend", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FilterHandler.php:FilterHandler.setAcceptedLevels", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossed/ErrorLevelActivationStrategy.php:ErrorLevelActivationStrategy.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:FingersCrossedHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:FingersCrossedHandler.activate", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:FingersCrossedHandler.flushBuffer", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FingersCrossedHandler.php:FingersCrossedHandler.reset", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FleepHookHandler.php:FleepHookHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FlowdockHandler.php:FlowdockHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/FrankenPhpHandler.php:FrankenPhpHandler.__construct", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Handler.php:Handler.handleBatch", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/IFTTTHandler.php:IFTTTHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/InsightOpsHandler.php:InsightOpsHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogEntriesHandler.php:LogEntriesHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogMonsterHandler.php:LogMonsterHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogglyHandler.php:LogglyHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogglyHandler.php:LogglyHandler.send", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/LogmaticHandler.php:LogmaticHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/PHPConsoleHandler.php:PHPConsoleHandler.initConnector", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ProcessableHandlerTrait.php:ProcessableHandlerTrait.resetProcessors", 49).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/RollbarHandler.php:RollbarHandler.flush", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/RotatingFileHandler.php:RotatingFileHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/RotatingFileHandler.php:RotatingFileHandler.setDateFormat", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/RotatingFileHandler.php:RotatingFileHandler.setFilenameFormat", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SamplingHandler.php:SamplingHandler.isHandling", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SendGridHandler.php:SendGridHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Slack/SlackRecord.php:SlackRecord.__construct", 4).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Slack/SlackRecord.php:SlackRecord.generateAttachmentField", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Slack/SlackRecord.php:SlackRecord.generateAttachmentFields", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Slack/SlackRecord.php:SlackRecord.includeContextAndExtra", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/Slack/SlackRecord.php:SlackRecord.removeExcludedFields", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SlackHandler.php:SlackHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SlackWebhookHandler.php:SlackWebhookHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SocketHandler.php:SocketHandler.__construct", 7).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/StreamHandler.php:StreamHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/StreamHandler.php:StreamHandler.reset", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/SyslogUdpHandler.php:SyslogUdpHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/TelegramBotHandler.php:TelegramBotHandler.__construct", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/TelegramBotHandler.php:TelegramBotHandler.send", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/TestHandler.php:TestHandler.hasRecordThatPasses", 3).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Handler/ZendMonitorHandler.php:ZendMonitorHandler.__construct", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/JsonSerializableDateTimeImmutable.php:JsonSerializableDateTimeImmutable.jsonSerialize", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/LogRecord.php:LogRecord.toArray", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:Logger.addRecord", 9).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:Logger.createDateTime", 2).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:Logger.toMonologLevel", 72).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Logger.php:Logger.warning", 1).
+pkg_via(packagist, "monolog/monolog", "3.13.0", "src/Monolog/Utils.php:Utils.unwrapFormatter", 3).

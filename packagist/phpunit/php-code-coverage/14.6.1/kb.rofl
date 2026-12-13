@@ -1,0 +1,457 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read phpunit/php-code-coverage 14.6.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "phpunit/php-code-coverage", "14.6.1", "phpunit/php-code-coverage 14.6.1 7fe35bb8f2c9ed84bd16f19860116f3be99d2054", 699, 441, 20261213).
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Data").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Driver").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Node").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Report").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Report/Html").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Report/Html/ClassView").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Report/Html/ClassView/Node").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Report/Html/ClassView/Renderer").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Report/Jsonl").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Report/Xml").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Serialization").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/StaticAnalysis").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Test/Target").
+pkg_module(packagist, "phpunit/php-code-coverage", "14.6.1", "SebastianBergmann/CodeCoverage/Util").
+pkg_depends(packagist, "phpunit/php-code-coverage", "14.6.1", "nikic/php-parser").
+pkg_depends(packagist, "phpunit/php-code-coverage", "14.6.1", "phpunit/php-text-template").
+pkg_depends(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/complexity").
+pkg_depends(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/environment").
+pkg_depends(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/git-state").
+pkg_depends(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/lines-of-code").
+pkg_depends(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/version").
+pkg_derived_with(packagist, "phpunit/php-code-coverage", "14.6.1", "nikic/php-parser/5.10.0/effects.rofl").
+pkg_derived_with(packagist, "phpunit/php-code-coverage", "14.6.1", "phpunit/php-text-template/6.0.1/effects.rofl").
+pkg_derived_with(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/complexity/6.0.0/effects.rofl").
+pkg_derived_with(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/environment/9.3.3/effects.rofl").
+pkg_derived_with(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/lines-of-code/5.0.2/effects.rofl").
+pkg_derived_with(packagist, "phpunit/php-code-coverage", "14.6.1", "sebastian/version/7.1.0/effects.rofl").
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "GitStateBuilder", "build", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "LineCountingVisitor", "result", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Mapper", "lookup", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "NodeTraverser", "addVisitor", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "NodeTraverser", "traverse", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "ParserFactory", "createForHostVersion", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Runtime", "getName", 2).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Runtime", "getVendorUrl", 2).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Runtime", "getVersion", 2).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Runtime", "hasPCOV", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Runtime", "hasXdebug", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Target", "description", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "TargetCollection", "isEmpty", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "TargetCollection", "isNotEmpty", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Template", "renderTo", 6).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "Template", "setVar", 6).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "TestSize", "asString", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "TestSize", "isLarge", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "TestSize", "isMedium", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "TestStatus", "asString", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "VersionId", "asString", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "XMLWriter", "endElement", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "XMLWriter", "openUri", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "XMLWriter", "setIndent", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "XMLWriter", "setIndentString", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "XMLWriter", "startDocument", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "XMLWriter", "startElement", 2).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "XMLWriter", "writeAttribute", 2).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "pcov", "clear", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "pcov", "collect", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "pcov", "start", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "pcov", "stop", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "pcov", "waiting", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "self", "asString", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "self", "asStringWithoutPercentSign", 7).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "self", "filter", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "self", "getTests", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "self", "lineCoverage", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "token_get_all", "", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "xdebug_get_code_coverage", "", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "xdebug_set_filter", "", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "xdebug_start_code_coverage", "", 1).
+pkg_open_at(packagist, "phpunit/php-code-coverage", "14.6.1", "xdebug_stop_code_coverage", "", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:204", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:212", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:348", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:566", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:567", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedCodeCoverageData.php:227", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedCodeCoverageData.php:233", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedFunctionCoverageData.php:100", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedFunctionCoverageData.php:124", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedFunctionCoverageData.php:130", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedFunctionCoverageData.php:150", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedFunctionCoverageData.php:163", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedFunctionCoverageData.php:86", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Driver/Driver.php:106", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/BasePathMismatchException.php:23", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/DriverMismatchException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/EmptyPathListException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/Exception.php:17", 15).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/GitInformationMismatchException.php:23", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/GranularityMismatchException.php:23", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/InvalidCodeCoverageTargetException.php:23", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/MixedGitInformationException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/NoSupportedDriverAvailableException.php:23", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/PathExistsButIsNotDirectoryException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/PcovNotAvailableException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/PharPrefixCouldNotBeStrippedException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/ReportAlreadyFinalizedException.php:21", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/RuntimeMismatchException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/TestIdMissingException.php:21", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/UnintentionallyCoveredCodeException.php:32", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/VersionMismatchException.php:23", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/WriteOperationFailedException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/XdebugNotAvailableException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/XdebugNotEnabledException.php:22", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/XdebugVersionNotSupportedException.php:26", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:113", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:114", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:121", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:122", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:137", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:138", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:148", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:149", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:156", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:157", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:164", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:165", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:171", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:176", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:184", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:192", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:197", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:202", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:210", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:224", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:89", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:90", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:97", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:98", 3).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:186", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:229", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:248", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:267", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:283", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:285", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:286", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:287", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:305", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:321", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:338", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:355", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:371", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:387", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:403", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:419", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:432", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:445", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:462", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:476", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:489", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:506", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:520", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:533", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:550", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:564", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:577", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:594", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:178", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:181", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:182", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:183", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:184", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:185", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:186", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:187", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:188", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:189", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:190", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:191", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:214", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:215", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:71", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:73", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:74", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:101", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:102", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:114", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:115", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:196", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:209", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:220", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:95", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:96", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Crap4j.php:72", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Crap4j.php:74", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Builder.php:59", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Builder.php:60", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Builder.php:75", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Builder.php:76", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:110", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:128", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:168", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:185", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:206", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:224", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:241", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:258", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:275", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:292", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:298", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:311", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:317", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:334", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:340", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:450", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:454", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:470", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Class_.php:53", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:182", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:185", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:186", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:187", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:188", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:189", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:190", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:191", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:192", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:193", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:194", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:195", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:196", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:222", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:223", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:224", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:225", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:226", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:227", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:228", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:229", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:230", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:239", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:240", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:78", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:79", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:81", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:82", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Text.php:202", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Merger.php:102", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Serializer.php:100", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/BytecodeSourceAnalyser.php:49", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/CachingSourceAnalyser.php:94", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/FileAnalyser.php:62", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/ParsingSourceAnalyser.php:107", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/ParsingSourceAnalyser.php:108", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/ParsingSourceAnalyser.php:109", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/ParsingSourceAnalyser.php:54", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Registry.php:88", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Registry.php:95", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:102", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:104", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:105", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:106", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:113", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:114", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:115", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:92", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:94", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:95", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:96", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/AttributeParentConnectingVisitor.php:28", 1).
+pkg_unplaced_at(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/IgnoredLinesFindingVisitor.php:84", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.addUncoveredFilesFromFilter", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.addUnreportedCodeUnits", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.analyser", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.append", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.driverInformation", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.executableLinesClassifier", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.getData", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.getReport", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.targetMapper", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.validate", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/CodeCoverage.php:CodeCoverage.warmCache", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedCodeCoverageData.php:ProcessedCodeCoverageData.initPreviouslySeenFunction", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedCodeCoverageData.php:ProcessedCodeCoverageData.initializeUncoveredFiles", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedCodeCoverageData.php:ProcessedCodeCoverageData.initializeUnseenData", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedCodeCoverageData.php:ProcessedCodeCoverageData.markCodeAsExecutedByTestCase", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedCodeCoverageData.php:ProcessedCodeCoverageData.merge", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/ProcessedCodeCoverageData.php:ProcessedCodeCoverageData.withTestIndexesRemappedToThisObject", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/RawCodeCoverageData.php:RawCodeCoverageData.fromUncoveredFile", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/RawCodeCoverageData.php:RawCodeCoverageData.getEmptyLinesForFile", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Data/RawCodeCoverageData.php:RawCodeCoverageData.skipEmptyLines", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Driver/Driver.php:Driver.nameAndVersion", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Driver/Driver.php:Driver.setGranularity", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Driver/PcovDriver.php:PcovDriver.__construct", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Driver/PcovDriver.php:PcovDriver.ensurePcovIsAvailable", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Driver/Selector.php:Selector.select", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Driver/XdebugDriver.php:XdebugDriver.__construct", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Driver/XdebugDriver.php:XdebugDriver.ensureXdebugIsAvailable", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/EmptyPathListException.php:EmptyPathListException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/GranularityMismatchException.php:GranularityMismatchException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/NoSupportedDriverAvailableException.php:NoSupportedDriverAvailableException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/PcovNotAvailableException.php:PcovNotAvailableException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/TestIdMissingException.php:TestIdMissingException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/UnintentionallyCoveredCodeException.php:UnintentionallyCoveredCodeException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/VersionMismatchException.php:VersionMismatchException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/WriteOperationFailedException.php:WriteOperationFailedException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Exception/XdebugNotAvailableException.php:XdebugNotAvailableException.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/FilterProcessor.php:FilterProcessor.applyCoversAndUsesFilter", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/FilterProcessor.php:FilterProcessor.applyExecutableLinesFilter", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/FilterProcessor.php:FilterProcessor.applyFilter", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/FilterProcessor.php:FilterProcessor.applyIgnoredLinesFilter", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/FilterProcessor.php:FilterProcessor.branchOperatorLinesOfReportedCodeUnits", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/FilterProcessor.php:FilterProcessor.linesOfFunctionsAndMethods", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:AbstractNode.classesAndTraits", 4).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:AbstractNode.cyclomaticComplexity", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:AbstractNode.numberOfClassesAndTraits", 6).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:AbstractNode.numberOfFunctionsAndMethods", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:AbstractNode.numberOfTestedClassesAndTraits", 4).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/AbstractNode.php:AbstractNode.numberOfTestedFunctionsAndMethods", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Builder.php:Builder.addItems", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Builder.php:Builder.build", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.filesThatWereNotFound", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.linesOfCode", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfExecutableBranches", 6).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfExecutableLines", 5).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfExecutablePaths", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfExecutedBranches", 5).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfExecutedLines", 5).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfExecutedPaths", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfFilesWithoutBranchCoverageData", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfMethods", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/Directory.php:Directory.numberOfTestedMethods", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Node/File.php:File.calculateStatistics", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Clover.php:Clover.process", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Cobertura.php:Cobertura.process", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Crap4j.php:Crap4j.process", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Facade.php:Facade.buildReport", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Builder.php:Builder.build", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Builder.php:Builder.collectRegistries", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Builder.php:Builder.resolveParents", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Builder.php:Builder.resolveTraits", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.allClassTypes", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.classesInSubtree", 7).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.id", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.methodsInSubtree", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfClasses", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfExecutableBranches", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfExecutableLines", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfExecutablePaths", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfExecutedBranches", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfExecutedLines", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfExecutedPaths", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfMethods", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfTestedClasses", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.numberOfTestedMethods", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Node/NamespaceNode.php:NamespaceNode.traitsInSubtree", 7).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Class_.php:Class_.renderItems", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Class_.php:Class_.renderSourceSections", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Class_.php:Class_.setCommonTemplateVariablesForClass", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Dashboard.php:Dashboard.classCrapTable", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Dashboard.php:Dashboard.classPageLinks", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Dashboard.php:Dashboard.methodCrapTable", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Dashboard.php:Dashboard.pathToRootForNamespace", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Dashboard.php:Dashboard.render", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Dashboard.php:Dashboard.setCommonTemplateVariablesForNamespace", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Namespace_.php:Namespace_.itemData", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Namespace_.php:Namespace_.renderClassItem", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Namespace_.php:Namespace_.renderItem", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/ClassView/Renderer/Namespace_.php:Namespace_.setCommonTemplateVariablesForNamespace", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Facade.php:Facade.buildFileToClassMap", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Facade.php:Facade.process", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Facade.php:Facade.renderClassView", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Facade.php:Facade.renderCss", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Facade.php:Facade.renderFileView", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Facade.php:Facade.testSizes", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer.php:Renderer.__construct", 13).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer.php:Renderer.renderSummary", 4).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer.php:Renderer.setCommonTemplateVariables", 3).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/Dashboard.php:Dashboard.classCrapTable", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/Dashboard.php:Dashboard.methodCrapTable", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/Dashboard.php:Dashboard.render", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/Directory.php:Directory.itemData", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/Directory.php:Directory.renderItem", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/File.php:File.nodeData", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/File.php:File.renderBranchStructure", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/File.php:File.renderItems", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/File.php:File.renderPathStructure", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/File.php:File.renderSourceWithBranchCoverage", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/File.php:File.renderSourceWithLineCoverage", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Html/Renderer/File.php:File.renderSourceWithPathCoverage", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Jsonl/Facade.php:Facade.coverageRecords", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Jsonl/Facade.php:Facade.files", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Jsonl/Facade.php:Facade.initTargetDirectory", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Jsonl/Facade.php:Facade.process", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Jsonl/Facade.php:Facade.testRecords", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Jsonl/Facade.php:Facade.writeMeta", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Jsonl/Facade.php:Facade.writeRecords", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/OpenClover.php:OpenClover.process", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Text.php:Text.coverageColor", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Text.php:Text.printCoverageCounts", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Text.php:Text.process", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/BuildInformation.php:BuildInformation.__construct", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Facade.php:Facade.hasBranchCoverageData", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Facade.php:Facade.initTargetDirectory", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Facade.php:Facade.process", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Facade.php:Facade.processDirectory", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Facade.php:Facade.processTests", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Facade.php:Facade.setBuildInformation", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Facade.php:Facade.targetFilePath", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Report.php:Report.__construct", 4).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Report/Xml/Source.php:Source.tokens", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Merger.php:Merger.alignPaths", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Merger.php:Merger.assertDriverMatches", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Merger.php:Merger.assertGitInformationMatches", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Merger.php:Merger.assertPhpVersionMatches", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Serializer.php:Serializer.stripPharPrefix", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Serializer.php:Serializer.write", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Serialization/Unserializer.php:Unserializer.unserialize", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/CacheWarmer.php:CacheWarmer.warmCache", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/CachingSourceAnalyser.php:CachingSourceAnalyser.analyse", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/CachingSourceAnalyser.php:CachingSourceAnalyser.cacheFile", 2).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/CachingSourceAnalyser.php:CachingSourceAnalyser.uncachedFiles", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/FileAnalyser.php:FileAnalyser.analyse", 4).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/ParsingSourceAnalyser.php:ParsingSourceAnalyser.__construct", 5).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/ParsingSourceAnalyser.php:ParsingSourceAnalyser.analyse", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/ParsingSourceAnalyser.php:ParsingSourceAnalyser.findLinesIgnoredByLineBasedAnnotations", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/ParsingSourceAnalyser.php:ParsingSourceAnalyser.resultForFileThatCannotBeParsed", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/SourceLines.php:SourceLines.fromAnalysisResult", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/CodeUnitFindingVisitor.php:CodeUnitFindingVisitor.processClass", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/CodeUnitFindingVisitor.php:CodeUnitFindingVisitor.processFunction", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/CodeUnitFindingVisitor.php:CodeUnitFindingVisitor.processInterface", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/CodeUnitFindingVisitor.php:CodeUnitFindingVisitor.processTrait", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/CodeUnitFindingVisitor.php:CodeUnitFindingVisitor.setTraits", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/CodeUnitFindingVisitor.php:CodeUnitFindingVisitor.traitUses", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/DeadCodeFindingVisitor.php:DeadCodeFindingVisitor.forBodyIsUnreachable", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/DeadCodeFindingVisitor.php:DeadCodeFindingVisitor.handleIf", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/DeadCodeFindingVisitor.php:DeadCodeFindingVisitor.handleTernary", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/DeadCodeFindingVisitor.php:DeadCodeFindingVisitor.isLiteralFalse", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/DeadCodeFindingVisitor.php:DeadCodeFindingVisitor.markBlock", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/DeadCodeFindingVisitor.php:DeadCodeFindingVisitor.markStatementsAfterTerminator", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.enterArrowFunction", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.enterCatch", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.enterCoalesce", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.enterFor", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.enterMatch", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.enterNullsafe", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.enterShortCircuitingOperator", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.enterTernary", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/StaticAnalysis/Visitor/ExecutableLinesFindingVisitor.php:ExecutableLinesFindingVisitor.isSideEffectFreeExpressionStatement", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/UnintentionallyCoveredCodeChecker.php:UnintentionallyCoveredCodeChecker.check", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Util/Filesystem.php:Filesystem.write", 6).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Util/PhpParserVersion.php:PhpParserVersion.detect", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Util/PhpParserVersion.php:PhpParserVersion.id", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Util/PhpParserVersion.php:PhpParserVersion.isExact", 1).
+pkg_via(packagist, "phpunit/php-code-coverage", "14.6.1", "src/Version.php:Version.id", 10).

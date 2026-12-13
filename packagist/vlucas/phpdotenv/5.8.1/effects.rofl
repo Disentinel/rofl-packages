@@ -1,0 +1,79 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of vlucas/phpdotenv 5.8.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Dotenv/Repository/Adapter.PutenvAdapter", "delete", env_write).
+api_effect(php, "Dotenv/Repository/Adapter.PutenvAdapter", "write", env_write).
+api_none(php, "Dotenv", "Dotenv").
+api_none(php, "Dotenv", "Validator").
+api_none(php, "Dotenv.Dotenv", "ifPresent").
+api_none(php, "Dotenv/Loader", "Loader").
+api_none(php, "Dotenv/Loader", "Resolver").
+api_none(php, "Dotenv/Parser", "Entry").
+api_none(php, "Dotenv/Parser", "EntryParser").
+api_none(php, "Dotenv/Parser", "Lexer").
+api_none(php, "Dotenv/Parser", "Lines").
+api_none(php, "Dotenv/Parser", "Parser").
+api_none(php, "Dotenv/Parser", "Value").
+api_none(php, "Dotenv/Parser.Entry", "getName").
+api_none(php, "Dotenv/Parser.Entry", "getValue").
+api_none(php, "Dotenv/Parser.Lexer", "lex").
+api_none(php, "Dotenv/Parser.Lines", "process").
+api_none(php, "Dotenv/Parser.Value", "append").
+api_none(php, "Dotenv/Parser.Value", "blank").
+api_none(php, "Dotenv/Parser.Value", "create").
+api_none(php, "Dotenv/Parser.Value", "getChars").
+api_none(php, "Dotenv/Parser.Value", "getVars").
+api_none(php, "Dotenv/Repository", "AdapterRepository").
+api_none(php, "Dotenv/Repository", "RepositoryBuilder").
+api_none(php, "Dotenv/Repository.RepositoryBuilder", "allowList").
+api_none(php, "Dotenv/Repository.RepositoryBuilder", "createWithNoAdapters").
+api_none(php, "Dotenv/Repository.RepositoryBuilder", "immutable").
+api_none(php, "Dotenv/Repository.RepositoryBuilder", "make").
+api_none(php, "Dotenv/Repository/Adapter", "ApacheAdapter").
+api_none(php, "Dotenv/Repository/Adapter", "ArrayAdapter").
+api_none(php, "Dotenv/Repository/Adapter", "EnvConstAdapter").
+api_none(php, "Dotenv/Repository/Adapter", "GuardedWriter").
+api_none(php, "Dotenv/Repository/Adapter", "ImmutableWriter").
+api_none(php, "Dotenv/Repository/Adapter", "MultiReader").
+api_none(php, "Dotenv/Repository/Adapter", "MultiWriter").
+api_none(php, "Dotenv/Repository/Adapter", "PutenvAdapter").
+api_none(php, "Dotenv/Repository/Adapter", "ReplacingWriter").
+api_none(php, "Dotenv/Repository/Adapter", "ServerConstAdapter").
+api_none(php, "Dotenv/Repository/Adapter.ApacheAdapter", "create").
+api_none(php, "Dotenv/Repository/Adapter.ArrayAdapter", "create").
+api_none(php, "Dotenv/Repository/Adapter.ArrayAdapter", "delete").
+api_none(php, "Dotenv/Repository/Adapter.ArrayAdapter", "read").
+api_none(php, "Dotenv/Repository/Adapter.ArrayAdapter", "write").
+api_none(php, "Dotenv/Repository/Adapter.EnvConstAdapter", "create").
+api_none(php, "Dotenv/Repository/Adapter.EnvConstAdapter", "delete").
+api_none(php, "Dotenv/Repository/Adapter.EnvConstAdapter", "write").
+api_none(php, "Dotenv/Repository/Adapter.PutenvAdapter", "create").
+api_none(php, "Dotenv/Repository/Adapter.ServerConstAdapter", "create").
+api_none(php, "Dotenv/Repository/Adapter.ServerConstAdapter", "delete").
+api_none(php, "Dotenv/Repository/Adapter.ServerConstAdapter", "write").
+api_none(php, "Dotenv/Store", "FileStore").
+api_none(php, "Dotenv/Store", "StoreBuilder").
+api_none(php, "Dotenv/Store", "StringStore").
+api_none(php, "Dotenv/Store.StoreBuilder", "addName").
+api_none(php, "Dotenv/Store.StoreBuilder", "addPath").
+api_none(php, "Dotenv/Store.StoreBuilder", "createWithDefaultName").
+api_none(php, "Dotenv/Store.StoreBuilder", "createWithNoNames").
+api_none(php, "Dotenv/Store.StoreBuilder", "fileEncoding").
+api_none(php, "Dotenv/Store.StoreBuilder", "make").
+api_none(php, "Dotenv/Store.StoreBuilder", "shortCircuit").
+api_none(php, "Dotenv/Store.StringStore", "read").
+api_none(php, "Dotenv/Store/File", "Paths").
+api_none(php, "Dotenv/Store/File", "Reader").
+api_none(php, "Dotenv/Store/File.Paths", "filePaths").
+api_none(php, "Dotenv/Util", "Regex").
+api_none(php, "Dotenv/Util", "Str").
+api_none(php, "Dotenv/Util.Regex", "matches").
+api_none(php, "Dotenv/Util.Regex", "occurrences").
+api_none(php, "Dotenv/Util.Regex", "replaceCallback").
+api_none(php, "Dotenv/Util.Regex", "split").
+api_none(php, "Dotenv/Util.Str", "len").
+api_none(php, "Dotenv/Util.Str", "pos").
+api_none(php, "Dotenv/Util.Str", "substr").
+api_none(php, "Dotenv/Util.Str", "utf8").

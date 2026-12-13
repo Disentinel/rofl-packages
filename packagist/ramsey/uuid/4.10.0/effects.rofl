@@ -1,0 +1,244 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of ramsey/uuid 4.10.0 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Ramsey/Uuid", "FeatureSet", proc_exit).
+api_effect(php, "Ramsey/Uuid", "UuidFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid.DegradedUuid", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid.DegradedUuid", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid.FeatureSet", "setCalculator", proc_exit).
+api_effect(php, "Ramsey/Uuid.FeatureSet", "setDceSecurityProvider", proc_exit).
+api_effect(php, "Ramsey/Uuid.FeatureSet", "setNodeProvider", proc_exit).
+api_effect(php, "Ramsey/Uuid.FeatureSet", "setTimeProvider", proc_exit).
+api_effect(php, "Ramsey/Uuid.Uuid", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid.Uuid", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Generator.RandomBytesGenerator", "generate", random).
+api_effect(php, "Ramsey/Uuid/Guid.Guid", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Guid.Guid", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Nonstandard.Uuid", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Nonstandard.Uuid", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Nonstandard.UuidV6", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Nonstandard.UuidV6", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Provider/Node.RandomNodeProvider", "getNode", random).
+api_effect(php, "Ramsey/Uuid/Provider/Time.SystemTimeProvider", "getTime", clock).
+api_effect(php, "Ramsey/Uuid/Provider/Time.SystemTimeProvider", "getTime", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.MaxUuid", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.MaxUuid", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.NilUuid", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.NilUuid", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV1", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV1", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV2", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV2", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV3", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV3", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV4", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV4", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV5", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV5", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV6", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV6", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV7", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV7", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV8", "getFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Rfc4122.UuidV8", "setFactory", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type", "Integer", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type", "IntegerObject", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type", "Time", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type.Integer", "__unserialize", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type.Integer", "unserialize", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type.IntegerObject", "__unserialize", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type.IntegerObject", "unserialize", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type.Time", "__unserialize", proc_exit).
+api_effect(php, "Ramsey/Uuid/Type.Time", "unserialize", proc_exit).
+api_none(php, "Ramsey/Uuid", "BinaryUtils").
+api_none(php, "Ramsey/Uuid", "DegradedUuid").
+api_none(php, "Ramsey/Uuid", "Uuid").
+api_none(php, "Ramsey/Uuid.BinaryUtils", "applyVariant").
+api_none(php, "Ramsey/Uuid.BinaryUtils", "applyVersion").
+api_none(php, "Ramsey/Uuid.DegradedUuid", "getFields").
+api_none(php, "Ramsey/Uuid.DegradedUuid", "getNumberConverter").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getBuilder").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getCalculator").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getCodec").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getDceSecurityGenerator").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getNameGenerator").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getNodeProvider").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getNumberConverter").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getRandomGenerator").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getTimeConverter").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getTimeGenerator").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getUnixTimeGenerator").
+api_none(php, "Ramsey/Uuid.FeatureSet", "getValidator").
+api_none(php, "Ramsey/Uuid.FeatureSet", "setValidator").
+api_none(php, "Ramsey/Uuid.Uuid", "getFields").
+api_none(php, "Ramsey/Uuid.Uuid", "getNumberConverter").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getCodec").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getDceSecurityGenerator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getNameGenerator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getNodeProvider").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getNumberConverter").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getRandomGenerator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getTimeGenerator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getUuidBuilder").
+api_none(php, "Ramsey/Uuid.UuidFactory", "getValidator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "setCodec").
+api_none(php, "Ramsey/Uuid.UuidFactory", "setDceSecurityGenerator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "setNameGenerator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "setNumberConverter").
+api_none(php, "Ramsey/Uuid.UuidFactory", "setRandomGenerator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "setTimeGenerator").
+api_none(php, "Ramsey/Uuid.UuidFactory", "setUuidBuilder").
+api_none(php, "Ramsey/Uuid.UuidFactory", "setValidator").
+api_none(php, "Ramsey/Uuid/Builder", "BuilderCollection").
+api_none(php, "Ramsey/Uuid/Builder", "DefaultUuidBuilder").
+api_none(php, "Ramsey/Uuid/Builder", "DegradedUuidBuilder").
+api_none(php, "Ramsey/Uuid/Builder", "FallbackBuilder").
+api_none(php, "Ramsey/Uuid/Builder.BuilderCollection", "getType").
+api_none(php, "Ramsey/Uuid/Builder.BuilderCollection", "unserialize").
+api_none(php, "Ramsey/Uuid/Codec", "GuidStringCodec").
+api_none(php, "Ramsey/Uuid/Codec", "OrderedTimeCodec").
+api_none(php, "Ramsey/Uuid/Codec", "StringCodec").
+api_none(php, "Ramsey/Uuid/Codec", "TimestampFirstCombCodec").
+api_none(php, "Ramsey/Uuid/Codec", "TimestampLastCombCodec").
+api_none(php, "Ramsey/Uuid/Converter/Number", "BigNumberConverter").
+api_none(php, "Ramsey/Uuid/Converter/Number", "DegradedNumberConverter").
+api_none(php, "Ramsey/Uuid/Converter/Number", "GenericNumberConverter").
+api_none(php, "Ramsey/Uuid/Converter/Time", "BigNumberTimeConverter").
+api_none(php, "Ramsey/Uuid/Converter/Time", "DegradedTimeConverter").
+api_none(php, "Ramsey/Uuid/Converter/Time", "GenericTimeConverter").
+api_none(php, "Ramsey/Uuid/Converter/Time", "PhpTimeConverter").
+api_none(php, "Ramsey/Uuid/Converter/Time", "UnixTimeConverter").
+api_none(php, "Ramsey/Uuid/Generator", "CombGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "DceSecurityGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "DefaultNameGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "DefaultTimeGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "NameGeneratorFactory").
+api_none(php, "Ramsey/Uuid/Generator", "PeclUuidNameGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "PeclUuidRandomGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "PeclUuidTimeGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "RandomBytesGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "RandomGeneratorFactory").
+api_none(php, "Ramsey/Uuid/Generator", "TimeGeneratorFactory").
+api_none(php, "Ramsey/Uuid/Generator", "UnixTimeGenerator").
+api_none(php, "Ramsey/Uuid/Generator", "UnixTimeSequence").
+api_none(php, "Ramsey/Uuid/Generator.NameGeneratorFactory", "getGenerator").
+api_none(php, "Ramsey/Uuid/Generator.RandomGeneratorFactory", "getGenerator").
+api_none(php, "Ramsey/Uuid/Generator.TimeGeneratorFactory", "getGenerator").
+api_none(php, "Ramsey/Uuid/Guid", "Guid").
+api_none(php, "Ramsey/Uuid/Guid", "GuidBuilder").
+api_none(php, "Ramsey/Uuid/Guid.Fields", "getBytes").
+api_none(php, "Ramsey/Uuid/Guid.Guid", "getFields").
+api_none(php, "Ramsey/Uuid/Guid.Guid", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Lazy", "LazyUuidFromString").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "__serialize").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "__toString").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "__unserialize").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "fromBytes").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "getBytes").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "jsonSerialize").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "serialize").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "toString").
+api_none(php, "Ramsey/Uuid/Lazy.LazyUuidFromString", "unserialize").
+api_none(php, "Ramsey/Uuid/Math", "BrickMathCalculator").
+api_none(php, "Ramsey/Uuid/Math", "BrickMathRoundingMode").
+api_none(php, "Ramsey/Uuid/Math", "RoundingMode").
+api_none(php, "Ramsey/Uuid/Nonstandard", "Fields").
+api_none(php, "Ramsey/Uuid/Nonstandard", "Uuid").
+api_none(php, "Ramsey/Uuid/Nonstandard", "UuidBuilder").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getBytes").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getClockSeq").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getClockSeqHiAndReserved").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getClockSeqLow").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getNode").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getTimeHiAndVersion").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getTimeLow").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getTimeMid").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getTimestamp").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "getVersion").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "isMax").
+api_none(php, "Ramsey/Uuid/Nonstandard.Fields", "isNil").
+api_none(php, "Ramsey/Uuid/Nonstandard.Uuid", "getFields").
+api_none(php, "Ramsey/Uuid/Nonstandard.Uuid", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Nonstandard.UuidBuilder", "build").
+api_none(php, "Ramsey/Uuid/Nonstandard.UuidV6", "getFields").
+api_none(php, "Ramsey/Uuid/Nonstandard.UuidV6", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Provider/Dce", "SystemDceSecurityProvider").
+api_none(php, "Ramsey/Uuid/Provider/Node", "FallbackNodeProvider").
+api_none(php, "Ramsey/Uuid/Provider/Node", "NodeProviderCollection").
+api_none(php, "Ramsey/Uuid/Provider/Node", "RandomNodeProvider").
+api_none(php, "Ramsey/Uuid/Provider/Node", "StaticNodeProvider").
+api_none(php, "Ramsey/Uuid/Provider/Node", "SystemNodeProvider").
+api_none(php, "Ramsey/Uuid/Provider/Node.NodeProviderCollection", "getType").
+api_none(php, "Ramsey/Uuid/Provider/Node.NodeProviderCollection", "unserialize").
+api_none(php, "Ramsey/Uuid/Provider/Node.StaticNodeProvider", "getNode").
+api_none(php, "Ramsey/Uuid/Provider/Time", "FixedTimeProvider").
+api_none(php, "Ramsey/Uuid/Provider/Time", "SystemTimeProvider").
+api_none(php, "Ramsey/Uuid/Provider/Time.FixedTimeProvider", "getTime").
+api_none(php, "Ramsey/Uuid/Rfc4122", "MaxUuid").
+api_none(php, "Ramsey/Uuid/Rfc4122", "NilUuid").
+api_none(php, "Ramsey/Uuid/Rfc4122", "UuidBuilder").
+api_none(php, "Ramsey/Uuid/Rfc4122", "Validator").
+api_none(php, "Ramsey/Uuid/Rfc4122.Fields", "getBytes").
+api_none(php, "Ramsey/Uuid/Rfc4122.MaxUuid", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.MaxUuid", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.NilUuid", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.NilUuid", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV1", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV1", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV2", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV2", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV3", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV3", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV4", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV4", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV5", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV5", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV6", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV6", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV7", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV7", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV8", "getFields").
+api_none(php, "Ramsey/Uuid/Rfc4122.UuidV8", "getNumberConverter").
+api_none(php, "Ramsey/Uuid/Rfc4122.Validator", "getPattern").
+api_none(php, "Ramsey/Uuid/Rfc4122.Validator", "validate").
+api_none(php, "Ramsey/Uuid/Type", "Decimal").
+api_none(php, "Ramsey/Uuid/Type", "Hexadecimal").
+api_none(php, "Ramsey/Uuid/Type.Decimal", "__serialize").
+api_none(php, "Ramsey/Uuid/Type.Decimal", "__toString").
+api_none(php, "Ramsey/Uuid/Type.Decimal", "__unserialize").
+api_none(php, "Ramsey/Uuid/Type.Decimal", "isNegative").
+api_none(php, "Ramsey/Uuid/Type.Decimal", "jsonSerialize").
+api_none(php, "Ramsey/Uuid/Type.Decimal", "serialize").
+api_none(php, "Ramsey/Uuid/Type.Decimal", "toString").
+api_none(php, "Ramsey/Uuid/Type.Decimal", "unserialize").
+api_none(php, "Ramsey/Uuid/Type.Hexadecimal", "__serialize").
+api_none(php, "Ramsey/Uuid/Type.Hexadecimal", "__toString").
+api_none(php, "Ramsey/Uuid/Type.Hexadecimal", "__unserialize").
+api_none(php, "Ramsey/Uuid/Type.Hexadecimal", "jsonSerialize").
+api_none(php, "Ramsey/Uuid/Type.Hexadecimal", "serialize").
+api_none(php, "Ramsey/Uuid/Type.Hexadecimal", "toString").
+api_none(php, "Ramsey/Uuid/Type.Hexadecimal", "unserialize").
+api_none(php, "Ramsey/Uuid/Type.Integer", "__serialize").
+api_none(php, "Ramsey/Uuid/Type.Integer", "__toString").
+api_none(php, "Ramsey/Uuid/Type.Integer", "isNegative").
+api_none(php, "Ramsey/Uuid/Type.Integer", "jsonSerialize").
+api_none(php, "Ramsey/Uuid/Type.Integer", "serialize").
+api_none(php, "Ramsey/Uuid/Type.Integer", "toString").
+api_none(php, "Ramsey/Uuid/Type.IntegerObject", "__serialize").
+api_none(php, "Ramsey/Uuid/Type.IntegerObject", "__toString").
+api_none(php, "Ramsey/Uuid/Type.IntegerObject", "isNegative").
+api_none(php, "Ramsey/Uuid/Type.IntegerObject", "jsonSerialize").
+api_none(php, "Ramsey/Uuid/Type.IntegerObject", "serialize").
+api_none(php, "Ramsey/Uuid/Type.IntegerObject", "toString").
+api_none(php, "Ramsey/Uuid/Type.Time", "__serialize").
+api_none(php, "Ramsey/Uuid/Type.Time", "__toString").
+api_none(php, "Ramsey/Uuid/Type.Time", "getMicroseconds").
+api_none(php, "Ramsey/Uuid/Type.Time", "getSeconds").
+api_none(php, "Ramsey/Uuid/Type.Time", "jsonSerialize").
+api_none(php, "Ramsey/Uuid/Type.Time", "serialize").
+api_none(php, "Ramsey/Uuid/Type.Time", "toString").
+api_none(php, "Ramsey/Uuid/Validator", "GenericValidator").
+api_none(php, "Ramsey/Uuid/Validator.GenericValidator", "getPattern").
+api_none(php, "Ramsey/Uuid/Validator.GenericValidator", "validate").

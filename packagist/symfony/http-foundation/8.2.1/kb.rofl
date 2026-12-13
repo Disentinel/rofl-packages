@@ -1,0 +1,309 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/http-foundation 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/http-foundation", "8.2.1", "symfony/http-foundation v8.2.1 2a68ac327560e61c5a9b609ec76a9a43277cd7ca", 1151, 749, 20261213).
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/Exception").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/File").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/File/Exception").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/RateLimiter").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/RequestMatcher").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/Session").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/Session/Attribute").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/Session/Flash").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/Session/Storage").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/Session/Storage/Handler").
+pkg_module(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation/Session/Storage/Proxy").
+pkg_namespace(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/HttpFoundation").
+pkg_depends(packagist, "symfony/http-foundation", "8.2.1", "symfony/deprecation-contracts").
+pkg_depends(packagist, "symfony/http-foundation", "8.2.1", "symfony/polyfill-deepclone").
+pkg_depends(packagist, "symfony/http-foundation", "8.2.1", "symfony/polyfill-mbstring").
+pkg_derived_with(packagist, "symfony/http-foundation", "8.2.1", "symfony/deprecation-contracts/3.8.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/http-foundation", "8.2.1", "symfony/polyfill-mbstring/1.44.1/effects.rofl").
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "BulkWrite", "delete", 2).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "BulkWrite", "update", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Configuration", "setSchemaManagerFactory", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "DateTimeInterface", "setTimezone", 21).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Doctrine/DBAL.DriverManager", "getConnection", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Doctrine/DBAL.DriverManager.getConnection", "getNativeConnection", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "DsnParser", "parse", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Schema", "createTable", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Schema", "edit", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Schema", "hasTable", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "SessionHandlerInterface", "isWrapper", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/Cache/Adapter.AbstractAdapter", "createConnection", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/Mime.MimeTypes", "getDefault", 7).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/Mime.MimeTypes.getDefault", "getExtensions", 4).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "Symfony/Component/Mime.MimeTypes.getDefault", "guessMimeType", 3).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "array_shift", "execute", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "fastcgi_finish_request", "", 7).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "headers_send", "", 4).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "igbinary_serialize", "", 14).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "litespeed_finish_request", "", 7).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "self", "all", 4).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "self", "has", 1).
+pkg_open_at(packagist, "symfony/http-foundation", "8.2.1", "static", "remove", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "AcceptHeader.php:108", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "AcceptHeader.php:109", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "AcceptHeader.php:145", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "BinaryFileResponse.php:210", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "ChainRequestMatcher.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Exception/ExceptionInterface.php:14", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Exception/ExpiredSignedUriException.php:27", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Exception/SessionNotFoundException.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Exception/UnsignedUriException.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Exception/UnverifiedSignedUriException.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "File/Exception/AccessDeniedException.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "File/Exception/FileNotFoundException.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "File/Exception/UnexpectedTypeException.php:18", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "File/File.php:39", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "HeaderBag.php:247", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "IpUtils.php:109", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "ParameterBag.php:301", 4).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "RateLimiter/AbstractRequestRateLimiter.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "RateLimiter/AbstractRequestRateLimiter.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Request.php:1811", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Request.php:1814", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Request.php:569", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Request.php:585", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Request.php:586", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Request.php:589", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Request.php:590", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Request.php:858", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "RequestStack.php:112", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "RequestStack.php:113", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Response.php:318", 6).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Attribute/AttributeBag.php:158", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:100", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:110", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:112", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:125", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:155", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:162", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:168", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:171", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:176", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:181", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:182", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:188", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:193", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:203", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:208", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:213", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:215", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:54", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:70", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:80", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:85", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:90", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:95", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/SessionBagProxy.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/SessionBagProxy.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/SessionBagProxy.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/SessionBagProxy.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/SessionBagProxy.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/SessionBagProxy.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/SessionBagProxy.php:84", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/SessionFactory.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/AbstractSessionHandler.php:100", 6).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/AbstractSessionHandler.php:125", 7).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/AbstractSessionHandler.php:151", 6).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/AbstractSessionHandler.php:23", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/IdentityMarshaller.php:19", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:100", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:106", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:54", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:59", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:64", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:69", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:80", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:84", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:90", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MarshallingSessionHandler.php:95", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:105", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:110", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:111", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:119", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:125", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:58", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:59", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:82", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:83", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:91", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/MigratingSessionHandler.php:97", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/PdoSessionHandler.php:163", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/PdoSessionHandler.php:199", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/RedisSessionHandler.php:109", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/RedisSessionHandler.php:170", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/StrictSessionHandler.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/StrictSessionHandler.php:80", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/StrictSessionHandler.php:85", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/StrictSessionHandler.php:91", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MetadataBag.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MockArraySessionStorage.php:118", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MockArraySessionStorage.php:130", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MockFileSessionStorage.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:144", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:161", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:166", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:171", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:176", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:209", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:220", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:246", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:262", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:271", 2).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/PhpBridgeSessionStorage.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:77", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "TargetedCacheControl.php:129", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:79", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "AcceptHeader.php:AcceptHeader.sort", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "BinaryFileResponse.php:BinaryFileResponse.__construct", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "BinaryFileResponse.php:BinaryFileResponse.setAutoEtag", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "BinaryFileResponse.php:BinaryFileResponse.setAutoLastModified", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "BinaryFileResponse.php:BinaryFileResponse.setContentDisposition", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "BinaryFileResponse.php:BinaryFileResponse.setFile", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Cookie.php:Cookie.__construct", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Cookie.php:Cookie.expiresTimestamp", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Cookie.php:Cookie.fromString", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Exception/ExpiredSignedUriException.php:ExpiredSignedUriException.__construct", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Exception/SessionNotFoundException.php:SessionNotFoundException.__construct", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Exception/UnsignedUriException.php:UnsignedUriException.__construct", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Exception/UnverifiedSignedUriException.php:UnverifiedSignedUriException.__construct", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "File/Exception/FileNotFoundException.php:FileNotFoundException.__construct", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "File/File.php:File.__construct", 9).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "File/File.php:File.getMimeType", 4).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "File/File.php:File.getTargetFile", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "File/File.php:File.move", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "File/UploadedFile.php:UploadedFile.__construct", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "FileBag.php:FileBag.__construct", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "FileBag.php:FileBag.add", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "FileBag.php:FileBag.convertFileInformation", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "FileBag.php:FileBag.replace", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "FileBag.php:FileBag.set", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "InputBag.php:InputBag.filter", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "InputBag.php:InputBag.filterArray", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "IpUtils.php:IpUtils.checkIp", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "JsonResponse.php:JsonResponse.__construct", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "JsonResponse.php:JsonResponse.setData", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "JsonResponse.php:JsonResponse.setJson", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "JsonResponse.php:JsonResponse.update", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "ParameterBag.php:ParameterBag.filter", 10).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "ParameterBag.php:ParameterBag.filterArray", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "RateLimiter/AbstractRequestRateLimiter.php:AbstractRequestRateLimiter.doConsume", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "RedirectResponse.php:RedirectResponse.setTargetUrl", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.__construct", 8).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.createRequestFromFactory", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getAcceptableContentTypes", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getBaseUrl", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getBaseUrlReal", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getClientIp", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getClientIps", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getHost", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getHttpHost", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getLanguages", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getMethod", 7).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getPathInfo", 4).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getPort", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getRequestUri", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getScheme", 4).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getSchemeAndHttpHost", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getSession", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.getTrustedValues", 5).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.initialize", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.isFromTrustedProxy", 6).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.isMethod", 7).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.isMethodCacheable", 7).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.isMethodSafe", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.isSecure", 10).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.prepareBasePath", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.preparePathInfo", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Request.php:Request.prepareRequestUri", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Response.php:Response.__construct", 12).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Response.php:Response.ensureIEOverSSLCompatibility", 6).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Response.php:Response.prepare", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Response.php:Response.sendHeaders", 10).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Response.php:Response.setEtag", 8).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Response.php:Response.setLastModified", 8).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Response.php:Response.setNotModified", 7).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Response.php:Response.setVary", 7).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "ResponseHeaderBag.php:ResponseHeaderBag.__construct", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "ResponseHeaderBag.php:ResponseHeaderBag.initDate", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "ResponseHeaderBag.php:ResponseHeaderBag.remove", 50).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "ResponseHeaderBag.php:ResponseHeaderBag.set", 61).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Attribute/AttributeBag.php:AttributeBag.all", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Attribute/AttributeBag.php:AttributeBag.deepClone", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Attribute/AttributeBag.php:AttributeBag.getIsolatedValue", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Attribute/AttributeBag.php:AttributeBag.getPayload", 4).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Attribute/AttributeBag.php:AttributeBag.set", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:Session.__construct", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:Session.getAttributeBag", 9).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:Session.getBag", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:Session.isStarted", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:Session.migrate", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Session.php:Session.registerBag", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/AbstractSessionHandler.php:AbstractSessionHandler.destroy", 14).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/AbstractSessionHandler.php:AbstractSessionHandler.read", 7).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/AbstractSessionHandler.php:AbstractSessionHandler.write", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/PdoSessionHandler.php:PdoSessionHandler.__construct", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/PdoSessionHandler.php:PdoSessionHandler.buildSchemaTable", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/PdoSessionHandler.php:PdoSessionHandler.configureSchemaTable", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Handler/StrictSessionHandler.php:StrictSessionHandler.doDestroy", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MetadataBag.php:MetadataBag.stampCreated", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MetadataBag.php:MetadataBag.stampNew", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MockArraySessionStorage.php:MockArraySessionStorage.loadSession", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MockArraySessionStorage.php:MockArraySessionStorage.regenerate", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MockArraySessionStorage.php:MockArraySessionStorage.start", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MockFileSessionStorage.php:MockFileSessionStorage.read", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/MockFileSessionStorage.php:MockFileSessionStorage.start", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:NativeSessionStorage.__construct", 6).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:NativeSessionStorage.loadSession", 6).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:NativeSessionStorage.save", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:NativeSessionStorage.setMetadataBag", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:NativeSessionStorage.setSaveHandler", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/NativeSessionStorage.php:NativeSessionStorage.start", 4).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/PhpBridgeSessionStorage.php:PhpBridgeSessionStorage.__construct", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:SessionHandlerProxy.__construct", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "Session/Storage/Proxy/SessionHandlerProxy.php:SessionHandlerProxy.write", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "StreamedResponse.php:StreamedResponse.__construct", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "TargetedCacheControl.php:TargetedCacheControl.all", 4).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "TargetedCacheControl.php:TargetedCacheControl.remove", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "TargetedCacheControl.php:TargetedCacheControl.set", 7).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "TargetedCacheControl.php:TargetedCacheControl.write", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "UriSigner.php:UriSigner.doVerify", 3).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "UriSigner.php:UriSigner.getExpirationTime", 1).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "UriSigner.php:UriSigner.normalize", 2).
+pkg_via(packagist, "symfony/http-foundation", "8.2.1", "UrlHelper.php:UrlHelper.getAbsoluteUrlFromContext", 1).

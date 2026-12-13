@@ -1,0 +1,165 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/mailer 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/mailer", "8.2.1", "symfony/mailer v8.2.1 e83b89acfc4caf113920f7df11fbef7c80b921ae", 296, 198, 20261213).
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/DependencyInjection/Loader/Configurator").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Command").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/DataCollector").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/DependencyInjection").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Event").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/EventListener").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Exception").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Header").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Messenger").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Transport").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Transport/Smtp").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Transport/Smtp/Auth").
+pkg_module(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer/Transport/Smtp/Stream").
+pkg_namespace(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/Mailer").
+pkg_depends(packagist, "symfony/mailer", "8.2.1", "egulias/email-validator").
+pkg_depends(packagist, "symfony/mailer", "8.2.1", "psr/event-dispatcher").
+pkg_depends(packagist, "symfony/mailer", "8.2.1", "psr/log").
+pkg_depends(packagist, "symfony/mailer", "8.2.1", "symfony/deprecation-contracts").
+pkg_depends(packagist, "symfony/mailer", "8.2.1", "symfony/event-dispatcher").
+pkg_depends(packagist, "symfony/mailer", "8.2.1", "symfony/mime").
+pkg_depends(packagist, "symfony/mailer", "8.2.1", "symfony/service-contracts").
+pkg_derived_with(packagist, "symfony/mailer", "8.2.1", "egulias/email-validator/4.0.5/effects.rofl").
+pkg_derived_with(packagist, "symfony/mailer", "8.2.1", "psr/event-dispatcher/1.0.0/effects.rofl").
+pkg_derived_with(packagist, "symfony/mailer", "8.2.1", "psr/log/3.0.2/effects.rofl").
+pkg_derived_with(packagist, "symfony/mailer", "8.2.1", "symfony/deprecation-contracts/3.8.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/mailer", "8.2.1", "symfony/event-dispatcher/8.2.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/mailer", "8.2.1", "symfony/mime/8.2.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/mailer", "8.2.1", "symfony/service-contracts/3.8.1/effects.rofl").
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "Address", "getAddress", 3).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "Address", "hasUnicodeLocalpart", 2).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "addCompilerPass", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "getAlias", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "getDefinition", 2).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "getParameter", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "has", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "hasDefinition", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "registerAliasForArgument", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "removeDefinition", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "setAlias", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "setDefinition", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerBuilder", "setParameter", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerConfigurator", "import", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "ContainerConfigurator", "services", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "CramMd5Authenticator", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "Definition", "addMethodCall", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "DefinitionConfigurator", "rootNode", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "HandlerFailedException", "getWrappedExceptions", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "Headers", "get", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "LoggerInterface", "debug", 4).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "LoginAuthenticator", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "PlainAuthenticator", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "RateLimitExceededException", "getRetryAfter", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "RawMessage", "ensureValidity", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "RawMessage", "generateMessageId", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "RawMessage", "getHeaders", 7).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "RawMessage", "isRendered", 4).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "RawMessage", "toIterable", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "SMimeEncrypter", "encrypt", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/DependencyInjection.ContainerBuilder", "willBeAvailable", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "Symfony/Component/HttpClient.HttpClient", "create", 2).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "XOAuth2Authenticator", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "abstract_arg", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "closure", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "param", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "service", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "service", "ignoreOnInvalid", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "service", "nullOnInvalid", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "tagged_iterator", "", 1).
+pkg_open_at(packagist, "symfony/mailer", "8.2.1", "transport", "setRateLimiterFactory", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Command/MailerTestCommand.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "DependencyInjection/RemoveMissingDependenciesPass.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Event/MessageEvents.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Event/MessageEvents.php:71", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Event/MessageEvents.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "EventListener/EnvelopeListener.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "EventListener/MessageLoggerListener.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "EventListener/MessengerTransportListener.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "EventListener/MessengerTransportListener.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "EventListener/PgpMimeEncryptedMessageListener.php:110", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "EventListener/PgpMimeEncryptedMessageListener.php:76", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "EventListener/SmimeEncryptedMessageListener.php:130", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "EventListener/SmimeEncryptedMessageListener.php:82", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Exception/ExceptionInterface.php:19", 6).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Exception/HttpTransportException.php:27", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Exception/UnsupportedSchemeException.php:133", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Exception/UnsupportedSchemeException.php:143", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Header/MetadataHeader.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Header/TagHeader.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Header/TrackingHeader.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Header/TrackingHeader.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Mailer.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "MailerBundle.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Messenger/MessageHandler.php:32", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "RemoteTemplateEmail.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "RemoteTemplateEmail.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "RemoteTemplateEmail.php:77", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "RemoteTemplateEmail.php:91", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "SentMessage.php:101", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "SentMessage.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport.php:201", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport.php:202", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/AbstractTransport.php:104", 4).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/AbstractTransport.php:70", 4).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/AbstractTransport.php:79", 4).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/AbstractTransportFactory.php:33", 5).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/RoundRobinTransport.php:58", 2).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/RoundRobinTransport.php:61", 2).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/RoundRobinTransport.php:79", 2).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransport.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransport.php:71", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransport.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransportFactory.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransportFactory.php:51", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransportFactory.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransportFactory.php:64", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:180", 2).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:181", 2).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:284", 2).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/Stream/AbstractStream.php:85", 3).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/Stream/AbstractStream.php:88", 3).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/Stream/AbstractStream.php:91", 3).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Transports.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Transports.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Transports.php:64", 1).
+pkg_unplaced_at(packagist, "symfony/mailer", "8.2.1", "Transport/Transports.php:84", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "DelayedEnvelope.php:DelayedEnvelope.getRecipientsFromHeaders", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "DelayedEnvelope.php:DelayedEnvelope.getSenderFromHeaders", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Envelope.php:Envelope.__construct", 4).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Envelope.php:Envelope.create", 5).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Envelope.php:Envelope.setRecipients", 5).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Envelope.php:Envelope.setSender", 4).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Event/MessageEvents.php:MessageEvents.getEvents", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "EventListener/MessageListener.php:MessageListener.setHeaders", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Exception/UnsupportedSchemeException.php:UnsupportedSchemeException.__construct", 5).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Header/TrackingHeader.php:TrackingHeader.__construct", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "SentMessage.php:SentMessage.__construct", 5).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport.php:Transport.fromString", 2).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport.php:Transport.fromStrings", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport.php:Transport.parseDsn", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/AbstractTransport.php:AbstractTransport.checkThrottling", 4).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/AbstractTransport.php:AbstractTransport.ensureRemoteTemplateSupport", 4).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/AbstractTransport.php:AbstractTransport.send", 3).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/RoundRobinTransport.php:RoundRobinTransport.getNextTransport", 2).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/RoundRobinTransport.php:RoundRobinTransport.now", 2).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransport.php:EsmtpTransport.__construct", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransport.php:EsmtpTransport.doEhloCommand", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/EsmtpTransport.php:EsmtpTransport.executeCommand", 4).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:SmtpTransport.checkRestartThreshold", 2).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:SmtpTransport.doHeloCommand", 2).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:SmtpTransport.executeCommand", 5).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:SmtpTransport.getFullResponse", 3).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:SmtpTransport.send", 1).
+pkg_via(packagist, "symfony/mailer", "8.2.1", "Transport/Smtp/SmtpTransport.php:SmtpTransport.stop", 5).

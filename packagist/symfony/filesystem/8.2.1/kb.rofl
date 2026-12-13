@@ -1,0 +1,42 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/filesystem 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/filesystem", "8.2.1", "symfony/filesystem v8.2.1 82878b4f7289184a4b6b4fb1faa7daed492703a3", 45, 24, 20261213).
+pkg_module(packagist, "symfony/filesystem", "8.2.1", "Symfony/Component/Filesystem").
+pkg_module(packagist, "symfony/filesystem", "8.2.1", "Symfony/Component/Filesystem/Exception").
+pkg_namespace(packagist, "symfony/filesystem", "8.2.1", "Symfony/Component/Filesystem").
+pkg_depends(packagist, "symfony/filesystem", "8.2.1", "symfony/deprecation-contracts").
+pkg_depends(packagist, "symfony/filesystem", "8.2.1", "symfony/polyfill-ctype").
+pkg_depends(packagist, "symfony/filesystem", "8.2.1", "symfony/polyfill-mbstring").
+pkg_derived_with(packagist, "symfony/filesystem", "8.2.1", "symfony/deprecation-contracts/3.8.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/filesystem", "8.2.1", "symfony/polyfill-ctype/1.37.0/effects.rofl").
+pkg_derived_with(packagist, "symfony/filesystem", "8.2.1", "symfony/polyfill-mbstring/1.44.1/effects.rofl").
+pkg_unplaced_at(packagist, "symfony/filesystem", "8.2.1", "Exception/ExceptionInterface.php:19", 2).
+pkg_unplaced_at(packagist, "symfony/filesystem", "8.2.1", "Exception/IOException.php:29", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Exception/FileNotFoundException.php:FileNotFoundException.__construct", 2).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Exception/IOException.php:IOException.__construct", 14).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.assertFunctionExists", 2).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.box", 13).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.chgrp", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.chmod", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.chown", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.copy", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.doRemove", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.dumpFile", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.exists", 3).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.isReadable", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.linkException", 2).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.mirror", 2).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.mkdir", 5).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.readlink", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.remove", 4).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.rename", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.symlink", 1).
+pkg_via(packagist, "symfony/filesystem", "8.2.1", "Filesystem.php:Filesystem.tempnam", 1).

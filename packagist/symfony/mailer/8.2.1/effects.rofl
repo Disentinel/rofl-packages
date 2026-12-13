@@ -1,0 +1,208 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of symfony/mailer 8.2.1 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.AbstractStream", "flush", disk_write).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.AbstractStream", "hasPendingData", disk_write).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.AbstractStream", "write", clock).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.AbstractStream", "write", disk_write).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "flush", disk_write).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "hasPendingData", disk_write).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "initialize", disk_read).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "initialize", proc_spawn).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "terminate", disk_read).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "write", clock).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "write", disk_write).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "flush", disk_write).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "getTimeout", env_read).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "hasPendingData", disk_write).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "initialize", env_read).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "initialize", net_connect).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "write", clock).
+api_effect(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "write", disk_write).
+api_none(php, "Symfony/Component/Mailer", "DelayedEnvelope").
+api_none(php, "Symfony/Component/Mailer", "Mailer").
+api_none(php, "Symfony/Component/Mailer", "RemoteTemplate").
+api_none(php, "Symfony/Component/Mailer", "Transport").
+api_none(php, "Symfony/Component/Mailer.Envelope", "getRecipients").
+api_none(php, "Symfony/Component/Mailer.Envelope", "getSender").
+api_none(php, "Symfony/Component/Mailer.MailerBundle", "getPath").
+api_none(php, "Symfony/Component/Mailer.RemoteTemplate", "getReference").
+api_none(php, "Symfony/Component/Mailer.RemoteTemplate", "getVariables").
+api_none(php, "Symfony/Component/Mailer.RemoteTemplateEmail", "getRemoteTemplate").
+api_none(php, "Symfony/Component/Mailer.RemoteTemplateEmail", "template").
+api_none(php, "Symfony/Component/Mailer.SentMessage", "appendDebug").
+api_none(php, "Symfony/Component/Mailer.SentMessage", "getDebug").
+api_none(php, "Symfony/Component/Mailer.SentMessage", "getEnvelope").
+api_none(php, "Symfony/Component/Mailer.SentMessage", "getMessage").
+api_none(php, "Symfony/Component/Mailer.SentMessage", "getMessageId").
+api_none(php, "Symfony/Component/Mailer.SentMessage", "getOriginalMessage").
+api_none(php, "Symfony/Component/Mailer.SentMessage", "setMessageId").
+api_none(php, "Symfony/Component/Mailer.Transport", "getDefaultFactories").
+api_none(php, "Symfony/Component/Mailer/DataCollector", "MessageDataCollector").
+api_none(php, "Symfony/Component/Mailer/DataCollector.MessageDataCollector", "base64Encode").
+api_none(php, "Symfony/Component/Mailer/DataCollector.MessageDataCollector", "collect").
+api_none(php, "Symfony/Component/Mailer/DataCollector.MessageDataCollector", "getEvents").
+api_none(php, "Symfony/Component/Mailer/DataCollector.MessageDataCollector", "getName").
+api_none(php, "Symfony/Component/Mailer/DataCollector.MessageDataCollector", "reset").
+api_none(php, "Symfony/Component/Mailer/Event", "FailedMessageEvent").
+api_none(php, "Symfony/Component/Mailer/Event", "MessageEvent").
+api_none(php, "Symfony/Component/Mailer/Event", "MessageEvents").
+api_none(php, "Symfony/Component/Mailer/Event", "SentMessageEvent").
+api_none(php, "Symfony/Component/Mailer/Event.FailedMessageEvent", "getError").
+api_none(php, "Symfony/Component/Mailer/Event.FailedMessageEvent", "getMessage").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "addStamp").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "getEnvelope").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "getMessage").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "getStamps").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "getTransport").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "isQueued").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "isRejected").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "reject").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "setEnvelope").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvent", "setMessage").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvents", "add").
+api_none(php, "Symfony/Component/Mailer/Event.MessageEvents", "getTransports").
+api_none(php, "Symfony/Component/Mailer/Event.SentMessageEvent", "getMessage").
+api_none(php, "Symfony/Component/Mailer/EventListener", "DkimSignedMessageListener").
+api_none(php, "Symfony/Component/Mailer/EventListener", "EnvelopeListener").
+api_none(php, "Symfony/Component/Mailer/EventListener", "InMemoryPgpPublicKeyRepository").
+api_none(php, "Symfony/Component/Mailer/EventListener", "InMemorySmimeCertificateRepository").
+api_none(php, "Symfony/Component/Mailer/EventListener", "MessageListener").
+api_none(php, "Symfony/Component/Mailer/EventListener", "MessageLoggerListener").
+api_none(php, "Symfony/Component/Mailer/EventListener", "PgpMimeEncryptedMessageListener").
+api_none(php, "Symfony/Component/Mailer/EventListener", "PgpMimeSignedMessageListener").
+api_none(php, "Symfony/Component/Mailer/EventListener", "SmimeEncryptedMessageListener").
+api_none(php, "Symfony/Component/Mailer/EventListener", "SmimeSignedMessageListener").
+api_none(php, "Symfony/Component/Mailer/EventListener.DkimSignedMessageListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.DkimSignedMessageListener", "onMessage").
+api_none(php, "Symfony/Component/Mailer/EventListener.EnvelopeListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.InMemoryPgpPublicKeyRepository", "findPublicKeyPathFor").
+api_none(php, "Symfony/Component/Mailer/EventListener.InMemorySmimeCertificateRepository", "findCertificatePathFor").
+api_none(php, "Symfony/Component/Mailer/EventListener.MessageListener", "addHeaderRule").
+api_none(php, "Symfony/Component/Mailer/EventListener.MessageListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.MessageLoggerListener", "getEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.MessageLoggerListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.MessageLoggerListener", "reset").
+api_none(php, "Symfony/Component/Mailer/EventListener.MessengerTransportListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.PgpMimeEncryptedMessageListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.PgpMimeSignedMessageListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.SmimeEncryptedMessageListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.SmimeSignedMessageListener", "getSubscribedEvents").
+api_none(php, "Symfony/Component/Mailer/EventListener.SmimeSignedMessageListener", "onMessage").
+api_none(php, "Symfony/Component/Mailer/Exception.HttpTransportException", "appendDebug").
+api_none(php, "Symfony/Component/Mailer/Exception.HttpTransportException", "getDebug").
+api_none(php, "Symfony/Component/Mailer/Exception.HttpTransportException", "getResponse").
+api_none(php, "Symfony/Component/Mailer/Exception.TransportException", "appendDebug").
+api_none(php, "Symfony/Component/Mailer/Exception.TransportException", "getDebug").
+api_none(php, "Symfony/Component/Mailer/Exception.UnexpectedResponseException", "appendDebug").
+api_none(php, "Symfony/Component/Mailer/Exception.UnexpectedResponseException", "getDebug").
+api_none(php, "Symfony/Component/Mailer/Header.MetadataHeader", "getKey").
+api_none(php, "Symfony/Component/Mailer/Header.TrackingHeader", "getClicks").
+api_none(php, "Symfony/Component/Mailer/Header.TrackingHeader", "getOpens").
+api_none(php, "Symfony/Component/Mailer/Messenger", "MessageHandler").
+api_none(php, "Symfony/Component/Mailer/Messenger", "SendEmailMessage").
+api_none(php, "Symfony/Component/Mailer/Messenger.SendEmailMessage", "getEnvelope").
+api_none(php, "Symfony/Component/Mailer/Messenger.SendEmailMessage", "getMessage").
+api_none(php, "Symfony/Component/Mailer/Transport", "AbstractTransport").
+api_none(php, "Symfony/Component/Mailer/Transport", "AbstractTransportFactory").
+api_none(php, "Symfony/Component/Mailer/Transport", "Dsn").
+api_none(php, "Symfony/Component/Mailer/Transport", "FailoverTransport").
+api_none(php, "Symfony/Component/Mailer/Transport", "NativeTransportFactory").
+api_none(php, "Symfony/Component/Mailer/Transport", "NullTransport").
+api_none(php, "Symfony/Component/Mailer/Transport", "NullTransportFactory").
+api_none(php, "Symfony/Component/Mailer/Transport", "RoundRobinTransport").
+api_none(php, "Symfony/Component/Mailer/Transport", "SendmailTransport").
+api_none(php, "Symfony/Component/Mailer/Transport", "SendmailTransportFactory").
+api_none(php, "Symfony/Component/Mailer/Transport", "Transports").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractApiTransport", "setHost").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractApiTransport", "setMaxPerSecond").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractApiTransport", "setPort").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractApiTransport", "setRateLimiterFactory").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractHttpTransport", "setHost").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractHttpTransport", "setMaxPerSecond").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractHttpTransport", "setPort").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractHttpTransport", "setRateLimiterFactory").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractTransport", "setMaxPerSecond").
+api_none(php, "Symfony/Component/Mailer/Transport.AbstractTransport", "setRateLimiterFactory").
+api_none(php, "Symfony/Component/Mailer/Transport.Dsn", "fromString").
+api_none(php, "Symfony/Component/Mailer/Transport.Dsn", "getBooleanOption").
+api_none(php, "Symfony/Component/Mailer/Transport.Dsn", "getHost").
+api_none(php, "Symfony/Component/Mailer/Transport.Dsn", "getOption").
+api_none(php, "Symfony/Component/Mailer/Transport.Dsn", "getPassword").
+api_none(php, "Symfony/Component/Mailer/Transport.Dsn", "getPort").
+api_none(php, "Symfony/Component/Mailer/Transport.Dsn", "getScheme").
+api_none(php, "Symfony/Component/Mailer/Transport.Dsn", "getUser").
+api_none(php, "Symfony/Component/Mailer/Transport.FailoverTransport", "__toString").
+api_none(php, "Symfony/Component/Mailer/Transport.NullTransport", "__toString").
+api_none(php, "Symfony/Component/Mailer/Transport.NullTransport", "setMaxPerSecond").
+api_none(php, "Symfony/Component/Mailer/Transport.NullTransport", "setRateLimiterFactory").
+api_none(php, "Symfony/Component/Mailer/Transport.RoundRobinTransport", "__toString").
+api_none(php, "Symfony/Component/Mailer/Transport.SendmailTransport", "__toString").
+api_none(php, "Symfony/Component/Mailer/Transport.SendmailTransport", "setMaxPerSecond").
+api_none(php, "Symfony/Component/Mailer/Transport.SendmailTransport", "setRateLimiterFactory").
+api_none(php, "Symfony/Component/Mailer/Transport.Transports", "__toString").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp", "EsmtpTransportFactory").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp", "SmtpTransport").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "__serialize").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "__unserialize").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "addAuthenticator").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "getLocalDomain").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "getPassword").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "getStream").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "getUsername").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "isAutoTls").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "isTlsRequired").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setAuthenticators").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setAutoTls").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setLocalDomain").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setMaxPerSecond").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setPassword").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setPingThreshold").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setRateLimiterFactory").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setRequireTls").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setRestartThreshold").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.EsmtpTransport", "setUsername").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "__serialize").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "__unserialize").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "getLocalDomain").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "getStream").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "setLocalDomain").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "setMaxPerSecond").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "setPingThreshold").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "setRateLimiterFactory").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp.SmtpTransport", "setRestartThreshold").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Auth", "CramMd5Authenticator").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Auth", "LoginAuthenticator").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Auth", "PlainAuthenticator").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Auth", "XOAuth2Authenticator").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Auth.CramMd5Authenticator", "getAuthKeyword").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Auth.LoginAuthenticator", "getAuthKeyword").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Auth.PlainAuthenticator", "getAuthKeyword").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Auth.XOAuth2Authenticator", "getAuthKeyword").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream", "AbstractStream").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream", "ProcessStream").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream", "SocketStream").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.AbstractStream", "getDebug").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.AbstractStream", "replace").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.AbstractStream", "terminate").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "getDebug").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "replace").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "setCommand").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.ProcessStream", "setInteractive").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "disableTls").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "getDebug").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "getHost").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "getPort").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "getSourceIp").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "getStreamOptions").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "isTLS").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "replace").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "setHost").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "setPort").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "setSourceIp").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "setStreamOptions").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "setTimeout").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "startTLS").
+api_none(php, "Symfony/Component/Mailer/Transport/Smtp/Stream.SocketStream", "terminate").

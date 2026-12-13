@@ -1,0 +1,17 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read voku/portable-ascii 2.1.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "voku/portable-ascii", "2.1.1", "voku/portable-ascii 2.1.1 8e1051fe39379367aecf014f41744ce7539a856f", 16, 12, 20261213).
+pkg_module(packagist, "voku/portable-ascii", "2.1.1", "voku/helper").
+pkg_namespace(packagist, "voku/portable-ascii", "2.1.1", "voku").
+pkg_open_at(packagist, "voku/portable-ascii", "2.1.1", "\\transliterator_create", "", 1).
+pkg_open_at(packagist, "voku/portable-ascii", "2.1.1", "\\transliterator_transliterate", "", 1).
+pkg_via(packagist, "voku/portable-ascii", "2.1.1", "src/voku/helper/ASCII.php:ASCII.to_ascii", 1).
+pkg_via(packagist, "voku/portable-ascii", "2.1.1", "src/voku/helper/ASCII.php:ASCII.to_transliterate", 2).

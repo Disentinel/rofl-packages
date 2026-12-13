@@ -1,0 +1,89 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read vlucas/phpdotenv 5.8.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "vlucas/phpdotenv", "5.8.1", "vlucas/phpdotenv v5.8.1 ba37876e98122ca15151247ce1187d20ee8bf4e0", 125, 74, 20261213).
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv").
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv/Exception").
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv/Loader").
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv/Parser").
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv/Repository").
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv/Repository/Adapter").
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv/Store").
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv/Store/File").
+pkg_module(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv/Util").
+pkg_namespace(packagist, "vlucas/phpdotenv", "5.8.1", "Dotenv").
+pkg_depends(packagist, "vlucas/phpdotenv", "5.8.1", "graham-campbell/result-type").
+pkg_depends(packagist, "vlucas/phpdotenv", "5.8.1", "phpoption/phpoption").
+pkg_depends(packagist, "vlucas/phpdotenv", "5.8.1", "symfony/polyfill-ctype").
+pkg_depends(packagist, "vlucas/phpdotenv", "5.8.1", "symfony/polyfill-mbstring").
+pkg_depends(packagist, "vlucas/phpdotenv", "5.8.1", "symfony/polyfill-php80").
+pkg_derived_with(packagist, "vlucas/phpdotenv", "5.8.1", "graham-campbell/result-type/1.2.0/effects.rofl").
+pkg_derived_with(packagist, "vlucas/phpdotenv", "5.8.1", "phpoption/phpoption/1.10.0/effects.rofl").
+pkg_derived_with(packagist, "vlucas/phpdotenv", "5.8.1", "symfony/polyfill-ctype/1.37.0/effects.rofl").
+pkg_derived_with(packagist, "vlucas/phpdotenv", "5.8.1", "symfony/polyfill-mbstring/1.44.1/effects.rofl").
+pkg_derived_with(packagist, "vlucas/phpdotenv", "5.8.1", "symfony/polyfill-php80/1.43.0/effects.rofl").
+pkg_open_at(packagist, "vlucas/phpdotenv", "5.8.1", "PhpOption.Option.fromArraysValue", "filter", 2).
+pkg_open_at(packagist, "vlucas/phpdotenv", "5.8.1", "PhpOption.Option.fromValue", "filter", 2).
+pkg_open_at(packagist, "vlucas/phpdotenv", "5.8.1", "PhpOption.Some.create", "flatMap", 3).
+pkg_open_at(packagist, "vlucas/phpdotenv", "5.8.1", "apache_getenv", "", 1).
+pkg_open_at(packagist, "vlucas/phpdotenv", "5.8.1", "apache_setenv", "", 2).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:114", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:131", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:150", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:167", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:187", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:206", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:222", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:224", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:88", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:92", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:96", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:99", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Exception/ExceptionInterface.php:9", 4).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Loader/Loader.php:27", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Loader/Loader.php:29", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Loader/Loader.php:32", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Loader/Loader.php:33", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Loader/Loader.php:36", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Parser/Parser.php:25", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/GuardedWriter.php:53", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/GuardedWriter.php:71", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/ImmutableWriter.php:62", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/ImmutableWriter.php:87", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/MultiReader.php:40", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/MultiWriter.php:39", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/MultiWriter.php:57", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/ReplacingWriter.php:56", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/ReplacingWriter.php:73", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/AdapterRepository.php:105", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/AdapterRepository.php:50", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/AdapterRepository.php:68", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/AdapterRepository.php:87", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/RepositoryBuilder.php:154", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/RepositoryBuilder.php:187", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/RepositoryBuilder.php:221", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Store/File/Reader.php:50", 1).
+pkg_unplaced_at(packagist, "vlucas/phpdotenv", "5.8.1", "src/Validator.php:176", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:Dotenv.create", 5).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:Dotenv.load", 2).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Dotenv.php:Dotenv.required", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Loader/Resolver.php:Resolver.resolve", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Loader/Resolver.php:Resolver.resolveVariable", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Parser/EntryParser.php:EntryParser.parseValue", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Parser/Parser.php:Parser.process", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/ImmutableWriter.php:ImmutableWriter.isExternallyDefined", 2).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/Adapter/ReplacingWriter.php:ReplacingWriter.exists", 2).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/RepositoryBuilder.php:RepositoryBuilder.createWithDefaultAdapters", 4).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Repository/RepositoryBuilder.php:RepositoryBuilder.defaultAdapters", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Store/File/Reader.php:Reader.read", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Store/File/Reader.php:Reader.readFromFile", 1).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Validator.php:Validator.assert", 2).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Validator.php:Validator.assertNullable", 5).
+pkg_via(packagist, "vlucas/phpdotenv", "5.8.1", "src/Validator.php:Validator.required", 1).

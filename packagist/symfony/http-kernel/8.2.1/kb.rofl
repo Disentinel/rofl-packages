@@ -1,0 +1,758 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. How far @php read symfony/http-kernel 8.2.1:
+-- pkg_derived(packagist, Name, Version, From, Members, Closed, Day): From the dist read (name, version, commit),
+-- a member a public class or function of a namespace the package declares; pkg_module: such a namespace;
+-- pkg_namespace: a namespace its composer.json autoloads (PSR-4, PSR-0), by which a root is known as the package's;
+-- pkg_depends: what it requires (packages, not php or ext-*); pkg_derived_with: the rows of other packages it
+-- was read with. Why the open members are open, counted: pkg_open_at(packagist, Name, Version, Root, Key, N): N
+-- members call Key of Root, which no row says; pkg_unplaced_at(packagist, Name, Version, "File:Line", N): N
+-- members make the call there the model could not place; pkg_via(packagist, Name, Version, Fn, N): N members
+-- call the package's function Fn, which is open; pkg_load_effect: what loading its files does (top-level
+-- code, Composer's `files`); pkg_no_entry: no PHP autoloaded.
+pkg_derived(packagist, "symfony/http-kernel", "8.2.1", "symfony/http-kernel v8.2.1 e59adc974f9a04f2a64fd9c6c34127efaab1f9b9", 838, 526, 20261213).
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Attribute").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Bundle").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/CacheClearer").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/CacheWarmer").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Command").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Config").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Controller").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Controller/ArgumentResolver").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/ControllerMetadata").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/DataCollector").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Debug").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/DependencyInjection").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Event").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/EventListener").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Exception").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Fragment").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/HttpCache").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Log").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/Profiler").
+pkg_module(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel/RateLimiter").
+pkg_namespace(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpKernel").
+pkg_depends(packagist, "symfony/http-kernel", "8.2.1", "psr/log").
+pkg_depends(packagist, "symfony/http-kernel", "8.2.1", "symfony/deprecation-contracts").
+pkg_depends(packagist, "symfony/http-kernel", "8.2.1", "symfony/error-handler").
+pkg_depends(packagist, "symfony/http-kernel", "8.2.1", "symfony/event-dispatcher").
+pkg_depends(packagist, "symfony/http-kernel", "8.2.1", "symfony/http-foundation").
+pkg_depends(packagist, "symfony/http-kernel", "8.2.1", "symfony/polyfill-ctype").
+pkg_derived_with(packagist, "symfony/http-kernel", "8.2.1", "psr/log/3.0.2/effects.rofl").
+pkg_derived_with(packagist, "symfony/http-kernel", "8.2.1", "symfony/deprecation-contracts/3.8.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/http-kernel", "8.2.1", "symfony/error-handler/8.2.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/http-kernel", "8.2.1", "symfony/event-dispatcher/8.2.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/http-kernel", "8.2.1", "symfony/http-foundation/8.2.1/effects.rofl").
+pkg_derived_with(packagist, "symfony/http-kernel", "8.2.1", "symfony/polyfill-ctype/1.37.0/effects.rofl").
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "AbstractPart", "bodyToIterable", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "AbstractPart", "getPreparedHeaders", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "All", "", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "CliDumper", "setDisplayOptions", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Composer.InstalledVersions", "getPrettyVersion", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ConsoleCommandEvent", "getInput", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ConstraintViolationInterface", "getMessage", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ConstraintViolationInterface", "getPropertyPath", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ConstraintViolationList", "add", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ConstraintViolationList", "addAll", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "findDefinition", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "findTaggedServiceIds", 4).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "getAliases", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "getDefinition", 7).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "getDefinitions", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "getParameter", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "getParameterBag", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "getReflectionClass", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "has", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "hasAlias", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "hasDefinition", 6).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "hasParameter", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "hash", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "log", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "register", 4).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "removeDefinition", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ContainerBuilder", "setAlias", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Data", "getContext", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Data", "withContext", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ErrorHandler", "scopeAt", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ErrorHandler", "screamAt", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ErrorHandler", "throwAt", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "EventDispatcherInterface", "dispatch", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ExpressionLanguage", "evaluate", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ExtensionInterface", "getAlias", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "FlattenException", "setMessage", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "HtmlDumper", "setDisplayOptions", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "MethodNotAllowedException", "getAllowedMethods", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "PartialDenormalizationException", "getData", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "PartialDenormalizationException", "getErrors", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "PartialDenormalizationException", "getExtraAttributesError", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "PartialDenormalizationException", "getMessage", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "PartialDenormalizationException", "getNotNormalizableValueErrors", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "RedirectController", "urlRedirectAction", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ReflectionFunction", "getType", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ReflectionFunctionAbstract", "isAnonymous", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ReflectionProperty", "getPrevious", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "duplicate", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getAcceptableContentTypes", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getBaseUrl", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getCharsets", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getClientIp", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getClientIps", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getContent", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getDefaultLocale", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getEncodings", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getHost", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getHttpHost", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getLanguages", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getLocale", 6).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getMethod", 5).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getPathInfo", 5).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getRequestFormat", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getScheme", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getSchemeAndHttpHost", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getSession", 4).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getUri", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "getUriForPath", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "hasPreviousSession", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "hasSession", 5).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "isFromTrustedProxy", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "isMethodCacheable", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "isMethodSafe", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "isNoCache", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "isSecure", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "isXmlHttpRequest", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "setDefaultLocale", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "setFormat", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "setSession", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Request", "setSessionFactory", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "ResourceNotFoundException", "getAllowedMethods", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "expire", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getAge", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getCallback", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getCharset", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getContent", 9).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getDate", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getExpires", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getLastModified", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getMaxAge", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getStatusCode", 6).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getTargetUrl", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "getVary", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "isEmpty", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "isFresh", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "isInformational", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "isNotModified", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "isRedirect", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "isRedirection", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "isSuccessful", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "prepare", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "sendContent", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "sendHeaders", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "setCallback", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "setCharset", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "setContent", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "setEtag", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "setExpires", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "setLastModified", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "setPrivate", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Response", "setVary", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SerializerInvalidArgumentException", "getData", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SerializerInvalidArgumentException", "getErrors", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SerializerInvalidArgumentException", "getExtraAttributesError", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SerializerInvalidArgumentException", "getMessage", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SerializerInvalidArgumentException", "getNotNormalizableValueErrors", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SessionInterface", "getId", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SessionInterface", "getName", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SessionInterface", "isStarted", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SessionInterface", "setId", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/DependencyInjection.Container", "underscore", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/DependencyInjection.ContainerBuilder", "hash", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/DependencyInjection/Attribute.Target", "parseName", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/DependencyInjection/Compiler.ServiceLocatorTagPass", "register", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/DependencyInjection/Kernel.AbstractBundle", "getContainerExtension", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/DependencyInjection/Kernel.AbstractBundle", "getPath", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/ErrorHandler/Exception.FlattenException", "createFromThrowable", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/ErrorHandler/Exception.FlattenException", "createWithDataRepresentation", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpClient.HttpClient", "create", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpFoundation.Cookie", "create", 2).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpFoundation.Request", "create", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/HttpFoundation.Request.create", "getUri", 3).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/Serializer/Exception.NotNormalizableValueException", "createForUnexpectedDataType", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/VarDumper.VarDumper", "setHandler", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Symfony/Component/VarExporter.ProxyHelper", "exportType", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SymfonyStyle", "info", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "SymfonyStyle", "isDebug", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Throwable", "getAsString", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Throwable", "getHeaders", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "Throwable", "getStatusCode", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "UnsupportedFormatException", "getPrevious", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "array_merge", "add", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "array_merge", "all", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "array_merge", "remove", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "fastcgi_finish_request", "", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "gzencode", "", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "handler", "setExceptionHandler", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "litespeed_finish_request", "", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "param", "getDefaultValue", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "self", "getFile", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "self", "getHeaders", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "self", "getLine", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "self", "getMessage", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "self", "getStatusCode", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "self", "setParent", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "set_exception_handler", "setExceptionHandler", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "set_exception_handler", "setLoggers", 1).
+pkg_open_at(packagist, "symfony/http-kernel", "8.2.1", "set_exception_handler", "throwAt", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Attribute/AsControllerAttributeListener.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/Bundle.php:24", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/Bundle.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/BundleAdapter.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/BundleAdapter.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/BundleAdapter.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/BundleAdapter.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/BundleAdapter.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/BundleAdapter.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/BundleAdapter.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Bundle/BundleInterface.php:19", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheClearer/ChainCacheClearer.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheClearer/Psr6CacheClearer.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheClearer/Psr6CacheClearer.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheWarmer/CacheWarmerAggregate.php:88", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheWarmer/CacheWarmerAggregate.php:91", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheWarmer/CacheWarmerAggregate.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheWarmer/ExpressionLanguageCacheWarmer.php:57", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheWarmer/ExpressionLanguageCacheWarmer.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "CacheWarmer/SerializeControllerResultCacheWarmer.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Command/ExpressionLintCommand.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Config/FileLocator.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:102", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:108", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:116", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:126", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:139", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:73", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:76", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:81", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver.php:85", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/BackedEnumValueResolver.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/BackedEnumValueResolver.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/DateTimeValueResolver.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/DateTimeValueResolver.php:40", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/NotTaggedControllerValueResolver.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/NotTaggedControllerValueResolver.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/NotTaggedControllerValueResolver.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/QueryParameterValueResolver.php:101", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/QueryParameterValueResolver.php:114", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/QueryParameterValueResolver.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/QueryParameterValueResolver.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestAttributeValueResolver.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestAttributeValueResolver.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestHeaderValueResolver.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestHeaderValueResolver.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestHeaderValueResolver.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestHeaderValueResolver.php:58", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestHeaderValueResolver.php:64", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestHeaderValueResolver.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:129", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:130", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:148", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:151", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:174", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:176", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:188", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:194", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:201", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:202", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestValueResolver.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/ServiceValueResolver.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/ServiceValueResolver.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/ServiceValueResolver.php:51", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/ServiceValueResolver.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/SessionValueResolver.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/TraceableValueResolver.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/UidValueResolver.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/UploadedFileDenormalizer.php:21", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/VariadicValueResolver.php:27", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/VariadicValueResolver.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ControllerResolver.php:56", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ErrorController.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/ErrorController.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/TraceableArgumentResolver.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Controller/TraceableControllerResolver.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ConfigDataCollector.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ConfigDataCollector.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ConfigDataCollector.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ConfigDataCollector.php:69", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ConfigDataCollector.php:84", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ConfigDataCollector.php:85", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DataCollectorInterface.php:23", 4).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:130", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:136", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:138", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:142", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:166", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/EventDataCollector.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/EventDataCollector.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/EventDataCollector.php:77", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/EventDataCollector.php:78", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/EventDataCollector.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ExceptionDataCollector.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ExceptionDataCollector.php:51", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ExceptionDataCollector.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/ExceptionDataCollector.php:61", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/LoggerDataCollector.php:45", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/LoggerDataCollector.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:100", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:105", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:146", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:156", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:157", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:159", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:169", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:170", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:178", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:389", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:390", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:58", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:60", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:76", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:92", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:94", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:95", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:97", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/TimeDataCollector.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/TimeDataCollector.php:39", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/TimeDataCollector.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/TimeDataCollector.php:54", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/TimeDataCollector.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Debug/VirtualRequestStack.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Debug/VirtualRequestStack.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Debug/VirtualRequestStack.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Debug/VirtualRequestStack.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Debug/VirtualRequestStack.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Debug/VirtualRequestStack.php:53", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Debug/VirtualRequestStack.php:58", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Debug/VirtualRequestStack.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ConfigurableExtension.php:29", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ConfigurableExtension.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ControllerArgumentValueResolverPass.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ControllerArgumentValueResolverPass.php:33", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ControllerArgumentValueResolverPass.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ControllerArgumentValueResolverPass.php:61", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ControllerAttributesListenerPass.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/Extension.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/FragmentRendererPass.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/FragmentRendererPass.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/LazyLoadingFragmentHandler.php:41", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/LazyLoadingFragmentHandler.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/LoggerPass.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/LoggerPass.php:44", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/MergeExtensionConfigurationPass.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterCompiledExpressionLanguagesPass.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterCompiledExpressionLanguagesPass.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:132", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:133", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:139", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:160", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:176", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:210", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:69", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterControllerArgumentLocatorsPass.php:88", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterLocaleAwareServicesPass.php:24", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RemoveEmptyControllerArgumentLocatorsPass.php:22", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ResettableServicePass.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ServicesResetter.php:29", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/ServicesResetterInterface.php:26", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsEvent.php:105", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsEvent.php:106", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsEvent.php:113", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsMetadata.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsMetadata.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsMetadata.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:61", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:78", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:80", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:101", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:109", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:110", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:115", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:70", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerMetadata.php:30", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerMetadata.php:35", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerMetadata.php:47", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerMetadata.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Event/ViewEvent.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:108", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:142", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:148", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:162", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:164", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:217", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:220", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:225", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:233", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:234", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:247", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:248", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:251", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:257", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:258", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:265", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:270", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:73", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/AbstractSessionListener.php:86", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:108", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:64", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:85", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ControllerAttributesListener.php:101", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ControllerAttributesListener.php:115", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ControllerAttributesListener.php:124", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ControllerAttributesListener.php:71", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ControllerAttributesListener.php:96", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DebugHandlersListener.php:110", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DebugHandlersListener.php:63", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DebugHandlersListener.php:71", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DebugHandlersListener.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DebugHandlersListener.php:80", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DisallowRobotsIndexingListener.php:23", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DisallowRobotsIndexingListener.php:29", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DisallowRobotsIndexingListener.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DumpListener.php:50", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DumpListener.php:55", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/DumpListener.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:103", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:121", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:127", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:134", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:140", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:99", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/FragmentListener.php:58", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/FragmentListener.php:69", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/FragmentListener.php:71", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/FragmentListener.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/IsSignatureValidAttributeListener.php:42", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/KeyPlaceholderResolver.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/KeyPlaceholderResolver.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/KeyPlaceholderResolver.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/KeyPlaceholderResolver.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/KeyPlaceholderResolver.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LocaleListener.php:58", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:102", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:106", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:118", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:135", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:153", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:154", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:164", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:204", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ProfilerListener.php:107", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ProfilerListener.php:108", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ProfilerListener.php:123", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ProfilerListener.php:134", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ProfilerListener.php:143", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ProfilerListener.php:160", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:112", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:116", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:119", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:126", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:135", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:146", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:150", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:156", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:68", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:81", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:99", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ResponseListener.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ResponseListener.php:49", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ResponseListener.php:52", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:109", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:111", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:112", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:124", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:130", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:199", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:209", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:213", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:217", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SerializeControllerResultAttributeListener.php:103", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SerializeControllerResultAttributeListener.php:73", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SerializeControllerResultAttributeListener.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SerializeControllerResultAttributeListener.php:87", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SerializeControllerResultAttributeListener.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SurrogateListener.php:46", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SurrogateListener.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SurrogateListener.php:56", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ValidateRequestListener.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Exception/ControllerDoesNotReturnResponseException.php:21", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Exception/ControllerDoesNotReturnResponseException.php:35", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Exception/HttpException.php:28", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Exception/ResolverNotFoundException.php:31", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/AbstractSurrogateFragmentRenderer.php:57", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/AbstractSurrogateFragmentRenderer.php:58", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/AbstractSurrogateFragmentRenderer.php:64", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/AbstractSurrogateFragmentRenderer.php:78", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentHandler.php:54", 2).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentHandler.php:77", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentHandler.php:81", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentUriGenerator.php:37", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Fragment/HIncludeFragmentRenderer.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:45", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:49", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:54", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:55", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:57", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:62", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:66", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:74", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:77", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:88", 3).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Esi.php:38", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Esi.php:59", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Esi.php:95", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:108", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:217", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:225", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:262", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:264", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:287", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/ResponseCacheStrategy.php:134", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/ResponseCacheStrategy.php:147", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/ResponseCacheStrategy.php:149", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/ResponseCacheStrategy.php:163", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/ResponseCacheStrategy.php:93", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Ssi.php:32", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Ssi.php:43", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Ssi.php:76", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:158", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:199", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:201", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:205", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:206", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:218", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:224", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:225", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:231", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:30", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:47", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:66", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:67", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:70", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:71", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:74", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:80", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:84", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:86", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpClientKernel.php:61", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpClientKernel.php:65", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpClientKernel.php:76", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpClientKernel.php:79", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:103", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:107", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:133", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:137", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:138", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:142", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:150", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:75", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:77", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:97", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "HttpKernelBrowser.php:48", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:109", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:113", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:122", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:128", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:140", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:144", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:149", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:153", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:167", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:180", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:34", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:36", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:62", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:73", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:89", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:90", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "KernelInterface.php:25", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profile.php:215", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profile.php:265", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profile.php:82", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:103", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:111", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:116", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:128", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:143", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:166", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:167", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:172", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:173", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:176", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:179", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:191", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:222", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:72", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:84", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:95", 1).
+pkg_unplaced_at(packagist, "symfony/http-kernel", "8.2.1", "Profiler/ProfilerStateChecker.php:26", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Bundle/Bundle.php:Bundle.createContainerExtension", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "CacheWarmer/ExpressionCollector.php:ExpressionCollector.getInstances", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/DateTimeValueResolver.php:DateTimeValueResolver.fillFromClock", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/LockValueResolver.php:LockValueResolver.getLock", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RateLimitValueResolver.php:RateLimitValueResolver.getRateLimit", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:RequestPayloadValueResolver.mapQueryString", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:RequestPayloadValueResolver.mapRequestPayload", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:RequestPayloadValueResolver.mapUploadedFile", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/RequestPayloadValueResolver.php:RequestPayloadValueResolver.resolveValidationGroups", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ArgumentResolver/TraceableValueResolver.php:TraceableValueResolver.resolve", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Controller/ControllerResolver.php:ControllerResolver.checkController", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "ControllerMetadata/ArgumentMetadataFactory.php:ArgumentMetadataFactory.getParameters", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DataCollector.php:DataCollector.cloneVar", 5).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:DumpDataCollector.__construct", 4).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:DumpDataCollector.applyNonceTo", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:DumpDataCollector.doDump", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:DumpDataCollector.dump", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/DumpDataCollector.php:DumpDataCollector.flush", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/EventDataCollector.php:EventDataCollector.getData", 3).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/LoggerDataCollector.php:LoggerDataCollector.computeErrorsCount", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/LoggerDataCollector.php:LoggerDataCollector.getContainerDeprecationLogs", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:RequestDataCollector.collectSessionData", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DataCollector/RequestDataCollector.php:RequestDataCollector.computeCurlCommand", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Debug/ErrorHandlerConfigurator.php:ErrorHandlerConfigurator.setDefaultLoggers", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterCompiledExpressionLanguagesPass.php:RegisterCompiledExpressionLanguagesPass.getClass", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "DependencyInjection/RegisterCompiledExpressionLanguagesPass.php:RegisterCompiledExpressionLanguagesPass.removeServices", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsEvent.php:ControllerArgumentsEvent.__construct", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsEvent.php:ControllerArgumentsEvent.getAttributes", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerArgumentsEvent.php:ControllerArgumentsEvent.getNamedArguments", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:ControllerAttributeEvent.__construct", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerAttributeEvent.php:ControllerAttributeEvent.evaluate", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:ControllerEvent.__construct", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:ControllerEvent.evaluate", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:ControllerEvent.getAttributes", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ControllerEvent.php:ControllerEvent.setController", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Event/ViewEvent.php:ViewEvent.__construct", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:CacheAttributeListener.getVariables", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:CacheAttributeListener.processAttributeAfterController", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/CacheAttributeListener.php:CacheAttributeListener.processAttributeBeforeController", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ControllerAttributesListener.php:ControllerAttributesListener.getAttributes", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ControllerAttributesListener.php:ControllerAttributesListener.injectRecoveredFailures", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ControllerAttributesListener.php:ControllerAttributesListener.recover", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:ErrorListener.duplicateRequest", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:ErrorListener.logException", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ErrorListener.php:ErrorListener.resolveLogLevel", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/FragmentListener.php:FragmentListener.validateRequest", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/IsSignatureValidAttributeListener.php:IsSignatureValidAttributeListener.processAttribute", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/KeyPlaceholderResolver.php:KeyPlaceholderResolver.castLikeArgument", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/KeyPlaceholderResolver.php:KeyPlaceholderResolver.resolve", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LocaleAwareListener.php:LocaleAwareListener.getCurrentLocales", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LocaleAwareListener.php:LocaleAwareListener.restoreLocale", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LocaleAwareListener.php:LocaleAwareListener.setLocale", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LocaleListener.php:LocaleListener.setLocale", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:LockAttributeListener.acquire", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:LockAttributeListener.release", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/LockAttributeListener.php:LockAttributeListener.releaseRequestLocks", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/ProfilerListener.php:ProfilerListener.isExcluded", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RateLimitAttributeListener.php:RateLimitAttributeListener.getMostRestrictiveExposedRateLimit", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:RouterListener.getRequestUri", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/RouterListener.php:RouterListener.setCurrentRequest", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SerializeControllerResultAttributeListener.php:SerializeControllerResultAttributeListener.map", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SerializeControllerResultAttributeListener.php:SerializeControllerResultAttributeListener.mergeHeaders", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "EventListener/SerializeControllerResultAttributeListener.php:SerializeControllerResultAttributeListener.resolveType", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/AccessDeniedHttpException.php:AccessDeniedHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/BadRequestHttpException.php:BadRequestHttpException.__construct", 28).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/ConflictHttpException.php:ConflictHttpException.__construct", 28).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/ContentTooLargeHttpException.php:ContentTooLargeHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/ExpectationFailedHttpException.php:ExpectationFailedHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/FailedDependencyHttpException.php:FailedDependencyHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/GoneHttpException.php:GoneHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/HttpException.php:HttpException.__construct", 53).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/HttpException.php:HttpException.fromStatusCode", 4).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/LengthRequiredHttpException.php:LengthRequiredHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/LockedHttpException.php:LockedHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/MethodNotAllowedHttpException.php:MethodNotAllowedHttpException.__construct", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/NotAcceptableHttpException.php:NotAcceptableHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/NotFoundHttpException.php:NotFoundHttpException.__construct", 32).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/NotImplementedHttpException.php:NotImplementedHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/PaymentRequiredHttpException.php:PaymentRequiredHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/PreconditionFailedHttpException.php:PreconditionFailedHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/PreconditionRequiredHttpException.php:PreconditionRequiredHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/RangeNotSatisfiableHttpException.php:RangeNotSatisfiableHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/RequestTimeoutHttpException.php:RequestTimeoutHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/ResolverNotFoundException.php:ResolverNotFoundException.__construct", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/ServiceUnavailableHttpException.php:ServiceUnavailableHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/TooEarlyHttpException.php:TooEarlyHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/TooManyRequestsHttpException.php:TooManyRequestsHttpException.__construct", 28).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/UnavailableForLegalReasonsHttpException.php:UnavailableForLegalReasonsHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/UnprocessableEntityHttpException.php:UnprocessableEntityHttpException.__construct", 27).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Exception/UnsupportedMediaTypeHttpException.php:UnsupportedMediaTypeHttpException.__construct", 28).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/AbstractSurrogateFragmentRenderer.php:AbstractSurrogateFragmentRenderer.generateSignedFragmentUri", 3).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentHandler.php:FragmentHandler.__construct", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentHandler.php:FragmentHandler.addRenderer", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentHandler.php:FragmentHandler.deliver", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentHandler.php:FragmentHandler.render", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/FragmentUriGenerator.php:FragmentUriGenerator.generate", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/InlineFragmentRenderer.php:InlineFragmentRenderer.createSubRequest", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/InlineFragmentRenderer.php:InlineFragmentRenderer.render", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Fragment/RoutableFragmentRenderer.php:RoutableFragmentRenderer.generateFragmentUri", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:AbstractSurrogate.handle", 3).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/AbstractSurrogate.php:AbstractSurrogate.removeFromControl", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.addCacheStatus", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.addTraces", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.fetch", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.getTraceKey", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.handle", 3).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.invalidate", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.lookup", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.pass", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.record", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/HttpCache.php:HttpCache.restoreResponseBody", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/ResponseCacheStrategy.php:ResponseCacheStrategy.add", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/ResponseCacheStrategy.php:ResponseCacheStrategy.willMakeFinalResponseUncacheable", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:Store.doPurge", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:Store.generateContentDigest", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:Store.getCacheKey", 6).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:Store.persistRequest", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/Store.php:Store.persistResponse", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpCache/SubRequestHandler.php:SubRequestHandler.handle", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpClientKernel.php:HttpClientKernel.__construct", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpClientKernel.php:HttpClientKernel.getBody", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpClientKernel.php:HttpClientKernel.getHeaders", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpClientKernel.php:HttpClientKernel.streamContent", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:HttpKernel.handleRaw", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "HttpKernel.php:HttpKernel.handleThrowable", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:Kernel.boot", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:Kernel.getHttpKernel", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:Kernel.preBoot", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Kernel.php:Kernel.shutdown", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Log/Logger.php:Logger.__construct", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Log/Logger.php:Logger.format", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Log/Logger.php:Logger.record", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Profiler/FileProfilerStorage.php:FileProfilerStorage.doRead", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profile.php:Profile.addChild", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profile.php:Profile.addCollector", 2).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profile.php:Profile.getParentToken", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:Profiler.add", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Profiler/Profiler.php:Profiler.loadProfile", 1).
+pkg_via(packagist, "symfony/http-kernel", "8.2.1", "Profiler/ProfilerStateChecker.php:ProfilerStateChecker.isProfilerEnabled", 1).
+pkg_load_effect(packagist, "symfony/http-kernel", "8.2.1", random).

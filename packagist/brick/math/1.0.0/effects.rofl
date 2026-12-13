@@ -1,0 +1,90 @@
+-- written by rofl/scanners/packagist_kb.py derive; do not edit. What the members of brick/math 1.0.0 do outside
+-- the program, read by @php from the package's own code (rofl: domains/cs/software/code/php/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are namespaces as paths (`A/B`); a
+-- class C of namespace N: constructing it is (N, C), its public methods the rows of the root "N.C".
+api_effect(php, "Brick/Math/Internal/Calculator.NativeCalculator", "add", proc_exit).
+api_effect(php, "Brick/Math/Internal/Calculator.NativeCalculator", "divQ", proc_exit).
+api_effect(php, "Brick/Math/Internal/Calculator.NativeCalculator", "divQR", proc_exit).
+api_effect(php, "Brick/Math/Internal/Calculator.NativeCalculator", "divR", proc_exit).
+api_effect(php, "Brick/Math/Internal/Calculator.NativeCalculator", "mul", proc_exit).
+api_effect(php, "Brick/Math/Internal/Calculator.NativeCalculator", "pow", proc_exit).
+api_effect(php, "Brick/Math/Internal/Calculator.NativeCalculator", "sqrt", proc_exit).
+api_effect(php, "Brick/Math/Internal/Calculator.NativeCalculator", "sub", proc_exit).
+api_none(php, "Brick/Math", "BigDecimal").
+api_none(php, "Brick/Math", "BigInteger").
+api_none(php, "Brick/Math.BigDecimal", "__serialize").
+api_none(php, "Brick/Math.BigDecimal", "__unserialize").
+api_none(php, "Brick/Math.BigDecimal", "getIntegralPart").
+api_none(php, "Brick/Math.BigDecimal", "getPrecision").
+api_none(php, "Brick/Math.BigDecimal", "getScale").
+api_none(php, "Brick/Math.BigDecimal", "getSign").
+api_none(php, "Brick/Math.BigDecimal", "getUnscaledValue").
+api_none(php, "Brick/Math.BigDecimal", "one").
+api_none(php, "Brick/Math.BigDecimal", "strippedOfTrailingZeros").
+api_none(php, "Brick/Math.BigDecimal", "ten").
+api_none(php, "Brick/Math.BigDecimal", "toBigDecimal").
+api_none(php, "Brick/Math.BigDecimal", "toFloat").
+api_none(php, "Brick/Math.BigDecimal", "toString").
+api_none(php, "Brick/Math.BigDecimal", "zero").
+api_none(php, "Brick/Math.BigInteger", "__serialize").
+api_none(php, "Brick/Math.BigInteger", "__unserialize").
+api_none(php, "Brick/Math.BigInteger", "getSign").
+api_none(php, "Brick/Math.BigInteger", "isEven").
+api_none(php, "Brick/Math.BigInteger", "isOdd").
+api_none(php, "Brick/Math.BigInteger", "one").
+api_none(php, "Brick/Math.BigInteger", "ten").
+api_none(php, "Brick/Math.BigInteger", "toBigDecimal").
+api_none(php, "Brick/Math.BigInteger", "toBigInteger").
+api_none(php, "Brick/Math.BigInteger", "toFloat").
+api_none(php, "Brick/Math.BigInteger", "toString").
+api_none(php, "Brick/Math.BigInteger", "zero").
+api_none(php, "Brick/Math.BigRational", "__serialize").
+api_none(php, "Brick/Math.BigRational", "getDenominator").
+api_none(php, "Brick/Math.BigRational", "getNumerator").
+api_none(php, "Brick/Math.BigRational", "getSign").
+api_none(php, "Brick/Math.BigRational", "toBigRational").
+api_none(php, "Brick/Math.BigRational", "toString").
+api_none(php, "Brick/Math/Exception", "InvalidArgumentException").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "alphabetTooShort").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "baseOutOfRange").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "cannotConvertFloat").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "duplicateCharsInAlphabet").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "invalidAllowedSyntax").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "minGreaterThanMax").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "negativeBitCount").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "negativeBitIndex").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "negativeExponent").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "negativeModulus").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "negativeScale").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "nonPositiveMaxDigits").
+api_none(php, "Brick/Math/Exception.InvalidArgumentException", "nonPositiveNthRootDegree").
+api_none(php, "Brick/Math/Internal", "Calculator").
+api_none(php, "Brick/Math/Internal", "CalculatorRegistry").
+api_none(php, "Brick/Math/Internal", "DecimalHelper").
+api_none(php, "Brick/Math/Internal", "Safe").
+api_none(php, "Brick/Math/Internal.Calculator", "abs").
+api_none(php, "Brick/Math/Internal.Calculator", "cmp").
+api_none(php, "Brick/Math/Internal.Calculator", "neg").
+api_none(php, "Brick/Math/Internal.CalculatorRegistry", "set").
+api_none(php, "Brick/Math/Internal.DecimalHelper", "padUnscaledValue").
+api_none(php, "Brick/Math/Internal.DecimalHelper", "tryScaleExactly").
+api_none(php, "Brick/Math/Internal/Calculator", "BcMathCalculator").
+api_none(php, "Brick/Math/Internal/Calculator", "GmpCalculator").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "abs").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "add").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "cmp").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "divQ").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "divQR").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "divR").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "mul").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "neg").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "pow").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "sqrt").
+api_none(php, "Brick/Math/Internal/Calculator.BcMathCalculator", "sub").
+api_none(php, "Brick/Math/Internal/Calculator.GmpCalculator", "abs").
+api_none(php, "Brick/Math/Internal/Calculator.GmpCalculator", "cmp").
+api_none(php, "Brick/Math/Internal/Calculator.GmpCalculator", "neg").
+api_none(php, "Brick/Math/Internal/Calculator.NativeCalculator", "abs").
+api_none(php, "Brick/Math/Internal/Calculator.NativeCalculator", "cmp").
+api_none(php, "Brick/Math/Internal/Calculator.NativeCalculator", "neg").
