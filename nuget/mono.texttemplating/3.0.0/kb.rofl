@@ -1,0 +1,81 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read mono.texttemplating 3.0.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "mono.texttemplating", "3.0.0", "https://github.com/mono/t4 cb559e2032efd50b926c12927430c82b44d29b1d nuspec Mono.TextTemplating/Mono.TextTemplating.csproj", 77, 55, 20261213).
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "DirectiveProcessor").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "DirectiveProcessorException").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "EncodingHelper").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "Engine").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "ParameterDirectiveProcessor").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "RequiresProvidesDirectiveProcessor").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "TextTemplatingSession").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "TextTransformation").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Microsoft/VisualStudio/TextTemplating", "ToStringHelper").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "CrossAppDomainAssemblyResolver").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "CustomDirective").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "Directive").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "Location").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "ParsedTemplate").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "ParserException").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "TemplateSegment").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "TemplateSettings").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "TemplatingAppDomainRecycler").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating", "Tokeniser").
+pkg_type(nuget, "mono.texttemplating", "3.0.0", "Mono/TextTemplating/CodeCompilation", "SemVersion").
+pkg_depends(nuget, "mono.texttemplating", "3.0.0", "system.codedom").
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "CodeThisReferenceExpression", "InvokeMethod", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "CodeThisReferenceExpression", "Property", 2).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "CodeTypeOfExpression", "InvokeMethod", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "CodeVariableReferenceExpression", "InvokeMethod", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "CodeVariableReferenceExpression", "IsNotNull", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "CompilerError", "", 2).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "CompilerErrorCollection", "Add", 2).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "GC", "SuppressFinalize", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "System", "LoadFrom", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "acquiredVariableRef", "IsFalse", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "acquiredVariableRef.IsFalse", "And", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "conv", "ToString", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "converter", "InvokeMethod", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "converter", "IsNotNull", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "converter.IsNotNull", "And", 1).
+pkg_open_at(nuget, "mono.texttemplating", "3.0.0", "object", "GetType", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/Engine.cs:39", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/Engine.cs:45", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:153", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:175", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:177", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:187", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:188", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:190", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:204", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:207", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:208", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:220", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:48", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:57", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:103", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:156", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:157", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:162", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:170", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:177", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:178", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:179", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/RequiresProvidesDirectiveProcessor.cs:49", 1).
+pkg_unplaced_at(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating/ParsedTemplate.cs:320", 1).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/ParameterDirectiveProcessor.cs:ParameterDirectiveProcessor.StatementsToCode", 1).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Microsoft.VisualStudio.TextTemplating/TextTransformation.cs:TextTransformation.Dispose", 1).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating.CodeDomBuilder/CodeDomExtensions.cs:CodeDomExtensions.WithReference", 1).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating.CodeDomBuilder/CodeMemberPropertyExtensions.cs:CodeMemberPropertyExtensions.WithGet", 1).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating.CodeDomBuilder/IndentHelpers.cs:IndentHelpers.GenerateIndentedClassCode", 1).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating/CrossAppDomainAssemblyResolver.cs:CrossAppDomainAssemblyResolver.ParentDomainLookup.GetAssemblyPath", 1).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating/ParsedTemplate.cs:ParsedTemplate.FromTextInternal", 1).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating/ParsedTemplate.cs:ParsedTemplate.LogError", 2).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating/ParsedTemplate.cs:ParsedTemplate.Parse", 2).
+pkg_via(nuget, "mono.texttemplating", "3.0.0", "Mono.TextTemplating/Mono.TextTemplating/RecyclableAppDomain.cs:TemplatingAppDomainRecycler.RecyclableAppDomain.RecyclableAppDomain", 1).

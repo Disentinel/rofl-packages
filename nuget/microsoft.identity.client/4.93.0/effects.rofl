@@ -1,0 +1,305 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of microsoft.identity.client 4.93.0 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "AbstractAcquireTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AbstractAcquireTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AbstractClientAppBaseAcquireTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AbstractClientAppBaseAcquireTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithClaimsFromClient", sleep).
+api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithExtraClientAssertionClaims", sleep).
+api_effect(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithFmiPathForClientAssertion", sleep).
+api_effect(csharp, "AbstractManagedIdentityAcquireTokenParameterBuilder", "WithExtraQueryParameters", sleep).
+api_effect(csharp, "AbstractPublicClientAcquireTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AbstractPublicClientAcquireTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByIntegratedWindowsAuthParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByIntegratedWindowsAuthParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByRefreshTokenParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByRefreshTokenParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUsernamePasswordParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenByUsernamePasswordParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenForClientParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenForClientParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithExtraQueryParameters", sleep).
+api_effect(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithMtlsProofOfPossession", os_info).
+api_effect(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithRequestOverMtls", os_info).
+api_effect(csharp, "AcquireTokenInteractiveParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenInteractiveParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenSilentParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenSilentParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "AcquireTokenWithDeviceCodeParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "AcquireTokenWithDeviceCodeParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "BaseAbstractAcquireTokenParameterBuilder", "WithExtraQueryParameters", sleep).
+api_effect(csharp, "ConfidentialClientApplicationBuilder", "WithClientAssertion", sleep).
+api_effect(csharp, "ConfidentialClientApplicationBuilder", "WithClientClaims", sleep).
+api_effect(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithAdfsAuthority", os_info).
+api_effect(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithB2CAuthority", os_info).
+api_effect(csharp, "MacMainThreadScheduler", "Instance", sleep).
+api_effect(csharp, "MacMainThreadScheduler", "RunOnMainThreadAsync", sleep).
+api_effect(csharp, "ManagedIdentityPopExtensions", "WithMtlsProofOfPossession", os_info).
+api_effect(csharp, "ManagedIdentityPopExtensions", "WithRequestOverMtls", os_info).
+api_effect(csharp, "TraceTelemetryConfig", "", random).
+api_none(csharp, "AbstractAcquireTokenParameterBuilder", "WithClaims").
+api_none(csharp, "AbstractAcquireTokenParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AbstractApplicationBuilder", "WithCacheOptions").
+api_none(csharp, "AbstractApplicationBuilder", "WithClientCapabilities").
+api_none(csharp, "AbstractApplicationBuilder", "WithClientId").
+api_none(csharp, "AbstractApplicationBuilder", "WithClientName").
+api_none(csharp, "AbstractApplicationBuilder", "WithClientVersion").
+api_none(csharp, "AbstractApplicationBuilder", "WithDebugLoggingCallback").
+api_none(csharp, "AbstractApplicationBuilder", "WithExperimentalFeatures").
+api_none(csharp, "AbstractApplicationBuilder", "WithHttpClientFactory").
+api_none(csharp, "AbstractApplicationBuilder", "WithInstanceDiscovery").
+api_none(csharp, "AbstractApplicationBuilder", "WithLegacyCacheCompatibility").
+api_none(csharp, "AbstractApplicationBuilder", "WithLogging").
+api_none(csharp, "AbstractApplicationBuilder", "WithRedirectUri").
+api_none(csharp, "AbstractApplicationBuilder", "WithTelemetry").
+api_none(csharp, "AbstractApplicationBuilder", "WithTenantId").
+api_none(csharp, "AbstractClientAppBaseAcquireTokenParameterBuilder", "WithClaims").
+api_none(csharp, "AbstractClientAppBaseAcquireTokenParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilder", "WithClaims").
+api_none(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilder", "WithProofOfPossession").
+api_none(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilder", "WithSignedHttpRequestProofOfPossession").
+api_none(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "OnBeforeTokenRequest").
+api_none(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithOtelTagsEnricher").
+api_none(csharp, "AbstractConfidentialClientAcquireTokenParameterBuilderExtension", "WithProofOfPosessionKeyId").
+api_none(csharp, "AbstractManagedIdentityAcquireTokenParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AbstractManagedIdentityAcquireTokenParameterBuilderExtension", "WithOtelTagsEnricher").
+api_none(csharp, "AbstractPublicClientAcquireTokenParameterBuilder", "WithClaims").
+api_none(csharp, "AbstractPublicClientAcquireTokenParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AccountExtensions", "GetTenantProfiles").
+api_none(csharp, "AccountId", "").
+api_none(csharp, "AccountId", "Equals").
+api_none(csharp, "AccountId", "GetHashCode").
+api_none(csharp, "AccountId", "ToString").
+api_none(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithPkceCodeVerifier").
+api_none(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithProofOfPossession").
+api_none(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithSendX5C").
+api_none(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithSignedHttpRequestProofOfPossession").
+api_none(csharp, "AcquireTokenByAuthorizationCodeParameterBuilder", "WithSpaAuthorizationCode").
+api_none(csharp, "AcquireTokenByIntegratedWindowsAuthParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenByIntegratedWindowsAuthParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenByIntegratedWindowsAuthParameterBuilder", "WithFederationMetadata").
+api_none(csharp, "AcquireTokenByIntegratedWindowsAuthParameterBuilder", "WithUsername").
+api_none(csharp, "AcquireTokenByRefreshTokenParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenByRefreshTokenParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenByRefreshTokenParameterBuilder", "WithSendX5C").
+api_none(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithForceRefresh").
+api_none(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithProofOfPossession").
+api_none(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithSendX5C").
+api_none(csharp, "AcquireTokenByUserFederatedIdentityCredentialParameterBuilder", "WithSignedHttpRequestProofOfPossession").
+api_none(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithProofOfPossession").
+api_none(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithSendX5C").
+api_none(csharp, "AcquireTokenByUsernameAndPasswordConfidentialParameterBuilder", "WithSignedHttpRequestProofOfPossession").
+api_none(csharp, "AcquireTokenByUsernamePasswordParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenByUsernamePasswordParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenByUsernamePasswordParameterBuilder", "WithFederationMetadata").
+api_none(csharp, "AcquireTokenForClientBuilderExtensions", "WithProofOfPosessionKeyId").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithAzureRegion").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithForceRefresh").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithMtlsProofOfPossession").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithPreferredAzureRegion").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithProofOfPossession").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithSendX5C").
+api_none(csharp, "AcquireTokenForClientParameterBuilder", "WithSignedHttpRequestProofOfPossession").
+api_none(csharp, "AcquireTokenForClientParameterBuilderForResourceProviders", "WithAccessTokenSha256ToRefresh").
+api_none(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenForManagedIdentityParameterBuilder", "WithForceRefresh").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithAccount").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithEmbeddedWebViewOptions").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithExtraScopesToConsent").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithLoginHint").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithPrompt").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithSystemWebViewOptions").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilder", "WithUseEmbeddedWebView").
+api_none(csharp, "AcquireTokenInteractiveParameterBuilderExtensions", "WithCustomWebUi").
+api_none(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithForceRefresh").
+api_none(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithProofOfPossession").
+api_none(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithSendX5C").
+api_none(csharp, "AcquireTokenOnBehalfOfParameterBuilder", "WithSignedHttpRequestProofOfPossession").
+api_none(csharp, "AcquireTokenOnBehalfOfParameterBuilderExtensions", "WithSearchInCacheForLongRunningProcess").
+api_none(csharp, "AcquireTokenParameterBuilderExtensions", "WithReservedScopes").
+api_none(csharp, "AcquireTokenSilentParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenSilentParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenSilentParameterBuilder", "WithForceRefresh").
+api_none(csharp, "AcquireTokenSilentParameterBuilder", "WithSendX5C").
+api_none(csharp, "AcquireTokenWithDeviceCodeParameterBuilder", "WithClaims").
+api_none(csharp, "AcquireTokenWithDeviceCodeParameterBuilder", "WithCorrelationId").
+api_none(csharp, "AcquireTokenWithDeviceCodeParameterBuilder", "WithDeviceCodeResultCallback").
+api_none(csharp, "AppTokenProviderParameters", "").
+api_none(csharp, "AppTokenProviderResult", "").
+api_none(csharp, "ApplicationOptions", "").
+api_none(csharp, "AssertionRequestOptions", "").
+api_none(csharp, "AuthenticationHeaderParser", "").
+api_none(csharp, "AuthenticationInfoParameters", "").
+api_none(csharp, "AuthenticationResult", "").
+api_none(csharp, "AuthenticationResult", "CreateAuthorizationHeader").
+api_none(csharp, "AuthenticationResultExtensions", "GetRefreshToken").
+api_none(csharp, "AuthenticationResultMetadata", "").
+api_none(csharp, "BaseAbstractAcquireTokenParameterBuilder", "WithCorrelationId").
+api_none(csharp, "BaseAbstractApplicationBuilder", "WithClientName").
+api_none(csharp, "BaseAbstractApplicationBuilder", "WithClientVersion").
+api_none(csharp, "BaseAbstractApplicationBuilder", "WithDebugLoggingCallback").
+api_none(csharp, "BaseAbstractApplicationBuilder", "WithExperimentalFeatures").
+api_none(csharp, "BaseAbstractApplicationBuilder", "WithHttpClientFactory").
+api_none(csharp, "BaseAbstractApplicationBuilder", "WithLogging").
+api_none(csharp, "BaseApplicationOptions", "").
+api_none(csharp, "BrokerOptions", "").
+api_none(csharp, "CacheData", "").
+api_none(csharp, "CacheOptions", "").
+api_none(csharp, "CertificateOptions", "").
+api_none(csharp, "ClientSignedAssertion", "").
+api_none(csharp, "ConfidentialClientApplication", "GetAuthorizationRequestUrl").
+api_none(csharp, "ConfidentialClientApplication", "GetCertificate").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "Create").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithAzureRegion").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithCacheOptions").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithCacheSynchronization").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithCertificate").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithClientCapabilities").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithClientId").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithClientName").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithClientSecret").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithClientVersion").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithDebugLoggingCallback").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithExperimentalFeatures").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithHttpClientFactory").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithInstanceDiscovery").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithLegacyCacheCompatibility").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithLogging").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithRedirectUri").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithTelemetry").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithTelemetryClient").
+api_none(csharp, "ConfidentialClientApplicationBuilder", "WithTenantId").
+api_none(csharp, "ConfidentialClientApplicationBuilderExtensions", "OnBackgroundTokenRefreshCompleted").
+api_none(csharp, "ConfidentialClientApplicationBuilderExtensions", "OnCompletion").
+api_none(csharp, "ConfidentialClientApplicationBuilderExtensions", "OnMsalServiceFailure").
+api_none(csharp, "ConfidentialClientApplicationBuilderExtensions", "WithAppTokenProvider").
+api_none(csharp, "ConfidentialClientApplicationBuilderExtensions", "WithCertificate").
+api_none(csharp, "ConfidentialClientApplicationBuilderForResourceProviders", "WithCertificate").
+api_none(csharp, "ConfidentialClientApplicationOptions", "").
+api_none(csharp, "Credential", "").
+api_none(csharp, "Credential", "Current").
+api_none(csharp, "CredentialEvaluationContext", "").
+api_none(csharp, "EmbeddedWebViewOptions", "").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithAccount").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithCcsRoutingHint").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithClaims").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithCorrelationId").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithExtraScopesToConsent").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithLoginHint").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithPrompt").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithProofOfPossession").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithRedirectUri").
+api_none(csharp, "GetAuthorizationRequestUrlParameterBuilder", "WithSignedHttpRequestProofOfPossession").
+api_none(csharp, "IntuneAppProtectionPolicyRequiredException", "").
+api_none(csharp, "KerberosSupplementalTicket", "").
+api_none(csharp, "KerberosSupplementalTicket", "ToString").
+api_none(csharp, "KerberosSupplementalTicketManager", "GetKerberosTicketFromWindowsTicketCache").
+api_none(csharp, "KerberosSupplementalTicketManager", "GetKrbCred").
+api_none(csharp, "KerberosSupplementalTicketManager", "SaveToWindowsTicketCache").
+api_none(csharp, "KnownCloudMetadata", "GetByAuthorityHost").
+api_none(csharp, "MacMainThreadScheduler", "IsCurrentlyOnMainThread").
+api_none(csharp, "MacMainThreadScheduler", "IsRunning").
+api_none(csharp, "MacMainThreadScheduler", "Stop").
+api_none(csharp, "ManagedIdentityApplication", "AcquireTokenForManagedIdentity").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "Create").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithClientCapabilities").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithClientName").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithClientVersion").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithDebugLoggingCallback").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithExperimentalFeatures").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithExtraQueryParameters").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithHttpClientFactory").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithLogging").
+api_none(csharp, "ManagedIdentityApplicationBuilder", "WithTelemetryClient").
+api_none(csharp, "ManagedIdentityApplicationBuilderExtensions", "OnBackgroundTokenRefreshCompleted").
+api_none(csharp, "ManagedIdentityCapabilitiesOptions", "").
+api_none(csharp, "ManagedIdentityId", "WithUserAssignedClientId").
+api_none(csharp, "ManagedIdentityId", "WithUserAssignedObjectId").
+api_none(csharp, "ManagedIdentityId", "WithUserAssignedResourceId").
+api_none(csharp, "MsalAuthenticationExtension", "").
+api_none(csharp, "MsalCacheValidationData", "").
+api_none(csharp, "MsalClaimsChallengeException", "").
+api_none(csharp, "MsalClientException", "").
+api_none(csharp, "MsalException", "").
+api_none(csharp, "MsalManagedIdentityException", "").
+api_none(csharp, "MsalServiceException", "").
+api_none(csharp, "MsalThrottledServiceException", "").
+api_none(csharp, "MsalThrottledUiRequiredException", "").
+api_none(csharp, "MsalUiRequiredException", "").
+api_none(csharp, "OnBeforeTokenRequestData", "").
+api_none(csharp, "OsCapabilitiesExtensions", "GetCertificate").
+api_none(csharp, "OsCapabilitiesExtensions", "IsSystemWebViewAvailable").
+api_none(csharp, "PoPAuthenticationConfiguration", "").
+api_none(csharp, "PoPOptions", "").
+api_none(csharp, "Prompt", "Equals").
+api_none(csharp, "Prompt", "GetHashCode").
+api_none(csharp, "PublicClientApplication", "AcquireTokenByIntegratedWindowsAuth").
+api_none(csharp, "PublicClientApplicationBuilder", "Create").
+api_none(csharp, "PublicClientApplicationBuilder", "CreateWithApplicationOptions").
+api_none(csharp, "PublicClientApplicationBuilder", "WithBroker").
+api_none(csharp, "PublicClientApplicationBuilder", "WithCacheOptions").
+api_none(csharp, "PublicClientApplicationBuilder", "WithClientCapabilities").
+api_none(csharp, "PublicClientApplicationBuilder", "WithClientId").
+api_none(csharp, "PublicClientApplicationBuilder", "WithClientName").
+api_none(csharp, "PublicClientApplicationBuilder", "WithClientVersion").
+api_none(csharp, "PublicClientApplicationBuilder", "WithDebugLoggingCallback").
+api_none(csharp, "PublicClientApplicationBuilder", "WithDefaultRedirectUri").
+api_none(csharp, "PublicClientApplicationBuilder", "WithExperimentalFeatures").
+api_none(csharp, "PublicClientApplicationBuilder", "WithHttpClientFactory").
+api_none(csharp, "PublicClientApplicationBuilder", "WithInstanceDiscovery").
+api_none(csharp, "PublicClientApplicationBuilder", "WithIosKeychainSecurityGroup").
+api_none(csharp, "PublicClientApplicationBuilder", "WithKerberosTicketClaim").
+api_none(csharp, "PublicClientApplicationBuilder", "WithLegacyCacheCompatibility").
+api_none(csharp, "PublicClientApplicationBuilder", "WithLogging").
+api_none(csharp, "PublicClientApplicationBuilder", "WithMultiCloudSupport").
+api_none(csharp, "PublicClientApplicationBuilder", "WithParentActivityOrWindow").
+api_none(csharp, "PublicClientApplicationBuilder", "WithRedirectUri").
+api_none(csharp, "PublicClientApplicationBuilder", "WithTelemetry").
+api_none(csharp, "PublicClientApplicationBuilder", "WithTenantId").
+api_none(csharp, "PublicClientApplicationBuilder", "WithWindowsBrokerOptions").
+api_none(csharp, "PublicClientApplicationOptions", "").
+api_none(csharp, "RegionDetails", "").
+api_none(csharp, "SSHExtensions", "WithSSHCertificateAuthenticationScheme").
+api_none(csharp, "SystemWebViewOptions", "").
+api_none(csharp, "TelemetryData", "").
+api_none(csharp, "TokenCache", "").
+api_none(csharp, "TokenCache", "SetAfterAccess").
+api_none(csharp, "TokenCache", "SetAfterAccessAsync").
+api_none(csharp, "TokenCache", "SetBeforeAccess").
+api_none(csharp, "TokenCache", "SetBeforeAccessAsync").
+api_none(csharp, "TokenCache", "SetBeforeWrite").
+api_none(csharp, "TokenCache", "SetBeforeWriteAsync").
+api_none(csharp, "TokenCacheNotificationArgs", "").
+api_none(csharp, "TokenExchangeScope", "FromAudience").
+api_none(csharp, "WebBrowserBeforeNavigateEventArgs", "").
+api_none(csharp, "WebBrowserNavigateErrorEventArgs", "").
+api_none(csharp, "WindowsBrokerOptions", "").
+api_none(csharp, "WindowsFormsWebAuthenticationDialog", "").
+api_none(csharp, "WwwAuthenticateParameters", "").

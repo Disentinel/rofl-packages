@@ -1,0 +1,8 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "opentelemetry.instrumentation.http", "1.21.0", 1, 20261213).
+advisory(nuget, "opentelemetry.instrumentation.http", "GHSA-vh2m-22xx-q94f", moderate, "Sensitive query parameters logged by default in OpenTelemetry.Instrumentation http and AspNetCore").
+advisory_alias("GHSA-vh2m-22xx-q94f", "CVE-2024-32028").
+advisory_range("GHSA-vh2m-22xx-q94f", "opentelemetry.instrumentation.http", "0", "1.8.1").

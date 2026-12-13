@@ -1,0 +1,8 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "awssdk.core", "4.1.3.1", 1, 20261213).
+advisory(nuget, "awssdk.core", "GHSA-9cvc-h2w8-phrp", low, "AWS SDK for .NET V4 adopted defense in depth enhancement for region parameter value").
+advisory_alias("GHSA-9cvc-h2w8-phrp", "CVE-2026-22611").
+advisory_range("GHSA-9cvc-h2w8-phrp", "awssdk.core", "4.0.0", "4.0.3.3").

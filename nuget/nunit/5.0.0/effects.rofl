@@ -1,0 +1,637 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of nunit 5.0.0 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "AllItemsConstraint", "ToString", os_info).
+api_effect(csharp, "AndConstraint", "ToString", os_info).
+api_effect(csharp, "AnyOfConstraint", "ToString", os_info).
+api_effect(csharp, "AssignableFromConstraint", "ToString", os_info).
+api_effect(csharp, "AssignableToConstraint", "ToString", os_info).
+api_effect(csharp, "AttributeConstraint", "ToString", os_info).
+api_effect(csharp, "AttributeExistsConstraint", "ToString", os_info).
+api_effect(csharp, "BinaryConstraint", "ToString", os_info).
+api_effect(csharp, "CollectionConstraint", "ToString", os_info).
+api_effect(csharp, "CollectionEquivalentConstraint", "ToString", os_info).
+api_effect(csharp, "CollectionItemsEqualConstraint", "ToString", os_info).
+api_effect(csharp, "CollectionOrderedConstraint", "ToString", os_info).
+api_effect(csharp, "CollectionSubsetConstraint", "ToString", os_info).
+api_effect(csharp, "CollectionSupersetConstraint", "ToString", os_info).
+api_effect(csharp, "ComparisonConstraint", "ToString", os_info).
+api_effect(csharp, "CompositeWorkItem", "WaitForCompletion", clock).
+api_effect(csharp, "CompositeWorkItem", "WaitForCompletion", sleep).
+api_effect(csharp, "Constraint", "ToString", os_info).
+api_effect(csharp, "ContainsConstraint", "ToString", os_info).
+api_effect(csharp, "CountZeroConstraint", "ToString", os_info).
+api_effect(csharp, "CultureDetector", "", os_info).
+api_effect(csharp, "DefaultConstraint", "ToString", os_info).
+api_effect(csharp, "DelayedConstraint", "ToString", os_info).
+api_effect(csharp, "DictionaryContainsKeyConstraint", "ToString", os_info).
+api_effect(csharp, "DictionaryContainsKeyValuePairConstraint", "ToString", os_info).
+api_effect(csharp, "DictionaryContainsValueConstraint", "ToString", os_info).
+api_effect(csharp, "EmptyCollectionConstraint", "ToString", os_info).
+api_effect(csharp, "EmptyConstraint", "ToString", os_info).
+api_effect(csharp, "EmptyDirectoryConstraint", "ToString", os_info).
+api_effect(csharp, "EmptyGuidConstraint", "ToString", os_info).
+api_effect(csharp, "EmptyStringConstraint", "ToString", os_info).
+api_effect(csharp, "EndsWithConstraint", "ToString", os_info).
+api_effect(csharp, "EqualConstraint", "ToString", os_info).
+api_effect(csharp, "EqualDateTimeOffsetConstraint", "ToString", os_info).
+api_effect(csharp, "EqualDateTimeOffsetConstraintWithSameOffset", "ToString", os_info).
+api_effect(csharp, "EqualNumericConstraint", "ToString", os_info).
+api_effect(csharp, "EqualNumericWithoutUsingConstraint", "ToString", os_info).
+api_effect(csharp, "EqualStringConstraint", "ToString", os_info).
+api_effect(csharp, "EqualStringWithoutUsingConstraint", "ToString", os_info).
+api_effect(csharp, "EqualTimeBaseConstraint", "ToString", os_info).
+api_effect(csharp, "EqualTimeBasedConstraintWithTimeSpanTolerance", "ToString", os_info).
+api_effect(csharp, "EqualUsingConstraint", "ToString", os_info).
+api_effect(csharp, "EventQueue", "Enqueue", sleep).
+api_effect(csharp, "ExactCountConstraint", "ToString", os_info).
+api_effect(csharp, "ExactTypeConstraint", "ToString", os_info).
+api_effect(csharp, "ExceptionTypeConstraint", "ToString", os_info).
+api_effect(csharp, "FalseConstraint", "ToString", os_info).
+api_effect(csharp, "FileOrDirectoryExistsConstraint", "ApplyTo", disk_meta).
+api_effect(csharp, "FileOrDirectoryExistsConstraint", "ToString", os_info).
+api_effect(csharp, "GreaterThanConstraint", "ToString", os_info).
+api_effect(csharp, "GreaterThanOrEqualConstraint", "ToString", os_info).
+api_effect(csharp, "IndexerConstraint", "ToString", os_info).
+api_effect(csharp, "InstanceOfTypeConstraint", "ToString", os_info).
+api_effect(csharp, "InternalTraceWriter", "Flush", clock).
+api_effect(csharp, "InternalTraceWriter", "Flush", disk_write).
+api_effect(csharp, "InternalTraceWriter", "Flush", net_request).
+api_effect(csharp, "InternalTraceWriter", "Flush", os_info).
+api_effect(csharp, "InternalTraceWriter", "Flush", sleep).
+api_effect(csharp, "InternalTraceWriter", "Flush", stderr).
+api_effect(csharp, "InternalTraceWriter", "Flush", stdout).
+api_effect(csharp, "InternalTraceWriter", "Write", clock).
+api_effect(csharp, "InternalTraceWriter", "Write", disk_write).
+api_effect(csharp, "InternalTraceWriter", "Write", net_request).
+api_effect(csharp, "InternalTraceWriter", "Write", os_info).
+api_effect(csharp, "InternalTraceWriter", "Write", sleep).
+api_effect(csharp, "InternalTraceWriter", "Write", stderr).
+api_effect(csharp, "InternalTraceWriter", "Write", stdout).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", clock).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", disk_write).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", net_request).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", os_info).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", sleep).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", stderr).
+api_effect(csharp, "InternalTraceWriter", "WriteLine", stdout).
+api_effect(csharp, "LessThanConstraint", "ToString", os_info).
+api_effect(csharp, "LessThanOrEqualConstraint", "ToString", os_info).
+api_effect(csharp, "MaxTimeCommand", "", clock).
+api_effect(csharp, "MaxTimeCommand", "", sleep).
+api_effect(csharp, "MultipleOfConstraint", "ToString", os_info).
+api_effect(csharp, "NETFRAMEWORK", "UpdateContextFromEnvironment", os_info).
+api_effect(csharp, "NUnitTestAssemblyRunner", "WaitForCompletion", clock).
+api_effect(csharp, "NUnitTestAssemblyRunner", "WaitForCompletion", sleep).
+api_effect(csharp, "NaNConstraint", "ToString", os_info).
+api_effect(csharp, "NoItemConstraint", "ToString", os_info).
+api_effect(csharp, "NotConstraint", "ToString", os_info).
+api_effect(csharp, "NullConstraint", "ToString", os_info).
+api_effect(csharp, "OrConstraint", "ToString", os_info).
+api_effect(csharp, "PathConstraint", "ToString", os_info).
+api_effect(csharp, "PredicateConstraint", "ToString", os_info).
+api_effect(csharp, "PrefixConstraint", "ToString", os_info).
+api_effect(csharp, "PropertyConstraint", "ToString", os_info).
+api_effect(csharp, "PropertyExistsConstraint", "ToString", os_info).
+api_effect(csharp, "QueuingEventListener", "SendMessage", sleep).
+api_effect(csharp, "QueuingEventListener", "TestFinished", sleep).
+api_effect(csharp, "QueuingEventListener", "TestOutput", sleep).
+api_effect(csharp, "QueuingEventListener", "TestStarted", sleep).
+api_effect(csharp, "Randomizer", "CreateRandomizer", random).
+api_effect(csharp, "Randomizer", "GetRandomizer", random).
+api_effect(csharp, "RangeConstraint", "ToString", os_info).
+api_effect(csharp, "RegexConstraint", "ToString", os_info).
+api_effect(csharp, "SameAsConstraint", "ToString", os_info).
+api_effect(csharp, "SamePathConstraint", "ToString", os_info).
+api_effect(csharp, "SamePathOrUnderConstraint", "ToString", os_info).
+api_effect(csharp, "SimpleWorkItem", "WaitForCompletion", clock).
+api_effect(csharp, "SimpleWorkItem", "WaitForCompletion", sleep).
+api_effect(csharp, "SomeItemsConstraint", "ToString", os_info).
+api_effect(csharp, "StartsWithConstraint", "ToString", os_info).
+api_effect(csharp, "StringConstraint", "ToString", os_info).
+api_effect(csharp, "SubPathConstraint", "ToString", os_info).
+api_effect(csharp, "SubstringConstraint", "ToString", os_info).
+api_effect(csharp, "TestCaseResult", "RecordAssertion", sleep).
+api_effect(csharp, "TestCaseResult", "RecordTestCompletion", os_info).
+api_effect(csharp, "TestCaseResult", "RecordTestCompletion", sleep).
+api_effect(csharp, "TestCaseResult", "SetResult", sleep).
+api_effect(csharp, "TestContext", "Write", clock).
+api_effect(csharp, "TestContext", "Write", disk_write).
+api_effect(csharp, "TestContext", "Write", net_request).
+api_effect(csharp, "TestContext", "Write", os_info).
+api_effect(csharp, "TestContext", "Write", sleep).
+api_effect(csharp, "TestContext", "Write", stderr).
+api_effect(csharp, "TestContext", "Write", stdout).
+api_effect(csharp, "TestContext", "WriteLine", clock).
+api_effect(csharp, "TestContext", "WriteLine", disk_write).
+api_effect(csharp, "TestContext", "WriteLine", net_request).
+api_effect(csharp, "TestContext", "WriteLine", os_info).
+api_effect(csharp, "TestContext", "WriteLine", sleep).
+api_effect(csharp, "TestContext", "WriteLine", stderr).
+api_effect(csharp, "TestContext", "WriteLine", stdout).
+api_effect(csharp, "TestResult", "", os_info).
+api_effect(csharp, "TestResult", "RecordAssertion", sleep).
+api_effect(csharp, "TestResult", "RecordTestCompletion", os_info).
+api_effect(csharp, "TestResult", "RecordTestCompletion", sleep).
+api_effect(csharp, "TestResult", "SetResult", sleep).
+api_effect(csharp, "TestSuiteResult", "AddResult", sleep).
+api_effect(csharp, "TestSuiteResult", "RecordAssertion", sleep).
+api_effect(csharp, "TestSuiteResult", "RecordTestCompletion", os_info).
+api_effect(csharp, "TestSuiteResult", "RecordTestCompletion", sleep).
+api_effect(csharp, "TestSuiteResult", "SetResult", sleep).
+api_effect(csharp, "TextCapture", "Write", clock).
+api_effect(csharp, "TextCapture", "Write", disk_write).
+api_effect(csharp, "TextCapture", "Write", net_request).
+api_effect(csharp, "TextCapture", "Write", os_info).
+api_effect(csharp, "TextCapture", "Write", sleep).
+api_effect(csharp, "TextCapture", "Write", stderr).
+api_effect(csharp, "TextCapture", "Write", stdout).
+api_effect(csharp, "TextCapture", "WriteLine", clock).
+api_effect(csharp, "TextCapture", "WriteLine", disk_write).
+api_effect(csharp, "TextCapture", "WriteLine", net_request).
+api_effect(csharp, "TextCapture", "WriteLine", os_info).
+api_effect(csharp, "TextCapture", "WriteLine", sleep).
+api_effect(csharp, "TextCapture", "WriteLine", stderr).
+api_effect(csharp, "TextCapture", "WriteLine", stdout).
+api_effect(csharp, "TheoryResultCommand", "", sleep).
+api_effect(csharp, "ThrowsConstraint", "ToString", os_info).
+api_effect(csharp, "ThrowsExceptionConstraint", "ToString", os_info).
+api_effect(csharp, "ThrowsNothingConstraint", "ToString", os_info).
+api_effect(csharp, "TrueConstraint", "ToString", os_info).
+api_effect(csharp, "TypeConstraint", "ToString", os_info).
+api_effect(csharp, "UniqueItemsConstraint", "ToString", os_info).
+api_effect(csharp, "WhiteSpaceConstraint", "ToString", os_info).
+api_effect(csharp, "WorkItem", "WaitForCompletion", clock).
+api_effect(csharp, "WorkItem", "WaitForCompletion", sleep).
+api_effect(csharp, "XmlSerializableConstraint", "ToString", os_info).
+api_none(csharp, "AfterTestCommand", "").
+api_none(csharp, "AllItemsConstraint", "").
+api_none(csharp, "AllOperator", "").
+api_none(csharp, "AllOperator", "ApplyPrefix").
+api_none(csharp, "AndConstraint", "").
+api_none(csharp, "AndOperator", "").
+api_none(csharp, "AndOperator", "ApplyOperator").
+api_none(csharp, "AnyOfConstraint", "").
+api_none(csharp, "AnyOfConstraint", "Using").
+api_none(csharp, "AnyOfConstraint", "UsingPropertiesComparer").
+api_none(csharp, "AssemblyHelper", "GetAssemblyName").
+api_none(csharp, "AssemblyHelper", "GetAssemblyPath").
+api_none(csharp, "AssemblyHelper", "GetAssemblyPathFromCodeBase").
+api_none(csharp, "AssemblyHelper", "GetDirectoryName").
+api_none(csharp, "Assert", "").
+api_none(csharp, "Assert", "Charlie").
+api_none(csharp, "Assert", "EnterMultipleScope").
+api_none(csharp, "Assert", "Equals").
+api_none(csharp, "Assert", "Ignore").
+api_none(csharp, "Assert", "Inconclusive").
+api_none(csharp, "Assert", "MultipleAsync").
+api_none(csharp, "Assert", "Pass").
+api_none(csharp, "Assert", "ReferenceEquals").
+api_none(csharp, "AssertBase", "").
+api_none(csharp, "AssertionException", "").
+api_none(csharp, "AssertionResult", "").
+api_none(csharp, "AssertionResult", "Equals").
+api_none(csharp, "AssertionResult", "ToString").
+api_none(csharp, "AssignableFromConstraint", "").
+api_none(csharp, "AssignableToConstraint", "").
+api_none(csharp, "Assume", "").
+api_none(csharp, "Assume", "Equals").
+api_none(csharp, "Assume", "ReferenceEquals").
+api_none(csharp, "AttributeConstraint", "").
+api_none(csharp, "AttributeExistsConstraint", "").
+api_none(csharp, "AttributeOperator", "").
+api_none(csharp, "AuthorAttribute", "").
+api_none(csharp, "BeforeAndAfterTestCommand", "").
+api_none(csharp, "BeforeTestCommand", "").
+api_none(csharp, "BinaryOperator", "").
+api_none(csharp, "CategoryAttribute", "").
+api_none(csharp, "CollectionEquivalentConstraint", "").
+api_none(csharp, "CollectionEquivalentConstraint", "UsingPropertiesComparer").
+api_none(csharp, "CollectionEquivalentConstraintResult", "").
+api_none(csharp, "CollectionItemsEqualConstraint", "Using").
+api_none(csharp, "CollectionItemsEqualConstraint", "UsingPropertiesComparer").
+api_none(csharp, "CollectionOrderedConstraint", "").
+api_none(csharp, "CollectionOrderedConstraint", "By").
+api_none(csharp, "CollectionSubsetConstraint", "").
+api_none(csharp, "CollectionSubsetConstraint", "UsingPropertiesComparer").
+api_none(csharp, "CollectionSupersetConstraint", "").
+api_none(csharp, "CollectionSupersetConstraint", "UsingPropertiesComparer").
+api_none(csharp, "CollectionTallyResult", "").
+api_none(csharp, "CombinatorialAttribute", "").
+api_none(csharp, "CombinatorialStrategy", "").
+api_none(csharp, "ComparisonAdapter", "").
+api_none(csharp, "ComparisonAdapter", "For").
+api_none(csharp, "ComparisonConstraint", "Using").
+api_none(csharp, "CompositeWorkItem", "").
+api_none(csharp, "CompositeWorkItem", "InitializeContext").
+api_none(csharp, "ConstraintBuilder", "").
+api_none(csharp, "ConstraintExpression", "").
+api_none(csharp, "ConstraintOperator", "").
+api_none(csharp, "ConstraintResult", "").
+api_none(csharp, "ConstraintResult", "WriteAdditionalLinesTo").
+api_none(csharp, "Contains", "").
+api_none(csharp, "Contains", "Key").
+api_none(csharp, "Contains", "Substring").
+api_none(csharp, "Contains", "Value").
+api_none(csharp, "ContainsConstraint", "").
+api_none(csharp, "CountZeroConstraint", "").
+api_none(csharp, "CountZeroConstraint", "HasCountProperty").
+api_none(csharp, "CultureAttribute", "").
+api_none(csharp, "CultureAttribute", "IsCultureSupported").
+api_none(csharp, "CultureDetector", "IsCultureSupported").
+api_none(csharp, "DatapointProvider", "").
+api_none(csharp, "DefaultConstraint", "").
+api_none(csharp, "DefaultFloatingPointToleranceAttribute", "ApplyToContext").
+api_none(csharp, "DefaultSuiteBuilder", "").
+api_none(csharp, "DefaultTestAssemblyBuilder", "").
+api_none(csharp, "DefaultTestCaseBuilder", "").
+api_none(csharp, "DelayedConstraint", "").
+api_none(csharp, "DependsOnFixtureAttribute", "").
+api_none(csharp, "DependsOnTestAttribute", "").
+api_none(csharp, "DescriptionAttribute", "").
+api_none(csharp, "DictionaryContainsKeyConstraint", "").
+api_none(csharp, "DictionaryContainsKeyValuePairConstraint", "").
+api_none(csharp, "DictionaryContainsKeyValuePairConstraint", "Using").
+api_none(csharp, "DictionaryContainsKeyValuePairConstraint", "UsingPropertiesComparer").
+api_none(csharp, "DictionaryContainsValueConstraint", "").
+api_none(csharp, "DictionaryContainsValueConstraint", "UsingPropertiesComparer").
+api_none(csharp, "Does", "").
+api_none(csharp, "Does", "ContainKey").
+api_none(csharp, "Does", "ContainValue").
+api_none(csharp, "Does", "EndWith").
+api_none(csharp, "Does", "StartWith").
+api_none(csharp, "EmptyCollectionConstraint", "").
+api_none(csharp, "EmptyConstraint", "").
+api_none(csharp, "EmptyDirectoryConstraint", "").
+api_none(csharp, "EmptyGuidConstraint", "").
+api_none(csharp, "EmptyGuidConstraint", "ApplyTo").
+api_none(csharp, "EmptyStringConstraint", "").
+api_none(csharp, "EmptyStringConstraint", "Using").
+api_none(csharp, "EmptyTestCommand", "").
+api_none(csharp, "EmptyTestCommand", "Execute").
+api_none(csharp, "EndsWithConstraint", "").
+api_none(csharp, "EndsWithConstraint", "Using").
+api_none(csharp, "EqualConstraint", "Using").
+api_none(csharp, "EqualConstraint", "UsingPropertiesComparer").
+api_none(csharp, "EqualConstraint", "Within").
+api_none(csharp, "EqualConstraintResult", "WriteAdditionalLinesTo").
+api_none(csharp, "EqualDateTimeOffsetConstraint", "").
+api_none(csharp, "EqualDateTimeOffsetConstraintWithSameOffset", "").
+api_none(csharp, "EqualDateTimeOffsetConstraintWithSameOffset", "ApplyTo").
+api_none(csharp, "EqualNumericConstraint", "").
+api_none(csharp, "EqualNumericConstraint", "Within").
+api_none(csharp, "EqualNumericWithoutUsingConstraint", "").
+api_none(csharp, "EqualNumericWithoutUsingConstraint", "Within").
+api_none(csharp, "EqualStringConstraint", "").
+api_none(csharp, "EqualStringWithoutUsingConstraint", "").
+api_none(csharp, "EqualTimeBaseConstraint", "").
+api_none(csharp, "EqualTimeBasedConstraintWithNumericTolerance", "").
+api_none(csharp, "EqualTimeBasedConstraintWithTimeSpanTolerance", "").
+api_none(csharp, "EqualityAdapter", "").
+api_none(csharp, "EqualityAdapter", "CanCompare").
+api_none(csharp, "EqualityAdapter", "For").
+api_none(csharp, "Event", "").
+api_none(csharp, "EventListenerTextWriter", "").
+api_none(csharp, "EventPump", "").
+api_none(csharp, "EventQueue", "").
+api_none(csharp, "EventQueue", "Stop").
+api_none(csharp, "ExactCountOperator", "").
+api_none(csharp, "ExactTypeConstraint", "").
+api_none(csharp, "ExceptionTypeConstraint", "").
+api_none(csharp, "ExecutionHookAttribute", "AfterEverySetUpHook").
+api_none(csharp, "ExecutionHookAttribute", "AfterEveryTearDownHook").
+api_none(csharp, "ExecutionHookAttribute", "AfterTestActionAfterTestHook").
+api_none(csharp, "ExecutionHookAttribute", "AfterTestActionBeforeTestHook").
+api_none(csharp, "ExecutionHookAttribute", "AfterTestHook").
+api_none(csharp, "ExecutionHookAttribute", "BeforeEverySetUpHook").
+api_none(csharp, "ExecutionHookAttribute", "BeforeEveryTearDownHook").
+api_none(csharp, "ExecutionHookAttribute", "BeforeTestActionAfterTestHook").
+api_none(csharp, "ExecutionHookAttribute", "BeforeTestActionBeforeTestHook").
+api_none(csharp, "ExecutionHookAttribute", "BeforeTestHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "AfterEverySetUpHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "AfterEveryTearDownHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "AfterTestActionAfterTestHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "AfterTestActionBeforeTestHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "AfterTestHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "BeforeEverySetUpHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "BeforeEveryTearDownHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "BeforeTestActionAfterTestHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "BeforeTestActionBeforeTestHook").
+api_none(csharp, "ExecutionHookMethodsAttribute", "BeforeTestHook").
+api_none(csharp, "ExplicitAttribute", "").
+api_none(csharp, "FalseConstraint", "").
+api_none(csharp, "FileOrDirectoryExistsConstraint", "").
+api_none(csharp, "FixtureLifeCycleAttribute", "").
+api_none(csharp, "FixtureLifeCycleAttribute", "ApplyToTest").
+api_none(csharp, "FrameworkController", "InitializeLifetimeService").
+api_none(csharp, "GenericMethodHelper", "").
+api_none(csharp, "GreaterThanConstraint", "").
+api_none(csharp, "GreaterThanConstraint", "Using").
+api_none(csharp, "GreaterThanOrEqualConstraint", "").
+api_none(csharp, "GreaterThanOrEqualConstraint", "Using").
+api_none(csharp, "Has", "").
+api_none(csharp, "IgnoreAttribute", "").
+api_none(csharp, "IgnoreException", "").
+api_none(csharp, "IgnoredTestCaseData", "Create").
+api_none(csharp, "IgnoredTestCaseData", "Exists").
+api_none(csharp, "IgnoredTestCaseData", "Get").
+api_none(csharp, "InconclusiveException", "").
+api_none(csharp, "IndexerOperator", "").
+api_none(csharp, "InstanceOfTypeConstraint", "").
+api_none(csharp, "InsteadOperator", "").
+api_none(csharp, "InsteadOperator", "ApplyOperator").
+api_none(csharp, "InternalTrace", "GetLogger").
+api_none(csharp, "Interval", "").
+api_none(csharp, "InvalidDataSourceException", "").
+api_none(csharp, "InvalidTestFixtureException", "").
+api_none(csharp, "Is", "").
+api_none(csharp, "Is", "AnyOf").
+api_none(csharp, "Is", "AssignableFrom").
+api_none(csharp, "Is", "AssignableTo").
+api_none(csharp, "Is", "AtLeast").
+api_none(csharp, "Is", "AtMost").
+api_none(csharp, "Is", "EquivalentTo").
+api_none(csharp, "Is", "GreaterThan").
+api_none(csharp, "Is", "GreaterThanOrEqualTo").
+api_none(csharp, "Is", "InRange").
+api_none(csharp, "Is", "InstanceOf").
+api_none(csharp, "Is", "LessThan").
+api_none(csharp, "Is", "LessThanOrEqualTo").
+api_none(csharp, "Is", "MultipleOf").
+api_none(csharp, "Is", "SameAs").
+api_none(csharp, "Is", "SamePath").
+api_none(csharp, "Is", "SamePathOrUnder").
+api_none(csharp, "Is", "SubPathOf").
+api_none(csharp, "Is", "SubsetOf").
+api_none(csharp, "Is", "SupersetOf").
+api_none(csharp, "Is", "TypeOf").
+api_none(csharp, "ItemsConstraintExpression", "").
+api_none(csharp, "Iz", "").
+api_none(csharp, "Iz", "AnyOf").
+api_none(csharp, "Iz", "AssignableFrom").
+api_none(csharp, "Iz", "AssignableTo").
+api_none(csharp, "Iz", "AtLeast").
+api_none(csharp, "Iz", "AtMost").
+api_none(csharp, "Iz", "EquivalentTo").
+api_none(csharp, "Iz", "GreaterThan").
+api_none(csharp, "Iz", "GreaterThanOrEqualTo").
+api_none(csharp, "Iz", "InRange").
+api_none(csharp, "Iz", "InstanceOf").
+api_none(csharp, "Iz", "LessThan").
+api_none(csharp, "Iz", "LessThanOrEqualTo").
+api_none(csharp, "Iz", "MultipleOf").
+api_none(csharp, "Iz", "SameAs").
+api_none(csharp, "Iz", "SamePath").
+api_none(csharp, "Iz", "SamePathOrUnder").
+api_none(csharp, "Iz", "SubPathOf").
+api_none(csharp, "Iz", "SubsetOf").
+api_none(csharp, "Iz", "SupersetOf").
+api_none(csharp, "Iz", "TypeOf").
+api_none(csharp, "LessThanConstraint", "").
+api_none(csharp, "LessThanConstraint", "Using").
+api_none(csharp, "LessThanOrEqualConstraint", "").
+api_none(csharp, "LessThanOrEqualConstraint", "Using").
+api_none(csharp, "LevelOfParallelismAttribute", "").
+api_none(csharp, "Logger", "").
+api_none(csharp, "LongLivedMarshalByRefObject", "InitializeLifetimeService").
+api_none(csharp, "MainThreadWorkItemDispatcher", "").
+api_none(csharp, "MainThreadWorkItemDispatcher", "CancelRun").
+api_none(csharp, "MaxTimeAttribute", "").
+api_none(csharp, "MethodWrapper", "").
+api_none(csharp, "MethodWrapper", "GetGenericArguments").
+api_none(csharp, "MethodWrapper", "GetHashCode").
+api_none(csharp, "MethodWrapper", "GetParameters").
+api_none(csharp, "MethodWrapper", "MakeGenericMethod").
+api_none(csharp, "MethodWrapper", "ToString").
+api_none(csharp, "MultipleAssertException", "").
+api_none(csharp, "MultipleOfConstraint", "").
+api_none(csharp, "NETFRAMEWORK", "AddFormatter").
+api_none(csharp, "NETFRAMEWORK", "EstablishExecutionEnvironment").
+api_none(csharp, "NETFRAMEWORK", "IncrementAssertCount").
+api_none(csharp, "NETFRAMEWORK", "InitializeLifetimeService").
+api_none(csharp, "NUnitAttribute", "").
+api_none(csharp, "NUnitEqualityComparer", "").
+api_none(csharp, "NUnitException", "").
+api_none(csharp, "NUnitString", "").
+api_none(csharp, "NUnitString", "ToString").
+api_none(csharp, "NUnitTestAssemblyRunner", "").
+api_none(csharp, "NUnitTestCaseBuilder", "").
+api_none(csharp, "NUnitTestFixtureBuilder", "").
+api_none(csharp, "NaNConstraint", "").
+api_none(csharp, "NaNConstraint", "ApplyTo").
+api_none(csharp, "NamespaceTreeBuilder", "").
+api_none(csharp, "NetPlatformAttribute", "").
+api_none(csharp, "NoItemConstraint", "").
+api_none(csharp, "NonParallelizableAttribute", "").
+api_none(csharp, "NonParallelizableAttribute", "ApplyToContext").
+api_none(csharp, "NoneOperator", "").
+api_none(csharp, "NoneOperator", "ApplyPrefix").
+api_none(csharp, "NotConstraint", "").
+api_none(csharp, "NotOperator", "").
+api_none(csharp, "NotOperator", "ApplyPrefix").
+api_none(csharp, "NullConstraint", "").
+api_none(csharp, "NullConstraint", "ApplyTo").
+api_none(csharp, "OneTimeSetUpCommand", "").
+api_none(csharp, "OneTimeTearDownCommand", "").
+api_none(csharp, "OrConstraint", "").
+api_none(csharp, "OrOperator", "").
+api_none(csharp, "OrOperator", "ApplyOperator").
+api_none(csharp, "OrderAttribute", "").
+api_none(csharp, "PairwiseAttribute", "").
+api_none(csharp, "PairwiseStrategy", "").
+api_none(csharp, "PairwiseStrategy", "GetTestCases").
+api_none(csharp, "ParallelizableAttribute", "ApplyToContext").
+api_none(csharp, "ParameterDataProvider", "").
+api_none(csharp, "ParameterDataSourceProvider", "").
+api_none(csharp, "ParameterWrapper", "").
+api_none(csharp, "PathConstraint", "Using").
+api_none(csharp, "PlatformAttribute", "").
+api_none(csharp, "PlatformHelper", "").
+api_none(csharp, "PredicateConstraint", "").
+api_none(csharp, "PrefixOperator", "").
+api_none(csharp, "ProgressTraceListener", "").
+api_none(csharp, "PropOperator", "").
+api_none(csharp, "PropertiesComparerConfiguration", "").
+api_none(csharp, "PropertiesComparerConfiguration", "AllowDifferentTypes").
+api_none(csharp, "PropertiesComparerConfiguration", "CompareOnlyCommonProperties").
+api_none(csharp, "PropertiesComparerConfiguration", "WithMaximumGraphDepth").
+api_none(csharp, "PropertiesComparerConfigurationUntyped", "").
+api_none(csharp, "PropertiesComparerConfigurationUntyped", "AllowDifferentTypes").
+api_none(csharp, "PropertiesComparerConfigurationUntyped", "CompareOnlyCommonProperties").
+api_none(csharp, "PropertiesComparerConfigurationUntyped", "Excluding").
+api_none(csharp, "PropertiesComparerConfigurationUntyped", "Using").
+api_none(csharp, "PropertiesComparerConfigurationUntyped", "WithMaximumGraphDepth").
+api_none(csharp, "PropertyBag", "").
+api_none(csharp, "PropertyBag", "ContainsKey").
+api_none(csharp, "PropertyBag", "Get").
+api_none(csharp, "PropertyBag", "Set").
+api_none(csharp, "PropertyBag", "TryGet").
+api_none(csharp, "PropertyConstraint", "").
+api_none(csharp, "PropertyExistsConstraint", "").
+api_none(csharp, "QueuingEventListener", "").
+api_none(csharp, "RandomAttribute", "").
+api_none(csharp, "Randomizer", "").
+api_none(csharp, "Randomizer", "NextBool").
+api_none(csharp, "Randomizer", "NextDouble").
+api_none(csharp, "Randomizer", "NextFloat").
+api_none(csharp, "RangeAttribute", "").
+api_none(csharp, "RangeAttribute", "ToString").
+api_none(csharp, "RangeConstraint", "").
+api_none(csharp, "RangeConstraint", "Using").
+api_none(csharp, "Reflect", "HasMethodWithAttribute").
+api_none(csharp, "RepeatAttribute", "").
+api_none(csharp, "RepeatAttribute", "Wrap").
+api_none(csharp, "ResolvableConstraintExpression", "").
+api_none(csharp, "ResultState", "").
+api_none(csharp, "ResultState", "Equals").
+api_none(csharp, "ResultState", "Matches").
+api_none(csharp, "ResultState", "WithSite").
+api_none(csharp, "ResultStateException", "").
+api_none(csharp, "RetryAttribute", "").
+api_none(csharp, "RetryAttribute", "Wrap").
+api_none(csharp, "ReusableConstraint", "Resolve").
+api_none(csharp, "RuntimeFramework", "Supports").
+api_none(csharp, "SafeIndirectSynchronizationContext", "Create").
+api_none(csharp, "SafeSynchronizationContext", "Create").
+api_none(csharp, "SameAsConstraint", "").
+api_none(csharp, "SamePathConstraint", "").
+api_none(csharp, "SamePathConstraint", "Using").
+api_none(csharp, "SamePathOrUnderConstraint", "").
+api_none(csharp, "SamePathOrUnderConstraint", "Using").
+api_none(csharp, "SelfResolvingOperator", "").
+api_none(csharp, "SequentialAttribute", "").
+api_none(csharp, "SequentialStrategy", "").
+api_none(csharp, "SetCultureAttribute", "").
+api_none(csharp, "SetUICultureAttribute", "").
+api_none(csharp, "SetUpTearDownCommand", "").
+api_none(csharp, "SetUpTearDownItem", "").
+api_none(csharp, "SimpleWorkItem", "Cancel").
+api_none(csharp, "SimpleWorkItem", "InitializeContext").
+api_none(csharp, "SimpleWorkItemDispatcher", "").
+api_none(csharp, "SingleThreadedAttribute", "ApplyToContext").
+api_none(csharp, "SkipCommand", "").
+api_none(csharp, "SomeItemsConstraint", "").
+api_none(csharp, "SomeItemsConstraint", "Using").
+api_none(csharp, "SomeItemsConstraint", "UsingPropertiesComparer").
+api_none(csharp, "SomeOperator", "").
+api_none(csharp, "SomeOperator", "ApplyPrefix").
+api_none(csharp, "StartsWithConstraint", "").
+api_none(csharp, "StartsWithConstraint", "Using").
+api_none(csharp, "StaticMethodValidator", "").
+api_none(csharp, "StaticMethodValidator", "Validate").
+api_none(csharp, "StringConstraint", "Using").
+api_none(csharp, "SubPathConstraint", "").
+api_none(csharp, "SubPathConstraint", "Using").
+api_none(csharp, "SubstringConstraint", "").
+api_none(csharp, "SuccessException", "").
+api_none(csharp, "TNode", "InsertChildNode").
+api_none(csharp, "TNode", "SelectNodes").
+api_none(csharp, "TNode", "SelectSingleNode").
+api_none(csharp, "TestActionAttribute", "AfterTest").
+api_none(csharp, "TestActionAttribute", "BeforeTest").
+api_none(csharp, "TestActionItem", "").
+api_none(csharp, "TestAttachment", "").
+api_none(csharp, "TestCaseAttribute", "").
+api_none(csharp, "TestCaseData", "").
+api_none(csharp, "TestCaseData", "Create").
+api_none(csharp, "TestCaseData", "Exists").
+api_none(csharp, "TestCaseData", "Get").
+api_none(csharp, "TestCaseDataBase", "Exists").
+api_none(csharp, "TestCaseDataBase", "Get").
+api_none(csharp, "TestCaseDataWithReturn", "").
+api_none(csharp, "TestCaseDataWithReturn", "Exists").
+api_none(csharp, "TestCaseDataWithReturn", "Get").
+api_none(csharp, "TestCaseDataWithReturnBase", "Exists").
+api_none(csharp, "TestCaseDataWithReturnBase", "Get").
+api_none(csharp, "TestCaseParameters", "").
+api_none(csharp, "TestCaseParameters", "Exists").
+api_none(csharp, "TestCaseParameters", "Get").
+api_none(csharp, "TestCaseResult", "").
+api_none(csharp, "TestCaseResult", "Clone").
+api_none(csharp, "TestCaseResult", "InitializeLifetimeService").
+api_none(csharp, "TestCaseSourceAttribute", "").
+api_none(csharp, "TestCaseTimeoutException", "").
+api_none(csharp, "TestCommand", "").
+api_none(csharp, "TestContext", "").
+api_none(csharp, "TestFilter", "").
+api_none(csharp, "TestFinishedEvent", "").
+api_none(csharp, "TestFixtureAttribute", "GetFixtureData").
+api_none(csharp, "TestFixtureData", "").
+api_none(csharp, "TestFixtureData", "Exists").
+api_none(csharp, "TestFixtureData", "Get").
+api_none(csharp, "TestFixtureData", "SetArgDisplayNames").
+api_none(csharp, "TestFixtureParameters", "").
+api_none(csharp, "TestFixtureParameters", "Exists").
+api_none(csharp, "TestFixtureParameters", "Get").
+api_none(csharp, "TestFixtureSourceAttribute", "").
+api_none(csharp, "TestListener", "SendMessage").
+api_none(csharp, "TestListener", "TestFinished").
+api_none(csharp, "TestListener", "TestOutput").
+api_none(csharp, "TestListener", "TestStarted").
+api_none(csharp, "TestMessage", "").
+api_none(csharp, "TestMessage", "ToString").
+api_none(csharp, "TestMessageEvent", "").
+api_none(csharp, "TestMethodCommand", "").
+api_none(csharp, "TestNameGenerator", "").
+api_none(csharp, "TestOfAttribute", "").
+api_none(csharp, "TestOutput", "").
+api_none(csharp, "TestOutput", "ToString").
+api_none(csharp, "TestOutputEvent", "").
+api_none(csharp, "TestParameters", "Exists").
+api_none(csharp, "TestParameters", "Get").
+api_none(csharp, "TestProgressReporter", "").
+api_none(csharp, "TestResult", "InitializeLifetimeService").
+api_none(csharp, "TestStartedEvent", "").
+api_none(csharp, "TestSuiteResult", "").
+api_none(csharp, "TestSuiteResult", "Clone").
+api_none(csharp, "TestSuiteResult", "InitializeLifetimeService").
+api_none(csharp, "TestWorker", "").
+api_none(csharp, "TestWorker", "Cancel").
+api_none(csharp, "TextCapture", "").
+api_none(csharp, "TheoryAttribute", "").
+api_none(csharp, "ThreadUtility", "Abort").
+api_none(csharp, "ThreadUtility", "Delay").
+api_none(csharp, "ThreadUtility", "GetCurrentThreadPrincipal").
+api_none(csharp, "ThreadUtility", "SetCurrentThreadPrincipal").
+api_none(csharp, "Throws", "").
+api_none(csharp, "ThrowsConstraint", "").
+api_none(csharp, "ThrowsExceptionConstraint", "").
+api_none(csharp, "ThrowsNothingConstraint", "").
+api_none(csharp, "ThrowsOperator", "").
+api_none(csharp, "TimeoutAttribute", "").
+api_none(csharp, "Tolerance", "").
+api_none(csharp, "Tolerance", "ToString").
+api_none(csharp, "TrueConstraint", "").
+api_none(csharp, "TypeHelper", "FindPrimaryEnumerableInterfaceGenericTypeArgument").
+api_none(csharp, "TypeHelper", "IsNumeric").
+api_none(csharp, "TypeNameDifferenceResolver", "").
+api_none(csharp, "TypeNameDifferenceResolver", "GetGenericTypeName").
+api_none(csharp, "TypeNameDifferenceResolver", "IsTypeGeneric").
+api_none(csharp, "TypeWrapper", "").
+api_none(csharp, "TypeWrapper", "GetConstructor").
+api_none(csharp, "TypeWrapper", "GetGenericTypeDefinition").
+api_none(csharp, "TypeWrapper", "GetMethods").
+api_none(csharp, "TypeWrapper", "HasConstructor").
+api_none(csharp, "TypeWrapper", "HasMethodWithAttribute").
+api_none(csharp, "TypeWrapper", "IsType").
+api_none(csharp, "TypeWrapper", "MakeGenericType").
+api_none(csharp, "TypeWrapper", "ToString").
+api_none(csharp, "UniqueItemsConstraint", "").
+api_none(csharp, "UniqueItemsConstraint", "Using").
+api_none(csharp, "UniqueItemsConstraint", "UsingPropertiesComparer").
+api_none(csharp, "ValueSourceAttribute", "").
+api_none(csharp, "ValuesAttribute", "").
+api_none(csharp, "Warn", "").
+api_none(csharp, "Warn", "Equals").
+api_none(csharp, "Warn", "ReferenceEquals").
+api_none(csharp, "WhiteSpaceConstraint", "").
+api_none(csharp, "WhiteSpaceConstraint", "Using").
+api_none(csharp, "WithOperator", "").
+api_none(csharp, "WithOperator", "ApplyPrefix").
+api_none(csharp, "WorkItem", "Cancel").
+api_none(csharp, "WorkItem", "InitializeContext").
+api_none(csharp, "WorkItemQueue", "").
+api_none(csharp, "WorkShift", "").
+api_none(csharp, "XmlSerializableConstraint", "").

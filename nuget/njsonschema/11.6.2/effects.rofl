@@ -1,0 +1,97 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of njsonschema 11.6.2 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "Base64FormatValidator", "IsValid", os_info).
+api_effect(csharp, "ByteFormatValidator", "IsValid", os_info).
+api_effect(csharp, "DateFormatValidator", "IsValid", clock).
+api_effect(csharp, "DateFormatValidator", "IsValid", os_info).
+api_effect(csharp, "DateTimeFormatValidator", "IsValid", clock).
+api_effect(csharp, "DateTimeFormatValidator", "IsValid", os_info).
+api_effect(csharp, "DynamicApis", "HandleSubdirectoryRelativeReferences", disk_meta).
+api_effect(csharp, "DynamicApis", "HandleSubdirectoryRelativeReferences", disk_read).
+api_effect(csharp, "EmailFormatValidator", "IsValid", os_info).
+api_effect(csharp, "HostnameFormatValidator", "IsValid", os_info).
+api_effect(csharp, "IpV4FormatValidator", "IsValid", os_info).
+api_effect(csharp, "IpV6FormatValidator", "IsValid", os_info).
+api_effect(csharp, "JsonReferenceResolver", "AddDocumentReference", disk_meta).
+api_effect(csharp, "JsonReferenceResolver", "ResolveFilePath", os_info).
+api_effect(csharp, "TimeFormatValidator", "IsValid", clock).
+api_effect(csharp, "TimeFormatValidator", "IsValid", os_info).
+api_effect(csharp, "TimeSpanFormatValidator", "IsValid", os_info).
+api_effect(csharp, "UriFormatValidator", "IsValid", os_info).
+api_none(csharp, "AsyncJsonSchemaVisitorBase", "").
+api_none(csharp, "Base64FormatValidator", "").
+api_none(csharp, "ByteFormatValidator", "").
+api_none(csharp, "ChildSchemaValidationError", "").
+api_none(csharp, "CompilerFeatureRequiredAttribute", "").
+api_none(csharp, "ConversionUtilities", "").
+api_none(csharp, "ConversionUtilities", "Singularize").
+api_none(csharp, "DateFormatValidator", "").
+api_none(csharp, "DateTimeFormatValidator", "").
+api_none(csharp, "DefaultSchemaNameGenerator", "").
+api_none(csharp, "DefaultTypeNameGenerator", "").
+api_none(csharp, "DiscriminatorSchemaProcessor", "").
+api_none(csharp, "DiscriminatorSchemaProcessor", "Process").
+api_none(csharp, "EmailFormatValidator", "").
+api_none(csharp, "GuidFormatValidator", "").
+api_none(csharp, "GuidFormatValidator", "IsValid").
+api_none(csharp, "HostnameFormatValidator", "").
+api_none(csharp, "IpV4FormatValidator", "").
+api_none(csharp, "IpV6FormatValidator", "").
+api_none(csharp, "JsonExtensionObject", "").
+api_none(csharp, "JsonInheritanceAttribute", "").
+api_none(csharp, "JsonInheritanceConverterAttribute", "").
+api_none(csharp, "JsonReferenceBase", "").
+api_none(csharp, "JsonReferenceExtensions", "FindParentDocument").
+api_none(csharp, "JsonReferenceResolver", "").
+api_none(csharp, "JsonReferenceResolver", "CreateJsonReferenceResolverFactory").
+api_none(csharp, "JsonSchema", "CreateJsonSerializerContractResolver").
+api_none(csharp, "JsonSchema", "FindParentDocument").
+api_none(csharp, "JsonSchema", "InheritsSchema").
+api_none(csharp, "JsonSchemaAppender", "").
+api_none(csharp, "JsonSchemaGenerator", "").
+api_none(csharp, "JsonSchemaGenerator", "GetTypeProperties").
+api_none(csharp, "JsonSchemaGenerator", "IsAbstractProperty").
+api_none(csharp, "JsonSchemaGeneratorSettings", "").
+api_none(csharp, "JsonSchemaProperty", "").
+api_none(csharp, "JsonSchemaProperty", "CreateJsonSerializerContractResolver").
+api_none(csharp, "JsonSchemaProperty", "FindParentDocument").
+api_none(csharp, "JsonSchemaProperty", "InheritsSchema").
+api_none(csharp, "JsonSchemaResolver", "").
+api_none(csharp, "JsonSchemaResolver", "GetSchema").
+api_none(csharp, "JsonSchemaResolver", "HasSchema").
+api_none(csharp, "JsonSchemaSerialization", "").
+api_none(csharp, "JsonSchemaValidatorSettings", "").
+api_none(csharp, "JsonSchemaValidatorSettings", "AddCustomFormatValidator").
+api_none(csharp, "JsonSchemaVisitorBase", "").
+api_none(csharp, "JsonTypeDescription", "ApplyType").
+api_none(csharp, "JsonTypeDescription", "Create").
+api_none(csharp, "JsonTypeDescription", "CreateForDictionary").
+api_none(csharp, "JsonTypeDescription", "CreateForEnumeration").
+api_none(csharp, "JsonTypeDescription", "RequiresSchemaReference").
+api_none(csharp, "JsonXmlObject", "").
+api_none(csharp, "MultiTypeValidationError", "").
+api_none(csharp, "ObjectTypeMapper", "").
+api_none(csharp, "OpenApiDiscriminator", "").
+api_none(csharp, "PrimitiveTypeMapper", "").
+api_none(csharp, "PrimitiveTypeMapper", "GenerateSchema").
+api_none(csharp, "PropertyRenameAndIgnoreSerializerContractResolver", "").
+api_none(csharp, "PropertyRenameAndIgnoreSerializerContractResolver", "RenameProperty").
+api_none(csharp, "ReflectionServiceBase", "").
+api_none(csharp, "SampleJsonDataGenerator", "").
+api_none(csharp, "SampleJsonDataGeneratorSettings", "").
+api_none(csharp, "SampleJsonSchemaGenerator", "").
+api_none(csharp, "SampleJsonSchemaGeneratorSettings", "").
+api_none(csharp, "SchemaProcessorContext", "").
+api_none(csharp, "SystemTextJsonReflectionService", "").
+api_none(csharp, "SystemTextJsonSchemaGeneratorSettings", "").
+api_none(csharp, "TimeFormatValidator", "").
+api_none(csharp, "TimeSpanFormatValidator", "").
+api_none(csharp, "TypeMapperContext", "").
+api_none(csharp, "UriFormatValidator", "").
+api_none(csharp, "UuidFormatValidator", "").
+api_none(csharp, "UuidFormatValidator", "IsValid").
+api_none(csharp, "ValidationError", "ToString").
+api_none(csharp, "XmlObjectExtension", "GenerateXmlObjectForArrayType").

@@ -1,0 +1,54 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of serilog 4.4.2 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", clock).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", disk_write).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", net_request).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", os_info).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", sleep).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", stderr).
+api_effect(csharp, "JsonValueFormatter", "WriteQuotedJsonString", stdout).
+api_none(csharp, "Alignment", "").
+api_none(csharp, "BatchingOptions", "").
+api_none(csharp, "JsonFormatter", "").
+api_none(csharp, "JsonValueFormatter", "").
+api_none(csharp, "LogContext", "Clone").
+api_none(csharp, "LogContext", "Reset").
+api_none(csharp, "LogContext", "Suspend").
+api_none(csharp, "LogEvent", "RemovePropertyIfPresent").
+api_none(csharp, "LogEventProperty", "IsValidName").
+api_none(csharp, "LogEventPropertyValueRewriter", "").
+api_none(csharp, "LogEventPropertyValueVisitor", "").
+api_none(csharp, "Logger", "IsEnabled").
+api_none(csharp, "LoggerConfiguration", "").
+api_none(csharp, "LoggerDestructuringConfiguration", "AsDictionary").
+api_none(csharp, "LoggerDestructuringConfiguration", "ToMaximumCollectionCount").
+api_none(csharp, "LoggerDestructuringConfiguration", "ToMaximumDepth").
+api_none(csharp, "LoggerDestructuringConfiguration", "ToMaximumStringLength").
+api_none(csharp, "LoggerMinimumLevelConfiguration", "Debug").
+api_none(csharp, "LoggerMinimumLevelConfiguration", "Error").
+api_none(csharp, "LoggerMinimumLevelConfiguration", "Fatal").
+api_none(csharp, "LoggerMinimumLevelConfiguration", "Information").
+api_none(csharp, "LoggerMinimumLevelConfiguration", "Is").
+api_none(csharp, "LoggerMinimumLevelConfiguration", "Verbose").
+api_none(csharp, "LoggerMinimumLevelConfiguration", "Warning").
+api_none(csharp, "LoggingFailedException", "").
+api_none(csharp, "LoggingLevelSwitch", "").
+api_none(csharp, "LoggingLevelSwitchChangedEventArgs", "").
+api_none(csharp, "MessageTemplate", "ToString").
+api_none(csharp, "MessageTemplateFormatMethodAttribute", "").
+api_none(csharp, "MessageTemplateParser", "").
+api_none(csharp, "MessageTemplateToken", "").
+api_none(csharp, "PropertyToken", "Equals").
+api_none(csharp, "PropertyToken", "GetHashCode").
+api_none(csharp, "PropertyToken", "ToString").
+api_none(csharp, "PropertyToken", "TryGetPositionalValue").
+api_none(csharp, "ScalarValue", "").
+api_none(csharp, "ScalarValue", "Equals").
+api_none(csharp, "ScalarValue", "GetHashCode").
+api_none(csharp, "SelfLog", "Disable").
+api_none(csharp, "TextToken", "Equals").
+api_none(csharp, "TextToken", "GetHashCode").
+api_none(csharp, "TextToken", "ToString").

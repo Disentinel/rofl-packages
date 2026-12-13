@@ -1,0 +1,87 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read azure.storage.queues 12.28.2:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "azure.storage.queues", "12.28.2", "https://github.com/Azure/azure-sdk-for-net fd3ac0bcb684a2d2ba153a5b0f237145240d46ab nuspec sdk/storage/Azure.Storage.Queues/src/Azure.Storage.Queues.csproj", 52, 34, 20261213).
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues", "AzureStorageQueuesContext").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues", "QueueClient").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues", "QueueClientOptions").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues", "QueueClientSettings").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues", "QueueMessageDecodingFailedEventArgs").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues", "QueueUriBuilder").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "PeekedMessage").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueAccessPolicy").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueAnalyticsLogging").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueAudience").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueCorsRule").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueErrorCode").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueGeoReplication").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueGetUserDelegationKeyOptions").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueItem").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueMessage").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueMetrics").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueProperties").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueRetentionPolicy").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueServiceProperties").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueServiceStatistics").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueueSignedIdentifier").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "QueuesModelFactory").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "SendReceipt").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "UpdateReceipt").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Models", "UserDelegationKey").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Specialized", "ClientSideDecryptionFailureEventArgs").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Specialized", "QueueClientSideEncryptionOptions").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Queues/Specialized", "SpecializedQueueClientOptions").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Sas", "QueueSasBuilder").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Azure/Storage/Sas", "QueueSasQueryParameters").
+pkg_type(nuget, "azure.storage.queues", "12.28.2", "Microsoft/Extensions/Azure", "QueueClientBuilderExtensions").
+pkg_depends(nuget, "azure.storage.queues", "12.28.2", "azure.core").
+pkg_depends(nuget, "azure.storage.queues", "12.28.2", "azure.storage.common").
+pkg_derived_with(nuget, "azure.storage.queues", "12.28.2", "azure.core/1.65.0/effects.rofl").
+pkg_derived_with(nuget, "azure.storage.queues", "12.28.2", "azure.storage.common/12.29.1/effects.rofl").
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "AppendProperties", "", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "BinaryData", "", 2).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "Errors", "ArgumentNull", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "Errors", "VersionNotSupported", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "Initialize", "", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "QueueServiceClient", "", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "SasExtensions", "ComputeHMACSHA256", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "SasExtensions", "ValidateAndSanitizeRawPermissions", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "SasQueryParametersInternals", "Create", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "StorageSharedKeyCredentialInternals", "ComputeSasSignature", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "Uri", "GetAccountNameFromHost", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "Uri", "GetPath", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "Uri", "IsHostIPEndPointStyle", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "UriQueryParamsCollection", "", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "UriQueryParamsCollection", "ContainsKey", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "UriQueryParamsCollection", "ToString", 1).
+pkg_open_at(nuget, "azure.storage.queues", "12.28.2", "UserDelegationKeyProperties", "AppendProperties", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Generated/Models/AzureStorageQueuesContext.cs:38", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Generated/QueueClientSettings.cs:17", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Models/QueueAudience.cs:67", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueClientBuilderExtensions.cs:26", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueClientBuilderExtensions.cs:35", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueClientBuilderExtensions.cs:46", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueClientBuilderExtensions.cs:56", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueClientBuilderExtensions.cs:65", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueClientBuilderExtensions.cs:76", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueUriBuilder.cs:165", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueUriBuilder.cs:185", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueUriBuilder.cs:200", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Sas/QueueSasBuilder.cs:429", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Sas/QueueSasBuilder.cs:437", 1).
+pkg_unplaced_at(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Sas/QueueSasBuilder.cs:444", 1).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Models/QueuesModelFactory.cs:QueuesModelFactory.PeekedMessage", 1).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Models/QueuesModelFactory.cs:QueuesModelFactory.QueueMessage", 2).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueClientOptions.cs:QueueClientOptions.AddHeadersAndQueryParameters", 1).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/QueueUriBuilder.cs:QueueUriBuilder.BuildUri", 2).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Sas/QueueSasBuilder.cs:QueueSasBuilder.EnsureState", 1).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Sas/QueueSasBuilder.cs:QueueSasBuilder.SetPermissions", 2).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Sas/QueueSasBuilder.cs:QueueSasBuilder.ToSasQueryParameters", 1).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Sas/QueueSasBuilder.cs:QueueSasBuilder.ToStringToSign", 1).
+pkg_via(nuget, "azure.storage.queues", "12.28.2", "sdk/storage/Azure.Storage.Queues/src/Sas/QueueSasQueryParameters.cs:QueueSasQueryParameters.QueueSasQueryParameters", 2).

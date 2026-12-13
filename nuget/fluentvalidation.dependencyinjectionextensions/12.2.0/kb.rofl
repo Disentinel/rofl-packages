@@ -1,0 +1,19 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read fluentvalidation.dependencyinjectionextensions 12.2.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "https://github.com/JeremySkinner/fluentvalidation 299ef377bde844af7d28b7aa21786a6853f930e3 nuspec src/FluentValidation.DependencyInjectionExtensions/FluentValidation.DependencyInjectionExtensions.csproj", 5, 1, 20261213).
+pkg_type(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "FluentValidation", "ServiceCollectionExtensions").
+pkg_type(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "FluentValidation", "ServiceProviderValidatorFactory").
+pkg_depends(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "fluentvalidation").
+pkg_depends(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "microsoft.extensions.dependencyinjection.abstractions").
+pkg_derived_with(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "fluentvalidation/12.2.0/effects.rofl").
+pkg_open_at(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "AssemblyScanner.FindValidatorsInAssembly", "ForEach", 1).
+pkg_open_at(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "IServiceProvider", "GetService", 1).
+pkg_via(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "src/FluentValidation.DependencyInjectionExtensions/ServiceCollectionExtensions.cs:ServiceCollectionExtensions.AddScanResult", 1).
+pkg_via(nuget, "fluentvalidation.dependencyinjectionextensions", "12.2.0", "src/FluentValidation.DependencyInjectionExtensions/ServiceCollectionExtensions.cs:ServiceCollectionExtensions.AddValidatorsFromAssembly", 2).

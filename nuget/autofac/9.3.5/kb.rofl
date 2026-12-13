@@ -1,0 +1,464 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read autofac 9.3.5:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "autofac", "9.3.5", "https://github.com/autofac/Autofac 70f8a1484bfca99701df86c7fee5b74034949563 nuspec src/Autofac/Autofac.csproj", 402, 151, 20261213).
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ContainerBuilder").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ContainerExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "Module").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ModuleRegistrationExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "NamedParameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ParameterExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "PipelineBuilderExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "PositionalParameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "RegistrationExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ResolutionExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ResolutionValueExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ResolveRequest").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ScanningFilterExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ServiceKeyAttribute").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "ServiceMiddlewareRegistrationExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "SourceRegistrationExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "TypeExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac", "TypedParameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "ConcreteReflectionActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "DeferredCallback").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "DynamicRegistrationStyle").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "MetadataConfiguration").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "ReflectionActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "RegistrationBuilder").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "RegistrationData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "RegistrationExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "SimpleActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Builder", "SingleRegistrationStyle").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ActivatedEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ActivatingEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ComponentRegisteredEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ComponentRegistrationExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ConstantParameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "Container").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "DefaultPropertySelector").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "DelegatePropertySelector").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "DependencyResolutionException").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ImplicitRegistrationSource").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "KeyedService").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "NamedPropertyParameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "Parameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "PreparingEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ReflectionCacheSet").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "RegistrationSourceAddedEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ResolvedParameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "Service").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "ServiceRegistration").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "TypedService").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core", "UniqueService").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators", "InstanceActivator").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Delegate", "DelegateActivator").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/ProvidedInstance", "ProvidedInstanceActivator").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "AutowiringParameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "BoundConstructor").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "ConstructorBinder").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "DefaultConstructorFinder").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "DefaultValueParameter").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "MatchingSignatureConstructorSelector").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "MostParametersConstructorSelector").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "NoConstructorsFoundException").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Activators/Reflection", "ReflectionActivator").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Lifetime", "CurrentScopeLifetime").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Lifetime", "LifetimeScope").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Lifetime", "LifetimeScopeBeginningEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Lifetime", "LifetimeScopeEndingEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Lifetime", "MatchingScopeLifetime").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Lifetime", "MatchingScopeLifetimeTags").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Lifetime", "RootScopeLifetime").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Registration", "ComponentNotRegisteredException").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Registration", "ComponentPipelineBuildingArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Registration", "ComponentRegistration").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Registration", "ModuleRegistrarData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Registration", "RegistrationOptionsExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Resolving", "ResolveOperationBeginningEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Resolving", "ResolveOperationEndingEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Resolving", "ResolveRequestBeginningEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Resolving", "ResolveRequestCompletingEventArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Resolving", "SegmentedStack").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Resolving/Middleware", "CoreEventMiddleware").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Resolving/Pipeline", "ResolveRequestContext").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Core/Resolving/Pipeline", "ServicePipelines").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "DefaultDiagnosticTracer").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "DiagnosticTracerBase").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "MiddlewareDiagnosticData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "OperationDiagnosticTracerBase").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "OperationFailureDiagnosticData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "OperationStartDiagnosticData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "OperationSuccessDiagnosticData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "OperationTraceCompletedArgs").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "RequestDiagnosticData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Diagnostics", "RequestFailureDiagnosticData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/AttributeFilters", "KeyFilterAttribute").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/AttributeFilters", "MetadataFilterAttribute").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/AttributeFilters", "ParameterFilterAttribute").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/AttributeFilters", "RegistrationExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/Decorators", "DecoratorContext").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/Decorators", "DecoratorService").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/GeneratedFactories", "FactoryGenerator").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/GeneratedFactories", "GeneratedFactoryActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/LightweightAdapters", "LightweightAdapterActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/Metadata", "Meta").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/OpenGenerics", "OpenGenericDecoratorActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/OpenGenerics", "OpenGenericDelegateActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/OwnedInstances", "Owned").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/ResolveAnything", "AnyConcreteTypeNotAlreadyRegisteredSource").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/ResolveAnything", "AnyConcreteTypeNotAlreadyRegisteredSourceExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/Scanning", "BaseScanningActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/Scanning", "OpenGenericScanningActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/Scanning", "ScanningActivatorData").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Features/Variance", "ContravariantRegistrationSource").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Util", "AssemblyExtensions").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Util", "Disposable").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Util/Cache", "ReflectionCacheAssemblyDictionary").
+pkg_type(nuget, "autofac", "9.3.5", "Autofac/Util/Cache", "ReflectionCacheDictionary").
+pkg_depends(nuget, "autofac", "9.3.5", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "autofac", "9.3.5", "system.diagnostics.diagnosticsource").
+pkg_open_at(nuget, "autofac", "9.3.5", "AssemblyLoadContext", "GetLoadContext", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "ConcurrentDictionary", "GetOrAdd", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "ConcurrentDictionary", "TryAdd", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "ConcurrentDictionary", "TryGetValue", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "DiagnosticListener", "", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "DiagnosticListener", "IsEnabled", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "DiagnosticListener", "Subscribe", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "DisplayName", "", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "GC", "SuppressFinalize", 8).
+pkg_open_at(nuget, "autofac", "9.3.5", "GetType", "", 6).
+pkg_open_at(nuget, "autofac", "9.3.5", "GetType", "GetHashCode", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "IEnumerable", "GetHashCode", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "IEnumerable", "JoinWith", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "IServiceProvider", "GetService", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "Monitor", "Enter", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "Monitor", "Exit", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "ReferenceEquals", "", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "T", "", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "TModule", "", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "TRegistrationSource", "", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "TryRemove", "", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "Type", "FunctionReturnType", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "Type", "GetDeclaredConstructors", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "Type", "GetTypesThatClose", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "Type", "MayAllowReflectionActivation", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "asServiceWithType", "IsAssignableFrom", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "assemblyContext", "Equals", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "c", "GetParameters", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "c.GetParameters", "Select", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "cr", "AddRegistrationSource", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "cr", "Register", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "crb", "Register", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "crb", "RegisterServiceMiddleware", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "object", "GetType", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "p", "GetValue", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "pi", "TryGetDeclaringProperty", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "r", "ContainsKey", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "reg", "IsRegistered", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "result", "GetType", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "string", "Join", 3).
+pkg_open_at(nuget, "autofac", "9.3.5", "swt", "ChangeType", 2).
+pkg_open_at(nuget, "autofac", "9.3.5", "swt", "GetGenericTypeDefinition", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "swt", "IsGenericTypeDefinedBy", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "swt.GetGenericTypeDefinition", "IsCompatibleWithGenericParameterConstraints", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "swt.GetGenericTypeDefinition", "MakeGenericType", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "t", "AsType", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "t", "GetCustomAttributes", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "t", "GetOpenGenericImplementedInterfaces", 1).
+pkg_open_at(nuget, "autofac", "9.3.5", "t", "IsInNamespace", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationBuilder.cs:220", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationBuilder.cs:280", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationBuilder.cs:66", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationData.cs:210", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationExtensions.cs:106", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationExtensions.cs:107", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationExtensions.cs:40", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationExtensions.cs:61", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationExtensions.cs:83", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ContainerBuilder.cs:177", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ContainerBuilder.cs:182", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Delegate/DelegateActivator.cs:36", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/ProvidedInstance/ProvidedInstanceActivator.cs:47", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ConstructorBinder.cs:105", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ConstructorBinder.cs:99", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ReflectionActivator.cs:110", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ComponentRegistrationExtensions.cs:39", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ImplicitRegistrationSource.cs:70", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ImplicitRegistrationSource.cs:76", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ImplicitRegistrationSource.cs:80", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:286", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:356", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:377", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:417", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:63", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ReflectionCacheSet.cs:147", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ReflectionCacheSet.cs:150", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ReflectionCacheSet.cs:171", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ReflectionCacheSet.cs:174", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/ComponentRegistration.cs:260", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/ComponentRegistration.cs:284", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ResolvedParameter.cs:45", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ResolvedParameter.cs:46", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Resolving/Middleware/CoreEventMiddleware.cs:43", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Resolving/SegmentedStack.cs:40", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/Resolving/SegmentedStack.cs:93", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ServiceRegistration.cs:60", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Core/ServiceRegistration.cs:82", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Diagnostics/DiagnosticTracerBase.cs:52", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/AttributeFilters/KeyFilterAttribute.cs:151", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/AttributeFilters/ParameterFilterAttribute.cs:34", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/AttributeFilters/RegistrationExtensions.cs:47", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/AttributeFilters/RegistrationExtensions.cs:50", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/AttributeFilters/RegistrationExtensions.cs:51", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/AttributeFilters/RegistrationExtensions.cs:55", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/AttributeFilters/RegistrationExtensions.cs:56", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/Decorators/DecoratorContext.cs:73", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/GeneratedFactories/FactoryGenerator.cs:113", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/ResolveAnything/AnyConcreteTypeNotAlreadyRegisteredSource.cs:77", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/ResolveAnything/AnyConcreteTypeNotAlreadyRegisteredSource.cs:84", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/ResolveAnything/AnyConcreteTypeNotAlreadyRegisteredSource.cs:86", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/ResolveAnything/AnyConcreteTypeNotAlreadyRegisteredSource.cs:91", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/ResolveAnything/AnyConcreteTypeNotAlreadyRegisteredSource.cs:95", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/Variance/ContravariantRegistrationSource.cs:100", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/Variance/ContravariantRegistrationSource.cs:113", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/Variance/ContravariantRegistrationSource.cs:114", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Features/Variance/ContravariantRegistrationSource.cs:92", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:112", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:142", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:173", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:179", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:181", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:209", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:232", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:331", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:38", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:61", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ModuleRegistrationExtensions.cs:87", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/PipelineBuilderExtensions.cs:107", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/PipelineBuilderExtensions.cs:29", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/PipelineBuilderExtensions.cs:48", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/PipelineBuilderExtensions.cs:72", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Adapter.cs:103", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Adapter.cs:73", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:104", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:127", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:144", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:163", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:180", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:202", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:225", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:247", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:274", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:30", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:362", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:374", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:391", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:393", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:395", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:419", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:448", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:471", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:81", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Composite.cs:112", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Composite.cs:142", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Composite.cs:174", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Composite.cs:44", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Composite.cs:78", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Conditional.cs:100", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:119", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:141", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:143", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:146", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:184", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:223", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:229", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:307", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Decorators.cs:86", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.EventHandler.cs:109", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.EventHandler.cs:116", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.EventHandler.cs:119", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.EventHandler.cs:152", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.EventHandler.cs:161", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.EventHandler.cs:164", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.EventHandler.cs:44", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.EventHandler.cs:72", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Keyed.cs:63", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Named.cs:28", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Named.cs:63", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:119", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:136", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:148", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:165", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:167", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:200", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:262", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:284", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:30", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:301", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:322", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:344", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:348", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:350", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:77", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.OpenGenericAssemblyScanning.cs:98", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:106", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:228", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:254", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:276", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:280", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:282", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:343", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:368", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:390", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:424", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:429", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:498", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:526", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:547", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:573", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:596", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:624", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:657", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:687", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:789", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:1190", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:1196", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:208", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:318", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:443", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:571", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:689", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:801", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:860", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionValueExtensions.cs:128", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionValueExtensions.cs:187", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionValueExtensions.cs:69", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionValueExtensions.cs:88", 5).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ResolveRequest.cs:102", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ScanningFilterExtensions.cs:35", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ServiceKeyAttribute.cs:10", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ServiceMiddlewareRegistrationExtensions.cs:70", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/ServiceMiddlewareRegistrationExtensions.cs:87", 2).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/SourceRegistrationExtensions.cs:79", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/TypeExtensions.cs:87", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Util/AssemblyExtensions.cs:40", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Util/Cache/ReflectionCacheAssemblyDictionary.cs:16", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Util/Cache/ReflectionCacheDictionary.cs:16", 1).
+pkg_unplaced_at(nuget, "autofac", "9.3.5", "src/Autofac/Util/Disposable.cs:10", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Builder/BuildCallbackManager.cs:BuildCallbackManager.RunBuildCallbacks", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationBuilder.cs:RegistrationBuilder.CreateRegistration", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationBuilder.cs:RegistrationBuilder.ForType", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationBuilder.cs:RegistrationBuilder.RegisterSingleComponent", 7).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationData.cs:RegistrationData.AddService", 4).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationData.cs:RegistrationData.AddToServices", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Builder/RegistrationData.cs:RegistrationData.ServicesToArray", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Builder/StartableManager.cs:StartableManager.StartStartableComponents", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ContainerBuilder.cs:ContainerBuilder.Build", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ContainerBuilder.cs:ContainerBuilder.UpdateRegistry", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ContainerExtensions.cs:ContainerExtensions.SubscribeToDiagnostics", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/DefaultPropertySelector.cs:DefaultPropertySelector.IsSelectable", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/InstanceActivator.cs:InstanceActivator.ToString", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/ProvidedInstance/ProvidedInstanceActivator.cs:ProvidedInstanceActivator.GetInstance", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/ProvidedInstance/ProvidedInstanceActivator.cs:ProvidedInstanceActivator.GetType", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/ProvidedInstance/ProvidedInstanceActivator.cs:ProvidedInstanceActivator.ProvidedInstanceActivator", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/AutowiringParameter.cs:AutowiringParameter.CreateValueProvider", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/AutowiringParameter.cs:AutowiringParameter.TryGetServiceRegistration", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/AutowiringPropertyInjector.cs:AutowiringPropertyInjector.InjectProperties", 10).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/BoundConstructor.cs:BoundConstructor.BoundConstructor", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/BoundConstructor.cs:BoundConstructor.Instantiate", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ConstructorBinder.cs:ConstructorBinder.TryBindArguments", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/NoConstructorsFoundException.cs:NoConstructorsFoundException.FormatMessage", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ReflectionActivator.cs:ReflectionActivator.ActivateInstance", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ReflectionActivator.cs:ReflectionActivator.CreateConstructorBinders", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ReflectionActivator.cs:ReflectionActivator.HasAnyRequiredMembers", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ReflectionActivator.cs:ReflectionActivator.TryConfigureSingleConstructorActivation", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Activators/Reflection/ReflectionActivator.cs:ReflectionActivator.UsesServiceKeyAttributeCached", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Container.cs:Container.Container", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Container.cs:Container.Dispose", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.BeginLifetimeScope", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.BeginLoadContextLifetimeScope", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.CheckNotDisposed", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.CheckTagIsUnique", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.CreateSharedInstance", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.InternalBeginLifetimeScope", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.LifetimeScope", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.RaiseBeginning", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.ResolveComponent", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/LifetimeScope.cs:LifetimeScope.TryGetSharedInstance", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Lifetime/MatchingScopeLifetime.cs:MatchingScopeLifetime.TryFindScope", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/NamedPropertyParameter.cs:NamedPropertyParameter.NamedPropertyParameter", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/ReflectionCacheSet.cs:ReflectionCacheSet.Clear", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/ReflectionCacheSet.cs:ReflectionCacheSet.GetOrCreateCache", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/ReflectionCacheSet.cs:ReflectionCacheSet.OnContainerBuildClearCaches", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/ComponentRegistration.cs:ComponentRegistration.BuildResolvePipeline", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/ComponentRegistration.cs:ComponentRegistration.ComponentRegistration", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/ComponentRegistryBuilder.cs:ComponentRegistryBuilder.Build", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/ComponentRegistryBuilder.cs:ComponentRegistryBuilder.Register", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/ModuleRegistrar.cs:ModuleRegistrar.RegisterModule", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/ServiceMiddlewareSourceRegistrar.cs:ServiceMiddlewareSourceRegistrar.RegisterServiceMiddlewareSource", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Registration/SourceRegistrar.cs:SourceRegistrar.RegisterSource", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/ResolvedParameter.cs:ResolvedParameter.ForKeyed", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Resolving/ResolveOperation.cs:ResolveOperation.Execute", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Core/Resolving/ResolveOperation.cs:ResolveOperation.TryGetCachedSharedInstance", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Diagnostics/AutofacMetrics.cs:AutofacMetrics.RecordLockContention", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/Decorators/DecoratorService.cs:DecoratorService.Equals", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/GeneratedFactories/FactoryGenerator.cs:FactoryGenerator.CreateServiceOnlyGenerator", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/GeneratedFactories/FactoryGenerator.cs:FactoryGenerator.CreateServiceRegistrationGenerator", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/GeneratedFactories/FactoryGenerator.cs:FactoryGenerator.GenerateFactory", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/GeneratedFactories/FuncFactoryGenerators.cs:FuncFactoryGenerators.TryCreateRegistrationGenerator", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/GeneratedFactories/FuncFactoryGenerators.cs:FuncFactoryGenerators.TryCreateServiceGenerator", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/LightweightAdapters/LightweightAdapterRegistrationExtensions.cs:LightweightAdapterRegistrationExtensions.RegisterAdapter", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/LightweightAdapters/LightweightAdapterRegistrationExtensions.cs:LightweightAdapterRegistrationExtensions.RegisterDecorator", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/OpenGenerics/OpenGenericRegistrationExtensions.cs:OpenGenericRegistrationExtensions.RegisterGeneric", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/OpenGenerics/OpenGenericRegistrationExtensions.cs:OpenGenericRegistrationExtensions.RegisterGenericDecorator", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/Scanning/OpenGenericScanningRegistrationExtensions.cs:OpenGenericScanningRegistrationExtensions.As", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/Scanning/OpenGenericScanningRegistrationExtensions.cs:OpenGenericScanningRegistrationExtensions.AssignableTo", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/Scanning/ScanningRegistrationExtensions.cs:ScanningRegistrationExtensions.As", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/Scanning/ScanningRegistrationExtensions.cs:ScanningRegistrationExtensions.AsClosedTypesOf", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/Scanning/ScanningRegistrationExtensions.cs:ScanningRegistrationExtensions.AssignableTo", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Features/Scanning/ScanningRegistrationExtensions.cs:ScanningRegistrationExtensions.PreserveExistingDefaults", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Module.cs:Module.AttachToRegistrations", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Module.cs:Module.AttachToSources", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ParameterExtensions.cs:ParameterExtensions.ConstantValue", 3).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:RegistrationExtensions.GetImplementedInterfaces", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.AssemblyScanning.cs:RegistrationExtensions.RegisterAssemblyTypes", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Generics.cs:RegistrationExtensions.RegisterGeneric", 4).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.Keyed.cs:RegistrationExtensions.Keyed", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:RegistrationExtensions.Register", 4).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:RegistrationExtensions.RegisterInstance", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:RegistrationExtensions.RegisterType", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/RegistrationExtensions.cs:RegistrationExtensions.UsingConstructor", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.CastInstance", 40).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.EnsureAnyKeyUsageIsValid", 10).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.IsRegisteredService", 10).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.IsRegisteredWithKey", 10).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.Resolve", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.ResolveKeyed", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.ResolveNamed", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.ResolveOptional", 6).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.ResolveOptionalKeyed", 10).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.ResolveOptionalService", 17).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.ResolveService", 20).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.TryResolve", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.TryResolveKeyed", 6).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.TryResolveNamed", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionExtensions.cs:ResolutionExtensions.TryResolveService", 30).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionValueExtensions.cs:ResolutionValueExtensions.ResolveOptional", 7).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionValueExtensions.cs:ResolutionValueExtensions.ResolveOptionalKeyed", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ResolutionValueExtensions.cs:ResolutionValueExtensions.TryResolve", 5).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ServiceMiddlewareRegistrationExtensions.cs:ServiceMiddlewareRegistrationExtensions.RegisterServiceMiddleware", 4).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/ServiceMiddlewareRegistrationExtensions.cs:ServiceMiddlewareRegistrationExtensions.RegisterServiceMiddlewareSource", 4).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/SourceRegistrationExtensions.cs:SourceRegistrationExtensions.RegisterSource", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Util/Cache/ReflectionCacheAssemblyDictionary.cs:ReflectionCacheAssemblyDictionary.Clear", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Util/Disposable.cs:Disposable.Dispose", 4).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Util/Disposable.cs:Disposable.DisposeAsync", 4).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Util/Enforce.cs:Enforce.ArgumentElementNotNull", 1).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Util/Enforce.cs:Enforce.ArgumentTypeIsFunction", 2).
+pkg_via(nuget, "autofac", "9.3.5", "src/Autofac/Util/ReflectionExtensions.cs:ReflectionExtensions.HasSetsRequiredMembersAttribute", 1).

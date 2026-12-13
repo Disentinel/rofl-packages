@@ -1,0 +1,16 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "azure.identity", "1.21.0", 3, 20261213).
+advisory(nuget, "azure.identity", "GHSA-5mfx-4wcx-rv27", high, "Azure Identity SDK Remote Code Execution Vulnerability").
+advisory_alias("GHSA-5mfx-4wcx-rv27", "CVE-2023-36414").
+advisory_range("GHSA-5mfx-4wcx-rv27", "azure.identity", "0", "1.10.2").
+advisory(nuget, "azure.identity", "GHSA-m5vv-6r4h-3vj9", moderate, "Azure Identity Libraries and Microsoft Authentication Library Elevation of Privilege Vulnerability").
+advisory_alias("GHSA-m5vv-6r4h-3vj9", "CVE-2024-35255").
+advisory_alias("GHSA-m5vv-6r4h-3vj9", "GO-2024-2918").
+advisory_alias("GHSA-m5vv-6r4h-3vj9", "PYSEC-2026-1209").
+advisory_range("GHSA-m5vv-6r4h-3vj9", "azure.identity", "0", "1.11.4").
+advisory(nuget, "azure.identity", "GHSA-wvxc-855f-jvrv", moderate, "Azure Identity Library for .NET Information Disclosure Vulnerability").
+advisory_alias("GHSA-wvxc-855f-jvrv", "CVE-2024-29992").
+advisory_range("GHSA-wvxc-855f-jvrv", "azure.identity", "0", "1.11.0").

@@ -1,0 +1,97 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read opentelemetry.exporter.opentelemetryprotocol 1.21.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "https://github.com/open-telemetry/opentelemetry-dotnet 51c6db11dadde6ed5019af4f42332860f1a5d8da nuspec src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OpenTelemetry.Exporter.OpenTelemetryProtocol.csproj", 25, 7, 20261213).
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry", "OpenTelemetryBuilderOtlpExporterExtensions").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/Exporter", "OtlpExporterOptions").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/Exporter", "OtlpLogExporter").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/Exporter", "OtlpMetricExporter").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/Exporter", "OtlpTraceExporter").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/Logs", "OtlpLogExporterHelperExtensions").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/Metrics", "OtlpMetricExporterExtensions").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/PersistentStorage/Abstractions", "PersistentBlob").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/PersistentStorage/Abstractions", "PersistentBlobProvider").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/PersistentStorage/FileSystem", "FileBlob").
+pkg_type(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetry/Trace", "OtlpTraceExporterHelperExtensions").
+pkg_depends(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "opentelemetry").
+pkg_derived_with(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "opentelemetry/1.21.0/effects.rofl").
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "Guard", "ThrowIfNull", 4).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "LoggerProviderBuilder", "AddProcessor", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "LoggerProviderBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "MeterProviderBuilder", "AddReader", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "MeterProviderBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "OpenTelemetryLoggerOptions", "AddProcessor", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "SuppressInstrumentationScope", "Begin", 3).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "TracerProviderBuilder", "AddProcessor", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "TracerProviderBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "otlpBuilder", "ConfigureDefaultExporterOptions", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "services", "AddOtlpExporterLoggingServices", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "services", "AddOtlpExporterMetricsServices", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "services", "AddOtlpExporterTracingServices", 1).
+pkg_open_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "services", "Configure", 3).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:117", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:119", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:195", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:198", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:204", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:211", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:216", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:218", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:251", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:257", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:260", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:263", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:269", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:276", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:67", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:69", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:138", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:142", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:145", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:147", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:153", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:73", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:76", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:82", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:88", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:89", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpTraceExporterHelperExtensions.cs:74", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpTraceExporterHelperExtensions.cs:77", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpTraceExporterHelperExtensions.cs:83", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpTraceExporterHelperExtensions.cs:90", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpTraceExporterHelperExtensions.cs:96", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlob.cs:104", 2).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlob.cs:123", 2).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlob.cs:30", 2).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlob.cs:57", 2).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlobProvider.cs:119", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlobProvider.cs:142", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlobProvider.cs:162", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlobProvider.cs:37", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlobProvider.cs:66", 1).
+pkg_unplaced_at(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlobProvider.cs:93", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Builder/OpenTelemetryBuilderOtlpExporterExtensions.cs:OpenTelemetryBuilderOtlpExporterExtensions.UseOtlpExporter", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/OpenTelemetryProtocolExporterEventSource.cs:OpenTelemetryProtocolExporterEventSource.BatchDroppedDueToSerializationFailure", 3).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/OpenTelemetryProtocolExporterEventSource.cs:OpenTelemetryProtocolExporterEventSource.ExportMethodException", 3).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/OpenTelemetryProtocolExporterEventSource.cs:OpenTelemetryProtocolExporterEventSource.RequestDiscardedDueToSizeLimit", 3).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/Serializer/ProtobufOtlpLogSerializer.cs:ProtobufOtlpLogSerializer.WriteLogsData", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/Serializer/ProtobufOtlpMetricSerializer.cs:ProtobufOtlpMetricSerializer.WriteMetricsData", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/Serializer/ProtobufOtlpTraceSerializer.cs:ProtobufOtlpTraceSerializer.WriteTraceData", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/Serializer/SerializationBuffer.cs:SerializationBuffer.Return", 3).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/Implementation/Transmission/OtlpExporterTransmissionHandler.cs:OtlpExporterTransmissionHandler.TrySubmitRequest", 3).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:OtlpLogExporterHelperExtensions.AddOtlpExporter", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:OtlpLogExporterHelperExtensions.BuildOtlpLogExporter", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpLogExporterHelperExtensions.cs:OtlpLogExporterHelperExtensions.GetOptions", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:OtlpMetricExporterExtensions.AddOtlpExporter", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpMetricExporterExtensions.cs:OtlpMetricExporterExtensions.BuildOtlpExporterMetricReader", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpTraceExporterHelperExtensions.cs:OtlpTraceExporterHelperExtensions.AddOtlpExporter", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/OtlpTraceExporterHelperExtensions.cs:OtlpTraceExporterHelperExtensions.BuildOtlpExporterProcessor", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlob.cs:PersistentBlob.OnTryWriteSpan", 2).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentBlobProvider.cs:PersistentBlobProvider.OnTryCreateBlob", 1).
+pkg_via(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", "src/OpenTelemetry.Exporter.OpenTelemetryProtocol/PersistentStorage/PersistentStorageAbstractionsEventSource.cs:PersistentStorageAbstractionsEventSource.PersistentStorageAbstractionsException", 11).

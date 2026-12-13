@@ -1,0 +1,14 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "log4net", "3.6.0", 3, 20261213).
+advisory(nuget, "log4net", "GHSA-2cwj-8chv-9pp9", critical, "XML External Entity attack in log4net").
+advisory_alias("GHSA-2cwj-8chv-9pp9", "CVE-2018-1285").
+advisory_range("GHSA-2cwj-8chv-9pp9", "log4net", "0", "2.0.10").
+advisory(nuget, "log4net", "GHSA-4f7c-pmjv-c25w", moderate, "Apache Log4net: Silent log event loss in XmlLayout and XmlLayoutSchemaLog4J due to unescaped XML 1.0 forbidden characters").
+advisory_alias("GHSA-4f7c-pmjv-c25w", "CVE-2026-40021").
+advisory_range("GHSA-4f7c-pmjv-c25w", "log4net", "0", "3.3.0").
+advisory(nuget, "log4net", "GHSA-f9fr-w54q-772h", moderate, "Apache log4net format string vulnerability causes DoS").
+advisory_alias("GHSA-f9fr-w54q-772h", "CVE-2006-0743").
+advisory_range("GHSA-f9fr-w54q-772h", "log4net", "0", "1.2.10").

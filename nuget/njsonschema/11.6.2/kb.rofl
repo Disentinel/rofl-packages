@@ -1,0 +1,254 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read njsonschema 11.6.2:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "njsonschema", "11.6.2", "https://github.com/RicoSuter/NJsonSchema a2e3af5f9c9a6bf9a03719b23a6c820d6dcc229f nuspec src/NJsonSchema/NJsonSchema.csproj", 188, 88, 20261213).
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "ConversionUtilities").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "DefaultTypeNameGenerator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "JsonExtensionObject").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "JsonPathUtilities").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "JsonReferenceResolver").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "JsonSchema").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "JsonSchemaAppender").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "JsonSchemaProperty").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "JsonSchemaReferenceUtilities").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "JsonXmlObject").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "OpenApiDiscriminator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "SampleJsonDataGeneratorSettings").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "SampleJsonSchemaGenerator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema", "SampleJsonSchemaGeneratorSettings").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Converters", "JsonInheritanceAttribute").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Converters", "JsonInheritanceConverter").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Converters", "JsonInheritanceConverterAttribute").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "DefaultSchemaNameGenerator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "JsonSchemaGenerator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "JsonSchemaGeneratorSettings").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "JsonSchemaResolver").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "JsonTypeDescription").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "ReflectionServiceBase").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "SampleJsonDataGenerator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "SchemaProcessorContext").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "SystemTextJsonReflectionService").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "SystemTextJsonSchemaGeneratorSettings").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation", "XmlDocsSettingsExtensions").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation/SchemaProcessors", "DiscriminatorSchemaProcessor").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation/TypeMappers", "ObjectTypeMapper").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation/TypeMappers", "PrimitiveTypeMapper").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Generation/TypeMappers", "TypeMapperContext").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Infrastructure", "DynamicApis").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Infrastructure", "JsonSchemaSerialization").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Infrastructure", "PropertyRenameAndIgnoreSerializerContractResolver").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Infrastructure", "TypeExtensions").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Infrastructure", "XmlObjectExtension").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/References", "JsonReferenceBase").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/References", "JsonReferenceExtensions").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation", "ChildSchemaValidationError").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation", "JsonSchemaValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation", "JsonSchemaValidatorSettings").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation", "MultiTypeValidationError").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation", "ValidationError").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "Base64FormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "ByteFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "DateFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "DateTimeFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "EmailFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "GuidFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "HostnameFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "IpV4FormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "IpV6FormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "TimeFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "TimeSpanFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "UriFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Validation/FormatValidators", "UuidFormatValidator").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Visitors", "AsyncJsonReferenceVisitorBase").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Visitors", "AsyncJsonSchemaVisitorBase").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Visitors", "JsonReferenceVisitorBase").
+pkg_type(nuget, "njsonschema", "11.6.2", "NJsonSchema/Visitors", "JsonSchemaVisitorBase").
+pkg_type(nuget, "njsonschema", "11.6.2", "System/Diagnostics/CodeAnalysis", "CompilerFeatureRequiredAttribute").
+pkg_type(nuget, "njsonschema", "11.6.2", "System/Diagnostics/CodeAnalysis", "IsExternalInit").
+pkg_type(nuget, "njsonschema", "11.6.2", "System/Diagnostics/CodeAnalysis", "RequiredMemberAttribute").
+pkg_type(nuget, "njsonschema", "11.6.2", "System/Runtime/CompilerServices", "CompilerFeatureRequiredAttribute").
+pkg_type(nuget, "njsonschema", "11.6.2", "System/Runtime/CompilerServices", "IsExternalInit").
+pkg_type(nuget, "njsonschema", "11.6.2", "System/Runtime/CompilerServices", "RequiredMemberAttribute").
+pkg_depends(nuget, "njsonschema", "11.6.2", "namotion.reflection").
+pkg_depends(nuget, "njsonschema", "11.6.2", "newtonsoft.json").
+pkg_depends(nuget, "njsonschema", "11.6.2", "njsonschema.annotations").
+pkg_depends(nuget, "njsonschema", "11.6.2", "system.text.json").
+pkg_derived_with(nuget, "njsonschema", "11.6.2", "newtonsoft.json/13.0.4/effects.rofl").
+pkg_open_at(nuget, "njsonschema", "11.6.2", "Array", "FirstAssignableToTypeNameOrDefault", 4).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "CachedType", "GetAttributes", 2).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "CachedType", "GetXmlDocsSummary", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ConcurrentDictionary", "GetOrAdd", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ContextualAccessorInfo", "GetAttributes", 3).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ContextualAccessorInfo", "GetXmlDocsTag", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ContextualParameterInfo", "GetAttributes", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ContextualParameterInfo", "GetXmlDocs", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ContextualType", "GetAttributes", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ContextualType", "GetContextAttributes", 5).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ContextualType", "GetXmlDocsTag", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "Enum", "GetUnderlyingType", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "Enum", "ToObject", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "IEnumerable", "FirstAssignableToTypeNameOrDefault", 4).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "IJsonLineInfo", "HasLineInfo", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "JToken", "ReadFrom", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "JsonConvert", "SerializeObject", 2).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "JsonDocument", "Parse", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "JsonSerializer", "Create", 2).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "JsonSerializer", "Deserialize", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "JsonSerializer", "Serialize", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "JsonSerializer", "SerializeToUtf8Bytes", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "JsonTextReader", "", 3).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "ReadOnlySpan", "IndexOfAny", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "StreamReader", "", 2).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "TSchemaType", "", 4).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "Type", "ToCachedType", 2).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "Type", "ToContextualType", 3).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "Utf8JsonWriter", "WriteStartObject", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "Utf8JsonWriter", "WriteString", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "XText", "", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "XText", "ToString", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "XmlDocsOptions", "", 3).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "discriminator", "GetString", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "fieldInfo", "IsDefined", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "object", "GetType", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "propInfo", "GetIndexParameters", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "propertyInfo", "IsDefined", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "string", "Join", 3).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "v", "ToArray", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "value", "Add", 1).
+pkg_open_at(nuget, "njsonschema", "11.6.2", "x", "GetType", 2).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/CompilerFeatures.cs:13", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/ConversionUtilities.cs:226", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/ConversionUtilities.cs:244", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Converters/JsonInheritanceConverter.cs:52", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/DefaultSchemaNameGenerator.cs:25", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:1213", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:1275", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:1280", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:1298", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:1303", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:148", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:160", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:234", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:250", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:259", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:267", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:268", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:294", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:300", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:309", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:310", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:318", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:325", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:346", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:359", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:386", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:432", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:448", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:451", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGeneratorSettings.cs:125", 2).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGeneratorSettings.cs:136", 2).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaResolver.cs:58", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/ReflectionServiceBase.cs:42", 2).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/ReflectionServiceBase.cs:66", 2).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:122", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:123", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:132", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:135", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:137", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:140", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:25", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:46", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:63", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:64", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/JsonSchemaSerialization.cs:174", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/JsonSchemaSerialization.cs:197", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/TypeExtensions.cs:64", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/XmlObjectExtension.cs:23", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/XmlObjectExtension.cs:73", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/XmlObjectExtension.cs:80", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/XmlObjectExtension.cs:92", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/XmlObjectExtension.cs:99", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:306", 2).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:845", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:864", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:866", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchemaAppender.cs:48", 2).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchemaAppender.cs:50", 2).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchemaProperty.cs:101", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/OpenApiDiscriminator.cs:37", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/SampleJsonSchemaGenerator.cs:44", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/SampleJsonSchemaGenerator.cs:67", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Validation/ChildSchemaValidationError.cs:43", 1).
+pkg_unplaced_at(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Validation/MultiTypeValidationError.cs:44", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/ConversionUtilities.cs:ConversionUtilities.ConvertToCamelCase", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/ConversionUtilities.cs:ConversionUtilities.ConvertToStringLiteral", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Converters/JsonInheritanceConverter.cs:JsonInheritanceConverter.GetDiscriminatorType", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Converters/JsonInheritanceConverter.cs:JsonInheritanceConverter.GetDiscriminatorValue", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Converters/JsonInheritanceConverter.cs:JsonInheritanceConverter.GetSubtypeDiscriminator", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/DefaultTypeNameGenerator.cs:DefaultTypeNameGenerator.Generate", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/DefaultTypeNameGenerator.cs:DefaultTypeNameGenerator.GenerateAnonymousTypeName", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/DefaultTypeNameGenerator.cs:DefaultTypeNameGenerator.RemoveIllegalCharacters", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/DefaultSchemaNameGenerator.cs:DefaultSchemaNameGenerator.Generate", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.AddProperty", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.ApplyDataAnnotations", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.ApplyPropertyExtensionDataAttributes", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.ApplyRangeAttribute", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.ApplySchemaProcessors", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.ApplyTypeExtensionDataAttributes", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.ConvertDefaultValue", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.Generate", 5).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.GenerateArray", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.GenerateDictionary", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.GenerateEnum", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.GenerateExample", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.GenerateObject", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.GenerateWithReferenceAndNullability", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.GetDataMemberAttribute", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.HasDataContractAttribute", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.IsPropertyIgnoredBySettings", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGenerator.cs:JsonSchemaGenerator.TryHandleSpecialTypes", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaGeneratorSettings.cs:JsonSchemaGeneratorSettings.GetActualFlattenInheritanceHierarchy", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/JsonSchemaResolver.cs:JsonSchemaResolver.AddSchema", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/ReflectionServiceBase.cs:ReflectionServiceBase.GetDescription", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/ReflectionServiceBase.cs:ReflectionServiceBase.HasStringEnumConverter", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/ReflectionServiceBase.cs:ReflectionServiceBase.IsNullable", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SampleJsonDataGenerator.cs:SampleJsonDataGenerator.Generate", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:SystemTextJsonReflectionService.GetPropertyNameInternal", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/SystemTextJsonReflectionService.cs:SystemTextJsonReflectionService.GetPropertyOrder", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Generation/XmlDocsSettingsExtensions.cs:XmlDocsSettingsExtensions.GetXmlDocsOptions", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/DynamicApis.cs:DynamicApis.GenerateAllDecompressionMethodsEnumValue", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/DynamicApis.cs:DynamicApis.HttpGetAsync", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/JsonSchemaSerialization.cs:JsonSchemaSerialization.FromJson", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/JsonSchemaSerialization.cs:JsonSchemaSerialization.FromJsonAsync", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/JsonSchemaSerialization.cs:JsonSchemaSerialization.FromJsonWithLoaderAsync", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/JsonSchemaSerialization.cs:JsonSchemaSerialization.ToJson", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Infrastructure/TypeExtensions.cs:TypeExtensions.GetDescription", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonPathUtilities.cs:JsonPathUtilities.FindJsonPaths", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonPathUtilities.cs:JsonPathUtilities.GetJsonPath", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonPathUtilities.cs:JsonPathUtilities.GetJsonPaths", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonReferenceResolver.cs:JsonReferenceResolver.ResolveDocumentReference", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonReferenceResolver.cs:JsonReferenceResolver.ResolveReferenceAsync", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:JsonSchema.FromFileAsync", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:JsonSchema.FromJsonAsync", 6).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:JsonSchema.FromType", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:JsonSchema.FromUrlAsync", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:JsonSchema.Initialize", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:JsonSchema.IsNullable", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:JsonSchema.JsonSchema", 7).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchema.cs:JsonSchema.ToJson", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchemaAppender.cs:JsonSchemaAppender.AppendSchema", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchemaReferenceUtilities.cs:JsonSchemaReferenceUtilities.JsonReferenceUpdater.VisitAsync", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchemaReferenceUtilities.cs:JsonSchemaReferenceUtilities.UpdateSchemaReferencePaths", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/JsonSchemaReferenceUtilities.cs:JsonSchemaReferenceUtilities.UpdateSchemaReferencesAsync", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/SampleJsonSchemaGenerator.cs:SampleJsonSchemaGenerator.Generate", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Validation/JsonSchemaValidator.cs:JsonSchemaValidator.JsonSchemaValidator", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Validation/JsonSchemaValidator.cs:JsonSchemaValidator.Validate", 3).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/ValueStringBuilder.cs:ValueStringBuilder.Append", 1).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Visitors/AsyncJsonReferenceVisitorBase.cs:AsyncJsonReferenceVisitorBase.VisitAsync", 2).
+pkg_via(nuget, "njsonschema", "11.6.2", "src/NJsonSchema/Visitors/JsonReferenceVisitorBase.cs:JsonReferenceVisitorBase.Visit", 3).

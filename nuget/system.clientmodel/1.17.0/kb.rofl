@@ -1,0 +1,246 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read system.clientmodel 1.17.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "system.clientmodel", "1.17.0", "https://github.com/Azure/azure-sdk-for-net 589eb9e6a05aec55b5fed98d9465e28b1e85739d nuspec sdk/core/System.ClientModel/src/System.ClientModel.csproj", 174, 61, 20261213).
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "ApiKeyCredential").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "AsyncCollectionResult").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "AsyncStreamingResult").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "AuthenticationTokenProvider").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "BinaryContent").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "ClientResult").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "ClientResultException").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "CollectionResult").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "ConfigurationExtensions").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "ContinuationToken").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "FileBinaryContent").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel", "MultiPartFormContent").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Internal", "Enumerable").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Internal", "Enumerator").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Internal", "WithCancellationTaskAwaitable").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Internal", "WithCancellationTaskAwaiter").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Internal", "WithCancellationValueTaskAwaitable").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Internal", "WithCancellationValueTaskAwaiter").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ActivityExtensions").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ApiKeyAuthenticationPolicy").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "AsyncCollectionResult").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "AuthenticationPolicy").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "AuthenticationToken").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ClientCache").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ClientConnection").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ClientConnectionCollection").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ClientConnectionProvider").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ClientLoggingOptions").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ClientPipeline").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ClientPipelineOptions").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ClientSettings").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "CollectionResult").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "CredentialResolver").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "CredentialSettings").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "GetTokenOptions").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "HttpClientPipelineTransport").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "JsonModel").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "JsonModelConverter").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "JsonPatch").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ModelReaderWriter").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ModelReaderWriterBuildableAttribute").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ModelReaderWriterContext").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ModelReaderWriterContextTypeAttribute").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ModelReaderWriterOptions").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "ModelReaderWriterTypeBuilder").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "OperationResult").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "PersistableModelProxyAttribute").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "PipelineMessage").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "PipelineMessageClassifier").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "PipelinePolicy").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "PipelineRequest").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "PipelineRequestHeaders").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "PipelineResponse").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "PipelineResponseHeaders").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "RequestOptions").
+pkg_type(nuget, "system.clientmodel", "1.17.0", "System/ClientModel/Primitives", "UserAgentPolicy").
+pkg_depends(nuget, "system.clientmodel", "1.17.0", "microsoft.extensions.configuration.abstractions").
+pkg_depends(nuget, "system.clientmodel", "1.17.0", "microsoft.extensions.hosting.abstractions").
+pkg_depends(nuget, "system.clientmodel", "1.17.0", "microsoft.extensions.logging.abstractions").
+pkg_depends(nuget, "system.clientmodel", "1.17.0", "system.diagnostics.diagnosticsource").
+pkg_depends(nuget, "system.clientmodel", "1.17.0", "system.memory.data").
+pkg_depends(nuget, "system.clientmodel", "1.17.0", "system.net.serversentevents").
+pkg_depends(nuget, "system.clientmodel", "1.17.0", "system.text.json").
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "Activity", "SetStatus", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "Activity", "SetTag", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ActivitySource", "StartActivity", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "Add", "", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "Attribute", "IsDefined", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "BinaryData", "FromObjectAsJson", 3).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "BinaryData", "FromString", 3).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "BinaryData", "ToMemory", 5).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "BinaryData", "ToStream", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "BinaryData", "WithMediaType", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "BinaryData.FromObjectAsJson", "ToMemory", 3).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "BinaryData.FromString", "ToMemory", 3).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ConfiguredCancelableAsyncEnumerable", "WithCancellation", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ConfiguredTaskAwaiter", "GetResult", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ConfiguredTaskAwaiter", "OnCompleted", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ConfiguredTaskAwaiter", "UnsafeOnCompleted", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ConfiguredValueTaskAwaiter", "GetResult", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ConfiguredValueTaskAwaiter", "OnCompleted", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ConfiguredValueTaskAwaiter", "UnsafeOnCompleted", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "GC", "SuppressFinalize", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "GetRawPages", "", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "GetRawPagesAsync", "", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "GetRawPagesAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "GetType", "", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "IAsyncEnumerable", "GetAsyncEnumerator", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "IAsyncEnumerator", "DisposeAsync", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "IAsyncEnumerator", "GetType", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "IConfigurationSection", "GetSection", 2).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "IServiceCollection", "TryAddEnumerable", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "PipelineTransport", "CreateMessage", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ReadOnlySpan", "GetPropertyNameFromSlice", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ReadOnlySpan", "StartsWith", 2).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "SsePipelineResponseHandler", "TryCreate", 2).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "SsePipelineResponseHandler.TryCreate", "WrapResponseAsync", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "T", "", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "Threading", "Read", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "Threading", "Write", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "Utf8JsonWriter", "WritePropertyName", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "Utf8JsonWriter", "WriteStartObject", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ValueTask", "EnsureCompleted", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "byte", "ToString", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "cached", "GetType", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "clientResultException", "ToString", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "encodedValue", "HasFlag", 2).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "encodedValue", "Slice", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "encodedValue", "TryDecodeNullableValue", 2).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "encodedValue", "TryDecodeValue", 18).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "existing", "GetType", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "uint", "ToString", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ulong", "ToString", 1).
+pkg_open_at(nuget, "system.clientmodel", "1.17.0", "ushort", "ToString", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ActivityExtensions.cs:48", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ActivityExtensions.cs:58", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ActivityExtensions.cs:88", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/AsyncCollectionResultOfT.cs:48", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/AsyncStreamingResultOfT.cs:190", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ClientConnectionCollection.cs:18", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ClientSettings.cs:51", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/CollectionResultOfT.cs:65", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:167", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:184", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:206", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:228", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:234", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:253", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:273", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:279", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:28", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:42", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:61", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:92", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/OperationResult.cs:124", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/OperationResult.cs:159", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Internal/TaskExtensions.cs:139", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/BinaryContent.cs:20", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/FileBinaryContent.cs:110", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/FileBinaryContent.cs:120", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/FileBinaryContent.cs:131", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/FileBinaryContent.cs:94", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/MultiPartFormContent.cs:100", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/MultiPartFormContent.cs:37", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/PipelineMessage.cs:129", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/PipelineRequest.cs:17", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/PipelineRequestHeaders.cs:12", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/PipelineResponse.cs:13", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/PipelineResponseHeaders.cs:12", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonModel.cs:50", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonModelConverter.cs:104", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonModelConverter.cs:95", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:127", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:128", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:133", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:135", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:145", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientPipelineOptions.cs:282", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientPipelineOptions.cs:284", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientPipelineOptions.cs:287", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientPipelineOptions.cs:290", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientPipelineOptions.cs:304", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/RequestOptions.cs:113", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/RequestOptions.cs:131", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:110", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:134", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:149", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:168", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:245", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:246", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:250", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:251", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:279", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:291", 1).
+pkg_unplaced_at(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:292", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Auth/CredentialResolver.cs:CredentialResolver.TryResolveCore", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/AsyncStreamingResult.cs:AsyncStreamingResult.CreateJsonLines", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/AsyncStreamingResult.cs:AsyncStreamingResult.ParseRawSse", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/AsyncStreamingResult.cs:AsyncStreamingResult.ParseSse", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/AsyncStreamingResultOfT.cs:AsyncStreamingResult.DisposeCoreAsync", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ClientCache.cs:ClientCache.Cleanup", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ClientResultException.cs:ClientResultException.ClientResultException", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ClientResultException.cs:ClientResultException.CreateMessage", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ClientResultException.cs:ClientResultException.CreateMessageAsync", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:ConfigurationExtensions.CreateSettings", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/ConfigurationExtensions.cs:ConfigurationExtensions.GetCredentialSettings", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Convenience/CredentialSettings.cs:CredentialSettings.CredentialSettings", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Internal/ArrayBackedPropertyBag.cs:ArrayBackedPropertyBag.Set", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Internal/ArrayBackedPropertyBag.cs:ArrayBackedPropertyBag.TryGetValue", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Internal/CredentialResolverEngine.cs:CredentialResolverEngine.Resolve", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Internal/PollingInterval.cs:PollingInterval.Wait", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Internal/PollingInterval.cs:PollingInterval.WaitAsync", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Internal/ReferenceConfigurationSection.cs:ReferenceConfigurationSection.ReferenceConfigurationSection", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Internal/TypeExtensions.cs:TypeExtensions.ToFriendlyName", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/BinaryContent.cs:BinaryContent.Create", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/BinaryContent.cs:BinaryContent.ValidateJsonString", 3).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/MultiPartFormContent.cs:MultiPartFormContent.Add", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/MultiPartFormContent.cs:MultiPartFormContent.CreateJsonStream", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Message/PipelineMessage.cs:PipelineMessage.Dispose", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonModelConverter.cs:JsonModelConverter.Read.AotCompatActivate", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonModelConverter.cs:JsonModelConverter.Read.NonAotCompatActivate", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Implementation.cs:JsonPatch.GetCombinedArray", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Implementation.cs:JsonPatch.SetInternal", 5).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Implementation.cs:JsonPatch.TryGetEncodedValueInternal", 23).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Iterate.cs:JsonPatch.ResolveArray", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:JsonPatch.SerializeToBinaryDataJson", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:JsonPatch.SerializeToBinaryDataJsonPatch", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:JsonPatch.SerializeToJson", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:JsonPatch.SerializeToJsonPatch", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.Serialization.cs:JsonPatch.WriteEncodedValueAsJson", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.SpanDictionary.cs:JsonPatch.SpanDictionary.TryGetValue", 3).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.SpanDictionary.cs:JsonPatch.SpanDictionary.TryUpdateValueKind", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.SpanHashSet.cs:JsonPatch.SpanHashSet.Add", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.cs:JsonPatch.ToBinaryData", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPatch.cs:JsonPatch.ToString", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPathExtensions.cs:JsonPathExtensions.Append", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPathExtensions.cs:JsonPathExtensions.Remove", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/JsonPathExtensions.cs:JsonPathExtensions.Set", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/ModelReaderWriter.cs:ModelReaderWriter.ReadInternal", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/ModelReaderWriter.cs:ModelReaderWriter.Write", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/ModelReaderWriter/ModelReaderWriter.cs:ModelReaderWriter.WritePersistableOrEnumerable", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientLoggingOptions.cs:ClientLoggingOptions.ClientLoggingOptions", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientPipelineOptions.cs:ClientPipelineOptions.AddPolicy", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientPipelineOptions.cs:ClientPipelineOptions.ClientPipelineOptions", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Options/ClientPipelineOptions.cs:ClientPipelineOptions.Freeze", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ApiKeyAuthenticationPolicy.cs:ApiKeyAuthenticationPolicy.SetKey", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/AuthenticationPolicy.cs:AuthenticationPolicy.CreateWithApiKey", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/AuthenticationPolicy.cs:AuthenticationPolicy.CreateWithTokenCredential", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:ClientPipeline.Create", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:ClientPipeline.CreateMessage", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:ClientPipeline.Send", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/ClientPipeline.cs:ClientPipeline.SendAsync", 1).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/PipelinePolicy.cs:PipelinePolicy.ProcessNext", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/PipelinePolicy.cs:PipelinePolicy.ProcessNextAsync", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/UserAgentPolicy.cs:UserAgentPolicy.AddUserAgentHeader", 2).
+pkg_via(nuget, "system.clientmodel", "1.17.0", "sdk/core/System.ClientModel/src/Pipeline/UserAgentPolicy.cs:UserAgentPolicy.GenerateUserAgentString", 1).

@@ -1,0 +1,1091 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read nunit 5.0.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "nunit", "5.0.0", "https://github.com/nunit/nunit 110e911227972b606241cd5782a7c8a51d2c8f9d tag v5.0.0 src/NUnitFramework/framework/nunit.framework.csproj", 1368, 582, 20261213).
+pkg_type(nuget, "nunit", "5.0.0", "NUnit", "FrameworkPackageSettings").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Compatibility", "AttributeHelper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Compatibility", "LongLivedMarshalByRefObject").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ApartmentAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Assert").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "AssertBase").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "AssertionException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Assume").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "AuthorAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "CancelAfterAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "CategoryAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "CombinatorialAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "CombiningStrategyAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Contains").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "CultureAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "DatapointAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "DatapointSourceAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "DatapointsAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "DefaultFloatingPointToleranceAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "DependsOnFixtureAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "DependsOnTestAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "DescriptionAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Does").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "EqualNumericWithoutUsingConstraintExtensions").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ExceptionConstraintExtensions").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ExecutionHookAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ExecutionHookMethodsAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ExplicitAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "FixtureLifeCycleAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Has").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "IEqualWithUsingConstraintExtensions").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "IgnoreAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "IgnoreException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "IgnoredTestCaseData").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "IncludeExcludeAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "InconclusiveException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Is").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Iz").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "LevelOfParallelismAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "MaxTimeAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "MultipleAssertException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "NUnitAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "NUnitString").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "NetPlatformAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "NoTestsAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "NonParallelizableAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "NonTestAssemblyAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "OneTimeSetUpAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "OneTimeTearDownAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "OrderAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "PairwiseAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ParallelizableAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "PlatformAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "PlatformNames").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "PropertyAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "RandomAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "RangeAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "RepeatAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "RequiresThreadAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ResultStateException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "RetryAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "SequentialAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "SetCultureAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "SetUICultureAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "SetUpAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "SetUpFixtureAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "SingleThreadedAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "SuccessException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TearDownAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestActionAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestAssemblyDirectoryResolveAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestCaseAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestCaseData").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestCaseDataBase").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestCaseDataWithReturn").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestCaseDataWithReturnBase").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestCaseSourceAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestContext").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestFixtureAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestFixtureData").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestFixtureSourceAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestOfAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TestParameters").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TheoryAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Throws").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "TimeoutAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "UnhandledExceptionHandlingAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ValueSourceAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "ValuesAttribute").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework", "Warn").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Api", "DefaultTestAssemblyBuilder").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Api", "FrameworkController").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Api", "NUnitTestAssemblyRunner").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AllItemsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AllOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AndConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AndOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AnyOfConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AssignableFromConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AssignableToConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AttributeConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AttributeExistsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "AttributeOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "BinaryConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "BinaryOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionEquivalentConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionEquivalentConstraintResult").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionItemsEqualConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionOrderedConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionSubsetConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionSupersetConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionTally").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CollectionTallyResult").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ComparisonAdapter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ComparisonConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "Constraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ConstraintBuilder").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ConstraintExpression").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ConstraintOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ConstraintResult").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ContainsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "CountZeroConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "DateTimes").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "DefaultConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "DelayedConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "DictionaryContainsKeyConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "DictionaryContainsKeyValuePairConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "DictionaryContainsValueConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EmptyCollectionConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EmptyConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EmptyDirectoryConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EmptyGuidConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EmptyStringConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EndsWithConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualConstraintResult").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualDateTimeOffsetConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualDateTimeOffsetConstraintWithSameOffset").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualNumericConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualNumericWithoutUsingConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualStringConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualStringWithoutUsingConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualTimeBaseConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualTimeBasedConstraintWithNumericTolerance").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualTimeBasedConstraintWithTimeSpanTolerance").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualUsingConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "EqualityAdapter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ExactCountConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ExactCountOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ExactTypeConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ExceptionTypeConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "FalseConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "FileOrDirectoryExistsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "GreaterThanConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "GreaterThanOrEqualConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "IndexerConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "IndexerOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "InstanceOfTypeConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "InsteadOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "Interval").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ItemsConstraintExpression").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "LessThanConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "LessThanOrEqualConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "MessageWriter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "MultipleOfConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "NUnitComparer").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "NUnitEqualityComparer").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "NaNConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "NoItemConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "NoneOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "NotConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "NotOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "NullConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "OrConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "OrOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PathConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PredicateConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PrefixConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PrefixOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PropOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PropertiesComparerConfiguration").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PropertiesComparerConfigurationUntyped").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PropertyConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "PropertyExistsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "RangeConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "RegexConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ResolvableConstraintExpression").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ReusableConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "SameAsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "SamePathConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "SamePathOrUnderConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "SelfResolvingOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "SomeItemsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "SomeOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "StartsWithConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "StringConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "SubPathConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "SubstringConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ThrowsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ThrowsExceptionConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ThrowsNothingConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "ThrowsOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "Tolerance").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "TrueConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "TypeConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "UniqueItemsConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "WhiteSpaceConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "WithOperator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Constraints", "XmlSerializableConstraint").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Diagnostics", "ProgressTraceListener").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Interfaces", "AssertionResult").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Interfaces", "ResultState").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Interfaces", "TNode").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Interfaces", "TestAttachment").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Interfaces", "TestMessage").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Interfaces", "TestOutput").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "AssemblyHelper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "CultureDetector").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "ExceptionHelper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "GenericMethodHelper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "InternalTrace").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "InternalTraceWriter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "InvalidDataSourceException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "InvalidTestFixtureException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "Logger").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "MethodWrapper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "NETFRAMEWORK").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "NUnitException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "NetPlatformHelper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "ParameterWrapper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "PlatformHelper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "PropertyBag").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "PropertyNames").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "Randomizer").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "Reflect").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "RuntimeFramework").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "SafeIndirectSynchronizationContext").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "SafeSynchronizationContext").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "StackFilter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestCaseParameters").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestCaseResult").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestCaseTimeoutException").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestFilter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestFixtureParameters").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestListener").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestNameGenerator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestParameters").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestProgressReporter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestResult").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TestSuiteResult").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TextMessageWriter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "ThreadUtility").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TypeHelper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TypeNameDifferenceResolver").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal", "TypeWrapper").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "CombinatorialStrategy").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "DatapointProvider").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "DefaultSuiteBuilder").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "DefaultTestCaseBuilder").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "NUnitTestCaseBuilder").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "NUnitTestFixtureBuilder").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "NamespaceTreeBuilder").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "PairwiseStrategy").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "ParameterDataProvider").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "ParameterDataSourceProvider").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Builders", "SequentialStrategy").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "AfterTestActionCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "AfterTestCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "BeforeAndAfterTestCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "BeforeTestActionCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "BeforeTestCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "CancelAfterCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "ConstructFixtureCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "DelegatingTestCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "DisposeFixtureCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "EmptyTestCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "FixturePerTestCaseCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "MaxTimeCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "OneTimeSetUpCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "OneTimeTearDownCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "SetUpTearDownCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "SetUpTearDownItem").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "SkipCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "TestActionCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "TestActionItem").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "TestCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "TestMethodCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "TheoryResultCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Commands", "TimeoutCommand").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "CompositeWorkItem").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "Event").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "EventListenerTextWriter").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "EventPump").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "EventQueue").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "MainThreadWorkItemDispatcher").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "ParallelWorkItemDispatcher").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "QueuingEventListener").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "SimpleWorkItem").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "SimpleWorkItemDispatcher").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "StaticMethodValidator").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "TestFinishedEvent").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "TestMessageEvent").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "TestOutputEvent").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "TestStartedEvent").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "TestWorker").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "TextCapture").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "WorkItem").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "WorkItemBuilder").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "WorkItemQueue").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/Execution", "WorkShift").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/ExecutionHooks", "ExecutionHooks").
+pkg_type(nuget, "nunit", "5.0.0", "NUnit/Framework/Internal/ExecutionHooks", "HookData").
+pkg_depends(nuget, "nunit", "5.0.0", "system.threading.tasks.extensions").
+pkg_depends(nuget, "nunit", "5.0.0", "system.valuetuple").
+pkg_open_at(nuget, "nunit", "5.0.0", "Convert", "ToInt64", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "Convert", "ToUInt64", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "ConvertMessageWithArgs", "", 3).
+pkg_open_at(nuget, "nunit", "5.0.0", "Enum", "GetValues", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "Enum.GetValues", "GetValue", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "Environment", "ToString", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "Func", "Invoke", 11).
+pkg_open_at(nuget, "nunit", "5.0.0", "GetType", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "IComparer", "GetType", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "IsolatedContext", "", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "MethodInfoAdapter", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "Next", "", 5).
+pkg_open_at(nuget, "nunit", "5.0.0", "NextBytes", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "ParameterizedFixtureSuite", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "ParameterizedFixtureSuite", "Add", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "ParameterizedFixtureSuite", "ApplyAttributesToTest", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "ReferenceEquals", "", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "Regex", "", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "Regex", "ToString", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "RuntimeHelpers", "Equals", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "SetUpFixture", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "SetUpFixture", "ApplyAttributesToTest", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "SetUpFixture", "MakeInvalid", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "SpinWait", "", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "StreamWriter", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "String", "Join", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "System", "Assert", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "System", "Capture", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "System.Capture", "Throw", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "Test", "GetType", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "Test", "MakeInvalid", 3).
+pkg_open_at(nuget, "nunit", "5.0.0", "Test", "MakeTestResult", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestAssembly", "", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestExecutionContext", "AddFormatter", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestExecutionContext", "GetOrCreateExecutionHooks", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestFixture", "", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestFixture", "ApplyAttributesToTest", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestMethod", "", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestMethod", "ApplyAttributesToTest", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestMethod", "MakeInvalid", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestSuite", "Add", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestSuite", "ApplyAttributesToTest", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "TestSuite", "MakeInvalid", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "Thread", "GetApartmentState", 3).
+pkg_open_at(nuget, "nunit", "5.0.0", "Thread", "Interrupt", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "Type", "TypeAndBaseTypes", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "WithRawDelayInterval", "", 79).
+pkg_open_at(nuget, "nunit", "5.0.0", "Write", "", 4).
+pkg_open_at(nuget, "nunit", "5.0.0", "WriteLine", "", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlSerializer", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlSerializer", "Deserialize", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlSerializer", "Serialize", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlTextReader", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlTextReader", "MoveToContent", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlTextReader", "MoveToNextAttribute", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlTextReader", "Read", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlWriter", "Create", 5).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlWriter", "WriteAttributeString", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlWriter", "WriteEndElement", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlWriter", "WriteStartElement", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "XmlWriter", "WriteString", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "a", "GetType", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "attrProvider", "GetCustomAttributes", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "b", "GetFixtureData", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "check", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "context", "RecordTearDownException", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "context", "RecordTestCompletion", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "declaringType", "GetGenericArguments", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "equatable", "Equals", 4).
+pkg_open_at(nuget, "nunit", "5.0.0", "equatableString", "Equals", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "filteringBuilder", "BuildFrom", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "list", "Add", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "method", "IsDefined", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "nameMapping", "Add", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "nameToValueMapping", "Add", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "nestedGenericBuilder", "BuildFrom", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "object", "GetType", 6).
+pkg_open_at(nuget, "nunit", "5.0.0", "os", "Equals", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "parms", "Add", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "properties", "Select", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "properties", "ToDictionary", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "stackTrace", "Contains", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "string", "Join", 3).
+pkg_open_at(nuget, "nunit", "5.0.0", "testFixtureParameters", "DeduceTypeArgumentsFromArguments", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "CanDeduceTypeArgsFromArgs", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "FullName", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "GetConstructors", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "GetDisplayName", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "GetGenericArguments", 3).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "GetInterfaces", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "GetOwnGenericArguments", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "GetTypeArgumentsFromArguments", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type", "IsTupleInternal", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "type.FullName", "IndexOf", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type.FullName", "LastIndexOf", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "type.FullName", "Substring", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "uint", "ToString", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "ulong", "ToString", 2).
+pkg_open_at(nuget, "nunit", "5.0.0", "when", "", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "xComparable", "CompareTo", 1).
+pkg_open_at(nuget, "nunit", "5.0.0", "yComparable", "CompareTo", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:173", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:175", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:177", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:187", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:198", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:233", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:254", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:264", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:326", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:122", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:141", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:331", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:108", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:111", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:29", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:32", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:56", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:59", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:84", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:87", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:118", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:120", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:234", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:236", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:258", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:260", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:284", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:286", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:72", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:73", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:94", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:95", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/ApartmentAttribute.cs:23", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CancelAfterAttribute.cs:29", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CategoryAttribute.cs:64", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:102", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:103", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:104", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:106", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:61", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:65", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:73", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:79", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CombiningStrategyAttribute.cs:84", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/CultureAttribute.cs:50", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/DependsOnFixtureAttribute.cs:41", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/DependsOnFixtureAttribute.cs:42", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/DependsOnTestAttribute.cs:41", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/DependsOnTestAttribute.cs:42", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/ExecutionHookAttribute.cs:155", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/ExplicitAttribute.cs:47", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/IgnoreAttribute.cs:74", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/IgnoreAttribute.cs:76", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/IgnoreAttribute.cs:81", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/NUnitAttribute.cs:10", 14).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/NetPlatformAttribute.cs:53", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/NoTestsAttribute.cs:22", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/OrderAttribute.cs:36", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/OrderAttribute.cs:37", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/ParallelizableAttribute.cs:30", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/ParallelizableAttribute.cs:46", 2).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/ParallelizableAttribute.cs:48", 2).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/PlatformAttribute.cs:60", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/PlatformAttribute.cs:67", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/PropertyAttribute.cs:87", 14).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/RandomAttribute.cs:180", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/RangeAttribute.cs:166", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/RangeAttribute.cs:183", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/RangeAttribute.cs:186", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/RequiresThreadAttribute.cs:32", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestActionAttribute.cs:13", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestAttribute.cs:76", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestAttribute.cs:77", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestAttribute.cs:79", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestAttribute.cs:80", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestAttribute.cs:82", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestAttribute.cs:83", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestAttribute.cs:85", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestCaseAttribute.cs:331", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestCaseAttribute.cs:352", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestCaseSourceAttribute.cs:131", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestCaseSourceAttribute.cs:135", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureAttribute.cs:263", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureAttribute.cs:264", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureAttribute.cs:38", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureSourceAttribute.cs:117", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureSourceAttribute.cs:118", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureSourceAttribute.cs:119", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureSourceAttribute.cs:120", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureSourceAttribute.cs:149", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/UnhandledExceptionHandlingAttribute.cs:25", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/UnhandledExceptionHandlingAttribute.cs:36", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Compatibility/LongLivedMarshalByRefObject.cs:10", 2).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AllItemsConstraint.cs:40", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AllItemsConstraint.cs:41", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AllItemsConstraint.cs:44", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AllItemsConstraint.cs:45", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AllItemsConstraint.cs:58", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AndConstraint.cs:41", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AndConstraint.cs:43", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AttributeConstraint.cs:45", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionConstraint.cs:52", 4).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionConstraint.cs:53", 4).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionEquivalentConstraint.cs:77", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionEquivalentConstraint.cs:93", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionEquivalentConstraintResult.cs:41", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionEquivalentConstraintResult.cs:51", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionOrderedConstraint.cs:110", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionOrderedConstraint.cs:174", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionSubsetConstraint.cs:62", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionSubsetConstraint.cs:76", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionSupersetConstraint.cs:64", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionSupersetConstraint.cs:80", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ComparisonConstraint.cs:77", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Constraint.cs:83", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Constraint.cs:99", 75).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintBuilder.cs:239", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:287", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintResult.cs:122", 2).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintResult.cs:143", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ContainsConstraint.cs:125", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CountZeroConstraint.cs:35", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CountZeroConstraint.cs:36", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/DelayedConstraint.cs:232", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/DelayedConstraint.cs:242", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/DelayedConstraint.cs:256", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/DelayedConstraint.cs:269", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/DictionaryContainsValueConstraint.cs:72", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EmptyConstraint.cs:30", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EmptyConstraint.cs:47", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EmptyDirectoryConstraint.cs:27", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraintResult.cs:116", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraintResult.cs:60", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraintResult.cs:76", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraintResult.cs:92", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualStringConstraint.cs:45", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualTimeBasedConstraintWithTimeSpanTolerance{T}.cs:67", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualTimeBasedConstraint{T}.cs:109", 2).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualTimeBasedConstraint{T}.cs:111", 2).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualTimeBasedConstraint{T}.cs:55", 2).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualTimeBasedConstraint{T}.cs:83", 2).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualUsingConstraint.cs:117", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualUsingConstraint.cs:121", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualUsingConstraint.cs:149", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualUsingConstraint.cs:153", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualUsingConstraint.cs:78", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualityAdapter.cs:32", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactCountConstraint.cs:41", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactCountConstraint.cs:52", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactCountConstraint.cs:53", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactCountConstraint.cs:56", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactCountConstraint.cs:57", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactCountConstraint.cs:74", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExceptionTypeConstraint.cs:27", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExceptionTypeConstraint.cs:50", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExceptionTypeConstraint.cs:52", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/FalseConstraint.cs:20", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/IndexerConstraint.cs:50", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/IndexerConstraint.cs:55", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/IndexerConstraint.cs:59", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/IndexerConstraint.cs:64", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Interval.cs:83", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/MessageWriter.cs:109", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/MessageWriter.cs:38", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NUnitComparer.cs:13", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NoItemConstraint.cs:40", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NoItemConstraint.cs:41", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NoItemConstraint.cs:44", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NoItemConstraint.cs:45", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NoItemConstraint.cs:58", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NotConstraint.cs:26", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/AttributeOperator.cs:35", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/AttributeOperator.cs:37", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/BinaryOperator.cs:18", 4).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/BinaryOperator.cs:19", 4).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/BinaryOperator.cs:20", 4).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/ExactCountOperator.cs:36", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/ExactCountOperator.cs:38", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/PrefixOperator.cs:19", 8).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/PropOperator.cs:40", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/PropOperator.cs:42", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/ThrowsOperator.cs:31", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Operators/ThrowsOperator.cs:33", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/OrConstraint.cs:32", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PredicateConstraint.cs:45", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertiesComparerConfiguration.cs:180", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertiesComparerConfiguration.cs:317", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertiesComparerConfiguration.cs:361", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyConstraint.cs:39", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyConstraint.cs:45", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyConstraint.cs:55", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyConstraint.cs:60", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyConstraint.cs:62", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyConstraint.cs:70", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyConstraint.cs:71", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyExistsConstraint.cs:49", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyExistsConstraint.cs:55", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyExistsConstraint.cs:66", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyExistsConstraint.cs:71", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyExistsConstraint.cs:76", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertyExistsConstraint.cs:77", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/RangeConstraint.cs:46", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/RegexConstraint.cs:74", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ReusableConstraint.cs:19", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ReusableConstraint.cs:40", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/SomeItemsConstraint.cs:45", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/SomeItemsConstraint.cs:46", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/SomeItemsConstraint.cs:49", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/SomeItemsConstraint.cs:50", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/SomeItemsConstraint.cs:62", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/StringConstraint.cs:164", 10).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/StringConstraint.cs:168", 10).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/StringConstraint.cs:170", 10).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/StringConstraint.cs:172", 10).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/StringConstraint.cs:174", 10).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/SubstringConstraint.cs:31", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ThrowsConstraint.cs:48", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ThrowsConstraint.cs:57", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ThrowsConstraint.cs:80", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ThrowsExceptionConstraint.cs:28", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ThrowsNothingConstraint.cs:27", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/TrueConstraint.cs:20", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/TypeConstraint.cs:103", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/TypeConstraint.cs:106", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/TypeConstraint.cs:108", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/TypeConstraint.cs:34", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/TypeConstraint.cs:36", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/UniqueItemsConstraint.cs:40", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/XmlSerializableConstraint.cs:35", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/XmlSerializableConstraint.cs:52", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Has.cs:155", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/AssertionResult.cs:65", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/ResultState.cs:215", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/ResultState.cs:217", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/ResultState.cs:248", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/ResultState.cs:253", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:157", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:248", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:270", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:324", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/AssemblyHelper.cs:141", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/CombinatorialStrategy.cs:29", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/CombinatorialStrategy.cs:30", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/CombinatorialStrategy.cs:44", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:105", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:112", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:118", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:39", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:51", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:56", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:82", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:93", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:107", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:35", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:45", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:48", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:78", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:93", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:101", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:105", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:41", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:42", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:93", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestCaseBuilder.cs:37", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestCaseBuilder.cs:63", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:127", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:143", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:149", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:167", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:63", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:64", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/ParameterDataProvider.cs:33", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/ParameterDataProvider.cs:48", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/ParameterDataSourceProvider.cs:23", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/ParameterDataSourceProvider.cs:34", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/ParameterDataSourceProvider.cs:36", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/SequentialStrategy.cs:26", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/SequentialStrategy.cs:35", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/AfterTestCommand.cs:29", 6).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/BeforeAndAfterTestCommand.cs:44", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/BeforeTestCommand.cs:35", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/CancelAfterCommand.cs:57", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/CancelAfterCommand.cs:61", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/ConstructFixtureCommand.cs:28", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/DisposeFixtureCommand.cs:24", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/FixturePerTestCaseCommand.cs:36", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/SetUpTearDownItem.cs:62", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/SetUpTearDownItem.cs:94", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/SetUpTearDownItem.cs:98", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionCommand.cs:27", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionCommand.cs:29", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionCommand.cs:30", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionCommand.cs:31", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionCommand.cs:35", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionCommand.cs:37", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionCommand.cs:38", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionCommand.cs:39", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:44", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:46", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:47", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:51", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:66", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:68", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:69", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:73", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestMethodCommand.cs:56", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestMethodCommand.cs:58", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestMethodCommand.cs:61", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TimeoutCommand.cs:95", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/CompositeWorkItem.cs:458", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventPump.cs:141", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventPump.cs:153", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventQueue.cs:114", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventQueue.cs:138", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventQueue.cs:62", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventQueue.cs:88", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/MainThreadWorkItemDispatcher.cs:38", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/ParallelWorkItemDispatcher.cs:156", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/ParallelWorkItemDispatcher.cs:247", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/SimpleWorkItemDispatcher.cs:56", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/SimpleWorkItemDispatcher.cs:66", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/SimpleWorkItemDispatcher.cs:85", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TestWorker.cs:151", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItem.cs:263", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItem.cs:43", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkShift.cs:142", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkShift.cs:183", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkShift.cs:186", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkShift.cs:197", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkShift.cs:206", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/GenericMethodHelper.cs:67", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/IgnoredTestCaseData.cs:58", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/IgnoredTestCaseData.cs:59", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/IgnoredTestCaseData.cs:65", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/MethodWrapper.cs:126", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/MethodWrapper.cs:135", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ParameterWrapper.cs:58", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ParameterWrapper.cs:67", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/PropertyBag.cs:157", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:418", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:421", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:67", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:89", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:96", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:484", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:486", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:490", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:541", 3).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/SafeSynchronizationContext.cs:31", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/SafeSynchronizationContext.cs:34", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/StackFilter.cs:77", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/StackFilter.cs:87", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestExecutionContext.cs:29", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestExecutionContext.cs:510", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:286", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:58", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:60", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:71", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:90", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestNameGenerator.cs:72", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestParameters.cs:132", 9).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestParameters.cs:43", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestParameters.cs:44", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestProgressReporter.cs:111", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestProgressReporter.cs:133", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestProgressReporter.cs:155", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestProgressReporter.cs:47", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestProgressReporter.cs:99", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ThreadUtility.cs:162", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:117", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:247", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:250", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:412", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeWrapper.cs:142", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeWrapper.cs:154", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:100", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:111", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:112", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:122", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:123", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:134", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:135", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:146", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:147", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:158", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:159", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:168", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:177", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:178", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:190", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:65", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataBase.cs:81", 5).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataWithReturnBase.cs:43", 4).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestContext.cs:396", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestFixtureData.cs:108", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestFixtureData.cs:120", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Throws.cs:116", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Throws.cs:95", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Warn.cs:267", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Warn.cs:284", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Warn.cs:303", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Warn.cs:404", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Warn.cs:421", 1).
+pkg_unplaced_at(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Warn.cs:440", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/DefaultTestAssemblyBuilder.cs:DefaultTestAssemblyBuilder.Build", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:FrameworkController.AddSetting", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:FrameworkController.Initialize", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/FrameworkController.cs:FrameworkController.InsertChildElements", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:NUnitTestAssemblyRunner.ConvertSetting", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:NUnitTestAssemblyRunner.CountTestCases", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:NUnitTestAssemblyRunner.CreateTestExecutionContext", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:NUnitTestAssemblyRunner.OnRunCompleted", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:NUnitTestAssemblyRunner.RunAsync", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Api/NUnitTestAssemblyRunner.cs:NUnitTestAssemblyRunner.StartRun", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.Exceptions.Async.System.cs:Assert.CatchAsync", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.Exceptions.Async.System.cs:Assert.DoesNotThrowAsync", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.Exceptions.Async.System.cs:Assert.ThrowsAsync", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.Exceptions.System.cs:Assert.Catch", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.Exceptions.System.cs:Assert.DoesNotThrow", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.Exceptions.System.cs:Assert.Throws", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.That.cs:Assert.ReportFailure", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.That.cs:Assert.That", 6).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.ThatAsync.cs:Assert.ThatAsync", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.cs:Assert.Fail", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.cs:Assert.IncrementAssertCount", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.cs:Assert.IssueWarning", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assert.cs:Assert.ReportFailure", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:Assume.ReportInconclusive", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Assume.cs:Assume.That", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/NetPlatformAttribute.cs:NetPlatformAttribute.IsPlatformSupported", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/RandomAttribute.cs:RandomAttribute.RandomDataSource.GetData", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/SetUpFixtureAttribute.cs:SetUpFixtureAttribute.IsValidFixtureType", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestCaseAttribute.cs:TestCaseAttribute.GetParametersForTestCase", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestCaseSourceAttribute.cs:TestCaseSourceAttribute.GetTestCasesFor", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureAttribute.cs:TestFixtureAttribute.BuildFrom", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureAttribute.cs:TestFixtureAttribute.DeduceTypeArgumentsFromArguments", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureSourceAttribute.cs:TestFixtureSourceAttribute.BuildFrom", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureSourceAttribute.cs:TestFixtureSourceAttribute.GetParametersFor", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/TestFixtureSourceAttribute.cs:TestFixtureSourceAttribute.GetTestFixtureSource", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/ValueSourceAttribute.cs:ValueSourceAttribute.GetDataSource", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Attributes/ValuesAttribute.cs:ValuesAttribute.GenerateData", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Compatibility/AttributeHelper.cs:AttributeHelper.GetCustomAttributes", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/AllItemsConstraint.cs:AllItemsConstraint.ApplyToEnumerable", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionEquivalentConstraint.cs:CollectionEquivalentConstraint.Matches", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionOrderedConstraint.cs:CollectionOrderedConstraint.Matches", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionSubsetConstraint.cs:CollectionSubsetConstraint.Matches", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionSupersetConstraint.cs:CollectionSupersetConstraint.Matches", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionTally.cs:CollectionTally.ItemsEqual", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionTally.cs:CollectionTally.ToList", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionTally.cs:CollectionTally.TryRemove", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/CollectionTally.cs:CollectionTally.TryRemove.TryRemoveSlow", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Constraint.cs:Constraint.ApplyTo", 80).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintBuilder.cs:ConstraintBuilder.Append", 7).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintBuilder.cs:ConstraintBuilder.ReduceOperatorStack", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintBuilder.cs:ConstraintBuilder.Resolve", 79).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintBuilder.cs:ConstraintBuilder.SetTopOperatorRightContext", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:ConstraintExpression.Append", 103).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:ConstraintExpression.Attribute", 4).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:ConstraintExpression.Contains", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:ConstraintExpression.Exactly", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:ConstraintExpression.InstanceOf", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:ConstraintExpression.ItemAt", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:ConstraintExpression.Property", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ConstraintExpression.cs:ConstraintExpression.TypeOf", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/DictionaryContainsKeyConstraint.cs:DictionaryContainsKeyConstraint.Matches", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/DictionaryContainsKeyValuePairConstraint.cs:DictionaryContainsKeyValuePairConstraint.Matches", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraint.cs:EqualConstraint.AdjustArgumentIfNeeded", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraint.cs:EqualConstraint.ApplyTo", 6).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraint.cs:EqualConstraint.EqualConstraint", 21).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraintResult.cs:EqualConstraintResult.DisplayDifferences", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualConstraintResult.cs:EqualConstraintResult.EqualConstraintResult", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualNumericWithoutUsingConstraint.cs:EqualNumericWithoutUsingConstraint.ConstraintResult", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualNumericWithoutUsingConstraintExtensions.cs:EqualNumericWithoutUsingConstraintExtensions.WithUpdatedBuilder", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualStringWithoutUsingConstraint.cs:EqualStringWithoutUsingConstraint.ApplyTo", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualStringWithoutUsingConstraint.cs:EqualStringWithoutUsingConstraint.ConstraintResult", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualTimeBasedConstraintWithTimeSpanTolerance{T}.cs:EqualTimeBasedConstraintWithTimeSpanTolerance.ApplyTo", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualTimeBasedConstraint{T}.cs:EqualTimeBaseConstraint.ApplyTo", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualUsingConstraint.cs:EqualUsingConstraint.ConstraintResult", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualUsingConstraint.cs:EqualUsingConstraint.EqualUsingConstraint", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/EqualityAdapter.cs:EqualityAdapter.AreEqual", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactCountConstraint.cs:ExactCountConstraint.ApplyToEnumerable", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactCountConstraint.cs:ExactCountConstraint.ExactCountConstraint", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ExactTypeConstraint.cs:ExactTypeConstraint.Matches", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/IEqualWithUsingConstraintExtensions.cs:IEqualWithUsingConstraintExtensions.WithUpdatedBuilder", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/IndexerConstraint.cs:IndexerConstraint.IndexerConstraint", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/MessageWriter.cs:MessageWriter.DisplayStringDifferences", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/MessageWriter.cs:MessageWriter.WriteMessageLine", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NUnitEqualityComparer.cs:NUnitEqualityComparer.AreEqual", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NUnitEqualityComparer.cs:NUnitEqualityComparer.AreEqual.GetType", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/NoItemConstraint.cs:NoItemConstraint.ApplyToEnumerable", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Numerics.cs:Numerics.AreEqual", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Numerics.cs:Numerics.Compare", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertiesComparerConfiguration.cs:PropertiesComparerConfiguration.Excluding", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertiesComparerConfiguration.cs:PropertiesComparerConfiguration.Map", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertiesComparerConfiguration.cs:PropertiesComparerConfiguration.SetTolerance", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/PropertiesComparerConfiguration.cs:PropertiesComparerConfiguration.Using", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/RangeConstraint.cs:RangeConstraint.CompareFromAndTo", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/RegexConstraint.cs:RegexConstraint.RegexConstraint", 7).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/SomeItemsConstraint.cs:SomeItemsConstraint.ApplyToEnumerable", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/StringConstraint.cs:StringConstraint.Matches", 10).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ThrowsConstraint.cs:ThrowsConstraint.ApplyTo", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ThrowsExceptionConstraint.cs:ThrowsExceptionConstraint.ApplyTo", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/ThrowsNothingConstraint.cs:ThrowsNothingConstraint.ApplyTo", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Tolerance.cs:Tolerance.LinearRange", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Tolerance.cs:Tolerance.PercentRange", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/Tolerance.cs:Tolerance.Tolerance", 6).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/TypeConstraint.cs:TypeConstraint.GetActualType", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Constraints/UniqueItemsConstraint.cs:UniqueItemsConstraint.GetNonUniqueItems", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/ExceptionExtensions.cs:ExceptionExtensions.GetStackTraceWithoutThrowing", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Guard.cs:Guard.ArgumentNotAsyncVoid", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:TNode.AddAttribute", 7).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:TNode.AddChildNode", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:TNode.AddElement", 4).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:TNode.AddElementWithCDATA", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:TNode.FromXml", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:TNode.TNode", 10).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TNode.cs:TNode.WriteTo", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TestMessage.cs:TestMessage.ToXml", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Interfaces/TestOutput.cs:TestOutput.ToXml", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/AssemblyHelper.cs:AssemblyHelper.Load", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/AssemblyHelper.cs:AssemblyHelper.ReflectionAssemblyLoader.TryGet", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/AsyncToSyncAdapter.cs:AsyncToSyncAdapter.Await", 4).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/AsyncToSyncAdapter.cs:AsyncToSyncAdapter.IsAsyncOperation", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DatapointProvider.cs:DatapointProvider.GetElementTypeFromMemberInfo", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:DefaultSuiteBuilder.BuildFrom", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:DefaultSuiteBuilder.BuildMultipleFixtures", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultSuiteBuilder.cs:DefaultSuiteBuilder.GetFixtureBuilderAttributes", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:DefaultTestCaseBuilder.BuildFrom", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:DefaultTestCaseBuilder.BuildParameterizedMethodSuite", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:DefaultTestCaseBuilder.BuildSingleTestMethod", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/DefaultTestCaseBuilder.cs:DefaultTestCaseBuilder.CanBuildFrom", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/MethodInfoCache.cs:MethodInfoCache.Get", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestCaseBuilder.cs:NUnitTestCaseBuilder.BuildTestMethod", 8).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestCaseBuilder.cs:NUnitTestCaseBuilder.CheckTestMethodAttributes", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestCaseBuilder.cs:NUnitTestCaseBuilder.CheckTestMethodSignature", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:NUnitTestFixtureBuilder.AddTestCasesToFixture", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:NUnitTestFixtureBuilder.BuildFrom", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NUnitTestFixtureBuilder.cs:NUnitTestFixtureBuilder.CheckTestFixtureIsValid", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NamespaceTreeBuilder.cs:NamespaceTreeBuilder.Add", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NamespaceTreeBuilder.cs:NamespaceTreeBuilder.AddSetUpFixture", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/NamespaceTreeBuilder.cs:NamespaceTreeBuilder.GetNamespaceSuite", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Builders/ProviderCache.cs:ProviderCache.GetInstanceOf", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/DelegatingTestCommand.cs:DelegatingTestCommand.RunTestMethodInThreadAbortSafeZone", 9).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/SkipCommand.cs:SkipCommand.GetProviderStackTrace", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/SkipCommand.cs:SkipCommand.GetSkipReason", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:TestActionItem.AfterTest", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestActionItem.cs:TestActionItem.BeforeTest", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Commands/TestMethodCommand.cs:TestMethodCommand.RunTestMethod", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ConstraintEvaluator.cs:ConstraintEvaluator.Evaluate", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/DisplayName.cs:DisplayName.GetValueString", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/DisposeHelper.cs:DisposeHelper.EnsureDisposed", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ExceptionHelper.cs:ExceptionHelper.AppendExceptionDataContents", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ExceptionHelper.cs:ExceptionHelper.AppendExceptionProperties", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ExceptionHelper.cs:ExceptionHelper.BuildMessage", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ExceptionHelper.cs:ExceptionHelper.BuildStackTrace", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ExceptionHelper.cs:ExceptionHelper.GetExceptionMessage", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ExceptionHelper.cs:ExceptionHelper.RecordException", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ExceptionHelper.cs:ExceptionHelper.RecordExceptionAsync", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventListenerTextWriter.cs:EventListenerTextWriter.FormatForListener", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventListenerTextWriter.cs:EventListenerTextWriter.TrySendLineToListener", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventListenerTextWriter.cs:EventListenerTextWriter.TrySendToListener", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/EventPump.cs:EventPump.Stop", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/MainThreadWorkItemDispatcher.cs:MainThreadWorkItemDispatcher.Dispatch", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/ParallelWorkItemDispatcher.cs:ParallelWorkItemDispatcher.Dispatch", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/ParallelWorkItemDispatcher.cs:ParallelWorkItemDispatcher.InitializeShifts", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.DisplayDifferences", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.DisplayStringDifferences", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.ResolveTypeNameDifference", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.WriteActualLine", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.WriteCaretLine", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.WriteDifferenceLine", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.WriteExpectedLine", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.WriteMessageLine", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/TextMessageWriter.cs:TextMessageWriter.WriteValue", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItem.cs:WorkItem.GetTargetApartment", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItem.cs:WorkItem.MarkNotRunnable", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItem.cs:WorkItem.RunOnCurrentThread", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItem.cs:WorkItem.RunOnSeparateThread", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItem.cs:WorkItem.WorkItemComplete", 6).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItemBuilder.cs:WorkItemBuilder.CreateWorkItem", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItemQueue.cs:WorkItemQueue.Enqueue", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkItemQueue.cs:WorkItemQueue.Start", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkShift.cs:WorkShift.Start", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Execution/WorkShift.cs:WorkShift.StartWorkers", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Extensions/IEnumerableExtensions.cs:IEnumerableExtensions.IsSortable", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Filters/InFilter.cs:InFilter.TryOptimize", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/GenericMethodHelper.cs:GenericMethodHelper.TryApplyArgType", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Logging/InternalTraceWriter.cs:InternalTraceWriter.InternalTraceWriter", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Logging/Logger.cs:Logger.Debug", 7).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Logging/Logger.cs:Logger.Error", 7).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Logging/Logger.cs:Logger.Info", 7).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Logging/Logger.cs:Logger.Log", 4).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/MethodWrapper.cs:MethodWrapper.Equals", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/NetPlatformHelper.cs:NetPlatformHelper.IsPlatformSupported", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ParamAttributeTypeConversions.cs:ParamAttributeTypeConversions.Convert", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ParamAttributeTypeConversions.cs:ParamAttributeTypeConversions.ConvertData", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ParamAttributeTypeConversions.cs:ParamAttributeTypeConversions.TryConvert", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/PlatformHelper.cs:PlatformHelper.IsPlatformSupported", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/PlatformHelper.cs:PlatformHelper.IsRuntimeSupported", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/PropertyBag.cs:PropertyBag.Add", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/PropertyBag.cs:PropertyBag.AddToXml", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.GetString", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.GetStringSafe", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.GetStringUnsafeArray", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.GetStringUnsafeSpan", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextByte", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextDecimal", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextEnum", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextLong", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextSByte", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextShort", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextUInt", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextULong", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.NextUShort", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.RawInt32", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.RawUInt32", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Randomizer.cs:Randomizer.RawUInt64", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:Reflect.Construct", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:Reflect.GetConstructors", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:Reflect.GetTypeArray", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:Reflect.InvokeMethod", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Reflect.cs:Reflect.PopulateOptionalArgsAndParamsArray", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:TestResult.AddAssertionsElement", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:TestResult.AddAttachmentsElement", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:TestResult.AddFailureElement", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:TestResult.AddOutputElement", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:TestResult.AddToXml", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:TestResult.RecordException", 6).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/Results/TestResult.cs:TestResult.ValidateAndUnwrap", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/RuntimeFramework.cs:RuntimeFramework.GetDefaultDisplayName", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/RuntimeFramework.cs:RuntimeFramework.GetShortName", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/RuntimeFramework.cs:RuntimeFramework.IsRuntimeTypeName", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/RuntimeFramework.cs:RuntimeFramework.ParseRuntimeType", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/RuntimeFramework.cs:RuntimeFramework.RuntimeFramework", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/SafeSynchronizationContext.cs:SafeSynchronizationContext.ExecuteSafely", 4).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:TestFilter.FromXml", 4).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:TestFilter.GetChildNodeFilters", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:TestFilter.MatchDescendant", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:TestFilter.MatchParent", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestFilter.cs:TestFilter.Pass", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestNameGenerator.cs:TestNameGenerator.GetDisplayName", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestParameters.cs:TestParameters.ApplyToTest", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TestProgressReporter.cs:TestProgressReporter.CreateTestStartedMessage", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ThreadUtility.cs:ThreadUtility.Kill", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:TypeHelper.GetDisplayName", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:TypeHelper.GetTypeArgumentsFromArguments", 3).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeHelper.cs:TypeHelper.TryGetBestCommonType", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.FullyShortenTypeName", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.GetShortenedGenericParams", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.GetShortenedGenericTypes", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.ReconstructGenericTypeName", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.ResolveTypeNameDifference", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/TypeNameDifferenceResolver.cs:TypeNameDifferenceResolver.ShortenTypeNames", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ValueGenerator.cs:ValueGenerator.Create", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ValueGenerator.cs:ValueGenerator.CreateStep", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Internal/ValueGenerator.cs:ValueGenerator.GenerateRange", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Is.cs:Is.EqualTo", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestCaseDataWithReturnBase.cs:TestCaseDataWithReturnBase.Returns", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/TestContext.cs:TestContext.AddFormatter", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Warn.cs:Warn.If", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/Warn.cs:Warn.Unless", 1).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/XmlExtensions.cs:XmlExtensions.EscapeInvalidXmlCharacters", 2).
+pkg_via(nuget, "nunit", "5.0.0", "src/NUnitFramework/framework/XmlExtensions.cs:XmlExtensions.WriteCDataSafe", 1).

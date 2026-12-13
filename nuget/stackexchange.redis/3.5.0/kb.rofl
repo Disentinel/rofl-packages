@@ -1,0 +1,447 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read stackexchange.redis 3.5.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "stackexchange.redis", "3.5.0", "https://github.com/seredis/StackExchange.Redis cf3ba8078581176aee48bcd0d6900c1fe737e047 nuspec src/StackExchange.Redis/StackExchange.Redis.csproj", 442, 267, 20261213).
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ArrayGrepRequest").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ArrayInfo").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "BacklogPolicy").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "BitFieldEncoding").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "BitFieldOffset").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "BitFieldOperation").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ChannelMessage").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ChannelMessageQueue").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClientInfo").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClientKillFilter").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClusterConfiguration").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClusterNode").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClusterSlotAssignment").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClusterSlotNode").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClusterSlotStatsEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClusterSlotStatsResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ClusterSlotsResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "CommandMap").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "CommandTrace").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "Condition").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ConditionResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ConfigurationOptions").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ConnectionAttemptCompletedEventArgs").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ConnectionCounters").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ConnectionFailedEventArgs").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ConnectionGroupMember").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ConnectionMultiplexer").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "EndPointCollection").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "EndPointEventArgs").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "Expiration").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ExponentialRetry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ExtensionMethods").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "GeoEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "GeoPosition").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "GeoRadiusResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "GeoSearchBox").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "GeoSearchCircle").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "GeoSearchShape").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "HashEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "HashImport").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "HashSlotMovedEventArgs").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "HotKeysResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "InternalErrorEventArgs").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "KeyNotification").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "LCSMatchResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "LatencyHistoryEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "LatencyLatestEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "Lease").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "LinearRetry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ListPopResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "LoadedLuaScript").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "LuaScript").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "NameValueEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisArrayEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisArrayIndex").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisArrayRange").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisChannel").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisCommandException").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisConnectionException").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisErrorEventArgs").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisException").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisFeatures").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisKey").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisKeyOrValue").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisServerException").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisStream").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisTimeoutException").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisValue").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RedisValueWithExpiry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RespReaderExtensions").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "RespResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "Role").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ServerCounters").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "SlotRange").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "SocketManager").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "SortedSetEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "SortedSetPopResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamAddOptions").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamAutoClaimIdsOnlyResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamAutoClaimResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamConfiguration").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamConsumer").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamConsumerInfo").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamEntry").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamGroupInfo").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamIdempotentId").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamInfo").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamPendingInfo").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamPendingMessageInfo").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StreamPosition").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StringIncrementResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "StringIndex").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "TestHarness").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "ValueCondition").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "VectorSetAddRequest").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "VectorSetInfo").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "VectorSetLink").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "VectorSetSimilaritySearchRequest").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis", "VectorSetSimilaritySearchResult").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "CircuitBreaker").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "DatabaseExtensions").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "FaultContext").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "GroupConnectionChangedEventArgs").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "HealthCheck").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "HealthCheckContext").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "HealthCheckProbe").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "HealthCheckProbeContext").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "HealthCheckProbePolicy").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "KeyWriteHealthCheckProbe").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "LagAwareOptions").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "MultiGroupOptions").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Availability", "RetryPolicy").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Configuration", "AzureManagedRedisOptionsProvider").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Configuration", "AzureOptionsProvider").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Configuration", "DefaultOptionsProvider").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Configuration", "LoggingTunnel").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Configuration", "RedisCloudOptionsProvider").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Configuration", "RedisEnterpriseOptionsProvider").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Configuration", "TlsOptions").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Configuration", "Tunnel").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/KeyspaceIsolation", "DatabaseExtensions").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Maintenance", "AzureMaintenanceEvent").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Maintenance", "ClusterSlotMigration").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Maintenance", "PushMaintenanceEvent").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Maintenance", "ServerMaintenanceEvent").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Profiling", "ProfiledCommandEnumerable").
+pkg_type(nuget, "stackexchange.redis", "3.5.0", "StackExchange/Redis/Profiling", "ProfilingSession").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "microsoft.extensions.logging.abstractions").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "respite").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "system.io.compression").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "system.io.hashing").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "system.io.pipelines").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "system.runtime.interopservices.runtimeinformation").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "system.text.json").
+pkg_depends(nuget, "stackexchange.redis", "3.5.0", "system.threading.channels").
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "AsciiHash", "HashCS", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ConcurrentDictionary", "Clear", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ConcurrentDictionary", "TryGetValue", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "Contains", "", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ExecuteMessage", "", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ExecuteMessage", "WriteTo", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "GC", "SuppressFinalize", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "GetType", "", 3).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "IPEndPoint", "", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "KeyEventPrefix", "IsCS", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "KeySpacePrefix", "IsCS", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "Math", "Pow", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ReadOnlySequence", "CopyTo", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ReadOnlySpan", "IndexOf", 6).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ReadOnlySpan", "StartsWith", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ReferenceEquals", "", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "", 3).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "Buffer", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "Clone", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "DemandScalar", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "MoveNext", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "MoveNextScalar", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "ReadBoolean", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "ReadByteArray", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "ReadInt64", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "ScalarLength", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "TryGetSpan", 2).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "RespReader", "TryReservePayload", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "SslProtocols", "ToString", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "SubKeyEventPrefix", "IsCS", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "SubKeySpaceEventPrefix", "IsCS", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "SubKeySpaceItemPrefix", "IsCS", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "SubKeySpacePrefix", "IsCS", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "XxHash3", "", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "XxHash3", "HashToUInt64", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "ZipArchive", "", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "direct", "SequenceEqual", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "direct", "Slice", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "direct.Slice", "CopyTo", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "directSub", "IndexOf", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "directSub", "Slice", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "directSub.Slice", "SequenceEqual", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "f", "IsEqual", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "group", "ReauthenticateAsync", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "keySpan", "Slice", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "keySpan.Slice", "CopyTo", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "muxer", "ReauthenticateAsync", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "node", "ToString", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "prefixed", "ToInner", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "sentinel", "DisposeAsync", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "sentinel.DisposeAsync", "ForAwait", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "span", "CopyTo", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "string", "Join", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "subscription", "RecycleConnection", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "tunnel", "ToString", 1).
+pkg_open_at(nuget, "stackexchange.redis", "3.5.0", "x", "AsRedisValue", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/APITypes/RedisArrayRange.cs:12", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ArrayInfo.cs:25", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Availability/HealthCheckProbe.cs:52", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Availability/HealthCheckProbe.cs:54", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Availability/HealthCheckProbe.cs:55", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Availability/MultiGroupMultiplexer.cs:35", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:331", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:335", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:337", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:75", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:81", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ClusterConfiguration.cs:331", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/CommandMap.cs:156", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/CommandMap.cs:176", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/CommandMap.cs:178", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/DefaultOptionsProvider.cs:131", 5).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/DefaultOptionsProvider.cs:148", 5).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/DefaultOptionsProvider.cs:87", 5).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:197", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:359", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:379", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:395", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:403", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:454", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:466", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:508", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:510", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:519", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/TlsOptions.cs:104", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/TlsOptions.cs:95", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:1225", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:1305", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:1306", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:1315", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:37", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.ExportConfiguration.cs:43", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.ExportConfiguration.cs:47", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.ExportConfiguration.cs:51", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.ExportConfiguration.cs:55", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.ExportConfiguration.cs:56", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.FeatureFlags.cs:56", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.FeatureFlags.cs:70", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.LibraryName.cs:45", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Reauthenticate.cs:104", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Reauthenticate.cs:110", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Reauthenticate.cs:70", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Reauthenticate.cs:73", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Reauthenticate.cs:74", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Reauthenticate.cs:81", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:1654", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:1665", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:1680", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:1720", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:1743", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:2274", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:231", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:3005", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:3016", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:3018", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:3034", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/EndPointCollection.cs:87", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Exceptions.cs:179", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Exceptions.cs:88", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ExtensionMethods.cs:198", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ExtensionMethods.cs:220", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ExtensionMethods.cs:276", 2).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ExtensionMethods.cs:298", 2).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ExtensionMethods.cs:301", 2).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:282", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:293", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:512", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:643", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:894", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Lease.cs:66", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/LuaScript.cs:151", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/LuaScript.cs:164", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/LuaScript.cs:183", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/LuaScript.cs:203", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/LuaScript.cs:272", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/LuaScript.cs:290", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Profiling/ProfiledCommandEnumerable.cs:112", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:401", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:411", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:457", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisFeatures.cs:372", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisResult.cs:351", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisResult.cs:360", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisResult.cs:97", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:1761", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:1830", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RespReaderExtensions.cs:101", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RespResult.cs:105", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RespResult.cs:121", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RespResult.cs:93", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/TestHarness.cs:108", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/TestHarness.cs:162", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/TestHarness.cs:163", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/TestHarness.cs:164", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/TestHarness.cs:166", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/TestHarness.cs:46", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ValueCondition.cs:190", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ValueCondition.cs:193", 1).
+pkg_unplaced_at(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ValueCondition.cs:87", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/APITypes/HashEntry.cs:HashEntry.GetHashCode", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/APITypes/HashImport.cs:HashImport.SafeDiscardAsync", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/APITypes/NameValueEntry.cs:NameValueEntry.GetHashCode", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/APITypes/RedisArrayEntry.cs:RedisArrayEntry.GetHashCode", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ArrayInfo.cs:ArrayInfo.ToDictionary.AddIfMissing", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ArrayInfo.cs:ArrayInfo.TryRead", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Availability/HealthCheck.Execute.cs:HealthCheck.CheckHealthCoreAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Availability/HealthCheck.cs:HealthCheck.Builder.Create", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Availability/HealthCheckProbe.cs:KeyWriteHealthCheckProbe.CheckHealthAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Availability/MultiGroupMultiplexer.cs:MultiGroupMultiplexer.ConnectAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:ChannelMessageQueue.OnMessageAsyncImpl", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:ChannelMessageQueue.OnMessageSyncImpl", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:ChannelMessageQueue.UnsubscribeAsyncImpl", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ChannelMessageQueue.cs:ChannelMessageQueue.UnsubscribeImpl", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ClusterConfiguration.cs:ClusterConfiguration.GetBySlot", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ClusterConfiguration.cs:ClusterNode.Equals", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/CommandMap.cs:CommandMap.AppendDeltas", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/CommandMap.cs:CommandMap.AssertAvailable", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/CommandMap.cs:CommandMap.CreateImpl", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/CompletedDefaultTask.cs:CompletedTask.Default", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:LoggingTunnel.DefaultFormatCommand.IsSimple", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:LoggingTunnel.ReplayAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:LoggingTunnel.StreamRespReader.ReadOneAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:LoggingTunnel.StreamRespReader.TryTakeOne", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:LoggingTunnel.StreamRespReader.ValidateAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:LoggingTunnel.TlsHandshakeAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Configuration/LoggingTunnel.cs:LoggingTunnel.ValidateAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.Append", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.Apply", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.CreatePemUserCertificateCallback", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.CreatePfxUserCertificateCallback", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.DoParse", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.LoadPemUserCertificate", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.LoadPfxUserCertificate", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.Parse", 6).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.ToString", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.ToString.FormatProtocol", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConfigurationOptions.cs:ConfigurationOptions.TrustIssuerCallback", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.ExportConfiguration.cs:ConnectionMultiplexer.Write", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Reauthenticate.cs:ConnectionMultiplexer.CreateAuthMessage", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Reauthenticate.cs:ConnectionMultiplexer.SendAuthAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Sentinel.cs:ConnectionMultiplexer.GetSentinelMasterConnectionAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Sentinel.cs:ConnectionMultiplexer.SentinelConnect", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Sentinel.cs:ConnectionMultiplexer.SentinelConnectAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Sentinel.cs:ConnectionMultiplexer.SentinelPrimaryConnect", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Sentinel.cs:ConnectionMultiplexer.SentinelPrimaryConnectAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.Verbose.cs:ConnectionMultiplexer.OnClosing", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.Close", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.CloseAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.Connect", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.ConnectAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.ConnectImpl", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.ConnectImplAsync", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.DisposeAndClearServers", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.GetServer", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.GetServers", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.GetStatus", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.PublishReconfigureImpl", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.QuitAllServers", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.ReconfigureAsync", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.ReconfigureIfNeeded", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.SelectServer", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.ServerSnapshot.GetEndPoints", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.TryResolveServerEndPoint", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.WaitAllIgnoreErrors", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ConnectionMultiplexer.cs:ConnectionMultiplexer.WaitAllIgnoreErrorsAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Dependencies.cs:Dependencies.Assert", 4).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/EndPointCollection.cs:EndPointCollection.Add", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/EndPointCollection.cs:EndPointCollection.SetDefaultPorts", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.FormatDouble", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.FormatInt64", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.FormatUInt64", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.MeasureInt64", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.MeasureUInt64", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.ParseEndPoint", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.ToString", 7).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.ToStringHostOnly", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.TryParseDouble", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.TryParseEndPoint", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Format.cs:Format.TryParseInt64", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:KeyNotification.ExtractLengthPrefixedValue", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:KeyNotification.GetKeyCharCount.SlowMeasure", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:KeyNotification.GetKeySpan", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:KeyNotification.KeyStartsWith", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:KeyNotification.TryCopyKey.SlowCopy", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotification.cs:KeyNotification.TryParse", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/KeyNotificationTypeMetadata.cs:KeyNotificationTypeMetadata.GetRawBytes", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Lease.cs:Lease.Create", 4).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/LuaScript.cs:LuaScript.ExtractParameters", 4).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/Maintenance/AzureMaintenanceEvent.cs:AzureMaintenanceEvent.AddListenerAsync", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/MessageWriter.cs:MessageWriter.FlushBlockBuffer", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/MessageWriter.cs:MessageWriter.ReleaseBlockBuffer", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/MessageWriter.cs:MessageWriter.RevertBlockBuffer", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ReadOnlySequenceExtensions.cs:ReadOnlySequenceExtensions.StartsWith", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.AppendAndAdvance", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.AppendDatabase", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.BuildKeySpaceChannel", 6).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.Clone", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.CreateKeyEvent", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.GetHashCode", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisChannel.cs:RedisChannel.SubKeySpaceEvent", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisFeatures.cs:VersionExtensions.GetNormalizedHashCode", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisKey.cs:RedisKey.AsRedisValue", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisKey.cs:RedisKey.CopyTo", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisKey.cs:RedisKey.Equals", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisKey.cs:RedisKey.EqualsImpl", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisKey.cs:RedisKey.GetHashCode", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisKey.cs:RedisKey.TryGetSimpleBuffer", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisKeyOrValue.cs:RedisKeyOrValue.Equals", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisResult.cs:RedisResult.Create", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisResult.cs:RedisResult.EmptyArray", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisResult.cs:RedisResult.ToString", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisResult.cs:RedisResult.TryCreate", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.AsMemory", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.BlobStartsWith", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.CompareTo", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.CopyRawSequence", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.CopyTo", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.Digest", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.Equals", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.FromRaw", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.GetByteCount", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.GetCharCount", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.GetHashCode", 12).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.RawSequence", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.ReflectionTryGetBuffer", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.StartsWith", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.TryGetSpan", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.TryParse", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.TryParseDouble", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RedisValue.cs:RedisValue.UnsafeRawSpan", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/RespReaderExtensions.cs:RespReaderExtensions.TryReadCanonicalNumber", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ScriptParameterMapper.cs:ScriptParameterMapper.PrepareScript", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ServerSelectionStrategy.cs:ServerSelectionStrategy.CombineSlot", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ServerSelectionStrategy.cs:ServerSelectionStrategy.GetHashSlot", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ServerSelectionStrategy.cs:ServerSelectionStrategy.HashSlot", 3).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/TaskExtensions.cs:TaskExtensions.RedisFireAndForget", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/TestHarness.cs:TestHarness.Fixup", 2).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ValueCondition.cs:ValueCondition.CalculateDigest", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ValueCondition.cs:ValueCondition.ToString", 1).
+pkg_via(nuget, "stackexchange.redis", "3.5.0", "src/StackExchange.Redis/ValueCondition.cs:ValueCondition.WriteHex", 1).

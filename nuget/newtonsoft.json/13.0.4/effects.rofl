@@ -1,0 +1,188 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of newtonsoft.json 13.0.4 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "JsonTextWriter", "Flush", clock).
+api_effect(csharp, "JsonTextWriter", "Flush", disk_write).
+api_effect(csharp, "JsonTextWriter", "Flush", net_request).
+api_effect(csharp, "JsonTextWriter", "Flush", os_info).
+api_effect(csharp, "JsonTextWriter", "Flush", sleep).
+api_effect(csharp, "JsonTextWriter", "Flush", stderr).
+api_effect(csharp, "JsonTextWriter", "Flush", stdout).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", clock).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", disk_write).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", net_request).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", os_info).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", sleep).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", stderr).
+api_effect(csharp, "JsonTextWriter", "WriteRaw", stdout).
+api_none(csharp, "BinaryConverter", "").
+api_none(csharp, "BinaryConverter", "CanConvert").
+api_none(csharp, "BsonObjectId", "").
+api_none(csharp, "BsonObjectIdConverter", "").
+api_none(csharp, "BsonObjectIdConverter", "CanConvert").
+api_none(csharp, "BsonObjectIdConverter", "ReadJson").
+api_none(csharp, "BsonReader", "").
+api_none(csharp, "BsonWriter", "").
+api_none(csharp, "BsonWriter", "Flush").
+api_none(csharp, "CamelCaseNamingStrategy", "").
+api_none(csharp, "CamelCasePropertyNamesContractResolver", "").
+api_none(csharp, "CustomCreationConverter", "").
+api_none(csharp, "CustomCreationConverter", "WriteJson").
+api_none(csharp, "DataSetConverter", "").
+api_none(csharp, "DataTableConverter", "").
+api_none(csharp, "DateTimeConverterBase", "").
+api_none(csharp, "DateTimeConverterBase", "CanConvert").
+api_none(csharp, "DefaultContractResolver", "").
+api_none(csharp, "DefaultJsonNameTable", "").
+api_none(csharp, "DefaultJsonNameTable", "Add").
+api_none(csharp, "DefaultJsonNameTable", "Get").
+api_none(csharp, "DefaultNamingStrategy", "").
+api_none(csharp, "DefaultSerializationBinder", "").
+api_none(csharp, "DefaultSerializationBinder", "BindToName").
+api_none(csharp, "DiagnosticsTraceWriter", "").
+api_none(csharp, "DiscriminatedUnionConverter", "").
+api_none(csharp, "DynamicValueProvider", "").
+api_none(csharp, "EntityKeyMemberConverter", "").
+api_none(csharp, "ErrorEventArgs", "").
+api_none(csharp, "ExpandoObjectConverter", "").
+api_none(csharp, "ExpandoObjectConverter", "CanConvert").
+api_none(csharp, "ExpandoObjectConverter", "WriteJson").
+api_none(csharp, "ExpressionValueProvider", "").
+api_none(csharp, "IsoDateTimeConverter", "").
+api_none(csharp, "IsoDateTimeConverter", "CanConvert").
+api_none(csharp, "JArray", "").
+api_none(csharp, "JArray", "Add").
+api_none(csharp, "JArray", "AddAnnotation").
+api_none(csharp, "JArray", "AfterSelf").
+api_none(csharp, "JArray", "Ancestors").
+api_none(csharp, "JArray", "AncestorsAndSelf").
+api_none(csharp, "JArray", "BeforeSelf").
+api_none(csharp, "JArray", "Children").
+api_none(csharp, "JArray", "CopyTo").
+api_none(csharp, "JArray", "CreateReader").
+api_none(csharp, "JArray", "CreateWriter").
+api_none(csharp, "JConstructor", "AddAnnotation").
+api_none(csharp, "JConstructor", "AfterSelf").
+api_none(csharp, "JConstructor", "Ancestors").
+api_none(csharp, "JConstructor", "AncestorsAndSelf").
+api_none(csharp, "JConstructor", "BeforeSelf").
+api_none(csharp, "JConstructor", "Children").
+api_none(csharp, "JConstructor", "CreateReader").
+api_none(csharp, "JConstructor", "CreateWriter").
+api_none(csharp, "JContainer", "AddAnnotation").
+api_none(csharp, "JContainer", "AfterSelf").
+api_none(csharp, "JContainer", "Ancestors").
+api_none(csharp, "JContainer", "AncestorsAndSelf").
+api_none(csharp, "JContainer", "BeforeSelf").
+api_none(csharp, "JContainer", "Children").
+api_none(csharp, "JContainer", "CreateReader").
+api_none(csharp, "JContainer", "CreateWriter").
+api_none(csharp, "JEnumerable", "").
+api_none(csharp, "JEnumerable", "Equals").
+api_none(csharp, "JObject", "AddAnnotation").
+api_none(csharp, "JObject", "AfterSelf").
+api_none(csharp, "JObject", "Ancestors").
+api_none(csharp, "JObject", "AncestorsAndSelf").
+api_none(csharp, "JObject", "BeforeSelf").
+api_none(csharp, "JObject", "Children").
+api_none(csharp, "JObject", "CreateReader").
+api_none(csharp, "JObject", "CreateWriter").
+api_none(csharp, "JObject", "GetEnumerator").
+api_none(csharp, "JProperty", "AddAnnotation").
+api_none(csharp, "JProperty", "AfterSelf").
+api_none(csharp, "JProperty", "Ancestors").
+api_none(csharp, "JProperty", "AncestorsAndSelf").
+api_none(csharp, "JProperty", "BeforeSelf").
+api_none(csharp, "JProperty", "Children").
+api_none(csharp, "JProperty", "CreateReader").
+api_none(csharp, "JProperty", "CreateWriter").
+api_none(csharp, "JPropertyDescriptor", "").
+api_none(csharp, "JPropertyDescriptor", "CanResetValue").
+api_none(csharp, "JPropertyDescriptor", "GetValue").
+api_none(csharp, "JPropertyDescriptor", "ResetValue").
+api_none(csharp, "JPropertyDescriptor", "ShouldSerializeValue").
+api_none(csharp, "JRaw", "").
+api_none(csharp, "JRaw", "AddAnnotation").
+api_none(csharp, "JRaw", "AfterSelf").
+api_none(csharp, "JRaw", "Ancestors").
+api_none(csharp, "JRaw", "AncestorsAndSelf").
+api_none(csharp, "JRaw", "BeforeSelf").
+api_none(csharp, "JRaw", "CreateReader").
+api_none(csharp, "JToken", "AddAnnotation").
+api_none(csharp, "JToken", "AfterSelf").
+api_none(csharp, "JToken", "Ancestors").
+api_none(csharp, "JToken", "AncestorsAndSelf").
+api_none(csharp, "JToken", "BeforeSelf").
+api_none(csharp, "JToken", "CreateReader").
+api_none(csharp, "JTokenReader", "").
+api_none(csharp, "JTokenReader", "Close").
+api_none(csharp, "JTokenWriter", "").
+api_none(csharp, "JTokenWriter", "Flush").
+api_none(csharp, "JValue", "AddAnnotation").
+api_none(csharp, "JValue", "AfterSelf").
+api_none(csharp, "JValue", "Ancestors").
+api_none(csharp, "JValue", "AncestorsAndSelf").
+api_none(csharp, "JValue", "BeforeSelf").
+api_none(csharp, "JValue", "CreateReader").
+api_none(csharp, "JavaScriptDateTimeConverter", "").
+api_none(csharp, "JavaScriptDateTimeConverter", "CanConvert").
+api_none(csharp, "JsonArrayAttribute", "").
+api_none(csharp, "JsonCloneSettings", "").
+api_none(csharp, "JsonConverter", "").
+api_none(csharp, "JsonConverterAttribute", "").
+api_none(csharp, "JsonConverterCollection", "").
+api_none(csharp, "JsonDictionaryAttribute", "").
+api_none(csharp, "JsonDynamicContract", "").
+api_none(csharp, "JsonException", "").
+api_none(csharp, "JsonExtensionDataAttribute", "").
+api_none(csharp, "JsonISerializableContract", "").
+api_none(csharp, "JsonLinqContract", "").
+api_none(csharp, "JsonLoadSettings", "").
+api_none(csharp, "JsonMergeSettings", "").
+api_none(csharp, "JsonNameTable", "").
+api_none(csharp, "JsonObjectAttribute", "").
+api_none(csharp, "JsonObjectContract", "").
+api_none(csharp, "JsonProperty", "").
+api_none(csharp, "JsonProperty", "ToString").
+api_none(csharp, "JsonPropertyAttribute", "").
+api_none(csharp, "JsonPropertyCollection", "").
+api_none(csharp, "JsonPropertyCollection", "GetClosestMatchProperty").
+api_none(csharp, "JsonPropertyCollection", "GetProperty").
+api_none(csharp, "JsonReader", "Close").
+api_none(csharp, "JsonReaderException", "").
+api_none(csharp, "JsonSchema", "").
+api_none(csharp, "JsonSchemaException", "").
+api_none(csharp, "JsonSchemaGenerator", "").
+api_none(csharp, "JsonSchemaResolver", "").
+api_none(csharp, "JsonSchemaResolver", "GetSchema").
+api_none(csharp, "JsonSelectSettings", "").
+api_none(csharp, "JsonSerializationException", "").
+api_none(csharp, "JsonSerializer", "").
+api_none(csharp, "JsonSerializerSettings", "").
+api_none(csharp, "JsonStringContract", "").
+api_none(csharp, "JsonTextReader", "HasLineInfo").
+api_none(csharp, "JsonValidatingReader", "").
+api_none(csharp, "JsonWriter", "WriteRaw").
+api_none(csharp, "JsonWriterException", "").
+api_none(csharp, "KebabCaseNamingStrategy", "").
+api_none(csharp, "KeyValuePairConverter", "").
+api_none(csharp, "KeyValuePairConverter", "CanConvert").
+api_none(csharp, "MemoryTraceWriter", "").
+api_none(csharp, "MemoryTraceWriter", "GetTraceMessages").
+api_none(csharp, "MemoryTraceWriter", "ToString").
+api_none(csharp, "NamingStrategy", "").
+api_none(csharp, "ReflectionAttributeProvider", "").
+api_none(csharp, "ReflectionValueProvider", "").
+api_none(csharp, "RegexConverter", "").
+api_none(csharp, "RegexConverter", "CanConvert").
+api_none(csharp, "SerializationBinder", "").
+api_none(csharp, "SerializationBinder", "BindToName").
+api_none(csharp, "SnakeCaseNamingStrategy", "").
+api_none(csharp, "StringEnumConverter", "CanConvert").
+api_none(csharp, "UnixDateTimeConverter", "").
+api_none(csharp, "UnixDateTimeConverter", "CanConvert").
+api_none(csharp, "VersionConverter", "").
+api_none(csharp, "VersionConverter", "CanConvert").
+api_none(csharp, "XmlNodeConverter", "").

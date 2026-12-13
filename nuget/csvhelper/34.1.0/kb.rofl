@@ -1,0 +1,257 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read csvhelper 34.1.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "csvhelper", "34.1.0", "https://github.com/JoshClose/CsvHelper b4151b6dbafc90de35a3016ba96218ecc4e6f88c nuspec src/CsvHelper/CsvHelper.csproj", 147, 39, 20261213).
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvBooleanValuesAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvColumnAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvConstantAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvConstructorAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvConverterAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvCultureAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvDataReader").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvDefaultAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvDynamicRecord").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvEnumExtensions").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvEnumNameAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvField").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvFormatAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvFormatException").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvIgnoreAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvIgnoreBaseAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvMalformedRecord").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvNullValuesAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvOptionsAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvReader").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvReaderOptions").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvRecordAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvRecordError").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvRecordMapAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvRecordMapper").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvRecordMember").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvRecordProjectionsAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvRecordWriter").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvRow").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvSeparatorStream").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvValidateAttribute").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvValidationException").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvWriter").
+pkg_type(nuget, "csvhelper", "34.1.0", "CsvHelper", "CsvWriterOptions").
+pkg_depends(nuget, "csvhelper", "34.1.0", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "csvhelper", "34.1.0", "system.memory").
+pkg_depends(nuget, "csvhelper", "34.1.0", "system.runtime.compilerservices.unsafe").
+pkg_open_at(nuget, "csvhelper", "34.1.0", "DataTable", "", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "DbEnumerator", "", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "IFormatProvider", "AsSpan", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "ReadOnlySpan", "IndexOfAny", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "ReferenceEquals", "", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "RuntimeHelpers", "RunModuleConstructor", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "Utf8Formatter", "TryFormat", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "f", "GetType", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "f", "ToString", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "f.ToString", "AsSpan", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "object", "GetType", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "projection", "", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "reader", "Map", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "reader", "TryMap", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "separatorStream", "Attach", 1).
+pkg_open_at(nuget, "csvhelper", "34.1.0", "string", "Join", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:172", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:179", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:238", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:244", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:250", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:256", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:262", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:269", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:275", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:281", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:299", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:300", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:301", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:302", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:303", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:304", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:305", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:306", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:307", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:308", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:309", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:310", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:311", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:312", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:313", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:316", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:54", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvEnumExtensions.cs:62", 2).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvEnumExtensions.cs:98", 2).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:442", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:472", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:501", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:531", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:569", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:638", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:640", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:133", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:197", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:232", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:264", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:293", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:330", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:350", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:51", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReaderOptions.cs:130", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordAttributes.cs:107", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordAttributes.cs:113", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordAttributes.cs:18", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordAttributes.cs:395", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordAttributes.cs:448", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordAttributes.cs:464", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordMapper.cs:546", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordMapper.cs:623", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordMapper.cs:638", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRow.cs:128", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRow.cs:99", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvSeparatorStream.cs:342", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1457", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1458", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1470", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1471", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1590", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1591", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1599", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1600", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1618", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1619", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1627", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:1628", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:303", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:484", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:486", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:488", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:493", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:537", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:543", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:589", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:600", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:601", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:602", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:603", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:604", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:605", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:606", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:607", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:608", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:609", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:613", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:640", 1).
+pkg_unplaced_at(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriterOptions.cs:91", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDataReader.cs:CsvDataReader.GetValue", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDynamicRecord.cs:CsvDynamicRecord.FieldSpan", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDynamicRecord.cs:CsvDynamicRecord.IndexOf", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvDynamicRecord.cs:CsvDynamicRecord.Unquote", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvEnumExtensions.cs:CsvEnumExtensions.Parse", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.DecodeField", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.FindNthHeader", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.GetFieldIndex", 5).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.GetSpan", 13).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.GetString", 9).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.GetStringOrNull", 4).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.MakeString", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.Parse", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.ParseWith", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.TryGetFieldIndex", 3).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.TryParseWith", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Fields.cs:CsvReader.Utf8ToString", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.FixedWidth.cs:CsvReader.FixedWidthField", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Parallel.cs:CsvReader.ParallelEnumerate", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Parallel.cs:CsvReader.ParallelIterator", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:CsvReader.Map", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:CsvReader.Mapper", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:CsvReader.ParallelEnumerate", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:CsvReader.Records", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:CsvReader.RecordsSkippingErrors", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:CsvReader.Refill", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:CsvReader.TryMap", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Records.cs:CsvReader.TryRefill", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Source.cs:CsvReader.Create", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Source.cs:CsvReader.DisposeSource", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Source.cs:CsvReader.DisposeSourceAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.Source.cs:CsvReader.Refill", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.CsvReader", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.Dispose", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.EnsureHeader", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.EnsureHeaderAsync", 3).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.LooseHeaderIndex", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.Read", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.ReadAsync", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.ReadAsyncSlow", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.ReadSlow", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.ReplaceHeader", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.ThrowIfDisposed", 7).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvReader.cs:CsvReader.TryNextRecord", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordMapper.cs:CsvRecordMapper.Create", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordMapper.cs:CsvRecordMapper.Find", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordMapper.cs:CsvRecordMapper.Load", 3).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordWriter.cs:CsvRecordWriter.Create", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvRecordWriter.cs:CsvRecordWriter.Load", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvSeparatorStream.cs:CsvSeparatorStream.Finish", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvSeparatorStream.cs:CsvSeparatorStream.Read", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvSeparatorStream.cs:CsvSeparatorStream.ReadAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvSeparatorStream.cs:CsvSeparatorStream.ReadDirectAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvSeparatorStream.cs:CsvSeparatorStream.ReadSmall", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvSeparatorStream.cs:CsvSeparatorStream.ReadSmallAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Dynamic.cs:CsvWriter.WriteDynamicRecords", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Dynamic.cs:CsvWriter.WriteDynamicRecordsAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Parallel.cs:CsvWriter.ParallelDegree", 4).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Parallel.cs:CsvWriter.ParallelSource.Dispose", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Parallel.cs:CsvWriter.ParallelWriteCoreAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Parallel.cs:CsvWriter.ParallelWriteDynamic", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Parallel.cs:CsvWriter.ParallelWriteItems", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Parallel.cs:CsvWriter.ParallelWriteRecordsCoreAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Parallel.cs:CsvWriter.ParallelWriteWith", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Records.cs:CsvWriter.RecordWriter", 5).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Records.cs:CsvWriter.WriteHeader", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Records.cs:CsvWriter.WriteHeaderFields", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Records.cs:CsvWriter.WriteRecord", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Records.cs:CsvWriter.WriteRecordFields", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Records.cs:CsvWriter.WriteRecordsAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.Records.cs:CsvWriter.WriteRecordsWith", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.Create", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.CsvWriter", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.Encode", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.EndRecord", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.EndRecordAsync", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.FinishRecord", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.FlushBuffer", 3).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.FlushBufferAsync", 3).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.Grow", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.TerminateOpenRecord", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.ThrowIfDisposed", 5).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.Transcode", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteComment", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteField", 5).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteFieldOther", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteFormattable", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteHeader", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteNewLine", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteNull", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteRecord", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteText", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/CsvWriter.cs:CsvWriter.WriteUtf8", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/AsciiField.cs:AsciiField.TryNarrow", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/CsvDynamicSchema.cs:CsvDynamicSchema.NameOf", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/CsvEnum.cs:CsvEnum.Parse", 4).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/CsvEnum.cs:CsvEnum.TryParse", 5).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/CsvStringPool.cs:CsvStringPool.Get", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/FloatFormatter.cs:FloatFormatter.TryFormat", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Internal/RecordNesting.cs:RecordNesting.Enter", 3).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Polyfills/Extensions.cs:PolyfillExtensions.ContainsAny", 1).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Polyfills/Extensions.cs:PolyfillStaticExtensions.ThrowIf", 2).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Polyfills/MemoryMarshal.cs:MemoryMarshal.GetArrayDataReference", 3).
+pkg_via(nuget, "csvhelper", "34.1.0", "src/CsvHelper/Polyfills/MemoryMarshal.cs:MemoryMarshal.TryGetArray", 1).

@@ -1,0 +1,262 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read polly 8.9.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "polly", "8.9.1", "https://github.com/App-vNext/Polly 8c62032728ca06347daea183d1b45792cbf47216 nuspec src/Polly/Polly.csproj", 368, 77, 20261213).
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AdvancedCircuitBreakerSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AdvancedCircuitBreakerTResultSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncAdvancedCircuitBreakerSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncAdvancedCircuitBreakerTResultSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncCircuitBreakerSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncCircuitBreakerTResultSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncFallbackSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncFallbackTResultSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncRetrySyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "AsyncRetryTResultSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "CircuitBreakerSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "CircuitBreakerTResultSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "Context").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "DelegateResult").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "ExceptionPredicates").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "FallbackSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "FallbackTResultSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "IAsyncPolicyExtensions").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "IAsyncPolicyPolicyWrapExtensions").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "ISyncPolicyExtensions").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "ISyncPolicyPolicyWrapExtensions").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "Policy").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "PolicyBase").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "PolicyBuilder").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "PolicyResult").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "ResiliencePipelineConversionExtensions").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "ResultPredicates").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "RetrySyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly", "RetryTResultSyntax").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Bulkhead", "AsyncBulkheadPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Bulkhead", "BulkheadPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Bulkhead", "BulkheadRejectedException").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "AbsoluteTtl").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "AsyncCachePolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "AsyncSerializingCacheProvider").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "CachePolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "CacheProviderExtensions").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "ContextualTtl").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "DefaultCacheKeyStrategy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "NonSlidingTtl").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "RelativeTtl").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "ResultTtl").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "SerializingCacheProvider").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "SlidingTtl").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Caching", "Ttl").
+pkg_type(nuget, "polly", "8.9.1", "Polly/CircuitBreaker", "AsyncCircuitBreakerPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/CircuitBreaker", "BrokenCircuitException").
+pkg_type(nuget, "polly", "8.9.1", "Polly/CircuitBreaker", "CircuitBreakerPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Fallback", "AsyncFallbackPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Fallback", "FallbackPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/NoOp", "AsyncNoOpPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/NoOp", "NoOpPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/RateLimit", "AsyncRateLimitPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/RateLimit", "RateLimitPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/RateLimit", "RateLimitRejectedException").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Registry", "PolicyRegistry").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Retry", "AsyncRetryPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Retry", "RetryPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Timeout", "AsyncTimeoutPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Timeout", "TimeoutPolicy").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Utilities", "ExceptionExtensions").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Utilities", "SystemClock").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Utilities", "TaskHelper").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Wrap", "AsyncPolicyWrap").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Wrap", "IPolicyWrapExtension").
+pkg_type(nuget, "polly", "8.9.1", "Polly/Wrap", "PolicyWrap").
+pkg_depends(nuget, "polly", "8.9.1", "polly.core").
+pkg_derived_with(nuget, "polly", "8.9.1", "polly.core/8.9.1/effects.rofl").
+pkg_open_at(nuget, "polly", "8.9.1", "AdvancedCircuitController", "", 6).
+pkg_open_at(nuget, "polly", "8.9.1", "AsyncBulkheadPolicy", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "AsyncCachePolicy", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "AsyncCircuitBreakerPolicy", "", 6).
+pkg_open_at(nuget, "polly", "8.9.1", "AsyncFallbackPolicy", "", 3).
+pkg_open_at(nuget, "polly", "8.9.1", "AsyncPolicyWrap", "", 20).
+pkg_open_at(nuget, "polly", "8.9.1", "AsyncRateLimitPolicy", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "AsyncRetryPolicy", "", 12).
+pkg_open_at(nuget, "polly", "8.9.1", "AsyncTimeoutPolicy", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "BulkheadPolicy", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "CachePolicy", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "CircuitBreakerPolicy", "", 6).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "AddOrUpdate", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "Clear", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "ContainsKey", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "GetEnumerator", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "GetOrAdd", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "TryAdd", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "TryGetValue", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "TryRemove", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConcurrentDictionary", "TryUpdate", 1).
+pkg_open_at(nuget, "polly", "8.9.1", "ConsecutiveCountCircuitController", "", 6).
+pkg_open_at(nuget, "polly", "8.9.1", "Equals", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "FallbackPolicy", "", 3).
+pkg_open_at(nuget, "polly", "8.9.1", "Func", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "GC", "SuppressFinalize", 2).
+pkg_open_at(nuget, "polly", "8.9.1", "GetExceptionType", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "LockFreeTokenBucketRateLimiter", "", 20).
+pkg_open_at(nuget, "polly", "8.9.1", "PolicyKeyMustBeImmutableException", "", 20).
+pkg_open_at(nuget, "polly", "8.9.1", "PolicyWrap", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "RateLimitPolicy", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "RelativeTtl", "", 20).
+pkg_open_at(nuget, "polly", "8.9.1", "RestorePolicyContext", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "RetryPolicy", "", 12).
+pkg_open_at(nuget, "polly", "8.9.1", "SetPolicyContext", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "SystemClock", "DateTimeOffsetUtcNow", 2).
+pkg_open_at(nuget, "polly", "8.9.1", "TimeoutPolicy", "", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "TimeoutValidator", "ValidateSecondsTimeout", 20).
+pkg_open_at(nuget, "polly", "8.9.1", "TimeoutValidator", "ValidateTimeSpanTimeout", 20).
+pkg_open_at(nuget, "polly", "8.9.1", "policies", "Skip", 20).
+pkg_open_at(nuget, "polly", "8.9.1", "policies.Skip", "ToArray", 10).
+pkg_open_at(nuget, "polly", "8.9.1", "predicate", "", 2).
+pkg_open_at(nuget, "polly", "8.9.1", "r", "Equals", 11).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:115", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:139", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:164", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:200", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:237", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:25", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:281", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:326", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:365", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:405", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:48", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:677", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:809", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:81", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:939", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncSerializingCacheProvider.cs:111", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncSerializingCacheProvider.cs:113", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncSerializingCacheProvider.cs:38", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncSerializingCacheProvider.cs:39", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncSerializingCacheProvider.cs:53", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncSerializingCacheProvider.cs:55", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncSerializingCacheProvider.cs:96", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncSerializingCacheProvider.cs:97", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:111", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:135", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:160", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:196", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:233", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:25", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:277", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:322", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:361", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:401", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:48", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:509", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:577", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:77", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:901", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/SerializingCacheProvider.cs:36", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/SerializingCacheProvider.cs:37", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/SerializingCacheProvider.cs:47", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/SerializingCacheProvider.cs:83", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/SerializingCacheProvider.cs:84", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Caching/SerializingCacheProvider.cs:94", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AsyncCircuitBreakerPolicy.cs:31", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AsyncCircuitBreakerPolicy.cs:37", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AsyncCircuitBreakerPolicy.cs:91", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AsyncCircuitBreakerPolicy.cs:97", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/CircuitBreakerPolicy.cs:31", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/CircuitBreakerPolicy.cs:37", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/CircuitBreakerPolicy.cs:90", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/CircuitBreakerPolicy.cs:96", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/ExceptionPredicates.cs:24", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/IAsyncPolicyExtensions.cs:16", 11).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/ISyncPolicyExtensions.cs:16", 11).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Policy.ExecuteOverloads.cs:159", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Policy.ExecuteOverloads.cs:71", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Policy.TResult.ExecuteOverloads.cs:79", 10).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:111", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:122", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:132", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:143", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:31", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:42", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:52", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:63", 1).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Wrap/IPolicyWrapExtension.cs:30", 3).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Wrap/IPolicyWrapExtension.cs:46", 3).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Wrap/IPolicyWrapExtension.cs:57", 3).
+pkg_unplaced_at(nuget, "polly", "8.9.1", "src/Polly/Wrap/IPolicyWrapExtension.cs:74", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/AsyncPolicy.ExecuteOverloads.cs:AsyncPolicy.ExecuteAndCaptureAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/AsyncPolicy.ExecuteOverloads.cs:AsyncPolicy.ExecuteAndCaptureInternalAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/AsyncPolicy.ExecuteOverloads.cs:AsyncPolicy.ExecuteAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/AsyncPolicy.ExecuteOverloads.cs:AsyncPolicy.ExecuteInternalAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/AsyncPolicy.TResult.ExecuteOverloads.cs:AsyncPolicy.ExecuteAndCaptureAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/AsyncPolicy.TResult.ExecuteOverloads.cs:AsyncPolicy.ExecuteAndCaptureInternalAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/AsyncPolicy.TResult.ExecuteOverloads.cs:AsyncPolicy.ExecuteAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/AsyncPolicy.TResult.ExecuteOverloads.cs:AsyncPolicy.ExecuteInternalAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Bulkhead/AsyncBulkheadSyntax.cs:Policy.BulkheadAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Bulkhead/AsyncBulkheadTResultSyntax.cs:Policy.BulkheadAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Bulkhead/BulkheadSyntax.cs:Policy.Bulkhead", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Bulkhead/BulkheadTResultSyntax.cs:Policy.Bulkhead", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheSyntax.cs:Policy.CacheAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Caching/AsyncCacheTResultSyntax.cs:Policy.CacheAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheSyntax.cs:Policy.Cache", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Caching/CacheTResultSyntax.cs:Policy.Cache", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AdvancedCircuitBreakerSyntax.cs:AdvancedCircuitBreakerSyntax.AdvancedCircuitBreaker", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AdvancedCircuitBreakerTResultSyntax.cs:AdvancedCircuitBreakerTResultSyntax.AdvancedCircuitBreaker", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AsyncAdvancedCircuitBreakerSyntax.cs:AsyncAdvancedCircuitBreakerSyntax.AdvancedCircuitBreakerAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AsyncAdvancedCircuitBreakerTResultSyntax.cs:AsyncAdvancedCircuitBreakerTResultSyntax.AdvancedCircuitBreakerAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AsyncCircuitBreakerSyntax.cs:AsyncCircuitBreakerSyntax.CircuitBreakerAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/AsyncCircuitBreakerTResultSyntax.cs:AsyncCircuitBreakerTResultSyntax.CircuitBreakerAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/CircuitBreakerSyntax.cs:CircuitBreakerSyntax.CircuitBreaker", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/CircuitBreaker/CircuitBreakerTResultSyntax.cs:CircuitBreakerTResultSyntax.CircuitBreaker", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Fallback/AsyncFallbackSyntax.cs:AsyncFallbackSyntax.FallbackAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Fallback/AsyncFallbackSyntax.cs:AsyncFallbackTResultSyntax.FallbackAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Fallback/FallbackSyntax.cs:FallbackSyntax.Fallback", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Fallback/FallbackSyntax.cs:FallbackTResultSyntax.Fallback", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Policy.ExecuteOverloads.cs:Policy.Execute", 20).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Policy.ExecuteOverloads.cs:Policy.ExecuteAndCapture", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Policy.HandleSyntax.cs:Policy.HandleResult", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Policy.SyncNonGenericImplementation.cs:Policy.Implementation", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Policy.TResult.ExecuteOverloads.cs:Policy.Execute", 20).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Policy.TResult.ExecuteOverloads.cs:Policy.ExecuteAndCapture", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.OrSyntax.cs:PolicyBuilder.HandleInner", 11).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.OrSyntax.cs:PolicyBuilder.OrResult", 1).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:PolicyBuilder.Equals", 1).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/PolicyBuilder.cs:PolicyBuilder.PolicyBuilder", 1).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/RateLimit/AsyncRateLimitSyntax.cs:Policy.RateLimitAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/RateLimit/AsyncRateLimitTResultSyntax.cs:Policy.RateLimitAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/RateLimit/RateLimitSyntax.cs:Policy.RateLimit", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/RateLimit/RateLimitTResultSyntax.cs:Policy.RateLimit", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/ResultPredicates.cs:ResultPredicates.AnyMatch", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/AsyncRetrySyntax.cs:AsyncRetrySyntax.RetryAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/AsyncRetrySyntax.cs:AsyncRetrySyntax.RetryForeverAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/AsyncRetrySyntax.cs:AsyncRetrySyntax.WaitAndRetryAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/AsyncRetrySyntax.cs:AsyncRetrySyntax.WaitAndRetryForeverAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/AsyncRetryTResultSyntax.cs:AsyncRetryTResultSyntax.RetryAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/AsyncRetryTResultSyntax.cs:AsyncRetryTResultSyntax.RetryForeverAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/AsyncRetryTResultSyntax.cs:AsyncRetryTResultSyntax.WaitAndRetryAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/AsyncRetryTResultSyntax.cs:AsyncRetryTResultSyntax.WaitAndRetryForeverAsync", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/RetrySyntax.cs:RetrySyntax.Retry", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/RetrySyntax.cs:RetrySyntax.RetryForever", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/RetrySyntax.cs:RetrySyntax.WaitAndRetry", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/RetrySyntax.cs:RetrySyntax.WaitAndRetryForever", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/RetryTResultSyntax.cs:RetryTResultSyntax.Retry", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/RetryTResultSyntax.cs:RetryTResultSyntax.RetryForever", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/RetryTResultSyntax.cs:RetryTResultSyntax.WaitAndRetry", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Retry/RetryTResultSyntax.cs:RetryTResultSyntax.WaitAndRetryForever", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Timeout/AsyncTimeoutSyntax.cs:Policy.TimeoutAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Timeout/AsyncTimeoutTResultSyntax.cs:Policy.TimeoutAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Timeout/TimeoutSyntax.cs:Policy.Timeout", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Timeout/TimeoutTResultSyntax.cs:Policy.Timeout", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Wrap/IAsyncPolicyPolicyWrapExtensions.cs:AsyncPolicy.WrapAsync", 1).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Wrap/IAsyncPolicyPolicyWrapExtensions.cs:IAsyncPolicyPolicyWrapExtensions.WrapAsync", 11).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Wrap/IAsyncPolicyPolicyWrapExtensions.cs:Policy.WrapAsync", 10).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Wrap/IPolicyWrapExtension.cs:IPolicyWrapExtension.GetPolicies", 6).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Wrap/IPolicyWrapExtension.cs:IPolicyWrapExtension.GetPoliciesIterator", 3).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Wrap/ISyncPolicyPolicyWrapExtensions.cs:ISyncPolicyPolicyWrapExtensions.Wrap", 11).
+pkg_via(nuget, "polly", "8.9.1", "src/Polly/Wrap/ISyncPolicyPolicyWrapExtensions.cs:Policy.Wrap", 11).

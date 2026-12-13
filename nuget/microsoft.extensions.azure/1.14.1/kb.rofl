@@ -1,0 +1,40 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read microsoft.extensions.azure 1.14.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "microsoft.extensions.azure", "1.14.1", "https://github.com/Azure/azure-sdk-for-net 90a5dba841af56346254e54ba5491b8836274c12 nuspec sdk/extensions/Microsoft.Extensions.Azure/src/Microsoft.Extensions.Azure.csproj", 13, 4, 20261213).
+pkg_type(nuget, "microsoft.extensions.azure", "1.14.1", "Microsoft/Extensions/Azure", "AzureClientBuilderExtensions").
+pkg_type(nuget, "microsoft.extensions.azure", "1.14.1", "Microsoft/Extensions/Azure", "AzureClientFactoryBuilder").
+pkg_type(nuget, "microsoft.extensions.azure", "1.14.1", "Microsoft/Extensions/Azure", "AzureClientServiceCollectionExtensions").
+pkg_type(nuget, "microsoft.extensions.azure", "1.14.1", "Microsoft/Extensions/Azure", "AzureComponentFactory").
+pkg_type(nuget, "microsoft.extensions.azure", "1.14.1", "Microsoft/Extensions/Azure", "AzureEventSourceLogForwarder").
+pkg_depends(nuget, "microsoft.extensions.azure", "1.14.1", "azure.core").
+pkg_depends(nuget, "microsoft.extensions.azure", "1.14.1", "microsoft.extensions.configuration.binder").
+pkg_depends(nuget, "microsoft.extensions.azure", "1.14.1", "microsoft.extensions.logging").
+pkg_derived_with(nuget, "microsoft.extensions.azure", "1.14.1", "azure.core/1.65.0/effects.rofl").
+pkg_open_at(nuget, "microsoft.extensions.azure", "1.14.1", "AzureEventSourceListener", "", 1).
+pkg_open_at(nuget, "microsoft.extensions.azure", "1.14.1", "IConfiguration", "Bind", 1).
+pkg_open_at(nuget, "microsoft.extensions.azure", "1.14.1", "IServiceCollection", "AddOptions", 1).
+pkg_open_at(nuget, "microsoft.extensions.azure", "1.14.1", "options", "Add", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientBuilderExtensions.cs:100", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientBuilderExtensions.cs:57", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientFactoryBuilder.cs:120", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientFactoryBuilder.cs:71", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientServiceCollectionExtensions.cs:54", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientServiceCollectionExtensions.cs:56", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientServiceCollectionExtensions.cs:65", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientServiceCollectionExtensions.cs:66", 1).
+pkg_unplaced_at(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureEventSourceLogForwarder.cs:62", 1).
+pkg_via(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientBuilderExtensions.cs:AzureClientBuilderExtensions.ConfigureOptions", 1).
+pkg_via(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientBuilderExtensions.cs:AzureClientBuilderExtensions.WithCredential", 1).
+pkg_via(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientFactoryBuilder.cs:AzureClientFactoryBuilder.ConfigureDefaults", 1).
+pkg_via(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientFactoryBuilder.cs:AzureClientFactoryBuilder.RegisterClientFactory", 1).
+pkg_via(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientFactoryBuilder.cs:AzureClientFactoryBuilder.UseCredential", 2).
+pkg_via(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureClientServiceCollectionExtensions.cs:AzureClientServiceCollectionExtensions.AddAzureClientsCore", 2).
+pkg_via(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/AzureEventSourceLogForwarder.cs:AzureEventSourceLogForwarder.Start", 1).
+pkg_via(nuget, "microsoft.extensions.azure", "1.14.1", "sdk/extensions/Microsoft.Extensions.Azure/src/Internal/ClientFactory.cs:ClientFactory.CreateCredential", 1).

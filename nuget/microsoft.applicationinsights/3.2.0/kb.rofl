@@ -1,0 +1,116 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read microsoft.applicationinsights 3.2.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "microsoft.applicationinsights", "3.2.0", "https://github.com/Microsoft/ApplicationInsights-dotnet c896b342f3c52766f148f9b3b1b3411e27c05da3 nuspec BASE/src/Microsoft.ApplicationInsights/Microsoft.ApplicationInsights.csproj", 41, 19, 20261213).
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights", "Metric").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights", "TelemetryClient").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights", "TelemetryClientExtensions").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "AvailabilityTelemetry").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "DependencyTelemetry").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "EventTelemetry").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "ExceptionDetailsInfo").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "ExceptionTelemetry").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "MetricTelemetry").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "RequestTelemetry").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "StackFrame").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "TelemetryContext").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/DataContracts", "TraceTelemetry").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility", "TelemetryConfiguration").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility/Implementation", "CloudContext").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility/Implementation", "ComponentContext").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility/Implementation", "DeviceContext").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility/Implementation", "LocationContext").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility/Implementation", "OperationContext").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility/Implementation", "OperationTelemetry").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility/Implementation", "SessionContext").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Extensibility/Implementation", "UserContext").
+pkg_type(nuget, "microsoft.applicationinsights", "3.2.0", "Microsoft/ApplicationInsights/Metrics", "MetricIdentifier").
+pkg_depends(nuget, "microsoft.applicationinsights", "3.2.0", "azure.monitor.opentelemetry.exporter").
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "Activity", "SetIdFormat", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "Activity", "Start", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "ActivityContext", "", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "ActivitySource", "StartActivity", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "ActivitySpanId", "CreateFromString", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "ActivityTraceId", "CreateFromString", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "GC", "SuppressFinalize", 1).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "Histogram", "Record", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "Invariant", "", 1).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "T", "", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "TagList", "", 2).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "TagList", "Add", 1).
+pkg_open_at(nuget, "microsoft.applicationinsights", "3.2.0", "Task", "Run", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/TelemetryConfiguration.cs:309", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricIdentifier.cs:530", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricIdentifier.cs:547", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:156", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:179", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:211", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:232", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:259", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:284", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:299", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:315", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:331", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:347", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:385", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:416", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:454", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:473", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:570", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:751", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:838", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:839", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:840", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:845", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:846", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:847", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:897", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:898", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:899", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:902", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:908", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:914", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:928", 1).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClientExtensions.cs:161", 2).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClientExtensions.cs:241", 2).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClientExtensions.cs:259", 2).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClientExtensions.cs:267", 2).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClientExtensions.cs:300", 2).
+pkg_unplaced_at(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClientExtensions.cs:65", 2).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.FlushAsyncCancelled", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.FlushAsyncFailed", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.MetricDimensionMismatch", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.OperationIsNullWarning", 2).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.TelemetlyClientFlush", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.TelemetryClientFlushAsync", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.TrackAvailabilityTelemetryIsNull", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.TrackEventInvalidName", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.TrackEventTelemetryIsNull", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.TrackMetricTelemetryIsNull", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Tracing/CoreEventSource.cs:CoreEventSource.UnsupportedTelemetryType", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/Implementation/Utils.cs:Utils.PopulateRequiredStringValue", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Extensibility/TelemetryConfiguration.cs:TelemetryConfiguration.Dispose", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metric.cs:Metric.Metric", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metric.cs:Metric.TrackValue", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricIdentifier.cs:MetricIdentifier.EnsureDimensionNamesValid", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricIdentifier.cs:MetricIdentifier.Equals", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricIdentifier.cs:MetricIdentifier.GetDimensionName", 2).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricIdentifier.cs:MetricIdentifier.GetIdentifierString", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricIdentifier.cs:MetricIdentifier.ValidateDimensionNumberForGetter", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricIdentifier.cs:MetricIdentifier.ValidateLiteral", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/Metrics/MetricsManager.cs:MetricsManager.GetOrCreateHistogram", 2).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:TelemetryClient.ApplyContextToActivity", 2).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:TelemetryClient.ConvertToException", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:TelemetryClient.TrackAvailability", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:TelemetryClient.TrackDependency", 2).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:TelemetryClient.TrackEvent", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:TelemetryClient.TrackException", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:TelemetryClient.TrackRequest", 2).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClient.cs:TelemetryClient.TrackTrace", 1).
+pkg_via(nuget, "microsoft.applicationinsights", "3.2.0", "BASE/src/Microsoft.ApplicationInsights/TelemetryClientExtensions.cs:TelemetryClientExtensions.StartOperation", 2).

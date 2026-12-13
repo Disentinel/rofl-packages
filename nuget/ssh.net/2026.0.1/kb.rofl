@@ -1,0 +1,534 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read ssh.net 2026.0.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "ssh.net", "2026.0.1", "https://github.com/sshnet/SSH.NET eaa52dba9555ca1ce57972557277c46733987dc5 nuspec src/Renci.SshNet/Renci.SshNet.csproj", 472, 125, 20261213).
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "AuthenticationMethod").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "BaseClient").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "CipherInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "ConnectionInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "DownloadFileProgressReport").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "ExpectAction").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "ForwardedPort").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "ForwardedPortDynamic").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "ForwardedPortLocal").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "ForwardedPortRemote").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "HashInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "KeyboardInteractiveAuthenticationMethod").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "KeyboardInteractiveConnectionInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "MessageEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "NetConfClient").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "NoneAuthenticationMethod").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "PasswordAuthenticationMethod").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "PasswordConnectionInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "PrivateKeyAuthenticationMethod").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "PrivateKeyConnectionInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "PrivateKeyFile").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "RemotePathTransformation").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "ScpClient").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "Session").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "SftpClient").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "Shell").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "SshClient").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "SshCommand").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "SshNetLoggingConfiguration").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet", "UploadFileProgressReport").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "AsyncResult").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "AuthenticationBannerEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "AuthenticationEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "AuthenticationPasswordChangeEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "AuthenticationPrompt").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "AuthenticationPromptEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "ExceptionEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "HostKeyEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "NetConfServerException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "PortForwardEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "ProxyException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "ScpDownloadEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "ScpException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "ScpUploadEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SftpException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SftpPathNotFoundException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SftpPermissionDeniedException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "ShellDataEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SshAuthenticationException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SshConnectionException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SshData").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SshDataStream").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SshException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SshIdentificationEventArgs").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SshOperationTimeoutException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Common", "SshPassPhraseNullOrEmptyException").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Compression", "Compressor").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Compression", "Zlib").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Compression", "ZlibOpenSsh").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Connection", "SshIdentification").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages", "Message").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Authentication", "BannerMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Authentication", "FailureMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Authentication", "RequestMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Authentication", "RequestMessagePublicKey").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Authentication", "SuccessMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelCloseMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelDataMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelEofMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelExtendedDataMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelFailureMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelOpenConfirmationMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelOpenFailureMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelOpenInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelOpenMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelRequestMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelSuccessMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "ChannelWindowAdjustMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "EndOfWriteRequestInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "GlobalRequestMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "KeepAliveRequestInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "RequestFailureMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "RequestInfo").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Connection", "RequestSuccessMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "DebugMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "DisconnectMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "IgnoreMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "KeyExchangeDhGroupExchangeGroup").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "KeyExchangeDhReplyMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "KeyExchangeEcdhReplyMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "KeyExchangeHybridReplyMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "KeyExchangeInitMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "NewKeysMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "ServiceAcceptMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "ServiceRequestMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Messages/Transport", "UnimplementedMessage").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "Algorithm").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "Certificate").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "CertificateHostAlgorithm").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "ED25519Key").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "EcdsaKey").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "HostAlgorithm").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "Key").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "KeyExchange").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "KeyExchangeDiffieHellman").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "KeyExchangeDiffieHellmanGroupExchange").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "KeyHostAlgorithm").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "RsaKey").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security", "SshKeyData").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography", "BlockCipher").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography", "Cipher").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography", "DigitalSignature").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography", "ED25519DigitalSignature").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography", "EcdsaDigitalSignature").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography", "RsaDigitalSignature").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography", "SymmetricCipher").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography/Ciphers", "AesCipher").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography/Ciphers", "CipherMode").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography/Ciphers", "TripleDesCipher").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography/Ciphers/Modes", "CbcCipherMode").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography/Ciphers/Modes", "CfbCipherMode").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography/Ciphers/Modes", "CtrCipherMode").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Security/Cryptography/Ciphers/Modes", "OfbCipherMode").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Sftp", "SftpDownloadAsyncResult").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Sftp", "SftpFile").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Sftp", "SftpFileAttributes").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Sftp", "SftpFileStream").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Sftp", "SftpFileSystemInformation").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Sftp", "SftpListDirectoryAsyncResult").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Sftp", "SftpSynchronizeDirectoriesAsyncResult").
+pkg_type(nuget, "ssh.net", "2026.0.1", "Renci/SshNet/Sftp", "SftpUploadAsyncResult").
+pkg_type(nuget, "ssh.net", "2026.0.1", "System/Threading/Tasks", "TaskToAsyncResult").
+pkg_depends(nuget, "ssh.net", "2026.0.1", "bouncycastle.cryptography").
+pkg_depends(nuget, "ssh.net", "2026.0.1", "microsoft.bcl.cryptography").
+pkg_depends(nuget, "ssh.net", "2026.0.1", "microsoft.extensions.logging.abstractions").
+pkg_depends(nuget, "ssh.net", "2026.0.1", "system.formats.asn1").
+pkg_derived_with(nuget, "ssh.net", "2026.0.1", "bouncycastle.cryptography/2.7.0/effects.rofl").
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "Asn1Tag", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "AsnReader", "", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "AsnReader", "ReadSequence", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "AsnReader", "ThrowIfNotEmpty", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "BigInteger", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "BigInteger", "GetByteCount", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "CryptoConfig", "CreateFromName", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "DHBasicAgreement", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "DHKeyGenerationParameters", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "DHKeyPairGenerator", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "DHKeyPairGenerator", "GenerateKeyPair", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "DHKeyPairGenerator", "Init", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "Ed25519", "GeneratePublicKey", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "Ed25519", "Sign", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "Ed25519", "Verify", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "GC", "SuppressFinalize", 19).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "GetType", "", 3).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "HMACSHA1", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "HMACSHA256", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "HMACSHA512", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "IBlockCipherPadding", "AddPadding", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "IBlockCipherPadding", "PadCount", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "ILogger", "IsEnabled", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "ILogger", "LogDebug", 18).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "ILogger", "LogInformation", 8).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "ILogger", "LogTrace", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "ILoggerFactory", "CreateLogger", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "IncrementalHash", "CreateHash", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "PipeStream", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "PipeStream", "Dispose", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "PipeStream", "Write", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "Pkcs7Padding", "", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "RSA", "Create", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "RSA", "ImportParameters", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "RSA", "SignData", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "RSA", "VerifyData", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "Regex", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "Regex", "Escape", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "StreamReader", "", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "StreamWriter", "", 3).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "Task", "FromCanceled", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "TryGetBuffer", "", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "XmlDocument", "", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "XmlDocument", "LoadXml", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "ar", "EndInvoke", 4).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "disposableImpl", "Dispose", 2).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "key", "Take", 1).
+pkg_open_at(nuget, "ssh.net", "2026.0.1", "string", "Concat", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/CipherInfo.cs:43", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/AsyncResult.cs:64", 5).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/AsyncResult.cs:67", 5).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/AsyncResult`1.cs:46", 5).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:112", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:121", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:133", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:137", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:157", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:174", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:178", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:261", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:262", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:361", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:73", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Compression/Compressor.cs:133", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Compression/Compressor.cs:84", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ForwardedPort.cs:50", 4).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ForwardedPort.cs:68", 4).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/IForwardedPort.cs:8", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Messages/Authentication/RequestMessagePublicKey.cs:103", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Messages/Connection/ChannelMessage.cs:74", 11).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Messages/Transport/IgnoreMessage.cs:39", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Messages/Transport/ServiceRequestMessage.cs:66", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/NetConfClient.cs:227", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/NetConfClient.cs:266", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:106", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:122", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:31", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:46", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:61", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:77", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:91", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PrivateKeyAuthenticationMethod.cs:103", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PrivateKeyAuthenticationMethod.cs:84", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PrivateKeyFile.cs:178", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:371", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:372", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:376", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:380", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:417", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:418", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:422", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:426", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:463", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:464", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:468", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:475", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:506", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:507", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:511", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:514", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:598", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:599", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:603", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:606", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:638", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:639", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:643", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:646", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/CertificateHostAlgorithm.cs:104", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:115", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:119", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:153", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:171", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:175", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:86", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:97", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Cipher.cs:113", 2).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Cipher.cs:115", 2).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Cipher.cs:43", 2).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Cipher.cs:70", 2).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Cipher.cs:72", 2).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Cipher.cs:86", 2).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/AesCipher.cs:60", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/AesCipher.cs:66", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/Modes/CbcCipherMode.cs:53", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/Modes/CbcCipherMode.cs:88", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/Modes/CfbCipherMode.cs:51", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/Modes/CfbCipherMode.cs:92", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/Modes/CtrCipherMode.cs:51", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/Modes/OfbCipherMode.cs:51", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/TripleDesCipher.cs:64", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/TripleDesCipher.cs:70", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/ED25519Key.cs:88", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/EcdsaDigitalSignature.cs:40", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/EcdsaDigitalSignature.cs:52", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/EcdsaKey.cs:198", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/EcdsaKey.cs:201", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/EcdsaKey.cs:228", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Key.cs:47", 4).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Key.cs:58", 4).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/RsaDigitalSignature.cs:42", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:285", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:306", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:309", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:334", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:337", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:371", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:403", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:432", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:456", 3).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchangeDiffieHellman.cs:79", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchangeDiffieHellman.cs:90", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchangeDiffieHellman.cs:91", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchangeDiffieHellmanGroupExchange.cs:140", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyHostAlgorithm.cs:87", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:567", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:570", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:584", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:692", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:695", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:699", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:703", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:709", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFile.cs:465", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFile.cs:469", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFile.cs:477", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFile.cs:478", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFile.cs:490", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFile.cs:492", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFile.cs:504", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:646", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:737", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:741", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:746", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:747", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:752", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:758", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:760", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:767", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFileAttributes.cs:768", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1358", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1360", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1387", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1388", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1558", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1586", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1593", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1696", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1717", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1787", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:1792", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:2046", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:2048", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:2073", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:2075", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:2095", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:2097", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:307", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:334", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:351", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:373", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:375", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:399", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:401", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:424", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:426", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:442", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:444", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:467", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:469", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:485", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:486", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:526", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:528", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:532", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:536", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:565", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:566", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:567", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:591", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:593", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:595", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:646", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:648", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:657", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:671", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:749", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:751", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:781", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:783", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:810", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:833", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:868", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:891", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:150", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:152", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:159", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:162", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:168", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:191", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:210", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:224", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshClient.cs:247", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshClient.cs:283", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshClient.cs:291", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:271", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:282", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:293", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:295", 1).
+pkg_unplaced_at(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:457", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Abstractions/MD5Extensions.cs:MD5Extensions.HashData", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Abstractions/SHA256Extensions.cs:SHA256Extensions.HashData", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Abstractions/ThreadAbstraction.cs:ThreadAbstraction.ExecuteThreadLongRunning", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Abstractions/ThrowExtensions.cs:ThrowExtensions.ThrowIf", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/AuthenticationMethod.cs:AuthenticationMethod.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.CheckDisposed", 55).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.CreateAndConnectSession", 5).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.CreateAndConnectSessionAsync", 5).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.Dispose", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.DisposeSession", 15).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.OnDisconnecting", 5).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.SendKeepAliveMessage", 5).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.StartKeepAliveTimer", 10).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/BaseClient.cs:BaseClient.StopKeepAliveTimer", 5).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/CipherInfo.cs:CipherInfo.CipherInfo", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/AsyncResult.cs:AsyncResult.SetAsCompleted", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/Extensions.cs:Extensions.ToArray", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/Extensions.cs:Extensions.ToByteArray", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SftpException.cs:SftpException.GetDefaultMessage", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshData.cs:SshData.GetBytes", 9).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshData.cs:SshData.Load", 4).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshData.cs:SshData.LoadInternal", 39).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshData.cs:SshData.WriteBytes", 39).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:SshDataStream.GetRemainingBuffer", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:SshDataStream.ReadBinary", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:SshDataStream.ReadBinarySegment", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:SshDataStream.ToArray", 40).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:SshDataStream.Write", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Common/SshDataStream.cs:SshDataStream.WriteBinary", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Compression/Compressor.cs:Compressor.Compress", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Compression/Compressor.cs:Compressor.Decompress", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Compression/Compressor.cs:Compressor.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ConnectionInfo.cs:ConnectionInfo.Authenticate", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ForwardedPort.cs:ForwardedPort.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ForwardedPort.cs:ForwardedPort.Stop", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ForwardedPort.cs:ForwardedPort.StopPort", 4).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/HashInfo.cs:HashInfo.HashInfo", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/KeyboardInteractiveConnectionInfo.cs:KeyboardInteractiveConnectionInfo.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Messages/Transport/ServiceRequestMessage.cs:ServiceRequestMessage.ServiceRequestMessage", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/NetConfClient.cs:NetConfClient.SendReceiveRpc", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/OrderedDictionary.netstandard.cs:OrderedDictionary.Add", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:PasswordConnectionInfo.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PasswordConnectionInfo.cs:PasswordConnectionInfo.PasswordConnectionInfo", 4).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PrivateKeyConnectionInfo.cs:PrivateKeyConnectionInfo.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PrivateKeyFile.cs:PrivateKeyFile.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PrivateKeyFile.cs:PrivateKeyFile.Open", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/PrivateKeyFile.cs:PrivateKeyFile.OpenCertificate", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.DownloadDirectoryContent", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.DownloadFileContent", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.GetUploadPathParts", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.SendInvalidRecordErrorAndThrow", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.SendSuccessConfirmation", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.UploadDirectoryContent", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.UploadFileContent", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.UploadFileModeAndName", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ScpClient.cs:ScpClient.UploadTimes", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Certificate.cs:Certificate.Certificate", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:BlockCipher.Decrypt", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/BlockCipher.cs:BlockCipher.Encrypt", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Cipher.cs:Cipher.Decrypt", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Cipher.cs:Cipher.Encrypt", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/AesCipher.cs:AesCipher.AesCipher", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/Modes/CtrCipherMode.cs:CtrCipherMode.EncryptBlock", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/Modes/OfbCipherMode.cs:OfbCipherMode.EncryptBlock", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/TripleDesCipher.BclImpl.cs:TripleDesCipher.BclImpl.Decrypt", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/TripleDesCipher.BclImpl.cs:TripleDesCipher.BclImpl.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/TripleDesCipher.BclImpl.cs:TripleDesCipher.BclImpl.Encrypt", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/Ciphers/TripleDesCipher.cs:TripleDesCipher.TripleDesCipher", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/ED25519DigitalSignature.cs:ED25519DigitalSignature.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/ED25519Key.cs:ED25519Key.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/ED25519Key.cs:ED25519Key.ED25519Key", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/EcdsaDigitalSignature.cs:EcdsaDigitalSignature.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/EcdsaKey.cs:EcdsaKey.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/EcdsaKey.cs:EcdsaKey.EcdsaKey", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/RsaDigitalSignature.cs:RsaDigitalSignature.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/RsaKey.cs:RsaKey.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/RsaKey.cs:RsaKey.GetRSAParameters", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/Cryptography/RsaKey.cs:RsaKey.RsaKey", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:KeyExchange.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:KeyExchange.GenerateSessionKey", 12).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:KeyExchange.SendMessage", 6).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchange.cs:KeyExchange.ValidateExchangeHash", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchangeDiffieHellman.cs:KeyExchangeDiffieHellman.KeyExchangeDiffieHellman", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyExchangeDiffieHellmanGroupExchange.cs:KeyExchangeDiffieHellmanGroupExchange.KeyExchangeDiffieHellmanGroupExchange", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/KeyHostAlgorithm.cs:KeyHostAlgorithm.VerifySignatureBlob", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Security/SshKeyData.cs:SshKeyData.SshKeyData", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ServiceFactory.cs:ServiceFactory.CreatePipeStream", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ServiceFactory.cs:ServiceFactory.CreateShellStream", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/ServiceFactory.cs:ServiceFactory.CreateShellStreamNoTerminal", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:Session.Disconnect", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:Session.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:Session.Reset", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:Session.SendMessage", 6).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Session.cs:Session.WaitOnHandle", 6).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Sftp/SftpFile.cs:SftpFile.UpdateStatus", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.AppendText", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.BeginDownloadFile", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.BeginDownloadFile.DoDownloadAndSetResult", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.BeginUploadFile", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.BeginUploadFile.DoUploadAndSetResult", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.Create", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.CreateText", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.DownloadFileAsync", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.Get", 4).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.GetAsync", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.GetAttributes", 4).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.GetLastAccessTime", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.GetLastWriteTime", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.InternalDownloadFile", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.InternalListDirectory", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.InternalSynchronizeDirectories", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.InternalUploadFile", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.Open", 5).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.OpenRead", 3).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.ReadAllLines", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.ReadAllText", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.ReadLines", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.ReadLines.Enumerate", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.RenameFile", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.SetAttributes", 4).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.UploadFile", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.UploadFileAsync", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SftpClient.cs:SftpClient.WriteAllLines", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:Shell.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/Shell.cs:Shell.RaiseError", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshClient.cs:SshClient.CreateCommand", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshClient.cs:SshClient.CreateShell", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshClient.cs:SshClient.CreateShellStream", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:SshCommand.BeginExecute", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:SshCommand.CancelAsync", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:SshCommand.Dispose", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:SshCommand.Execute", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:SshCommand.ExecuteAsync", 2).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:SshCommand.SetAsyncComplete", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:SshCommand.SshCommand", 1).
+pkg_via(nuget, "ssh.net", "2026.0.1", "src/Renci.SshNet/SshCommand.cs:SshCommand.UnsubscribeFromChannelEvents", 1).

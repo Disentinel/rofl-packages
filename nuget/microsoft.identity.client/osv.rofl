@@ -1,0 +1,15 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "microsoft.identity.client", "4.93.0", 2, 20261213).
+advisory(nuget, "microsoft.identity.client", "GHSA-m5vv-6r4h-3vj9", moderate, "Azure Identity Libraries and Microsoft Authentication Library Elevation of Privilege Vulnerability").
+advisory_alias("GHSA-m5vv-6r4h-3vj9", "CVE-2024-35255").
+advisory_alias("GHSA-m5vv-6r4h-3vj9", "GO-2024-2918").
+advisory_alias("GHSA-m5vv-6r4h-3vj9", "PYSEC-2026-1209").
+advisory_range("GHSA-m5vv-6r4h-3vj9", "microsoft.identity.client", "4.49.1", "4.60.4").
+advisory_range("GHSA-m5vv-6r4h-3vj9", "microsoft.identity.client", "4.61.0", "4.61.3").
+advisory(nuget, "microsoft.identity.client", "GHSA-x674-v45j-fwxw", low, "MSAL.NET applications targeting Xamarin Android and .NET Android (MAUI) susceptible to local denial of service").
+advisory_alias("GHSA-x674-v45j-fwxw", "CVE-2024-27086").
+advisory_range("GHSA-x674-v45j-fwxw", "microsoft.identity.client", "4.48.0", "4.59.1").
+advisory_range("GHSA-x674-v45j-fwxw", "microsoft.identity.client", "4.60.0", "4.60.3").

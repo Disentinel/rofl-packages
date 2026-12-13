@@ -1,0 +1,439 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read azure.messaging.servicebus 7.21.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "azure.messaging.servicebus", "7.21.0", "https://github.com/Azure/azure-sdk-for-net 4e4c19469fe598b9f28a73d065514106985e7560 nuspec sdk/servicebus/Azure.Messaging.ServiceBus/src/Azure.Messaging.ServiceBus.csproj", 281, 57, 20261213).
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "CreateMessageBatchOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "MessageLockLostEventArgs").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ProcessErrorEventArgs").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ProcessMessageEventArgs").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ProcessSessionEventArgs").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ProcessSessionMessageEventArgs").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ProcessorReceiveActions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusClient").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusClientOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusConnectionStringProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusException").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusMessage").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusMessageBatch").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusModelFactory").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusProcessor").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusProcessorOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusReceivedMessage").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusReceiver").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusReceiverOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusRetryOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusRetryPolicy").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusRuleManager").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusSender").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusSenderOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusSessionProcessor").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusSessionProcessorOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusSessionReceiver").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "ServiceBusSessionReceiverOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus", "SessionLockLostEventArgs").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "AuthorizationRule").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "AuthorizationRules").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "CorrelationRuleFilter").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "CreateQueueOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "CreateRuleOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "CreateSubscriptionOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "CreateTopicOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "EntityStatus").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "FalseRuleFilter").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "MessagingSku").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "NamespaceProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "QueueProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "QueueRuntimeProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "RuleAction").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "RuleFilter").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "RuleProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "ServiceBusAdministrationClient").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "ServiceBusAdministrationClientOptions").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "SharedAccessAuthorizationRule").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "SqlRuleAction").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "SqlRuleFilter").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "SubscriptionProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "SubscriptionRuntimeProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "TopicProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "TopicRuntimeProperties").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Azure/Messaging/ServiceBus/Administration", "TrueRuleFilter").
+pkg_type(nuget, "azure.messaging.servicebus", "7.21.0", "Microsoft/Extensions/Azure", "ServiceBusClientBuilderExtensions").
+pkg_depends(nuget, "azure.messaging.servicebus", "7.21.0", "azure.core").
+pkg_depends(nuget, "azure.messaging.servicebus", "7.21.0", "azure.core.amqp").
+pkg_depends(nuget, "azure.messaging.servicebus", "7.21.0", "microsoft.azure.amqp").
+pkg_derived_with(nuget, "azure.messaging.servicebus", "7.21.0", "azure.core/1.65.0/effects.rofl").
+pkg_derived_with(nuget, "azure.messaging.servicebus", "7.21.0", "azure.core.amqp/1.3.1/effects.rofl").
+pkg_derived_with(nuget, "azure.messaging.servicebus", "7.21.0", "microsoft.azure.amqp/2.7.3/effects.rofl").
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "AmqpAddress", "", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "AmqpMessageBody", "", 2).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "AmqpMessageBody", "FromData", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "AmqpMessageBody", "FromSequence", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "AmqpMessageBody", "FromValue", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "AmqpMessageId", "", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "CancellationTokenSource", "CancelAfterLockExpired", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "ClientDiagnostics", "", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "ClientDiagnostics", "CreateScope", 31).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "DiagnosticScope", "Failed", 48).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "DiagnosticScope", "Start", 48).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "GC", "SuppressFinalize", 7).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "GetType", "", 2).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "HttpPipelineBuilder", "Build", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "HttpPipelineOptions", "", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "List", "GetHashCode", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "MessageBody", "FromReadOnlyMemorySegment", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "MessageBody", "FromReadOnlyMemorySegments", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "MessagingClientDiagnostics", "", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "MessagingClientDiagnostics", "CreateScope", 15).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "MessagingClientDiagnostics", "InstrumentMessage", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "PageResponseEnumerator", "CreateAsyncEnumerable", 7).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "XAttribute", "", 10).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "XDocument", "", 4).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "XDocument", "ToString", 8).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "XElement", "", 11).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "XElement", "Add", 6).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "XName", "Get", 11).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "XmlConvert", "ToString", 3).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "correlationRuleFilter", "Serialize", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "correlationRuleFilter", "TryGetValue", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "descriptionHeaderProperty", "ToString", 2).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "reasonHeaderProperty", "ToString", 2).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "sqlRuleAction", "TryGetValue", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "sqlRuleFilter", "Serialize", 1).
+pkg_open_at(nuget, "azure.messaging.servicebus", "7.21.0", "sqlRuleFilter", "TryGetValue", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/AuthorizationRule.cs:74", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/AuthorizationRules.cs:89", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateQueueOptions.cs:314", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateQueueOptions.cs:347", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateSubscriptionOptions.cs:283", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateSubscriptionOptions.cs:284", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateTopicOptions.cs:211", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateTopicOptions.cs:238", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/EntityStatus.cs:81", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/MessagingSku.cs:75", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueueProperties.cs:336", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueueProperties.cs:372", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueuePropertiesExtensions.cs:32", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CorrelationRuleFilter.cs:238", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CorrelationRuleFilter.cs:239", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CorrelationRuleFilter.cs:240", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CorrelationRuleFilter.cs:279", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CreateRuleOptions.cs:106", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CreateRuleOptions.cs:107", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CreateRuleOptions.cs:122", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CreateRuleOptions.cs:60", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CreateRuleOptions.cs:61", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/FalseRuleFilter.cs:34", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleAction.cs:36", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleDescriptionExtensions.cs:153", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleDescriptionExtensions.cs:154", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleFilter.cs:40", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleProperties.cs:113", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleProperties.cs:97", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleProperties.cs:98", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/SqlRuleAction.cs:61", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/SqlRuleAction.cs:90", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/SqlRuleFilter.cs:68", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/SqlRuleFilter.cs:97", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/TrueRuleFilter.cs:36", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:1081", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:1139", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:1211", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:1285", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:1346", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:1404", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:1475", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClientOptions.cs:66", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClientOptions.cs:75", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClientOptions.cs:84", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SharedAccessAuthorizationRule.cs:203", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SharedAccessAuthorizationRule.cs:204", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SharedAccessAuthorizationRule.cs:205", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionProperties.cs:287", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionProperties.cs:288", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicProperties.cs:232", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicProperties.cs:264", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicPropertiesExtensions.cs:187", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Client/ServiceBusClient.cs:172", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Client/ServiceBusClientOptions.cs:137", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Client/ServiceBusClientOptions.cs:146", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Client/ServiceBusClientOptions.cs:155", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Compatibility/ServiceBusClientBuilderExtensions.cs:24", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Compatibility/ServiceBusClientBuilderExtensions.cs:34", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Compatibility/ServiceBusClientBuilderExtensions.cs:46", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Compatibility/ServiceBusClientBuilderExtensions.cs:57", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Compatibility/ServiceBusClientBuilderExtensions.cs:67", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Compatibility/ServiceBusClientBuilderExtensions.cs:77", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Compatibility/ServiceBusClientBuilderExtensions.cs:89", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusConnectionStringProperties.cs:109", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusConnectionStringProperties.cs:118", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusConnectionStringProperties.cs:127", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusMessage.cs:130", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusMessage.cs:138", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusMessage.cs:150", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusMessage.cs:58", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusMessage.cs:75", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusModelFactory.cs:149", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusRetryPolicy.cs:105", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusRetryPolicy.cs:114", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusRetryPolicy.cs:96", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ProcessSessionEventArgs.cs:142", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ProcessSessionMessageEventArgs.cs:255", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ProcessSessionMessageEventArgs.cs:261", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:315", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:324", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:332", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:584", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:599", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:603", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:604", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:612", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:757", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:767", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:794", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessorOptions.cs:157", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessorOptions.cs:166", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessorOptions.cs:175", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusSessionProcessor.cs:286", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusSessionProcessor.cs:295", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusSessionProcessor.cs:304", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusSessionProcessorOptions.cs:168", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusSessionProcessorOptions.cs:176", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusSessionProcessorOptions.cs:184", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1089", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1103", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1110", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1181", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1192", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1207", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1213", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1331", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1339", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:1347", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:268", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:393", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:578", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:593", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:599", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:649", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:663", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:670", 2).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiverOptions.cs:107", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiverOptions.cs:116", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiverOptions.cs:98", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:209", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:220", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:224", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:253", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:262", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:266", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:297", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:306", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:310", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiverOptions.cs:108", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiverOptions.cs:90", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiverOptions.cs:99", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:235", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:246", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:252", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:303", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:313", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:319", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:336", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:350", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:354", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:401", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:420", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:428", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:436", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/CreateMessageBatchOptions.cs:63", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/CreateMessageBatchOptions.cs:72", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/CreateMessageBatchOptions.cs:81", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusMessageBatch.cs:117", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusMessageBatch.cs:130", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:245", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:252", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:259", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:263", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:343", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:344", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:349", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:354", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:388", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:399", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:403", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:486", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:496", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:517", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:521", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:557", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:580", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:584", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:605", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:637", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:646", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:655", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSenderOptions.cs:28", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSenderOptions.cs:37", 1).
+pkg_unplaced_at(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSenderOptions.cs:46", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/AuthorizationRule.cs:AuthorizationRule.GetHashCode", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/AuthorizationRules.cs:AuthorizationRules.Clone", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/AuthorizationRules.cs:AuthorizationRules.Equals", 5).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateQueueOptions.cs:CreateQueueOptions.CreateQueueOptions", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateQueueOptions.cs:CreateQueueOptions.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateTopicOptions.cs:CreateTopicOptions.CreateTopicOptions", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/CreateTopicOptions.cs:CreateTopicOptions.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/HttpRequestAndResponse.cs:HttpRequestAndResponse.DeleteEntityAsync", 4).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/HttpRequestAndResponse.cs:HttpRequestAndResponse.GetEntityAsync", 12).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/HttpRequestAndResponse.cs:HttpRequestAndResponse.PutEntityAsync", 8).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/NamespacePropertiesExtensions.cs:NamespacePropertiesExtensions.ParseResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueueProperties.cs:QueueProperties.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueuePropertiesExtensions.cs:QueuePropertiesExtensions.NormalizeDescription", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueuePropertiesExtensions.cs:QueuePropertiesExtensions.NormalizeForwardToAddress", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueuePropertiesExtensions.cs:QueuePropertiesExtensions.ParsePagedResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueuePropertiesExtensions.cs:QueuePropertiesExtensions.ParseResponseAsync", 4).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueuePropertiesExtensions.cs:QueuePropertiesExtensions.Serialize", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueueRuntimePropertiesExtensions.cs:QueueRuntimePropertiesExtensions.ParsePagedResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/QueueRuntimePropertiesExtensions.cs:QueueRuntimePropertiesExtensions.ParseResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CorrelationRuleFilter.cs:CorrelationRuleFilter.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CreateRuleOptions.cs:CreateRuleOptions.CreateRuleOptions", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/CreateRuleOptions.cs:CreateRuleOptions.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleDescriptionExtensions.cs:RuleDescriptionExtensions.ParsePagedResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleDescriptionExtensions.cs:RuleDescriptionExtensions.ParseResponseAsync", 4).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleDescriptionExtensions.cs:RuleDescriptionExtensions.Serialize", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleDescriptionExtensions.cs:RuleDescriptionExtensions.SerializeRule", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/RuleProperties.cs:RuleProperties.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/SqlRuleAction.cs:SqlRuleAction.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/SqlRuleFilter.cs:SqlRuleFilter.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/Rules/XmlObjectConvertor.cs:XmlObjectConvertor.SerializeObject", 6).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:ServiceBusAdministrationClient.CreateQueueAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:ServiceBusAdministrationClient.CreateSubscriptionAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:ServiceBusAdministrationClient.CreateTopicAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/ServiceBusAdministrationClient.cs:ServiceBusAdministrationClient.ServiceBusAdministrationClient", 3).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SharedAccessAuthorizationRule.cs:SharedAccessAuthorizationRule.GenerateRandomKey", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionPropertiesExtensions.cs:SubscriptionPropertiesExtensions.NormalizeDescription", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionPropertiesExtensions.cs:SubscriptionPropertiesExtensions.NormalizeForwardToAddress", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionPropertiesExtensions.cs:SubscriptionPropertiesExtensions.ParsePagedResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionPropertiesExtensions.cs:SubscriptionPropertiesExtensions.ParseResponseAsync", 4).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionPropertiesExtensions.cs:SubscriptionPropertiesExtensions.Serialize", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionRuntimePropertiesExtensions.cs:SubscriptionRuntimePropertiesExtensions.ParsePagedResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/SubscriptionRuntimePropertiesExtensions.cs:SubscriptionRuntimePropertiesExtensions.ParseResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicProperties.cs:TopicProperties.Equals", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicPropertiesExtensions.cs:TopicPropertiesExtensions.ParsePagedResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicPropertiesExtensions.cs:TopicPropertiesExtensions.ParseResponseAsync", 4).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicPropertiesExtensions.cs:TopicPropertiesExtensions.Serialize", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicRuntimePropertiesExtensions.cs:TopicRuntimePropertiesExtensions.ParsePagedResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Administration/TopicRuntimePropertiesExtensions.cs:TopicRuntimePropertiesExtensions.ParseResponseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Authorization/SharedAccessSignature.cs:SharedAccessSignature.SharedAccessSignature", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Client/ServiceBusClient.cs:ServiceBusClient.CreateReceiver", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Client/ServiceBusClient.cs:ServiceBusClient.CreateSender", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Client/ServiceBusClient.cs:ServiceBusClient.GetMessageSessionsCoreAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Client/ServiceBusClient.cs:ServiceBusClient.ServiceBusClient", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/DiagnosticExtensions.cs:DiagnosticExtensions.SetMessageData", 8).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.AbandonMessageComplete", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.AbandonMessageException", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.AbandonMessageStart", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CancelScheduledMessagesComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CancelScheduledMessagesException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CancelScheduledMessagesStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ClientCloseComplete", 5).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ClientCloseException", 5).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ClientCloseStart", 5).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ClientCreateComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ClientCreateStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CompleteMessageComplete", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CompleteMessageException", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CompleteMessageStart", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CreateMessageBatchComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CreateMessageBatchException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CreateMessageBatchStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CreateRuleComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CreateRuleException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.CreateRuleStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.DeferMessageComplete", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.DeferMessageException", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.DeferMessageStart", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.DeleteRuleComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.DeleteRuleException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.DeleteRuleStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.GetRulesComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.GetRulesException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.GetRulesStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.GetSessionStateComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.GetSessionStateException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.GetSessionStateStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ProcessorStoppingCancellationWarning", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ReceiveDeferredMessageComplete", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ReceiveDeferredMessageException", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ReceiveDeferredMessageStart", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.RenewSessionLockComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.RenewSessionLockException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.RenewSessionLockStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ScheduleMessagesComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ScheduleMessagesException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.ScheduleMessagesStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.SendMessageComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.SendMessageException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.SendMessageStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.SetSessionStateComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.SetSessionStateException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.SetSessionStateStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.StartProcessingComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.StartProcessingException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.StartProcessingStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.StopProcessingComplete", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.StopProcessingException", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Diagnostics/ServiceBusEventSource.cs:ServiceBusEventSource.StopProcessingStart", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/EntityNameFormatter.cs:EntityNameFormatter.CheckValidQueueName", 4).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/EntityNameFormatter.cs:EntityNameFormatter.FormatRulePath", 5).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/EntityNameFormatter.cs:EntityNameFormatter.FormatSubscriptionPath", 13).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/GuidUtilities.cs:GuidUtilities.TryParseGuidBytes", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusConnection.cs:ServiceBusConnection.CloseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusConnection.cs:ServiceBusConnection.ServiceBusConnection", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusModelFactory.cs:ServiceBusModelFactory.ServiceBusMessageBatch", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusModelFactory.cs:ServiceBusModelFactory.ServiceBusReceivedMessage", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Primitives/ServiceBusReceivedMessage.cs:ServiceBusReceivedMessage.ServiceBusReceivedMessage", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ProcessorReceiveActions.cs:ProcessorReceiveActions.TrackMessagesAsReceived", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ReceiverManager.cs:ReceiverManager.CloseReceiverIfNeeded", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:ServiceBusProcessor.CloseAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:ServiceBusProcessor.RunReceiveTaskAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:ServiceBusProcessor.ServiceBusProcessor", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:ServiceBusProcessor.StartProcessingAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:ServiceBusProcessor.StopProcessingAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:ServiceBusProcessor.UpdateConcurrency", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:ServiceBusProcessor.UpdatePrefetchCount", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusProcessor.cs:ServiceBusProcessor.WakeLoop", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusSessionProcessor.cs:ServiceBusSessionProcessor.CloseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Processor/ServiceBusSessionProcessor.cs:ServiceBusSessionProcessor.ServiceBusSessionProcessor", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.AbandonMessageAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.CloseAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.CompleteMessageAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.DeadLetterInternalAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.DeadLetterMessageAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.DeferMessageAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.PeekMessagesAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.PeekMessagesInternalAsync", 4).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.ReceiveDeferredMessagesAsync", 3).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.ReceiveMessageAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.ReceiveMessagesAsync", 5).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.RenewMessageLockAsync", 3).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusReceiver.cs:ServiceBusReceiver.ServiceBusReceiver", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:ServiceBusSessionReceiver.CreateSessionReceiverAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:ServiceBusSessionReceiver.GetSessionStateAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:ServiceBusSessionReceiver.RenewSessionLockAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Receiver/ServiceBusSessionReceiver.cs:ServiceBusSessionReceiver.SetSessionStateAsync", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:ServiceBusRuleManager.CloseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:ServiceBusRuleManager.CreateRuleAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/RuleManager/ServiceBusRuleManager.cs:ServiceBusRuleManager.ServiceBusRuleManager", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:ServiceBusSender.CancelScheduledMessagesAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:ServiceBusSender.CloseAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:ServiceBusSender.CreateDiagnosticScope", 2).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:ServiceBusSender.CreateMessageBatchAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:ServiceBusSender.ScheduleMessagesAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:ServiceBusSender.SendMessagesAsync", 1).
+pkg_via(nuget, "azure.messaging.servicebus", "7.21.0", "sdk/servicebus/Azure.Messaging.ServiceBus/src/Sender/ServiceBusSender.cs:ServiceBusSender.ServiceBusSender", 1).

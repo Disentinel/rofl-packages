@@ -1,0 +1,267 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read fluentvalidation 12.2.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "fluentvalidation", "12.2.0", "https://github.com/JeremySkinner/fluentvalidation 299ef377bde844af7d28b7aa21786a6853f930e3 nuspec src/FluentValidation/FluentValidation.csproj", 246, 117, 20261213).
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "AbstractValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "AssemblyScanner").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "AsyncValidatorInvokedSynchronouslyException").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "DefaultValidatorExtensions").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "DefaultValidatorOptions").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "InlineValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "ValidationContext").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "ValidationException").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "ValidatorConfiguration").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "ValidatorDescriptor").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "ValidatorFactoryBase").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "ValidatorOptions").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation", "ValidatorSelectorOptions").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "AccessorCache").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "DefaultValidatorSelector").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "Extensions").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "MemberNameValidatorSelector").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "MessageBuilderContext").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "MessageFormatter").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "PropertyChain").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "RuleComponent").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "RulesetValidatorSelector").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Internal", "ValidationStrategy").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Resources", "LanguageManager").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Results", "ValidationFailure").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Results", "ValidationResult").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/TestHelper", "TestValidationResult").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/TestHelper", "ValidationTestException").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/TestHelper", "ValidationTestExtension").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "AbstractComparisonValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "AspNetCoreCompatibleEmailValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "AsyncPredicateValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "AsyncPropertyValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "ChildValidatorAdaptor").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "CreditCardValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "EmailValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "EmptyValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "EnumValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "EqualValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "ExactLengthValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "ExclusiveBetweenValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "GreaterThanOrEqualValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "GreaterThanValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "InclusiveBetweenValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "LengthValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "LessThanOrEqualValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "LessThanValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "MaximumLengthValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "MinimumLengthValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "NoopPropertyValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "NotEmptyValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "NotEqualValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "NotNullValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "NullValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "PolymorphicValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "PrecisionScaleValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "PredicateValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "PropertyValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "RangeValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "RangeValidatorFactory").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "RegularExpressionValidator").
+pkg_type(nuget, "fluentvalidation", "12.2.0", "FluentValidation/Validators", "StringEnumValidator").
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "ConcurrentDictionary", "Clear", 2).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "ConcurrentDictionary", "GetOrAdd", 2).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "Enum", "GetNames", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "Enum", "IsDefined", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "Equals", "", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "Expression", "Compile", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "Expression", "GetMember", 11).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "Expression", "IsParameterExpression", 2).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "Func", "", 2).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "GetType", "", 2).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "Regex", "ToString", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "ValidateInternal", "", 2).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "derivedValidatorFactory", "GetValidator", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "failure", "ContainsKey", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "g", "Select", 2).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "g.Select", "ToArray", 2).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "n", "Equals", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "object", "GetType", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "options", "ThrowOnFailures", 6).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "propertyExpressions", "Select", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "propertyExpressions.Select", "ToArray", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "string", "Join", 4).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "x", "Contains", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "x", "GetDisplayName", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "x", "GetExportedTypes", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "x", "GetTypes", 1).
+pkg_open_at(nuget, "fluentvalidation", "12.2.0", "x", "Trim", 2).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:36", 2).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1011", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1025", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:103", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1038", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1052", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1067", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1080", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1086", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1096", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1108", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1120", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:114", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1177", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1178", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1182", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1194", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1231", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:1246", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:125", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:137", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:149", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:160", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:171", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:186", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:197", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:209", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:220", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:236", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:248", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:259", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:270", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:285", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:300", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:319", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:339", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:354", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:368", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:387", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:405", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:452", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:500", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:516", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:532", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:547", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:562", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:578", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:594", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:609", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:624", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:644", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:666", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:691", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:713", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:737", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:759", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:784", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:79", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:806", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:831", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:853", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:878", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:900", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:91", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:925", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:947", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:972", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:997", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions_Validate.cs:38", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions_Validate.cs:50", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions_Validate.cs:59", 3).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions_Validate.cs:72", 3).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:121", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:133", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:147", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:202", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:217", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:310", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:325", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:414", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:429", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/MemberNameValidatorSelector.cs:119", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/MessageFormatter.cs:77", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/MessageFormatter.cs:88", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyChain.cs:54", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RuleComponent.cs:165", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RuleComponent.cs:170", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RuleComponent.cs:185", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RuleComponent.cs:189", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RulesetValidatorSelector.cs:45", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RulesetValidatorSelector.cs:51", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RulesetValidatorSelector.cs:59", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RulesetValidatorSelector.cs:66", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RulesetValidatorSelector.cs:70", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:118", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:175", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:179", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:180", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:39", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:48", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:55", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:97", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/ValidationException.cs:41", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/ValidationException.cs:92", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/ValidatorFactoryBase.cs:43", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/AbstractComparisonValidator.cs:78", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/ChildValidatorAdaptor.cs:56", 2).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/ChildValidatorAdaptor.cs:81", 2).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/EmailValidator.cs:54", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/EnumValidator.cs:40", 1).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/RangeValidator.cs:56", 3).
+pkg_unplaced_at(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/RegularExpressionValidator.cs:67", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:AbstractValidator.RuleForEach", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:AbstractValidator.Unless", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:AbstractValidator.UnlessAsync", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:AbstractValidator.Validate", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:AbstractValidator.ValidateAsync", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:AbstractValidator.ValidateInternalAsync", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:AbstractValidator.When", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AbstractValidator.cs:AbstractValidator.WhenAsync", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/AssemblyScanner.cs:AssemblyScanner.Execute", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:DefaultValidatorExtensions.GetDisplayName", 6).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:DefaultValidatorExtensions.Must", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions.cs:DefaultValidatorExtensions.MustAsync", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions_Validate.cs:DefaultValidatorExtensions.Validate", 7).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorExtensions_Validate.cs:DefaultValidatorExtensions.ValidateAsync", 7).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:DefaultValidatorOptions.OverridePropertyName", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:DefaultValidatorOptions.Unless", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:DefaultValidatorOptions.UnlessAsync", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:DefaultValidatorOptions.When", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/DefaultValidatorOptions.cs:DefaultValidatorOptions.WhenAsync", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/IValidationContext.cs:ValidationContext.AddFailure", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/IValidationContext.cs:ValidationContext.GetFromNonGenericContext", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/AccessorCache.cs:AccessorCache.GetCachedAccessor", 6).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/AccessorCache.cs:AccessorCache.Key.Key", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/CollectionPropertyRule.cs:CollectionPropertyRule.Create", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/ConditionBuilder.cs:AsyncConditionBuilder.UnlessAsync", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/ConditionBuilder.cs:AsyncConditionBuilder.WhenAsync", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/ConditionBuilder.cs:ConditionBuilder.Unless", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/ConditionBuilder.cs:ConditionBuilder.When", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/IncludeRule.cs:IncludeRule.Create", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/MemberNameValidatorSelector.cs:MemberNameValidatorSelector.MemberNamesFromExpressions", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/MessageFormatter.cs:MessageFormatter.BuildMessage", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyChain.cs:PropertyChain.BuildPropertyPath", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyChain.cs:PropertyChain.PropertyChain", 3).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyChain.cs:PropertyChain.ToString", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/PropertyRule.cs:PropertyRule.Create", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/RuleComponent.cs:RuleComponent.GetErrorMessage", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Internal/TrackingCollection.cs:TrackingCollection.Add", 6).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Results/ValidationResult.cs:ValidationResult.ToString", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/TestValidationResult.cs:TestValidationResult.ShouldHaveValidationError", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.BuildErrorMessage", 2).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.GetDependentRules", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.GetModelLevelValidators", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.TestValidate", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.TestValidateAsync", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.When", 5).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/TestHelper/ValidatorTestExtensions.cs:ValidationTestExtension.WhenAll", 4).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/ValidationException.cs:ValidationException.BuildErrorMessage", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/ValidatorDescriptor.cs:ValidatorDescriptor.GetName", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/ValidatorFactoryBase.cs:ValidatorFactoryBase.GetValidator", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/AbstractComparisonValidator.cs:AbstractComparisonValidator.IsValid", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/EnumValidator.cs:EnumValidator.IsFlagsEnumDefined", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/EqualValidator.cs:EqualValidator.Compare", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/NotEqualValidator.cs:NotEqualValidator.Compare", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/RegularExpressionValidator.cs:RegularExpressionValidator.CreateRegex", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/RegularExpressionValidator.cs:RegularExpressionValidator.RegularExpressionValidator", 1).
+pkg_via(nuget, "fluentvalidation", "12.2.0", "src/FluentValidation/Validators/StringEnumValidator.cs:StringEnumValidator.StringEnumValidator", 1).

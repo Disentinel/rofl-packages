@@ -1,0 +1,13 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "npgsql", "11.0.0", 1, 20261213).
+advisory(nuget, "npgsql", "GHSA-x9vc-6hfv-hg8c", high, "Npgsql vulnerable to SQL Injection via Protocol Message Size Overflow").
+advisory_alias("GHSA-x9vc-6hfv-hg8c", "CVE-2024-32655").
+advisory_range("GHSA-x9vc-6hfv-hg8c", "npgsql", "8.0.0", "8.0.3").
+advisory_range("GHSA-x9vc-6hfv-hg8c", "npgsql", "0", "4.0.14").
+advisory_range("GHSA-x9vc-6hfv-hg8c", "npgsql", "4.1.0", "4.1.13").
+advisory_range("GHSA-x9vc-6hfv-hg8c", "npgsql", "5.0.0", "5.0.18").
+advisory_range("GHSA-x9vc-6hfv-hg8c", "npgsql", "6.0.0", "6.0.11").
+advisory_range("GHSA-x9vc-6hfv-hg8c", "npgsql", "7.0.0", "7.0.7").

@@ -1,0 +1,1301 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read npgsql.entityframeworkcore.postgresql 11.0.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "https://github.com/npgsql/efcore.pg fd3674f72e848a597fe2c0273cfffb925572190c nuspec src/EFCore.PG/EFCore.PG.csproj", 973, 214, 20261213).
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "LTree").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlAggregateDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlAlterDatabaseOperationExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlCubeDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlDatabaseFacadeExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlDatabaseModelExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlDbContextOptionsBuilderExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlEntityTypeBuilderExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlEntityTypeExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlForeignKeyBuilderExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlForeignKeyExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlFullTextSearchDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlFullTextSearchLinqExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlFuzzyStringMatchDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlIndexBuilderExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlIndexExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlJsonDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlKeyBuilderExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlKeyExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlMigrationBuilderExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlModelBuilderExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlModelExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlMultirangeDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlNetworkDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlPropertyBuilderExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlPropertyExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlRangeDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore", "NpgsqlTrigramsDbFunctionsExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore/Diagnostics", "NpgsqlEfEventId").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/EntityFrameworkCore/Metadata/Internal", "NpgsqlIndexExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Microsoft/Extensions/DependencyInjection", "NpgsqlEntityFrameworkServiceCollectionExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL", "NpgsqlRetryingExecutionStrategy").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/ChangeTracking/Internal", "NpgsqlRangeCurrentValueComparer").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Design/Internal", "NpgsqlAnnotationCodeGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Design/Internal", "NpgsqlCSharpRuntimeAnnotationCodeGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Design/Internal", "NpgsqlDesignTimeServices").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Diagnostics/Internal", "NpgsqlLoggingDefinitions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Extensions/Internal", "NpgsqlShapedQueryExpressionExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Infrastructure", "EntityFrameworkNpgsqlServicesBuilder").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Infrastructure", "NpgsqlDbContextOptionsBuilder").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Infrastructure/Internal", "EnumDefinition").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Infrastructure/Internal", "NpgsqlModelValidator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Infrastructure/Internal", "NpgsqlOptionsExtension").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Infrastructure/Internal", "UserRangeDefinition").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Internal", "NpgsqlLoggerExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Internal", "NpgsqlResources").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Internal", "NpgsqlSingletonOptions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Internal", "NpgsqlStrings").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata", "CockroachDbInterleaveInParent").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata", "NpgsqlValueGenerationStrategyExtensions").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata", "PostgresCollation").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata", "PostgresEnum").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata", "PostgresExtension").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata", "PostgresRange").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Conventions", "NpgsqlConventionSetBuilder").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Conventions", "NpgsqlPeriodConvention").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Conventions", "NpgsqlPostgresModelFinalizingConvention").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Conventions", "NpgsqlRuntimeModelConvention").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Conventions", "NpgsqlSharedTableConvention").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Conventions", "NpgsqlStoreGenerationConvention").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Conventions", "NpgsqlValueGenerationConvention").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Conventions", "NpgsqlValueGenerationStrategyConvention").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Internal", "CockroachDbAnnotationNames").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Internal", "IdentitySequenceOptionsData").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Internal", "NpgsqlAnnotationNames").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Metadata/Internal", "NpgsqlAnnotationProvider").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Migrations", "NpgsqlMigrationsSqlGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Migrations/Internal", "NpgsqlHistoryRepository").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Migrations/Internal", "NpgsqlMigrationsAnnotationProvider").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Migrations/Internal", "NpgsqlMigrator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Migrations/Operations", "NpgsqlCreateDatabaseOperation").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Migrations/Operations", "NpgsqlDropDatabaseOperation").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query", "NpgsqlSqlExpressionFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlAggregateMethodCallTranslatorProvider").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlArrayMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlBigIntegerMemberTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlBitArrayMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlByteArrayMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlConvertTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlCubeTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlDateTimeMemberTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlDateTimeMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlFullTextSearchMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlFuzzyStringMatchMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlGuidTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlHstoreTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlJsonDbFunctionsTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlJsonDomTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlJsonPocoTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlLTreeTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlLikeTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlMathTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlMemberTranslatorProvider").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlMethodCallTranslatorProvider").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlMiscAggregateMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlNetworkTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlObjectToStringTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlParseTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlQueryableAggregateMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlRandomTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlRangeTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlRegexTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlRowValueTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlStatisticsAggregateMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlStringMemberTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlStringMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlTimeSpanMemberTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/ExpressionTranslators/Internal", "NpgsqlTrigramsMethodTranslator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgAllExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgAnyExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgArrayIndexExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgArraySliceExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgBinaryExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgDeleteExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgFunctionExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgILikeExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgJsonTraversalExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgNewArrayExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgRegexMatchExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgRowValueExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgTableValuedFunctionExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgUnknownBinaryExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Expressions/Internal", "PgUnnestExpression").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlCompiledQueryCacheKeyGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlDeleteConvertingExpressionVisitor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlEvaluatableExpressionFilter").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlJsonPostprocessor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlParameterBasedSqlProcessor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlParameterBasedSqlProcessorFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlPeriodForeignKeyPostprocessor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlQueryCompilationContext").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlQueryCompilationContextFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlQuerySqlGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlQuerySqlGeneratorFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlQueryTranslationPostprocessor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlQueryTranslationPostprocessorFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlQueryableMethodTranslatingExpressionVisitor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlQueryableMethodTranslatingExpressionVisitorFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlSetOperationTypingInjector").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlSqlNullabilityProcessor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlSqlTranslatingExpressionVisitor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlSqlTranslatingExpressionVisitorFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlSqlTreePruner").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlTypeMappingPostprocessor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Query/Internal", "NpgsqlUnnestPostprocessor").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Scaffolding/Internal", "NpgsqlCodeGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Scaffolding/Internal", "NpgsqlDatabaseModelFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal", "NpgsqlDataSourceManager").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal", "NpgsqlDatabase").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal", "NpgsqlDatabaseCreator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal", "NpgsqlRelationalConnection").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal", "NpgsqlSqlGenerationHelper").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal", "NpgsqlTransientExceptionDetector").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal", "NpgsqlTypeMappingSource").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Json", "JsonBitArrayReaderWriter").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Json", "JsonMacaddrReaderWriter").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlArrayTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlBigIntegerTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlBitTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlBoolTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlBoxTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlByteArrayTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlCharacterCharTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlCharacterStringTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlCidrTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlCircleTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlCubeTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlDateOnlyTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlDateTimeDateTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlDecimalTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlDoubleTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlEStringTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlEnumTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlFloatTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlHstoreTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlInetTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlIntervalTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlJsonTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlLTreeTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlLegacyCidrTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlLineSegmentTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlLineTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlMacaddr8TypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlMacaddrTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlMoneyTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlMultirangeTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlPathTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlPgLsnTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlPointTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlPolygonTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlRangeTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlRegconfigTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlRegdictionaryTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlRowValueTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlStringTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlStructuralJsonTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTidTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTimeTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTimeTzTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTimestampTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTimestampTzTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTsQueryTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTsRankingNormalizationTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTsVectorTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlUIntTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlULongTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/Internal/Mapping", "NpgsqlVarbitTypeMapping").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Storage/ValueConversion", "NpgsqlArrayConverter").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Update/Internal", "NpgsqlModificationCommand").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Update/Internal", "NpgsqlModificationCommandBatchFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Update/Internal", "NpgsqlModificationCommandFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/Update/Internal", "NpgsqlUpdateSqlGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/ValueGeneration", "NpgsqlSequentialGuidValueGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/ValueGeneration", "NpgsqlSequentialStringValueGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/ValueGeneration/Internal", "NpgsqlSequenceHiLoValueGenerator").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/ValueGeneration/Internal", "NpgsqlSequenceValueGeneratorFactory").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/ValueGeneration/Internal", "NpgsqlSequenceValueGeneratorState").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/ValueGeneration/Internal", "NpgsqlValueGeneratorCache").
+pkg_type(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Npgsql/EntityFrameworkCore/PostgreSQL/ValueGeneration/Internal", "NpgsqlValueGeneratorSelector").
+pkg_depends(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "microsoft.entityframeworkcore").
+pkg_depends(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "microsoft.entityframeworkcore.relational").
+pkg_depends(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsql").
+pkg_derived_with(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsql/11.0.0/effects.rofl").
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Add", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "AddTranslators", "", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "AlterDatabaseOperation", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Annotation", "", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "AppendDeleteCommand", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "AppendUpdateCommand", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ApplyDefaultTypeMapping", "", 7).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "AtTimeZoneExpression", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "BigInteger", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "CaseWhenClause", "", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Check", "DebugAssert", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Check", "NotEmpty", 28).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Check", "NotNull", 98).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Check", "NullButNotEmpty", 43).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Check.NotNull", "GetAnnotations", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "CollateExpression", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ConcurrentDictionary", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ConcurrentDictionary", "GetOrAdd", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Constant", "", 13).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ConventionSet", "CreateConventionSet", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Converter", "ConvertToProvider", 36).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "CoreStrings", "FunctionOnClient", 160).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "CoreStrings", "InvalidMembersExpression", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "CoreStrings", "SingletonOptionChanged", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "CoreTypeMappingParameters", "", 10).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "DatabaseModel", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "DbContextOptionsBuilder", "", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "AcquiringMigrationLock", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "Build", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "DelimitIdentifier", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "Execute", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "ExecuteAsync", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "ExecuteNonQuery", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "ExecuteNonQueryAsync", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "Generate", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "GetDifferences", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "GetMapping", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "OptimisticConcurrencyException", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies", "OptimisticConcurrencyExceptionAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies.Build", "ExecuteNonQuery", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies.Build", "ExecuteNonQueryAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies.ExecuteNonQueryAsync", "ConfigureAwait", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies.GetMapping", "GenerateSqlLiteral", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Dependencies.OptimisticConcurrencyExceptionAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "EndStatement", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "EntityFrameworkRelationalDesignServicesBuilder", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "EntityTypeBuilder", "Property", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "EnumToNumberConverter", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "EventDefinition", "", 14).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "EventDefinition", "Log", 9).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ExecutionStrategy", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Expression", "Call", 7).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Expression", "Constant", 20).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Expression", "GetPropertyAccessList", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Expression", "MatchComplexMemberAccessList", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Expression", "New", 17).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Expression", "NewArrayInit", 5).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Expression", "Property", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ExpressionExtensions", "InferTypeMapping", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ExpressionPrinter", "Append", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ExpressionPrinter", "AppendLine", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ExpressionPrinter", "Visit", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ExpressionVisitor", "Visit", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "FallbackEventDefinition", "", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "FallbackEventDefinition", "Log", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "GetType", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "HashCode", "", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionContext", "StopProcessing", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionEntityType", "FindAnnotation", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionEntityType", "SetOrRemoveAnnotation", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionEntityTypeBuilder", "CanSetAnnotation", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionForeignKey", "FindAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionForeignKey", "SetOrRemoveAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionForeignKeyBuilder", "CanSetAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionForeignKeyBuilder", "OnDelete", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionIndex", "FindAnnotation", 9).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionIndex", "SetOrRemoveAnnotation", 9).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionIndexBuilder", "CanSetAnnotation", 8).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionKey", "FindAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionKey", "SetOrRemoveAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionKeyBuilder", "CanSetAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionModel", "FindAnnotation", 8).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionModel", "SetOrRemoveAnnotation", 8).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionModelBuilder", "CanSetAnnotation", 5).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionModelBuilder", "HasSequence", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionModelBuilder", "HasValueGenerationStrategy", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionProperty", "FindAnnotation", 14).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionProperty", "FindOverrides", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionProperty", "GetOrCreateOverrides", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionProperty", "RemoveAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionProperty", "SetOrRemoveAnnotation", 14).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionPropertyBuilder", "CanSetAnnotation", 6).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionPropertyBuilder", "HasColumnType", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionPropertyBuilder", "HasComputedColumnSql", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionPropertyBuilder", "HasDefaultValue", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionPropertyBuilder", "HasDefaultValueSql", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionPropertyBuilder", "HasValueGenerationStrategy", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionPropertyBuilder", "ValueGenerated", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionRelationalPropertyOverrides", "FindAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IConventionRelationalPropertyOverrides", "SetOrRemoveAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IDbContextOptionsBuilderInfrastructure", "AddOrUpdateExtension", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IDiagnosticsLogger", "ShouldLog", 10).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IEntityType", "GetAnnotations", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IEntityType", "GetIsUnlogged", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IHistoryRepository", "GetAppliedMigrations", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IHistoryRepository", "GetAppliedMigrationsAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableEntityType", "SetOrRemoveAnnotation", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableForeignKey", "SetOrRemoveAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableIndex", "SetOrRemoveAnnotation", 9).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableKey", "SetOrRemoveAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableModel", "SetOrRemoveAnnotation", 8).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableProperty", "GetOrCreateOverrides", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableProperty", "RemoveAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableProperty", "SetOrRemoveAnnotation", 14).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IMutableRelationalPropertyOverrides", "SetOrRemoveAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "INpgsqlNameTranslator", "TranslateMemberName", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "INpgsqlNameTranslator", "TranslateTypeName", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IProperty", "FindAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IProperty", "FindHiLoSequence", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IProperty", "GetPrecision", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IProperty", "GetProviderClrType", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IProperty", "GetScale", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IProperty", "GetTypeMapping", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IProperty", "GetValueGenerationStrategy", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IProperty", "GetValueGeneratorFactory", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IRawSqlCommandBuilder", "Build", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyEntityType", "GetAnnotations", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyIndex", "GetAnnotations", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyIndex", "GetDatabaseName", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "FindAnnotation", 6).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "FindSharedStoreObjectRootProperty", 5).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "FindTypeMapping", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "GetComputedColumnSql", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "GetDefaultValueSql", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "GetValueConverter", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "GetValueGenerationStrategy", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "IsForeignKey", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyProperty", "TryGetDefaultValue", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IReadOnlyRelationalPropertyOverrides", "FindAnnotation", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IRelationalCommand", "ExecuteScalar", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IRelationalCommand", "ExecuteScalarAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IRelationalConnection", "Close", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IRelationalConnection", "CloseAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IRelationalConnection", "Open", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IRelationalConnection", "OpenAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IRelationalTypeMappingSource", "FindMapping", 14).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IServiceCollection", "AddEntityFrameworkNpgsql", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "Add", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "ApplyTypeMapping", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "Case", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "Coalesce", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "Constant", 7).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "Convert", 5).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "Equal", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "Function", 6).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "GreaterThan", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ISqlExpressionFactory", "Modulo", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IndentedStringBuilder", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "IndentedStringBuilder", "AppendLine", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "JsonScalarExpression", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "LTree", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "MigrationCommandListBuilder", "Append", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "MigrationCommandListBuilder", "AppendLine", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ModelBuilder", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ModelBuilder", "HasSequence", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NestedClosureCodeFragment", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "New", "", 11).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NewArrayInit", "", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlCommand", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlCommand", "ExecuteScalar", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlConnection", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlConnection", "CloneWith", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlConnection", "CloneWithAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlConnection", "Close", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlConnection", "Open", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlConnectionStringBuilder", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlConnectionStringBuilder", "ToString", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlModificationCommandBatch", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlPath", "Select", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "NpgsqlPolygon", "Select", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "PhysicalAddress", "Parse", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "PhysicalAddress", "ToString", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "PopulateMigrations", "", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "PropertyBuilder", "HasColumnType", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "QueryableMethods", "IsAverageWithSelector", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "QueryableMethods", "IsAverageWithoutSelector", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "QueryableMethods", "IsSumWithSelector", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "QueryableMethods", "IsSumWithoutSelector", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ReferenceEquals", "", 17).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RegexOptions", "Equals", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalCommandParameterObject", "", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalExpressionQuotingUtilities", "QuoteOrNull", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalExpressionQuotingUtilities", "QuoteTypeMapping", 11).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalMaxIdentifierLengthConvention", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalModel", "FindPropertyByPath", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalOptionsExtension", "Extract", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalOptionsExtension.Extract", "WithConnectionString", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalStrings", "InvalidMaxBatchSize", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalTypeMapping", "GenerateEmbeddedSqlLiteral", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalTypeMapping", "WithComposedConverter", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalTypeMappingInfo", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalTypeMappingParameters", "", 10).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "RelationalValueGenerationConvention", "GetValueGenerated", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ReplaceConvention", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "SqlBinaryExpression", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "SqlExpression", "Equals", 6).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "SqlExpression", "Quote", 9).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "SqlGenerationHelper", "DelimitIdentifier", 5).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "SqlGenerationHelper", "GenerateParameterNamePlaceholder", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "SqlUnaryExpression", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "StoreObjectIdentifier", "Create", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "StoreObjectIdentifier", "Table", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "StructuralComparisons", "Equals", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "System", "ToInt32", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "TableExpression", "GetHashCode", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "TransactionScope", "", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Type", "IsGenericList", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Type", "IsMultirange", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Type", "IsRange", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Type", "TryGetElementType", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Type", "UnwrapNullableType", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Utf8JsonWriter", "WriteStringValue", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ValueConverter", "", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "Version", "AtLeast", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "WithOption", "", 9).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "a", "Quote", 3).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "a", "StartsWith", 7).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "a", "Substring", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "chain", "Select", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "dataSource", "Clear", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "document", "ToString", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "ApplyTypeMapping", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "GetInfrastructure", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithAdminDatabase", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithDataSourceConfiguration", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithEnumMapping", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithPostgresVersion", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithProvideClientCertificatesCallback", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithProvidePasswordCallback", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithRedshift", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithRemoteCertificateValidationCallback", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "e", "WithUserRangeDefinition", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "element", "ToString", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "elementType", "UnwrapNullableType", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "elements", "ToList", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "exception", "Select", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "exception.Select", "ToArray", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "first", "IsArrayOrGenericList", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "includeProperties", "Select", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "includeProperties.Select", "ToArray", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "ip", "ToString", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "j", "Update", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "jsonIndex", "Select", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "jsonIndex.Select", "ToArray", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "k", "StartsWith", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "l", "LogDebug", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "m", "GetTsVectorConfig", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "members", "Select", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "members.Select", "ToArray", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "multirange", "IsMultirange", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "newExpression", "IsAssignableTo", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection", "Close", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection", "CloseAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection", "Open", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection", "OpenAsync", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection", "ReloadTypes", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection", "ReloadTypesAsync", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection.CloseAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection.OpenAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlConnection.ReloadTypesAsync", "ConfigureAwait", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlOptions", "WithConnection", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "npgsqlOptions", "WithConnectionString", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "o", "GetPostgresEnums", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "o", "GetPostgresExtensions", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "o", "GetPostgresRanges", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "o.GetPostgresEnums", "Any", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "o.GetPostgresExtensions", "Any", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "o.GetPostgresRanges", "Any", 4).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "object", "GetType", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "p", "GetTsVectorProperties", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "p", "GetValueGenerationStrategy", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "patternValue", "Contains", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "prevPathTraversal", "Append", 2).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "second", "IsArrayOrGenericList", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "selectExpression", "Select", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "selectExpression", "Skip", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "selectExpression", "Update", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "selectExpression.Skip", "Select", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "shapedQueryExpression", "UpdateQueryExpression", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "shapedQueryExpression.UpdateQueryExpression", "UpdateShaperExpression", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "sqlExpression", "MakeArrayType", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "string", "Join", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "traversal", "Last", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "type1", "GetType", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "type2", "GetType", 1).
+pkg_open_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "weightExpression", "ToString", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ChangeTracking/Internal/NpgsqlRangeCurrentValueComparer.cs:11", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlAnnotationCodeGenerator.cs:221", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlAnnotationCodeGenerator.cs:348", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:221", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:249", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:269", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:285", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:310", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:335", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:355", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:375", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:49", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlDesignTimeServices.cs:12", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlDesignTimeServices.cs:26", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Diagnostics/Internal/NpgsqlLoggingDefinitions.cs:9", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:131", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:183", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:224", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:278", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:281", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:62", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:90", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlForeignKeyBuilderExtensions.cs:117", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlForeignKeyBuilderExtensions.cs:165", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlForeignKeyBuilderExtensions.cs:31", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlForeignKeyBuilderExtensions.cs:74", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:127", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:163", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:220", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:272", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:325", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:361", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:38", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:411", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:450", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:504", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:530", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:599", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:622", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:624", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:646", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:686", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:734", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:772", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:79", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:822", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:863", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlKeyBuilderExtensions.cs:27", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlKeyBuilderExtensions.cs:63", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:117", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:118", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:119", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:145", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:146", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:147", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:148", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:149", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:173", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:174", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:175", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:176", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:177", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:216", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:217", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:218", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:219", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:220", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:241", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:253", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:254", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:306", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:307", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:308", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:309", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:310", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:33", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:343", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:38", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:389", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:39", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:40", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:41", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:42", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:469", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:499", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:603", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:619", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:661", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:67", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:68", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:702", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:772", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:816", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:139", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:140", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:141", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:142", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:143", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:188", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:189", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:193", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:236", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:237", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:238", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:239", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:240", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:279", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:280", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:281", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:282", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:283", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:325", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:326", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:327", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:328", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:329", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:38", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:410", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:43", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:44", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:45", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:46", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:47", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:48", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:504", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:505", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:506", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:507", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:508", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:509", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:592", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:593", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:594", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:595", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:596", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:597", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:743", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:744", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:803", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:804", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:837", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:839", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:840", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:842", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:863", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:87", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:88", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:895", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:92", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlEntityTypeExtensions.cs:105", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlEntityTypeExtensions.cs:69", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlForeignKeyExtensions.cs:58", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:107", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:158", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:206", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:257", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:301", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:347", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:419", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:478", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlIndexExtensions.cs:59", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlKeyExtensions.cs:58", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlModelExtensions.cs:119", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlModelExtensions.cs:171", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlModelExtensions.cs:219", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlModelExtensions.cs:266", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlModelExtensions.cs:429", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlModelExtensions.cs:478", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlModelExtensions.cs:527", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlModelExtensions.cs:72", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:1000", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:106", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:1090", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:1141", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:1165", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:1196", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:145", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:157", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:160", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:162", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:176", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:179", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:181", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:245", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:284", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:308", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:347", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:359", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:362", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:364", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:378", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:381", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:383", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:41", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:616", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:632", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:666", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:677", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:686", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:698", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:700", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:765", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:80", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:811", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:857", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:903", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:949", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlDbContextOptionsBuilderExtensions.cs:119", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlDbContextOptionsBuilderExtensions.cs:146", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlDbContextOptionsBuilderExtensions.cs:38", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlDbContextOptionsBuilderExtensions.cs:64", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlEntityFrameworkServiceCollectionExtensions.cs:106", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlEntityFrameworkServiceCollectionExtensions.cs:121", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlEntityFrameworkServiceCollectionExtensions.cs:124", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlEntityFrameworkServiceCollectionExtensions.cs:61", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlEntityFrameworkServiceCollectionExtensions.cs:64", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlEntityFrameworkServiceCollectionExtensions.cs:65", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlEntityFrameworkServiceCollectionExtensions.cs:90", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlEntityFrameworkServiceCollectionExtensions.cs:94", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlMigrationBuilderExtensions.cs:43", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/EnumDefinition.cs:83", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/EnumDefinition.cs:96", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlModelValidator.cs:17", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlModelValidator.cs:32", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:194", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:204", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:214", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:336", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:339", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:340", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Internal/NpgsqlSingletonOptions.cs:72", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Internal/NpgsqlSingletonOptions.cs:85", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:104", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:121", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:122", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:47", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:51", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:52", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:67", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:76", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:77", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlPeriodConvention.cs:14", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlPostgresModelFinalizingConvention.cs:17", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlRuntimeModelConvention.cs:15", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlStoreGenerationConvention.cs:58", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlStoreGenerationConvention.cs:77", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlStoreGenerationConvention.cs:92", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationConvention.cs:47", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationConvention.cs:53", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationStrategyConvention.cs:58", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationStrategyConvention.cs:70", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationStrategyConvention.cs:83", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationStrategyConvention.cs:88", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationStrategyConvention.cs:89", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationStrategyConvention.cs:90", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationStrategyConvention.cs:91", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/IdentitySequenceOptionsData.cs:12", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:115", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:116", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:121", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:127", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:151", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:167", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:172", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:177", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:182", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:187", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:192", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:206", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:211", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:245", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:267", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationProvider.cs:88", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:36", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:37", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:38", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:39", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:56", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:57", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:58", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:59", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:73", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:74", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:75", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:76", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Internal/NpgsqlHistoryRepository.cs:194", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Internal/NpgsqlHistoryRepository.cs:196", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Internal/NpgsqlMigrationsAnnotationProvider.cs:44", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Internal/NpgsqlMigrator.cs:105", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Internal/NpgsqlMigrator.cs:119", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Internal/NpgsqlMigrator.cs:62", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Internal/NpgsqlMigrator.cs:76", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/NpgsqlMigrationsSqlGenerator.cs:2158", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/NpgsqlMigrationsSqlGenerator.cs:2188", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/NpgsqlMigrationsSqlGenerator.cs:66", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Operations/NpgsqlCreateDatabaseOperation.cs:10", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Operations/NpgsqlDropDatabaseOperation.cs:9", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:310", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:335", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:360", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:407", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:432", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:457", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:504", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:529", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:554", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:579", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:604", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:629", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:654", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:679", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlArrayMethodTranslator.cs:15", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlArrayMethodTranslator.cs:42", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlArrayMethodTranslator.cs:74", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlArrayMethodTranslator.cs:80", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlBigIntegerMemberTranslator.cs:11", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlBitArrayMethodTranslator.cs:12", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlConvertTranslator.cs:6", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlCubeTranslator.cs:103", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlCubeTranslator.cs:130", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlCubeTranslator.cs:138", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlCubeTranslator.cs:15", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlCubeTranslator.cs:85", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlCubeTranslator.cs:94", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:118", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:76", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:85", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMethodTranslator.cs:18", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:103", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:125", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:13", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:153", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:160", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:172", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:181", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:190", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:198", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:206", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:224", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:233", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:242", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:251", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:265", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:274", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:83", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:91", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFuzzyStringMatchMethodTranslator.cs:12", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFuzzyStringMatchMethodTranslator.cs:53", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlGuidTranslator.cs:11", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlHstoreTranslator.cs:14", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlHstoreTranslator.cs:39", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlHstoreTranslator.cs:42", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlHstoreTranslator.cs:56", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlHstoreTranslator.cs:60", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlHstoreTranslator.cs:89", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlHstoreTranslator.cs:92", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonDbFunctionsTranslator.cs:80", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonDomTranslator.cs:114", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonDomTranslator.cs:18", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonPocoTranslator.cs:133", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonPocoTranslator.cs:151", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonPocoTranslator.cs:18", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonPocoTranslator.cs:41", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonPocoTranslator.cs:69", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlLTreeTranslator.cs:103", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlLTreeTranslator.cs:113", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlLTreeTranslator.cs:140", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlLTreeTranslator.cs:83", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlLTreeTranslator.cs:92", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlLikeTranslator.cs:6", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMathTranslator.cs:18", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMemberTranslatorProvider.cs:31", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMemberTranslatorProvider.cs:32", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMethodCallTranslatorProvider.cs:34", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMethodCallTranslatorProvider.cs:35", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMethodCallTranslatorProvider.cs:36", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMethodCallTranslatorProvider.cs:37", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMethodCallTranslatorProvider.cs:82", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMiscAggregateMethodTranslator.cs:17", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlNetworkTranslator.cs:18", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlObjectToStringTranslator.cs:103", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlObjectToStringTranslator.cs:84", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlObjectToStringTranslator.cs:87", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlObjectToStringTranslator.cs:96", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlObjectToStringTranslator.cs:98", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlParseTranslator.cs:36", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlParseTranslator.cs:6", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRandomTranslator.cs:9", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRangeTranslator.cs:150", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRangeTranslator.cs:54", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRangeTranslator.cs:74", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRangeTranslator.cs:92", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRowValueTranslator.cs:14", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlTrigramsMethodTranslator.cs:15", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAllExpression.cs:46", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAllExpression.cs:90", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAllExpression.cs:93", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAllExpression.cs:97", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAnyExpression.cs:101", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAnyExpression.cs:104", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAnyExpression.cs:108", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAnyExpression.cs:51", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArrayIndexExpression.cs:110", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArrayIndexExpression.cs:48", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArrayIndexExpression.cs:99", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArraySliceExpression.cs:100", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArraySliceExpression.cs:102", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArraySliceExpression.cs:103", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArraySliceExpression.cs:112", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgBinaryExpression.cs:200", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgFunctionExpression.cs:293", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgFunctionExpression.cs:298", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgFunctionExpression.cs:305", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgILikeExpression.cs:83", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgILikeExpression.cs:90", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgJsonTraversalExpression.cs:102", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgJsonTraversalExpression.cs:95", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgNewArrayExpression.cs:127", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgRegexMatchExpression.cs:77", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgRegexMatchExpression.cs:88", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgRowValueExpression.cs:107", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgRowValueExpression.cs:119", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgTableValuedFunctionExpression.cs:149", 2).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgTableValuedFunctionExpression.cs:157", 2).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgTableValuedFunctionExpression.cs:29", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgUnknownBinaryExpression.cs:86", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlDeleteConvertingExpressionVisitor.cs:9", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlEvaluatableExpressionFilter.cs:73", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlJsonPostprocessor.cs:15", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlParameterBasedSqlProcessor.cs:32", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlPeriodForeignKeyPostprocessor.cs:19", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlQueryTranslationPostprocessor.cs:13", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlQueryTranslationPostprocessor.cs:25", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlQueryTranslationPostprocessor.cs:28", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlQueryTranslationPostprocessor.cs:30", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlQueryTranslationPostprocessor.cs:31", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlSetOperationTypingInjector.cs:18", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlSqlTranslatingExpressionVisitor.cs:25", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlSqlTranslatingExpressionVisitor.cs:885", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlSqlTranslatingExpressionVisitor.cs:972", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlSqlTranslatingExpressionVisitor.cs:989", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlSqlTreePruner.cs:12", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlUnnestPostprocessor.cs:108", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlUnnestPostprocessor.cs:16", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlUnnestPostprocessor.cs:52", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlUnnestPostprocessor.cs:93", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:272", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:415", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:72", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:105", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:116", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:135", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:136", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:144", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Json/JsonBitArrayReaderWriter.cs:13", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Json/JsonBitArrayReaderWriter.cs:28", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Json/JsonMacaddrReaderWriter.cs:31", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlArrayTypeMapping.cs:254", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlArrayTypeMapping.cs:263", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlArrayTypeMapping.cs:268", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlCidrLegacyTypeMapping.cs:79", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlCidrTypeMapping.cs:77", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDataSourceManager.cs:181", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDataSourceManager.cs:198", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDataSourceManager.cs:76", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabase.cs:13", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabase.cs:22", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabase.cs:42", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:17", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:294", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:320", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:337", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:343", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:380", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:396", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:43", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:70", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlRelationalConnection.cs:193", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlRelationalConnection.cs:244", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlRelationalConnection.cs:51", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlRelationalConnection.cs:52", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlSqlGenerationHelper.cs:46", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlSqlGenerationHelper.cs:58", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:1035", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:1065", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:586", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:589", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:736", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:743", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:753", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:779", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/ValueConversion/NpgsqlArrayConverter.cs:40", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/ValueConversion/NpgsqlArrayConverter.cs:41", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/ValueConversion/NpgsqlArrayConverter.cs:55", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Update/Internal/NpgsqlModificationCommandBatchFactory.cs:31", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Update/Internal/NpgsqlModificationCommandFactory.cs:9", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Update/Internal/NpgsqlUpdateSqlGenerator.cs:241", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Update/Internal/NpgsqlUpdateSqlGenerator.cs:250", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/Internal/NpgsqlValueGeneratorSelector.cs:57", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/Internal/NpgsqlValueGeneratorSelector.cs:60", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/Internal/NpgsqlValueGeneratorSelector.cs:62", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/Internal/NpgsqlValueGeneratorSelector.cs:65", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/Internal/NpgsqlValueGeneratorSelector.cs:79", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/Internal/NpgsqlValueGeneratorSelector.cs:82", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/NpgsqlSequentialGuidValueGenerator.cs:10", 1).
+pkg_unplaced_at(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/NpgsqlSequentialStringValueGenerator.cs:7", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlAnnotationCodeGenerator.cs:NpgsqlAnnotationCodeGenerator.GenerateIdentityOptions", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlAnnotationCodeGenerator.cs:NpgsqlAnnotationCodeGenerator.GenerateValueGenerationStrategy", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Design/Internal/NpgsqlCSharpRuntimeAnnotationCodeGenerator.cs:NpgsqlCSharpRuntimeAnnotationCodeGenerator.AddNpgsqlTypeMappingTweaks", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:NpgsqlEntityTypeBuilderExtensions.CanSetIsUnlogged", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:NpgsqlEntityTypeBuilderExtensions.CanSetStorageParameter", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:NpgsqlEntityTypeBuilderExtensions.HasStorageParameter", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:NpgsqlEntityTypeBuilderExtensions.IsUnlogged", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlEntityTypeBuilderExtensions.cs:NpgsqlEntityTypeBuilderExtensions.UseCockroachDbInterleaveInParent", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlForeignKeyBuilderExtensions.cs:NpgsqlForeignKeyBuilderExtensions.CanSetPeriod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlForeignKeyBuilderExtensions.cs:NpgsqlForeignKeyBuilderExtensions.WithPeriod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.AreNullsDistinct", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetAreNullsDistinct", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetCollation", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetIncludeProperties", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetIsCreatedConcurrently", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetIsTsVectorExpressionIndex", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetNullSortOrder", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetOperators", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.CanSetStorageParameter", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.HasMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.HasNullSortOrder", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.HasOperators", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.HasStorageParameter", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.IncludeProperties", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.IsCreatedConcurrently", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.IsTsVectorExpressionIndex", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlIndexBuilderExtensions.cs:NpgsqlIndexBuilderExtensions.UseCollation", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlKeyBuilderExtensions.cs:NpgsqlKeyBuilderExtensions.CanSetWithoutOverlaps", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlKeyBuilderExtensions.cs:NpgsqlKeyBuilderExtensions.WithoutOverlaps", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.CanSetHiLoSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.CanSetPostgresEnum", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.CanSetPostgresExtension", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.CanSetValueGenerationStrategy", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.GetMemberPgNames", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.GetTypePgName", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.HasCollation", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.HasHiLoSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.HasPostgresEnum", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.HasPostgresExtension", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.HasPostgresRange", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlModelBuilderExtensions.cs:NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.CanSetCompressionMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.CanSetHiLoSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.CanSetIdentityOptions", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.CanSetIsGeneratedTsVectorColumn", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.CanSetSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.HasHiLoSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.HasIdentityOptions", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.HasSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.IsGeneratedTsVectorColumn", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.UseCompressionMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.UseHiLo", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.UseIdentityAlwaysColumn", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.UseSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/BuilderExtensions/NpgsqlPropertyBuilderExtensions.cs:NpgsqlPropertyBuilderExtensions.UseSerialColumn", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/Internal/NpgsqlShapedQueryExpressionExtensions.cs:NpgsqlShapedQueryExpressionExtensions.IsPostgresArray", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/Internal/NpgsqlShapedQueryExpressionExtensions.cs:NpgsqlShapedQueryExpressionExtensions.TryConvertToArray", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/Internal/NpgsqlShapedQueryExpressionExtensions.cs:NpgsqlShapedQueryExpressionExtensions.TryExtractArray", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/Internal/NpgsqlShapedQueryExpressionExtensions.cs:NpgsqlShapedQueryExpressionExtensions.TryGetProjectedColumn", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/Internal/NpgsqlShapedQueryExpressionExtensions.cs:NpgsqlShapedQueryExpressionExtensions.TryGetScalarProjection", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.FindHiLoSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.FindSequence", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.GetDefaultValueGenerationStrategy", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.GetHiLoSequenceName", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.GetHiLoSequenceSchema", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.GetSequenceName", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.GetSequenceSchema", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.GetValueGenerationStrategy", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.SetHiLoSequenceName", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/MetadataExtensions/NpgsqlPropertyExtensions.cs:NpgsqlPropertyExtensions.SetHiLoSequenceSchema", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlAlterDatabaseOperationAnnotations.cs:NpgsqlAlterDatabaseOperationExtensions.GetOrAddPostgresExtension", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlDbContextOptionsBuilderExtensions.cs:NpgsqlDbContextOptionsBuilderExtensions.ConfigureWarnings", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlDbContextOptionsBuilderExtensions.cs:NpgsqlDbContextOptionsBuilderExtensions.GetOrCreateExtension", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Extensions/NpgsqlDbContextOptionsBuilderExtensions.cs:NpgsqlDbContextOptionsBuilderExtensions.UseNpgsql", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/EnumDefinition.cs:EnumDefinition.EnumDefinition", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/EnumDefinition.cs:EnumDefinition.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlModelValidator.cs:NpgsqlModelValidator.ValidateIdentityVersionCompatibility", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:NpgsqlOptionsExtension.WithConnection", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:NpgsqlOptionsExtension.WithConnectionString", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/Internal/NpgsqlOptionsExtension.cs:NpgsqlOptionsExtension.WithUserRangeDefinition", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/NpgsqlDbContextOptionsBuilder.cs:NpgsqlDbContextOptionsBuilder.MapEnum", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/NpgsqlDbContextOptionsBuilder.cs:NpgsqlDbContextOptionsBuilder.MapRange", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Infrastructure/NpgsqlDbContextOptionsBuilder.cs:NpgsqlDbContextOptionsBuilder.SetPostgresVersion", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Internal/NpgsqlLoggerExtensions.cs:NpgsqlLoggerExtensions.MissingSchemaWarning", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Internal/NpgsqlLoggerExtensions.cs:NpgsqlLoggerExtensions.MissingTableWarning", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlConventionSetBuilder.cs:NpgsqlConventionSetBuilder.CreateServiceScope", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlPostgresModelFinalizingConvention.cs:NpgsqlPostgresModelFinalizingConvention.DiscoverBtreeGistForWithoutOverlaps", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlPostgresModelFinalizingConvention.cs:NpgsqlPostgresModelFinalizingConvention.DiscoverPostgresExtensions", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlPostgresModelFinalizingConvention.cs:NpgsqlPostgresModelFinalizingConvention.SetRangeCurrentValueComparer", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlPostgresModelFinalizingConvention.cs:NpgsqlPostgresModelFinalizingConvention.SetupEnums", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationConvention.cs:NpgsqlValueGenerationConvention.GetValueGenerated", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Conventions/NpgsqlValueGenerationStrategyConvention.cs:NpgsqlValueGenerationStrategyConvention.ProcessModelFinalizing.IsStrategyNoneNeeded", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/IdentitySequenceOptionsData.cs:IdentitySequenceOptionsData.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlAnnotationHelper.cs:NpgsqlAnnotationHelper.GetRelationalModelAnnotations", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:NpgsqlIndexExtensions.AreCompatibleForNpgsql.SameColumnNames", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/Internal/NpgsqlIndexExtensions.cs:NpgsqlIndexExtensions.FormatInclude", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresCollation.cs:PostgresCollation.FindCollation", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresCollation.cs:PostgresCollation.GetCollations", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresCollation.cs:PostgresCollation.GetOrAddCollation", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresCollation.cs:PostgresCollation.PostgresCollation", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresEnum.cs:PostgresEnum.FindPostgresEnum", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresEnum.cs:PostgresEnum.GetOrAddPostgresEnum", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresEnum.cs:PostgresEnum.GetPostgresEnums", 4).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresEnum.cs:PostgresEnum.PostgresEnum", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresExtension.cs:PostgresExtension.FindPostgresExtension", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresExtension.cs:PostgresExtension.GetOrAddPostgresExtension", 4).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresExtension.cs:PostgresExtension.GetPostgresExtensions", 4).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresExtension.cs:PostgresExtension.PostgresExtension", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresRange.cs:PostgresRange.FindPostgresRange", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresRange.cs:PostgresRange.GetOrAddPostgresRange", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresRange.cs:PostgresRange.GetPostgresRanges", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Metadata/PostgresRange.cs:PostgresRange.PostgresRange", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/Internal/NpgsqlHistoryRepository.cs:NpgsqlHistoryRepository.GetCreateCommands", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/NpgsqlMigrationsSqlGenerator.cs:NpgsqlMigrationsSqlGenerator.DelimitIdentifier", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Migrations/NpgsqlMigrationsSqlGenerator.cs:NpgsqlMigrationsSqlGenerator.Generate.AddSequenceBumpingForSeeding", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogEnumColumnSkipped", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogExpressionIndexSkipped", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogFoundCollation", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogFoundColumn", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogFoundUniqueConstraint", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogMissingSchema", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogMissingTable", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogPrincipalTableNotInSelectionSet", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogUnsupportedColumnConstraintSkipped", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Properties/NpgsqlStrings.Designer.cs:NpgsqlResources.LogUnsupportedColumnIndexSkipped", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlArrayMethodTranslator.cs:NpgsqlArrayMethodTranslator.Translate.TranslateCommon", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlCubeTranslator.cs:NpgsqlCubeTranslator.ConvertToPostgresIndex", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:NpgsqlDateTimeMemberTranslator.DatePart", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:NpgsqlDateTimeMemberTranslator.NpgsqlDateTimeMemberTranslator", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:NpgsqlDateTimeMemberTranslator.Translate.LocalNow", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:NpgsqlDateTimeMemberTranslator.Translate.UtcNow", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:NpgsqlDateTimeMemberTranslator.TranslateDateOnly", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:NpgsqlDateTimeMemberTranslator.TranslateDateTimeOffset", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMemberTranslator.cs:NpgsqlDateTimeMemberTranslator.TryConvertAwayFromTimestampTz", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMethodTranslator.cs:NpgsqlDateTimeMethodTranslator.TranslateDateOnly", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMethodTranslator.cs:NpgsqlDateTimeMethodTranslator.TranslateDatePart", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMethodTranslator.cs:NpgsqlDateTimeMethodTranslator.TranslateDateTime", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMethodTranslator.cs:NpgsqlDateTimeMethodTranslator.TranslateDbFunctions", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMethodTranslator.cs:NpgsqlDateTimeMethodTranslator.TranslateTimeOnly", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlDateTimeMethodTranslator.cs:NpgsqlDateTimeMethodTranslator.TranslateTimeZoneInfo", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:NpgsqlFullTextSearchMethodTranslator.Translate.ConfigAccepting", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:NpgsqlFullTextSearchMethodTranslator.Translate.DictionaryAccepting", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlFullTextSearchMethodTranslator.cs:NpgsqlFullTextSearchMethodTranslator.Translate.NonConfigAccepting", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonDbFunctionsTranslator.cs:NpgsqlJsonDbFunctionsTranslator.NpgsqlJsonDbFunctionsTranslator", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonDbFunctionsTranslator.cs:NpgsqlJsonDbFunctionsTranslator.Translate.Jsonb", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonPocoTranslator.cs:NpgsqlJsonPocoTranslator.TranslateArrayLength", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonPocoTranslator.cs:NpgsqlJsonPocoTranslator.TranslateMemberAccess", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlJsonPocoTranslator.cs:NpgsqlJsonPocoTranslator.TranslateMemberAccess.ConvertFromText", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlLTreeTranslator.cs:NpgsqlLTreeTranslator.ApplyTypeMappingOrConvert", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlLTreeTranslator.cs:NpgsqlLTreeTranslator.NpgsqlLTreeTranslator", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMathTranslator.cs:NpgsqlMathTranslator.Translate.TranslateBinaryFunction", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMathTranslator.cs:NpgsqlMathTranslator.Translate.TranslateFunction", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMathTranslator.cs:NpgsqlMathTranslator.Translate.TranslateRound", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMathTranslator.cs:NpgsqlMathTranslator.Translate.TranslateRoundWithDigits", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMathTranslator.cs:NpgsqlMathTranslator.Translate.TranslateSign", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMathTranslator.cs:NpgsqlMathTranslator.Translate.TranslateTruncate", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlMiscAggregateMethodTranslator.cs:NpgsqlMiscAggregateMethodTranslator.FindJsonArrayMapping", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlNetworkTranslator.cs:NpgsqlNetworkTranslator.TranslateCidrExtensionMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlNetworkTranslator.cs:NpgsqlNetworkTranslator.TranslateInetExtensionMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlNetworkTranslator.cs:NpgsqlNetworkTranslator.TranslateMacaddrExtensionMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlObjectToStringTranslator.cs:NpgsqlObjectToStringTranslator.NpgsqlObjectToStringTranslator", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRangeTranslator.cs:NpgsqlRangeTranslator.Translate.SingleArgBoolFunction", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRegexTranslator.cs:NpgsqlRegexTranslator.TranslateCount", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRegexTranslator.cs:NpgsqlRegexTranslator.TranslateIsMatch", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlRegexTranslator.cs:NpgsqlRegexTranslator.TranslateReplace", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlStatisticsAggregateMethodTranslator.cs:NpgsqlStatisticsAggregateMethodTranslator.NpgsqlStatisticsAggregateMethodTranslator", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlStringMethodTranslator.cs:NpgsqlStringMethodTranslator.NpgsqlStringMethodTranslator", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlStringMethodTranslator.cs:NpgsqlStringMethodTranslator.TranslateDbFunctionsMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlStringMethodTranslator.cs:NpgsqlStringMethodTranslator.TranslateStringMethod", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlTimeSpanMemberTranslator.cs:NpgsqlTimeSpanMemberTranslator.Translate.DatePart", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlTimeSpanMemberTranslator.cs:NpgsqlTimeSpanMemberTranslator.Translate.Floor", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlTimeSpanMemberTranslator.cs:NpgsqlTimeSpanMemberTranslator.Translate.TranslateDurationTotalMember", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/ExpressionTranslators/Internal/NpgsqlTrigramsMethodTranslator.cs:NpgsqlTrigramsMethodTranslator.Translate.Function", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAllExpression.cs:PgAllExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAllExpression.cs:PgAllExpression.PgAllExpression", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAnyExpression.cs:PgAnyExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgAnyExpression.cs:PgAnyExpression.PgAnyExpression", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArrayIndexExpression.cs:PgArrayIndexExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArrayIndexExpression.cs:PgArrayIndexExpression.PgArrayIndexExpression", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArraySliceExpression.cs:PgArraySliceExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgArraySliceExpression.cs:PgArraySliceExpression.PgArraySliceExpression", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgBinaryExpression.cs:PgBinaryExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgBinaryExpression.cs:PgBinaryExpression.PgBinaryExpression", 4).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgDeleteExpression.cs:PgDeleteExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgFunctionExpression.cs:PgFunctionExpression.CreateWithArgumentSeparators", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgFunctionExpression.cs:PgFunctionExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgFunctionExpression.cs:PgFunctionExpression.PgFunctionExpression", 6).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgILikeExpression.cs:PgILikeExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgJsonTraversalExpression.cs:PgJsonTraversalExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgNewArrayExpression.cs:PgNewArrayExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgNewArrayExpression.cs:PgNewArrayExpression.PgNewArrayExpression", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgRegexMatchExpression.cs:PgRegexMatchExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgRowValueExpression.cs:PgRowValueExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgRowValueExpression.cs:PgRowValueExpression.PgRowValueExpression", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgTableValuedFunctionExpression.cs:PgTableValuedFunctionExpression.Equals", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgUnknownBinaryExpression.cs:PgUnknownBinaryExpression.Equals", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Expressions/Internal/PgUnknownBinaryExpression.cs:PgUnknownBinaryExpression.PgUnknownBinaryExpression", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlDeleteConvertingExpressionVisitor.cs:NpgsqlDeleteConvertingExpressionVisitor.Process", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlDeleteConvertingExpressionVisitor.cs:NpgsqlDeleteConvertingExpressionVisitor.VisitDelete", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/Internal/NpgsqlUnnestPostprocessor.cs:NpgsqlUnnestPostprocessor.Visit", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.AggregateFunction", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMapping", 7).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnAll", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnAny", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnArrayIndex", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnArraySlice", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnILike", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnLike", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnNewArray", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnPostgresBinary", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnRegexMatch", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnRowValue", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ApplyTypeMappingOnSqlBinary", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ArrayIndex", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.AtTimeZone", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.AtUtc", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ContainedBy", 4).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.Contains", 5).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.GenerateOneBasedIndexExpression", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.ILike", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.JsonTraversal", 3).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.MakeBinary", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.MakePostgresBinary", 7).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.NewArray", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Query/NpgsqlSqlExpressionFactory.cs:NpgsqlSqlExpressionFactory.Overlaps", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.Create", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GenerateSchemaFilter", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GenerateTableFilter", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GetCollations", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GetEnums", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GetExtensions", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GetSequences", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.GetTables", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Scaffolding/Internal/NpgsqlDatabaseModelFactory.cs:NpgsqlDatabaseModelFactory.PopulateGlobalDatabaseInfo", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlArrayTypeMapping.cs:NpgsqlArrayTypeMapping.CreateParameters", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlMultirangeTypeMapping.cs:NpgsqlMultirangeTypeMapping.NpgsqlMultirangeTypeMapping", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlTypeMapping.cs:NpgsqlTypeMapping.ConvertUnderlyingEnumValueToEnum", 36).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlTypeMapping.cs:NpgsqlTypeMapping.GenerateEmbeddedNonNullSqlLiteral", 36).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/Mapping/NpgsqlTypeMapping.cs:NpgsqlTypeMapping.GenerateEmbeddedProviderValueSqlLiteral", 36).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDataSourceManager.cs:NpgsqlDataSourceManager.GetDataSource", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDataSourceManager.cs:NpgsqlDataSourceManager.GetSingletonDataSource", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabase.cs:NpgsqlDatabase.CreateConcurrencyException", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:NpgsqlDatabaseCreator.ClearAllPools", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:NpgsqlDatabaseCreator.ClearPool", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:NpgsqlDatabaseCreator.CreateCreateOperations", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:NpgsqlDatabaseCreator.CreateDropCommands", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:NpgsqlDatabaseCreator.CreateHasTablesCommand", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:NpgsqlDatabaseCreator.Exists", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:NpgsqlDatabaseCreator.ExistsAsync", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlDatabaseCreator.cs:NpgsqlDatabaseCreator.IsDoesNotExist", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlRelationalConnection.cs:NpgsqlRelationalConnection.CreateDbConnection", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlRelationalConnection.cs:NpgsqlRelationalConnection.NpgsqlRelationalConnection", 2).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlSqlGenerationHelper.cs:NpgsqlSqlGenerationHelper.ResolveCollation", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:NpgsqlTypeMappingSource.FindCollectionMapping", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:NpgsqlTypeMappingSource.FindCollectionMapping.FindTypeToInstantiate", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/Internal/NpgsqlTypeMappingSource.cs:NpgsqlTypeMappingSource.FindMapping", 5).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/ValueConversion/NpgsqlArrayConverter.cs:NpgsqlArrayConverter.ArrayConversionExpression", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Storage/ValueConversion/NpgsqlArrayConverter.cs:NpgsqlArrayConverter.ElementTypeMatches", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Update/Internal/NpgsqlUpdateSqlGenerator.cs:NpgsqlUpdateSqlGenerator.AppendInsertCommand", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/Update/Internal/NpgsqlUpdateSqlGenerator.cs:NpgsqlUpdateSqlGenerator.AppendInsertOperation", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/EFCore.PG/ValueGeneration/Internal/NpgsqlSequenceValueGeneratorState.cs:NpgsqlSequenceValueGeneratorState.NpgsqlSequenceValueGeneratorState", 1).
+pkg_via(nuget, "npgsql.entityframeworkcore.postgresql", "11.0.0", "src/Shared/NonCapturingLazyInitializer.cs:NonCapturingLazyInitializer.EnsureInitialized", 16).

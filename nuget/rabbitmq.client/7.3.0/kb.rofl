@@ -1,0 +1,182 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read rabbitmq.client 7.3.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "rabbitmq.client", "7.3.0", "https://github.com/rabbitmq/rabbitmq-dotnet-client 04db999754ef756a370a63633dee2a75bd44d882 nuspec projects/RabbitMQ.Client/RabbitMQ.Client.csproj", 175, 149, 20261213).
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "AmqpTcpEndpoint").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "AmqpTimestamp").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "AsyncDefaultBasicConsumer").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "BasicCredentialsProvider").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "BasicGetResult").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "BasicProperties").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "BinaryTableValue").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "CachedString").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ConnectionConfig").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ConnectionFactory").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ConnectionFactoryBase").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ConnectionTracingOptions").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "Constants").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "CreateChannelOptions").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "Credentials").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "DefaultEndpointResolver").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "EndpointResolverExtensions").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ExchangeType").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ExternalMechanism").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ExternalMechanismFactory").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "Headers").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "IChannelExtensions").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "IConnectionExtensions").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "PlainMechanism").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "PlainMechanismFactory").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "Protocols").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "PublicationAddress").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "QueueDeclareOk").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "RabbitMQActivitySource").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "RabbitMQTracingOptions").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ReadOnlyBasicProperties").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ShutdownReportEntry").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "SslOption").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "TcpClientAdapter").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "ThrottlingRateLimiter").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "TopologyRecoveryExceptionHandler").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client", "TopologyRecoveryFilter").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "AsyncEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "AsyncEventingBasicConsumer").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "BaseExceptionEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "BasicAckEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "BasicDeliverEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "BasicNackEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "BasicReturnEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "CallbackExceptionEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "ConnectionBlockedEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "ConnectionRecoveryErrorEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "ConsumerEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "ConsumerTagChangedAfterRecoveryEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "FlowControlEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "QueueNameChangedAfterRecoveryEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "RecoveringConsumerEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Events", "ShutdownEventArgs").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "AlreadyClosedException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "AuthenticationFailureException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "BrokerUnreachableException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "ChannelAllocationException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "ConnectFailureException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "HardProtocolException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "MalformedFrameException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "OperationInterruptedException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "PacketNotRecognizedException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "PossibleAuthenticationFailureException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "ProtocolException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "ProtocolVersionMismatchException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "ProtocolViolationException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "PublishException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "PublishReturnException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "RabbitMQClientException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "SyntaxErrorException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "TopologyRecoveryException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "UnexpectedFrameException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "UnexpectedMethodException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "UnknownClassOrMethodException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Exceptions", "WireFormattingException").
+pkg_type(nuget, "rabbitmq.client", "7.3.0", "RabbitMQ/Client/Logging", "RabbitMqExceptionDetail").
+pkg_depends(nuget, "rabbitmq.client", "7.3.0", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "rabbitmq.client", "7.3.0", "system.diagnostics.diagnosticsource").
+pkg_depends(nuget, "rabbitmq.client", "7.3.0", "system.io.pipelines").
+pkg_depends(nuget, "rabbitmq.client", "7.3.0", "system.memory").
+pkg_depends(nuget, "rabbitmq.client", "7.3.0", "system.threading.channels").
+pkg_depends(nuget, "rabbitmq.client", "7.3.0", "system.threading.ratelimiting").
+pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "ConcurrencyLimiter", "", 1).
+pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "ConcurrencyLimiter", "GetStatistics", 1).
+pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "Socket", "", 2).
+pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "endpoint", "CloneWithSsl", 1).
+pkg_open_at(nuget, "rabbitmq.client", "7.3.0", "inner", "ToString", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/BinaryTableValue.cs:68", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ConnectionFactory.cs:594", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ConnectionFactory.cs:620", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ConnectionFactory.cs:645", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ConnectionFactory.cs:664", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Events/AsyncEventingBasicConsumer.cs:69", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Events/AsyncEventingBasicConsumer.cs:99", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Exceptions/UnknownClassOrMethodException.cs:61", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Exceptions/UnknownClassOrMethodException.cs:62", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ExternalMechanism.cs:52", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ExternalMechanism.cs:56", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:103", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:128", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:150", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:174", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:196", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:220", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:244", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:270", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:294", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:320", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:346", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:371", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:398", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:423", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:450", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:465", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:481", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:49", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:493", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:504", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:519", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:531", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:555", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:64", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:80", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:113", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:136", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:155", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:174", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:193", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:212", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:241", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:261", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:31", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:51", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IEndpointResolverExtensions.cs:46", 2).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IEndpointResolverExtensions.cs:71", 2).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IEndpointResolverExtensions.cs:76", 2).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Logging/RabbitMqExceptionDetail.cs:64", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Logging/RabbitMqExceptionDetail.cs:65", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Logging/RabbitMqExceptionDetail.cs:66", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/PlainMechanism.cs:55", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:100", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:101", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:104", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:105", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:106", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:107", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:108", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:109", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:94", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:95", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:96", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:97", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:98", 1).
+pkg_unplaced_at(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ReadonlyBasicProperties.cs:99", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ConnectionFactory.cs:ConnectionFactory.CreateConfig", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/ConnectionFactory.cs:ConnectionFactory.CreateConnectionAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:IChannelExtensions.BasicConsumeAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:IChannelExtensions.BasicPublishAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:IChannelExtensions.CloseAsync", 2).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:IChannelExtensions.ExchangeDeclareAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:IChannelExtensions.QueueDeclareAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:IChannelExtensions.QueueDeleteAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IChannelExtensions.cs:IChannelExtensions.QueueUnbindAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IConnectionExtensions.cs:IConnectionExtensions.CloseAsync", 2).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/IEndpointResolverExtensions.cs:EndpointResolverExtensions.SelectOneAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/AsyncEventingWrapper.cs:AsyncEventingWrapper.InvokeAsync", 3).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/AutorecoveringConnection.cs:AutorecoveringConnection.CreateAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/Connection.cs:Connection.Connection", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/Connection.cs:Connection.OpenAsync", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/RabbitMQActivitySource.cs:RabbitMQActivitySource.OpenConnection", 1).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/RabbitMQActivitySource.cs:RabbitMQActivitySource.OpenTcpConnection", 2).
+pkg_via(nuget, "rabbitmq.client", "7.3.0", "projects/RabbitMQ.Client/Impl/WireFormatting.Read.cs:WireFormatting.ReadDictionary", 1).

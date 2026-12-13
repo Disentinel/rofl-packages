@@ -1,0 +1,107 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read grpc.net.client 2.85.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "grpc.net.client", "2.85.0", "https://github.com/grpc/grpc-dotnet a7767e28a2c2f4e89a17e9efb95f75e8a82637d0 nuspec src/Grpc.Net.Client/Grpc.Net.Client.csproj", 59, 40, 20261213).
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client", "GrpcChannel").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client", "GrpcChannelOptions").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "BalancerAddress").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "BalancerAttributes").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "BalancerAttributesKey").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "BalancerState").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "ChannelState").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "CompletionContext").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "DnsResolverFactory").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "LoadBalancer").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "LoadBalancerFactory").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "LoadBalancerOptions").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "PickContext").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "PickFirstBalancerFactory").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "PickResult").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "PollingResolver").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "Resolver").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "ResolverFactory").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "ResolverOptions").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "ResolverResult").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "RoundRobinBalancerFactory").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "StaticResolverFactory").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "Subchannel").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "SubchannelOptions").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "SubchannelPicker").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "SubchannelState").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Balancer", "SubchannelsLoadBalancer").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "ConfigObject").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "HedgingPolicy").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "LoadBalancingConfig").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "MethodConfig").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "MethodName").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "PickFirstConfig").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "RetryPolicy").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "RetryThrottlingPolicy").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "RoundRobinConfig").
+pkg_type(nuget, "grpc.net.client", "2.85.0", "Grpc/Net/Client/Configuration", "ServiceConfig").
+pkg_depends(nuget, "grpc.net.client", "2.85.0", "grpc.net.common").
+pkg_depends(nuget, "grpc.net.client", "2.85.0", "microsoft.extensions.logging.abstractions").
+pkg_depends(nuget, "grpc.net.client", "2.85.0", "system.diagnostics.diagnosticsource").
+pkg_depends(nuget, "grpc.net.client", "2.85.0", "system.net.http.winhttphandler").
+pkg_derived_with(nuget, "grpc.net.client", "2.85.0", "grpc.net.common/2.85.0/effects.rofl").
+pkg_open_at(nuget, "grpc.net.client", "2.85.0", "GC", "SuppressFinalize", 2).
+pkg_open_at(nuget, "grpc.net.client", "2.85.0", "GetType", "", 2).
+pkg_open_at(nuget, "grpc.net.client", "2.85.0", "Status", "", 1).
+pkg_open_at(nuget, "grpc.net.client", "2.85.0", "Task", "Run", 2).
+pkg_open_at(nuget, "grpc.net.client", "2.85.0", "string", "Join", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/DnsResolver.cs:202", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/DnsResolver.cs:204", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/LoadBalancer.cs:57", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:102", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:134", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:154", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:168", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Resolver.cs:49", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:187", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:202", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:212", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:230", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:246", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:255", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:260", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:271", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:556", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:563", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:158", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:163", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:179", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:194", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:291", 1).
+pkg_unplaced_at(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/GrpcChannel.cs:816", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/DnsResolver.cs:DnsResolver.DnsResolver", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Internal/BalancerAddressEqualityComparer.cs:BalancerAddressEqualityComparer.Equals", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Internal/ConnectionManager.cs:ConnectionManager.ConnectAsync", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Internal/ConnectionManager.cs:ConnectionManager.Dispose", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/LoadBalancer.cs:LoadBalancer.Dispose", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PickFirstBalancer.cs:PickFirstBalancer.PickFirstBalancer", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:PollingResolver.Log.ResolveResult", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:PollingResolver.Log.ResolveTaskCompleted", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:PollingResolver.Log.ResolverRefreshIgnored", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:PollingResolver.Log.ResolverRefreshRequested", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/PollingResolver.cs:PollingResolver.ResolveNowAsync", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Resolver.cs:Resolver.Dispose", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:Subchannel.CancelInProgressConnectUnsynchronized", 2).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:Subchannel.GetAddressByEndpoint", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:Subchannel.RequestConnection", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:Subchannel.UpdateAddresses", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:Subchannel.UpdateConnectivityState", 2).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/Subchannel.cs:SubchannelLog.AddressesUpdated", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:SubchannelsLoadBalancer.FindSubchannelByAddress", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:SubchannelsLoadBalancer.RemoveSubchannel", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:SubchannelsLoadBalancer.ResolverError", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:SubchannelsLoadBalancer.UpdateBalancingState", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/Balancer/SubchannelsLoadBalancer.cs:SubchannelsLoadBalancer.UpdateSubchannelState", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/GrpcChannel.cs:GrpcChannel.ForAddress", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Grpc.Net.Client/GrpcChannel.cs:GrpcChannel.GrpcChannel", 1).
+pkg_via(nuget, "grpc.net.client", "2.85.0", "src/Shared/ThrowHelpers/ObjectDisposedThrowHelper.cs:ObjectDisposedThrowHelper.ThrowIf", 4).

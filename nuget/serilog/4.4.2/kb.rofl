@@ -1,0 +1,196 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read serilog 4.4.2:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "serilog", "4.4.2", "https://github.com/serilog/serilog 4591c03ab076027498ce064ed89b549e9979f0a6 nuspec src/Serilog/Serilog.csproj", 134, 43, 20261213).
+pkg_type(nuget, "serilog", "4.4.2", "Serilog", "Log").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog", "LoggerConfiguration").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog", "LoggerExtensions").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Configuration", "BatchingOptions").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Configuration", "LoggerAuditSinkConfiguration").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Configuration", "LoggerDestructuringConfiguration").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Configuration", "LoggerEnrichmentConfiguration").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Configuration", "LoggerFilterConfiguration").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Configuration", "LoggerMinimumLevelConfiguration").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Configuration", "LoggerSettingsConfiguration").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Configuration", "LoggerSinkConfiguration").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Context", "LogContext").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Core", "Constants").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Core", "Logger").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Core", "LoggingLevelSwitch").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Core", "LoggingLevelSwitchChangedEventArgs").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Core", "MessageTemplateFormatMethodAttribute").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Core/Enrichers", "PropertyEnricher").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Data", "LogEventPropertyValueRewriter").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Data", "LogEventPropertyValueVisitor").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Debugging", "LoggingFailedException").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Debugging", "SelfLog").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "DictionaryValue").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "LevelAlias").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "LogEvent").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "LogEventProperty").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "LogEventPropertyValue").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "MessageTemplate").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "ScalarValue").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "SequenceValue").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Events", "StructureValue").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Filters", "Matching").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Formatting/Display", "MessageTemplateTextFormatter").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Formatting/Display", "OutputProperties").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Formatting/Json", "JsonFormatter").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Formatting/Json", "JsonValueFormatter").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Parsing", "Alignment").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Parsing", "MessageTemplateParser").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Parsing", "MessageTemplateToken").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Parsing", "PropertyToken").
+pkg_type(nuget, "serilog", "4.4.2", "Serilog/Parsing", "TextToken").
+pkg_depends(nuget, "serilog", "4.4.2", "system.diagnostics.diagnosticsource").
+pkg_depends(nuget, "serilog", "4.4.2", "system.threading.channels").
+pkg_depends(nuget, "serilog", "4.4.2", "system.valuetuple").
+pkg_open_at(nuget, "serilog", "4.4.2", "AsSpan", "", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "Counter", "Add", 3).
+pkg_open_at(nuget, "serilog", "4.4.2", "Guard", "AgainstNull", 46).
+pkg_open_at(nuget, "serilog", "4.4.2", "Guard.AgainstNull", "ToArray", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "TDestructuringPolicy", "", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "TEnricher", "", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "TFilter", "", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "TSink", "", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "asyncDisposable", "DisposeAsync", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "boundEventProperties", "Select", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "e", "ContainsKey", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "e", "TryGetValue", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "enrichers", "AsSpan", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "factory2", "CreatePropertyValue", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "propertyValue", "Render", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "propertyValues", "AsSpan", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "propertyValues", "GetType", 1).
+pkg_open_at(nuget, "serilog", "4.4.2", "string", "Concat", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerAuditSinkConfiguration.cs:61", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerSettingsConfiguration.cs:38", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:1417", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:1453", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:1462", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:422", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:424", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Debugging/SelfLog.cs:79", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Events/DictionaryValue.cs:57", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Events/DictionaryValue.cs:59", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEvent.cs:227", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEventPropertyValue.cs:21", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEventPropertyValue.cs:55", 5).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Events/SequenceValue.cs:69", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Events/SequenceValue.cs:74", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Display/MessageTemplateTextFormatter.cs:142", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Display/MessageTemplateTextFormatter.cs:157", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Display/MessageTemplateTextFormatter.cs:76", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Display/MessageTemplateTextFormatter.cs:80", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Json/JsonFormatter.cs:116", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Json/JsonFormatter.cs:78", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Json/JsonFormatter.cs:86", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Json/JsonFormatter.cs:93", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:1010", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:103", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:1082", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:112", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:1159", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:1186", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:120", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:1202", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:128", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:139", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:151", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:164", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:178", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:190", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:202", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:215", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:229", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:244", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:257", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:266", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:337", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:414", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:486", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:55", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:563", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:635", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:712", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:72", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:784", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:84", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:861", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:933", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:94", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/LoggerConfiguration.cs:143", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/LoggerExtensions.cs:29", 1).
+pkg_unplaced_at(nuget, "serilog", "4.4.2", "src/Serilog/LoggerExtensions.cs:30", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Capturing/MessageTemplateProcessor.cs:MessageTemplateProcessor.CreateProperty", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Capturing/MessageTemplateProcessor.cs:MessageTemplateProcessor.CreatePropertyValue", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Capturing/MessageTemplateProcessor.cs:MessageTemplateProcessor.Process", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Capturing/PropertyValueConverter.cs:PropertyValueConverter.PropertyValueConverter", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerDestructuringConfiguration.cs:LoggerDestructuringConfiguration.AsScalar", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerDestructuringConfiguration.cs:LoggerDestructuringConfiguration.With", 3).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerEnrichmentConfiguration.cs:LoggerEnrichmentConfiguration.LoggerEnrichmentConfiguration", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerEnrichmentConfiguration.cs:LoggerEnrichmentConfiguration.With", 4).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerEnrichmentConfiguration.cs:LoggerEnrichmentConfiguration.Wrap", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerFilterConfiguration.cs:LoggerFilterConfiguration.With", 3).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerMinimumLevelConfiguration.cs:LoggerMinimumLevelConfiguration.Override", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerSettingsConfiguration.cs:LoggerSettingsConfiguration.KeyValuePairs", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerSinkConfiguration.cs:LoggerSinkConfiguration.CreateSink", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerSinkConfiguration.cs:LoggerSinkConfiguration.Logger", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerSinkConfiguration.cs:LoggerSinkConfiguration.LoggerSinkConfiguration", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerSinkConfiguration.cs:LoggerSinkConfiguration.Sink", 7).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Configuration/LoggerSinkConfiguration.cs:LoggerSinkConfiguration.Wrap", 4).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Context/LogContext.cs:LogContext.Push", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Enrichers/PropertyEnricher.cs:PropertyEnricher.PropertyEnricher", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.BindMessageTemplate", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.BindProperty", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.Debug", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.Error", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.Fatal", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.ForContext", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.Information", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.PostLevelCheckEmit", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.Verbose", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.Warning", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Core/Logger.cs:Logger.Write", 8).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Data/LogEventPropertyValueVisitor.cs:LogEventPropertyValueVisitor.Visit", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Debugging/SelfLog.cs:SelfLog.Enable", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Debugging/SelfLog.cs:SelfLog.WriteLine", 5).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEvent.cs:LogEvent.AddOrUpdateProperty", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEvent.cs:LogEvent.AddPropertyIfAbsent", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEvent.cs:LogEvent.LogEvent", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEventProperty.cs:LogEventProperty.EnsureValidName", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEventProperty.cs:LogEventProperty.LogEventProperty", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/LogEventPropertyValue.cs:LogEventPropertyValue.ToString", 5).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/MessageTemplate.cs:MessageTemplate.Render", 3).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/ScalarValue.cs:ScalarValue.Render", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Events/StructureValue.cs:StructureValue.Render", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Filters/Matching.cs:Matching.WithProperty", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Display/LevelOutputFormat.cs:LevelOutputFormat.GetLevelMoniker", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Display/PropertiesOutputFormat.cs:PropertiesOutputFormat.Render", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Json/JsonFormatter.cs:JsonFormatter.WriteRenderingsValues", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Formatting/Json/JsonValueFormatter.cs:JsonValueFormatter.Format", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.BindMessageTemplate", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.BindProperty", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.Debug", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.Error", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.Fatal", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.ForContext", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.Information", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.Verbose", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.Warning", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/ILogger.cs:ILogger.Write", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Log.cs:Log.Write", 6).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/LoggerConfiguration.cs:LoggerConfiguration.CreateLogger", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/LoggerExtensions.cs:LoggerExtensions.ForContext", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Parsing/MessageTemplateParser.cs:MessageTemplateParser.Parse", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Parsing/MessageTemplateParser.cs:MessageTemplateParser.Tokenize", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Rendering/MessageTemplateRenderer.cs:MessageTemplateRenderer.Render", 2).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Rendering/MessageTemplateRenderer.cs:MessageTemplateRenderer.RenderPropertyToken", 1).
+pkg_via(nuget, "serilog", "4.4.2", "src/Serilog/Rendering/ReusableStringWriter.cs:ReusableStringWriter.GetOrCreate", 7).

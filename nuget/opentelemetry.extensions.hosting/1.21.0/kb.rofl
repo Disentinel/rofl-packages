@@ -1,0 +1,34 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read opentelemetry.extensions.hosting 1.21.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "opentelemetry.extensions.hosting", "1.21.0", "https://github.com/open-telemetry/opentelemetry-dotnet 51c6db11dadde6ed5019af4f42332860f1a5d8da nuspec src/OpenTelemetry.Extensions.Hosting/OpenTelemetry.Extensions.Hosting.csproj", 6, 0, 20261213).
+pkg_type(nuget, "opentelemetry.extensions.hosting", "1.21.0", "Microsoft/Extensions/DependencyInjection", "OpenTelemetryServicesExtensions").
+pkg_type(nuget, "opentelemetry.extensions.hosting", "1.21.0", "Microsoft/Extensions/Hosting", "OpenTelemetryHostApplicationBuilderExtensions").
+pkg_type(nuget, "opentelemetry.extensions.hosting", "1.21.0", "OpenTelemetry", "OpenTelemetryBuilder").
+pkg_depends(nuget, "opentelemetry.extensions.hosting", "1.21.0", "microsoft.extensions.hosting.abstractions").
+pkg_depends(nuget, "opentelemetry.extensions.hosting", "1.21.0", "opentelemetry").
+pkg_derived_with(nuget, "opentelemetry.extensions.hosting", "1.21.0", "opentelemetry/1.21.0/effects.rofl").
+pkg_open_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "Guard", "ThrowIfNull", 3).
+pkg_open_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "IServiceCollection", "Any", 1).
+pkg_open_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "IServiceCollection", "Insert", 1).
+pkg_open_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "OpenTelemetryBuilderConfigurationAccessor", "", 1).
+pkg_open_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "OpenTelemetryBuilderSdkExtensions", "ConfigureResource", 1).
+pkg_open_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "OpenTelemetryBuilderSdkExtensions", "WithLogging", 1).
+pkg_open_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "OpenTelemetryBuilderSdkExtensions", "WithMetrics", 1).
+pkg_open_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "OpenTelemetryBuilderSdkExtensions", "WithTracing", 1).
+pkg_unplaced_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryHostApplicationBuilderExtensions.cs:53", 1).
+pkg_unplaced_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryHostApplicationBuilderExtensions.cs:58", 1).
+pkg_unplaced_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryHostApplicationBuilderExtensions.cs:67", 1).
+pkg_unplaced_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryHostApplicationBuilderExtensions.cs:70", 1).
+pkg_unplaced_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryHostApplicationBuilderExtensions.cs:73", 1).
+pkg_unplaced_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryServicesExtensions.cs:47", 1).
+pkg_unplaced_at(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryServicesExtensions.cs:49", 1).
+pkg_via(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryBuilder.cs:OpenTelemetryBuilder.WithLogging", 1).
+pkg_via(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryBuilder.cs:OpenTelemetryBuilder.WithMetrics", 1).
+pkg_via(nuget, "opentelemetry.extensions.hosting", "1.21.0", "src/OpenTelemetry.Extensions.Hosting/OpenTelemetryBuilder.cs:OpenTelemetryBuilder.WithTracing", 1).

@@ -1,0 +1,147 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read opentelemetry.api 1.21.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "opentelemetry.api", "1.21.0", "https://github.com/open-telemetry/opentelemetry-dotnet 51c6db11dadde6ed5019af4f42332860f1a5d8da nuspec src/OpenTelemetry.Api/OpenTelemetry.Api.csproj", 86, 26, 20261213).
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry", "ActivityContextExtensions").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry", "Baggage").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry", "BaseProvider").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context", "AsyncLocalRuntimeContextSlot").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context", "RemotingRuntimeContextSlot").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context", "RuntimeContext").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context", "RuntimeContextSlot").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context", "ThreadLocalRuntimeContextSlot").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context/Propagation", "B3Propagator").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context/Propagation", "BaggagePropagator").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context/Propagation", "CompositeTextMapPropagator").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context/Propagation", "EnvironmentVariableCarrier").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context/Propagation", "PropagationContext").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context/Propagation", "Propagators").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context/Propagation", "TextMapPropagator").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Context/Propagation", "TraceContextPropagator").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Logs", "LogRecordAttributeList").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Logs", "LogRecordData").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Logs", "LogRecordSeverityExtensions").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Logs", "Logger").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Logs", "LoggerOptions").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Logs", "LoggerProviderBuilder").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Metrics", "MeterProvider").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Metrics", "MeterProviderBuilder").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "ActivityExtensions").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "Link").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "SpanAttributes").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "SpanContext").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "Status").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "TelemetrySpan").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "Tracer").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "TracerProvider").
+pkg_type(nuget, "opentelemetry.api", "1.21.0", "OpenTelemetry/Trace", "TracerProviderBuilder").
+pkg_depends(nuget, "opentelemetry.api", "1.21.0", "system.diagnostics.diagnosticsource").
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "ActivityContext", "", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "ActivitySourceOptions", "", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "CallContext", "LogicalGetData", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "CallContext", "LogicalSetData", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "ConcurrentDictionary", "ContainsKey", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "Exception", "ToInvariantString", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "GC", "SuppressFinalize", 6).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "Guard", "ThrowIfNull", 8).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "Guard", "ThrowIfNullOrEmpty", 5).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "ReferenceEquals", "", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "StatusHelper", "GetTagValueForStatusCode", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "System", "Assert", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "attributeArray", "AsSpan", 2).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "baggageItems", "AsSpan", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "dictionary", "TryGetValue", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "readOnlyDictionary", "TryGetValue", 1).
+pkg_open_at(nuget, "opentelemetry.api", "1.21.0", "string", "Concat", 2).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:281", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:282", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:298", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:319", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:358", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:382", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:385", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:414", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:416", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:418", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/BaseProvider.cs:9", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/BaggagePropagator.cs:130", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/BaggagePropagator.cs:186", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/CompositeTextMapPropagator.cs:87", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/CompositeTextMapPropagator.cs:98", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/PropagationContext.cs:67", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/RuntimeContext.cs:106", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/RuntimeContext.cs:142", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/RuntimeContext.cs:154", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/RuntimeContext.cs:168", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/RuntimeContext.cs:182", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Logs/LogRecordAttributeList.cs:200", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Logs/LogRecordAttributeList.cs:202", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Logs/LogRecordAttributeList.cs:212", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Logs/LogRecordAttributeList.cs:29", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Logs/Logger.cs:63", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/ActivityExtensions.cs:40", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/ActivityExtensions.cs:43", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/ActivityExtensions.cs:46", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/ActivityExtensions.cs:84", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Link.cs:64", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Link.cs:68", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Link.cs:72", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/SpanContext.cs:131", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/SpanContext.cs:139", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Status.cs:91", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Status.cs:92", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TelemetrySpan.cs:253", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TelemetrySpan.cs:48", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Tracer.cs:61", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:Baggage.ClearBaggage", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:Baggage.EnsureBaggageHolder", 3).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:Baggage.Equals", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:Baggage.GetBaggage", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:Baggage.GetEnumerator", 2).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:Baggage.GetHashCode", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:Baggage.RemoveBaggage", 2).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Baggage.cs:Baggage.SetBaggage", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/BaseProvider.cs:BaseProvider.Dispose", 2).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/B3Propagator.cs:B3Propagator.ExtractFromMultipleHeaders", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/B3Propagator.cs:B3Propagator.ExtractFromSingleHeader", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/BaggagePropagator.cs:BaggagePropagator.EncodeValue", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/BaggagePropagator.cs:BaggagePropagator.TryExtractBaggage", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/EnvironmentVariableCarrier.cs:EnvironmentVariableCarrier.NormalizeKey", 2).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/TraceContextPropagator.cs:TraceContextPropagator.TryExtractSingleTracestate", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/TraceContextPropagator.cs:TraceContextPropagator.TryExtractTraceparent", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/TraceContextPropagator.cs:TraceContextPropagator.TryExtractTracestate", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/TraceContextPropagator.cs:TraceContextPropagator.TryGetSingleValue", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/Propagation/TraceStateUtils.cs:TraceStateUtils.GetString", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/RuntimeContext.cs:RuntimeContext.GetSlot", 2).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/RuntimeContext.cs:RuntimeContext.GuardNotFound", 3).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Context/RuntimeContextSlot.cs:RuntimeContextSlot.Dispose", 3).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Internal/OpenTelemetryApiEventSource.cs:OpenTelemetryApiEventSource.ActivityContextExtractException", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Internal/OpenTelemetryApiEventSource.cs:OpenTelemetryApiEventSource.BaggageExtractException", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Internal/OpenTelemetryApiEventSource.cs:OpenTelemetryApiEventSource.FailedToExtractActivityContext", 2).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Internal/OpenTelemetryApiEventSource.cs:OpenTelemetryApiEventSource.FailedToExtractBaggage", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Internal/OpenTelemetryApiEventSource.cs:OpenTelemetryApiEventSource.FailedToInjectActivityContext", 2).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Internal/OpenTelemetryApiEventSource.cs:OpenTelemetryApiEventSource.FailedToInjectBaggage", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Logs/LogRecordAttributeList.cs:LogRecordAttributeList.Add", 3).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Logs/LogRecordAttributeList.cs:LogRecordAttributeList.MoveAttributesToTheOverflowList", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Logs/Logger.cs:Logger.EmitLog", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/SpanAttributes.cs:SpanAttributes.Add", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/SpanAttributes.cs:SpanAttributes.AddInternal", 2).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/SpanAttributes.cs:SpanAttributes.SpanAttributes", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/SpanContext.cs:SpanContext.Equals", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TelemetrySpan.cs:TelemetrySpan.AddEvent", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TelemetrySpan.cs:TelemetrySpan.AddEventInternal", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TelemetrySpan.cs:TelemetrySpan.AddLinkInternal", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TelemetrySpan.cs:TelemetrySpan.Dispose", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TelemetrySpan.cs:TelemetrySpan.RecordException", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Tracer.cs:Tracer.StartActiveSpan", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Tracer.cs:Tracer.StartSpan", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/Tracer.cs:Tracer.StartSpanHelper", 3).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TracerProvider.cs:TracerProvider.GetTracer", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TracerProvider.cs:TracerProvider.TracerKey.GetActivitySourceTags", 1).
+pkg_via(nuget, "opentelemetry.api", "1.21.0", "src/OpenTelemetry.Api/Trace/TracerProvider.cs:TracerProvider.TracerKey.TracerKey", 1).

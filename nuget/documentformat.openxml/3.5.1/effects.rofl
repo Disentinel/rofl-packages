@@ -1,0 +1,33 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of documentformat.openxml 3.5.1 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "CellValue", "", os_info).
+api_effect(csharp, "CellValue", "TryGetDateTime", clock).
+api_effect(csharp, "CellValue", "TryGetDateTime", os_info).
+api_effect(csharp, "CellValue", "TryGetDateTimeOffset", clock).
+api_effect(csharp, "CellValue", "TryGetDateTimeOffset", os_info).
+api_none(csharp, "CellValue", "TryGetBoolean").
+api_none(csharp, "CellValue", "TryGetDecimal").
+api_none(csharp, "CellValue", "TryGetDouble").
+api_none(csharp, "CellValue", "TryGetInt").
+api_none(csharp, "CommentPropertiesExtension", "").
+api_none(csharp, "ConditionalFormatStyle", "").
+api_none(csharp, "Document", "").
+api_none(csharp, "Indentation", "").
+api_none(csharp, "Justification", "").
+api_none(csharp, "MailMergeRecipientDataPart", "").
+api_none(csharp, "Model3DReferenceRelationshipPart", "").
+api_none(csharp, "PresentationDocumentPartReader", "").
+api_none(csharp, "SpreadsheetDocument", "IgnoreCalculationChainPartRelationship").
+api_none(csharp, "SpreadsheetDocumentExtensions", "IgnoreCalculationChainPartRelationship").
+api_none(csharp, "SpreadsheetDocumentPartReader", "").
+api_none(csharp, "StylePaneSortMethods", "").
+api_none(csharp, "TabStop", "").
+api_none(csharp, "Table", "").
+api_none(csharp, "TableJustification", "").
+api_none(csharp, "TableLook", "").
+api_none(csharp, "TableRow", "").
+api_none(csharp, "TextDirection", "").
+api_none(csharp, "WordprocessingDocumentPartReader", "").

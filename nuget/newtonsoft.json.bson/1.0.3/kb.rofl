@@ -1,0 +1,99 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read newtonsoft.json.bson 1.0.3:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "newtonsoft.json.bson", "1.0.3", "https://github.com/JamesNK/Newtonsoft.Json.Bson 094346563547d0b1828bd36daee59b8751f263a1 nuspec Src/Newtonsoft.Json.Bson/Newtonsoft.Json.Bson.csproj", 41, 7, 20261213).
+pkg_type(nuget, "newtonsoft.json.bson", "1.0.3", "Newtonsoft/Json/Bson", "BsonDataObjectId").
+pkg_type(nuget, "newtonsoft.json.bson", "1.0.3", "Newtonsoft/Json/Bson", "BsonDataReader").
+pkg_type(nuget, "newtonsoft.json.bson", "1.0.3", "Newtonsoft/Json/Bson", "BsonDataWriter").
+pkg_type(nuget, "newtonsoft.json.bson", "1.0.3", "Newtonsoft/Json/Bson/Converters", "BsonDataObjectIdConverter").
+pkg_type(nuget, "newtonsoft.json.bson", "1.0.3", "Newtonsoft/Json/Bson/Converters", "BsonDataRegexConverter").
+pkg_depends(nuget, "newtonsoft.json.bson", "1.0.3", "netstandard.library").
+pkg_depends(nuget, "newtonsoft.json.bson", "1.0.3", "newtonsoft.json").
+pkg_derived_with(nuget, "newtonsoft.json.bson", "1.0.3", "newtonsoft.json/13.0.4/effects.rofl").
+pkg_open_at(nuget, "newtonsoft.json.bson", "1.0.3", "BigInteger", "ToByteArray", 1).
+pkg_open_at(nuget, "newtonsoft.json.bson", "1.0.3", "BinaryReader", "GetType", 1).
+pkg_open_at(nuget, "newtonsoft.json.bson", "1.0.3", "BinaryWriter", "GetType", 1).
+pkg_open_at(nuget, "newtonsoft.json.bson", "1.0.3", "GetType", "", 2).
+pkg_open_at(nuget, "newtonsoft.json.bson", "1.0.3", "JsonWriter", "WriteValue", 1).
+pkg_open_at(nuget, "newtonsoft.json.bson", "1.0.3", "SetToken", "", 2).
+pkg_open_at(nuget, "newtonsoft.json.bson", "1.0.3", "SetWriteState", "", 3).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:1015", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:635", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:685", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:784", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:822", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:885", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:924", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:975", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.cs:244", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.cs:249", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.cs:251", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.Async.cs:110", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.Async.cs:139", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.Async.cs:145", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.Async.cs:50", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.Async.cs:64", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.Async.cs:96", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:168", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:178", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:194", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:206", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:210", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:274", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:283", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:292", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:302", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:312", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:328", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:338", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:354", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:364", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:374", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:384", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:394", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:405", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:415", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:431", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:442", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:452", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:462", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:474", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:491", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:501", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:511", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:527", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonBinaryWriter.Async.cs:BsonBinaryWriter.FlushAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.DoReadAsBooleanAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.DoReadAsBytesAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.DoReadAsDateTimeAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.DoReadAsDateTimeOffsetAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.DoReadAsDecimalAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.DoReadAsDoubleAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.DoReadAsInt32Async", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.DoReadAsStringAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.ReadCatchingEndOfStreamAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.ReadCodeWScopeAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.ReadNormalAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.Async.cs:BsonDataReader.ReadReferenceAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.cs:BsonDataReader.ReadCodeWScope", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.cs:BsonDataReader.ReadNormal", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataReader.cs:BsonDataReader.ReadReference", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.Async.cs:BsonDataWriter.CompleteAndCloseOutputAsync", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.Async.cs:BsonDataWriter.CompleteAsync", 4).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:BsonDataWriter.AddParent", 2).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:BsonDataWriter.AddToken", 4).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:BsonDataWriter.AddValue", 2).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:BsonDataWriter.WriteNull", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/BsonDataWriter.cs:BsonDataWriter.WriteObjectId", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/Converters/BsonDataRegexConverter.cs:BsonDataRegexConverter.ReadRegexObject", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/Converters/BsonDataRegexConverter.cs:BsonDataRegexConverter.ReadRegexString", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/Converters/BsonDataRegexConverter.cs:BsonDataRegexConverter.WriteBson", 1).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/Utilities/ExceptionUtils.cs:ExceptionUtils.CreateJsonReaderException", 2).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/Utilities/ExceptionUtils.cs:ExceptionUtils.CreateJsonSerializationException", 2).
+pkg_via(nuget, "newtonsoft.json.bson", "1.0.3", "Src/Newtonsoft.Json.Bson/Utilities/ExceptionUtils.cs:ExceptionUtils.CreateJsonWriterException", 7).

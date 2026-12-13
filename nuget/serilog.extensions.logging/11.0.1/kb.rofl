@@ -1,0 +1,48 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read serilog.extensions.logging 11.0.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "serilog.extensions.logging", "11.0.1", "https://github.com/serilog/serilog 4591c03ab076027498ce064ed89b549e9979f0a6 nuspec src/Serilog.Extensions.Logging/Serilog.Extensions.Logging.csproj", 19, 4, 20261213).
+pkg_type(nuget, "serilog.extensions.logging", "11.0.1", "Serilog", "LoggerSinkConfigurationExtensions").
+pkg_type(nuget, "serilog.extensions.logging", "11.0.1", "Serilog", "SerilogLoggerFactoryExtensions").
+pkg_type(nuget, "serilog.extensions.logging", "11.0.1", "Serilog", "SerilogLoggingBuilderExtensions").
+pkg_type(nuget, "serilog.extensions.logging", "11.0.1", "Serilog/Extensions/Logging", "LevelConvert").
+pkg_type(nuget, "serilog.extensions.logging", "11.0.1", "Serilog/Extensions/Logging", "LoggerProviderCollection").
+pkg_type(nuget, "serilog.extensions.logging", "11.0.1", "Serilog/Extensions/Logging", "SerilogLoggerFactory").
+pkg_type(nuget, "serilog.extensions.logging", "11.0.1", "Serilog/Extensions/Logging", "SerilogLoggerProvider").
+pkg_depends(nuget, "serilog.extensions.logging", "11.0.1", "microsoft.extensions.logging").
+pkg_depends(nuget, "serilog.extensions.logging", "11.0.1", "serilog").
+pkg_derived_with(nuget, "serilog.extensions.logging", "11.0.1", "serilog/4.4.2/effects.rofl").
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "ILoggerFactory", "AddProvider", 1).
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "ILoggingBuilder", "AddProvider", 1).
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "LogContext", "Push", 1).
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "LogEvent", "AddPropertyIfAbsent", 1).
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "LogEventProperty", "", 1).
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "LoggerSinkConfiguration", "Sink", 1).
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "SelfLog", "WriteLine", 1).
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "SequenceValue", "", 1).
+pkg_open_at(nuget, "serilog.extensions.logging", "11.0.1", "asyncDisposable", "DisposeAsync", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/LoggerProviderCollection.cs:23", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/LoggerProviderCollection.cs:60", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:102", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:106", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:108", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:119", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:123", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:146", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:153", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:47", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:57", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/SerilogLoggingBuilderExtensions.cs:41", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/SerilogLoggingBuilderExtensions.cs:48", 1).
+pkg_via(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLogger.cs:SerilogLogger.SerilogLogger", 1).
+pkg_via(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:SerilogLoggerProvider.CreateLogger", 1).
+pkg_via(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:SerilogLoggerProvider.Dispose", 1).
+pkg_via(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerProvider.cs:SerilogLoggerProvider.SerilogLoggerProvider", 3).
+pkg_via(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerScope.cs:SerilogLoggerScope.EnrichAndCreateScopeItem", 1).
+pkg_via(nuget, "serilog.extensions.logging", "11.0.1", "src/Serilog.Extensions.Logging/Extensions/Logging/SerilogLoggerScope.cs:SerilogLoggerScope.EnrichWithStateAndCreateScopeItem", 1).

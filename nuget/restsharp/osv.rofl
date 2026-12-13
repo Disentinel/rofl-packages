@@ -1,0 +1,11 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "restsharp", "114.1.0", 2, 20261213).
+advisory(nuget, "restsharp", "GHSA-4rr6-2v9v-wcpc", moderate, "CRLF Injection in RestSharp's `RestRequest.AddHeader` method").
+advisory_alias("GHSA-4rr6-2v9v-wcpc", "CVE-2024-45302").
+advisory_range("GHSA-4rr6-2v9v-wcpc", "restsharp", "107.0.0-preview.1", "112.0.0").
+advisory(nuget, "restsharp", "GHSA-9pq7-rcxv-47vq", high, "Incorrect Regular Expression in RestSharp").
+advisory_alias("GHSA-9pq7-rcxv-47vq", "CVE-2021-27293").
+advisory_range("GHSA-9pq7-rcxv-47vq", "restsharp", "0", "106.11.8-alpha.0.13").

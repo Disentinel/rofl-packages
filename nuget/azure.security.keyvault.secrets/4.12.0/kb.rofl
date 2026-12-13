@@ -1,0 +1,90 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read azure.security.keyvault.secrets 4.12.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "azure.security.keyvault.secrets", "4.12.0", "https://github.com/Azure/azure-sdk-for-net fb1d070c608ad8b8696470024a2bb100e3565142 nuspec sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Azure.Security.KeyVault.Secrets.csproj", 53, 15, 20261213).
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "AzureSecurityKeyVaultSecretsContext").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "DeleteSecretOperation").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "DeletedSecret").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "KeyVaultSecret").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "KeyVaultSecretIdentifier").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "RecoverDeletedSecretOperation").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "SecretClient").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "SecretClientHostExtensions").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "SecretClientOptions").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "SecretClientSettings").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "SecretContentType").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "SecretModelFactory").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Azure/Security/KeyVault/Secrets", "SecretProperties").
+pkg_type(nuget, "azure.security.keyvault.secrets", "4.12.0", "Microsoft/Extensions/Azure", "SecretClientBuilderExtensions").
+pkg_depends(nuget, "azure.security.keyvault.secrets", "4.12.0", "azure.core").
+pkg_derived_with(nuget, "azure.security.keyvault.secrets", "4.12.0", "azure.core/1.65.0/effects.rofl").
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "ChallengeBasedAuthenticationPolicy", "", 1).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "ClientDiagnostics", "", 1).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "ClientDiagnostics", "CreateScope", 18).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "ConfigureLogging", "", 1).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "DefaultWaitForCompletionAsync", "", 2).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "DiagnosticScope", "AddAttribute", 16).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "DiagnosticScope", "Failed", 18).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "DiagnosticScope", "Start", 18).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "HttpPipelineBuilder", "Build", 1).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "KeyVaultIdentifier", "TryParse", 2).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "OperationInternal", "UpdateStatus", 2).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "OperationInternal", "UpdateStatusAsync", 2).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "RequestContent", "Create", 2).
+pkg_open_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "Response", "GetRawResponse", 12).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/Models/AzureSecurityKeyVaultSecretsContext.cs:16", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/KeyVaultSecretIdentifier.cs:107", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/KeyVaultSecretIdentifier.cs:112", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:135", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:186", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClientBuilderExtensions.cs:22", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClientBuilderExtensions.cs:33", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClientHostExtensions.cs:27", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClientHostExtensions.cs:40", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClientHostExtensions.cs:53", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClientHostExtensions.cs:68", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClientSettings.cs:17", 1).
+pkg_unplaced_at(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretContentType.cs:66", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/DeleteSecretOperation.cs:DeleteSecretOperation.DeleteSecretOperation", 2).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.BackupSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.BackupSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.DeleteSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.DeleteSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.GetDeletedSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.GetDeletedSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.GetSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.GetSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.PurgeDeletedSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.PurgeDeletedSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.RecoverDeletedSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.RecoverDeletedSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.RestoreSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.RestoreSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.SetSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.SetSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.UpdateSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Generated/KeyVaultSecretsClient.cs:KeyVaultSecretsClient.UpdateSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Internal/SecretMapper.cs:SecretMapper.ToBackupBytes", 2).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Internal/SecretMapper.cs:SecretMapper.ToDeletedSecret", 4).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Internal/SecretMapper.cs:SecretMapper.ToKeyVaultSecret", 6).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Internal/SecretMapper.cs:SecretMapper.ToRestoreParameters", 2).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/Internal/SecretMapper.cs:SecretMapper.WriteUpdateBody", 2).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/KeyVaultSecret.cs:KeyVaultSecret.KeyVaultSecret", 2).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/KeyVaultSecretIdentifier.cs:KeyVaultSecretIdentifier.KeyVaultSecretIdentifier", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/RecoverDeletedSecretOperation.cs:RecoverDeletedSecretOperation.RecoverDeletedSecretOperation", 2).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:SecretClient.DeserializeKeyVaultSecret", 2).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:SecretClient.DeserializeSecretProperties", 2).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:SecretClient.GetSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:SecretClient.GetSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:SecretClient.SecretClient", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:SecretClient.SetSecret", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClient.cs:SecretClient.SetSecretAsync", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretClientOptions.cs:SecretClientOptions.SecretClientOptions", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretProperties.cs:SecretProperties.ParseId", 1).
+pkg_via(nuget, "azure.security.keyvault.secrets", "4.12.0", "sdk/keyvault/Azure.Security.KeyVault.Secrets/src/SecretProperties.cs:SecretProperties.SecretProperties", 1).

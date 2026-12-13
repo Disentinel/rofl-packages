@@ -1,0 +1,39 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read opentelemetry.instrumentation.aspnetcore 1.21.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "https://github.com/open-telemetry/opentelemetry-dotnet-contrib 2b12c9bf9d97572dc8e351ded2d4fe2ded5d2bd3 nuspec src/OpenTelemetry.Instrumentation.AspNetCore/OpenTelemetry.Instrumentation.AspNetCore.csproj", 3, 0, 20261213).
+pkg_type(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "OpenTelemetry/Instrumentation/AspNetCore", "AspNetCoreTraceInstrumentationOptions").
+pkg_type(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "OpenTelemetry/Metrics", "AspNetCoreInstrumentationMeterProviderBuilderExtensions").
+pkg_type(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "OpenTelemetry/Trace", "AspNetCoreInstrumentationTracerProviderBuilderExtensions").
+pkg_depends(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "microsoft.aspnetcore.http.abstractions").
+pkg_depends(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "microsoft.aspnetcore.http.features").
+pkg_depends(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "microsoft.extensions.configuration").
+pkg_depends(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "microsoft.extensions.options").
+pkg_depends(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "opentelemetry.api.providerbuilderextensions").
+pkg_depends(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "system.text.encodings.web").
+pkg_derived_with(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "opentelemetry.api.providerbuilderextensions/1.21.0/effects.rofl").
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "ConfigurationBuilder", "", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "ConfigurationBuilder", "AddEnvironmentVariables", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "Guard", "ThrowIfNull", 2).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "MeterProviderBuilder", "AddInstrumentation", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "MeterProviderBuilder", "AddMeter", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "MeterProviderBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "TracerProviderBuilder", "AddInstrumentation", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "TracerProviderBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "deferredTracerProviderBuilder", "Configure", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "services", "Configure", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "services", "RegisterOptionsFactory", 1).
+pkg_open_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "services", "TryAddEnumerable", 1).
+pkg_unplaced_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "src/OpenTelemetry.Instrumentation.AspNetCore/AspNetCoreInstrumentationMeterProviderBuilderExtensions.cs:38", 1).
+pkg_unplaced_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "src/OpenTelemetry.Instrumentation.AspNetCore/AspNetCoreInstrumentationTracerProviderBuilderExtensions.cs:72", 1).
+pkg_unplaced_at(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "src/OpenTelemetry.Instrumentation.AspNetCore/AspNetCoreInstrumentationTracerProviderBuilderExtensions.cs:84", 1).
+pkg_via(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "src/OpenTelemetry.Instrumentation.AspNetCore/AspNetCoreInstrumentationMeterProviderBuilderExtensions.cs:AspNetCoreInstrumentationMeterProviderBuilderExtensions.ConfigureMeters", 1).
+pkg_via(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "src/OpenTelemetry.Instrumentation.AspNetCore/AspNetCoreInstrumentationTracerProviderBuilderExtensions.cs:AspNetCoreInstrumentationTracerProviderBuilderExtensions.AddAspNetCoreInstrumentation", 1).
+pkg_via(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "src/OpenTelemetry.Instrumentation.AspNetCore/AspNetCoreInstrumentationTracerProviderBuilderExtensions.cs:AspNetCoreInstrumentationTracerProviderBuilderExtensions.AddAspNetCoreInstrumentationSources", 1).
+pkg_via(nuget, "opentelemetry.instrumentation.aspnetcore", "1.21.0", "src/OpenTelemetry.Instrumentation.AspNetCore/AspNetCoreTraceInstrumentationOptions.cs:AspNetCoreTraceInstrumentationOptions.AspNetCoreTraceInstrumentationOptions", 1).

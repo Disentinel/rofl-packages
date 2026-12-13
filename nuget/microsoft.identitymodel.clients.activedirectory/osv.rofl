@@ -1,0 +1,8 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "microsoft.identitymodel.clients.activedirectory", "5.3.0", 1, 20261213).
+advisory(nuget, "microsoft.identitymodel.clients.activedirectory", "GHSA-xc6x-cq47-9chw", high, "Vulnerability in Azure Active Directory Authentication Library").
+advisory_alias("GHSA-xc6x-cq47-9chw", "CVE-2019-1258").
+advisory_range("GHSA-xc6x-cq47-9chw", "microsoft.identitymodel.clients.activedirectory", "5.0.0", "5.2.0").

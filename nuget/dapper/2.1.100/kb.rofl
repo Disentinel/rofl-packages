@@ -1,0 +1,126 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read dapper 2.1.100:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "dapper", "2.1.100", "https://github.com/DapperLib/Dapper 188094784256da61d7a37c43ea54c64213c2ce7c nuspec Dapper/Dapper.csproj", 71, 19, 20261213).
+pkg_type(nuget, "dapper", "2.1.100", "Dapper", "CommandDefinition").
+pkg_type(nuget, "dapper", "2.1.100", "Dapper", "CustomPropertyTypeMap").
+pkg_type(nuget, "dapper", "2.1.100", "Dapper", "DbString").
+pkg_type(nuget, "dapper", "2.1.100", "Dapper", "DefaultTypeMap").
+pkg_type(nuget, "dapper", "2.1.100", "Dapper", "DynamicParameters").
+pkg_type(nuget, "dapper", "2.1.100", "Dapper", "ExplicitConstructorAttribute").
+pkg_type(nuget, "dapper", "2.1.100", "Dapper", "SqlMapper").
+pkg_depends(nuget, "dapper", "2.1.100", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "dapper", "2.1.100", "system.reflection.emit.lightweight").
+pkg_depends(nuget, "dapper", "2.1.100", "system.threading.tasks.extensions").
+pkg_open_at(nuget, "dapper", "2.1.100", "ConcurrentDictionary", "Clear", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "ConcurrentDictionary", "Select", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "Convert", "ToString", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "DataException", "", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "DbDataReader", "Read", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "Enum", "GetUnderlyingType", 3).
+pkg_open_at(nuget, "dapper", "2.1.100", "Expression", "Compile", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "GetType", "", 2).
+pkg_open_at(nuget, "dapper", "2.1.100", "GetType", "GetMethod", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "IDataParameterCollection", "Add", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "IDataParameterCollection", "Contains", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "IDataReader", "GetName", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "IDbCommand", "CreateParameter", 3).
+pkg_open_at(nuget, "dapper", "2.1.100", "IDbConnection", "Close", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "Identity", "", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "StringBuilder", "ToStringRecycle", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "byte", "ToString", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "c", "GetCustomAttributes", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "c", "GetParameters", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "convertible", "GetTypeCode", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "info", "GetGetMethod", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "object", "GetType", 4).
+pkg_open_at(nuget, "dapper", "2.1.100", "oldValue", "Equals", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "pair", "GetHitCount", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "property", "GetSetMethod", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "str", "AddParameter", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "string", "Concat", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "string", "Join", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "uint", "ToString", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "ulong", "ToString", 1).
+pkg_open_at(nuget, "dapper", "2.1.100", "ushort", "ToString", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/CustomPropertyTypeMap.cs:32", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/DbString.cs:102", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/DbString.cs:77", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/DynamicParameters.cs:162", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/DynamicParameters.cs:466", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/DynamicParameters.cs:80", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/ExplicitConstructorAttribute.cs:12", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:1065", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:1090", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:1095", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:1097", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:1130", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:1156", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:1178", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:156", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:2193", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:2221", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:2250", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:2267", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:2297", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:2521", 1).
+pkg_unplaced_at(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:4263", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/DefaultTypeMap.cs:DefaultTypeMap.EqualsCIU", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/DefaultTypeMap.cs:DefaultTypeMap.MatchFirstOrDefault", 2).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/DynamicParameters.cs:DynamicParameters.AddDynamicParams", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/FeatureSupport.cs:FeatureSupport.Get", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.ExecuteAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.ExecuteImplAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.ExecuteMultiImplAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.ExecuteReaderWithFlagsFallbackAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.ExecuteScalarImplAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.ExecuteWrappedReaderImplAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.MultiMapAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.QueryAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.QueryMultipleAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.QueryRowAsync", 4).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.QueryUnbufferedAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.TryOpenAsync", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Async.cs:SqlMapper.TrySetupAsyncCommand", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.Identity.cs:SqlMapper.Identity.Identity", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.TypeDeserializerCache.cs:SqlMapper.TypeDeserializerCache.GetReader", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.AddTypeHandler", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.AddTypeHandlerCore", 3).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.AddTypeMap", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.CreateParamInfoGenerator", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.ExecuteImpl", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.ExecuteReaderImpl", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.ExecuteScalarImpl", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.Format", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.GetCacheInfo", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.GetDapperRowDeserializer", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.GetDeserializer", 2).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.GetInListRegex", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.GetTypeDeserializer", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.LookupDbType", 2).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.MultiMap", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.MultiMapImpl", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.OnQueryCachePurged", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.PurgeQueryCacheByType", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.Query", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.QueryFirst", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.QueryFirstOrDefault", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.QueryImpl", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.QueryMultipleImpl", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.QueryRowImpl", 4).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.QuerySingle", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.QuerySingleOrDefault", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.ReplaceLiterals", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.ResetTypeHandlers", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.SanitizeParameterValue", 2).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.SetTypeMap", 2).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.ShouldPassByPosition", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.ThrowDataException.Identify", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/SqlMapper.cs:SqlMapper.TryStringSplit", 1).
+pkg_via(nuget, "dapper", "2.1.100", "Dapper/WrappedReader.cs:DbWrappedReader.Create", 1).

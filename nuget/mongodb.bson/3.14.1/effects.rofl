@@ -1,0 +1,993 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of mongodb.bson 3.14.1 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "AbstractClassSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ArrayAsBinaryVectorSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "AscendingGuidGenerator", "GenerateId", clock).
+api_effect(csharp, "BinaryVectorSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BinaryVectorSerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BitArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BooleanSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonBinaryDataGuidGenerator", "GenerateId", random).
+api_effect(csharp, "BsonBinaryDataSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonBooleanSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonClassMap", "IsClassMapRegistered", sleep).
+api_effect(csharp, "BsonClassMap", "Reset", os_info).
+api_effect(csharp, "BsonClassMapSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonDateTime", "", os_info).
+api_effect(csharp, "BsonDateTime", "ToLocalTime", os_info).
+api_effect(csharp, "BsonDateTime", "ToNullableLocalTime", os_info).
+api_effect(csharp, "BsonDateTimeSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonDecimal128Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonDocumentBackedClassSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonDocumentSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonDocumentWrapperSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonDoubleSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonInt32Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonInt64Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonJavaScriptSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonJavaScriptWithScopeSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonMaxKeySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonMinKeySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonNullSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonObjectIdGenerator", "GenerateId", clock).
+api_effect(csharp, "BsonObjectIdGenerator", "GenerateId", os_info).
+api_effect(csharp, "BsonObjectIdSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonObjectModelSerializationProvider", "GetSerializer", os_info).
+api_effect(csharp, "BsonRegularExpressionSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonSerializer", "LookupDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonSerializer", "LookupIdGenerator", sleep).
+api_effect(csharp, "BsonSerializer", "RegisterDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonSerializer", "RegisterIdGenerator", sleep).
+api_effect(csharp, "BsonString", "ToDecimal", os_info).
+api_effect(csharp, "BsonString", "ToDouble", os_info).
+api_effect(csharp, "BsonString", "ToInt32", os_info).
+api_effect(csharp, "BsonString", "ToInt64", os_info).
+api_effect(csharp, "BsonStringSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonSymbolSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonTimestampSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonUndefinedSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonUtils", "GetFriendlyTypeName", os_info).
+api_effect(csharp, "BsonUtils", "ToLocalTime", os_info).
+api_effect(csharp, "BsonUtils", "ToMillisecondsSinceEpoch", os_info).
+api_effect(csharp, "BsonUtils", "ToSecondsSinceEpoch", os_info).
+api_effect(csharp, "BsonUtils", "ToUniversalTime", os_info).
+api_effect(csharp, "BsonValueCSharpNullArrayAndDocumentSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonValueCSharpNullArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonValueCSharpNullDocumentSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonValueCSharpNullSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonValueSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "BsonValueSerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ByteArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ByteSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "CharSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ClassSerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "CombGuidGenerator", "GenerateId", clock).
+api_effect(csharp, "CombGuidGenerator", "GenerateId", random).
+api_effect(csharp, "CultureInfoSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DateOnlySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DateTimeOffsetSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DateTimeSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "Decimal128Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DecimalSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DictionaryInterfaceImplementerSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DictionarySerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DiscriminatedInterfaceSerializationProvider", "GetSerializer", os_info).
+api_effect(csharp, "DiscriminatedInterfaceSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DiscriminatedWrapperSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DoubleSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DowncastingSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "DynamicDocumentBaseSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ElementAppendingSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "EnumSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "EnumerableInterfaceImplementerSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "EnumerableInterfaceImplementerSerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "EnumerableSerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ExpandoObjectSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "GuidGenerator", "GenerateId", random).
+api_effect(csharp, "GuidSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "HalfSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "IBsonSerializerExtensions", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "IEnumerableDeserializingAsCollectionSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "IOrderedEnumerableSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "IPAddressSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "IPEndPointSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImmutableArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImmutableDictionarySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImmutableHashSetSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImmutableListSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImmutableQueueSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImmutableSortedDictionarySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImmutableSortedSetSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImmutableStackSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ImpliedImplementationInterfaceSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "Int16Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "Int32Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "Int64Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ItemContainerAsBinaryVectorSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "JsonConvert", "ToDateTime", clock).
+api_effect(csharp, "JsonConvert", "ToDateTime", os_info).
+api_effect(csharp, "JsonConvert", "ToDateTimeOffset", clock).
+api_effect(csharp, "JsonConvert", "ToDateTimeOffset", os_info).
+api_effect(csharp, "JsonConvert", "ToDecimal", os_info).
+api_effect(csharp, "JsonConvert", "ToDouble", os_info).
+api_effect(csharp, "JsonConvert", "ToHalf", os_info).
+api_effect(csharp, "JsonConvert", "ToInt16", os_info).
+api_effect(csharp, "JsonConvert", "ToInt32", os_info).
+api_effect(csharp, "JsonConvert", "ToInt64", os_info).
+api_effect(csharp, "JsonConvert", "ToSingle", os_info).
+api_effect(csharp, "JsonConvert", "ToUInt16", os_info).
+api_effect(csharp, "JsonConvert", "ToUInt32", os_info).
+api_effect(csharp, "JsonConvert", "ToUInt64", os_info).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", clock).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", disk_read).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", disk_write).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", net_request).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", os_info).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", sleep).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", stderr).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", stdin).
+api_effect(csharp, "JsonReader", "IsAtEndOfFile", stdout).
+api_effect(csharp, "JsonWriter", "Close", clock).
+api_effect(csharp, "JsonWriter", "Close", disk_write).
+api_effect(csharp, "JsonWriter", "Close", net_request).
+api_effect(csharp, "JsonWriter", "Close", os_info).
+api_effect(csharp, "JsonWriter", "Close", sleep).
+api_effect(csharp, "JsonWriter", "Close", stderr).
+api_effect(csharp, "JsonWriter", "Close", stdout).
+api_effect(csharp, "JsonWriter", "Flush", clock).
+api_effect(csharp, "JsonWriter", "Flush", disk_write).
+api_effect(csharp, "JsonWriter", "Flush", net_request).
+api_effect(csharp, "JsonWriter", "Flush", os_info).
+api_effect(csharp, "JsonWriter", "Flush", sleep).
+api_effect(csharp, "JsonWriter", "Flush", stderr).
+api_effect(csharp, "JsonWriter", "Flush", stdout).
+api_effect(csharp, "KeyValuePairSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "LazyBsonArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "LazyBsonDocumentSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "LookupIdGeneratorConvention", "PostProcess", sleep).
+api_effect(csharp, "MemoryAsBinaryVectorSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "MemorySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "MemorySerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "NullableSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ObjectDiscriminatorConvention", "GetDiscriminator", os_info).
+api_effect(csharp, "ObjectId", "GenerateNewId", clock).
+api_effect(csharp, "ObjectId", "GenerateNewId", os_info).
+api_effect(csharp, "ObjectIdGenerator", "GenerateId", clock).
+api_effect(csharp, "ObjectIdGenerator", "GenerateId", os_info).
+api_effect(csharp, "ObjectIdSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ObjectSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "PartiallyRawBsonDocumentSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "PrimitiveSerializationProvider", "GetSerializer", os_info).
+api_effect(csharp, "ProjectingDeserializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "QueueSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "RawBsonArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "RawBsonDocumentSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ReadOnlyCollectionSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ReadOnlyCollectionSubclassSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ReadOnlyDictionaryInterfaceImplementerSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ReadOnlyMemoryAsBinaryVectorSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ReadonlyMemorySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "RegexSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ResetClassMapConvention", "Apply", os_info).
+api_effect(csharp, "SByteSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "SealedClassSerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "SerializeAsNominalTypeSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "SerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "SingleSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "StackSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "StringSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "StructSerializerBase", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ThreeDimensionalArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "TimeOnlySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "TimeSpanSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "TupleSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "TupleSerializer", "TryParseItemName", os_info).
+api_effect(csharp, "TwoDimensionalArraySerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "TypeNameDiscriminator", "GetDiscriminator", os_info).
+api_effect(csharp, "UInt16Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "UInt32Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "UInt64Serializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "UndiscriminatedActualTypeSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "UriSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "ValueTupleSerializer", "GetDiscriminatorConvention", sleep).
+api_effect(csharp, "VersionSerializer", "GetDiscriminatorConvention", sleep).
+api_none(csharp, "AbstractClassSerializer", "").
+api_none(csharp, "AbstractClassSerializer", "GetHashCode").
+api_none(csharp, "ArrayAsBinaryVectorSerializer", "").
+api_none(csharp, "ArrayAsBinaryVectorSerializer", "GetHashCode").
+api_none(csharp, "ArraySerializer", "").
+api_none(csharp, "ArraySerializer", "Create").
+api_none(csharp, "ArraySerializer", "GetHashCode").
+api_none(csharp, "ArraySerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ArraySerializer", "WithItemSerializer").
+api_none(csharp, "AscendingGuidGenerator", "IsEmpty").
+api_none(csharp, "AttributedSerializationProvider", "").
+api_none(csharp, "BinaryVectorAttribute", "").
+api_none(csharp, "BinaryVectorAttribute", "Apply").
+api_none(csharp, "BinaryVectorFloat32", "").
+api_none(csharp, "BinaryVectorInt8", "").
+api_none(csharp, "BinaryVectorPackedBit", "").
+api_none(csharp, "BinaryVectorSerializer", "").
+api_none(csharp, "BinaryVectorSerializer", "GetHashCode").
+api_none(csharp, "BinaryVectorSerializerBase", "GetHashCode").
+api_none(csharp, "BitArraySerializer", "GetHashCode").
+api_none(csharp, "BooleanSerializer", "").
+api_none(csharp, "BooleanSerializer", "GetHashCode").
+api_none(csharp, "BooleanSerializer", "WithRepresentation").
+api_none(csharp, "BsonArray", "Add").
+api_none(csharp, "BsonArray", "Clear").
+api_none(csharp, "BsonArray", "Contains").
+api_none(csharp, "BsonArray", "CopyTo").
+api_none(csharp, "BsonArray", "Equals").
+api_none(csharp, "BsonArray", "GetEnumerator").
+api_none(csharp, "BsonArray", "IndexOf").
+api_none(csharp, "BsonArray", "Insert").
+api_none(csharp, "BsonArray", "Remove").
+api_none(csharp, "BsonArray", "RemoveAt").
+api_none(csharp, "BsonArray", "ToArray").
+api_none(csharp, "BsonArray", "ToBoolean").
+api_none(csharp, "BsonArray", "ToList").
+api_none(csharp, "BsonArraySerializer", "").
+api_none(csharp, "BsonArraySerializer", "GetHashCode").
+api_none(csharp, "BsonArraySerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "BsonBinaryData", "").
+api_none(csharp, "BsonBinaryData", "Clone").
+api_none(csharp, "BsonBinaryData", "DeepClone").
+api_none(csharp, "BsonBinaryData", "GetHashCode").
+api_none(csharp, "BsonBinaryData", "ToBoolean").
+api_none(csharp, "BsonBinaryData", "ToString").
+api_none(csharp, "BsonBinaryDataExtensions", "ToBinaryVectorAsBytes").
+api_none(csharp, "BsonBinaryDataGuidGenerator", "").
+api_none(csharp, "BsonBinaryDataGuidGenerator", "GetInstance").
+api_none(csharp, "BsonBinaryDataGuidGenerator", "IsEmpty").
+api_none(csharp, "BsonBinaryDataSerializer", "").
+api_none(csharp, "BsonBinaryDataSerializer", "GetHashCode").
+api_none(csharp, "BsonBinaryReader", "").
+api_none(csharp, "BsonBinaryReader", "Close").
+api_none(csharp, "BsonBinaryReader", "GetBookmark").
+api_none(csharp, "BsonBinaryReader", "IsAtEndOfFile").
+api_none(csharp, "BsonBinaryReader", "PopSettings").
+api_none(csharp, "BsonBinaryReader", "ReturnToBookmark").
+api_none(csharp, "BsonBinaryReaderSettings", "").
+api_none(csharp, "BsonBinaryReaderSettings", "Clone").
+api_none(csharp, "BsonBinaryReaderSettings", "Freeze").
+api_none(csharp, "BsonBinaryWriter", "").
+api_none(csharp, "BsonBinaryWriter", "PopElementNameValidator").
+api_none(csharp, "BsonBinaryWriter", "PopSettings").
+api_none(csharp, "BsonBinaryWriter", "PushElementNameValidator").
+api_none(csharp, "BsonBinaryWriterSettings", "").
+api_none(csharp, "BsonBinaryWriterSettings", "Clone").
+api_none(csharp, "BsonBinaryWriterSettings", "Freeze").
+api_none(csharp, "BsonBoolean", "").
+api_none(csharp, "BsonBoolean", "Clone").
+api_none(csharp, "BsonBoolean", "DeepClone").
+api_none(csharp, "BsonBoolean", "GetHashCode").
+api_none(csharp, "BsonBoolean", "ToBoolean").
+api_none(csharp, "BsonBooleanSerializer", "").
+api_none(csharp, "BsonBooleanSerializer", "GetHashCode").
+api_none(csharp, "BsonChunkPool", "").
+api_none(csharp, "BsonChunkPool", "Dispose").
+api_none(csharp, "BsonClassMap", "AddKnownType").
+api_none(csharp, "BsonClassMap", "GetHashCode").
+api_none(csharp, "BsonClassMap", "GetMemberInfoType").
+api_none(csharp, "BsonClassMap", "SetCreator").
+api_none(csharp, "BsonClassMap", "SetDiscriminator").
+api_none(csharp, "BsonClassMap", "SetDiscriminatorConvention").
+api_none(csharp, "BsonClassMap", "SetDiscriminatorIsRequired").
+api_none(csharp, "BsonClassMap", "SetExtraElementsMember").
+api_none(csharp, "BsonClassMap", "SetIdMember").
+api_none(csharp, "BsonClassMap", "SetIgnoreExtraElements").
+api_none(csharp, "BsonClassMap", "SetIgnoreExtraElementsIsInherited").
+api_none(csharp, "BsonClassMap", "SetIsRootClass").
+api_none(csharp, "BsonClassMap", "UnmapConstructor").
+api_none(csharp, "BsonClassMap", "UnmapFactoryMethod").
+api_none(csharp, "BsonClassMapSerializer", "").
+api_none(csharp, "BsonClassMapSerializer", "GetDocumentId").
+api_none(csharp, "BsonClassMapSerializer", "GetHashCode").
+api_none(csharp, "BsonConstructorAttribute", "").
+api_none(csharp, "BsonConstructorAttribute", "Apply").
+api_none(csharp, "BsonCreatorMap", "").
+api_none(csharp, "BsonCreatorMap", "Freeze").
+api_none(csharp, "BsonCreatorMap", "GetHashCode").
+api_none(csharp, "BsonCreatorMap", "HasDefaultValue").
+api_none(csharp, "BsonCreatorMap", "SetArguments").
+api_none(csharp, "BsonDateOnlyOptionsAttribute", "").
+api_none(csharp, "BsonDateTime", "Clone").
+api_none(csharp, "BsonDateTime", "DeepClone").
+api_none(csharp, "BsonDateTime", "GetHashCode").
+api_none(csharp, "BsonDateTime", "ToBoolean").
+api_none(csharp, "BsonDateTime", "ToNullableUniversalTime").
+api_none(csharp, "BsonDateTime", "ToUniversalTime").
+api_none(csharp, "BsonDateTimeOptionsAttribute", "").
+api_none(csharp, "BsonDateTimeSerializer", "").
+api_none(csharp, "BsonDateTimeSerializer", "GetHashCode").
+api_none(csharp, "BsonDecimal128", "").
+api_none(csharp, "BsonDecimal128", "Clone").
+api_none(csharp, "BsonDecimal128", "DeepClone").
+api_none(csharp, "BsonDecimal128", "GetHashCode").
+api_none(csharp, "BsonDecimal128", "ToDecimal128").
+api_none(csharp, "BsonDecimal128Serializer", "").
+api_none(csharp, "BsonDecimal128Serializer", "GetHashCode").
+api_none(csharp, "BsonDefaultValueAttribute", "").
+api_none(csharp, "BsonDefaultValueAttribute", "Apply").
+api_none(csharp, "BsonDeserializationContext", "CreateRoot").
+api_none(csharp, "BsonDeserializationContext", "With").
+api_none(csharp, "BsonDictionaryOptionsAttribute", "").
+api_none(csharp, "BsonDiscriminatorAttribute", "").
+api_none(csharp, "BsonDiscriminatorAttribute", "Apply").
+api_none(csharp, "BsonDocument", "Add").
+api_none(csharp, "BsonDocument", "Clear").
+api_none(csharp, "BsonDocument", "Contains").
+api_none(csharp, "BsonDocument", "ContainsValue").
+api_none(csharp, "BsonDocument", "Equals").
+api_none(csharp, "BsonDocument", "GetElement").
+api_none(csharp, "BsonDocument", "GetEnumerator").
+api_none(csharp, "BsonDocument", "GetValue").
+api_none(csharp, "BsonDocument", "IndexOfName").
+api_none(csharp, "BsonDocument", "InsertAt").
+api_none(csharp, "BsonDocument", "Merge").
+api_none(csharp, "BsonDocument", "Remove").
+api_none(csharp, "BsonDocument", "RemoveAt").
+api_none(csharp, "BsonDocument", "RemoveElement").
+api_none(csharp, "BsonDocument", "Set").
+api_none(csharp, "BsonDocument", "SetElement").
+api_none(csharp, "BsonDocument", "ToBoolean").
+api_none(csharp, "BsonDocument", "TryGetElement").
+api_none(csharp, "BsonDocument", "TryGetValue").
+api_none(csharp, "BsonDocumentBackedClassSerializer", "GetHashCode").
+api_none(csharp, "BsonDocumentBackedClassSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "BsonDocumentReader", "").
+api_none(csharp, "BsonDocumentReader", "Close").
+api_none(csharp, "BsonDocumentReader", "GetBookmark").
+api_none(csharp, "BsonDocumentReader", "IsAtEndOfFile").
+api_none(csharp, "BsonDocumentReader", "PopSettings").
+api_none(csharp, "BsonDocumentReader", "ReturnToBookmark").
+api_none(csharp, "BsonDocumentReaderSettings", "").
+api_none(csharp, "BsonDocumentReaderSettings", "Clone").
+api_none(csharp, "BsonDocumentReaderSettings", "Freeze").
+api_none(csharp, "BsonDocumentSerializer", "").
+api_none(csharp, "BsonDocumentSerializer", "GetHashCode").
+api_none(csharp, "BsonDocumentSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "BsonDocumentWrapper", "").
+api_none(csharp, "BsonDocumentWrapper", "IndexOfName").
+api_none(csharp, "BsonDocumentWrapper", "ToBoolean").
+api_none(csharp, "BsonDocumentWrapperSerializer", "").
+api_none(csharp, "BsonDocumentWrapperSerializer", "GetHashCode").
+api_none(csharp, "BsonDocumentWriter", "").
+api_none(csharp, "BsonDocumentWriter", "Close").
+api_none(csharp, "BsonDocumentWriter", "Flush").
+api_none(csharp, "BsonDocumentWriter", "PopElementNameValidator").
+api_none(csharp, "BsonDocumentWriter", "PopSettings").
+api_none(csharp, "BsonDocumentWriter", "PushElementNameValidator").
+api_none(csharp, "BsonDocumentWriterSettings", "").
+api_none(csharp, "BsonDocumentWriterSettings", "Clone").
+api_none(csharp, "BsonDocumentWriterSettings", "Freeze").
+api_none(csharp, "BsonDouble", "").
+api_none(csharp, "BsonDouble", "Clone").
+api_none(csharp, "BsonDouble", "DeepClone").
+api_none(csharp, "BsonDouble", "GetHashCode").
+api_none(csharp, "BsonDouble", "ToBoolean").
+api_none(csharp, "BsonDouble", "ToDecimal").
+api_none(csharp, "BsonDouble", "ToDecimal128").
+api_none(csharp, "BsonDouble", "ToDouble").
+api_none(csharp, "BsonDouble", "ToInt32").
+api_none(csharp, "BsonDouble", "ToInt64").
+api_none(csharp, "BsonDoubleSerializer", "").
+api_none(csharp, "BsonDoubleSerializer", "GetHashCode").
+api_none(csharp, "BsonElement", "").
+api_none(csharp, "BsonElement", "Clone").
+api_none(csharp, "BsonElement", "DeepClone").
+api_none(csharp, "BsonElement", "ToString").
+api_none(csharp, "BsonElementAttribute", "").
+api_none(csharp, "BsonElementAttribute", "Apply").
+api_none(csharp, "BsonException", "").
+api_none(csharp, "BsonExtraElementsAttribute", "Apply").
+api_none(csharp, "BsonFactoryMethodAttribute", "").
+api_none(csharp, "BsonFactoryMethodAttribute", "Apply").
+api_none(csharp, "BsonGuidRepresentationAttribute", "").
+api_none(csharp, "BsonIdAttribute", "").
+api_none(csharp, "BsonIdAttribute", "Apply").
+api_none(csharp, "BsonIgnoreExtraElementsAttribute", "").
+api_none(csharp, "BsonIgnoreExtraElementsAttribute", "Apply").
+api_none(csharp, "BsonIgnoreIfDefaultAttribute", "").
+api_none(csharp, "BsonIgnoreIfDefaultAttribute", "Apply").
+api_none(csharp, "BsonIgnoreIfNullAttribute", "").
+api_none(csharp, "BsonIgnoreIfNullAttribute", "Apply").
+api_none(csharp, "BsonInt32", "").
+api_none(csharp, "BsonInt32", "Clone").
+api_none(csharp, "BsonInt32", "DeepClone").
+api_none(csharp, "BsonInt32", "GetHashCode").
+api_none(csharp, "BsonInt32", "ToBoolean").
+api_none(csharp, "BsonInt32", "ToDecimal").
+api_none(csharp, "BsonInt32", "ToDecimal128").
+api_none(csharp, "BsonInt32", "ToDouble").
+api_none(csharp, "BsonInt32", "ToInt32").
+api_none(csharp, "BsonInt32", "ToInt64").
+api_none(csharp, "BsonInt32Serializer", "").
+api_none(csharp, "BsonInt32Serializer", "GetHashCode").
+api_none(csharp, "BsonInt64", "").
+api_none(csharp, "BsonInt64", "Clone").
+api_none(csharp, "BsonInt64", "DeepClone").
+api_none(csharp, "BsonInt64", "GetHashCode").
+api_none(csharp, "BsonInt64", "ToBoolean").
+api_none(csharp, "BsonInt64", "ToDecimal").
+api_none(csharp, "BsonInt64", "ToDecimal128").
+api_none(csharp, "BsonInt64", "ToDouble").
+api_none(csharp, "BsonInt64", "ToInt32").
+api_none(csharp, "BsonInt64", "ToInt64").
+api_none(csharp, "BsonInt64Serializer", "").
+api_none(csharp, "BsonInt64Serializer", "GetHashCode").
+api_none(csharp, "BsonInternalException", "").
+api_none(csharp, "BsonJavaScript", "").
+api_none(csharp, "BsonJavaScript", "Clone").
+api_none(csharp, "BsonJavaScript", "DeepClone").
+api_none(csharp, "BsonJavaScript", "GetHashCode").
+api_none(csharp, "BsonJavaScript", "ToBoolean").
+api_none(csharp, "BsonJavaScript", "ToString").
+api_none(csharp, "BsonJavaScriptSerializer", "").
+api_none(csharp, "BsonJavaScriptSerializer", "GetHashCode").
+api_none(csharp, "BsonJavaScriptWithScope", "").
+api_none(csharp, "BsonJavaScriptWithScope", "ToBoolean").
+api_none(csharp, "BsonJavaScriptWithScopeSerializer", "").
+api_none(csharp, "BsonJavaScriptWithScopeSerializer", "GetHashCode").
+api_none(csharp, "BsonKnownTypesAttribute", "").
+api_none(csharp, "BsonKnownTypesAttribute", "Apply").
+api_none(csharp, "BsonMaxKey", "Clone").
+api_none(csharp, "BsonMaxKey", "CompareTo").
+api_none(csharp, "BsonMaxKey", "DeepClone").
+api_none(csharp, "BsonMaxKey", "GetHashCode").
+api_none(csharp, "BsonMaxKey", "ToBoolean").
+api_none(csharp, "BsonMaxKey", "ToString").
+api_none(csharp, "BsonMaxKeySerializer", "").
+api_none(csharp, "BsonMaxKeySerializer", "GetHashCode").
+api_none(csharp, "BsonMemberMap", "ApplyDefaultValue").
+api_none(csharp, "BsonMemberMap", "Freeze").
+api_none(csharp, "BsonMemberMap", "GetHashCode").
+api_none(csharp, "BsonMemberMap", "SetDefaultValue").
+api_none(csharp, "BsonMemberMap", "SetElementName").
+api_none(csharp, "BsonMemberMap", "SetIdGenerator").
+api_none(csharp, "BsonMemberMap", "SetIgnoreIfDefault").
+api_none(csharp, "BsonMemberMap", "SetIgnoreIfNull").
+api_none(csharp, "BsonMemberMap", "SetIsRequired").
+api_none(csharp, "BsonMemberMap", "SetOrder").
+api_none(csharp, "BsonMemberMap", "SetSerializer").
+api_none(csharp, "BsonMemberMap", "SetShouldSerializeMethod").
+api_none(csharp, "BsonMemberMap", "ShouldSerialize").
+api_none(csharp, "BsonMemberMapAttributeUsageAttribute", "").
+api_none(csharp, "BsonMinKey", "Clone").
+api_none(csharp, "BsonMinKey", "CompareTo").
+api_none(csharp, "BsonMinKey", "DeepClone").
+api_none(csharp, "BsonMinKey", "GetHashCode").
+api_none(csharp, "BsonMinKey", "ToBoolean").
+api_none(csharp, "BsonMinKey", "ToString").
+api_none(csharp, "BsonMinKeySerializer", "").
+api_none(csharp, "BsonMinKeySerializer", "GetHashCode").
+api_none(csharp, "BsonNoIdAttribute", "PostProcess").
+api_none(csharp, "BsonNull", "Clone").
+api_none(csharp, "BsonNull", "CompareTo").
+api_none(csharp, "BsonNull", "DeepClone").
+api_none(csharp, "BsonNull", "GetHashCode").
+api_none(csharp, "BsonNull", "ToBoolean").
+api_none(csharp, "BsonNull", "ToNullableLocalTime").
+api_none(csharp, "BsonNull", "ToNullableUniversalTime").
+api_none(csharp, "BsonNull", "ToString").
+api_none(csharp, "BsonNullSerializer", "").
+api_none(csharp, "BsonNullSerializer", "GetHashCode").
+api_none(csharp, "BsonObjectId", "").
+api_none(csharp, "BsonObjectId", "Clone").
+api_none(csharp, "BsonObjectId", "DeepClone").
+api_none(csharp, "BsonObjectId", "GetHashCode").
+api_none(csharp, "BsonObjectId", "ToBoolean").
+api_none(csharp, "BsonObjectIdGenerator", "").
+api_none(csharp, "BsonObjectIdGenerator", "IsEmpty").
+api_none(csharp, "BsonObjectIdSerializer", "").
+api_none(csharp, "BsonObjectIdSerializer", "GetHashCode").
+api_none(csharp, "BsonReader", "Dispose").
+api_none(csharp, "BsonReader", "PopSettings").
+api_none(csharp, "BsonReaderSettings", "Freeze").
+api_none(csharp, "BsonRegularExpression", "Clone").
+api_none(csharp, "BsonRegularExpression", "DeepClone").
+api_none(csharp, "BsonRegularExpression", "GetHashCode").
+api_none(csharp, "BsonRegularExpression", "ToBoolean").
+api_none(csharp, "BsonRegularExpression", "ToString").
+api_none(csharp, "BsonRegularExpressionSerializer", "").
+api_none(csharp, "BsonRegularExpressionSerializer", "GetHashCode").
+api_none(csharp, "BsonRepresentationAttribute", "").
+api_none(csharp, "BsonRequiredAttribute", "Apply").
+api_none(csharp, "BsonSerializationArgs", "").
+api_none(csharp, "BsonSerializationContext", "CreateRoot").
+api_none(csharp, "BsonSerializationContext", "With").
+api_none(csharp, "BsonSerializationException", "").
+api_none(csharp, "BsonSerializationInfo", "").
+api_none(csharp, "BsonSerializationInfo", "CreateWithPath").
+api_none(csharp, "BsonSerializationInfo", "GetHashCode").
+api_none(csharp, "BsonSerializationInfo", "WithNewName").
+api_none(csharp, "BsonSerializationProviderBase", "").
+api_none(csharp, "BsonSerializerAttribute", "").
+api_none(csharp, "BsonSerializerAttribute", "Apply").
+api_none(csharp, "BsonStreamAdapter", "").
+api_none(csharp, "BsonString", "").
+api_none(csharp, "BsonString", "Clone").
+api_none(csharp, "BsonString", "DeepClone").
+api_none(csharp, "BsonString", "GetHashCode").
+api_none(csharp, "BsonString", "ToBoolean").
+api_none(csharp, "BsonString", "ToString").
+api_none(csharp, "BsonStringSerializer", "").
+api_none(csharp, "BsonStringSerializer", "GetHashCode").
+api_none(csharp, "BsonSymbol", "Clone").
+api_none(csharp, "BsonSymbol", "DeepClone").
+api_none(csharp, "BsonSymbol", "GetHashCode").
+api_none(csharp, "BsonSymbol", "ToBoolean").
+api_none(csharp, "BsonSymbol", "ToString").
+api_none(csharp, "BsonSymbolSerializer", "").
+api_none(csharp, "BsonSymbolSerializer", "GetHashCode").
+api_none(csharp, "BsonSymbolTable", "Lookup").
+api_none(csharp, "BsonTimeOnlyOptionsAttribute", "").
+api_none(csharp, "BsonTimeSpanOptionsAttribute", "").
+api_none(csharp, "BsonTimestamp", "").
+api_none(csharp, "BsonTimestamp", "Clone").
+api_none(csharp, "BsonTimestamp", "DeepClone").
+api_none(csharp, "BsonTimestamp", "GetHashCode").
+api_none(csharp, "BsonTimestamp", "ToBoolean").
+api_none(csharp, "BsonTimestampSerializer", "").
+api_none(csharp, "BsonTimestampSerializer", "GetHashCode").
+api_none(csharp, "BsonTrie", "").
+api_none(csharp, "BsonTrieNode", "GetChild").
+api_none(csharp, "BsonTypeExtensions", "ToServerString").
+api_none(csharp, "BsonTypeMapper", "RegisterCustomTypeMapper").
+api_none(csharp, "BsonTypeMapperOptions", "").
+api_none(csharp, "BsonTypeMapperOptions", "Clone").
+api_none(csharp, "BsonTypeMapperOptions", "Freeze").
+api_none(csharp, "BsonUndefined", "Clone").
+api_none(csharp, "BsonUndefined", "CompareTo").
+api_none(csharp, "BsonUndefined", "DeepClone").
+api_none(csharp, "BsonUndefined", "GetHashCode").
+api_none(csharp, "BsonUndefined", "ToBoolean").
+api_none(csharp, "BsonUndefined", "ToString").
+api_none(csharp, "BsonUndefinedSerializer", "").
+api_none(csharp, "BsonUndefinedSerializer", "GetHashCode").
+api_none(csharp, "BsonUtils", "ParseHexString").
+api_none(csharp, "BsonUtils", "ToDateTimeFromMillisecondsSinceEpoch").
+api_none(csharp, "BsonUtils", "ToHexChar").
+api_none(csharp, "BsonUtils", "ToHexString").
+api_none(csharp, "BsonUtils", "TryParseHexString").
+api_none(csharp, "BsonValue", "Clone").
+api_none(csharp, "BsonValue", "DeepClone").
+api_none(csharp, "BsonValue", "ToBoolean").
+api_none(csharp, "BsonValueCSharpNullArrayAndDocumentSerializer", "").
+api_none(csharp, "BsonValueCSharpNullArrayAndDocumentSerializer", "GetHashCode").
+api_none(csharp, "BsonValueCSharpNullArrayAndDocumentSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "BsonValueCSharpNullArrayAndDocumentSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "BsonValueCSharpNullArraySerializer", "").
+api_none(csharp, "BsonValueCSharpNullArraySerializer", "GetHashCode").
+api_none(csharp, "BsonValueCSharpNullArraySerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "BsonValueCSharpNullDocumentSerializer", "").
+api_none(csharp, "BsonValueCSharpNullDocumentSerializer", "GetHashCode").
+api_none(csharp, "BsonValueCSharpNullDocumentSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "BsonValueCSharpNullSerializer", "").
+api_none(csharp, "BsonValueCSharpNullSerializer", "GetHashCode").
+api_none(csharp, "BsonValueSerializer", "").
+api_none(csharp, "BsonValueSerializer", "GetHashCode").
+api_none(csharp, "BsonValueSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "BsonValueSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "BsonValueSerializerBase", "GetHashCode").
+api_none(csharp, "BsonWriter", "Dispose").
+api_none(csharp, "BsonWriter", "PopElementNameValidator").
+api_none(csharp, "BsonWriter", "PopSettings").
+api_none(csharp, "BsonWriter", "PushElementNameValidator").
+api_none(csharp, "BsonWriter", "WriteEndArray").
+api_none(csharp, "BsonWriter", "WriteEndDocument").
+api_none(csharp, "BsonWriterSettings", "Freeze").
+api_none(csharp, "ByteArrayBuffer", "").
+api_none(csharp, "ByteArrayChunk", "").
+api_none(csharp, "ByteArraySerializer", "").
+api_none(csharp, "ByteArraySerializer", "GetHashCode").
+api_none(csharp, "ByteArraySerializer", "WithRepresentation").
+api_none(csharp, "ByteBufferSlice", "").
+api_none(csharp, "ByteBufferSlice", "EnsureCapacity").
+api_none(csharp, "ByteBufferSlice", "SetByte").
+api_none(csharp, "ByteBufferSlice", "SetBytes").
+api_none(csharp, "ByteBufferStream", "").
+api_none(csharp, "ByteBufferStream", "Flush").
+api_none(csharp, "ByteBufferStream", "Seek").
+api_none(csharp, "ByteSerializer", "").
+api_none(csharp, "ByteSerializer", "GetHashCode").
+api_none(csharp, "ByteSerializer", "WithRepresentation").
+api_none(csharp, "CamelCaseElementNameConvention", "").
+api_none(csharp, "CamelCaseElementNameConvention", "Apply").
+api_none(csharp, "CharSerializer", "").
+api_none(csharp, "CharSerializer", "GetHashCode").
+api_none(csharp, "CharSerializer", "WithRepresentation").
+api_none(csharp, "ClassSerializerBase", "").
+api_none(csharp, "ClassSerializerBase", "GetHashCode").
+api_none(csharp, "CombGuidGenerator", "").
+api_none(csharp, "CombGuidGenerator", "IsEmpty").
+api_none(csharp, "CombGuidGenerator", "NewCombGuid").
+api_none(csharp, "ConventionPack", "").
+api_none(csharp, "ConventionPack", "Add").
+api_none(csharp, "ConventionPack", "AddClassMapConvention").
+api_none(csharp, "ConventionPack", "AddMemberMapConvention").
+api_none(csharp, "ConventionPack", "AddPostProcessingConvention").
+api_none(csharp, "ConventionPack", "AddRange").
+api_none(csharp, "ConventionPack", "Append").
+api_none(csharp, "ConventionPack", "GetEnumerator").
+api_none(csharp, "ConventionPack", "InsertAfter").
+api_none(csharp, "ConventionPack", "InsertBefore").
+api_none(csharp, "ConventionPack", "Remove").
+api_none(csharp, "ConventionRegistry", "Lookup").
+api_none(csharp, "ConventionRegistry", "Register").
+api_none(csharp, "ConventionRegistry", "Remove").
+api_none(csharp, "ConventionRunner", "").
+api_none(csharp, "CreatorMapDelegateCompiler", "").
+api_none(csharp, "CultureInfoSerializer", "GetHashCode").
+api_none(csharp, "DateOnlySerializer", "GetHashCode").
+api_none(csharp, "DateTimeJsonToken", "").
+api_none(csharp, "DateTimeOffsetSerializer", "GetHashCode").
+api_none(csharp, "DateTimeSerializer", "").
+api_none(csharp, "DateTimeSerializer", "GetHashCode").
+api_none(csharp, "Decimal128", "GetExponent").
+api_none(csharp, "Decimal128", "GetHashCode").
+api_none(csharp, "Decimal128", "GetIEEEHighBits").
+api_none(csharp, "Decimal128", "GetIEEELowBits").
+api_none(csharp, "Decimal128", "GetSignificandHighBits").
+api_none(csharp, "Decimal128", "GetSignificandLowBits").
+api_none(csharp, "Decimal128", "IsInfinity").
+api_none(csharp, "Decimal128", "IsNaN").
+api_none(csharp, "Decimal128", "IsNegative").
+api_none(csharp, "Decimal128", "IsNegativeInfinity").
+api_none(csharp, "Decimal128", "IsPositiveInfinity").
+api_none(csharp, "Decimal128", "IsQNaN").
+api_none(csharp, "Decimal128", "IsSNaN").
+api_none(csharp, "Decimal128Serializer", "").
+api_none(csharp, "Decimal128Serializer", "GetHashCode").
+api_none(csharp, "Decimal128Serializer", "WithConverter").
+api_none(csharp, "Decimal128Serializer", "WithRepresentation").
+api_none(csharp, "DecimalSerializer", "").
+api_none(csharp, "DecimalSerializer", "GetHashCode").
+api_none(csharp, "DecimalSerializer", "WithConverter").
+api_none(csharp, "DecimalSerializer", "WithRepresentation").
+api_none(csharp, "DelegateClassMapConvention", "").
+api_none(csharp, "DelegateClassMapConvention", "Apply").
+api_none(csharp, "DelegateMemberMapConvention", "").
+api_none(csharp, "DelegateMemberMapConvention", "Apply").
+api_none(csharp, "DelegatePostProcessingConvention", "").
+api_none(csharp, "DelegatePostProcessingConvention", "PostProcess").
+api_none(csharp, "DictionaryInterfaceImplementerSerializer", "").
+api_none(csharp, "DictionaryInterfaceImplementerSerializer", "GetHashCode").
+api_none(csharp, "DictionaryInterfaceImplementerSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "DictionaryInterfaceImplementerSerializer", "WithDictionaryRepresentation").
+api_none(csharp, "DictionaryInterfaceImplementerSerializer", "WithKeySerializer").
+api_none(csharp, "DictionaryInterfaceImplementerSerializer", "WithValueSerializer").
+api_none(csharp, "DictionarySerializerBase", "GetHashCode").
+api_none(csharp, "DictionarySerializerBase", "TryGetMemberSerializationInfo").
+api_none(csharp, "DiscriminatedInterfaceSerializationProvider", "").
+api_none(csharp, "DiscriminatedInterfaceSerializer", "GetHashCode").
+api_none(csharp, "DiscriminatedWrapperSerializer", "GetHashCode").
+api_none(csharp, "DoubleJsonToken", "").
+api_none(csharp, "DoubleSerializer", "").
+api_none(csharp, "DoubleSerializer", "GetHashCode").
+api_none(csharp, "DoubleSerializer", "WithConverter").
+api_none(csharp, "DoubleSerializer", "WithRepresentation").
+api_none(csharp, "DowncastingSerializer", "").
+api_none(csharp, "DowncastingSerializer", "Create").
+api_none(csharp, "DowncastingSerializer", "GetHashCode").
+api_none(csharp, "DuplicateBsonMemberMapAttributeException", "").
+api_none(csharp, "DynamicDocumentBaseSerializer", "GetHashCode").
+api_none(csharp, "ElementAppendingSerializer", "").
+api_none(csharp, "ElementAppendingSerializer", "Deserialize").
+api_none(csharp, "ElementAppendingSerializer", "GetHashCode").
+api_none(csharp, "EnumRepresentationConvention", "").
+api_none(csharp, "EnumSerializer", "Create").
+api_none(csharp, "EnumSerializer", "GetHashCode").
+api_none(csharp, "EnumerableInterfaceImplementerSerializer", "").
+api_none(csharp, "EnumerableInterfaceImplementerSerializer", "GetHashCode").
+api_none(csharp, "EnumerableInterfaceImplementerSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "EnumerableInterfaceImplementerSerializer", "WithItemSerializer").
+api_none(csharp, "EnumerableInterfaceImplementerSerializerBase", "").
+api_none(csharp, "EnumerableInterfaceImplementerSerializerBase", "GetHashCode").
+api_none(csharp, "EnumerableInterfaceImplementerSerializerBase", "TryGetItemSerializationInfo").
+api_none(csharp, "EnumerableSerializerBase", "GetHashCode").
+api_none(csharp, "EnumerableSerializerBase", "TryGetItemSerializationInfo").
+api_none(csharp, "ExpandoObjectSerializer", "GetHashCode").
+api_none(csharp, "GuidConverter", "GetSubType").
+api_none(csharp, "GuidConverter", "ToBytes").
+api_none(csharp, "GuidGenerator", "").
+api_none(csharp, "GuidGenerator", "IsEmpty").
+api_none(csharp, "GuidSerializer", "").
+api_none(csharp, "GuidSerializer", "GetHashCode").
+api_none(csharp, "GuidSerializer", "WithGuidRepresentation").
+api_none(csharp, "GuidSerializer", "WithRepresentation").
+api_none(csharp, "HalfSerializer", "").
+api_none(csharp, "HalfSerializer", "GetHashCode").
+api_none(csharp, "HalfSerializer", "WithRepresentation").
+api_none(csharp, "HierarchicalDiscriminatorConvention", "").
+api_none(csharp, "HierarchicalDiscriminatorConvention", "GetHashCode").
+api_none(csharp, "IEnumerableDeserializingAsCollectionSerializer", "").
+api_none(csharp, "IEnumerableDeserializingAsCollectionSerializer", "GetHashCode").
+api_none(csharp, "IEnumerableDeserializingAsCollectionSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "IEnumerableDeserializingAsCollectionSerializer", "WithItemSerializer").
+api_none(csharp, "IOrderedEnumerableSerializer", "").
+api_none(csharp, "IOrderedEnumerableSerializer", "Create").
+api_none(csharp, "IOrderedEnumerableSerializer", "GetHashCode").
+api_none(csharp, "IOrderedEnumerableSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "IPAddressSerializer", "").
+api_none(csharp, "IPAddressSerializer", "GetHashCode").
+api_none(csharp, "IPEndPointSerializer", "").
+api_none(csharp, "IPEndPointSerializer", "GetHashCode").
+api_none(csharp, "IgnoreExtraElementsConvention", "").
+api_none(csharp, "IgnoreExtraElementsConvention", "Apply").
+api_none(csharp, "IgnoreIfDefaultConvention", "").
+api_none(csharp, "IgnoreIfDefaultConvention", "Apply").
+api_none(csharp, "IgnoreIfNullConvention", "").
+api_none(csharp, "IgnoreIfNullConvention", "Apply").
+api_none(csharp, "ImmutableArraySerializer", "").
+api_none(csharp, "ImmutableArraySerializer", "GetHashCode").
+api_none(csharp, "ImmutableArraySerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ImmutableDictionarySerializer", "").
+api_none(csharp, "ImmutableDictionarySerializer", "GetHashCode").
+api_none(csharp, "ImmutableDictionarySerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "ImmutableDictionarySerializer", "WithDictionaryRepresentation").
+api_none(csharp, "ImmutableDictionarySerializer", "WithKeySerializer").
+api_none(csharp, "ImmutableDictionarySerializer", "WithValueSerializer").
+api_none(csharp, "ImmutableHashSetSerializer", "").
+api_none(csharp, "ImmutableHashSetSerializer", "GetHashCode").
+api_none(csharp, "ImmutableHashSetSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ImmutableListSerializer", "").
+api_none(csharp, "ImmutableListSerializer", "GetHashCode").
+api_none(csharp, "ImmutableListSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ImmutableQueueSerializer", "").
+api_none(csharp, "ImmutableQueueSerializer", "GetHashCode").
+api_none(csharp, "ImmutableQueueSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ImmutableSortedDictionarySerializer", "").
+api_none(csharp, "ImmutableSortedDictionarySerializer", "GetHashCode").
+api_none(csharp, "ImmutableSortedDictionarySerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "ImmutableSortedDictionarySerializer", "WithDictionaryRepresentation").
+api_none(csharp, "ImmutableSortedDictionarySerializer", "WithKeySerializer").
+api_none(csharp, "ImmutableSortedDictionarySerializer", "WithValueSerializer").
+api_none(csharp, "ImmutableSortedSetSerializer", "").
+api_none(csharp, "ImmutableSortedSetSerializer", "GetHashCode").
+api_none(csharp, "ImmutableSortedSetSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ImmutableStackSerializer", "").
+api_none(csharp, "ImmutableStackSerializer", "GetHashCode").
+api_none(csharp, "ImmutableStackSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ImmutableTypeClassMapConvention", "").
+api_none(csharp, "ImpliedImplementationInterfaceSerializer", "GetHashCode").
+api_none(csharp, "InputBufferChunkSource", "").
+api_none(csharp, "InputBufferChunkSource", "Dispose").
+api_none(csharp, "Int16Serializer", "").
+api_none(csharp, "Int16Serializer", "GetHashCode").
+api_none(csharp, "Int16Serializer", "WithConverter").
+api_none(csharp, "Int16Serializer", "WithRepresentation").
+api_none(csharp, "Int32JsonToken", "").
+api_none(csharp, "Int32Serializer", "").
+api_none(csharp, "Int32Serializer", "GetHashCode").
+api_none(csharp, "Int32Serializer", "WithConverter").
+api_none(csharp, "Int32Serializer", "WithRepresentation").
+api_none(csharp, "Int64JsonToken", "").
+api_none(csharp, "Int64Serializer", "").
+api_none(csharp, "Int64Serializer", "GetHashCode").
+api_none(csharp, "Int64Serializer", "WithConverter").
+api_none(csharp, "Int64Serializer", "WithRepresentation").
+api_none(csharp, "ItemContainerAsBinaryVectorSerializer", "GetHashCode").
+api_none(csharp, "JsonConvert", "ToBoolean").
+api_none(csharp, "JsonReader", "").
+api_none(csharp, "JsonReader", "Close").
+api_none(csharp, "JsonReader", "GetBookmark").
+api_none(csharp, "JsonReader", "PopSettings").
+api_none(csharp, "JsonReaderSettings", "").
+api_none(csharp, "JsonReaderSettings", "Clone").
+api_none(csharp, "JsonReaderSettings", "Freeze").
+api_none(csharp, "JsonToken", "").
+api_none(csharp, "JsonWriter", "").
+api_none(csharp, "JsonWriter", "PopElementNameValidator").
+api_none(csharp, "JsonWriter", "PopSettings").
+api_none(csharp, "JsonWriter", "PushElementNameValidator").
+api_none(csharp, "JsonWriterSettings", "").
+api_none(csharp, "JsonWriterSettings", "Clone").
+api_none(csharp, "JsonWriterSettings", "Freeze").
+api_none(csharp, "KeyValuePairSerializer", "Create").
+api_none(csharp, "KeyValuePairSerializer", "GetHashCode").
+api_none(csharp, "KeyValuePairSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "LazyBsonArray", "").
+api_none(csharp, "LazyBsonArray", "ToBoolean").
+api_none(csharp, "LazyBsonArraySerializer", "").
+api_none(csharp, "LazyBsonArraySerializer", "GetHashCode").
+api_none(csharp, "LazyBsonDocument", "").
+api_none(csharp, "LazyBsonDocument", "IndexOfName").
+api_none(csharp, "LazyBsonDocument", "ToBoolean").
+api_none(csharp, "LazyBsonDocumentSerializer", "").
+api_none(csharp, "LazyBsonDocumentSerializer", "GetHashCode").
+api_none(csharp, "LookupIdGeneratorConvention", "").
+api_none(csharp, "MaterializedOnDemandBsonArray", "ToBoolean").
+api_none(csharp, "MaterializedOnDemandBsonDocument", "IndexOfName").
+api_none(csharp, "MaterializedOnDemandBsonDocument", "ToBoolean").
+api_none(csharp, "MemberDefaultValueConvention", "").
+api_none(csharp, "MemberDefaultValueConvention", "Apply").
+api_none(csharp, "MemberNameElementNameConvention", "").
+api_none(csharp, "MemberNameElementNameConvention", "Apply").
+api_none(csharp, "MemoryAsBinaryVectorSerializer", "").
+api_none(csharp, "MemoryAsBinaryVectorSerializer", "GetHashCode").
+api_none(csharp, "MemorySerializer", "").
+api_none(csharp, "MemorySerializer", "GetHashCode").
+api_none(csharp, "MemorySerializer", "WithRepresentation").
+api_none(csharp, "MemorySerializerBase", "GetHashCode").
+api_none(csharp, "MultiChunkBuffer", "").
+api_none(csharp, "NamedExtraElementsMemberConvention", "").
+api_none(csharp, "NamedIdMemberConvention", "").
+api_none(csharp, "NamedParameterCreatorMapConvention", "").
+api_none(csharp, "NamedParameterCreatorMapConvention", "Apply").
+api_none(csharp, "NoIdMemberConvention", "").
+api_none(csharp, "NoIdMemberConvention", "PostProcess").
+api_none(csharp, "NoOpElementNameValidator", "").
+api_none(csharp, "NoOpElementNameValidator", "GetValidatorForChildContent").
+api_none(csharp, "NoOpElementNameValidator", "IsValidElementName").
+api_none(csharp, "NullIdChecker", "").
+api_none(csharp, "NullIdChecker", "GenerateId").
+api_none(csharp, "NullIdChecker", "IsEmpty").
+api_none(csharp, "NullableSerializer", "Create").
+api_none(csharp, "NullableSerializer", "GetHashCode").
+api_none(csharp, "ObjectDiscriminatorConvention", "").
+api_none(csharp, "ObjectDiscriminatorConvention", "GetHashCode").
+api_none(csharp, "ObjectId", "").
+api_none(csharp, "ObjectId", "CompareTo").
+api_none(csharp, "ObjectId", "Equals").
+api_none(csharp, "ObjectId", "GetHashCode").
+api_none(csharp, "ObjectId", "Parse").
+api_none(csharp, "ObjectId", "ToByteArray").
+api_none(csharp, "ObjectId", "ToByteSpan").
+api_none(csharp, "ObjectId", "ToCharSpan").
+api_none(csharp, "ObjectId", "TryParse").
+api_none(csharp, "ObjectIdGenerator", "").
+api_none(csharp, "ObjectIdGenerator", "IsEmpty").
+api_none(csharp, "ObjectIdJsonToken", "").
+api_none(csharp, "ObjectIdSerializer", "").
+api_none(csharp, "ObjectIdSerializer", "GetHashCode").
+api_none(csharp, "ObjectIdSerializer", "WithRepresentation").
+api_none(csharp, "ObjectSerializer", "GetHashCode").
+api_none(csharp, "OutputBufferChunkSource", "").
+api_none(csharp, "OutputBufferChunkSource", "Dispose").
+api_none(csharp, "PartiallyRawBsonDocumentSerializer", "").
+api_none(csharp, "PartiallyRawBsonDocumentSerializer", "GetHashCode").
+api_none(csharp, "ProjectingDeserializer", "").
+api_none(csharp, "ProjectingDeserializer", "GetHashCode").
+api_none(csharp, "QueueSerializer", "").
+api_none(csharp, "QueueSerializer", "GetHashCode").
+api_none(csharp, "QueueSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "QueueSerializer", "WithItemSerializer").
+api_none(csharp, "RawBsonArray", "").
+api_none(csharp, "RawBsonArray", "Add").
+api_none(csharp, "RawBsonArray", "AddRange").
+api_none(csharp, "RawBsonArray", "Clear").
+api_none(csharp, "RawBsonArray", "Equals").
+api_none(csharp, "RawBsonArray", "Insert").
+api_none(csharp, "RawBsonArray", "Remove").
+api_none(csharp, "RawBsonArray", "RemoveAt").
+api_none(csharp, "RawBsonArray", "ToBoolean").
+api_none(csharp, "RawBsonArraySerializer", "").
+api_none(csharp, "RawBsonArraySerializer", "GetHashCode").
+api_none(csharp, "RawBsonDocument", "").
+api_none(csharp, "RawBsonDocument", "Add").
+api_none(csharp, "RawBsonDocument", "AddRange").
+api_none(csharp, "RawBsonDocument", "Clear").
+api_none(csharp, "RawBsonDocument", "Equals").
+api_none(csharp, "RawBsonDocument", "IndexOfName").
+api_none(csharp, "RawBsonDocument", "InsertAt").
+api_none(csharp, "RawBsonDocument", "Merge").
+api_none(csharp, "RawBsonDocument", "Remove").
+api_none(csharp, "RawBsonDocument", "RemoveAt").
+api_none(csharp, "RawBsonDocument", "RemoveElement").
+api_none(csharp, "RawBsonDocument", "Set").
+api_none(csharp, "RawBsonDocument", "SetElement").
+api_none(csharp, "RawBsonDocument", "ToBoolean").
+api_none(csharp, "RawBsonDocumentSerializer", "").
+api_none(csharp, "RawBsonDocumentSerializer", "GetHashCode").
+api_none(csharp, "RawBsonDocumentSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "ReadOnlyCollectionSerializer", "").
+api_none(csharp, "ReadOnlyCollectionSerializer", "GetHashCode").
+api_none(csharp, "ReadOnlyCollectionSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ReadOnlyCollectionSerializer", "WithItemSerializer").
+api_none(csharp, "ReadOnlyCollectionSubclassSerializer", "").
+api_none(csharp, "ReadOnlyCollectionSubclassSerializer", "GetHashCode").
+api_none(csharp, "ReadOnlyCollectionSubclassSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "ReadOnlyDictionaryInterfaceImplementerSerializer", "").
+api_none(csharp, "ReadOnlyDictionaryInterfaceImplementerSerializer", "GetHashCode").
+api_none(csharp, "ReadOnlyDictionaryInterfaceImplementerSerializer", "TryGetMemberSerializationInfo").
+api_none(csharp, "ReadOnlyDictionaryInterfaceImplementerSerializer", "WithDictionaryRepresentation").
+api_none(csharp, "ReadOnlyDictionaryInterfaceImplementerSerializer", "WithKeySerializer").
+api_none(csharp, "ReadOnlyDictionaryInterfaceImplementerSerializer", "WithValueSerializer").
+api_none(csharp, "ReadOnlyMemoryAsBinaryVectorSerializer", "").
+api_none(csharp, "ReadOnlyMemoryAsBinaryVectorSerializer", "GetHashCode").
+api_none(csharp, "ReadWriteMemberFinderConvention", "").
+api_none(csharp, "ReadonlyMemorySerializer", "").
+api_none(csharp, "ReadonlyMemorySerializer", "GetHashCode").
+api_none(csharp, "ReadonlyMemorySerializer", "WithRepresentation").
+api_none(csharp, "RegexSerializer", "").
+api_none(csharp, "RegexSerializer", "GetHashCode").
+api_none(csharp, "RegexSerializer", "WithRepresentation").
+api_none(csharp, "RegularExpressionJsonToken", "").
+api_none(csharp, "RepresentationConverter", "").
+api_none(csharp, "RepresentationConverter", "GetHashCode").
+api_none(csharp, "RepresentationConverter", "ToDecimal").
+api_none(csharp, "RepresentationConverter", "ToDecimal128").
+api_none(csharp, "RepresentationConverter", "ToDouble").
+api_none(csharp, "RepresentationConverter", "ToHalf").
+api_none(csharp, "RepresentationConverter", "ToInt16").
+api_none(csharp, "RepresentationConverter", "ToInt32").
+api_none(csharp, "RepresentationConverter", "ToInt64").
+api_none(csharp, "RepresentationConverter", "ToSingle").
+api_none(csharp, "RepresentationConverter", "ToUInt16").
+api_none(csharp, "RepresentationConverter", "ToUInt32").
+api_none(csharp, "RepresentationConverter", "ToUInt64").
+api_none(csharp, "ResetClassMapConvention", "").
+api_none(csharp, "ResetMemberMapsConvention", "").
+api_none(csharp, "SByteSerializer", "").
+api_none(csharp, "SByteSerializer", "GetHashCode").
+api_none(csharp, "SByteSerializer", "WithRepresentation").
+api_none(csharp, "ScalarDiscriminatorConvention", "").
+api_none(csharp, "ScalarDiscriminatorConvention", "GetHashCode").
+api_none(csharp, "SealedClassSerializerBase", "").
+api_none(csharp, "SealedClassSerializerBase", "GetHashCode").
+api_none(csharp, "SerializeAsNominalTypeSerializer", "GetHashCode").
+api_none(csharp, "SerializerBase", "").
+api_none(csharp, "SerializerBase", "GetHashCode").
+api_none(csharp, "SingleChunkBuffer", "").
+api_none(csharp, "SingleSerializer", "").
+api_none(csharp, "SingleSerializer", "GetHashCode").
+api_none(csharp, "SingleSerializer", "WithConverter").
+api_none(csharp, "SingleSerializer", "WithRepresentation").
+api_none(csharp, "StackSerializer", "").
+api_none(csharp, "StackSerializer", "GetHashCode").
+api_none(csharp, "StackSerializer", "TryGetItemSerializationInfo").
+api_none(csharp, "StackSerializer", "WithItemSerializer").
+api_none(csharp, "StandardDiscriminatorConvention", "GetHashCode").
+api_none(csharp, "StringIdStoredAsObjectIdConvention", "").
+api_none(csharp, "StringJsonToken", "").
+api_none(csharp, "StringObjectIdGenerator", "").
+api_none(csharp, "StringObjectIdGenerator", "IsEmpty").
+api_none(csharp, "StringObjectIdIdGeneratorConvention", "").
+api_none(csharp, "StringSerializer", "").
+api_none(csharp, "StringSerializer", "GetHashCode").
+api_none(csharp, "StringSerializer", "WithRepresentation").
+api_none(csharp, "StructSerializerBase", "").
+api_none(csharp, "StructSerializerBase", "GetHashCode").
+api_none(csharp, "ThreeDimensionalArraySerializer", "GetHashCode").
+api_none(csharp, "TimeOnlySerializer", "GetHashCode").
+api_none(csharp, "TimeSpanSerializer", "").
+api_none(csharp, "TimeSpanSerializer", "GetHashCode").
+api_none(csharp, "TimeSpanSerializer", "WithRepresentation").
+api_none(csharp, "TrieNameDecoder", "").
+api_none(csharp, "TruncationException", "").
+api_none(csharp, "TupleSerializer", "GetHashCode").
+api_none(csharp, "TupleSerializer", "GetItemSerializer").
+api_none(csharp, "TwoDimensionalArraySerializer", "GetHashCode").
+api_none(csharp, "TypeNameDiscriminator", "GetActualType").
+api_none(csharp, "UInt16Serializer", "").
+api_none(csharp, "UInt16Serializer", "GetHashCode").
+api_none(csharp, "UInt16Serializer", "WithConverter").
+api_none(csharp, "UInt16Serializer", "WithRepresentation").
+api_none(csharp, "UInt32Serializer", "").
+api_none(csharp, "UInt32Serializer", "GetHashCode").
+api_none(csharp, "UInt32Serializer", "WithConverter").
+api_none(csharp, "UInt32Serializer", "WithRepresentation").
+api_none(csharp, "UInt64Serializer", "").
+api_none(csharp, "UInt64Serializer", "GetHashCode").
+api_none(csharp, "UInt64Serializer", "WithConverter").
+api_none(csharp, "UInt64Serializer", "WithRepresentation").
+api_none(csharp, "UndiscriminatedActualTypeSerializer", "").
+api_none(csharp, "UndiscriminatedActualTypeSerializer", "GetHashCode").
+api_none(csharp, "UriSerializer", "").
+api_none(csharp, "UriSerializer", "GetHashCode").
+api_none(csharp, "Utf8Helper", "DecodeUtf8String").
+api_none(csharp, "Utf8NameDecoder", "").
+api_none(csharp, "Utf8NameDecoder", "Inform").
+api_none(csharp, "ValueTupleSerializer", "GetHashCode").
+api_none(csharp, "ValueTupleSerializer", "GetItemSerializer").
+api_none(csharp, "VersionSerializer", "GetHashCode").
+api_none(csharp, "WrappingBsonWriter", "").
+api_none(csharp, "ZeroIdChecker", "").
+api_none(csharp, "ZeroIdChecker", "GenerateId").

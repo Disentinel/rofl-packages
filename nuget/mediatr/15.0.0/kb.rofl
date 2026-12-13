@@ -1,0 +1,94 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read mediatr 15.0.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "mediatr", "15.0.0", "https://github.com/LuckyPennySoftware/MediatR 1fad4c7a35c8dd4e733a0f8d43e28eddc1aa5f5b nuspec src/MediatR/MediatR.csproj", 47, 22, 20261213).
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR", "Mediator").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR", "NotificationHandler").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR", "NotificationHandlerExecutor").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Entities", "OpenBehavior").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/NotificationPublishers", "ForeachAwaitPublisher").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/NotificationPublishers", "TaskWhenAllPublisher").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Pipeline", "RequestExceptionActionProcessorBehavior").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Pipeline", "RequestExceptionHandlerState").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Pipeline", "RequestExceptionProcessorBehavior").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Pipeline", "RequestPostProcessorBehavior").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Pipeline", "RequestPreProcessorBehavior").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Registration", "ServiceRegistrar").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Wrappers", "NotificationHandlerWrapper").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Wrappers", "NotificationHandlerWrapperImpl").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Wrappers", "RequestHandlerBase").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Wrappers", "RequestHandlerWrapper").
+pkg_type(nuget, "mediatr", "15.0.0", "MediatR/Wrappers", "RequestHandlerWrapperImpl").
+pkg_type(nuget, "mediatr", "15.0.0", "Microsoft/Extensions/DependencyInjection", "MediatRServiceCollectionExtensions").
+pkg_type(nuget, "mediatr", "15.0.0", "Microsoft/Extensions/DependencyInjection", "MediatRServiceConfiguration").
+pkg_depends(nuget, "mediatr", "15.0.0", "mediatr.contracts").
+pkg_depends(nuget, "mediatr", "15.0.0", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "mediatr", "15.0.0", "microsoft.extensions.dependencyinjection.abstractions").
+pkg_depends(nuget, "mediatr", "15.0.0", "microsoft.extensions.logging.abstractions").
+pkg_depends(nuget, "mediatr", "15.0.0", "microsoft.identitymodel.jsonwebtokens").
+pkg_open_at(nuget, "mediatr", "15.0.0", "Action", "Invoke", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "ConcurrentDictionary", "GetOrAdd", 2).
+pkg_open_at(nuget, "mediatr", "15.0.0", "IRequest", "GetType", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "IServiceCollection", "AddTransient", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "IServiceCollection", "TryAdd", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "IServiceCollection", "TryAddEnumerable", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "IServiceCollection", "TryAddSingleton", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "IStreamRequest", "GetType", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "ServiceDescriptor", "", 9).
+pkg_open_at(nuget, "mediatr", "15.0.0", "a", "GetLoadableDefinedTypes", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "g", "First", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "handler", "HandlerCallback", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "i", "GetGenericTypeDefinition", 6).
+pkg_open_at(nuget, "mediatr", "15.0.0", "object", "GetType", 2).
+pkg_open_at(nuget, "mediatr", "15.0.0", "requestType", "GetInterfaces", 2).
+pkg_open_at(nuget, "mediatr", "15.0.0", "requestType.GetInterfaces", "FirstOrDefault", 2).
+pkg_open_at(nuget, "mediatr", "15.0.0", "x", "GetType", 1).
+pkg_open_at(nuget, "mediatr", "15.0.0", "x", "Handle", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Mediator.cs:118", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Mediator.cs:177", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Mediator.cs:204", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Mediator.cs:64", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Mediator.cs:82", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Pipeline/RequestPostProcessorBehavior.cs:26", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Pipeline/RequestPreProcessorBehavior.cs:24", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:778", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:779", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:784", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:786", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:790", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:795", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:797", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:82", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:83", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Wrappers/NotificationHandlerWrapper.cs:24", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Wrappers/RequestHandlerWrapper.cs:40", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Wrappers/RequestHandlerWrapper.cs:44", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Wrappers/RequestHandlerWrapper.cs:66", 1).
+pkg_unplaced_at(nuget, "mediatr", "15.0.0", "src/MediatR/Wrappers/RequestHandlerWrapper.cs:70", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Entities/OpenBehavior.cs:OpenBehavior.ValidatePipelineBehaviorType", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Mediator.cs:Mediator.PublishNotification", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/MicrosoftExtensionsDI/MediatRServiceCollectionExtensions.cs:MediatRServiceCollectionExtensions.AddMediatR", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/MicrosoftExtensionsDI/MediatRServiceCollectionExtensions.cs:MediatRServiceCollectionExtensions.CheckLicense", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/MicrosoftExtensionsDI/MediatrServiceConfiguration.cs:MediatRServiceConfiguration.AddBehavior", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/MicrosoftExtensionsDI/MediatrServiceConfiguration.cs:MediatRServiceConfiguration.AddOpenBehavior", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/MicrosoftExtensionsDI/MediatrServiceConfiguration.cs:MediatRServiceConfiguration.AddRequestPostProcessor", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/MicrosoftExtensionsDI/MediatrServiceConfiguration.cs:MediatRServiceConfiguration.AddRequestPreProcessor", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/MicrosoftExtensionsDI/MediatrServiceConfiguration.cs:MediatRServiceConfiguration.AddStreamBehavior", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Pipeline/RequestExceptionActionProcessorBehavior.cs:RequestExceptionActionProcessorBehavior.GetActionsForException", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Pipeline/RequestExceptionProcessorBehavior.cs:RequestExceptionProcessorBehavior.GetHandlersForException", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.AddMediatRClasses", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.AddMediatRClassesWithTimeout", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.AddRequiredServices", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.ConnectImplementationsToTypesClosing", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.FindInterfacesThatClose", 4).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.FindRequestTypes", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.RegisterBehaviorIfImplementationsExist", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.RegisterOpenGenericServices", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Registration/ServiceRegistrar.cs:ServiceRegistrar.TakeOpenRegistrationsRequiringExplicitClosing", 1).
+pkg_via(nuget, "mediatr", "15.0.0", "src/MediatR/Wrappers/RequestHandlerWrapper.cs:RequestHandlerWrapperImpl.Handle", 1).

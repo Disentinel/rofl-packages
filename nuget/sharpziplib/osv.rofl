@@ -1,0 +1,18 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "sharpziplib", "1.4.2", 4, 20261213).
+advisory(nuget, "sharpziplib", "GHSA-2x7h-96h5-rq84", moderate, "Path Traversal in SharpZipLib").
+advisory_alias("GHSA-2x7h-96h5-rq84", "CVE-2021-32841").
+advisory_range("GHSA-2x7h-96h5-rq84", "sharpziplib", "1.3.0", "1.3.3").
+advisory(nuget, "sharpziplib", "GHSA-cqj4-m2pc-v9m5", moderate, "Improper Limitation of a Pathname to a Restricted Directory in SharpZipLib").
+advisory_alias("GHSA-cqj4-m2pc-v9m5", "CVE-2018-1002208").
+advisory_alias("GHSA-cqj4-m2pc-v9m5", "SNYK-DOTNET-SHARPZIPLIB-60247").
+advisory_range("GHSA-cqj4-m2pc-v9m5", "sharpziplib", "0", "1.0.0-rc1").
+advisory(nuget, "sharpziplib", "GHSA-m22m-h4rf-pwq3", high, "Path Traversal in SharpZipLib").
+advisory_alias("GHSA-m22m-h4rf-pwq3", "CVE-2021-32840").
+advisory_range("GHSA-m22m-h4rf-pwq3", "sharpziplib", "0", "1.3.3").
+advisory(nuget, "sharpziplib", "GHSA-mm6g-mmq6-53ff", moderate, "Path Traversal in SharpZipLib").
+advisory_alias("GHSA-mm6g-mmq6-53ff", "CVE-2021-32842").
+advisory_range("GHSA-mm6g-mmq6-53ff", "sharpziplib", "1.0.0", "1.3.3").

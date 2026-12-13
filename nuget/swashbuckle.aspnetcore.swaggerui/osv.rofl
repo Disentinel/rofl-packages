@@ -1,0 +1,7 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", 1, 20261213).
+advisory(nuget, "swashbuckle.aspnetcore.swaggerui", "GHSA-qrmm-w75w-3wpx", moderate, "Server side request forgery in SwaggerUI").
+advisory_range("GHSA-qrmm-w75w-3wpx", "swashbuckle.aspnetcore.swaggerui", "0", "6.3.0").

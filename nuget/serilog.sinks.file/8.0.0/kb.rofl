@@ -1,0 +1,31 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read serilog.sinks.file 8.0.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "serilog.sinks.file", "8.0.0", "https://github.com/serilog/serilog 4591c03ab076027498ce064ed89b549e9979f0a6 nuspec src/Serilog.Sinks.File/Serilog.Sinks.File.csproj", 16, 8, 20261213).
+pkg_type(nuget, "serilog.sinks.file", "8.0.0", "Serilog", "FileLoggerConfigurationExtensions").
+pkg_type(nuget, "serilog.sinks.file", "8.0.0", "Serilog/Sinks/File", "FileLifecycleHooks").
+pkg_type(nuget, "serilog.sinks.file", "8.0.0", "Serilog/Sinks/File", "FileSink").
+pkg_type(nuget, "serilog.sinks.file", "8.0.0", "Serilog/Sinks/File", "PeriodicFlushToDiskSink").
+pkg_type(nuget, "serilog.sinks.file", "8.0.0", "Serilog/Sinks/File", "SharedFileSink").
+pkg_depends(nuget, "serilog.sinks.file", "8.0.0", "serilog").
+pkg_derived_with(nuget, "serilog.sinks.file", "8.0.0", "serilog/4.4.2/effects.rofl").
+pkg_open_at(nuget, "serilog.sinks.file", "8.0.0", "ILogEventSink", "Emit", 1).
+pkg_open_at(nuget, "serilog.sinks.file", "8.0.0", "ILoggingFailureListener", "OnLoggingFailed", 2).
+pkg_open_at(nuget, "serilog.sinks.file", "8.0.0", "MessageTemplateTextFormatter", "", 1).
+pkg_open_at(nuget, "serilog.sinks.file", "8.0.0", "SelfLog", "OnLoggingFailed", 1).
+pkg_open_at(nuget, "serilog.sinks.file", "8.0.0", "StreamWriter", "", 1).
+pkg_open_at(nuget, "serilog.sinks.file", "8.0.0", "System", "Open", 1).
+pkg_unplaced_at(nuget, "serilog.sinks.file", "8.0.0", "src/Serilog.Sinks.File/Sinks/File/FileSink.cs:142", 1).
+pkg_unplaced_at(nuget, "serilog.sinks.file", "8.0.0", "src/Serilog.Sinks.File/Sinks/File/PeriodicFlushToDiskSink.cs:76", 1).
+pkg_unplaced_at(nuget, "serilog.sinks.file", "8.0.0", "src/Serilog.Sinks.File/Sinks/File/SharedFileSink.AtomicAppend.cs:156", 1).
+pkg_unplaced_at(nuget, "serilog.sinks.file", "8.0.0", "src/Serilog.Sinks.File/Sinks/File/SharedFileSink.OSMutex.cs:121", 1).
+pkg_via(nuget, "serilog.sinks.file", "8.0.0", "src/Serilog.Sinks.File/FileLoggerConfigurationExtensions.cs:FileLoggerConfigurationExtensions.ConfigureFile", 1).
+pkg_via(nuget, "serilog.sinks.file", "8.0.0", "src/Serilog.Sinks.File/FileLoggerConfigurationExtensions.cs:FileLoggerConfigurationExtensions.File", 1).
+pkg_via(nuget, "serilog.sinks.file", "8.0.0", "src/Serilog.Sinks.File/Sinks/File/PeriodicFlushToDiskSink.cs:PeriodicFlushToDiskSink.FlushToDisk", 1).
+pkg_via(nuget, "serilog.sinks.file", "8.0.0", "src/Serilog.Sinks.File/Sinks/File/SharedFileSink.OSMutex.cs:SharedFileSink.TryAcquireMutex", 1).

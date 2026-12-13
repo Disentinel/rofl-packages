@@ -1,0 +1,59 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read microsoft.data.sqlclient 8.0.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "microsoft.data.sqlclient", "8.0.0", "https://github.com/dotnet/sqlclient 4523605a9eaebd1f21ba222df5fd2a172e86ee89 nuspec src/Microsoft.Data.SqlClient/ref/Microsoft.Data.SqlClient.csproj", 120, 120, 20261213).
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data", "OperationAbortedException").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data", "SqlDbTypeExtensions").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/Sql", "SqlDataSourceEnumerator").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/Sql", "SqlNotificationRequest").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/DataClassification", "ColumnSensitivity").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/DataClassification", "InformationType").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/DataClassification", "Label").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/DataClassification", "SensitivityClassification").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/DataClassification", "SensitivityProperty").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientCommandAfter").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientCommandBefore").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientCommandError").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientConnectionCloseAfter").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientConnectionCloseBefore").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientConnectionCloseError").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientConnectionOpenAfter").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientConnectionOpenBefore").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientConnectionOpenError").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientTransactionCommitAfter").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientTransactionCommitBefore").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientTransactionCommitError").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientTransactionRollbackAfter").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientTransactionRollbackBefore").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Diagnostics", "SqlClientTransactionRollbackError").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Server", "SqlDataRecord").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlClient/Server", "SqlMetaData").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlTypes", "SqlFileStream").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlTypes", "SqlJson").
+pkg_type(nuget, "microsoft.data.sqlclient", "8.0.0", "Microsoft/Data/SqlTypes", "SqlVector").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.bcl.cryptography").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.bcl.timeprovider").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.data.sqlclient.extensions.abstractions").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.data.sqlclient.internal.logging").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.data.sqlclient.sni").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.data.sqlclient.sni.runtime").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.extensions.caching.memory").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.sqlserver.server").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.buffers").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.configuration.configurationmanager").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.data.common").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.diagnostics.diagnosticsource").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.memory").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.runtime.interopservices.runtimeinformation").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.security.cryptography.pkcs").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.text.json").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.threading.channels").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.threading.ratelimiting").
+pkg_depends(nuget, "microsoft.data.sqlclient", "8.0.0", "system.valuetuple").
+pkg_derived_with(nuget, "microsoft.data.sqlclient", "8.0.0", "microsoft.sqlserver.server/1.0.0/effects.rofl").
