@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "uvicorn", "0.56.0", "uvicorn-0.56.0-py3-none-any.whl", 989, 411, 20261213).
+pkg_derived(pypi, "uvicorn", "0.56.0", "uvicorn-0.56.0-py3-none-any.whl", 989, 415, 20261213).
 pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn").
 pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/config").
 pkg_module(pypi, "uvicorn", "0.56.0", "uvicorn/importer").
@@ -87,7 +87,6 @@ pkg_open_at(pypi, "uvicorn", "0.56.0", "multiprocessing", "Pipe", 1).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "multiprocessing.get_context", "Process", 2).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "os", "fspath", 19).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "os.fspath", "endswith", 19).
-pkg_open_at(pypi, "uvicorn", "0.56.0", "pathlib", "Path", 7).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "pathlib.Path", "is_socket", 2).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "pathlib.Path.cwd", "glob", 1).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "signal", "siginterrupt", 2).
@@ -107,7 +106,6 @@ pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl.SSLContext", "load_cert_chain", 1).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl.SSLContext", "load_verify_locations", 1).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl.SSLContext", "set_alpn_protocols", 1).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "ssl.SSLContext", "set_ciphers", 1).
-pkg_open_at(pypi, "uvicorn", "0.56.0", "super", "__init__", 7).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "super", "connection_lost", 2).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "super", "connection_made", 2).
 pkg_open_at(pypi, "uvicorn", "0.56.0", "super", "formatMessage", 2).
@@ -370,7 +368,6 @@ pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.
 pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.pong", 1).
 pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.start", 12).
 pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/multiprocess.py:Process.wait_until_ready", 3).
-pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/watchfilesreload.py:FileFilter.__init__", 3).
 pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/supervisors/watchfilesreload.py:WatchFilesReload.__init__", 2).
 pkg_via(pypi, "uvicorn", "0.56.0", "uvicorn/workers.py:UvicornWorker._serve", 2).
 pkg_load_effect(pypi, "uvicorn", "0.56.0", clock).

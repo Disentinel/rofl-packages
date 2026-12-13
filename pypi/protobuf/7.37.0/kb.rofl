@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "protobuf", "7.37.0", "protobuf-7.37.0-py3-none-any.whl", 585, 323, 20261213).
+pkg_derived(pypi, "protobuf", "7.37.0", "protobuf-7.37.0-py3-none-any.whl", 585, 338, 20261213).
 pkg_module(pypi, "protobuf", "7.37.0", "google/protobuf").
 pkg_module(pypi, "protobuf", "7.37.0", "google/protobuf/any").
 pkg_module(pypi, "protobuf", "7.37.0", "google/protobuf/any_pb2").
@@ -80,7 +80,6 @@ pkg_open_at(pypi, "protobuf", "7.37.0", "io.StringIO", "getvalue", 1).
 pkg_open_at(pypi, "protobuf", "7.37.0", "io.StringIO", "write", 1).
 pkg_open_at(pypi, "protobuf", "7.37.0", "numpy", "zeros", 1).
 pkg_open_at(pypi, "protobuf", "7.37.0", "os.getenv", "lower", 1).
-pkg_open_at(pypi, "protobuf", "7.37.0", "super", "__init__", 2).
 pkg_open_at(pypi, "protobuf", "7.37.0", "super", "run", 1).
 pkg_open_at(pypi, "protobuf", "7.37.0", "sys", "exc_info", 1).
 pkg_open_at(pypi, "protobuf", "7.37.0", "timeit", "Timer", 1).
@@ -133,7 +132,6 @@ pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/internal/builder.py
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/internal/builder.py:80", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/internal/builder.py:85", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/internal/builder.py:89", 1).
-pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/internal/containers.py:112", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/internal/containers.py:113", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/internal/containers.py:117", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/internal/containers.py:151", 1).
@@ -265,7 +263,6 @@ pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/symbol_database.py:
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/symbol_database.py:79", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/symbol_database.py:92", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:1739", 1).
-pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:188", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:1970", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:2074", 1).
 pkg_unplaced_at(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:2083", 1).
@@ -314,7 +311,6 @@ pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/internal/field_mask.py:_IsV
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/internal/field_mask.py:_SnakeCaseToCamelCase", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/internal/message_benchmark.py:make_array", 22).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/internal/python_message.py:_AddPropertiesForExtensions", 1).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/internal/python_message.py:_AddPropertiesForFields", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/internal/testing_refleaks.py:LocalTestResult.__init__", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/internal/testing_refleaks.py:ReferenceLeakCheckerMixin._getRefcounts", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/internal/well_known_types.py:ListValue.append", 1).
@@ -341,21 +337,12 @@ pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:MergeLines",
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:MessageToString", 2).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Parse", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:ParseEnum", 1).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:ParseError.__init__", 2).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:ParseLines", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:TextWriter.__init__", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:TextWriter.close", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:TextWriter.getvalue", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer.ConsumeByteString", 2).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer.ConsumeComment", 1).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer.ConsumeFloat", 1).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer.ConsumeIdentifier", 1).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer.ConsumeIdentifierOrNumber", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer.ConsumeInteger", 1).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer.ConsumeUrlChars", 1).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer.ParseError", 9).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer._ConsumeSingleByteString", 1).
-pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:Tokenizer._StringParseError", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:_ParseAbstractInteger", 2).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:_Parser.MergeLines", 1).
 pkg_via(pypi, "protobuf", "7.37.0", "google/protobuf/text_format.py:_Parser.ParseLines", 1).

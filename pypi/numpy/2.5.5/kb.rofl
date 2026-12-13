@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "numpy", "2.5.5", "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", 1676, 543, 20261213).
+pkg_derived(pypi, "numpy", "2.5.5", "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", 1676, 544, 20261213).
 pkg_module(pypi, "numpy", "2.5.5", "numpy").
 pkg_module(pypi, "numpy", "2.5.5", "numpy/dtypes").
 pkg_module(pypi, "numpy", "2.5.5", "numpy/exceptions").
@@ -151,7 +151,6 @@ pkg_open_at(pypi, "numpy", "2.5.5", "os.basename", "split", 1).
 pkg_open_at(pypi, "numpy", "2.5.5", "os.fspath", "close", 1).
 pkg_open_at(pypi, "numpy", "2.5.5", "os.fspath", "endswith", 1).
 pkg_open_at(pypi, "numpy", "2.5.5", "os.fspath", "read", 1).
-pkg_open_at(pypi, "numpy", "2.5.5", "pathlib", "Path", 3).
 pkg_open_at(pypi, "numpy", "2.5.5", "pickle.load", "reshape", 1).
 pkg_open_at(pypi, "numpy", "2.5.5", "pickle.load", "transpose", 1).
 pkg_open_at(pypi, "numpy", "2.5.5", "pydoc", "allmethods", 1).
@@ -759,7 +758,6 @@ pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/rules.py:1564", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/rules.py:1578", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/rules.py:1608", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/rules.py:1609", 1).
-pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:1013", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:1082", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:1105", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:1130", 1).
@@ -851,10 +849,6 @@ pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/f2py/use_rules.py:93", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_array_utils_impl.py:49", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraypad_impl.py:777", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraypad_impl.py:806", 1).
-pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraypad_impl.py:848", 1).
-pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraypad_impl.py:877", 1).
-pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraypad_impl.py:886", 1).
-pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraypad_impl.py:894", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraysetops_impl.py:100", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraysetops_impl.py:104", 1).
 pkg_unplaced_at(pypi, "numpy", "2.5.5", "numpy/lib/_arraysetops_impl.py:1075", 1).
@@ -1906,7 +1900,6 @@ pkg_via(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:Expr.traverse", 3).
 pkg_via(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:_FromStringWorker.parse", 1).
 pkg_via(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:_get_parenthesis_kind", 1).
 pkg_via(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:_pairs_add", 1).
-pkg_via(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:as_apply", 2).
 pkg_via(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:as_factors", 1).
 pkg_via(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:as_numer_denom", 2).
 pkg_via(pypi, "numpy", "2.5.5", "numpy/f2py/symbolic.py:as_term_coeff", 2).

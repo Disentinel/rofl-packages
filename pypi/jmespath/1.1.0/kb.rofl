@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "jmespath", "1.1.0", "jmespath-1.1.0-py3-none-any.whl", 86, 72, 20261213).
+pkg_derived(pypi, "jmespath", "1.1.0", "jmespath-1.1.0-py3-none-any.whl", 86, 79, 20261213).
 pkg_module(pypi, "jmespath", "1.1.0", "jmespath").
 pkg_module(pypi, "jmespath", "1.1.0", "jmespath/ast").
 pkg_module(pypi, "jmespath", "1.1.0", "jmespath/compat").
@@ -16,15 +16,8 @@ pkg_module(pypi, "jmespath", "1.1.0", "jmespath/lexer").
 pkg_module(pypi, "jmespath", "1.1.0", "jmespath/parser").
 pkg_module(pypi, "jmespath", "1.1.0", "jmespath/visitor").
 pkg_open_at(pypi, "jmespath", "1.1.0", "inspect", "getmembers", 2).
-pkg_open_at(pypi, "jmespath", "1.1.0", "super", "__init__", 4).
 pkg_unplaced_at(pypi, "jmespath", "1.1.0", "jmespath/__init__.py:12", 1).
 pkg_unplaced_at(pypi, "jmespath", "1.1.0", "jmespath/visitor.py:171", 1).
-pkg_via(pypi, "jmespath", "1.1.0", "jmespath/exceptions.py:LexerError.__init__", 1).
-pkg_via(pypi, "jmespath", "1.1.0", "jmespath/exceptions.py:ParseError.__init__", 2).
 pkg_via(pypi, "jmespath", "1.1.0", "jmespath/functions.py:FunctionRegistry._populate_function_table", 1).
-pkg_via(pypi, "jmespath", "1.1.0", "jmespath/lexer.py:Lexer._consume_literal", 1).
-pkg_via(pypi, "jmespath", "1.1.0", "jmespath/lexer.py:Lexer._consume_quoted_identifier", 1).
-pkg_via(pypi, "jmespath", "1.1.0", "jmespath/lexer.py:Lexer._consume_raw_string_literal", 1).
-pkg_via(pypi, "jmespath", "1.1.0", "jmespath/lexer.py:Lexer._initialize_for_expression", 1).
 pkg_via(pypi, "jmespath", "1.1.0", "jmespath/parser.py:Parser._do_parse", 1).
 pkg_via(pypi, "jmespath", "1.1.0", "jmespath/parser.py:Parser.parse", 2).

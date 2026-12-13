@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "botocore", "1.44.23", "botocore-1.44.23-py3-none-any.whl", 1991, 906, 20261213).
+pkg_derived(pypi, "botocore", "1.44.23", "botocore-1.44.23-py3-none-any.whl", 1991, 1221, 20261213).
 pkg_module(pypi, "botocore", "1.44.23", "botocore").
 pkg_module(pypi, "botocore", "1.44.23", "botocore/args").
 pkg_module(pypi, "botocore", "1.44.23", "botocore/auth").
@@ -73,7 +73,6 @@ pkg_depends(pypi, "botocore", "1.44.23", "urllib3").
 pkg_derived_with(pypi, "botocore", "1.44.23", "jmespath/1.1.0/effects.rofl").
 pkg_derived_with(pypi, "botocore", "1.44.23", "python-dateutil/4.0.0/effects.rofl").
 pkg_derived_with(pypi, "botocore", "1.44.23", "urllib3/2.8.0/effects.rofl").
-pkg_open_at(pypi, "botocore", "1.44.23", "Exception", "__init__", 207).
 pkg_open_at(pypi, "botocore", "1.44.23", "a", "lower", 1).
 pkg_open_at(pypi, "botocore", "1.44.23", "a", "split", 3).
 pkg_open_at(pypi, "botocore", "1.44.23", "awscrt", "new_xxhash3_128", 1).
@@ -138,7 +137,6 @@ pkg_open_at(pypi, "botocore", "1.44.23", "n.lower", "strip", 8).
 pkg_open_at(pypi, "botocore", "1.44.23", "os.environ.copy", "get", 4).
 pkg_open_at(pypi, "botocore", "1.44.23", "os.expanduser", "startswith", 1).
 pkg_open_at(pypi, "botocore", "1.44.23", "s", "get", 2).
-pkg_open_at(pypi, "botocore", "1.44.23", "super", "__init__", 46).
 pkg_open_at(pypi, "botocore", "1.44.23", "super", "close", 3).
 pkg_open_at(pypi, "botocore", "1.44.23", "super", "request", 3).
 pkg_open_at(pypi, "botocore", "1.44.23", "super", "send", 3).
@@ -513,7 +511,6 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/args.py:ClientArgsCreator._comput
 pkg_via(pypi, "botocore", "1.44.23", "botocore/args.py:ClientArgsCreator._compute_sigv4a_signing_region_set_config", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/args.py:ClientArgsCreator._compute_socket_options", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/args.py:ClientArgsCreator._compute_user_agent_appid_config", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/args.py:ClientArgsCreator._should_force_s3_global", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/args.py:ClientArgsCreator._should_set_global_sts_endpoint", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/args.py:ClientArgsCreator.compute_client_args", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/args.py:ClientArgsCreator.compute_s3_config", 2).
@@ -535,7 +532,6 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/auth.py:SigV4Auth.signature", 6).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/auth.py:SigV4Auth.signed_headers", 8).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/auth.py:SigV4Auth.string_to_sign", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/auth.py:resolve_auth_scheme_preference", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/auth.py:resolve_auth_type", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/awsrequest.py:AWSRequest.prepare", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/awsrequest.py:AWSRequestPreparer._prepare_body", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/awsrequest.py:AWSRequestPreparer._prepare_headers", 1).
@@ -566,8 +562,6 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/compat.py:get_current_datetime", 
 pkg_via(pypi, "botocore", "1.44.23", "botocore/compat.py:total_seconds", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/compress.py:_should_compress_request", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/config.py:Config.__init__", 8).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/config.py:Config._validate_retry_configuration", 5).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/config.py:Config._validate_s3_configuration", 5).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/configloader.py:_unicode_path", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/configloader.py:build_profile_map", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/configloader.py:load_config", 2).
@@ -583,11 +577,8 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:AssumeRoleWithWebI
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:BaseAssumeRoleCredentialFetcher.__init__", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:CachedCredentialFetcher._get_cached_credentials", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:CachedCredentialFetcher.fetch_credentials", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:CanonicalNameCredentialSourcer._get_provider", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:ContainerProvider.__init__", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:ContainerProvider._retrieve_or_fail", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:CredentialProvider._extract_creds_from_mapping", 3).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:CredentialResolver._get_provider_offset", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:LoginCredentialFetcher._load_private_key", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:LoginCredentialFetcher.load_cached_credentials", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:ProcessProvider._retrieve_credentials_using", 1).
@@ -604,45 +595,28 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:SSOProvider._load_
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:_parse_if_needed", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/credentials.py:create_credential_resolver", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/crt/auth.py:CrtSigV4AsymAuth._apply_signing_changes", 4).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/crt/auth.py:CrtSigV4AsymAuth._crt_request_from_aws_request", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/crt/auth.py:CrtSigV4Auth._apply_signing_changes", 4).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/crt/auth.py:CrtSigV4Auth._crt_request_from_aws_request", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/discovery.py:EndpointDiscoveryManager._create_cache_key", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/discovery.py:EndpointDiscoveryManager._refresh_current_endpoints", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint.py:Endpoint.__init__", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint.py:Endpoint._encode_headers", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint.py:Endpoint._send_request", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint.py:Endpoint.prepare_request", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint.py:EndpointCreator._get_verify_value", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint.py:EndpointCreator.create_endpoint", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:BaseRule.evaluate_conditions", 3).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:EndpointProvider.__init__", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:EndpointProvider._resolve_endpoint", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:EndpointRule.resolve_headers", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:EndpointRule.resolve_properties", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:ParameterDefinition.validate_input", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:RuleCreator.create", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:RuleSet.__init__", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:RuleSet._ingest_parameter_spec", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:RuleSet.process_input_parameters", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:RuleSetStandardLibrary.call_function", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:RuleSetStandardLibrary.is_ascii", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/endpoint_provider.py:RuleSetStandardLibrary.resolve_value", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/eventstream.py:EventStreamBuffer._parse_message", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/eventstream.py:EventStreamBuffer._parse_prelude", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/eventstream.py:EventStreamHeaderParser._parse_headers", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/eventstream.py:NoInitialResponseError.__init__", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/exceptions.py:BotoCoreError.__init__", 119).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/exceptions.py:HTTPClientError.__init__", 8).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/exceptions.py:MissingServiceIdError.__init__", 3).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/exceptions.py:WaiterError.__init__", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:HeaderToHostHoister._ensure_header_is_valid_host", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:ParameterAlias._replace_content", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:_decode_policy_types", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:_get_cross_region_presigned_url", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:_has_expires_shape", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:_looks_like_special_case_error", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:_quote_source_header_from_dict", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:_set_sigv4a_signing_context", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/handlers.py:_sse_md5", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/hooks.py:BaseEventHooks._verify_and_register", 9).
@@ -655,7 +629,6 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/httpchecksum.py:_apply_request_he
 pkg_via(pypi, "botocore", "1.44.23", "botocore/httpchecksum.py:_apply_request_trailer_checksum", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/httpchecksum.py:_handle_bytes_response", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/httpchecksum.py:_register_checksum_feature_ids", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/httpchecksum.py:resolve_request_checksum_algorithm", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/httpchecksum.py:resolve_response_checksum_algorithms", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/httpsession.py:ProxyConfiguration._construct_basic_auth", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/httpsession.py:URLLib3Session.__init__", 7).
@@ -675,7 +648,6 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/model.py:DenormalizedStructureBui
 pkg_via(pypi, "botocore", "1.44.23", "botocore/model.py:ServiceModel.shape_for", 3).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/model.py:Shape._resolve_shape_ref", 5).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/model.py:ShapeResolver.get_shape_by_name", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/paginate.py:Paginator._extract_paging_params", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/paginate.py:Paginator._get_more_results_token", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/paginate.py:Paginator._get_non_aggregate_keys", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/paginate.py:Paginator._get_output_tokens", 2).
@@ -689,8 +661,6 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/plugin.py:set_plugin_context", 3)
 pkg_via(pypi, "botocore", "1.44.23", "botocore/regions.py:EndpointResolver._endpoint_for_partition", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/regions.py:EndpointResolver._retrieve_variant_data", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/regions.py:EndpointRulesetResolver._get_provider_params", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/regions.py:EndpointRulesetResolver.ruleset_error_to_botocore_exception", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/response.py:StreamingBody._verify_content_length", 6).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/response.py:StreamingBody.iter_chunks", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/response.py:StreamingBody.read", 5).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/response.py:StreamingBody.readinto", 1).
@@ -703,8 +673,6 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/retries/standard.py:RetryQuotaChe
 pkg_via(pypi, "botocore", "1.44.23", "botocore/retries/standard.py:ThrottlingErrorDetector.is_throttling_error_from_context", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/serialize.py:BaseRestSerializer._partition_parameters", 3).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/serialize.py:BaseRestSerializer._serialize_payload", 3).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/serialize.py:BaseRpcV2Serializer.serialize_to_request", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/serialize.py:Serializer._expand_host_prefix", 7).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/serialize.py:create_serializer", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/session.py:Session.__init__", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/session.py:Session._add_configured_endpoint_provider", 1).
@@ -734,7 +702,6 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/stub.py:Stubber._add_response", 1
 pkg_via(pypi, "botocore", "1.44.23", "botocore/stub.py:Stubber._validate_response", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/tokens.py:DeferredRefreshableToken._refresh", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/tokens.py:SSOTokenProvider.__init__", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/tokens.py:TokenProviderChain._get_provider_offset", 3).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/useragent.py:UserAgentComponent._truncate_string", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/useragent.py:UserAgentString._build_feature_metadata", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/useragent.py:UserAgentString._build_uncached_ua_string", 4).
@@ -758,19 +725,13 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:InstanceMetadataFetcher.
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:InstanceMetadataFetcher._get_iam_role", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:InstanceMetadataRegionFetcher._get_region", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ArnParamHandler._get_arn_details_from_bucket_param", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ArnParamHandler._store_outpost", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ControlArnParamHandler._handle_bucket_param", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ControlArnParamHandler._handle_name_param", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ControlEndpointSetter._construct_outpost_endpoint", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ControlEndpointSetter._resolve_endpoint_from_arn_details", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ControlEndpointSetter._update_request_netloc", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ControlEndpointSetter._validate_endpoint_from_arn_details_supported", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3ControlEndpointSetter._validate_outpost_redirection_valid", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3EndpointSetter._s3_addressing_handler", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3EndpointSetter._switch_to_accesspoint_endpoint", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3EndpointSetter._validate_accesspoint_supported", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3EndpointSetter._validate_fips_supported", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3EndpointSetter._validate_global_regions", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3RegionRedirector.get_bucket_region", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3RegionRedirector.set_request_url", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:S3RegionRedirectorv2.get_bucket_region", 2).
@@ -792,22 +753,16 @@ pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:generate_login_cache_key
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:get_encoding_from_headers", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:parse_timestamp", 4).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:resolve_imds_endpoint_mode", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:set_value_from_jmespath", 3).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:switch_host_s3_accelerate", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:switch_host_with_param", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:switch_to_virtual_host_style", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:validate_jmespath_for_set", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/utils.py:validate_region_name", 2).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/validate.py:ParamValidator._validate", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/validate.py:ParamValidator.validate", 2).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/vendored/requests/exceptions.py:RequestException.__init__", 8).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/vendored/requests/packages/urllib3/exceptions.py:PoolError.__init__", 9).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/vendored/requests/packages/urllib3/exceptions.py:RequestError.__init__", 10).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/vendored/six.py:print_", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/vendored/six.py:print_.write", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/waiter.py:AcceptorConfig.__init__", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/waiter.py:AcceptorConfig._create_matcher_func", 1).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/waiter.py:WaiterModel.__init__", 3).
-pkg_via(pypi, "botocore", "1.44.23", "botocore/waiter.py:WaiterModel._verify_supported_version", 1).
 pkg_via(pypi, "botocore", "1.44.23", "botocore/waiter.py:create_waiter_with_client", 1).
 pkg_load_effect(pypi, "botocore", "1.44.23", env_read).

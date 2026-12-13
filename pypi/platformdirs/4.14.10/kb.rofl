@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "platformdirs", "4.14.10", "platformdirs-4.14.10-py3-none-any.whl", 1491, 410, 20261213).
+pkg_derived(pypi, "platformdirs", "4.14.10", "platformdirs-4.14.10-py3-none-any.whl", 1491, 886, 20261213).
 pkg_module(pypi, "platformdirs", "4.14.10", "platformdirs").
 pkg_module(pypi, "platformdirs", "4.14.10", "platformdirs/android").
 pkg_module(pypi, "platformdirs", "4.14.10", "platformdirs/api").
@@ -23,7 +23,6 @@ pkg_open_at(pypi, "platformdirs", "4.14.10", "jnius", "autoclass", 1).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "kind", "startswith", 1).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "os.environ.get", "lstrip", 1).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "os.environ.get", "rstrip", 4).
-pkg_open_at(pypi, "platformdirs", "4.14.10", "pathlib", "Path", 481).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "pathlib.Path", "absolute", 1).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "stat", "S_ISDIR", 1).
 pkg_open_at(pypi, "platformdirs", "4.14.10", "stat", "S_ISLNK", 1).
@@ -66,10 +65,6 @@ pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC._s
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_cache_dirs", 16).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_config_dirs", 16).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_data_dirs", 16).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_log_dirs", 16).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_runtime_dirs", 16).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:PlatformDirsABC.iter_state_dirs", 16).
-pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/api.py:_unique", 96).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/macos.py:_MacOSDefaults._base_user_app_support_dir", 6).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/macos.py:_MacOSDefaults._optionally_create_directory", 2).
 pkg_via(pypi, "platformdirs", "4.14.10", "platformdirs/testing.py:_patch_class", 1).

@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "rich", "15.0.0", "rich-15.0.0-py3-none-any.whl", 5791, 2015, 20261213).
+pkg_derived(pypi, "rich", "15.0.0", "rich-15.0.0-py3-none-any.whl", 5791, 2017, 20261213).
 pkg_module(pypi, "rich", "15.0.0", "rich").
 pkg_module(pypi, "rich", "15.0.0", "rich/abc").
 pkg_module(pypi, "rich", "15.0.0", "rich/align").
@@ -98,13 +98,11 @@ pkg_open_at(pypi, "rich", "15.0.0", "match", "end", 27).
 pkg_open_at(pypi, "rich", "15.0.0", "match", "group", 27).
 pkg_open_at(pypi, "rich", "15.0.0", "next_word", "get_style_at_offset", 3).
 pkg_open_at(pypi, "rich", "15.0.0", "os", "dup2", 43).
-pkg_open_at(pypi, "rich", "15.0.0", "pathlib", "Path", 7).
 pkg_open_at(pypi, "rich", "15.0.0", "pygments/lexers", "get_lexer_by_name", 21).
 pkg_open_at(pypi, "rich", "15.0.0", "pygments/lexers", "guess_lexer_for_filename", 7).
 pkg_open_at(pypi, "rich", "15.0.0", "pygments/styles", "get_style_by_name", 1).
 pkg_open_at(pypi, "rich", "15.0.0", "pygments/styles.get_style_by_name", "style_for_token", 1).
 pkg_open_at(pypi, "rich", "15.0.0", "span", "extend", 27).
-pkg_open_at(pypi, "rich", "15.0.0", "super", "__init__", 3).
 pkg_open_at(pypi, "rich", "15.0.0", "sys", "exc_info", 2).
 pkg_open_at(pypi, "rich", "15.0.0", "sys.stdout", "fileno", 43).
 pkg_open_at(pypi, "rich", "15.0.0", "word", "get_style_at_offset", 3).
@@ -570,7 +568,6 @@ pkg_via(pypi, "rich", "15.0.0", "rich/layout.py:Layout.tree.summary", 1).
 pkg_via(pypi, "rich", "15.0.0", "rich/live.py:Live.__init__", 3).
 pkg_via(pypi, "rich", "15.0.0", "rich/live.py:Live.refresh", 15).
 pkg_via(pypi, "rich", "15.0.0", "rich/live.py:Live.stop", 5).
-pkg_via(pypi, "rich", "15.0.0", "rich/live.py:_RefreshThread.__init__", 5).
 pkg_via(pypi, "rich", "15.0.0", "rich/logging.py:RichHandler.get_level_text", 1).
 pkg_via(pypi, "rich", "15.0.0", "rich/logging.py:RichHandler.render", 1).
 pkg_via(pypi, "rich", "15.0.0", "rich/logging.py:RichHandler.render_message", 1).
@@ -601,7 +598,6 @@ pkg_via(pypi, "rich", "15.0.0", "rich/progress.py:Progress.start_task", 1).
 pkg_via(pypi, "rich", "15.0.0", "rich/progress.py:Progress.track", 1).
 pkg_via(pypi, "rich", "15.0.0", "rich/progress.py:Progress.update", 3).
 pkg_via(pypi, "rich", "15.0.0", "rich/progress.py:Progress.wrap_file", 1).
-pkg_via(pypi, "rich", "15.0.0", "rich/progress.py:_TrackThread.__init__", 1).
 pkg_via(pypi, "rich", "15.0.0", "rich/prompt.py:PromptBase.check_choice", 1).
 pkg_via(pypi, "rich", "15.0.0", "rich/rule.py:Rule.__init__", 43).
 pkg_via(pypi, "rich", "15.0.0", "rich/scope.py:render_scope", 44).

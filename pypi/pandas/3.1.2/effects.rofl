@@ -389,6 +389,7 @@ api_none(python, "pandas.PeriodIndex", "weekofyear").
 api_none(python, "pandas.PeriodIndex", "year").
 api_none(python, "pandas.RangeIndex", "all").
 api_none(python, "pandas.RangeIndex", "any").
+api_none(python, "pandas.RangeIndex", "argsort").
 api_none(python, "pandas.RangeIndex", "dtype").
 api_none(python, "pandas.RangeIndex", "empty").
 api_none(python, "pandas.RangeIndex", "factorize").
@@ -556,6 +557,9 @@ api_none(python, "pandas/api/extensions.ExtensionDtype", "na_value").
 api_none(python, "pandas/api/extensions.ExtensionDtype", "name").
 api_none(python, "pandas/api/extensions.ExtensionDtype", "names").
 api_none(python, "pandas/api/extensions.ExtensionDtype", "type").
+api_none(python, "pandas/api/indexers", "BaseIndexer").
+api_none(python, "pandas/api/indexers", "FixedForwardWindowIndexer").
+api_none(python, "pandas/api/indexers", "VariableOffsetWindowIndexer").
 api_none(python, "pandas/api/indexers.BaseIndexer", "get_window_bounds").
 api_none(python, "pandas/api/interchange", "DataFrame").
 api_none(python, "pandas/api/interchange.DataFrame", "column_names").
@@ -1560,6 +1564,7 @@ api_none(python, "pandas/core/api.PeriodIndex", "weekofyear").
 api_none(python, "pandas/core/api.PeriodIndex", "year").
 api_none(python, "pandas/core/api.RangeIndex", "all").
 api_none(python, "pandas/core/api.RangeIndex", "any").
+api_none(python, "pandas/core/api.RangeIndex", "argsort").
 api_none(python, "pandas/core/api.RangeIndex", "dtype").
 api_none(python, "pandas/core/api.RangeIndex", "empty").
 api_none(python, "pandas/core/api.RangeIndex", "factorize").
@@ -1703,6 +1708,7 @@ api_none(python, "pandas/core/apply", "SeriesApply").
 api_none(python, "pandas/core/apply", "SpecificationError").
 api_none(python, "pandas/core/apply", "include_axis").
 api_none(python, "pandas/core/apply", "is_dict_like").
+api_none(python, "pandas/core/apply", "is_multi_agg_with_relabel").
 api_none(python, "pandas/core/apply", "is_sequence").
 api_none(python, "pandas/core/apply", "set_module").
 api_none(python, "pandas/core/apply.Apply", "agg_dict_like").
@@ -6212,6 +6218,7 @@ api_none(python, "pandas/core/dtypes/generic.PeriodIndex", "weekofyear").
 api_none(python, "pandas/core/dtypes/generic.PeriodIndex", "year").
 api_none(python, "pandas/core/dtypes/generic.RangeIndex", "all").
 api_none(python, "pandas/core/dtypes/generic.RangeIndex", "any").
+api_none(python, "pandas/core/dtypes/generic.RangeIndex", "argsort").
 api_none(python, "pandas/core/dtypes/generic.RangeIndex", "dtype").
 api_none(python, "pandas/core/dtypes/generic.RangeIndex", "empty").
 api_none(python, "pandas/core/dtypes/generic.RangeIndex", "factorize").
@@ -6875,6 +6882,7 @@ api_none(python, "pandas/core/frame.WriteBuffer", "seekable").
 api_none(python, "pandas/core/frame.WriteBuffer", "tell").
 api_none(python, "pandas/core/frame.WriteBuffer", "write").
 api_none(python, "pandas/core/generic", "AbstractMethodError").
+api_none(python, "pandas/core/generic", "BaseIndexer").
 api_none(python, "pandas/core/generic", "BlockManager").
 api_none(python, "pandas/core/generic", "ChainedAssignmentError").
 api_none(python, "pandas/core/generic", "DataFrameRenderer").
@@ -7398,6 +7406,7 @@ api_none(python, "pandas/core/groupby/generic.SingleBlockManager", "shape").
 api_none(python, "pandas/core/groupby/groupby", "AbstractMethodError").
 api_none(python, "pandas/core/groupby/groupby", "ArrowExtensionArray").
 api_none(python, "pandas/core/groupby/groupby", "BaseGroupBy").
+api_none(python, "pandas/core/groupby/groupby", "BaseIndexer").
 api_none(python, "pandas/core/groupby/groupby", "DataError").
 api_none(python, "pandas/core/groupby/groupby", "ExtensionArray").
 api_none(python, "pandas/core/groupby/groupby", "GroupByIndexingMixin").
@@ -7984,7 +7993,14 @@ api_none(python, "pandas/core/indexers", "is_scalar_indexer").
 api_none(python, "pandas/core/indexers", "is_valid_positional_slice").
 api_none(python, "pandas/core/indexers", "unpack_1tuple").
 api_none(python, "pandas/core/indexers", "unpack_tuple_and_ellipses").
+api_none(python, "pandas/core/indexers/objects", "BaseIndexer").
 api_none(python, "pandas/core/indexers/objects", "DatetimeIndex").
+api_none(python, "pandas/core/indexers/objects", "ExpandingIndexer").
+api_none(python, "pandas/core/indexers/objects", "ExponentialMovingWindowIndexer").
+api_none(python, "pandas/core/indexers/objects", "FixedForwardWindowIndexer").
+api_none(python, "pandas/core/indexers/objects", "FixedWindowIndexer").
+api_none(python, "pandas/core/indexers/objects", "VariableOffsetWindowIndexer").
+api_none(python, "pandas/core/indexers/objects", "VariableWindowIndexer").
 api_none(python, "pandas/core/indexers/objects", "set_module").
 api_none(python, "pandas/core/indexers/objects.BaseIndexer", "get_window_bounds").
 api_none(python, "pandas/core/indexers/objects.DatetimeIndex", "asi8").
@@ -8510,6 +8526,7 @@ api_none(python, "pandas/core/indexes/api.PeriodIndex", "weekofyear").
 api_none(python, "pandas/core/indexes/api.PeriodIndex", "year").
 api_none(python, "pandas/core/indexes/api.RangeIndex", "all").
 api_none(python, "pandas/core/indexes/api.RangeIndex", "any").
+api_none(python, "pandas/core/indexes/api.RangeIndex", "argsort").
 api_none(python, "pandas/core/indexes/api.RangeIndex", "dtype").
 api_none(python, "pandas/core/indexes/api.RangeIndex", "empty").
 api_none(python, "pandas/core/indexes/api.RangeIndex", "factorize").
@@ -9295,6 +9312,7 @@ api_none(python, "pandas/core/indexes/datetimelike.PeriodDtype", "names").
 api_none(python, "pandas/core/indexes/datetimelike.PeriodDtype", "reset_cache").
 api_none(python, "pandas/core/indexes/datetimelike.RangeIndex", "all").
 api_none(python, "pandas/core/indexes/datetimelike.RangeIndex", "any").
+api_none(python, "pandas/core/indexes/datetimelike.RangeIndex", "argsort").
 api_none(python, "pandas/core/indexes/datetimelike.RangeIndex", "dtype").
 api_none(python, "pandas/core/indexes/datetimelike.RangeIndex", "empty").
 api_none(python, "pandas/core/indexes/datetimelike.RangeIndex", "factorize").
@@ -10250,6 +10268,7 @@ api_none(python, "pandas/core/indexes/range.Index", "transpose").
 api_none(python, "pandas/core/indexes/range.Pandas4Warning", "version").
 api_none(python, "pandas/core/indexes/range.RangeIndex", "all").
 api_none(python, "pandas/core/indexes/range.RangeIndex", "any").
+api_none(python, "pandas/core/indexes/range.RangeIndex", "argsort").
 api_none(python, "pandas/core/indexes/range.RangeIndex", "dtype").
 api_none(python, "pandas/core/indexes/range.RangeIndex", "empty").
 api_none(python, "pandas/core/indexes/range.RangeIndex", "factorize").
@@ -11945,6 +11964,7 @@ api_none(python, "pandas/core/methods/to_dict.ExtensionDtype", "type").
 api_none(python, "pandas/core/missing", "ArrowDtype").
 api_none(python, "pandas/core/missing", "BaseMaskedDtype").
 api_none(python, "pandas/core/missing", "Index").
+api_none(python, "pandas/core/missing", "clean_interp_method").
 api_none(python, "pandas/core/missing", "infer_limit_direction").
 api_none(python, "pandas/core/missing", "is_arrow_temporal_dtype").
 api_none(python, "pandas/core/missing", "is_nan_na").
@@ -12943,6 +12963,7 @@ api_none(python, "pandas/core/reshape/merge.MultiIndex", "transpose").
 api_none(python, "pandas/core/reshape/merge.MultiIndex", "values").
 api_none(python, "pandas/core/reshape/merge.RangeIndex", "all").
 api_none(python, "pandas/core/reshape/merge.RangeIndex", "any").
+api_none(python, "pandas/core/reshape/merge.RangeIndex", "argsort").
 api_none(python, "pandas/core/reshape/merge.RangeIndex", "dtype").
 api_none(python, "pandas/core/reshape/merge.RangeIndex", "empty").
 api_none(python, "pandas/core/reshape/merge.RangeIndex", "factorize").
@@ -14324,7 +14345,9 @@ api_none(python, "pandas/core/window/common.MultiIndex", "size").
 api_none(python, "pandas/core/window/common.MultiIndex", "to_flat_index").
 api_none(python, "pandas/core/window/common.MultiIndex", "transpose").
 api_none(python, "pandas/core/window/common.MultiIndex", "values").
+api_none(python, "pandas/core/window/ewm", "BaseIndexer").
 api_none(python, "pandas/core/window/ewm", "EWMMeanState").
+api_none(python, "pandas/core/window/ewm", "ExponentialMovingWindowIndexer").
 api_none(python, "pandas/core/window/ewm", "NDFrame").
 api_none(python, "pandas/core/window/ewm", "dtype_to_unit").
 api_none(python, "pandas/core/window/ewm", "get_center_of_mass").
@@ -14401,6 +14424,8 @@ api_none(python, "pandas/core/window/ewm.Series", "ndim").
 api_none(python, "pandas/core/window/ewm.Series", "pop").
 api_none(python, "pandas/core/window/ewm.Series", "shape").
 api_none(python, "pandas/core/window/ewm.Series", "transpose").
+api_none(python, "pandas/core/window/expanding", "BaseIndexer").
+api_none(python, "pandas/core/window/expanding", "ExpandingIndexer").
 api_none(python, "pandas/core/window/expanding", "NDFrame").
 api_none(python, "pandas/core/window/expanding", "set_module").
 api_none(python, "pandas/core/window/expanding.BaseIndexer", "get_window_bounds").
@@ -14464,15 +14489,18 @@ api_none(python, "pandas/core/window/online.EWMMeanState", "reset").
 api_none(python, "pandas/core/window/online.EWMMeanState", "run_ewm").
 api_none(python, "pandas/core/window/rolling", "ArrowDtype").
 api_none(python, "pandas/core/window/rolling", "BaseGrouper").
+api_none(python, "pandas/core/window/rolling", "BaseIndexer").
 api_none(python, "pandas/core/window/rolling", "DataError").
 api_none(python, "pandas/core/window/rolling", "DatetimeIndex").
 api_none(python, "pandas/core/window/rolling", "ExtensionArray").
+api_none(python, "pandas/core/window/rolling", "FixedWindowIndexer").
 api_none(python, "pandas/core/window/rolling", "Index").
 api_none(python, "pandas/core/window/rolling", "MultiIndex").
 api_none(python, "pandas/core/window/rolling", "NDFrame").
 api_none(python, "pandas/core/window/rolling", "PeriodIndex").
 api_none(python, "pandas/core/window/rolling", "SelectionMixin").
 api_none(python, "pandas/core/window/rolling", "TimedeltaIndex").
+api_none(python, "pandas/core/window/rolling", "VariableWindowIndexer").
 api_none(python, "pandas/core/window/rolling", "dtype_to_unit").
 api_none(python, "pandas/core/window/rolling", "is_arrow_temporal_dtype").
 api_none(python, "pandas/core/window/rolling", "maybe_use_numba").
@@ -14814,6 +14842,7 @@ api_none(python, "pandas/io/clipboards", "set_module").
 api_none(python, "pandas/io/common", "IOArgs").
 api_none(python, "pandas/io/common", "IOHandles").
 api_none(python, "pandas/io/common", "MultiIndex").
+api_none(python, "pandas/io/common", "check_parent_directory").
 api_none(python, "pandas/io/common", "dedup_names").
 api_none(python, "pandas/io/common", "get_compression_method").
 api_none(python, "pandas/io/common", "is_file_like").
@@ -15076,6 +15105,7 @@ api_none(python, "pandas/io/formats/format", "SequenceNotStr").
 api_none(python, "pandas/io/formats/format", "SeriesFormatter").
 api_none(python, "pandas/io/formats/format", "TimedeltaArray").
 api_none(python, "pandas/io/formats/format", "TimedeltaIndex").
+api_none(python, "pandas/io/formats/format", "check_parent_directory").
 api_none(python, "pandas/io/formats/format", "set_module").
 api_none(python, "pandas/io/formats/format.Categorical", "T").
 api_none(python, "pandas/io/formats/format.Categorical", "categories").
@@ -15568,6 +15598,7 @@ api_none(python, "pandas/io/formats/style.NDFrame", "sort_values").
 api_none(python, "pandas/io/formats/style.NDFrame", "values").
 api_none(python, "pandas/io/formats/style.RangeIndex", "all").
 api_none(python, "pandas/io/formats/style.RangeIndex", "any").
+api_none(python, "pandas/io/formats/style.RangeIndex", "argsort").
 api_none(python, "pandas/io/formats/style.RangeIndex", "dtype").
 api_none(python, "pandas/io/formats/style.RangeIndex", "empty").
 api_none(python, "pandas/io/formats/style.RangeIndex", "factorize").
@@ -15883,6 +15914,7 @@ api_none(python, "pandas/io/parquet", "BaseImpl").
 api_none(python, "pandas/io/parquet", "IOHandles").
 api_none(python, "pandas/io/parquet", "Pandas4Warning").
 api_none(python, "pandas/io/parquet", "check_dtype_backend").
+api_none(python, "pandas/io/parquet", "check_parent_directory").
 api_none(python, "pandas/io/parquet", "is_url").
 api_none(python, "pandas/io/parquet", "set_module").
 api_none(python, "pandas/io/parquet.BaseImpl", "read").
@@ -16483,6 +16515,7 @@ api_none(python, "pandas/io/parsers/readers.PythonParser", "close").
 api_none(python, "pandas/io/parsers/readers.PythonParser", "num").
 api_none(python, "pandas/io/parsers/readers.RangeIndex", "all").
 api_none(python, "pandas/io/parsers/readers.RangeIndex", "any").
+api_none(python, "pandas/io/parsers/readers.RangeIndex", "argsort").
 api_none(python, "pandas/io/parsers/readers.RangeIndex", "dtype").
 api_none(python, "pandas/io/parsers/readers.RangeIndex", "empty").
 api_none(python, "pandas/io/parsers/readers.RangeIndex", "factorize").
@@ -17253,6 +17286,7 @@ api_none(python, "pandas/io/pytables.PyTablesExpr", "assigner").
 api_none(python, "pandas/io/pytables.PyTablesExpr", "names").
 api_none(python, "pandas/io/pytables.RangeIndex", "all").
 api_none(python, "pandas/io/pytables.RangeIndex", "any").
+api_none(python, "pandas/io/pytables.RangeIndex", "argsort").
 api_none(python, "pandas/io/pytables.RangeIndex", "dtype").
 api_none(python, "pandas/io/pytables.RangeIndex", "empty").
 api_none(python, "pandas/io/pytables.RangeIndex", "factorize").
@@ -17758,6 +17792,7 @@ api_none(python, "pandas/io/stata.Index", "transpose").
 api_none(python, "pandas/io/stata.Pandas4Warning", "version").
 api_none(python, "pandas/io/stata.RangeIndex", "all").
 api_none(python, "pandas/io/stata.RangeIndex", "any").
+api_none(python, "pandas/io/stata.RangeIndex", "argsort").
 api_none(python, "pandas/io/stata.RangeIndex", "dtype").
 api_none(python, "pandas/io/stata.RangeIndex", "empty").
 api_none(python, "pandas/io/stata.RangeIndex", "factorize").

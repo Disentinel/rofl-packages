@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "aiobotocore", "3.10.0", "aiobotocore-3.10.0-py3-none-any.whl", 579, 153, 20261213).
+pkg_derived(pypi, "aiobotocore", "3.10.0", "aiobotocore-3.10.0-py3-none-any.whl", 579, 184, 20261213).
 pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore").
 pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/args").
 pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/awsrequest").
@@ -60,12 +60,9 @@ pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "SSLError", 4).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "create_serializer", 2).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "from_pairs", 4).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "get", 2).
-pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/auth", "resolve_auth_type", 2).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/compat", "get_current_datetime", 1).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/compat", "total_seconds", 1).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/docs/docstring", "WaiterDocstring", 1).
-pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/exceptions", "OperationNotPageableError", 2).
-pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/exceptions", "UnknownClientMethodError", 1).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/useragent", "register_feature_id", 11).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/useragent", "register_feature_ids", 5).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "checker", "is_retryable", 1).
@@ -78,7 +75,6 @@ pkg_open_at(pypi, "aiobotocore", "3.10.0", "jmespath", "compile", 2).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "jmespath.compile", "search", 2).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "logging.getLogger", "debug", 16).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "logging.getLogger", "info", 8).
-pkg_open_at(pypi, "aiobotocore", "3.10.0", "super", "__init__", 27).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "super", "read", 2).
 pkg_open_at(pypi, "aiobotocore", "3.10.0", "super", "readinto", 2).
 pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/args.py:14", 2).
@@ -202,9 +198,6 @@ pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/awsrequest.py:AioAWSResponse
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/awsrequest.py:AioAWSResponse._text_prop", 3).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._get_client_args", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._register_retries", 2).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._register_s3express_events", 2).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/config.py:AioConfig.__init__", 7).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/config.py:AioConfig._validate_connector_args", 4).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:AioSmartDefaultsConfigStoreFactory.resolve_auto_mode", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioAssumeRoleProvider._load_creds_via_assume_role", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioAssumeRoleWithWebIdentityProvider._assume_role_with_web_identity", 2).
@@ -212,18 +205,14 @@ pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioCachedCred
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioContainerProvider.__init__", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioContainerProvider._retrieve_or_fail", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioDeferredRefreshableCredentials.__init__", 2).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioProcessProvider.__init__", 1).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioProcessProvider._retrieve_credentials_using", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioRefreshableCredentials.__init__", 4).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioRefreshableCredentials._create_lock", 6).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioRefreshableCredentials._refresh", 30).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:create_credential_resolver", 1).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:AioEndpointDiscoveryManager._refresh_current_endpoints", 2).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:AioEndpoint.__init__", 2).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:AioEndpointCreator.create_endpoint", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/hooks.py:AioHierarchicalEmitter._emit", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:AioAwsChunkedWrapper._make_chunk", 1).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:_handle_streaming_response", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:AIOHTTPSession.__aexit__", 4).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:AIOHTTPSession.__init__", 9).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:AIOHTTPSession._get_request_timeout", 4).
@@ -236,7 +225,6 @@ pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:AioPageIterator.
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:AioBaseRpcV2Parser._do_parse", 16).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:AioJSONParser._do_parse", 16).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:AioEndpointRulesetResolver._get_provider_params", 2).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioHttpxStreamingBody.__init__", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioHttpxStreamingBody._ensure_stream", 4).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioHttpxStreamingBody._fill_buffer", 8).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioHttpxStreamingBody.read", 9).
@@ -249,8 +237,6 @@ pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:AsyncCli
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket.py:AsyncTokenBucket.__init__", 1).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket.py:AsyncTokenBucket._acquire", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket.py:AsyncTokenBucket._create_condition", 2).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:AioRetryHandler.__init__", 1).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:AioSession.__init__", 1).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:AioSession._create_client", 1).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:AioRequestSigner._choose_signer", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:AioRequestSigner.get_auth_instance", 2).
@@ -268,6 +254,5 @@ pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioIMDSRegionProvid
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioInstanceMetadataFetcher._get_credentials", 4).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioInstanceMetadataFetcher._get_iam_role", 4).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioInstanceMetadataRegionFetcher._get_region", 2).
-pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioS3ExpressIdentityCache.__init__", 4).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioS3ExpressIdentityCache._create_lock", 2).
 pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:create_waiter_with_client", 2).

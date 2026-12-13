@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "grpcio", "1.86.0", "grpcio-1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", 462, 419, 20261213).
+pkg_derived(pypi, "grpcio", "1.86.0", "grpcio-1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", 462, 420, 20261213).
 pkg_module(pypi, "grpcio", "1.86.0", "grpc").
 pkg_module(pypi, "grpcio", "1.86.0", "grpc/aio").
 pkg_module(pypi, "grpcio", "1.86.0", "grpc/beta").
@@ -38,7 +38,6 @@ pkg_module(pypi, "grpcio", "1.86.0", "grpc/framework/interfaces/face/utilities")
 pkg_depends(pypi, "grpcio", "1.86.0", "typing-extensions").
 pkg_derived_with(pypi, "grpcio", "1.86.0", "typing-extensions/4.16.0/effects.rofl").
 pkg_open_at(pypi, "grpcio", "1.86.0", "concurrent.futures", "ThreadPoolExecutor", 1).
-pkg_open_at(pypi, "grpcio", "1.86.0", "super", "__init__", 1).
 pkg_unplaced_at(pypi, "grpcio", "1.86.0", "grpc/__init__.py:1885", 1).
 pkg_unplaced_at(pypi, "grpcio", "1.86.0", "grpc/__init__.py:1897", 1).
 pkg_unplaced_at(pypi, "grpcio", "1.86.0", "grpc/_simple_stubs.py:295", 1).

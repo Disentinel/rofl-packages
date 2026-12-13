@@ -3,12 +3,42 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "fastapi", "Body", stderr).
+api_effect(python, "fastapi", "Cookie", stderr).
+api_effect(python, "fastapi", "File", stderr).
+api_effect(python, "fastapi", "Form", stderr).
+api_effect(python, "fastapi", "Header", stderr).
+api_effect(python, "fastapi", "Path", stderr).
+api_effect(python, "fastapi", "Query", stderr).
 api_effect(python, "fastapi/cli", "main", stdout).
+api_effect(python, "fastapi/openapi/utils", "Body", stderr).
 api_effect(python, "fastapi/openapi/utils", "generate_operation_id", stderr).
 api_effect(python, "fastapi/openapi/utils", "generate_operation_id_for_path", stderr).
+api_effect(python, "fastapi/param_functions", "Body", stderr).
+api_effect(python, "fastapi/param_functions", "Cookie", stderr).
+api_effect(python, "fastapi/param_functions", "File", stderr).
+api_effect(python, "fastapi/param_functions", "Form", stderr).
+api_effect(python, "fastapi/param_functions", "Header", stderr).
+api_effect(python, "fastapi/param_functions", "Path", stderr).
+api_effect(python, "fastapi/param_functions", "Query", stderr).
+api_effect(python, "fastapi/params", "Body", stderr).
+api_effect(python, "fastapi/params", "Cookie", stderr).
+api_effect(python, "fastapi/params", "File", stderr).
+api_effect(python, "fastapi/params", "Form", stderr).
+api_effect(python, "fastapi/params", "Header", stderr).
+api_effect(python, "fastapi/params", "Param", stderr).
+api_effect(python, "fastapi/params", "Path", stderr).
+api_effect(python, "fastapi/params", "Query", stderr).
+api_effect(python, "fastapi/security", "OAuth2PasswordRequestForm", stderr).
+api_effect(python, "fastapi/security", "OAuth2PasswordRequestFormStrict", stderr).
+api_effect(python, "fastapi/security/oauth2", "Form", stderr).
+api_effect(python, "fastapi/security/oauth2", "OAuth2PasswordRequestForm", stderr).
+api_effect(python, "fastapi/security/oauth2", "OAuth2PasswordRequestFormStrict", stderr).
 api_effect(python, "fastapi/utils", "generate_operation_id_for_path", stderr).
 api_none(python, "fastapi", "Depends").
+api_none(python, "fastapi", "HTTPException").
 api_none(python, "fastapi", "Security").
+api_none(python, "fastapi", "WebSocketException").
 api_none(python, "fastapi.APIRouter", "add_api_route").
 api_none(python, "fastapi.APIRouter", "add_event_handler").
 api_none(python, "fastapi.APIRouter", "api_route").
@@ -94,7 +124,9 @@ api_none(python, "fastapi/exceptions", "DependencyScopeError").
 api_none(python, "fastapi/exceptions", "EndpointContext").
 api_none(python, "fastapi/exceptions", "FastAPIDeprecationWarning").
 api_none(python, "fastapi/exceptions", "FastAPIError").
+api_none(python, "fastapi/exceptions", "HTTPException").
 api_none(python, "fastapi/exceptions", "PydanticV1NotSupportedError").
+api_none(python, "fastapi/exceptions", "WebSocketException").
 api_none(python, "fastapi/exceptions.RequestValidationError", "errors").
 api_none(python, "fastapi/exceptions.ResponseValidationError", "errors").
 api_none(python, "fastapi/exceptions.ValidationException", "errors").
@@ -194,8 +226,14 @@ api_none(python, "fastapi/security.APIKeyHeader", "make_not_authenticated_error"
 api_none(python, "fastapi/security.APIKeyQuery", "check_api_key").
 api_none(python, "fastapi/security.APIKeyQuery", "make_not_authenticated_error").
 api_none(python, "fastapi/security.HTTPBasic", "make_authenticate_headers").
+api_none(python, "fastapi/security.HTTPBasic", "make_not_authenticated_error").
 api_none(python, "fastapi/security.HTTPBearer", "make_authenticate_headers").
+api_none(python, "fastapi/security.HTTPBearer", "make_not_authenticated_error").
 api_none(python, "fastapi/security.HTTPDigest", "make_authenticate_headers").
+api_none(python, "fastapi/security.HTTPDigest", "make_not_authenticated_error").
+api_none(python, "fastapi/security.OAuth2", "make_not_authenticated_error").
+api_none(python, "fastapi/security.OAuth2AuthorizationCodeBearer", "make_not_authenticated_error").
+api_none(python, "fastapi/security.OAuth2PasswordBearer", "make_not_authenticated_error").
 api_none(python, "fastapi/security.OpenIdConnect", "make_not_authenticated_error").
 api_none(python, "fastapi/security/api_key", "APIKeyBase").
 api_none(python, "fastapi/security/api_key", "APIKeyCookie").
@@ -216,18 +254,27 @@ api_none(python, "fastapi/security/http", "HTTPBase").
 api_none(python, "fastapi/security/http", "HTTPBasic").
 api_none(python, "fastapi/security/http", "HTTPBearer").
 api_none(python, "fastapi/security/http", "HTTPDigest").
+api_none(python, "fastapi/security/http", "HTTPException").
 api_none(python, "fastapi/security/http", "SecurityBase").
 api_none(python, "fastapi/security/http", "get_authorization_scheme_param").
 api_none(python, "fastapi/security/http.HTTPBase", "make_authenticate_headers").
+api_none(python, "fastapi/security/http.HTTPBase", "make_not_authenticated_error").
 api_none(python, "fastapi/security/http.HTTPBasic", "make_authenticate_headers").
+api_none(python, "fastapi/security/http.HTTPBasic", "make_not_authenticated_error").
 api_none(python, "fastapi/security/http.HTTPBearer", "make_authenticate_headers").
+api_none(python, "fastapi/security/http.HTTPBearer", "make_not_authenticated_error").
 api_none(python, "fastapi/security/http.HTTPDigest", "make_authenticate_headers").
+api_none(python, "fastapi/security/http.HTTPDigest", "make_not_authenticated_error").
+api_none(python, "fastapi/security/oauth2", "HTTPException").
 api_none(python, "fastapi/security/oauth2", "OAuth2").
 api_none(python, "fastapi/security/oauth2", "OAuth2AuthorizationCodeBearer").
 api_none(python, "fastapi/security/oauth2", "OAuth2PasswordBearer").
 api_none(python, "fastapi/security/oauth2", "SecurityBase").
 api_none(python, "fastapi/security/oauth2", "SecurityScopes").
 api_none(python, "fastapi/security/oauth2", "get_authorization_scheme_param").
+api_none(python, "fastapi/security/oauth2.OAuth2", "make_not_authenticated_error").
+api_none(python, "fastapi/security/oauth2.OAuth2AuthorizationCodeBearer", "make_not_authenticated_error").
+api_none(python, "fastapi/security/oauth2.OAuth2PasswordBearer", "make_not_authenticated_error").
 api_none(python, "fastapi/security/open_id_connect_url", "OpenIdConnect").
 api_none(python, "fastapi/security/open_id_connect_url", "SecurityBase").
 api_none(python, "fastapi/security/open_id_connect_url.OpenIdConnect", "make_not_authenticated_error").

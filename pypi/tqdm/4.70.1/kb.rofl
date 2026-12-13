@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "tqdm", "4.70.1", "tqdm-4.70.1-py3-none-any.whl", 965, 256, 20261213).
+pkg_derived(pypi, "tqdm", "4.70.1", "tqdm-4.70.1-py3-none-any.whl", 965, 261, 20261213).
 pkg_module(pypi, "tqdm", "4.70.1", "tqdm").
 pkg_module(pypi, "tqdm", "4.70.1", "tqdm/asyncio").
 pkg_module(pypi, "tqdm", "4.70.1", "tqdm/auto").
@@ -52,7 +52,6 @@ pkg_open_at(pypi, "tqdm", "4.70.1", "matplotlib/pyplot", "ticklabel_format", 1).
 pkg_open_at(pypi, "tqdm", "4.70.1", "multiprocessing", "RLock", 1).
 pkg_open_at(pypi, "tqdm", "4.70.1", "numpy", "ndenumerate", 1).
 pkg_open_at(pypi, "tqdm", "4.70.1", "object", "__getattr__", 9).
-pkg_open_at(pypi, "tqdm", "4.70.1", "pathlib", "Path", 2).
 pkg_open_at(pypi, "tqdm", "4.70.1", "requests", "Session", 2).
 pkg_open_at(pypi, "tqdm", "4.70.1", "rich/progress", "BarColumn", 1).
 pkg_open_at(pypi, "tqdm", "4.70.1", "rich/progress", "Progress", 1).
@@ -67,7 +66,6 @@ pkg_open_at(pypi, "tqdm", "4.70.1", "rich/progress.Progress", "update", 1).
 pkg_open_at(pypi, "tqdm", "4.70.1", "rich/progress.filesize", "pick_unit_and_suffix", 2).
 pkg_open_at(pypi, "tqdm", "4.70.1", "slack_sdk", "WebClient", 1).
 pkg_open_at(pypi, "tqdm", "4.70.1", "slack_sdk.WebClient", "chat_postMessage", 1).
-pkg_open_at(pypi, "tqdm", "4.70.1", "super", "__init__", 3).
 pkg_open_at(pypi, "tqdm", "4.70.1", "threading.Thread", "__init__", 2).
 pkg_open_at(pypi, "tqdm", "4.70.1", "tkinter", "DoubleVar", 1).
 pkg_open_at(pypi, "tqdm", "4.70.1", "tkinter", "StringVar", 1).
@@ -179,8 +177,6 @@ pkg_via(pypi, "tqdm", "4.70.1", "tqdm/cli.py:posix_pipe", 2).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/contrib/concurrent.py:_executor_map", 3).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/contrib/discord.py:DiscordIO.__init__", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/contrib/discord.py:tqdm_discord.__init__", 1).
-pkg_via(pypi, "tqdm", "4.70.1", "tqdm/contrib/logging.py:_TqdmLoggingHandler.__init__", 1).
-pkg_via(pypi, "tqdm", "4.70.1", "tqdm/contrib/logging.py:logging_redirect_tqdm", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/contrib/slack.py:SlackIO.__init__", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/contrib/slack.py:tqdm_slack.__init__", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/contrib/telegram.py:TelegramIO.__init__", 1).
@@ -192,8 +188,6 @@ pkg_via(pypi, "tqdm", "4.70.1", "tqdm/gui.py:tqdm_gui.display", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/notebook.py:tqdm_notebook.__init__", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/notebook.py:tqdm_notebook.display", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/notebook.py:tqdm_notebook.status_printer", 1).
-pkg_via(pypi, "tqdm", "4.70.1", "tqdm/rich.py:FractionColumn.__init__", 1).
-pkg_via(pypi, "tqdm", "4.70.1", "tqdm/rich.py:RateColumn.__init__", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/rich.py:tqdm_rich.__init__", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/rich.py:tqdm_rich.display", 1).
 pkg_via(pypi, "tqdm", "4.70.1", "tqdm/std.py:TqdmDefaultWriteLock.__init__", 32).

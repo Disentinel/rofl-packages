@@ -9,11 +9,16 @@ api_effect(python, "aiobotocore/httpxsession", "HttpxSession", stderr).
 api_effect(python, "aiobotocore/retries/standard", "HttpxSession", stderr).
 api_effect(python, "aiobotocore/waiter.AIOWaiter", "wait", sleep).
 api_effect(python, "aiobotocore/waiter.AnyioWaiter", "wait", sleep).
+api_none(python, "aiobotocore/args", "AioConfig").
 api_none(python, "aiobotocore/args", "create_parser").
+api_none(python, "aiobotocore/args.AioEndpointCreator", "create_endpoint").
+api_none(python, "aiobotocore/client", "AioS3ExpressIdentityResolver").
+api_none(python, "aiobotocore/client", "AnyioS3ExpressIdentityResolver").
 api_none(python, "aiobotocore/client", "AsyncPrimitives").
 api_none(python, "aiobotocore/client", "apply_request_checksum").
 api_none(python, "aiobotocore/client", "infer_async_primitives").
 api_none(python, "aiobotocore/client", "with_current_context").
+api_none(python, "aiobotocore/client.AioBaseClient", "get_paginator").
 api_none(python, "aiobotocore/client.AioRefreshableCredentials", "access_key").
 api_none(python, "aiobotocore/client.AioRefreshableCredentials", "account_id").
 api_none(python, "aiobotocore/client.AioRefreshableCredentials", "secret_key").
@@ -23,9 +28,14 @@ api_none(python, "aiobotocore/client.AnyioRefreshableCredentials", "access_key")
 api_none(python, "aiobotocore/client.AnyioRefreshableCredentials", "account_id").
 api_none(python, "aiobotocore/client.AnyioRefreshableCredentials", "secret_key").
 api_none(python, "aiobotocore/client.AnyioRefreshableCredentials", "token").
+api_none(python, "aiobotocore/config", "AioConfig").
 api_none(python, "aiobotocore/config", "is_httpx_session_cls").
 api_none(python, "aiobotocore/context", "start_as_current_context").
 api_none(python, "aiobotocore/context", "with_current_context").
+api_none(python, "aiobotocore/credentials", "AioAssumeRoleWithWebIdentityCredentialFetcher").
+api_none(python, "aiobotocore/credentials", "AioConfig").
+api_none(python, "aiobotocore/credentials", "AioProcessProvider").
+api_none(python, "aiobotocore/credentials", "AnyioProcessProvider").
 api_none(python, "aiobotocore/credentials", "AsyncPrimitives").
 api_none(python, "aiobotocore/credentials", "create_assume_role_refresher").
 api_none(python, "aiobotocore/credentials", "create_mfa_serial_refresher").
@@ -50,9 +60,15 @@ api_none(python, "aiobotocore/credentials.AnyioRefreshableCredentials", "access_
 api_none(python, "aiobotocore/credentials.AnyioRefreshableCredentials", "account_id").
 api_none(python, "aiobotocore/credentials.AnyioRefreshableCredentials", "secret_key").
 api_none(python, "aiobotocore/credentials.AnyioRefreshableCredentials", "token").
+api_none(python, "aiobotocore/endpoint", "AioEndpoint").
+api_none(python, "aiobotocore/endpoint", "AioHttpxStreamingBody").
+api_none(python, "aiobotocore/endpoint", "AnyioEndpoint").
 api_none(python, "aiobotocore/endpoint", "AsyncPrimitives").
+api_none(python, "aiobotocore/endpoint", "convert_to_response_dict").
+api_none(python, "aiobotocore/endpoint", "handle_checksum_body").
 api_none(python, "aiobotocore/endpoint", "infer_async_primitives").
 api_none(python, "aiobotocore/endpoint.AioEndpoint", "create_request").
+api_none(python, "aiobotocore/endpoint.AioEndpointCreator", "create_endpoint").
 api_none(python, "aiobotocore/endpoint.AioHttpxStreamingBody", "raw_stream").
 api_none(python, "aiobotocore/endpoint.AioHttpxStreamingBody", "readable").
 api_none(python, "aiobotocore/endpoint.AioHttpxStreamingBody", "set_socket_timeout").
@@ -73,7 +89,11 @@ api_none(python, "aiobotocore/hooks", "add_generate_presigned_post").
 api_none(python, "aiobotocore/hooks", "add_generate_presigned_url").
 api_none(python, "aiobotocore/hooks", "inject_presigned_url_ec2").
 api_none(python, "aiobotocore/hooks", "inject_presigned_url_rds").
+api_none(python, "aiobotocore/httpchecksum", "AioHttpxStreamingBody").
+api_none(python, "aiobotocore/httpchecksum", "AioHttpxStreamingChecksumBody").
+api_none(python, "aiobotocore/httpchecksum", "AioStreamingChecksumBody").
 api_none(python, "aiobotocore/httpchecksum", "apply_request_checksum").
+api_none(python, "aiobotocore/httpchecksum", "handle_checksum_body").
 api_none(python, "aiobotocore/httpchecksum.AioHttpxStreamingBody", "raw_stream").
 api_none(python, "aiobotocore/httpchecksum.AioHttpxStreamingBody", "readable").
 api_none(python, "aiobotocore/httpchecksum.AioHttpxStreamingBody", "set_socket_timeout").
@@ -98,6 +118,7 @@ api_none(python, "aiobotocore/paginate", "with_current_context").
 api_none(python, "aiobotocore/parsers", "create_parser").
 api_none(python, "aiobotocore/parsers.AioEventStream", "get_initial_response").
 api_none(python, "aiobotocore/parsers.AioResponseParserFactory", "create_parser").
+api_none(python, "aiobotocore/response", "AioHttpxStreamingBody").
 api_none(python, "aiobotocore/response.AioHttpxStreamingBody", "raw_stream").
 api_none(python, "aiobotocore/response.AioHttpxStreamingBody", "readable").
 api_none(python, "aiobotocore/response.AioHttpxStreamingBody", "set_socket_timeout").
@@ -120,16 +141,21 @@ api_none(python, "aiobotocore/retries/bucket.AsyncTokenBucket", "max_capacity").
 api_none(python, "aiobotocore/retries/bucket.AsyncTokenBucket", "max_rate").
 api_none(python, "aiobotocore/retries/bucket.AsyncTokenBucket", "set_max_rate").
 api_none(python, "aiobotocore/retries/special.AioRetryDDBChecksumError", "is_retryable").
+api_none(python, "aiobotocore/retries/standard", "AioRetryHandler").
 api_none(python, "aiobotocore/retries/standard", "AioStandardRetryConditions").
+api_none(python, "aiobotocore/retries/standard", "AnyioRetryHandler").
 api_none(python, "aiobotocore/retries/standard", "register_retry_handler").
 api_none(python, "aiobotocore/retries/standard.AioRetryDDBChecksumError", "is_retryable").
 api_none(python, "aiobotocore/retryhandler", "create_checker_from_retry_config").
 api_none(python, "aiobotocore/retryhandler", "create_retry_handler").
+api_none(python, "aiobotocore/session", "AioSession").
 api_none(python, "aiobotocore/session", "AsyncPrimitives").
 api_none(python, "aiobotocore/session", "ClientCreatorContext").
 api_none(python, "aiobotocore/session", "create_token_resolver").
+api_none(python, "aiobotocore/session", "get_session").
 api_none(python, "aiobotocore/session", "infer_async_primitives").
 api_none(python, "aiobotocore/session", "with_current_context").
+api_none(python, "aiobotocore/session.AioBaseClient", "get_paginator").
 api_none(python, "aiobotocore/session.AioCredentials", "get_access_key").
 api_none(python, "aiobotocore/session.AioCredentials", "get_account_id").
 api_none(python, "aiobotocore/session.AioCredentials", "get_frozen_credentials").
@@ -146,8 +172,13 @@ api_none(python, "aiobotocore/signers", "add_generate_db_auth_token").
 api_none(python, "aiobotocore/signers", "add_generate_presigned_post").
 api_none(python, "aiobotocore/signers", "add_generate_presigned_url").
 api_none(python, "aiobotocore/stub.AioStubber", "add_client_error").
+api_none(python, "aiobotocore/tokens", "AioConfig").
 api_none(python, "aiobotocore/tokens", "AsyncPrimitives").
 api_none(python, "aiobotocore/tokens", "create_token_resolver").
+api_none(python, "aiobotocore/utils", "AioS3ExpressIdentityCache").
+api_none(python, "aiobotocore/utils", "AioS3ExpressIdentityResolver").
+api_none(python, "aiobotocore/utils", "AnyioS3ExpressIdentityCache").
+api_none(python, "aiobotocore/utils", "AnyioS3ExpressIdentityResolver").
 api_none(python, "aiobotocore/utils.AioIdentityCache", "get_credentials").
 api_none(python, "aiobotocore/utils.AioS3ExpressIdentityCache", "build_refresh_callback").
 api_none(python, "aiobotocore/utils.AioS3RegionRedirector", "get_bucket_region").

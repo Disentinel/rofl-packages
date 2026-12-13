@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "opentelemetry-api", "1.46.1", "opentelemetry_api-1.46.1-py3-none-any.whl", 366, 256, 20261213).
+pkg_derived(pypi, "opentelemetry-api", "1.46.1", "opentelemetry_api-1.46.1-py3-none-any.whl", 366, 262, 20261213).
 pkg_module(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/attributes").
 pkg_module(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/baggage").
 pkg_module(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/baggage/propagation").
@@ -36,7 +36,6 @@ pkg_open_at(pypi, "opentelemetry-api", "1.46.1", "contextvars.ContextVar", "set"
 pkg_open_at(pypi, "opentelemetry-api", "1.46.1", "copy.deepcopy", "copy", 2).
 pkg_open_at(pypi, "opentelemetry-api", "1.46.1", "logging.getLogger", "exception", 1).
 pkg_open_at(pypi, "opentelemetry-api", "1.46.1", "logging.getLogger", "warning", 22).
-pkg_open_at(pypi, "opentelemetry-api", "1.46.1", "super", "__init__", 4).
 pkg_unplaced_at(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/baggage/__init__.py:47", 1).
 pkg_unplaced_at(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/baggage/__init__.py:61", 2).
 pkg_unplaced_at(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/baggage/__init__.py:76", 1).
@@ -91,10 +90,8 @@ pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/baggage/propagation/
 pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/baggage/propagation/__init__.py:_encode_baggage_pairs", 1).
 pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/context/__init__.py:get_value", 2).
 pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/context/__init__.py:set_value", 6).
-pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/logs/_internal/__init__.py:Logger.__init__", 1).
 pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/logs/_internal/__init__.py:_set_logger_provider", 2).
 pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/logs/_internal/__init__.py:get_logger_provider", 1).
-pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/metrics/_internal/__init__.py:Meter.__init__", 1).
 pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/metrics/_internal/__init__.py:Meter._log_instrument_registration_conflict", 7).
 pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/metrics/_internal/__init__.py:_set_meter_provider", 2).
 pkg_via(pypi, "opentelemetry-api", "1.46.1", "opentelemetry/metrics/_internal/__init__.py:get_meter_provider", 1).

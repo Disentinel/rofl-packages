@@ -4,11 +4,16 @@
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
 api_none(python, "python_multipart/decoders", "Base64Decoder").
+api_none(python, "python_multipart/decoders", "DecodeError").
 api_none(python, "python_multipart/decoders", "QuotedPrintableDecoder").
 api_none(python, "python_multipart/decoders", "SupportsWrite").
 api_none(python, "python_multipart/decoders.SupportsWrite", "write").
+api_none(python, "python_multipart/exceptions", "DecodeError").
 api_none(python, "python_multipart/exceptions", "FileError").
 api_none(python, "python_multipart/exceptions", "FormParserError").
+api_none(python, "python_multipart/exceptions", "MultipartParseError").
+api_none(python, "python_multipart/exceptions", "ParseError").
+api_none(python, "python_multipart/exceptions", "QuerystringParseError").
 api_none(python, "python_multipart/multipart", "Base64Decoder").
 api_none(python, "python_multipart/multipart", "Field").
 api_none(python, "python_multipart/multipart", "FileConfig").
@@ -16,9 +21,11 @@ api_none(python, "python_multipart/multipart", "FileError").
 api_none(python, "python_multipart/multipart", "FormParserConfig").
 api_none(python, "python_multipart/multipart", "FormParserError").
 api_none(python, "python_multipart/multipart", "MultipartCallbacks").
+api_none(python, "python_multipart/multipart", "MultipartParseError").
 api_none(python, "python_multipart/multipart", "MultipartState").
 api_none(python, "python_multipart/multipart", "OctetStreamCallbacks").
 api_none(python, "python_multipart/multipart", "QuerystringCallbacks").
+api_none(python, "python_multipart/multipart", "QuerystringParseError").
 api_none(python, "python_multipart/multipart", "QuerystringState").
 api_none(python, "python_multipart/multipart", "QuotedPrintableDecoder").
 api_none(python, "python_multipart/multipart", "SupportsRead").

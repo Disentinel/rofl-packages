@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "boto3", "1.44.23", "boto3-1.44.23-py3-none-any.whl", 325, 228, 20261213).
+pkg_derived(pypi, "boto3", "1.44.23", "boto3-1.44.23-py3-none-any.whl", 325, 236, 20261213).
 pkg_module(pypi, "boto3", "1.44.23", "boto3").
 pkg_module(pypi, "boto3", "1.44.23", "boto3/compat").
 pkg_module(pypi, "boto3", "1.44.23", "boto3/crt").
@@ -39,7 +39,6 @@ pkg_depends(pypi, "boto3", "1.44.23", "s3transfer").
 pkg_derived_with(pypi, "boto3", "1.44.23", "botocore/1.44.23/effects.rofl").
 pkg_derived_with(pypi, "boto3", "1.44.23", "jmespath/1.1.0/effects.rofl").
 pkg_derived_with(pypi, "boto3", "1.44.23", "s3transfer/0.19.3/effects.rofl").
-pkg_open_at(pypi, "boto3", "1.44.23", "Exception", "__init__", 4).
 pkg_open_at(pypi, "boto3", "1.44.23", "botocore", "get_session", 2).
 pkg_open_at(pypi, "boto3", "1.44.23", "botocore.get_session", "create_client", 2).
 pkg_open_at(pypi, "boto3", "1.44.23", "botocore.get_session", "get_available_partitions", 2).
@@ -64,7 +63,6 @@ pkg_open_at(pypi, "boto3", "1.44.23", "logging.getLogger", "debug", 5).
 pkg_open_at(pypi, "boto3", "1.44.23", "logging.getLogger", "setLevel", 1).
 pkg_open_at(pypi, "boto3", "1.44.23", "logging.getLogger", "warning", 4).
 pkg_open_at(pypi, "boto3", "1.44.23", "os", "fspath", 4).
-pkg_open_at(pypi, "boto3", "1.44.23", "super", "__init__", 4).
 pkg_open_at(pypi, "boto3", "1.44.23", "warnings", "filterwarnings", 1).
 pkg_unplaced_at(pypi, "boto3", "1.44.23", "boto3/__init__.py:102", 1).
 pkg_unplaced_at(pypi, "boto3", "1.44.23", "boto3/__init__.py:93", 1).
@@ -104,9 +102,7 @@ pkg_via(pypi, "boto3", "1.44.23", "boto3/crt.py:create_crt_transfer_manager", 2)
 pkg_via(pypi, "boto3", "1.44.23", "boto3/dynamodb/conditions.py:ConditionExpressionBuilder._build_expression", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/dynamodb/table.py:BatchWriter._add_request_and_process", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/dynamodb/transform.py:ParameterTransformer._transform_parameters", 1).
-pkg_via(pypi, "boto3", "1.44.23", "boto3/exceptions.py:DynamoDBNeedsConditionError.__init__", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/exceptions.py:ResourceNotExistsError.__init__", 2).
-pkg_via(pypi, "boto3", "1.44.23", "boto3/exceptions.py:RetriesExceededError.__init__", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/exceptions.py:UnknownAPIVersionError.__init__", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/resources/factory.py:ResourceFactory._load_attributes", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/resources/factory.py:ResourceFactory._load_collections", 2).
@@ -119,7 +115,6 @@ pkg_via(pypi, "boto3", "1.44.23", "boto3/s3/inject.py:disable_threading_if_appen
 pkg_via(pypi, "boto3", "1.44.23", "boto3/s3/transfer.py:S3Transfer.__init__", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/s3/transfer.py:S3Transfer.download_file", 1).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/s3/transfer.py:S3Transfer.upload_file", 1).
-pkg_via(pypi, "boto3", "1.44.23", "boto3/s3/transfer.py:TransferConfig.__init__", 5).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/s3/transfer.py:_create_default_transfer_manager", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/s3/transfer.py:_should_use_crt", 2).
 pkg_via(pypi, "boto3", "1.44.23", "boto3/s3/transfer.py:create_transfer_manager", 5).

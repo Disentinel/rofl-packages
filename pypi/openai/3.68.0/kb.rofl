@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "openai", "3.68.0", "openai-3.68.0-py3-none-any.whl", 22601, 6606, 20261213).
+pkg_derived(pypi, "openai", "3.68.0", "openai-3.68.0-py3-none-any.whl", 22601, 6632, 20261213).
 pkg_module(pypi, "openai", "3.68.0", "openai").
 pkg_module(pypi, "openai", "3.68.0", "openai/pagination").
 pkg_module(pypi, "openai", "3.68.0", "openai/version").
@@ -2215,7 +2215,6 @@ pkg_open_at(pypi, "openai", "3.68.0", "SyncPageT", "has_next_page", 1).
 pkg_open_at(pypi, "openai", "3.68.0", "_ModelT", "copy", 5).
 pkg_open_at(pypi, "openai", "3.68.0", "_ModelT", "get_max_retries", 22).
 pkg_open_at(pypi, "openai", "3.68.0", "_ModelT", "model_copy", 5).
-pkg_open_at(pypi, "openai", "3.68.0", "anyio", "Path", 4).
 pkg_open_at(pypi, "openai", "3.68.0", "anyio.Path", "open", 4).
 pkg_open_at(pypi, "openai", "3.68.0", "asyncio", "Event", 6).
 pkg_open_at(pypi, "openai", "3.68.0", "asyncio", "Lock", 1).
@@ -2250,10 +2249,8 @@ pkg_open_at(pypi, "openai", "3.68.0", "logging", "getLogger", 12).
 pkg_open_at(pypi, "openai", "3.68.0", "logging.getLogger", "debug", 40).
 pkg_open_at(pypi, "openai", "3.68.0", "object", "close", 1).
 pkg_open_at(pypi, "openai", "3.68.0", "os.environ.get", "rstrip", 4).
-pkg_open_at(pypi, "openai", "3.68.0", "pathlib", "Path", 1).
 pkg_open_at(pypi, "openai", "3.68.0", "pydantic", "TypeAdapter", 2).
 pkg_open_at(pypi, "openai", "3.68.0", "pydantic", "create_model", 1).
-pkg_open_at(pypi, "openai", "3.68.0", "super", "__init__", 27).
 pkg_open_at(pypi, "openai", "3.68.0", "super", "construct", 4).
 pkg_open_at(pypi, "openai", "3.68.0", "super", "dict", 238).
 pkg_open_at(pypi, "openai", "3.68.0", "super", "has_next_page", 14).
@@ -2322,10 +2319,8 @@ pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_legacy_response.py:469", 1).
 pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_legacy_response.py:472", 1).
 pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_legacy_response.py:485", 1).
 pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_legacy_response.py:489", 1).
-pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_models.py:1030", 4).
 pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_models.py:112", 238).
 pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_models.py:271", 238).
-pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_models.py:285", 238).
 pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_models.py:970", 4).
 pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_response.py:278", 1).
 pkg_unplaced_at(pypi, "openai", "3.68.0", "openai/_response.py:317", 1).
@@ -9747,7 +9742,6 @@ pkg_via(pypi, "openai", "3.68.0", "openai/_models.py:construct_type", 241).
 pkg_via(pypi, "openai", "3.68.0", "openai/_resource.py:AsyncAPIResource._sleep", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/_response.py:APIResponse.read", 3).
 pkg_via(pypi, "openai", "3.68.0", "openai/_response.py:AsyncAPIResponse.read", 3).
-pkg_via(pypi, "openai", "3.68.0", "openai/_response.py:StreamAlreadyConsumed.__init__", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/_streaming.py:AsyncStream.__stream__", 4).
 pkg_via(pypi, "openai", "3.68.0", "openai/_streaming.py:AsyncStream.close", 4).
 pkg_via(pypi, "openai", "3.68.0", "openai/_streaming.py:Stream.__stream__", 4).
@@ -9783,15 +9777,12 @@ pkg_via(pypi, "openai", "3.68.0", "openai/lib/_pydantic.py:to_strict_json_schema
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/_tool_lifecycle.py:invoke", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/_tool_lifecycle.py:rotated_idempotency_headers", 4).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/_tools.py:pydantic_function_tool", 2).
-pkg_via(pypi, "openai", "3.68.0", "openai/lib/azure.py:_copy_azure_auth", 4).
-pkg_via(pypi, "openai", "3.68.0", "openai/lib/azure.py:_resolve_azure_auth", 4).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/bedrock.py:_constructor_accepts_keyword", 4).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/bedrock.py:_copy_configuration", 4).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/bedrock.py:_legacy_provider", 4).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/beta/agents/_artifacts.py:AgentResultArtifacts._find", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/beta/agents/_artifacts.py:AsyncAgentResultArtifacts._find", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/beta/agents/_output.py:validate_output_type", 2).
-pkg_via(pypi, "openai", "3.68.0", "openai/lib/beta/agents/_result.py:AgentOutputParseError.__init__", 1).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/beta/agents/_schema.py:model_schema", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/beta/agents/_tools.py:pydantic_function_tool", 1).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/browser.py:AsyncBrowserToolset._execute", 2).
@@ -9807,7 +9798,6 @@ pkg_via(pypi, "openai", "3.68.0", "openai/lib/computer.py:_prepare", 6).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/computer.py:_rotate_computer_key", 6).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/computer.py:_snapshot_call", 8).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/computer.py:_snapshot_response", 8).
-pkg_via(pypi, "openai", "3.68.0", "openai/lib/decisions_tool_runner.py:DecisionsToolRunnerCancelledError.__init__", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/decisions_tool_runner.py:_Run.__init__", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/decisions_tool_runner.py:_Run.candidates", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/decisions_tool_runner.py:_Run.own", 2).
@@ -9828,7 +9818,6 @@ pkg_via(pypi, "openai", "3.68.0", "openai/lib/responses_tool_runner.py:Responses
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/responses_tool_runner.py:ResponsesToolRunner._dispatch", 1).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/responses_tool_runner.py:ResponsesToolRunner.iterate", 1).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/responses_tool_runner.py:ResponsesToolRunner.iterate.settle", 1).
-pkg_via(pypi, "openai", "3.68.0", "openai/lib/responses_tool_runner.py:ToolRunnerCancelledError.__init__", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/responses_tool_runner.py:_Run.__init__", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/responses_tool_runner.py:_Run.accept", 2).
 pkg_via(pypi, "openai", "3.68.0", "openai/lib/responses_tool_runner.py:_Run.append_boundary_text", 2).

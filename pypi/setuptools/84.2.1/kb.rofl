@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "setuptools", "84.2.1", "setuptools-84.2.1-py3-none-any.whl", 1048, 275, 20261213).
+pkg_derived(pypi, "setuptools", "84.2.1", "setuptools-84.2.1-py3-none-any.whl", 1048, 283, 20261213).
 pkg_module(pypi, "setuptools", "84.2.1", "setuptools").
 pkg_module(pypi, "setuptools", "84.2.1", "setuptools/archive_util").
 pkg_module(pypi, "setuptools", "84.2.1", "setuptools/build_meta").
@@ -120,7 +120,6 @@ pkg_open_at(pypi, "setuptools", "84.2.1", "os.basename", "startswith", 1).
 pkg_open_at(pypi, "setuptools", "84.2.1", "os.normcase", "startswith", 1).
 pkg_open_at(pypi, "setuptools", "84.2.1", "p", "startswith", 17).
 pkg_open_at(pypi, "setuptools", "84.2.1", "p", "strip", 1).
-pkg_open_at(pypi, "setuptools", "84.2.1", "pathlib", "Path", 9).
 pkg_open_at(pypi, "setuptools", "84.2.1", "pkg", "split", 2).
 pkg_open_at(pypi, "setuptools", "84.2.1", "posixpath.dirname", "endswith", 2).
 pkg_open_at(pypi, "setuptools", "84.2.1", "re.match", "group", 1).
@@ -128,7 +127,6 @@ pkg_open_at(pypi, "setuptools", "84.2.1", "s", "contains", 1).
 pkg_open_at(pypi, "setuptools", "84.2.1", "s", "strip", 1).
 pkg_open_at(pypi, "setuptools", "84.2.1", "stat", "S_IFMT", 2).
 pkg_open_at(pypi, "setuptools", "84.2.1", "stat", "S_IMODE", 2).
-pkg_open_at(pypi, "setuptools", "84.2.1", "super", "__init__", 36).
 pkg_open_at(pypi, "setuptools", "84.2.1", "super", "add_defaults", 2).
 pkg_open_at(pypi, "setuptools", "84.2.1", "super", "copy_file", 2).
 pkg_open_at(pypi, "setuptools", "84.2.1", "super", "finalize_options", 2).
@@ -615,7 +613,6 @@ pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_ext.py:build_ext
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_ext.py:build_ext.write_stub", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_ext.py:get_abi3_suffix", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_py.py:_IncludePackageDataAbuse.__init__", 2).
-pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_py.py:_IncludePackageDataAbuse.importable_subpackage", 2).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_py.py:_IncludePackageDataAbuse.warn", 2).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_py.py:build_py._filter_build_files", 2).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_py.py:build_py._get_module_mapping", 2).
@@ -627,7 +624,6 @@ pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_py.py:build_py.g
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/build_py.py:build_py.get_package_dir", 2).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/editable_wheel.py:editable_wheel._create_wheel_file", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/editable_wheel.py:editable_wheel._ensure_dist_info", 1).
-pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/egg_info.py:FileList.__init__", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/egg_info.py:FileList._remove_files", 4).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/egg_info.py:FileList._safe_path", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/command/egg_info.py:InfoCommon._maybe_tag", 5).
@@ -663,7 +659,6 @@ pkg_via(pypi, "setuptools", "84.2.1", "setuptools/compat/py310.py:add_note", 4).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/config/_apply_pyprojecttoml.py:apply", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/config/_validate_pyproject/__init__.py:validate", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/config/expand.py:StaticModule.__init__", 1).
-pkg_via(pypi, "setuptools", "84.2.1", "setuptools/config/expand.py:_assert_local", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/config/expand.py:_filter_existing_files", 1).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/config/expand.py:_find_module", 2).
 pkg_via(pypi, "setuptools", "84.2.1", "setuptools/config/expand.py:_find_spec", 2).

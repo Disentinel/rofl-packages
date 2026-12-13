@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "hatchling", "1.33.0", "hatchling-1.33.0-py3-none-any.whl", 1456, 874, 20261213).
+pkg_derived(pypi, "hatchling", "1.33.0", "hatchling-1.33.0-py3-none-any.whl", 1456, 883, 20261213).
 pkg_module(pypi, "hatchling", "1.33.0", "hatchling").
 pkg_module(pypi, "hatchling", "1.33.0", "hatchling/build").
 pkg_module(pypi, "hatchling", "1.33.0", "hatchling/ouroboros").
@@ -129,7 +129,6 @@ pkg_open_at(pypi, "hatchling", "1.33.0", "relative_path", "replace", 8).
 pkg_open_at(pypi, "hatchling", "1.33.0", "sdk_match", "group", 1).
 pkg_open_at(pypi, "hatchling", "1.33.0", "stat", "S_ISDIR", 1).
 pkg_open_at(pypi, "hatchling", "1.33.0", "subprocess.check_output", "strip", 1).
-pkg_open_at(pypi, "hatchling", "1.33.0", "super", "__init__", 1).
 pkg_open_at(pypi, "hatchling", "1.33.0", "super", "format_field", 1).
 pkg_open_at(pypi, "hatchling", "1.33.0", "super", "get_value", 1).
 pkg_open_at(pypi, "hatchling", "1.33.0", "super", "parse", 1).
@@ -288,7 +287,6 @@ pkg_unplaced_at(pypi, "hatchling", "1.33.0", "hatchling/utils/context.py:112", 2
 pkg_unplaced_at(pypi, "hatchling", "1.33.0", "hatchling/utils/context.py:155", 1).
 pkg_unplaced_at(pypi, "hatchling", "1.33.0", "hatchling/utils/context.py:166", 1).
 pkg_unplaced_at(pypi, "hatchling", "1.33.0", "hatchling/version/scheme/plugin/interface.py:72", 6).
-pkg_unplaced_at(pypi, "hatchling", "1.33.0", "hatchling/version/scheme/standard.py:84", 1).
 pkg_unplaced_at(pypi, "hatchling", "1.33.0", "hatchling/version/scheme/standard.py:97", 1).
 pkg_unplaced_at(pypi, "hatchling", "1.33.0", "hatchling/version/source/code.py:15", 2).
 pkg_unplaced_at(pypi, "hatchling", "1.33.0", "hatchling/version/source/code.py:29", 2).
@@ -348,8 +346,6 @@ pkg_via(pypi, "hatchling", "1.33.0", "hatchling/metadata/utils.py:is_valid_impor
 pkg_via(pypi, "hatchling", "1.33.0", "hatchling/metadata/utils.py:normalize_requirement", 3).
 pkg_via(pypi, "hatchling", "1.33.0", "hatchling/ouroboros.py:read_dependencies", 3).
 pkg_via(pypi, "hatchling", "1.33.0", "hatchling/plugin/manager.py:ClassRegister.collect", 1).
-pkg_via(pypi, "hatchling", "1.33.0", "hatchling/utils/context.py:Context.__init__", 6).
-pkg_via(pypi, "hatchling", "1.33.0", "hatchling/utils/context.py:ContextStringFormatter.__init__", 2).
 pkg_via(pypi, "hatchling", "1.33.0", "hatchling/utils/fs.py:path_to_uri", 2).
 pkg_via(pypi, "hatchling", "1.33.0", "hatchling/version/core.py:VersionFile.read", 4).
 pkg_via(pypi, "hatchling", "1.33.0", "hatchling/version/scheme/standard.py:StandardScheme.update", 1).

@@ -3,6 +3,17 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "filelock.AsyncSoftFileLease", "break_lock", disk_delete).
+api_effect(python, "filelock.AsyncSoftFileLease", "force_break", disk_delete).
+api_effect(python, "filelock.AsyncSoftFileLock", "break_lock", disk_delete).
+api_effect(python, "filelock.MarkerSoftFileLock", "break_lock", disk_delete).
+api_effect(python, "filelock.MarkerSoftFileLock", "force_break", disk_delete).
+api_effect(python, "filelock.SoftFileLease", "break_lock", disk_delete).
+api_effect(python, "filelock.SoftFileLease", "force_break", disk_delete).
+api_effect(python, "filelock.SoftFileLock", "break_lock", disk_delete).
+api_effect(python, "filelock/asyncio.AsyncSoftFileLease", "break_lock", disk_delete).
+api_effect(python, "filelock/asyncio.AsyncSoftFileLease", "force_break", disk_delete).
+api_effect(python, "filelock/asyncio.AsyncSoftFileLock", "break_lock", disk_delete).
 api_none(python, "filelock", "AcquireReturnProxy").
 api_none(python, "filelock", "AcquireWait").
 api_none(python, "filelock", "AsyncAcquireReadWriteReturnProxy").

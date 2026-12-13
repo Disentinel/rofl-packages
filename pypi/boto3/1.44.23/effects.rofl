@@ -28,7 +28,9 @@ api_none(python, "boto3/dynamodb/conditions", "ConditionAttributeBase").
 api_none(python, "boto3/dynamodb/conditions", "ConditionBase").
 api_none(python, "boto3/dynamodb/conditions", "ConditionExpressionBuilder").
 api_none(python, "boto3/dynamodb/conditions", "Contains").
+api_none(python, "boto3/dynamodb/conditions", "DynamoDBNeedsConditionError").
 api_none(python, "boto3/dynamodb/conditions", "DynamoDBNeedsKeyConditionError").
+api_none(python, "boto3/dynamodb/conditions", "DynamoDBOperationNotSupportedError").
 api_none(python, "boto3/dynamodb/conditions", "Equals").
 api_none(python, "boto3/dynamodb/conditions", "GreaterThan").
 api_none(python, "boto3/dynamodb/conditions", "GreaterThanEquals").
@@ -131,11 +133,14 @@ api_none(python, "boto3/ec2/deletetags", "CustomModeledAction").
 api_none(python, "boto3/ec2/deletetags", "inject_delete_tags").
 api_none(python, "boto3/ec2/deletetags.CustomModeledAction", "inject").
 api_none(python, "boto3/exceptions", "Boto3Error").
+api_none(python, "boto3/exceptions", "DynamoDBNeedsConditionError").
 api_none(python, "boto3/exceptions", "DynamoDBNeedsKeyConditionError").
+api_none(python, "boto3/exceptions", "DynamoDBOperationNotSupportedError").
 api_none(python, "boto3/exceptions", "InvalidCrtTransferConfigError").
 api_none(python, "boto3/exceptions", "NoVersionFound").
 api_none(python, "boto3/exceptions", "PythonDeprecationWarning").
 api_none(python, "boto3/exceptions", "ResourceLoadException").
+api_none(python, "boto3/exceptions", "RetriesExceededError").
 api_none(python, "boto3/exceptions", "S3TransferFailedError").
 api_none(python, "boto3/exceptions", "S3UploadFailedError").
 api_none(python, "boto3/resources/action", "Action").
@@ -211,6 +216,7 @@ api_none(python, "boto3/resources/response", "all_not_none").
 api_none(python, "boto3/resources/response", "build_empty_response").
 api_none(python, "boto3/resources/response.ResourceHandler", "handle_response_item").
 api_none(python, "boto3/s3/inject", "ProgressCallbackInvoker").
+api_none(python, "boto3/s3/inject", "TransferConfig").
 api_none(python, "boto3/s3/inject", "bucket_load").
 api_none(python, "boto3/s3/inject", "inject_bucket_methods").
 api_none(python, "boto3/s3/inject", "inject_object_methods").
@@ -222,7 +228,9 @@ api_none(python, "boto3/s3/inject", "register_feature_id").
 api_none(python, "boto3/s3/inject", "with_current_context").
 api_none(python, "boto3/s3/inject.ProgressCallbackInvoker", "on_progress").
 api_none(python, "boto3/s3/transfer", "ProgressCallbackInvoker").
+api_none(python, "boto3/s3/transfer", "RetriesExceededError").
 api_none(python, "boto3/s3/transfer", "S3UploadFailedError").
+api_none(python, "boto3/s3/transfer", "TransferConfig").
 api_none(python, "boto3/s3/transfer", "has_minimum_crt_version").
 api_none(python, "boto3/s3/transfer.ProgressCallbackInvoker", "on_progress").
 api_none(python, "boto3/session", "ResourceFactory").

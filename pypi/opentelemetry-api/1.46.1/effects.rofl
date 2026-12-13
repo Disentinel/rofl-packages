@@ -44,7 +44,9 @@ api_none(python, "opentelemetry/context/contextvars_context.Context", "pop").
 api_none(python, "opentelemetry/context/contextvars_context.Context", "popitem").
 api_none(python, "opentelemetry/context/contextvars_context.Context", "setdefault").
 api_none(python, "opentelemetry/context/contextvars_context.Context", "update").
+api_none(python, "opentelemetry/logs", "Logger").
 api_none(python, "opentelemetry/logs", "LoggerProvider").
+api_none(python, "opentelemetry/logs", "NoOpLogger").
 api_none(python, "opentelemetry/logs", "NoOpLoggerProvider").
 api_none(python, "opentelemetry/logs", "SeverityNumber").
 api_none(python, "opentelemetry/logs.Logger", "emit").
@@ -52,14 +54,17 @@ api_none(python, "opentelemetry/logs.Logger", "enabled").
 api_none(python, "opentelemetry/logs.LoggerProvider", "get_logger").
 api_none(python, "opentelemetry/logs.NoOpLogger", "emit").
 api_none(python, "opentelemetry/logs.NoOpLogger", "enabled").
+api_none(python, "opentelemetry/logs.NoOpLoggerProvider", "get_logger").
 api_none(python, "opentelemetry/metrics", "Asynchronous").
 api_none(python, "opentelemetry/metrics", "CallbackOptions").
 api_none(python, "opentelemetry/metrics", "Counter").
 api_none(python, "opentelemetry/metrics", "Histogram").
 api_none(python, "opentelemetry/metrics", "Instrument").
+api_none(python, "opentelemetry/metrics", "Meter").
 api_none(python, "opentelemetry/metrics", "MeterProvider").
 api_none(python, "opentelemetry/metrics", "NoOpCounter").
 api_none(python, "opentelemetry/metrics", "NoOpHistogram").
+api_none(python, "opentelemetry/metrics", "NoOpMeter").
 api_none(python, "opentelemetry/metrics", "NoOpMeterProvider").
 api_none(python, "opentelemetry/metrics", "NoOpObservableCounter").
 api_none(python, "opentelemetry/metrics", "NoOpObservableGauge").
@@ -88,6 +93,7 @@ api_none(python, "opentelemetry/metrics.NoOpHistogram", "record").
 api_none(python, "opentelemetry/metrics.NoOpMeter", "name").
 api_none(python, "opentelemetry/metrics.NoOpMeter", "schema_url").
 api_none(python, "opentelemetry/metrics.NoOpMeter", "version").
+api_none(python, "opentelemetry/metrics.NoOpMeterProvider", "get_meter").
 api_none(python, "opentelemetry/metrics.NoOpUpDownCounter", "add").
 api_none(python, "opentelemetry/metrics.Observation", "attributes").
 api_none(python, "opentelemetry/metrics.Observation", "context").

@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "s3transfer", "0.19.3", "s3transfer-0.19.3-py3-none-any.whl", 614, 420, 20261213).
+pkg_derived(pypi, "s3transfer", "0.19.3", "s3transfer-0.19.3-py3-none-any.whl", 614, 423, 20261213).
 pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer").
 pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth").
 pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/compat").
@@ -51,7 +51,6 @@ pkg_open_at(pypi, "s3transfer", "0.19.3", "stat", "S_ISBLK", 4).
 pkg_open_at(pypi, "s3transfer", "0.19.3", "stat", "S_ISCHR", 4).
 pkg_open_at(pypi, "s3transfer", "0.19.3", "stat", "S_ISFIFO", 4).
 pkg_open_at(pypi, "s3transfer", "0.19.3", "stat", "S_ISSOCK", 4).
-pkg_open_at(pypi, "s3transfer", "0.19.3", "super", "__init__", 1).
 pkg_open_at(pypi, "s3transfer", "0.19.3", "sys", "exc_info", 1).
 pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:166", 1).
 pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:173", 1).
@@ -184,7 +183,6 @@ pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:TransferFuture.canc
 pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:TransferFuture.done", 2).
 pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferManager._shutdown", 2).
 pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferManager._submit_transfer", 8).
-pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:BaseS3TransferProcess.__init__", 2).
 pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:ClientFactory.__init__", 1).
 pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:ProcessPoolDownloader._shutdown_if_needed", 1).
 pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:ProcessPoolDownloader._start_if_needed", 1).

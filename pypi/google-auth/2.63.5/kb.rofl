@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "google-auth", "2.63.5", "google_auth-2.63.5-py3-none-any.whl", 880, 520, 20261213).
+pkg_derived(pypi, "google-auth", "2.63.5", "google_auth-2.63.5-py3-none-any.whl", 880, 568, 20261213).
 pkg_module(pypi, "google-auth", "2.63.5", "google/auth").
 pkg_module(pypi, "google-auth", "2.63.5", "google/auth/api_key").
 pkg_module(pypi, "google-auth", "2.63.5", "google/auth/app_engine").
@@ -97,7 +97,6 @@ pkg_open_at(pypi, "google-auth", "2.63.5", "response_data", "get", 1).
 pkg_open_at(pypi, "google-auth", "2.63.5", "s", "to_bytes", 3).
 pkg_open_at(pypi, "google-auth", "2.63.5", "ssl", "create_default_context", 2).
 pkg_open_at(pypi, "google-auth", "2.63.5", "ssl.create_default_context", "load_cert_chain", 1).
-pkg_open_at(pypi, "google-auth", "2.63.5", "super", "__init__", 4).
 pkg_open_at(pypi, "google-auth", "2.63.5", "super", "close", 1).
 pkg_open_at(pypi, "google-auth", "2.63.5", "super", "request", 1).
 pkg_open_at(pypi, "google-auth", "2.63.5", "sys.stdin", "isatty", 1).
@@ -149,7 +148,6 @@ pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/downscoped.py:490", 
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/downscoped.py:492", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/downscoped.py:498", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/downscoped.py:499", 1).
-pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/exceptions.py:23", 17).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/external_account.py:440", 4).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/external_account.py:443", 4).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/external_account.py:749", 1).
@@ -202,7 +200,6 @@ pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:115", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:267", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:268", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:320", 1).
-pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:516", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:518", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:520", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:531", 1).
@@ -210,7 +207,6 @@ pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:569", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:584", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:600", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:659", 1).
-pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:824", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:826", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:828", 1).
 pkg_unplaced_at(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:978", 1).
@@ -278,15 +274,11 @@ pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_default.py:_get_explicit_en
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_default.py:_get_gce_credentials", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_default.py:_get_gcloud_sdk_credentials", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_default.py:_load_credentials_from_info", 2).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_exponential_backoff.py:AsyncExponentialBackoff.__init__", 1).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_exponential_backoff.py:ExponentialBackoff.__init__", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_helpers.py:compare_universe_domains", 6).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_helpers.py:request_log", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_helpers.py:to_bytes", 13).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_helpers.py:utcfromtimestamp", 2).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_helpers.py:utcnow", 53).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_helpers.py:validate_universe_domain", 10).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_refresh_worker.py:RefreshThread.__init__", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_regional_access_boundary_utils.py:is_regional_access_boundary_lookup_enabled", 24).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_service_account_info.py:from_dict", 5).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/_service_account_info.py:from_filename", 5).
@@ -297,8 +289,6 @@ pkg_via(pypi, "google-auth", "2.63.5", "google/auth/aio/transport/mtls.py:get_cl
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/aio/transport/sessions.py:AsyncAuthorizedSession.configure_mtls_channel._do_configure", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/aio/transport/sessions.py:AsyncAuthorizedSession.request", 6).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/aio/transport/sessions.py:AsyncAuthorizedSession.request._recover_auth_state", 1).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/aio/transport/sessions.py:timeout_guard", 1).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/aio/transport/sessions.py:timeout_guard._remaining_time", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/aws.py:_DefaultAwsSecurityCredentialsSupplier.__init__", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/aws.py:_generate_authentication_header_map", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/compute_engine/_metadata.py:_get_explicit_universe_domain", 2).
@@ -320,8 +310,6 @@ pkg_via(pypi, "google-auth", "2.63.5", "google/auth/crypt/_cryptography_rsa.py:R
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/crypt/_cryptography_rsa.py:RSAVerifier.from_string", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/crypt/base.py:FromServiceAccountMixin.from_service_account_info", 5).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/crypt/es.py:_ESAttributes.from_key", 6).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/exceptions.py:GoogleAuthError.__init__", 69).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/exceptions.py:ReauthFailError.__init__", 4).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/external_account.py:Credentials.__init__", 3).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/external_account.py:Credentials._create_default_metrics_options", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/external_account.py:Credentials._perform_refresh_token", 4).
@@ -333,9 +321,7 @@ pkg_via(pypi, "google-auth", "2.63.5", "google/auth/iam.py:_build_iam_endpoint",
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/identity_pool.py:Credentials._get_cert_bytes", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/identity_pool.py:Credentials._validate_certificate_config", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/identity_pool.py:Credentials._validate_file_or_url_config", 1).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/identity_pool.py:Credentials._validate_single_source", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/impersonated_credentials.py:Credentials.from_impersonated_service_account_info", 1).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/impersonated_credentials.py:IDTokenCredentials.__init__", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/impersonated_credentials.py:_parse_impersonation_url", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:Credentials._from_signer_and_info", 2).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:OnDemandCredentials._from_signer_and_info", 2).
@@ -343,9 +329,6 @@ pkg_via(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:OnDemandCredentials._
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:_unverified_decode", 2).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:_verify_iat_and_exp", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/jwt.py:decode", 2).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/pluggable.py:Credentials._parse_subject_token", 1).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/pluggable.py:Credentials._validate_revoke_response", 1).
-pkg_via(pypi, "google-auth", "2.63.5", "google/auth/pluggable.py:Credentials._validate_running_mode", 2).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/transport/_mtls_helper.py:_check_config_path", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/transport/_mtls_helper.py:_get_non_spiffe_workload_cert_and_key_paths", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/auth/transport/_mtls_helper.py:_get_spiffe_polling_config_path", 1).
@@ -398,9 +381,7 @@ pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/service_account.py:IDToken
 pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/service_account.py:IDTokenCredentials.from_service_account_info", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/sts.py:Client._make_request", 3).
 pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/utils.py:OAuthClientAuthHandler._inject_authenticated_headers", 2).
-pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/utils.py:OAuthClientAuthHandler._inject_authenticated_request_body", 2).
 pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/webauthn_handler.py:PluginHandler._call_plugin", 2).
-pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/webauthn_handler.py:PluginHandler._find_plugin", 4).
 pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/webauthn_handler_factory.py:WebauthnHandlerFactory.get_handler", 1).
 pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/webauthn_types.py:GetRequest.to_json", 2).
 pkg_via(pypi, "google-auth", "2.63.5", "google/oauth2/webauthn_types.py:GetResponse.from_json", 2).

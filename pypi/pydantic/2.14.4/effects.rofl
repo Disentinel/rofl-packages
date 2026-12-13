@@ -45,6 +45,7 @@ api_none(python, "pydantic", "getattr_migration").
 api_none(python, "pydantic", "model_serializer").
 api_none(python, "pydantic", "model_validator").
 api_none(python, "pydantic", "validator").
+api_none(python, "pydantic", "with_config").
 api_none(python, "pydantic.AliasGenerator", "generate_aliases").
 api_none(python, "pydantic.AliasPath", "convert_to_aliases").
 api_none(python, "pydantic.AliasPath", "search_dict_for_path").
@@ -91,6 +92,7 @@ api_none(python, "pydantic/config", "ConfigDict").
 api_none(python, "pydantic/config", "PydanticDeprecatedSince211").
 api_none(python, "pydantic/config", "PydanticUserError").
 api_none(python, "pydantic/config", "getattr_migration").
+api_none(python, "pydantic/config", "with_config").
 api_none(python, "pydantic/config.AliasGenerator", "generate_aliases").
 api_none(python, "pydantic/config.ComputedFieldInfo", "deprecation_message").
 api_none(python, "pydantic/config.FieldInfo", "asdict").
@@ -323,6 +325,7 @@ api_none(python, "pydantic/main.GetCoreSchemaHandler", "field_name").
 api_none(python, "pydantic/main.GetCoreSchemaHandler", "generate_schema").
 api_none(python, "pydantic/main.GetCoreSchemaHandler", "resolve_ref_schema").
 api_none(python, "pydantic/main.GetJsonSchemaHandler", "resolve_ref_schema").
+api_none(python, "pydantic/mypy", "ChangeExplicitTypeOfAny").
 api_none(python, "pydantic/mypy", "ModelConfigData").
 api_none(python, "pydantic/mypy", "PydanticModelClassVar").
 api_none(python, "pydantic/mypy", "PydanticModelField").
@@ -673,6 +676,7 @@ api_none(python, "pydantic/v1/config", "ConfigDict").
 api_none(python, "pydantic/v1/config", "Extra").
 api_none(python, "pydantic/v1/config", "GetterDict").
 api_none(python, "pydantic/v1/config", "SchemaExtraCallable").
+api_none(python, "pydantic/v1/config", "inherit_config").
 api_none(python, "pydantic/v1/config", "prepare_config").
 api_none(python, "pydantic/v1/config.BaseConfig", "prepare_field").
 api_none(python, "pydantic/v1/config.GetterDict", "extra_keys").
@@ -915,6 +919,7 @@ api_none(python, "pydantic/v1/main", "ValidatorGroup").
 api_none(python, "pydantic/v1/main", "generate_hash_function").
 api_none(python, "pydantic/v1/main", "get_args").
 api_none(python, "pydantic/v1/main", "get_origin").
+api_none(python, "pydantic/v1/main", "inherit_config").
 api_none(python, "pydantic/v1/main", "is_classvar").
 api_none(python, "pydantic/v1/main", "is_finalvar_with_default_val").
 api_none(python, "pydantic/v1/main", "is_namedtuple").
@@ -962,11 +967,22 @@ api_none(python, "pydantic/v1/mypy.PydanticPlugin", "get_metaclass_hook").
 api_none(python, "pydantic/v1/mypy.PydanticPlugin", "get_method_hook").
 api_none(python, "pydantic/v1/mypy.PydanticPlugin", "report_config_data").
 api_none(python, "pydantic/v1/mypy.PydanticPluginConfig", "to_data").
+api_none(python, "pydantic/v1/networks", "AmqpDsn").
+api_none(python, "pydantic/v1/networks", "AnyHttpUrl").
+api_none(python, "pydantic/v1/networks", "AnyUrl").
 api_none(python, "pydantic/v1/networks", "BaseConfig").
+api_none(python, "pydantic/v1/networks", "CockroachDsn").
 api_none(python, "pydantic/v1/networks", "EmailStr").
+api_none(python, "pydantic/v1/networks", "FileUrl").
 api_none(python, "pydantic/v1/networks", "HostParts").
+api_none(python, "pydantic/v1/networks", "HttpUrl").
+api_none(python, "pydantic/v1/networks", "KafkaDsn").
+api_none(python, "pydantic/v1/networks", "MongoDsn").
+api_none(python, "pydantic/v1/networks", "MultiHostDsn").
 api_none(python, "pydantic/v1/networks", "NameEmail").
 api_none(python, "pydantic/v1/networks", "Parts").
+api_none(python, "pydantic/v1/networks", "PostgresDsn").
+api_none(python, "pydantic/v1/networks", "RedisDsn").
 api_none(python, "pydantic/v1/networks", "Representation").
 api_none(python, "pydantic/v1/networks", "ascii_domain_regex").
 api_none(python, "pydantic/v1/networks", "constr_length_validator").
@@ -1006,6 +1022,7 @@ api_none(python, "pydantic/v1/networks.PostgresDsn", "validate_parts").
 api_none(python, "pydantic/v1/networks.RedisDsn", "get_default_parts").
 api_none(python, "pydantic/v1/networks.RedisDsn", "validate_parts").
 api_none(python, "pydantic/v1/parse", "Protocol").
+api_none(python, "pydantic/v1/schema", "AnyUrl").
 api_none(python, "pydantic/v1/schema", "ConstrainedDecimal").
 api_none(python, "pydantic/v1/schema", "ConstrainedFloat").
 api_none(python, "pydantic/v1/schema", "ConstrainedFrozenSet").
@@ -1068,6 +1085,8 @@ api_none(python, "pydantic/v1/types", "ConstrainedNumberMeta").
 api_none(python, "pydantic/v1/types", "ConstrainedSet").
 api_none(python, "pydantic/v1/types", "ConstrainedStr").
 api_none(python, "pydantic/v1/types", "Dataclass").
+api_none(python, "pydantic/v1/types", "DirectoryPath").
+api_none(python, "pydantic/v1/types", "FilePath").
 api_none(python, "pydantic/v1/types", "FiniteFloat").
 api_none(python, "pydantic/v1/types", "Json").
 api_none(python, "pydantic/v1/types", "JsonMeta").
@@ -1108,6 +1127,7 @@ api_none(python, "pydantic/v1/types", "int_validator").
 api_none(python, "pydantic/v1/types", "list_validator").
 api_none(python, "pydantic/v1/types", "number_multiple_validator").
 api_none(python, "pydantic/v1/types", "number_size_validator").
+api_none(python, "pydantic/v1/types", "path_validator").
 api_none(python, "pydantic/v1/types", "set_validator").
 api_none(python, "pydantic/v1/types", "strict_bytes_validator").
 api_none(python, "pydantic/v1/types", "strict_float_validator").
@@ -1242,6 +1262,7 @@ api_none(python, "pydantic/v1/validators", "none_validator").
 api_none(python, "pydantic/v1/validators", "number_multiple_validator").
 api_none(python, "pydantic/v1/validators", "number_size_validator").
 api_none(python, "pydantic/v1/validators", "ordered_dict_validator").
+api_none(python, "pydantic/v1/validators", "path_validator").
 api_none(python, "pydantic/v1/validators", "sequence_like").
 api_none(python, "pydantic/v1/validators", "set_validator").
 api_none(python, "pydantic/v1/validators", "strict_bytes_validator").

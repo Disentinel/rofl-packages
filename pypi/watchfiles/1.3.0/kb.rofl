@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "watchfiles", "1.3.0", "watchfiles-1.3.0-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", 55, 30, 20261213).
+pkg_derived(pypi, "watchfiles", "1.3.0", "watchfiles-1.3.0-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", 55, 31, 20261213).
 pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles").
 pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles/cli").
 pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles/filters").
@@ -34,7 +34,6 @@ pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.getLogger", "setLevel", 1).
 pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.getLogger", "warning", 8).
 pkg_open_at(pypi, "watchfiles", "1.3.0", "multiprocessing.get_context", "Process", 1).
 pkg_open_at(pypi, "watchfiles", "1.3.0", "os", "ttyname", 1).
-pkg_open_at(pypi, "watchfiles", "1.3.0", "pathlib", "Path", 2).
 pkg_open_at(pypi, "watchfiles", "1.3.0", "signal", "Signals", 1).
 pkg_open_at(pypi, "watchfiles", "1.3.0", "subprocess.Popen", "start", 1).
 pkg_open_at(pypi, "watchfiles", "1.3.0", "sys", "append", 1).
@@ -48,7 +47,6 @@ pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:349", 1).
 pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:360", 1).
 pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:build_filter", 1).
 pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:import_exit", 2).
-pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:resolve_path", 1).
 pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:_default_force_polling", 6).
 pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:_default_poll_delay_ms", 6).
 pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:_log_changes", 6).

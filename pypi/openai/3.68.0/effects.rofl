@@ -3,12 +3,15 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "openai", "file_from_path", disk_read).
 api_none(python, "openai", "APIResponse").
 api_none(python, "openai", "AsyncAPIResponse").
 api_none(python, "openai", "AsyncComputerDriver").
 api_none(python, "openai", "ComputerDriver").
+api_none(python, "openai", "ContentFilterFinishReasonError").
 api_none(python, "openai", "HttpxBinaryResponseContent").
 api_none(python, "openai", "InvalidWebhookSignatureError").
+api_none(python, "openai", "LengthFinishReasonError").
 api_none(python, "openai", "NotGiven").
 api_none(python, "openai", "Omit").
 api_none(python, "openai", "OpenAIError").
@@ -290,6 +293,7 @@ api_none(python, "openai/helpers/local_audio_player", "LocalAudioPlayer").
 api_none(python, "openai/helpers/local_audio_player", "StreamedBinaryAPIResponse").
 api_none(python, "openai/helpers/microphone", "Microphone").
 api_none(python, "openai/lib/azure", "BaseAzureClient").
+api_none(python, "openai/lib/azure", "MutuallyExclusiveAuthError").
 api_none(python, "openai/lib/azure", "NotGiven").
 api_none(python, "openai/lib/azure", "Omit").
 api_none(python, "openai/lib/azure", "OpenAIError").
@@ -567,10 +571,14 @@ api_none(python, "openai/lib/bedrock.OpenAI", "videos").
 api_none(python, "openai/lib/bedrock.OpenAI", "webhooks").
 api_none(python, "openai/lib/bedrock.OpenAI", "with_raw_response").
 api_none(python, "openai/lib/bedrock.OpenAI", "with_streaming_response").
+api_none(python, "openai/lib/beta/agents", "AgentFilePreparationError").
+api_none(python, "openai/lib/beta/agents", "AgentFileStagingError").
+api_none(python, "openai/lib/beta/agents", "AgentOutputParseError").
 api_none(python, "openai/lib/beta/agents", "AgentResultArtifacts").
 api_none(python, "openai/lib/beta/agents", "AgentSessionEventStream").
 api_none(python, "openai/lib/beta/agents", "AgentToolError").
 api_none(python, "openai/lib/beta/agents", "AgentTurnResult").
+api_none(python, "openai/lib/beta/agents", "AgentTurnResultError").
 api_none(python, "openai/lib/beta/agents", "AsyncAgentResultArtifacts").
 api_none(python, "openai/lib/beta/agents", "AsyncAgentSessionEventStream").
 api_none(python, "openai/lib/beta/agents", "PreparedAgentFiles").
@@ -760,6 +768,7 @@ api_none(python, "openai/lib/decisions_tool_runner", "DecisionInputTextParam").
 api_none(python, "openai/lib/decisions_tool_runner", "DecisionsRunResult").
 api_none(python, "openai/lib/decisions_tool_runner", "DecisionsRunnerParams").
 api_none(python, "openai/lib/decisions_tool_runner", "DecisionsToolRunner").
+api_none(python, "openai/lib/decisions_tool_runner", "DecisionsToolRunnerCancelledError").
 api_none(python, "openai/lib/decisions_tool_runner", "DecisionsToolRunnerError").
 api_none(python, "openai/lib/decisions_tool_runner", "ToolLifecycle").
 api_none(python, "openai/lib/decisions_tool_runner.AsyncOpenAI", "admin").
@@ -838,10 +847,12 @@ api_none(python, "openai/lib/live", "TranscriptGrouper").
 api_none(python, "openai/lib/live", "TranscriptSegment").
 api_none(python, "openai/lib/live", "TranscriptSegmentClosedEvent").
 api_none(python, "openai/lib/realtime_translation", "AsyncTranslationSession").
+api_none(python, "openai/lib/realtime_translation", "AsyncTranslationsConnection").
 api_none(python, "openai/lib/realtime_translation", "OpenAIError").
 api_none(python, "openai/lib/realtime_translation", "SyncWebSocketConnectionOptions").
 api_none(python, "openai/lib/realtime_translation", "TranslationConnection").
 api_none(python, "openai/lib/realtime_translation", "TranslationSession").
+api_none(python, "openai/lib/realtime_translation", "TranslationsConnection").
 api_none(python, "openai/lib/realtime_translation", "WebSocketConnectionOptions").
 api_none(python, "openai/lib/realtime_translation", "is_async_azure_client").
 api_none(python, "openai/lib/realtime_translation", "is_azure_client").
@@ -938,6 +949,7 @@ api_none(python, "openai/lib/responses_tool_runner", "ResponsesRunnerTurn").
 api_none(python, "openai/lib/responses_tool_runner", "ResponsesToolCheckpoint").
 api_none(python, "openai/lib/responses_tool_runner", "ResponsesToolLedger").
 api_none(python, "openai/lib/responses_tool_runner", "ToolLifecycle").
+api_none(python, "openai/lib/responses_tool_runner", "ToolRunnerCancelledError").
 api_none(python, "openai/lib/responses_tool_runner", "ToolRunnerError").
 api_none(python, "openai/lib/responses_tool_runner", "is_given").
 api_none(python, "openai/lib/responses_tool_runner.AsyncOpenAI", "admin").
@@ -2260,10 +2272,12 @@ api_none(python, "openai/resources/beta/responses.AsyncResponses", "input_items"
 api_none(python, "openai/resources/beta/responses.AsyncResponses", "input_tokens").
 api_none(python, "openai/resources/beta/responses.Responses", "input_items").
 api_none(python, "openai/resources/beta/responses.Responses", "input_tokens").
+api_none(python, "openai/resources/beta/responses/responses", "AsyncResponsesConnection").
 api_none(python, "openai/resources/beta/responses/responses", "AsyncResponsesContentPartBufferResource").
 api_none(python, "openai/resources/beta/responses/responses", "AsyncResponsesResponseResource").
 api_none(python, "openai/resources/beta/responses/responses", "BaseAsyncResponsesConnectionResource").
 api_none(python, "openai/resources/beta/responses/responses", "BaseResponsesConnectionResource").
+api_none(python, "openai/resources/beta/responses/responses", "ResponsesConnection").
 api_none(python, "openai/resources/beta/responses/responses", "ResponsesContentPartBufferResource").
 api_none(python, "openai/resources/beta/responses/responses", "ResponsesResponseResource").
 api_none(python, "openai/resources/beta/responses/responses.AsyncResponses", "input_items").
@@ -2604,6 +2618,7 @@ api_none(python, "openai/resources/live.Live", "forks").
 api_none(python, "openai/resources/live.Live", "sessions").
 api_none(python, "openai/resources/live.Live", "sideband").
 api_none(python, "openai/resources/live.Sideband", "connect").
+api_none(python, "openai/resources/live/forks", "AsyncForksConnection").
 api_none(python, "openai/resources/live/forks", "AsyncForksConnectionManager").
 api_none(python, "openai/resources/live/forks", "AsyncForksDecisionItemResource").
 api_none(python, "openai/resources/live/forks", "AsyncForksDecisionResource").
@@ -2618,6 +2633,7 @@ api_none(python, "openai/resources/live/forks", "AsyncForksSessionResource").
 api_none(python, "openai/resources/live/forks", "AsyncForksSessionThinkingResource").
 api_none(python, "openai/resources/live/forks", "BaseAsyncForksConnectionResource").
 api_none(python, "openai/resources/live/forks", "BaseForksConnectionResource").
+api_none(python, "openai/resources/live/forks", "ForksConnection").
 api_none(python, "openai/resources/live/forks", "ForksConnectionManager").
 api_none(python, "openai/resources/live/forks", "ForksDecisionItemResource").
 api_none(python, "openai/resources/live/forks", "ForksDecisionResource").
@@ -2648,6 +2664,7 @@ api_none(python, "openai/resources/live/forks.ForksSessionResource", "input_audi
 api_none(python, "openai/resources/live/forks.ForksSessionResource", "instructions").
 api_none(python, "openai/resources/live/forks.ForksSessionResource", "output_audio").
 api_none(python, "openai/resources/live/forks.ForksSessionResource", "thinking").
+api_none(python, "openai/resources/live/live", "AsyncLiveConnection").
 api_none(python, "openai/resources/live/live", "AsyncLiveConnectionManager").
 api_none(python, "openai/resources/live/live", "AsyncLiveDecisionItemResource").
 api_none(python, "openai/resources/live/live", "AsyncLiveDecisionResource").
@@ -2662,6 +2679,7 @@ api_none(python, "openai/resources/live/live", "AsyncLiveSessionResource").
 api_none(python, "openai/resources/live/live", "AsyncLiveSessionThinkingResource").
 api_none(python, "openai/resources/live/live", "BaseAsyncLiveConnectionResource").
 api_none(python, "openai/resources/live/live", "BaseLiveConnectionResource").
+api_none(python, "openai/resources/live/live", "LiveConnection").
 api_none(python, "openai/resources/live/live", "LiveConnectionManager").
 api_none(python, "openai/resources/live/live", "LiveDecisionItemResource").
 api_none(python, "openai/resources/live/live", "LiveDecisionResource").
@@ -2702,6 +2720,7 @@ api_none(python, "openai/resources/live/live.LiveSessionResource", "instructions
 api_none(python, "openai/resources/live/live.LiveSessionResource", "output_audio").
 api_none(python, "openai/resources/live/live.LiveSessionResource", "thinking").
 api_none(python, "openai/resources/live/live.Sideband", "connect").
+api_none(python, "openai/resources/live/sideband", "AsyncSidebandConnection").
 api_none(python, "openai/resources/live/sideband", "AsyncSidebandConnectionManager").
 api_none(python, "openai/resources/live/sideband", "AsyncSidebandDecisionItemResource").
 api_none(python, "openai/resources/live/sideband", "AsyncSidebandDecisionResource").
@@ -2718,6 +2737,7 @@ api_none(python, "openai/resources/live/sideband", "AsyncSidebandTransportDtmfRe
 api_none(python, "openai/resources/live/sideband", "AsyncSidebandTransportResource").
 api_none(python, "openai/resources/live/sideband", "BaseAsyncSidebandConnectionResource").
 api_none(python, "openai/resources/live/sideband", "BaseSidebandConnectionResource").
+api_none(python, "openai/resources/live/sideband", "SidebandConnection").
 api_none(python, "openai/resources/live/sideband", "SidebandConnectionManager").
 api_none(python, "openai/resources/live/sideband", "SidebandDecisionItemResource").
 api_none(python, "openai/resources/live/sideband", "SidebandDecisionResource").
@@ -2825,6 +2845,7 @@ api_none(python, "openai/resources/realtime.Translations", "client_secrets").
 api_none(python, "openai/resources/realtime.Translations", "connect").
 api_none(python, "openai/resources/realtime.Translations", "with_raw_response").
 api_none(python, "openai/resources/realtime.Translations", "with_streaming_response").
+api_none(python, "openai/resources/realtime/realtime", "AsyncRealtimeConnection").
 api_none(python, "openai/resources/realtime/realtime", "AsyncRealtimeConnectionManager").
 api_none(python, "openai/resources/realtime/realtime", "AsyncRealtimeConversationItemResource").
 api_none(python, "openai/resources/realtime/realtime", "AsyncRealtimeConversationResource").
@@ -2838,6 +2859,7 @@ api_none(python, "openai/resources/realtime/realtime", "AsyncTranslationsWithRaw
 api_none(python, "openai/resources/realtime/realtime", "AsyncTranslationsWithStreamingResponse").
 api_none(python, "openai/resources/realtime/realtime", "BaseAsyncRealtimeConnectionResource").
 api_none(python, "openai/resources/realtime/realtime", "BaseRealtimeConnectionResource").
+api_none(python, "openai/resources/realtime/realtime", "RealtimeConnection").
 api_none(python, "openai/resources/realtime/realtime", "RealtimeConnectionManager").
 api_none(python, "openai/resources/realtime/realtime", "RealtimeConversationItemResource").
 api_none(python, "openai/resources/realtime/realtime", "RealtimeConversationResource").
@@ -2887,6 +2909,7 @@ api_none(python, "openai/resources/realtime/translations.Translations", "client_
 api_none(python, "openai/resources/realtime/translations.Translations", "connect").
 api_none(python, "openai/resources/realtime/translations.Translations", "with_raw_response").
 api_none(python, "openai/resources/realtime/translations.Translations", "with_streaming_response").
+api_none(python, "openai/resources/realtime/translations/translations", "AsyncTranslationsConnection").
 api_none(python, "openai/resources/realtime/translations/translations", "AsyncTranslationsConnectionManager").
 api_none(python, "openai/resources/realtime/translations/translations", "AsyncTranslationsSessionInputAudioBufferResource").
 api_none(python, "openai/resources/realtime/translations/translations", "AsyncTranslationsSessionResource").
@@ -2894,6 +2917,7 @@ api_none(python, "openai/resources/realtime/translations/translations", "AsyncTr
 api_none(python, "openai/resources/realtime/translations/translations", "AsyncTranslationsWithStreamingResponse").
 api_none(python, "openai/resources/realtime/translations/translations", "BaseAsyncTranslationsConnectionResource").
 api_none(python, "openai/resources/realtime/translations/translations", "BaseTranslationsConnectionResource").
+api_none(python, "openai/resources/realtime/translations/translations", "TranslationsConnection").
 api_none(python, "openai/resources/realtime/translations/translations", "TranslationsConnectionManager").
 api_none(python, "openai/resources/realtime/translations/translations", "TranslationsSessionInputAudioBufferResource").
 api_none(python, "openai/resources/realtime/translations/translations", "TranslationsSessionResource").
@@ -2913,10 +2937,12 @@ api_none(python, "openai/resources/responses.AsyncResponses", "input_items").
 api_none(python, "openai/resources/responses.AsyncResponses", "input_tokens").
 api_none(python, "openai/resources/responses.Responses", "input_items").
 api_none(python, "openai/resources/responses.Responses", "input_tokens").
+api_none(python, "openai/resources/responses/responses", "AsyncResponsesConnection").
 api_none(python, "openai/resources/responses/responses", "AsyncResponsesContentPartBufferResource").
 api_none(python, "openai/resources/responses/responses", "AsyncResponsesResponseResource").
 api_none(python, "openai/resources/responses/responses", "BaseAsyncResponsesConnectionResource").
 api_none(python, "openai/resources/responses/responses", "BaseResponsesConnectionResource").
+api_none(python, "openai/resources/responses/responses", "ResponsesConnection").
 api_none(python, "openai/resources/responses/responses", "ResponsesContentPartBufferResource").
 api_none(python, "openai/resources/responses/responses", "ResponsesResponseResource").
 api_none(python, "openai/resources/responses/responses.AsyncResponses", "input_items").

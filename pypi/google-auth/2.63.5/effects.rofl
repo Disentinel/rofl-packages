@@ -3,6 +3,7 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "google/auth/aio/transport/sessions", "timeout_guard", clock).
 api_effect(python, "google/auth/app_engine.Credentials", "with_quota_project_from_environment", env_read).
 api_effect(python, "google/auth/aws.Credentials", "with_quota_project_from_environment", env_read).
 api_effect(python, "google/auth/aws.Credentials", "with_trust_boundary", stderr).
@@ -52,11 +53,16 @@ api_effect(python, "google/oauth2/credentials.UserAccessTokenCredentials", "with
 api_effect(python, "google/oauth2/service_account.Credentials", "with_quota_project_from_environment", env_read).
 api_effect(python, "google/oauth2/service_account.Credentials", "with_trust_boundary", stderr).
 api_effect(python, "google/oauth2/service_account.IDTokenCredentials", "with_quota_project_from_environment", env_read).
+api_effect(python, "google/oauth2/webauthn_handler.PluginHandler", "is_available", env_read).
+api_effect(python, "google/oauth2/webauthn_handler_factory.PluginHandler", "is_available", env_read).
 api_none(python, "google/auth/aio/credentials", "AnonymousCredentials").
 api_none(python, "google/auth/aio/credentials", "Credentials").
 api_none(python, "google/auth/aio/credentials", "StaticCredentials").
+api_none(python, "google/auth/aio/credentials.AnonymousCredentials", "apply").
 api_none(python, "google/auth/aio/credentials.AnonymousCredentials", "before_request").
+api_none(python, "google/auth/aio/credentials.AnonymousCredentials", "refresh").
 api_none(python, "google/auth/aio/credentials.Credentials", "refresh").
+api_none(python, "google/auth/aio/credentials.StaticCredentials", "refresh").
 api_none(python, "google/auth/aio/transport", "Request").
 api_none(python, "google/auth/aio/transport", "Response").
 api_none(python, "google/auth/aio/transport.Request", "close").
@@ -67,13 +73,16 @@ api_none(python, "google/auth/aio/transport.Response", "read").
 api_none(python, "google/auth/aio/transport.Response", "status_code").
 api_none(python, "google/auth/aio/transport/aiohttp", "Request").
 api_none(python, "google/auth/aio/transport/aiohttp", "Response").
+api_none(python, "google/auth/aio/transport/aiohttp.Response", "content").
 api_none(python, "google/auth/aio/transport/aiohttp.Response", "headers").
 api_none(python, "google/auth/aio/transport/aiohttp.Response", "status_code").
 api_none(python, "google/auth/aio/transport/sessions", "AiohttpRequest").
 api_none(python, "google/auth/aio/transport/sessions", "Credentials").
+api_none(python, "google/auth/aio/transport/sessions", "TimeoutError").
 api_none(python, "google/auth/aio/transport/sessions.AsyncAuthorizedSession", "is_mtls").
 api_none(python, "google/auth/aio/transport/sessions.Credentials", "refresh").
 api_none(python, "google/auth/aio/transport/sessions.TimeoutError", "retryable").
+api_none(python, "google/auth/api_key", "Credentials").
 api_none(python, "google/auth/api_key.Credentials", "apply").
 api_none(python, "google/auth/api_key.Credentials", "before_request").
 api_none(python, "google/auth/api_key.Credentials", "expired").
@@ -83,6 +92,7 @@ api_none(python, "google/auth/api_key.Credentials", "refresh").
 api_none(python, "google/auth/api_key.Credentials", "universe_domain").
 api_none(python, "google/auth/api_key.Credentials", "valid").
 api_none(python, "google/auth/api_key.Credentials", "with_non_blocking_refresh").
+api_none(python, "google/auth/app_engine", "Credentials").
 api_none(python, "google/auth/app_engine", "Signer").
 api_none(python, "google/auth/app_engine.Credentials", "default_scopes").
 api_none(python, "google/auth/app_engine.Credentials", "get_cred_info").
@@ -181,10 +191,12 @@ api_none(python, "google/auth/credentials", "RefreshThreadManager").
 api_none(python, "google/auth/credentials", "Scoped").
 api_none(python, "google/auth/credentials", "Signing").
 api_none(python, "google/auth/credentials", "TokenState").
+api_none(python, "google/auth/credentials.AnonymousCredentials", "apply").
 api_none(python, "google/auth/credentials.AnonymousCredentials", "before_request").
 api_none(python, "google/auth/credentials.AnonymousCredentials", "expired").
 api_none(python, "google/auth/credentials.AnonymousCredentials", "get_cred_info").
 api_none(python, "google/auth/credentials.AnonymousCredentials", "quota_project_id").
+api_none(python, "google/auth/credentials.AnonymousCredentials", "refresh").
 api_none(python, "google/auth/credentials.AnonymousCredentials", "universe_domain").
 api_none(python, "google/auth/credentials.AnonymousCredentials", "valid").
 api_none(python, "google/auth/credentials.AnonymousCredentials", "with_non_blocking_refresh").
@@ -232,6 +244,7 @@ api_none(python, "google/auth/credentials.ReadOnlyScoped", "has_scopes").
 api_none(python, "google/auth/credentials.ReadOnlyScoped", "requires_scopes").
 api_none(python, "google/auth/credentials.ReadOnlyScoped", "scopes").
 api_none(python, "google/auth/credentials.RefreshThreadManager", "clear_error").
+api_none(python, "google/auth/credentials.RefreshThreadManager", "start_refresh").
 api_none(python, "google/auth/credentials.Scoped", "default_scopes").
 api_none(python, "google/auth/credentials.Scoped", "has_scopes").
 api_none(python, "google/auth/credentials.Scoped", "requires_scopes").
@@ -258,13 +271,39 @@ api_none(python, "google/auth/downscoped", "AccessBoundaryRule").
 api_none(python, "google/auth/downscoped", "AvailabilityCondition").
 api_none(python, "google/auth/downscoped", "CredentialAccessBoundary").
 api_none(python, "google/auth/downscoped", "Credentials").
+api_none(python, "google/auth/downscoped.AccessBoundaryRule", "availability_condition").
+api_none(python, "google/auth/downscoped.AccessBoundaryRule", "available_permissions").
+api_none(python, "google/auth/downscoped.AccessBoundaryRule", "available_resource").
+api_none(python, "google/auth/downscoped.AvailabilityCondition", "description").
+api_none(python, "google/auth/downscoped.AvailabilityCondition", "expression").
+api_none(python, "google/auth/downscoped.AvailabilityCondition", "title").
 api_none(python, "google/auth/downscoped.AvailabilityCondition", "to_json").
+api_none(python, "google/auth/downscoped.CredentialAccessBoundary", "add_rule").
+api_none(python, "google/auth/downscoped.CredentialAccessBoundary", "rules").
 api_none(python, "google/auth/downscoped.Credentials", "get_cred_info").
 api_none(python, "google/auth/downscoped.Credentials", "quota_project_id").
 api_none(python, "google/auth/downscoped.Credentials", "universe_domain").
 api_none(python, "google/auth/downscoped.Credentials", "valid").
 api_none(python, "google/auth/downscoped.Credentials", "with_non_blocking_refresh").
 api_none(python, "google/auth/downscoped.Credentials", "with_quota_project").
+api_none(python, "google/auth/exceptions", "ClientCertError").
+api_none(python, "google/auth/exceptions", "DefaultCredentialsError").
+api_none(python, "google/auth/exceptions", "GoogleAuthError").
+api_none(python, "google/auth/exceptions", "InvalidOperation").
+api_none(python, "google/auth/exceptions", "InvalidResource").
+api_none(python, "google/auth/exceptions", "InvalidType").
+api_none(python, "google/auth/exceptions", "InvalidValue").
+api_none(python, "google/auth/exceptions", "MalformedError").
+api_none(python, "google/auth/exceptions", "MutualTLSChannelError").
+api_none(python, "google/auth/exceptions", "OAuthError").
+api_none(python, "google/auth/exceptions", "OSError").
+api_none(python, "google/auth/exceptions", "ReauthFailError").
+api_none(python, "google/auth/exceptions", "ReauthSamlChallengeFailError").
+api_none(python, "google/auth/exceptions", "RefreshError").
+api_none(python, "google/auth/exceptions", "ResponseError").
+api_none(python, "google/auth/exceptions", "TimeoutError").
+api_none(python, "google/auth/exceptions", "TransportError").
+api_none(python, "google/auth/exceptions", "UserAccessTokenError").
 api_none(python, "google/auth/exceptions.ClientCertError", "retryable").
 api_none(python, "google/auth/exceptions.DefaultCredentialsError", "retryable").
 api_none(python, "google/auth/exceptions.GoogleAuthError", "retryable").
@@ -304,6 +343,7 @@ api_none(python, "google/auth/external_account.Credentials", "with_quota_project
 api_none(python, "google/auth/external_account.Credentials", "with_scopes").
 api_none(python, "google/auth/external_account.Credentials", "with_token_uri").
 api_none(python, "google/auth/external_account.Credentials", "with_universe_domain").
+api_none(python, "google/auth/external_account_authorized_user", "Credentials").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "audience").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "can_refresh").
 api_none(python, "google/auth/external_account_authorized_user.Credentials", "client_id").
@@ -353,6 +393,7 @@ api_none(python, "google/auth/identity_pool.Credentials", "with_scopes").
 api_none(python, "google/auth/identity_pool.Credentials", "with_token_uri").
 api_none(python, "google/auth/identity_pool.Credentials", "with_universe_domain").
 api_none(python, "google/auth/identity_pool.SubjectTokenSupplier", "get_subject_token").
+api_none(python, "google/auth/impersonated_credentials", "IDTokenCredentials").
 api_none(python, "google/auth/impersonated_credentials.Credentials", "default_scopes").
 api_none(python, "google/auth/impersonated_credentials.Credentials", "get_cred_info").
 api_none(python, "google/auth/impersonated_credentials.Credentials", "has_scopes").
@@ -377,13 +418,17 @@ api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "wit
 api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "with_non_blocking_refresh").
 api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "with_quota_project").
 api_none(python, "google/auth/impersonated_credentials.IDTokenCredentials", "with_target_audience").
+api_none(python, "google/auth/jwt", "Credentials").
+api_none(python, "google/auth/jwt", "OnDemandCredentials").
 api_none(python, "google/auth/jwt.Credentials", "additional_claims").
 api_none(python, "google/auth/jwt.Credentials", "signer").
 api_none(python, "google/auth/jwt.Credentials", "signer_email").
+api_none(python, "google/auth/jwt.OnDemandCredentials", "refresh").
 api_none(python, "google/auth/jwt.OnDemandCredentials", "signer").
 api_none(python, "google/auth/jwt.OnDemandCredentials", "signer_email").
 api_none(python, "google/auth/jwt.OnDemandCredentials", "valid").
 api_none(python, "google/auth/jwt.OnDemandCredentials", "with_quota_project").
+api_none(python, "google/auth/jwt.OnDemandCredentials", "with_universe_domain").
 api_none(python, "google/auth/metrics", "add_metric_header").
 api_none(python, "google/auth/pluggable.Credentials", "default_scopes").
 api_none(python, "google/auth/pluggable.Credentials", "external_account_id").
@@ -435,6 +480,7 @@ api_none(python, "google/oauth2/challenges.ReauthChallenge", "name").
 api_none(python, "google/oauth2/challenges.ReauthChallenge", "obtain_challenge_input").
 api_none(python, "google/oauth2/challenges.SamlChallenge", "is_locally_eligible").
 api_none(python, "google/oauth2/challenges.SamlChallenge", "name").
+api_none(python, "google/oauth2/challenges.SamlChallenge", "obtain_challenge_input").
 api_none(python, "google/oauth2/challenges.SecurityKeyChallenge", "is_locally_eligible").
 api_none(python, "google/oauth2/challenges.SecurityKeyChallenge", "name").
 api_none(python, "google/oauth2/credentials", "Credentials").
@@ -476,6 +522,7 @@ api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "un
 api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "valid").
 api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "with_gdch_audience").
 api_none(python, "google/oauth2/gdch_credentials.ServiceAccountCredentials", "with_non_blocking_refresh").
+api_none(python, "google/oauth2/service_account", "Credentials").
 api_none(python, "google/oauth2/service_account.Credentials", "default_scopes").
 api_none(python, "google/oauth2/service_account.Credentials", "get_cred_info").
 api_none(python, "google/oauth2/service_account.Credentials", "has_scopes").
@@ -505,6 +552,7 @@ api_none(python, "google/oauth2/sts", "Client").
 api_none(python, "google/oauth2/utils", "ClientAuthType").
 api_none(python, "google/oauth2/utils", "ClientAuthentication").
 api_none(python, "google/oauth2/utils", "OAuthClientAuthHandler").
+api_none(python, "google/oauth2/utils", "handle_error_response").
 api_none(python, "google/oauth2/webauthn_handler", "GetRequest").
 api_none(python, "google/oauth2/webauthn_handler", "GetResponse").
 api_none(python, "google/oauth2/webauthn_handler", "PluginHandler").

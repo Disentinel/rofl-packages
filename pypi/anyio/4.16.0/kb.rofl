@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "anyio", "4.16.0", "anyio-4.16.0-py3-none-any.whl", 905, 582, 20261213).
+pkg_derived(pypi, "anyio", "4.16.0", "anyio-4.16.0-py3-none-any.whl", 905, 586, 20261213).
 pkg_module(pypi, "anyio", "4.16.0", "anyio").
 pkg_module(pypi, "anyio", "4.16.0", "anyio/from_thread").
 pkg_module(pypi, "anyio", "4.16.0", "anyio/functools").
@@ -58,7 +58,6 @@ pkg_open_at(pypi, "anyio", "4.16.0", "modname", "split", 2).
 pkg_open_at(pypi, "anyio", "4.16.0", "modname", "startswith", 2).
 pkg_open_at(pypi, "anyio", "4.16.0", "os", "fspath", 2).
 pkg_open_at(pypi, "anyio", "4.16.0", "part", "startswith", 2).
-pkg_open_at(pypi, "anyio", "4.16.0", "pathlib", "Path", 9).
 pkg_open_at(pypi, "anyio", "4.16.0", "pathlib", "from_uri", 1).
 pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "as_posix", 1).
 pkg_open_at(pypi, "anyio", "4.16.0", "pathlib.Path", "as_uri", 1).
@@ -85,7 +84,6 @@ pkg_open_at(pypi, "anyio", "4.16.0", "sorted", "pop", 1).
 pkg_open_at(pypi, "anyio", "4.16.0", "ssl", "MemoryBIO", 1).
 pkg_open_at(pypi, "anyio", "4.16.0", "ssl", "create_default_context", 2).
 pkg_open_at(pypi, "anyio", "4.16.0", "ssl.create_default_context", "wrap_bio", 1).
-pkg_open_at(pypi, "anyio", "4.16.0", "super", "__init__", 1).
 pkg_open_at(pypi, "anyio", "4.16.0", "super", "aclose", 1).
 pkg_open_at(pypi, "anyio", "4.16.0", "super", "read", 1).
 pkg_open_at(pypi, "anyio", "4.16.0", "super", "read1", 1).
@@ -348,7 +346,6 @@ pkg_via(pypi, "anyio", "4.16.0", "anyio/lowlevel.py:current_token", 2).
 pkg_via(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:FreePortFactory.__init__", 2).
 pkg_via(pypi, "anyio", "4.16.0", "anyio/pytest_plugin.py:get_runner", 1).
 pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:BufferedByteReceiveStream.receive", 1).
-pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/buffered.py:BufferedByteStream.__init__", 1).
 pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:MemoryObjectReceiveStream.close", 1).
 pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:MemoryObjectReceiveStream.receive_nowait", 1).
 pkg_via(pypi, "anyio", "4.16.0", "anyio/streams/memory.py:MemoryObjectSendStream.close", 1).

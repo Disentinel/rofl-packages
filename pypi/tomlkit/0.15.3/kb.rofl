@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "tomlkit", "0.15.3", "tomlkit-0.15.3-py3-none-any.whl", 1195, 845, 20261213).
+pkg_derived(pypi, "tomlkit", "0.15.3", "tomlkit-0.15.3-py3-none-any.whl", 1195, 883, 20261213).
 pkg_module(pypi, "tomlkit", "0.15.3", "tomlkit").
 pkg_module(pypi, "tomlkit", "0.15.3", "tomlkit/api").
 pkg_module(pypi, "tomlkit", "0.15.3", "tomlkit/container").
@@ -31,9 +31,7 @@ pkg_open_at(pypi, "tomlkit", "0.15.3", "inspect", "signature", 3).
 pkg_open_at(pypi, "tomlkit", "0.15.3", "k", "as_string", 5).
 pkg_open_at(pypi, "tomlkit", "0.15.3", "k", "is_dotted", 3).
 pkg_open_at(pypi, "tomlkit", "0.15.3", "list", "__getitem__", 3).
-pkg_open_at(pypi, "tomlkit", "0.15.3", "list", "__init__", 3).
 pkg_open_at(pypi, "tomlkit", "0.15.3", "re.match", "group", 12).
-pkg_open_at(pypi, "tomlkit", "0.15.3", "super", "__init__", 10).
 pkg_open_at(pypi, "tomlkit", "0.15.3", "super", "astimezone", 3).
 pkg_open_at(pypi, "tomlkit", "0.15.3", "super", "replace", 9).
 pkg_open_at(pypi, "tomlkit", "0.15.3", "super", "setdefault", 8).
@@ -141,10 +139,6 @@ pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/container.py:OutOfOrderTableProxy.un
 pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/container.py:_header_less_aots", 10).
 pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/container.py:_render_empty_aot", 10).
 pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/container.py:ends_with_whitespace", 11).
-pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/exceptions.py:InvalidStringError.__init__", 4).
-pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/exceptions.py:KeyAlreadyPresent.__init__", 10).
-pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/exceptions.py:NonExistentKey.__init__", 20).
-pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/exceptions.py:ParseError.__init__", 28).
 pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/items.py:AbstractTable.__init__", 7).
 pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/items.py:AoT.__init__", 15).
 pkg_via(pypi, "tomlkit", "0.15.3", "tomlkit/items.py:AoT.invalidate_display_name", 10).

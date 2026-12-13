@@ -72,6 +72,7 @@ api_none(python, "fsspec.AbstractFileSystem", "unstrip_protocol").
 api_none(python, "fsspec.Callback", "as_callback").
 api_none(python, "fsspec.Callback", "branch").
 api_none(python, "fsspec.Callback", "branch_coro").
+api_none(python, "fsspec.Callback", "branched").
 api_none(python, "fsspec.Callback", "close").
 api_none(python, "fsspec.Callback", "no_op").
 api_none(python, "fsspec.FSMap", "pop").
@@ -170,6 +171,7 @@ api_none(python, "fsspec/asyn.AsyncFileSystem", "makedirs").
 api_none(python, "fsspec/asyn.AsyncFileSystem", "mkdir").
 api_none(python, "fsspec/asyn.AsyncFileSystem", "mkdirs").
 api_none(python, "fsspec/asyn.AsyncFileSystem", "modified").
+api_none(python, "fsspec/asyn.AsyncFileSystem", "open_async").
 api_none(python, "fsspec/asyn.AsyncFileSystem", "rm_file").
 api_none(python, "fsspec/asyn.AsyncFileSystem", "rmdir").
 api_none(python, "fsspec/asyn.AsyncFileSystem", "sign").
@@ -202,25 +204,30 @@ api_none(python, "fsspec/caching.UpdatableLRU", "is_key_cached").
 api_none(python, "fsspec/callbacks", "Callback").
 api_none(python, "fsspec/callbacks", "DotPrinterCallback").
 api_none(python, "fsspec/callbacks", "NoOpCallback").
+api_none(python, "fsspec/callbacks", "TqdmCallback").
 api_none(python, "fsspec/callbacks.Callback", "as_callback").
 api_none(python, "fsspec/callbacks.Callback", "branch").
 api_none(python, "fsspec/callbacks.Callback", "branch_coro").
+api_none(python, "fsspec/callbacks.Callback", "branched").
 api_none(python, "fsspec/callbacks.Callback", "close").
 api_none(python, "fsspec/callbacks.Callback", "no_op").
 api_none(python, "fsspec/callbacks.DotPrinterCallback", "as_callback").
 api_none(python, "fsspec/callbacks.DotPrinterCallback", "branch").
 api_none(python, "fsspec/callbacks.DotPrinterCallback", "branch_coro").
+api_none(python, "fsspec/callbacks.DotPrinterCallback", "branched").
 api_none(python, "fsspec/callbacks.DotPrinterCallback", "close").
 api_none(python, "fsspec/callbacks.DotPrinterCallback", "no_op").
 api_none(python, "fsspec/callbacks.NoOpCallback", "as_callback").
 api_none(python, "fsspec/callbacks.NoOpCallback", "branch").
 api_none(python, "fsspec/callbacks.NoOpCallback", "branch_coro").
+api_none(python, "fsspec/callbacks.NoOpCallback", "branched").
 api_none(python, "fsspec/callbacks.NoOpCallback", "call").
 api_none(python, "fsspec/callbacks.NoOpCallback", "close").
 api_none(python, "fsspec/callbacks.NoOpCallback", "no_op").
 api_none(python, "fsspec/callbacks.TqdmCallback", "as_callback").
 api_none(python, "fsspec/callbacks.TqdmCallback", "branch").
 api_none(python, "fsspec/callbacks.TqdmCallback", "branch_coro").
+api_none(python, "fsspec/callbacks.TqdmCallback", "branched").
 api_none(python, "fsspec/callbacks.TqdmCallback", "call").
 api_none(python, "fsspec/callbacks.TqdmCallback", "no_op").
 api_none(python, "fsspec/compression", "available_compressions").
@@ -251,6 +258,7 @@ api_none(python, "fsspec/core", "BaseCache").
 api_none(python, "fsspec/core", "BytesCache").
 api_none(python, "fsspec/core", "OpenFile").
 api_none(python, "fsspec/core", "OpenFiles").
+api_none(python, "fsspec/core", "PickleableTextIOWrapper").
 api_none(python, "fsspec/core", "ReadAheadCache").
 api_none(python, "fsspec/core", "available_protocols").
 api_none(python, "fsspec/core", "build_name_function").
@@ -270,6 +278,7 @@ api_none(python, "fsspec/generic.AsyncFileSystem", "makedirs").
 api_none(python, "fsspec/generic.AsyncFileSystem", "mkdir").
 api_none(python, "fsspec/generic.AsyncFileSystem", "mkdirs").
 api_none(python, "fsspec/generic.AsyncFileSystem", "modified").
+api_none(python, "fsspec/generic.AsyncFileSystem", "open_async").
 api_none(python, "fsspec/generic.AsyncFileSystem", "rm_file").
 api_none(python, "fsspec/generic.AsyncFileSystem", "rmdir").
 api_none(python, "fsspec/generic.AsyncFileSystem", "sign").
@@ -288,6 +297,7 @@ api_none(python, "fsspec/generic.GenericFileSystem", "makedirs").
 api_none(python, "fsspec/generic.GenericFileSystem", "mkdir").
 api_none(python, "fsspec/generic.GenericFileSystem", "mkdirs").
 api_none(python, "fsspec/generic.GenericFileSystem", "modified").
+api_none(python, "fsspec/generic.GenericFileSystem", "open_async").
 api_none(python, "fsspec/generic.GenericFileSystem", "rm_file").
 api_none(python, "fsspec/generic.GenericFileSystem", "rmdir").
 api_none(python, "fsspec/generic.GenericFileSystem", "sign").
@@ -367,6 +377,7 @@ api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystem", "makedir
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystem", "mkdir").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystem", "mkdirs").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystem", "modified").
+api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystem", "open_async").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystem", "rm_file").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystem", "rmdir").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystem", "sign").
@@ -385,6 +396,7 @@ api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystemWrapper", "
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystemWrapper", "mkdir").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystemWrapper", "mkdirs").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystemWrapper", "modified").
+api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystemWrapper", "open_async").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystemWrapper", "rm_file").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystemWrapper", "rmdir").
 api_none(python, "fsspec/implementations/asyn_wrapper.AsyncFileSystemWrapper", "sign").
@@ -738,6 +750,7 @@ api_none(python, "fsspec/implementations/dirfs.AsyncFileSystem", "makedirs").
 api_none(python, "fsspec/implementations/dirfs.AsyncFileSystem", "mkdir").
 api_none(python, "fsspec/implementations/dirfs.AsyncFileSystem", "mkdirs").
 api_none(python, "fsspec/implementations/dirfs.AsyncFileSystem", "modified").
+api_none(python, "fsspec/implementations/dirfs.AsyncFileSystem", "open_async").
 api_none(python, "fsspec/implementations/dirfs.AsyncFileSystem", "rm_file").
 api_none(python, "fsspec/implementations/dirfs.AsyncFileSystem", "rmdir").
 api_none(python, "fsspec/implementations/dirfs.AsyncFileSystem", "sign").
@@ -783,6 +796,7 @@ api_none(python, "fsspec/implementations/dirfs.LocalFileSystem", "sign").
 api_none(python, "fsspec/implementations/dirfs.LocalFileSystem", "start_transaction").
 api_none(python, "fsspec/implementations/dirfs.LocalFileSystem", "to_json").
 api_none(python, "fsspec/implementations/dirfs.LocalFileSystem", "transaction").
+api_none(python, "fsspec/implementations/ftp", "ImplicitFTPTLS").
 api_none(python, "fsspec/implementations/ftp", "TransferDone").
 api_none(python, "fsspec/implementations/ftp", "isfilelike").
 api_none(python, "fsspec/implementations/ftp.AbstractBufferedFile", "closed").
@@ -990,6 +1004,7 @@ api_none(python, "fsspec/implementations/http.AsyncFileSystem", "makedirs").
 api_none(python, "fsspec/implementations/http.AsyncFileSystem", "mkdir").
 api_none(python, "fsspec/implementations/http.AsyncFileSystem", "mkdirs").
 api_none(python, "fsspec/implementations/http.AsyncFileSystem", "modified").
+api_none(python, "fsspec/implementations/http.AsyncFileSystem", "open_async").
 api_none(python, "fsspec/implementations/http.AsyncFileSystem", "rm_file").
 api_none(python, "fsspec/implementations/http.AsyncFileSystem", "rmdir").
 api_none(python, "fsspec/implementations/http.AsyncFileSystem", "sign").
@@ -1302,6 +1317,7 @@ api_none(python, "fsspec/implementations/reference.AsyncFileSystem", "makedirs")
 api_none(python, "fsspec/implementations/reference.AsyncFileSystem", "mkdir").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystem", "mkdirs").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystem", "modified").
+api_none(python, "fsspec/implementations/reference.AsyncFileSystem", "open_async").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystem", "rm_file").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystem", "rmdir").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystem", "sign").
@@ -1320,6 +1336,7 @@ api_none(python, "fsspec/implementations/reference.AsyncFileSystemWrapper", "mak
 api_none(python, "fsspec/implementations/reference.AsyncFileSystemWrapper", "mkdir").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystemWrapper", "mkdirs").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystemWrapper", "modified").
+api_none(python, "fsspec/implementations/reference.AsyncFileSystemWrapper", "open_async").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystemWrapper", "rm_file").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystemWrapper", "rmdir").
 api_none(python, "fsspec/implementations/reference.AsyncFileSystemWrapper", "sign").
@@ -1353,6 +1370,7 @@ api_none(python, "fsspec/implementations/reference.ReferenceFileSystem", "makedi
 api_none(python, "fsspec/implementations/reference.ReferenceFileSystem", "mkdir").
 api_none(python, "fsspec/implementations/reference.ReferenceFileSystem", "mkdirs").
 api_none(python, "fsspec/implementations/reference.ReferenceFileSystem", "modified").
+api_none(python, "fsspec/implementations/reference.ReferenceFileSystem", "open_async").
 api_none(python, "fsspec/implementations/reference.ReferenceFileSystem", "pipe_file").
 api_none(python, "fsspec/implementations/reference.ReferenceFileSystem", "rm_file").
 api_none(python, "fsspec/implementations/reference.ReferenceFileSystem", "rmdir").
@@ -1542,6 +1560,7 @@ api_none(python, "fsspec/implementations/zip.ZipFileSystem", "to_json").
 api_none(python, "fsspec/implementations/zip.ZipFileSystem", "transaction").
 api_none(python, "fsspec/implementations/zip.ZipFileSystem", "ukey").
 api_none(python, "fsspec/implementations/zip.ZipFileSystem", "unstrip_protocol").
+api_none(python, "fsspec/json", "FilesystemJSONDecoder").
 api_none(python, "fsspec/json.AbstractFileSystem", "cp_file").
 api_none(python, "fsspec/json.AbstractFileSystem", "created").
 api_none(python, "fsspec/json.AbstractFileSystem", "from_json").

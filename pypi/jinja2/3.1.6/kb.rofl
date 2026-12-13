@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "jinja2", "3.1.6", "jinja2-3.1.6-py3-none-any.whl", 2699, 1057, 20261213).
+pkg_derived(pypi, "jinja2", "3.1.6", "jinja2-3.1.6-py3-none-any.whl", 2699, 1089, 20261213).
 pkg_module(pypi, "jinja2", "3.1.6", "jinja2").
 pkg_module(pypi, "jinja2", "3.1.6", "jinja2/async_utils").
 pkg_module(pypi, "jinja2", "3.1.6", "jinja2/bccache").
@@ -75,7 +75,6 @@ pkg_open_at(pypi, "jinja2", "3.1.6", "re.match", "end", 2).
 pkg_open_at(pypi, "jinja2", "3.1.6", "re.match", "start", 2).
 pkg_open_at(pypi, "jinja2", "3.1.6", "re.search", "end", 2).
 pkg_open_at(pypi, "jinja2", "3.1.6", "re.search", "start", 2).
-pkg_open_at(pypi, "jinja2", "3.1.6", "super", "__init__", 2).
 pkg_open_at(pypi, "jinja2", "3.1.6", "sys", "exc_info", 2).
 pkg_open_at(pypi, "jinja2", "3.1.6", "sys", "pop", 4).
 pkg_open_at(pypi, "jinja2", "3.1.6", "typing.cast", "__html__", 2).
@@ -163,7 +162,6 @@ pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/environment.py:351", 17).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/environment.py:352", 17).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/environment.py:353", 17).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/environment.py:362", 17).
-pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/environment.py:382", 20).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/environment.py:447", 20).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/environment.py:448", 20).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/environment.py:464", 20).
@@ -369,9 +367,7 @@ pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/parser.py:982", 3).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:114", 2).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:184", 6).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:192", 6).
-pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:289", 6).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:290", 6).
-pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:291", 6).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:292", 6).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:319", 6).
 pkg_unplaced_at(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:688", 1).
@@ -439,7 +435,6 @@ pkg_via(pypi, "jinja2", "3.1.6", "jinja2/environment.py:Environment._load_templa
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/environment.py:Environment._parse", 40).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/environment.py:Environment.compile", 40).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/environment.py:Environment.compile_templates.write_file", 20).
-pkg_via(pypi, "jinja2", "3.1.6", "jinja2/environment.py:Environment.extend", 1).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/environment.py:Environment.from_string", 20).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/environment.py:Environment.get_template", 20).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/environment.py:Environment.handle_exception", 80).
@@ -534,8 +529,6 @@ pkg_via(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:AsyncLoopContext._peek_next"
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:AsyncLoopContext._to_iterator", 1).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:Context.call", 3).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/runtime.py:new_context", 11).
-pkg_via(pypi, "jinja2", "3.1.6", "jinja2/sandbox.py:SandboxedEnvironment.wrap_str_format", 6).
-pkg_via(pypi, "jinja2", "3.1.6", "jinja2/sandbox.py:SandboxedFormatter.__init__", 3).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/utils.py:import_string", 2).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/utils.py:pformat", 1).
 pkg_via(pypi, "jinja2", "3.1.6", "jinja2/utils.py:urlize", 1).

@@ -22,6 +22,7 @@ api_effect(python, "uvicorn/supervisors/multiprocess.Server", "limit_max_request
 api_effect(python, "uvicorn/supervisors/statreload", "BaseReload", os_info).
 api_effect(python, "uvicorn/supervisors/statreload", "StatReload", os_info).
 api_effect(python, "uvicorn/supervisors/watchfilesreload", "BaseReload", os_info).
+api_effect(python, "uvicorn/supervisors/watchfilesreload", "FileFilter", disk_meta).
 api_effect(python, "uvicorn/workers.Server", "capture_signals", proc_signal).
 api_effect(python, "uvicorn/workers.Server", "limit_max_requests", random).
 api_none(python, "uvicorn", "Server").
@@ -80,6 +81,7 @@ api_none(python, "uvicorn/loops/zuvloop", "zuvloop_loop_factory").
 api_none(python, "uvicorn/main", "Server").
 api_none(python, "uvicorn/main.ChangeReload", "iter_py_files").
 api_none(python, "uvicorn/main.ChangeReload", "pause").
+api_none(python, "uvicorn/main.ChangeReload", "should_restart").
 api_none(python, "uvicorn/main.ChangeReload", "signal_handler").
 api_none(python, "uvicorn/main.Config", "asgi_version").
 api_none(python, "uvicorn/main.Config", "is_ssl").
@@ -355,6 +357,7 @@ api_none(python, "uvicorn/supervisors.BaseReload", "should_restart").
 api_none(python, "uvicorn/supervisors.BaseReload", "signal_handler").
 api_none(python, "uvicorn/supervisors.ChangeReload", "iter_py_files").
 api_none(python, "uvicorn/supervisors.ChangeReload", "pause").
+api_none(python, "uvicorn/supervisors.ChangeReload", "should_restart").
 api_none(python, "uvicorn/supervisors.ChangeReload", "signal_handler").
 api_none(python, "uvicorn/supervisors.Multiprocess", "handle_break").
 api_none(python, "uvicorn/supervisors.Multiprocess", "handle_int").
@@ -405,6 +408,7 @@ api_none(python, "uvicorn/supervisors/watchfilesreload.Config", "setup_event_loo
 api_none(python, "uvicorn/supervisors/watchfilesreload.Config", "should_reload").
 api_none(python, "uvicorn/supervisors/watchfilesreload.Config", "use_subprocess").
 api_none(python, "uvicorn/supervisors/watchfilesreload.WatchFilesReload", "pause").
+api_none(python, "uvicorn/supervisors/watchfilesreload.WatchFilesReload", "should_restart").
 api_none(python, "uvicorn/supervisors/watchfilesreload.WatchFilesReload", "signal_handler").
 api_none(python, "uvicorn/workers", "Server").
 api_none(python, "uvicorn/workers.Config", "asgi_version").

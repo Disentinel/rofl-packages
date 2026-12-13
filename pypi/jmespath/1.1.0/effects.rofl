@@ -3,6 +3,7 @@
 -- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
 -- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
 -- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "jmespath/lexer.Lexer", "tokenize", stderr).
 api_none(python, "jmespath", "Options").
 api_none(python, "jmespath/ast", "and_expression").
 api_none(python, "jmespath/ast", "comparator").
@@ -29,8 +30,12 @@ api_none(python, "jmespath/ast", "value_projection").
 api_none(python, "jmespath/compat", "with_repr_method").
 api_none(python, "jmespath/compat", "with_str_method").
 api_none(python, "jmespath/exceptions", "ArityError").
+api_none(python, "jmespath/exceptions", "EmptyExpressionError").
+api_none(python, "jmespath/exceptions", "IncompleteExpressionError").
 api_none(python, "jmespath/exceptions", "JMESPathError").
 api_none(python, "jmespath/exceptions", "JMESPathTypeError").
+api_none(python, "jmespath/exceptions", "LexerError").
+api_none(python, "jmespath/exceptions", "ParseError").
 api_none(python, "jmespath/exceptions", "UnknownFunctionError").
 api_none(python, "jmespath/exceptions", "VariadictArityError").
 api_none(python, "jmespath/exceptions", "with_str_method").
@@ -38,7 +43,9 @@ api_none(python, "jmespath/exceptions.IncompleteExpressionError", "set_expressio
 api_none(python, "jmespath/functions", "Functions").
 api_none(python, "jmespath/functions", "signature").
 api_none(python, "jmespath/functions.Functions", "call_function").
+api_none(python, "jmespath/lexer", "EmptyExpressionError").
 api_none(python, "jmespath/lexer", "Lexer").
+api_none(python, "jmespath/lexer", "LexerError").
 api_none(python, "jmespath/parser", "ParsedResult").
 api_none(python, "jmespath/parser", "Parser").
 api_none(python, "jmespath/parser", "with_repr_method").

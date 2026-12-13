@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "urllib3", "2.8.0", "urllib3-2.8.0-py3-none-any.whl", 1280, 629, 20261213).
+pkg_derived(pypi, "urllib3", "2.8.0", "urllib3-2.8.0-py3-none-any.whl", 1280, 669, 20261213).
 pkg_module(pypi, "urllib3", "2.8.0", "urllib3").
 pkg_module(pypi, "urllib3", "2.8.0", "urllib3/connection").
 pkg_module(pypi, "urllib3", "2.8.0", "urllib3/connectionpool").
@@ -122,7 +122,6 @@ pkg_open_at(pypi, "urllib3", "2.8.0", "socket_cls", "gettimeout", 1).
 pkg_open_at(pypi, "urllib3", "2.8.0", "ssl", "MemoryBIO", 4).
 pkg_open_at(pypi, "urllib3", "2.8.0", "ssl", "SSLError", 6).
 pkg_open_at(pypi, "urllib3", "2.8.0", "str", "decode", 12).
-pkg_open_at(pypi, "urllib3", "2.8.0", "super", "__init__", 30).
 pkg_open_at(pypi, "urllib3", "2.8.0", "super", "close", 11).
 pkg_open_at(pypi, "urllib3", "2.8.0", "super", "getresponse", 11).
 pkg_open_at(pypi, "urllib3", "2.8.0", "super", "putheader", 11).
@@ -138,7 +137,6 @@ pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/_collections.py:331", 6).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/_collections.py:353", 6).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/_collections.py:356", 6).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/_collections.py:367", 6).
-pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/_collections.py:370", 6).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/_collections.py:438", 6).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/_collections.py:439", 6).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/_request_methods.py:123", 19).
@@ -181,18 +179,13 @@ pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/http2/connection.py:259", 1).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/http2/connection.py:288", 1).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/http2/connection.py:293", 1).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/http2/connection.py:313", 1).
-pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:220", 3).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:230", 3).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:290", 6).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:315", 4).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:339", 6).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:359", 6).
-pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:480", 4).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:490", 4).
-pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:597", 2).
-pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:607", 2).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:610", 2).
-pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/poolmanager.py:670", 2).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/response.py:1130", 4).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/response.py:1132", 4).
 pkg_unplaced_at(pypi, "urllib3", "2.8.0", "urllib3/response.py:1152", 4).
@@ -265,14 +258,12 @@ pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connection.py:HTTPSConnection._connec
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connection.py:HTTPSConnection.connect", 1).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connection.py:_normalize_header_values", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connection.py:_ssl_wrap_socket_and_match_hostname", 5).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connection.py:_wrap_proxy_error", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:ConnectionPool.__init__", 6).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPConnectionPool.__init__", 7).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPConnectionPool._get_conn", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPConnectionPool._get_timeout", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPConnectionPool._make_request", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPConnectionPool._put_conn", 11).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPConnectionPool._raise_timeout", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPConnectionPool.is_same_host", 15).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPConnectionPool.urlopen", 15).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/connectionpool.py:HTTPSConnectionPool.__init__", 2).
@@ -300,15 +291,6 @@ pkg_via(pypi, "urllib3", "2.8.0", "urllib3/contrib/pyopenssl.py:WrappedSocket.re
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/contrib/pyopenssl.py:_get_common_name", 1).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/contrib/pyopenssl.py:_validate_dependencies_met", 1).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/contrib/pyopenssl.py:get_subj_alt_name", 1).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:HeaderParsingError.__init__", 2).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:HostChangedError.__init__", 11).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:LocationParseError.__init__", 7).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:MaxRetryError.__init__", 7).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:NewConnectionError.__init__", 2).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:PoolError.__init__", 5).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:ProxySchemeUnknown.__init__", 2).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:RequestError.__init__", 6).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/exceptions.py:URLSchemeUnknown.__init__", 8).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/fields.py:RequestField._render_parts", 2).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/fields.py:RequestField.from_tuples", 1).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/fields.py:format_multipart_header_param", 2).
@@ -344,7 +326,6 @@ pkg_via(pypi, "urllib3", "2.8.0", "urllib3/response.py:_get_decoder", 1).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/request.py:body_to_chunks", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/request.py:body_to_chunks.chunk_readable", 2).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/request.py:set_file_position", 11).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/response.py:assert_header_parsing", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/response.py:is_fp_closed", 8).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/retry.py:Retry.from_int", 18).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/retry.py:Retry.get_retry_after", 7).
@@ -359,7 +340,6 @@ pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/ssltransport.py:SSLTransport._wr
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/ssltransport.py:SSLTransport.read", 4).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/ssltransport.py:SSLTransport.send", 4).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/timeout.py:Timeout.resolve_default_timeout", 11).
-pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/url.py:_encode_target", 11).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/url.py:_idna_encode", 1).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/url.py:_normalize_host", 8).
 pkg_via(pypi, "urllib3", "2.8.0", "urllib3/util/url.py:parse_url", 39).

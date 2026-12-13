@@ -131,6 +131,7 @@ api_none(python, "pyasn1/codec/ber/eoo.EndOfOctets", "prettyOut").
 api_none(python, "pyasn1/codec/ber/eoo.EndOfOctets", "prettyPrint").
 api_none(python, "pyasn1/codec/ber/eoo.EndOfOctets", "prettyPrintType").
 api_none(python, "pyasn1/codec/ber/eoo.EndOfOctets", "readOnly").
+api_none(python, "pyasn1/codec/ber/eoo.EndOfOctets", "subtype").
 api_none(python, "pyasn1/codec/ber/eoo.EndOfOctets", "tagMap").
 api_none(python, "pyasn1/codec/cer/decoder", "BooleanPayloadDecoder").
 api_none(python, "pyasn1/codec/cer/decoder", "Decoder").
@@ -222,6 +223,9 @@ api_none(python, "pyasn1/debug", "Scope").
 api_none(python, "pyasn1/debug", "hexdump").
 api_none(python, "pyasn1/error", "EndOfStreamError").
 api_none(python, "pyasn1/error", "PyAsn1Error").
+api_none(python, "pyasn1/error", "PyAsn1UnicodeDecodeError").
+api_none(python, "pyasn1/error", "PyAsn1UnicodeEncodeError").
+api_none(python, "pyasn1/error", "PyAsn1UnicodeError").
 api_none(python, "pyasn1/error", "SubstrateUnderrunError").
 api_none(python, "pyasn1/error", "UnsupportedSubstrateError").
 api_none(python, "pyasn1/error", "ValueConstraintError").
@@ -265,6 +269,7 @@ api_none(python, "pyasn1/type/base.ConstructedAsn1Type", "readOnly").
 api_none(python, "pyasn1/type/base.ConstructedAsn1Type", "setComponentByPosition").
 api_none(python, "pyasn1/type/base.ConstructedAsn1Type", "setComponents").
 api_none(python, "pyasn1/type/base.ConstructedAsn1Type", "setDefaultComponents").
+api_none(python, "pyasn1/type/base.ConstructedAsn1Type", "subtype").
 api_none(python, "pyasn1/type/base.ConstructedAsn1Type", "tagMap").
 api_none(python, "pyasn1/type/base.ConstructedAsn1Type", "verifySizeSpec").
 api_none(python, "pyasn1/type/base.SimpleAsn1Type", "effectiveTagSet").
@@ -282,6 +287,7 @@ api_none(python, "pyasn1/type/base.SimpleAsn1Type", "prettyOut").
 api_none(python, "pyasn1/type/base.SimpleAsn1Type", "prettyPrint").
 api_none(python, "pyasn1/type/base.SimpleAsn1Type", "prettyPrintType").
 api_none(python, "pyasn1/type/base.SimpleAsn1Type", "readOnly").
+api_none(python, "pyasn1/type/base.SimpleAsn1Type", "subtype").
 api_none(python, "pyasn1/type/base.SimpleAsn1Type", "tagMap").
 api_none(python, "pyasn1/type/char.AbstractCharacterString", "asNumbers").
 api_none(python, "pyasn1/type/char.AbstractCharacterString", "asOctets").
@@ -299,6 +305,7 @@ api_none(python, "pyasn1/type/char.AbstractCharacterString", "prettyOut").
 api_none(python, "pyasn1/type/char.AbstractCharacterString", "prettyPrint").
 api_none(python, "pyasn1/type/char.AbstractCharacterString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.AbstractCharacterString", "readOnly").
+api_none(python, "pyasn1/type/char.AbstractCharacterString", "subtype").
 api_none(python, "pyasn1/type/char.AbstractCharacterString", "tagMap").
 api_none(python, "pyasn1/type/char.BMPString", "asNumbers").
 api_none(python, "pyasn1/type/char.BMPString", "asOctets").
@@ -316,6 +323,7 @@ api_none(python, "pyasn1/type/char.BMPString", "prettyOut").
 api_none(python, "pyasn1/type/char.BMPString", "prettyPrint").
 api_none(python, "pyasn1/type/char.BMPString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.BMPString", "readOnly").
+api_none(python, "pyasn1/type/char.BMPString", "subtype").
 api_none(python, "pyasn1/type/char.BMPString", "tagMap").
 api_none(python, "pyasn1/type/char.GeneralString", "asNumbers").
 api_none(python, "pyasn1/type/char.GeneralString", "asOctets").
@@ -333,6 +341,7 @@ api_none(python, "pyasn1/type/char.GeneralString", "prettyOut").
 api_none(python, "pyasn1/type/char.GeneralString", "prettyPrint").
 api_none(python, "pyasn1/type/char.GeneralString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.GeneralString", "readOnly").
+api_none(python, "pyasn1/type/char.GeneralString", "subtype").
 api_none(python, "pyasn1/type/char.GeneralString", "tagMap").
 api_none(python, "pyasn1/type/char.GraphicString", "asNumbers").
 api_none(python, "pyasn1/type/char.GraphicString", "asOctets").
@@ -350,6 +359,7 @@ api_none(python, "pyasn1/type/char.GraphicString", "prettyOut").
 api_none(python, "pyasn1/type/char.GraphicString", "prettyPrint").
 api_none(python, "pyasn1/type/char.GraphicString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.GraphicString", "readOnly").
+api_none(python, "pyasn1/type/char.GraphicString", "subtype").
 api_none(python, "pyasn1/type/char.GraphicString", "tagMap").
 api_none(python, "pyasn1/type/char.IA5String", "asNumbers").
 api_none(python, "pyasn1/type/char.IA5String", "asOctets").
@@ -367,6 +377,7 @@ api_none(python, "pyasn1/type/char.IA5String", "prettyOut").
 api_none(python, "pyasn1/type/char.IA5String", "prettyPrint").
 api_none(python, "pyasn1/type/char.IA5String", "prettyPrintType").
 api_none(python, "pyasn1/type/char.IA5String", "readOnly").
+api_none(python, "pyasn1/type/char.IA5String", "subtype").
 api_none(python, "pyasn1/type/char.IA5String", "tagMap").
 api_none(python, "pyasn1/type/char.ISO646String", "asNumbers").
 api_none(python, "pyasn1/type/char.ISO646String", "asOctets").
@@ -384,6 +395,7 @@ api_none(python, "pyasn1/type/char.ISO646String", "prettyOut").
 api_none(python, "pyasn1/type/char.ISO646String", "prettyPrint").
 api_none(python, "pyasn1/type/char.ISO646String", "prettyPrintType").
 api_none(python, "pyasn1/type/char.ISO646String", "readOnly").
+api_none(python, "pyasn1/type/char.ISO646String", "subtype").
 api_none(python, "pyasn1/type/char.ISO646String", "tagMap").
 api_none(python, "pyasn1/type/char.NumericString", "asNumbers").
 api_none(python, "pyasn1/type/char.NumericString", "asOctets").
@@ -401,6 +413,7 @@ api_none(python, "pyasn1/type/char.NumericString", "prettyOut").
 api_none(python, "pyasn1/type/char.NumericString", "prettyPrint").
 api_none(python, "pyasn1/type/char.NumericString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.NumericString", "readOnly").
+api_none(python, "pyasn1/type/char.NumericString", "subtype").
 api_none(python, "pyasn1/type/char.NumericString", "tagMap").
 api_none(python, "pyasn1/type/char.PrintableString", "asNumbers").
 api_none(python, "pyasn1/type/char.PrintableString", "asOctets").
@@ -418,6 +431,7 @@ api_none(python, "pyasn1/type/char.PrintableString", "prettyOut").
 api_none(python, "pyasn1/type/char.PrintableString", "prettyPrint").
 api_none(python, "pyasn1/type/char.PrintableString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.PrintableString", "readOnly").
+api_none(python, "pyasn1/type/char.PrintableString", "subtype").
 api_none(python, "pyasn1/type/char.PrintableString", "tagMap").
 api_none(python, "pyasn1/type/char.T61String", "asNumbers").
 api_none(python, "pyasn1/type/char.T61String", "asOctets").
@@ -435,6 +449,7 @@ api_none(python, "pyasn1/type/char.T61String", "prettyOut").
 api_none(python, "pyasn1/type/char.T61String", "prettyPrint").
 api_none(python, "pyasn1/type/char.T61String", "prettyPrintType").
 api_none(python, "pyasn1/type/char.T61String", "readOnly").
+api_none(python, "pyasn1/type/char.T61String", "subtype").
 api_none(python, "pyasn1/type/char.T61String", "tagMap").
 api_none(python, "pyasn1/type/char.TeletexString", "asNumbers").
 api_none(python, "pyasn1/type/char.TeletexString", "asOctets").
@@ -452,6 +467,7 @@ api_none(python, "pyasn1/type/char.TeletexString", "prettyOut").
 api_none(python, "pyasn1/type/char.TeletexString", "prettyPrint").
 api_none(python, "pyasn1/type/char.TeletexString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.TeletexString", "readOnly").
+api_none(python, "pyasn1/type/char.TeletexString", "subtype").
 api_none(python, "pyasn1/type/char.TeletexString", "tagMap").
 api_none(python, "pyasn1/type/char.UTF8String", "asNumbers").
 api_none(python, "pyasn1/type/char.UTF8String", "asOctets").
@@ -469,6 +485,7 @@ api_none(python, "pyasn1/type/char.UTF8String", "prettyOut").
 api_none(python, "pyasn1/type/char.UTF8String", "prettyPrint").
 api_none(python, "pyasn1/type/char.UTF8String", "prettyPrintType").
 api_none(python, "pyasn1/type/char.UTF8String", "readOnly").
+api_none(python, "pyasn1/type/char.UTF8String", "subtype").
 api_none(python, "pyasn1/type/char.UTF8String", "tagMap").
 api_none(python, "pyasn1/type/char.UniversalString", "asNumbers").
 api_none(python, "pyasn1/type/char.UniversalString", "asOctets").
@@ -486,6 +503,7 @@ api_none(python, "pyasn1/type/char.UniversalString", "prettyOut").
 api_none(python, "pyasn1/type/char.UniversalString", "prettyPrint").
 api_none(python, "pyasn1/type/char.UniversalString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.UniversalString", "readOnly").
+api_none(python, "pyasn1/type/char.UniversalString", "subtype").
 api_none(python, "pyasn1/type/char.UniversalString", "tagMap").
 api_none(python, "pyasn1/type/char.VideotexString", "asNumbers").
 api_none(python, "pyasn1/type/char.VideotexString", "asOctets").
@@ -503,6 +521,7 @@ api_none(python, "pyasn1/type/char.VideotexString", "prettyOut").
 api_none(python, "pyasn1/type/char.VideotexString", "prettyPrint").
 api_none(python, "pyasn1/type/char.VideotexString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.VideotexString", "readOnly").
+api_none(python, "pyasn1/type/char.VideotexString", "subtype").
 api_none(python, "pyasn1/type/char.VideotexString", "tagMap").
 api_none(python, "pyasn1/type/char.VisibleString", "asNumbers").
 api_none(python, "pyasn1/type/char.VisibleString", "asOctets").
@@ -520,6 +539,7 @@ api_none(python, "pyasn1/type/char.VisibleString", "prettyOut").
 api_none(python, "pyasn1/type/char.VisibleString", "prettyPrint").
 api_none(python, "pyasn1/type/char.VisibleString", "prettyPrintType").
 api_none(python, "pyasn1/type/char.VisibleString", "readOnly").
+api_none(python, "pyasn1/type/char.VisibleString", "subtype").
 api_none(python, "pyasn1/type/char.VisibleString", "tagMap").
 api_none(python, "pyasn1/type/constraint", "AbstractConstraint").
 api_none(python, "pyasn1/type/constraint", "AbstractConstraintSet").
@@ -643,8 +663,10 @@ api_none(python, "pyasn1/type/univ.Any", "isNoValue").
 api_none(python, "pyasn1/type/univ.Any", "isSameTypeWith").
 api_none(python, "pyasn1/type/univ.Any", "isValue").
 api_none(python, "pyasn1/type/univ.Any", "prettyOut").
+api_none(python, "pyasn1/type/univ.Any", "prettyPrint").
 api_none(python, "pyasn1/type/univ.Any", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.Any", "readOnly").
+api_none(python, "pyasn1/type/univ.Any", "subtype").
 api_none(python, "pyasn1/type/univ.Any", "tagMap").
 api_none(python, "pyasn1/type/univ.BitString", "asBinary").
 api_none(python, "pyasn1/type/univ.BitString", "asInteger").
@@ -662,6 +684,7 @@ api_none(python, "pyasn1/type/univ.BitString", "prettyOut").
 api_none(python, "pyasn1/type/univ.BitString", "prettyPrint").
 api_none(python, "pyasn1/type/univ.BitString", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.BitString", "readOnly").
+api_none(python, "pyasn1/type/univ.BitString", "subtype").
 api_none(python, "pyasn1/type/univ.BitString", "tagMap").
 api_none(python, "pyasn1/type/univ.Boolean", "effectiveTagSet").
 api_none(python, "pyasn1/type/univ.Boolean", "getEffectiveTagSet").
@@ -679,6 +702,7 @@ api_none(python, "pyasn1/type/univ.Boolean", "prettyOut").
 api_none(python, "pyasn1/type/univ.Boolean", "prettyPrint").
 api_none(python, "pyasn1/type/univ.Boolean", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.Boolean", "readOnly").
+api_none(python, "pyasn1/type/univ.Boolean", "subtype").
 api_none(python, "pyasn1/type/univ.Boolean", "tagMap").
 api_none(python, "pyasn1/type/univ.Choice", "checkConsistency").
 api_none(python, "pyasn1/type/univ.Choice", "clear").
@@ -701,6 +725,7 @@ api_none(python, "pyasn1/type/univ.Choice", "readOnly").
 api_none(python, "pyasn1/type/univ.Choice", "reset").
 api_none(python, "pyasn1/type/univ.Choice", "setComponents").
 api_none(python, "pyasn1/type/univ.Choice", "setDefaultComponents").
+api_none(python, "pyasn1/type/univ.Choice", "subtype").
 api_none(python, "pyasn1/type/univ.Choice", "tagMap").
 api_none(python, "pyasn1/type/univ.Choice", "update").
 api_none(python, "pyasn1/type/univ.Choice", "values").
@@ -721,6 +746,7 @@ api_none(python, "pyasn1/type/univ.Enumerated", "prettyOut").
 api_none(python, "pyasn1/type/univ.Enumerated", "prettyPrint").
 api_none(python, "pyasn1/type/univ.Enumerated", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.Enumerated", "readOnly").
+api_none(python, "pyasn1/type/univ.Enumerated", "subtype").
 api_none(python, "pyasn1/type/univ.Enumerated", "tagMap").
 api_none(python, "pyasn1/type/univ.Integer", "effectiveTagSet").
 api_none(python, "pyasn1/type/univ.Integer", "getEffectiveTagSet").
@@ -738,6 +764,7 @@ api_none(python, "pyasn1/type/univ.Integer", "prettyOut").
 api_none(python, "pyasn1/type/univ.Integer", "prettyPrint").
 api_none(python, "pyasn1/type/univ.Integer", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.Integer", "readOnly").
+api_none(python, "pyasn1/type/univ.Integer", "subtype").
 api_none(python, "pyasn1/type/univ.Integer", "tagMap").
 api_none(python, "pyasn1/type/univ.Null", "asNumbers").
 api_none(python, "pyasn1/type/univ.Null", "asOctets").
@@ -753,8 +780,10 @@ api_none(python, "pyasn1/type/univ.Null", "isSameTypeWith").
 api_none(python, "pyasn1/type/univ.Null", "isValue").
 api_none(python, "pyasn1/type/univ.Null", "prettyIn").
 api_none(python, "pyasn1/type/univ.Null", "prettyOut").
+api_none(python, "pyasn1/type/univ.Null", "prettyPrint").
 api_none(python, "pyasn1/type/univ.Null", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.Null", "readOnly").
+api_none(python, "pyasn1/type/univ.Null", "subtype").
 api_none(python, "pyasn1/type/univ.Null", "tagMap").
 api_none(python, "pyasn1/type/univ.ObjectIdentifier", "asTuple").
 api_none(python, "pyasn1/type/univ.ObjectIdentifier", "effectiveTagSet").
@@ -772,6 +801,7 @@ api_none(python, "pyasn1/type/univ.ObjectIdentifier", "prettyOut").
 api_none(python, "pyasn1/type/univ.ObjectIdentifier", "prettyPrint").
 api_none(python, "pyasn1/type/univ.ObjectIdentifier", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.ObjectIdentifier", "readOnly").
+api_none(python, "pyasn1/type/univ.ObjectIdentifier", "subtype").
 api_none(python, "pyasn1/type/univ.ObjectIdentifier", "tagMap").
 api_none(python, "pyasn1/type/univ.OctetString", "asNumbers").
 api_none(python, "pyasn1/type/univ.OctetString", "asOctets").
@@ -786,8 +816,10 @@ api_none(python, "pyasn1/type/univ.OctetString", "isNoValue").
 api_none(python, "pyasn1/type/univ.OctetString", "isSameTypeWith").
 api_none(python, "pyasn1/type/univ.OctetString", "isValue").
 api_none(python, "pyasn1/type/univ.OctetString", "prettyOut").
+api_none(python, "pyasn1/type/univ.OctetString", "prettyPrint").
 api_none(python, "pyasn1/type/univ.OctetString", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.OctetString", "readOnly").
+api_none(python, "pyasn1/type/univ.OctetString", "subtype").
 api_none(python, "pyasn1/type/univ.OctetString", "tagMap").
 api_none(python, "pyasn1/type/univ.Real", "effectiveTagSet").
 api_none(python, "pyasn1/type/univ.Real", "getEffectiveTagSet").
@@ -810,6 +842,7 @@ api_none(python, "pyasn1/type/univ.Real", "prettyOut").
 api_none(python, "pyasn1/type/univ.Real", "prettyPrint").
 api_none(python, "pyasn1/type/univ.Real", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.Real", "readOnly").
+api_none(python, "pyasn1/type/univ.Real", "subtype").
 api_none(python, "pyasn1/type/univ.Real", "tagMap").
 api_none(python, "pyasn1/type/univ.RelativeOID", "asTuple").
 api_none(python, "pyasn1/type/univ.RelativeOID", "effectiveTagSet").
@@ -827,6 +860,7 @@ api_none(python, "pyasn1/type/univ.RelativeOID", "prettyOut").
 api_none(python, "pyasn1/type/univ.RelativeOID", "prettyPrint").
 api_none(python, "pyasn1/type/univ.RelativeOID", "prettyPrintType").
 api_none(python, "pyasn1/type/univ.RelativeOID", "readOnly").
+api_none(python, "pyasn1/type/univ.RelativeOID", "subtype").
 api_none(python, "pyasn1/type/univ.RelativeOID", "tagMap").
 api_none(python, "pyasn1/type/univ.Sequence", "clear").
 api_none(python, "pyasn1/type/univ.Sequence", "components").
@@ -850,6 +884,7 @@ api_none(python, "pyasn1/type/univ.Sequence", "readOnly").
 api_none(python, "pyasn1/type/univ.Sequence", "reset").
 api_none(python, "pyasn1/type/univ.Sequence", "setComponents").
 api_none(python, "pyasn1/type/univ.Sequence", "setDefaultComponents").
+api_none(python, "pyasn1/type/univ.Sequence", "subtype").
 api_none(python, "pyasn1/type/univ.Sequence", "tagMap").
 api_none(python, "pyasn1/type/univ.Sequence", "update").
 api_none(python, "pyasn1/type/univ.Sequence", "values").
@@ -875,6 +910,7 @@ api_none(python, "pyasn1/type/univ.SequenceAndSetBase", "readOnly").
 api_none(python, "pyasn1/type/univ.SequenceAndSetBase", "reset").
 api_none(python, "pyasn1/type/univ.SequenceAndSetBase", "setComponents").
 api_none(python, "pyasn1/type/univ.SequenceAndSetBase", "setDefaultComponents").
+api_none(python, "pyasn1/type/univ.SequenceAndSetBase", "subtype").
 api_none(python, "pyasn1/type/univ.SequenceAndSetBase", "tagMap").
 api_none(python, "pyasn1/type/univ.SequenceAndSetBase", "update").
 api_none(python, "pyasn1/type/univ.SequenceAndSetBase", "values").
@@ -903,6 +939,7 @@ api_none(python, "pyasn1/type/univ.SequenceOf", "reset").
 api_none(python, "pyasn1/type/univ.SequenceOf", "setComponents").
 api_none(python, "pyasn1/type/univ.SequenceOf", "setDefaultComponents").
 api_none(python, "pyasn1/type/univ.SequenceOf", "sort").
+api_none(python, "pyasn1/type/univ.SequenceOf", "subtype").
 api_none(python, "pyasn1/type/univ.SequenceOf", "tagMap").
 api_none(python, "pyasn1/type/univ.SequenceOf", "verifySizeSpec").
 api_none(python, "pyasn1/type/univ.SequenceOfAndSetOfBase", "append").
@@ -929,6 +966,7 @@ api_none(python, "pyasn1/type/univ.SequenceOfAndSetOfBase", "reset").
 api_none(python, "pyasn1/type/univ.SequenceOfAndSetOfBase", "setComponents").
 api_none(python, "pyasn1/type/univ.SequenceOfAndSetOfBase", "setDefaultComponents").
 api_none(python, "pyasn1/type/univ.SequenceOfAndSetOfBase", "sort").
+api_none(python, "pyasn1/type/univ.SequenceOfAndSetOfBase", "subtype").
 api_none(python, "pyasn1/type/univ.SequenceOfAndSetOfBase", "tagMap").
 api_none(python, "pyasn1/type/univ.SequenceOfAndSetOfBase", "verifySizeSpec").
 api_none(python, "pyasn1/type/univ.Set", "clear").
@@ -954,6 +992,7 @@ api_none(python, "pyasn1/type/univ.Set", "readOnly").
 api_none(python, "pyasn1/type/univ.Set", "reset").
 api_none(python, "pyasn1/type/univ.Set", "setComponents").
 api_none(python, "pyasn1/type/univ.Set", "setDefaultComponents").
+api_none(python, "pyasn1/type/univ.Set", "subtype").
 api_none(python, "pyasn1/type/univ.Set", "tagMap").
 api_none(python, "pyasn1/type/univ.Set", "update").
 api_none(python, "pyasn1/type/univ.Set", "values").
@@ -982,6 +1021,7 @@ api_none(python, "pyasn1/type/univ.SetOf", "reset").
 api_none(python, "pyasn1/type/univ.SetOf", "setComponents").
 api_none(python, "pyasn1/type/univ.SetOf", "setDefaultComponents").
 api_none(python, "pyasn1/type/univ.SetOf", "sort").
+api_none(python, "pyasn1/type/univ.SetOf", "subtype").
 api_none(python, "pyasn1/type/univ.SetOf", "tagMap").
 api_none(python, "pyasn1/type/univ.SetOf", "verifySizeSpec").
 api_none(python, "pyasn1/type/univ.SizedInteger", "setBitLength").
@@ -1002,6 +1042,7 @@ api_none(python, "pyasn1/type/useful.GeneralizedTime", "prettyOut").
 api_none(python, "pyasn1/type/useful.GeneralizedTime", "prettyPrint").
 api_none(python, "pyasn1/type/useful.GeneralizedTime", "prettyPrintType").
 api_none(python, "pyasn1/type/useful.GeneralizedTime", "readOnly").
+api_none(python, "pyasn1/type/useful.GeneralizedTime", "subtype").
 api_none(python, "pyasn1/type/useful.GeneralizedTime", "tagMap").
 api_none(python, "pyasn1/type/useful.ObjectDescriptor", "asNumbers").
 api_none(python, "pyasn1/type/useful.ObjectDescriptor", "asOctets").
@@ -1019,6 +1060,7 @@ api_none(python, "pyasn1/type/useful.ObjectDescriptor", "prettyOut").
 api_none(python, "pyasn1/type/useful.ObjectDescriptor", "prettyPrint").
 api_none(python, "pyasn1/type/useful.ObjectDescriptor", "prettyPrintType").
 api_none(python, "pyasn1/type/useful.ObjectDescriptor", "readOnly").
+api_none(python, "pyasn1/type/useful.ObjectDescriptor", "subtype").
 api_none(python, "pyasn1/type/useful.ObjectDescriptor", "tagMap").
 api_none(python, "pyasn1/type/useful.UTCTime", "asNumbers").
 api_none(python, "pyasn1/type/useful.UTCTime", "asOctets").
@@ -1036,4 +1078,5 @@ api_none(python, "pyasn1/type/useful.UTCTime", "prettyOut").
 api_none(python, "pyasn1/type/useful.UTCTime", "prettyPrint").
 api_none(python, "pyasn1/type/useful.UTCTime", "prettyPrintType").
 api_none(python, "pyasn1/type/useful.UTCTime", "readOnly").
+api_none(python, "pyasn1/type/useful.UTCTime", "subtype").
 api_none(python, "pyasn1/type/useful.UTCTime", "tagMap").

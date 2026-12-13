@@ -6,10 +6,8 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "h11", "0.16.0", "h11-0.16.0-py3-none-any.whl", 35, 22, 20261213).
+pkg_derived(pypi, "h11", "0.16.0", "h11-0.16.0-py3-none-any.whl", 35, 25, 20261213).
 pkg_module(pypi, "h11", "0.16.0", "h11").
-pkg_open_at(pypi, "h11", "0.16.0", "Exception", "__init__", 3).
-pkg_open_at(pypi, "h11", "0.16.0", "super", "__init__", 4).
 pkg_unplaced_at(pypi, "h11", "0.16.0", "h11/_connection.py:248", 1).
 pkg_unplaced_at(pypi, "h11", "0.16.0", "h11/_connection.py:499", 1).
 pkg_via(pypi, "h11", "0.16.0", "h11/_connection.py:Connection._clean_up_response_headers_for_sending", 1).
@@ -20,5 +18,3 @@ pkg_via(pypi, "h11", "0.16.0", "h11/_connection.py:Connection._process_event", 2
 pkg_via(pypi, "h11", "0.16.0", "h11/_connection.py:Connection._respond_to_state_changes", 1).
 pkg_via(pypi, "h11", "0.16.0", "h11/_connection.py:Connection.send_with_data_passthrough", 1).
 pkg_via(pypi, "h11", "0.16.0", "h11/_headers.py:normalize_and_validate", 4).
-pkg_via(pypi, "h11", "0.16.0", "h11/_util.py:ProtocolError.__init__", 5).
-pkg_via(pypi, "h11", "0.16.0", "h11/_util.py:validate", 1).

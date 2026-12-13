@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "scipy", "1.18.1", "scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", 717, 285, 20261213).
+pkg_derived(pypi, "scipy", "1.18.1", "scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", 717, 288, 20261213).
 pkg_module(pypi, "scipy", "1.18.1", "scipy").
 pkg_module(pypi, "scipy", "1.18.1", "scipy/version").
 pkg_module(pypi, "scipy", "1.18.1", "scipy/cluster").
@@ -212,10 +212,10 @@ pkg_open_at(pypi, "scipy", "1.18.1", "mmap.mmap", "close", 1).
 pkg_open_at(pypi, "scipy", "1.18.1", "pooch", "HTTPDownloader", 1).
 pkg_open_at(pypi, "scipy", "1.18.1", "pooch", "os_cache", 1).
 pkg_open_at(pypi, "scipy", "1.18.1", "pooch", "retrieve", 1).
-pkg_open_at(pypi, "scipy", "1.18.1", "super", "__init__", 3).
 pkg_open_at(pypi, "scipy", "1.18.1", "super", "todense", 1).
 pkg_open_at(pypi, "scipy", "1.18.1", "sys", "getsizeof", 1).
 pkg_open_at(pypi, "scipy", "1.18.1", "tuple", "__getitem__", 3).
+pkg_open_at(pypi, "scipy", "1.18.1", "tuple", "extend", 1).
 pkg_open_at(pypi, "scipy", "1.18.1", "warnings", "catch_warnings", 2).
 pkg_open_at(pypi, "scipy", "1.18.1", "warnings", "simplefilter", 2).
 pkg_open_at(pypi, "scipy", "1.18.1", "x", "as_matrix", 1).
@@ -295,7 +295,6 @@ pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_bvp.py:1099", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_bvp.py:1106", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_bvp.py:1130", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_cubature.py:353", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_cubature.py:388", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_cubature.py:407", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/base.py:177", 7).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/bdf.py:206", 1).
@@ -305,7 +304,6 @@ pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/bdf.py:238", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/bdf.py:245", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/common.py:176", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/common.py:179", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/ivp.py:599", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/ivp.py:601", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/ivp.py:608", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/integrate/_ivp/ivp.py:611", 1).
@@ -391,13 +389,7 @@ pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_ndbspline.py:259", 
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_ndbspline.py:326", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_ndbspline.py:337", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_ndbspline.py:338", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:229", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:243", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:244", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:252", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:254", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:255", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:259", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:266", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/interpolate/_rbf.py:268", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/_fast_matrix_market/__init__.py:375", 1).
@@ -417,7 +409,6 @@ pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/_netcdf.py:347", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/_netcdf.py:383", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/_netcdf.py:389", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/_netcdf.py:875", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/matlab/_mio.py:239", 2).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/matlab/_mio.py:242", 2).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/matlab/_mio.py:253", 2).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/io/matlab/_mio.py:254", 2).
@@ -577,9 +568,6 @@ pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:1563", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:1566", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:1569", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:2100", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:2102", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:2103", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:2104", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:2400", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:2405", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/spatial/distance.py:2411", 1).
@@ -675,8 +663,6 @@ pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_crosstab.py:183", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_crosstab.py:185", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_crosstab.py:187", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_crosstab.py:192", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:1110", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:1111", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:1112", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:1114", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:1122", 1).
@@ -741,12 +727,8 @@ pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2371", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2380", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2387", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2726", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2733", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2749", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2758", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2759", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2762", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2774", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2777", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:2781", 1).
@@ -813,7 +795,6 @@ pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:5
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:586", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:588", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distn_infrastructure.py:592", 1).
-pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distribution_infrastructure.py:1530", 1).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distribution_infrastructure.py:2125", 4).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distribution_infrastructure.py:2127", 4).
 pkg_unplaced_at(pypi, "scipy", "1.18.1", "scipy/stats/_distribution_infrastructure.py:2130", 4).
@@ -1044,13 +1025,11 @@ pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_fortran.py:FortranFile.read_record",
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_harwell_boeing/hb.py:HBInfo.from_data", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_harwell_boeing/hb.py:hb_read._get_matrix", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_harwell_boeing/hb.py:hb_write._set_matrix", 1).
-pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_idl.py:AttrDict.__init__", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_idl.py:_read_bytes", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_idl.py:_read_long", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_idl.py:_read_record", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_idl.py:_read_uint32", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_idl.py:_replace_heap", 1).
-pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_mmio.py:MMFile.__init__", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_mmio.py:MMFile._get_symmetry", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_netcdf.py:netcdf_file._read", 1).
 pkg_via(pypi, "scipy", "1.18.1", "scipy/io/_netcdf.py:netcdf_file._write", 1).

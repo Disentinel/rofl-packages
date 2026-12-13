@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "pathspec", "1.1.1", "pathspec-1.1.1-py3-none-any.whl", 149, 90, 20261213).
+pkg_derived(pypi, "pathspec", "1.1.1", "pathspec-1.1.1-py3-none-any.whl", 149, 91, 20261213).
 pkg_module(pypi, "pathspec", "1.1.1", "pathspec").
 pkg_module(pypi, "pathspec", "1.1.1", "pathspec/backend").
 pkg_module(pypi, "pathspec", "1.1.1", "pathspec/gitignore").
@@ -47,8 +47,6 @@ pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:125", 1).
 pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:158", 1).
 pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:455", 1).
 pkg_unplaced_at(pypi, "pathspec", "1.1.1", "pathspec/util.py:82", 1).
-pkg_via(pypi, "pathspec", "1.1.1", "pathspec/_backends/hyperscan/gitignore.py:HyperscanGiBackend.__init__", 1).
-pkg_via(pypi, "pathspec", "1.1.1", "pathspec/_backends/simple/gitignore.py:SimpleGiBackend.__init__", 1).
 pkg_via(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:PathSpec.check_files", 1).
 pkg_via(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:PathSpec.match_entries", 1).
 pkg_via(pypi, "pathspec", "1.1.1", "pathspec/pathspec.py:PathSpec.match_files", 1).

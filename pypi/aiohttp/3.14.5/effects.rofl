@@ -8,7 +8,6 @@ api_effect(python, "aiohttp", "ClientResponseError", stderr).
 api_effect(python, "aiohttp", "ContentTypeError", stderr).
 api_effect(python, "aiohttp", "TooManyRedirects", stderr).
 api_effect(python, "aiohttp", "WSServerHandshakeError", stderr).
-api_effect(python, "aiohttp", "parse_content_disposition", stderr).
 api_effect(python, "aiohttp", "streamer", stderr).
 api_effect(python, "aiohttp.BufferedReaderPayload", "size", disk_meta).
 api_effect(python, "aiohttp.ClientHttpProxyError", "code", stderr).
@@ -85,7 +84,6 @@ api_effect(python, "aiohttp/connector.ClientHttpProxyError", "code", stderr).
 api_effect(python, "aiohttp/connector.Connection", "loop", stderr).
 api_effect(python, "aiohttp/helpers", "rfc822_formatted_time", clock).
 api_effect(python, "aiohttp/http_parser.StreamReader", "unread_data", stderr).
-api_effect(python, "aiohttp/multipart", "parse_content_disposition", stderr).
 api_effect(python, "aiohttp/multipart.ClientResponse", "output_size", stderr).
 api_effect(python, "aiohttp/multipart.ClientResponse", "url_obj", stderr).
 api_effect(python, "aiohttp/multipart.StreamReader", "unread_data", stderr).
@@ -655,10 +653,14 @@ api_none(python, "aiohttp", "ChainMapProxy").
 api_none(python, "aiohttp", "ClientConnectionError").
 api_none(python, "aiohttp", "ClientConnectionResetError").
 api_none(python, "aiohttp", "ClientConnectorCertificateError").
+api_none(python, "aiohttp", "ClientConnectorDNSError").
+api_none(python, "aiohttp", "ClientConnectorError").
 api_none(python, "aiohttp", "ClientConnectorSSLError").
 api_none(python, "aiohttp", "ClientError").
 api_none(python, "aiohttp", "ClientOSError").
 api_none(python, "aiohttp", "ClientPayloadError").
+api_none(python, "aiohttp", "ClientProxyConnectionError").
+api_none(python, "aiohttp", "ClientSSLError").
 api_none(python, "aiohttp", "ClientTimeout").
 api_none(python, "aiohttp", "ClientWSTimeout").
 api_none(python, "aiohttp", "ClientWebSocketResponse").
@@ -667,7 +669,12 @@ api_none(python, "aiohttp", "DigestAuthMiddleware").
 api_none(python, "aiohttp", "ETag").
 api_none(python, "aiohttp", "EofStream").
 api_none(python, "aiohttp", "FlowControlDataQueue").
+api_none(python, "aiohttp", "GunicornUVLoopWebWorker").
+api_none(python, "aiohttp", "GunicornWebWorker").
 api_none(python, "aiohttp", "HttpVersion").
+api_none(python, "aiohttp", "InvalidURL").
+api_none(python, "aiohttp", "InvalidUrlClientError").
+api_none(python, "aiohttp", "InvalidUrlRedirectClientError").
 api_none(python, "aiohttp", "NonHttpUrlClientError").
 api_none(python, "aiohttp", "NonHttpUrlRedirectClientError").
 api_none(python, "aiohttp", "RedirectClientError").
@@ -811,6 +818,7 @@ api_none(python, "aiohttp.DataQueue", "read").
 api_none(python, "aiohttp.DummyCookieJar", "clear").
 api_none(python, "aiohttp.DummyCookieJar", "clear_domain").
 api_none(python, "aiohttp.DummyCookieJar", "cookies").
+api_none(python, "aiohttp.DummyCookieJar", "filter_cookies").
 api_none(python, "aiohttp.DummyCookieJar", "host_only_cookies").
 api_none(python, "aiohttp.DummyCookieJar", "quote_cookie").
 api_none(python, "aiohttp.DummyCookieJar", "treat_as_secure_origin").
@@ -1013,6 +1021,7 @@ api_none(python, "aiohttp/abc.HTTPException", "chunked").
 api_none(python, "aiohttp/abc.HTTPException", "compression").
 api_none(python, "aiohttp/abc.HTTPException", "content_length").
 api_none(python, "aiohttp/abc.HTTPException", "content_type").
+api_none(python, "aiohttp/abc.HTTPException", "cookies").
 api_none(python, "aiohttp/abc.HTTPException", "force_close").
 api_none(python, "aiohttp/abc.HTTPException", "headers").
 api_none(python, "aiohttp/abc.HTTPException", "keep_alive").
@@ -1050,6 +1059,7 @@ api_none(python, "aiohttp/abc.StreamResponse", "charset").
 api_none(python, "aiohttp/abc.StreamResponse", "chunked").
 api_none(python, "aiohttp/abc.StreamResponse", "compression").
 api_none(python, "aiohttp/abc.StreamResponse", "content_type").
+api_none(python, "aiohttp/abc.StreamResponse", "cookies").
 api_none(python, "aiohttp/abc.StreamResponse", "force_close").
 api_none(python, "aiohttp/abc.StreamResponse", "headers").
 api_none(python, "aiohttp/abc.StreamResponse", "keep_alive").
@@ -1070,14 +1080,21 @@ api_none(python, "aiohttp/client", "BasicAuth").
 api_none(python, "aiohttp/client", "ClientConnectionError").
 api_none(python, "aiohttp/client", "ClientConnectionResetError").
 api_none(python, "aiohttp/client", "ClientConnectorCertificateError").
+api_none(python, "aiohttp/client", "ClientConnectorDNSError").
+api_none(python, "aiohttp/client", "ClientConnectorError").
 api_none(python, "aiohttp/client", "ClientConnectorSSLError").
 api_none(python, "aiohttp/client", "ClientError").
 api_none(python, "aiohttp/client", "ClientOSError").
 api_none(python, "aiohttp/client", "ClientPayloadError").
+api_none(python, "aiohttp/client", "ClientProxyConnectionError").
+api_none(python, "aiohttp/client", "ClientSSLError").
 api_none(python, "aiohttp/client", "ClientTimeout").
 api_none(python, "aiohttp/client", "ClientWSTimeout").
 api_none(python, "aiohttp/client", "ClientWebSocketResponse").
 api_none(python, "aiohttp/client", "HttpVersion").
+api_none(python, "aiohttp/client", "InvalidURL").
+api_none(python, "aiohttp/client", "InvalidUrlClientError").
+api_none(python, "aiohttp/client", "InvalidUrlRedirectClientError").
 api_none(python, "aiohttp/client", "NonHttpUrlClientError").
 api_none(python, "aiohttp/client", "NonHttpUrlRedirectClientError").
 api_none(python, "aiohttp/client", "RedirectClientError").
@@ -1214,11 +1231,18 @@ api_none(python, "aiohttp/client.UploadTracker", "bytes_written").
 api_none(python, "aiohttp/client_exceptions", "ClientConnectionError").
 api_none(python, "aiohttp/client_exceptions", "ClientConnectionResetError").
 api_none(python, "aiohttp/client_exceptions", "ClientConnectorCertificateError").
+api_none(python, "aiohttp/client_exceptions", "ClientConnectorDNSError").
+api_none(python, "aiohttp/client_exceptions", "ClientConnectorError").
 api_none(python, "aiohttp/client_exceptions", "ClientConnectorSSLError").
 api_none(python, "aiohttp/client_exceptions", "ClientError").
 api_none(python, "aiohttp/client_exceptions", "ClientOSError").
 api_none(python, "aiohttp/client_exceptions", "ClientPayloadError").
+api_none(python, "aiohttp/client_exceptions", "ClientProxyConnectionError").
+api_none(python, "aiohttp/client_exceptions", "ClientSSLError").
 api_none(python, "aiohttp/client_exceptions", "ConnectionKey").
+api_none(python, "aiohttp/client_exceptions", "InvalidURL").
+api_none(python, "aiohttp/client_exceptions", "InvalidUrlClientError").
+api_none(python, "aiohttp/client_exceptions", "InvalidUrlRedirectClientError").
 api_none(python, "aiohttp/client_exceptions", "NonHttpUrlClientError").
 api_none(python, "aiohttp/client_exceptions", "NonHttpUrlRedirectClientError").
 api_none(python, "aiohttp/client_exceptions", "RawResponseMessage").
@@ -1227,6 +1251,7 @@ api_none(python, "aiohttp/client_exceptions", "RequestInfo").
 api_none(python, "aiohttp/client_exceptions", "ServerConnectionError").
 api_none(python, "aiohttp/client_exceptions", "ServerDisconnectedError").
 api_none(python, "aiohttp/client_exceptions", "ServerFingerprintMismatch").
+api_none(python, "aiohttp/client_exceptions", "UnixClientConnectorError").
 api_none(python, "aiohttp/client_exceptions", "UploadAbortedError").
 api_none(python, "aiohttp/client_exceptions", "WSMessageTypeError").
 api_none(python, "aiohttp/client_exceptions.ClientConnectorCertificateError", "certificate_error").
@@ -1369,6 +1394,7 @@ api_none(python, "aiohttp/client_reqrep", "ConnectionKey").
 api_none(python, "aiohttp/client_reqrep", "ContentDisposition").
 api_none(python, "aiohttp/client_reqrep", "HeadersMixin").
 api_none(python, "aiohttp/client_reqrep", "HttpVersion").
+api_none(python, "aiohttp/client_reqrep", "InvalidURL").
 api_none(python, "aiohttp/client_reqrep", "RequestInfo").
 api_none(python, "aiohttp/client_reqrep", "ServerFingerprintMismatch").
 api_none(python, "aiohttp/client_reqrep", "StreamWriter").
@@ -1505,13 +1531,18 @@ api_none(python, "aiohttp/compression_utils.ZSTDDecompressor", "data_available")
 api_none(python, "aiohttp/compression_utils.ZSTDDecompressor", "flush").
 api_none(python, "aiohttp/connector", "ClientConnectionError").
 api_none(python, "aiohttp/connector", "ClientConnectorCertificateError").
+api_none(python, "aiohttp/connector", "ClientConnectorDNSError").
+api_none(python, "aiohttp/connector", "ClientConnectorError").
 api_none(python, "aiohttp/connector", "ClientConnectorSSLError").
+api_none(python, "aiohttp/connector", "ClientProxyConnectionError").
 api_none(python, "aiohttp/connector", "ClientTimeout").
 api_none(python, "aiohttp/connector", "ConnectionKey").
+api_none(python, "aiohttp/connector", "InvalidUrlClientError").
 api_none(python, "aiohttp/connector", "ResolveResult").
 api_none(python, "aiohttp/connector", "ResponseHandler").
 api_none(python, "aiohttp/connector", "ServerFingerprintMismatch").
 api_none(python, "aiohttp/connector", "Trace").
+api_none(python, "aiohttp/connector", "UnixClientConnectorError").
 api_none(python, "aiohttp/connector", "is_canonical_ipv4_address").
 api_none(python, "aiohttp/connector", "is_ip_address").
 api_none(python, "aiohttp/connector", "noop").
@@ -1597,12 +1628,14 @@ api_none(python, "aiohttp/cookiejar.CookieJar", "unsafe").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "clear").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "clear_domain").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "cookies").
+api_none(python, "aiohttp/cookiejar.DummyCookieJar", "filter_cookies").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "host_only_cookies").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "quote_cookie").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "treat_as_secure_origin").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "unsafe").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "update_cookies").
 api_none(python, "aiohttp/cookiejar.DummyCookieJar", "update_cookies_from_headers").
+api_none(python, "aiohttp/formdata", "guess_filename").
 api_none(python, "aiohttp/formdata.FormData", "is_multipart").
 api_none(python, "aiohttp/formdata.Payload", "as_bytes").
 api_none(python, "aiohttp/formdata.Payload", "autoclose").
@@ -1621,6 +1654,7 @@ api_none(python, "aiohttp/helpers", "BaseTimerContext").
 api_none(python, "aiohttp/helpers", "BasicAuth").
 api_none(python, "aiohttp/helpers", "ChainMapProxy").
 api_none(python, "aiohttp/helpers", "ETag").
+api_none(python, "aiohttp/helpers", "EnsureOctetStream").
 api_none(python, "aiohttp/helpers", "ErrorableProtocol").
 api_none(python, "aiohttp/helpers", "HeadersMixin").
 api_none(python, "aiohttp/helpers", "MimeType").
@@ -1632,6 +1666,7 @@ api_none(python, "aiohttp/helpers", "TimerContext").
 api_none(python, "aiohttp/helpers", "TimerNoop").
 api_none(python, "aiohttp/helpers", "calculate_timeout_when").
 api_none(python, "aiohttp/helpers", "call_later").
+api_none(python, "aiohttp/helpers", "guess_filename").
 api_none(python, "aiohttp/helpers", "is_canonical_ipv4_address").
 api_none(python, "aiohttp/helpers", "is_ip_address").
 api_none(python, "aiohttp/helpers", "must_be_empty_body").
@@ -1857,6 +1892,7 @@ api_none(python, "aiohttp/multipart.ZLibDecompressor", "eof").
 api_none(python, "aiohttp/payload", "LookupError").
 api_none(python, "aiohttp/payload", "Order").
 api_none(python, "aiohttp/payload", "PayloadRegistry").
+api_none(python, "aiohttp/payload", "guess_filename").
 api_none(python, "aiohttp/payload", "payload_type").
 api_none(python, "aiohttp/payload.AbstractStreamWriter", "drain").
 api_none(python, "aiohttp/payload.AbstractStreamWriter", "enable_chunking").
@@ -2178,6 +2214,7 @@ api_none(python, "aiohttp/test_utils", "RawTestServer").
 api_none(python, "aiohttp/test_utils", "Request").
 api_none(python, "aiohttp/test_utils", "ServerRunner").
 api_none(python, "aiohttp/test_utils", "TestServer").
+api_none(python, "aiohttp/test_utils", "UrlMappingMatchInfo").
 api_none(python, "aiohttp/test_utils", "make_mocked_coro").
 api_none(python, "aiohttp/test_utils.AbstractCookieJar", "clear").
 api_none(python, "aiohttp/test_utils.AbstractCookieJar", "clear_domain").
@@ -2414,6 +2451,7 @@ api_none(python, "aiohttp/typedefs.StreamResponse", "charset").
 api_none(python, "aiohttp/typedefs.StreamResponse", "chunked").
 api_none(python, "aiohttp/typedefs.StreamResponse", "compression").
 api_none(python, "aiohttp/typedefs.StreamResponse", "content_type").
+api_none(python, "aiohttp/typedefs.StreamResponse", "cookies").
 api_none(python, "aiohttp/typedefs.StreamResponse", "force_close").
 api_none(python, "aiohttp/typedefs.StreamResponse", "headers").
 api_none(python, "aiohttp/typedefs.StreamResponse", "keep_alive").
@@ -2443,6 +2481,7 @@ api_none(python, "aiohttp/web", "ResponseKey").
 api_none(python, "aiohttp/web", "RouteTableDef").
 api_none(python, "aiohttp/web", "ServerRunner").
 api_none(python, "aiohttp/web", "UrlDispatcher").
+api_none(python, "aiohttp/web", "UrlMappingMatchInfo").
 api_none(python, "aiohttp/web", "View").
 api_none(python, "aiohttp/web", "WSMsgType").
 api_none(python, "aiohttp/web", "WebSocketReady").
@@ -2529,6 +2568,7 @@ api_none(python, "aiohttp/web.FileResponse", "charset").
 api_none(python, "aiohttp/web.FileResponse", "chunked").
 api_none(python, "aiohttp/web.FileResponse", "compression").
 api_none(python, "aiohttp/web.FileResponse", "content_type").
+api_none(python, "aiohttp/web.FileResponse", "cookies").
 api_none(python, "aiohttp/web.FileResponse", "force_close").
 api_none(python, "aiohttp/web.FileResponse", "headers").
 api_none(python, "aiohttp/web.FileResponse", "keep_alive").
@@ -2542,6 +2582,7 @@ api_none(python, "aiohttp/web.HTTPAccepted", "chunked").
 api_none(python, "aiohttp/web.HTTPAccepted", "compression").
 api_none(python, "aiohttp/web.HTTPAccepted", "content_length").
 api_none(python, "aiohttp/web.HTTPAccepted", "content_type").
+api_none(python, "aiohttp/web.HTTPAccepted", "cookies").
 api_none(python, "aiohttp/web.HTTPAccepted", "force_close").
 api_none(python, "aiohttp/web.HTTPAccepted", "headers").
 api_none(python, "aiohttp/web.HTTPAccepted", "keep_alive").
@@ -2555,6 +2596,7 @@ api_none(python, "aiohttp/web.HTTPBadGateway", "chunked").
 api_none(python, "aiohttp/web.HTTPBadGateway", "compression").
 api_none(python, "aiohttp/web.HTTPBadGateway", "content_length").
 api_none(python, "aiohttp/web.HTTPBadGateway", "content_type").
+api_none(python, "aiohttp/web.HTTPBadGateway", "cookies").
 api_none(python, "aiohttp/web.HTTPBadGateway", "force_close").
 api_none(python, "aiohttp/web.HTTPBadGateway", "headers").
 api_none(python, "aiohttp/web.HTTPBadGateway", "keep_alive").
@@ -2568,6 +2610,7 @@ api_none(python, "aiohttp/web.HTTPBadRequest", "chunked").
 api_none(python, "aiohttp/web.HTTPBadRequest", "compression").
 api_none(python, "aiohttp/web.HTTPBadRequest", "content_length").
 api_none(python, "aiohttp/web.HTTPBadRequest", "content_type").
+api_none(python, "aiohttp/web.HTTPBadRequest", "cookies").
 api_none(python, "aiohttp/web.HTTPBadRequest", "force_close").
 api_none(python, "aiohttp/web.HTTPBadRequest", "headers").
 api_none(python, "aiohttp/web.HTTPBadRequest", "keep_alive").
@@ -2581,6 +2624,7 @@ api_none(python, "aiohttp/web.HTTPClientError", "chunked").
 api_none(python, "aiohttp/web.HTTPClientError", "compression").
 api_none(python, "aiohttp/web.HTTPClientError", "content_length").
 api_none(python, "aiohttp/web.HTTPClientError", "content_type").
+api_none(python, "aiohttp/web.HTTPClientError", "cookies").
 api_none(python, "aiohttp/web.HTTPClientError", "force_close").
 api_none(python, "aiohttp/web.HTTPClientError", "headers").
 api_none(python, "aiohttp/web.HTTPClientError", "keep_alive").
@@ -2594,6 +2638,7 @@ api_none(python, "aiohttp/web.HTTPConflict", "chunked").
 api_none(python, "aiohttp/web.HTTPConflict", "compression").
 api_none(python, "aiohttp/web.HTTPConflict", "content_length").
 api_none(python, "aiohttp/web.HTTPConflict", "content_type").
+api_none(python, "aiohttp/web.HTTPConflict", "cookies").
 api_none(python, "aiohttp/web.HTTPConflict", "force_close").
 api_none(python, "aiohttp/web.HTTPConflict", "headers").
 api_none(python, "aiohttp/web.HTTPConflict", "keep_alive").
@@ -2607,6 +2652,7 @@ api_none(python, "aiohttp/web.HTTPCreated", "chunked").
 api_none(python, "aiohttp/web.HTTPCreated", "compression").
 api_none(python, "aiohttp/web.HTTPCreated", "content_length").
 api_none(python, "aiohttp/web.HTTPCreated", "content_type").
+api_none(python, "aiohttp/web.HTTPCreated", "cookies").
 api_none(python, "aiohttp/web.HTTPCreated", "force_close").
 api_none(python, "aiohttp/web.HTTPCreated", "headers").
 api_none(python, "aiohttp/web.HTTPCreated", "keep_alive").
@@ -2620,6 +2666,7 @@ api_none(python, "aiohttp/web.HTTPError", "chunked").
 api_none(python, "aiohttp/web.HTTPError", "compression").
 api_none(python, "aiohttp/web.HTTPError", "content_length").
 api_none(python, "aiohttp/web.HTTPError", "content_type").
+api_none(python, "aiohttp/web.HTTPError", "cookies").
 api_none(python, "aiohttp/web.HTTPError", "force_close").
 api_none(python, "aiohttp/web.HTTPError", "headers").
 api_none(python, "aiohttp/web.HTTPError", "keep_alive").
@@ -2633,6 +2680,7 @@ api_none(python, "aiohttp/web.HTTPException", "chunked").
 api_none(python, "aiohttp/web.HTTPException", "compression").
 api_none(python, "aiohttp/web.HTTPException", "content_length").
 api_none(python, "aiohttp/web.HTTPException", "content_type").
+api_none(python, "aiohttp/web.HTTPException", "cookies").
 api_none(python, "aiohttp/web.HTTPException", "force_close").
 api_none(python, "aiohttp/web.HTTPException", "headers").
 api_none(python, "aiohttp/web.HTTPException", "keep_alive").
@@ -2646,6 +2694,7 @@ api_none(python, "aiohttp/web.HTTPExpectationFailed", "chunked").
 api_none(python, "aiohttp/web.HTTPExpectationFailed", "compression").
 api_none(python, "aiohttp/web.HTTPExpectationFailed", "content_length").
 api_none(python, "aiohttp/web.HTTPExpectationFailed", "content_type").
+api_none(python, "aiohttp/web.HTTPExpectationFailed", "cookies").
 api_none(python, "aiohttp/web.HTTPExpectationFailed", "force_close").
 api_none(python, "aiohttp/web.HTTPExpectationFailed", "headers").
 api_none(python, "aiohttp/web.HTTPExpectationFailed", "keep_alive").
@@ -2659,6 +2708,7 @@ api_none(python, "aiohttp/web.HTTPFailedDependency", "chunked").
 api_none(python, "aiohttp/web.HTTPFailedDependency", "compression").
 api_none(python, "aiohttp/web.HTTPFailedDependency", "content_length").
 api_none(python, "aiohttp/web.HTTPFailedDependency", "content_type").
+api_none(python, "aiohttp/web.HTTPFailedDependency", "cookies").
 api_none(python, "aiohttp/web.HTTPFailedDependency", "force_close").
 api_none(python, "aiohttp/web.HTTPFailedDependency", "headers").
 api_none(python, "aiohttp/web.HTTPFailedDependency", "keep_alive").
@@ -2672,6 +2722,7 @@ api_none(python, "aiohttp/web.HTTPForbidden", "chunked").
 api_none(python, "aiohttp/web.HTTPForbidden", "compression").
 api_none(python, "aiohttp/web.HTTPForbidden", "content_length").
 api_none(python, "aiohttp/web.HTTPForbidden", "content_type").
+api_none(python, "aiohttp/web.HTTPForbidden", "cookies").
 api_none(python, "aiohttp/web.HTTPForbidden", "force_close").
 api_none(python, "aiohttp/web.HTTPForbidden", "headers").
 api_none(python, "aiohttp/web.HTTPForbidden", "keep_alive").
@@ -2685,6 +2736,7 @@ api_none(python, "aiohttp/web.HTTPFound", "chunked").
 api_none(python, "aiohttp/web.HTTPFound", "compression").
 api_none(python, "aiohttp/web.HTTPFound", "content_length").
 api_none(python, "aiohttp/web.HTTPFound", "content_type").
+api_none(python, "aiohttp/web.HTTPFound", "cookies").
 api_none(python, "aiohttp/web.HTTPFound", "force_close").
 api_none(python, "aiohttp/web.HTTPFound", "headers").
 api_none(python, "aiohttp/web.HTTPFound", "keep_alive").
@@ -2698,6 +2750,7 @@ api_none(python, "aiohttp/web.HTTPGatewayTimeout", "chunked").
 api_none(python, "aiohttp/web.HTTPGatewayTimeout", "compression").
 api_none(python, "aiohttp/web.HTTPGatewayTimeout", "content_length").
 api_none(python, "aiohttp/web.HTTPGatewayTimeout", "content_type").
+api_none(python, "aiohttp/web.HTTPGatewayTimeout", "cookies").
 api_none(python, "aiohttp/web.HTTPGatewayTimeout", "force_close").
 api_none(python, "aiohttp/web.HTTPGatewayTimeout", "headers").
 api_none(python, "aiohttp/web.HTTPGatewayTimeout", "keep_alive").
@@ -2711,6 +2764,7 @@ api_none(python, "aiohttp/web.HTTPGone", "chunked").
 api_none(python, "aiohttp/web.HTTPGone", "compression").
 api_none(python, "aiohttp/web.HTTPGone", "content_length").
 api_none(python, "aiohttp/web.HTTPGone", "content_type").
+api_none(python, "aiohttp/web.HTTPGone", "cookies").
 api_none(python, "aiohttp/web.HTTPGone", "force_close").
 api_none(python, "aiohttp/web.HTTPGone", "headers").
 api_none(python, "aiohttp/web.HTTPGone", "keep_alive").
@@ -2724,6 +2778,7 @@ api_none(python, "aiohttp/web.HTTPInsufficientStorage", "chunked").
 api_none(python, "aiohttp/web.HTTPInsufficientStorage", "compression").
 api_none(python, "aiohttp/web.HTTPInsufficientStorage", "content_length").
 api_none(python, "aiohttp/web.HTTPInsufficientStorage", "content_type").
+api_none(python, "aiohttp/web.HTTPInsufficientStorage", "cookies").
 api_none(python, "aiohttp/web.HTTPInsufficientStorage", "force_close").
 api_none(python, "aiohttp/web.HTTPInsufficientStorage", "headers").
 api_none(python, "aiohttp/web.HTTPInsufficientStorage", "keep_alive").
@@ -2737,6 +2792,7 @@ api_none(python, "aiohttp/web.HTTPInternalServerError", "chunked").
 api_none(python, "aiohttp/web.HTTPInternalServerError", "compression").
 api_none(python, "aiohttp/web.HTTPInternalServerError", "content_length").
 api_none(python, "aiohttp/web.HTTPInternalServerError", "content_type").
+api_none(python, "aiohttp/web.HTTPInternalServerError", "cookies").
 api_none(python, "aiohttp/web.HTTPInternalServerError", "force_close").
 api_none(python, "aiohttp/web.HTTPInternalServerError", "headers").
 api_none(python, "aiohttp/web.HTTPInternalServerError", "keep_alive").
@@ -2750,6 +2806,7 @@ api_none(python, "aiohttp/web.HTTPLengthRequired", "chunked").
 api_none(python, "aiohttp/web.HTTPLengthRequired", "compression").
 api_none(python, "aiohttp/web.HTTPLengthRequired", "content_length").
 api_none(python, "aiohttp/web.HTTPLengthRequired", "content_type").
+api_none(python, "aiohttp/web.HTTPLengthRequired", "cookies").
 api_none(python, "aiohttp/web.HTTPLengthRequired", "force_close").
 api_none(python, "aiohttp/web.HTTPLengthRequired", "headers").
 api_none(python, "aiohttp/web.HTTPLengthRequired", "keep_alive").
@@ -2763,6 +2820,7 @@ api_none(python, "aiohttp/web.HTTPMethodNotAllowed", "chunked").
 api_none(python, "aiohttp/web.HTTPMethodNotAllowed", "compression").
 api_none(python, "aiohttp/web.HTTPMethodNotAllowed", "content_length").
 api_none(python, "aiohttp/web.HTTPMethodNotAllowed", "content_type").
+api_none(python, "aiohttp/web.HTTPMethodNotAllowed", "cookies").
 api_none(python, "aiohttp/web.HTTPMethodNotAllowed", "force_close").
 api_none(python, "aiohttp/web.HTTPMethodNotAllowed", "headers").
 api_none(python, "aiohttp/web.HTTPMethodNotAllowed", "keep_alive").
@@ -2776,6 +2834,7 @@ api_none(python, "aiohttp/web.HTTPMisdirectedRequest", "chunked").
 api_none(python, "aiohttp/web.HTTPMisdirectedRequest", "compression").
 api_none(python, "aiohttp/web.HTTPMisdirectedRequest", "content_length").
 api_none(python, "aiohttp/web.HTTPMisdirectedRequest", "content_type").
+api_none(python, "aiohttp/web.HTTPMisdirectedRequest", "cookies").
 api_none(python, "aiohttp/web.HTTPMisdirectedRequest", "force_close").
 api_none(python, "aiohttp/web.HTTPMisdirectedRequest", "headers").
 api_none(python, "aiohttp/web.HTTPMisdirectedRequest", "keep_alive").
@@ -2789,6 +2848,7 @@ api_none(python, "aiohttp/web.HTTPMove", "chunked").
 api_none(python, "aiohttp/web.HTTPMove", "compression").
 api_none(python, "aiohttp/web.HTTPMove", "content_length").
 api_none(python, "aiohttp/web.HTTPMove", "content_type").
+api_none(python, "aiohttp/web.HTTPMove", "cookies").
 api_none(python, "aiohttp/web.HTTPMove", "force_close").
 api_none(python, "aiohttp/web.HTTPMove", "headers").
 api_none(python, "aiohttp/web.HTTPMove", "keep_alive").
@@ -2802,6 +2862,7 @@ api_none(python, "aiohttp/web.HTTPMovedPermanently", "chunked").
 api_none(python, "aiohttp/web.HTTPMovedPermanently", "compression").
 api_none(python, "aiohttp/web.HTTPMovedPermanently", "content_length").
 api_none(python, "aiohttp/web.HTTPMovedPermanently", "content_type").
+api_none(python, "aiohttp/web.HTTPMovedPermanently", "cookies").
 api_none(python, "aiohttp/web.HTTPMovedPermanently", "force_close").
 api_none(python, "aiohttp/web.HTTPMovedPermanently", "headers").
 api_none(python, "aiohttp/web.HTTPMovedPermanently", "keep_alive").
@@ -2815,6 +2876,7 @@ api_none(python, "aiohttp/web.HTTPMultipleChoices", "chunked").
 api_none(python, "aiohttp/web.HTTPMultipleChoices", "compression").
 api_none(python, "aiohttp/web.HTTPMultipleChoices", "content_length").
 api_none(python, "aiohttp/web.HTTPMultipleChoices", "content_type").
+api_none(python, "aiohttp/web.HTTPMultipleChoices", "cookies").
 api_none(python, "aiohttp/web.HTTPMultipleChoices", "force_close").
 api_none(python, "aiohttp/web.HTTPMultipleChoices", "headers").
 api_none(python, "aiohttp/web.HTTPMultipleChoices", "keep_alive").
@@ -2828,6 +2890,7 @@ api_none(python, "aiohttp/web.HTTPNetworkAuthenticationRequired", "chunked").
 api_none(python, "aiohttp/web.HTTPNetworkAuthenticationRequired", "compression").
 api_none(python, "aiohttp/web.HTTPNetworkAuthenticationRequired", "content_length").
 api_none(python, "aiohttp/web.HTTPNetworkAuthenticationRequired", "content_type").
+api_none(python, "aiohttp/web.HTTPNetworkAuthenticationRequired", "cookies").
 api_none(python, "aiohttp/web.HTTPNetworkAuthenticationRequired", "force_close").
 api_none(python, "aiohttp/web.HTTPNetworkAuthenticationRequired", "headers").
 api_none(python, "aiohttp/web.HTTPNetworkAuthenticationRequired", "keep_alive").
@@ -2841,6 +2904,7 @@ api_none(python, "aiohttp/web.HTTPNoContent", "chunked").
 api_none(python, "aiohttp/web.HTTPNoContent", "compression").
 api_none(python, "aiohttp/web.HTTPNoContent", "content_length").
 api_none(python, "aiohttp/web.HTTPNoContent", "content_type").
+api_none(python, "aiohttp/web.HTTPNoContent", "cookies").
 api_none(python, "aiohttp/web.HTTPNoContent", "force_close").
 api_none(python, "aiohttp/web.HTTPNoContent", "headers").
 api_none(python, "aiohttp/web.HTTPNoContent", "keep_alive").
@@ -2854,6 +2918,7 @@ api_none(python, "aiohttp/web.HTTPNonAuthoritativeInformation", "chunked").
 api_none(python, "aiohttp/web.HTTPNonAuthoritativeInformation", "compression").
 api_none(python, "aiohttp/web.HTTPNonAuthoritativeInformation", "content_length").
 api_none(python, "aiohttp/web.HTTPNonAuthoritativeInformation", "content_type").
+api_none(python, "aiohttp/web.HTTPNonAuthoritativeInformation", "cookies").
 api_none(python, "aiohttp/web.HTTPNonAuthoritativeInformation", "force_close").
 api_none(python, "aiohttp/web.HTTPNonAuthoritativeInformation", "headers").
 api_none(python, "aiohttp/web.HTTPNonAuthoritativeInformation", "keep_alive").
@@ -2867,6 +2932,7 @@ api_none(python, "aiohttp/web.HTTPNotAcceptable", "chunked").
 api_none(python, "aiohttp/web.HTTPNotAcceptable", "compression").
 api_none(python, "aiohttp/web.HTTPNotAcceptable", "content_length").
 api_none(python, "aiohttp/web.HTTPNotAcceptable", "content_type").
+api_none(python, "aiohttp/web.HTTPNotAcceptable", "cookies").
 api_none(python, "aiohttp/web.HTTPNotAcceptable", "force_close").
 api_none(python, "aiohttp/web.HTTPNotAcceptable", "headers").
 api_none(python, "aiohttp/web.HTTPNotAcceptable", "keep_alive").
@@ -2880,6 +2946,7 @@ api_none(python, "aiohttp/web.HTTPNotExtended", "chunked").
 api_none(python, "aiohttp/web.HTTPNotExtended", "compression").
 api_none(python, "aiohttp/web.HTTPNotExtended", "content_length").
 api_none(python, "aiohttp/web.HTTPNotExtended", "content_type").
+api_none(python, "aiohttp/web.HTTPNotExtended", "cookies").
 api_none(python, "aiohttp/web.HTTPNotExtended", "force_close").
 api_none(python, "aiohttp/web.HTTPNotExtended", "headers").
 api_none(python, "aiohttp/web.HTTPNotExtended", "keep_alive").
@@ -2893,6 +2960,7 @@ api_none(python, "aiohttp/web.HTTPNotFound", "chunked").
 api_none(python, "aiohttp/web.HTTPNotFound", "compression").
 api_none(python, "aiohttp/web.HTTPNotFound", "content_length").
 api_none(python, "aiohttp/web.HTTPNotFound", "content_type").
+api_none(python, "aiohttp/web.HTTPNotFound", "cookies").
 api_none(python, "aiohttp/web.HTTPNotFound", "force_close").
 api_none(python, "aiohttp/web.HTTPNotFound", "headers").
 api_none(python, "aiohttp/web.HTTPNotFound", "keep_alive").
@@ -2906,6 +2974,7 @@ api_none(python, "aiohttp/web.HTTPNotImplemented", "chunked").
 api_none(python, "aiohttp/web.HTTPNotImplemented", "compression").
 api_none(python, "aiohttp/web.HTTPNotImplemented", "content_length").
 api_none(python, "aiohttp/web.HTTPNotImplemented", "content_type").
+api_none(python, "aiohttp/web.HTTPNotImplemented", "cookies").
 api_none(python, "aiohttp/web.HTTPNotImplemented", "force_close").
 api_none(python, "aiohttp/web.HTTPNotImplemented", "headers").
 api_none(python, "aiohttp/web.HTTPNotImplemented", "keep_alive").
@@ -2919,6 +2988,7 @@ api_none(python, "aiohttp/web.HTTPNotModified", "chunked").
 api_none(python, "aiohttp/web.HTTPNotModified", "compression").
 api_none(python, "aiohttp/web.HTTPNotModified", "content_length").
 api_none(python, "aiohttp/web.HTTPNotModified", "content_type").
+api_none(python, "aiohttp/web.HTTPNotModified", "cookies").
 api_none(python, "aiohttp/web.HTTPNotModified", "force_close").
 api_none(python, "aiohttp/web.HTTPNotModified", "headers").
 api_none(python, "aiohttp/web.HTTPNotModified", "keep_alive").
@@ -2932,6 +3002,7 @@ api_none(python, "aiohttp/web.HTTPOk", "chunked").
 api_none(python, "aiohttp/web.HTTPOk", "compression").
 api_none(python, "aiohttp/web.HTTPOk", "content_length").
 api_none(python, "aiohttp/web.HTTPOk", "content_type").
+api_none(python, "aiohttp/web.HTTPOk", "cookies").
 api_none(python, "aiohttp/web.HTTPOk", "force_close").
 api_none(python, "aiohttp/web.HTTPOk", "headers").
 api_none(python, "aiohttp/web.HTTPOk", "keep_alive").
@@ -2945,6 +3016,7 @@ api_none(python, "aiohttp/web.HTTPPartialContent", "chunked").
 api_none(python, "aiohttp/web.HTTPPartialContent", "compression").
 api_none(python, "aiohttp/web.HTTPPartialContent", "content_length").
 api_none(python, "aiohttp/web.HTTPPartialContent", "content_type").
+api_none(python, "aiohttp/web.HTTPPartialContent", "cookies").
 api_none(python, "aiohttp/web.HTTPPartialContent", "force_close").
 api_none(python, "aiohttp/web.HTTPPartialContent", "headers").
 api_none(python, "aiohttp/web.HTTPPartialContent", "keep_alive").
@@ -2958,6 +3030,7 @@ api_none(python, "aiohttp/web.HTTPPaymentRequired", "chunked").
 api_none(python, "aiohttp/web.HTTPPaymentRequired", "compression").
 api_none(python, "aiohttp/web.HTTPPaymentRequired", "content_length").
 api_none(python, "aiohttp/web.HTTPPaymentRequired", "content_type").
+api_none(python, "aiohttp/web.HTTPPaymentRequired", "cookies").
 api_none(python, "aiohttp/web.HTTPPaymentRequired", "force_close").
 api_none(python, "aiohttp/web.HTTPPaymentRequired", "headers").
 api_none(python, "aiohttp/web.HTTPPaymentRequired", "keep_alive").
@@ -2971,6 +3044,7 @@ api_none(python, "aiohttp/web.HTTPPermanentRedirect", "chunked").
 api_none(python, "aiohttp/web.HTTPPermanentRedirect", "compression").
 api_none(python, "aiohttp/web.HTTPPermanentRedirect", "content_length").
 api_none(python, "aiohttp/web.HTTPPermanentRedirect", "content_type").
+api_none(python, "aiohttp/web.HTTPPermanentRedirect", "cookies").
 api_none(python, "aiohttp/web.HTTPPermanentRedirect", "force_close").
 api_none(python, "aiohttp/web.HTTPPermanentRedirect", "headers").
 api_none(python, "aiohttp/web.HTTPPermanentRedirect", "keep_alive").
@@ -2984,6 +3058,7 @@ api_none(python, "aiohttp/web.HTTPPreconditionFailed", "chunked").
 api_none(python, "aiohttp/web.HTTPPreconditionFailed", "compression").
 api_none(python, "aiohttp/web.HTTPPreconditionFailed", "content_length").
 api_none(python, "aiohttp/web.HTTPPreconditionFailed", "content_type").
+api_none(python, "aiohttp/web.HTTPPreconditionFailed", "cookies").
 api_none(python, "aiohttp/web.HTTPPreconditionFailed", "force_close").
 api_none(python, "aiohttp/web.HTTPPreconditionFailed", "headers").
 api_none(python, "aiohttp/web.HTTPPreconditionFailed", "keep_alive").
@@ -2997,6 +3072,7 @@ api_none(python, "aiohttp/web.HTTPPreconditionRequired", "chunked").
 api_none(python, "aiohttp/web.HTTPPreconditionRequired", "compression").
 api_none(python, "aiohttp/web.HTTPPreconditionRequired", "content_length").
 api_none(python, "aiohttp/web.HTTPPreconditionRequired", "content_type").
+api_none(python, "aiohttp/web.HTTPPreconditionRequired", "cookies").
 api_none(python, "aiohttp/web.HTTPPreconditionRequired", "force_close").
 api_none(python, "aiohttp/web.HTTPPreconditionRequired", "headers").
 api_none(python, "aiohttp/web.HTTPPreconditionRequired", "keep_alive").
@@ -3010,6 +3086,7 @@ api_none(python, "aiohttp/web.HTTPProxyAuthenticationRequired", "chunked").
 api_none(python, "aiohttp/web.HTTPProxyAuthenticationRequired", "compression").
 api_none(python, "aiohttp/web.HTTPProxyAuthenticationRequired", "content_length").
 api_none(python, "aiohttp/web.HTTPProxyAuthenticationRequired", "content_type").
+api_none(python, "aiohttp/web.HTTPProxyAuthenticationRequired", "cookies").
 api_none(python, "aiohttp/web.HTTPProxyAuthenticationRequired", "force_close").
 api_none(python, "aiohttp/web.HTTPProxyAuthenticationRequired", "headers").
 api_none(python, "aiohttp/web.HTTPProxyAuthenticationRequired", "keep_alive").
@@ -3023,6 +3100,7 @@ api_none(python, "aiohttp/web.HTTPRedirection", "chunked").
 api_none(python, "aiohttp/web.HTTPRedirection", "compression").
 api_none(python, "aiohttp/web.HTTPRedirection", "content_length").
 api_none(python, "aiohttp/web.HTTPRedirection", "content_type").
+api_none(python, "aiohttp/web.HTTPRedirection", "cookies").
 api_none(python, "aiohttp/web.HTTPRedirection", "force_close").
 api_none(python, "aiohttp/web.HTTPRedirection", "headers").
 api_none(python, "aiohttp/web.HTTPRedirection", "keep_alive").
@@ -3036,6 +3114,7 @@ api_none(python, "aiohttp/web.HTTPRequestEntityTooLarge", "chunked").
 api_none(python, "aiohttp/web.HTTPRequestEntityTooLarge", "compression").
 api_none(python, "aiohttp/web.HTTPRequestEntityTooLarge", "content_length").
 api_none(python, "aiohttp/web.HTTPRequestEntityTooLarge", "content_type").
+api_none(python, "aiohttp/web.HTTPRequestEntityTooLarge", "cookies").
 api_none(python, "aiohttp/web.HTTPRequestEntityTooLarge", "force_close").
 api_none(python, "aiohttp/web.HTTPRequestEntityTooLarge", "headers").
 api_none(python, "aiohttp/web.HTTPRequestEntityTooLarge", "keep_alive").
@@ -3049,6 +3128,7 @@ api_none(python, "aiohttp/web.HTTPRequestHeaderFieldsTooLarge", "chunked").
 api_none(python, "aiohttp/web.HTTPRequestHeaderFieldsTooLarge", "compression").
 api_none(python, "aiohttp/web.HTTPRequestHeaderFieldsTooLarge", "content_length").
 api_none(python, "aiohttp/web.HTTPRequestHeaderFieldsTooLarge", "content_type").
+api_none(python, "aiohttp/web.HTTPRequestHeaderFieldsTooLarge", "cookies").
 api_none(python, "aiohttp/web.HTTPRequestHeaderFieldsTooLarge", "force_close").
 api_none(python, "aiohttp/web.HTTPRequestHeaderFieldsTooLarge", "headers").
 api_none(python, "aiohttp/web.HTTPRequestHeaderFieldsTooLarge", "keep_alive").
@@ -3062,6 +3142,7 @@ api_none(python, "aiohttp/web.HTTPRequestRangeNotSatisfiable", "chunked").
 api_none(python, "aiohttp/web.HTTPRequestRangeNotSatisfiable", "compression").
 api_none(python, "aiohttp/web.HTTPRequestRangeNotSatisfiable", "content_length").
 api_none(python, "aiohttp/web.HTTPRequestRangeNotSatisfiable", "content_type").
+api_none(python, "aiohttp/web.HTTPRequestRangeNotSatisfiable", "cookies").
 api_none(python, "aiohttp/web.HTTPRequestRangeNotSatisfiable", "force_close").
 api_none(python, "aiohttp/web.HTTPRequestRangeNotSatisfiable", "headers").
 api_none(python, "aiohttp/web.HTTPRequestRangeNotSatisfiable", "keep_alive").
@@ -3075,6 +3156,7 @@ api_none(python, "aiohttp/web.HTTPRequestTimeout", "chunked").
 api_none(python, "aiohttp/web.HTTPRequestTimeout", "compression").
 api_none(python, "aiohttp/web.HTTPRequestTimeout", "content_length").
 api_none(python, "aiohttp/web.HTTPRequestTimeout", "content_type").
+api_none(python, "aiohttp/web.HTTPRequestTimeout", "cookies").
 api_none(python, "aiohttp/web.HTTPRequestTimeout", "force_close").
 api_none(python, "aiohttp/web.HTTPRequestTimeout", "headers").
 api_none(python, "aiohttp/web.HTTPRequestTimeout", "keep_alive").
@@ -3088,6 +3170,7 @@ api_none(python, "aiohttp/web.HTTPRequestURITooLong", "chunked").
 api_none(python, "aiohttp/web.HTTPRequestURITooLong", "compression").
 api_none(python, "aiohttp/web.HTTPRequestURITooLong", "content_length").
 api_none(python, "aiohttp/web.HTTPRequestURITooLong", "content_type").
+api_none(python, "aiohttp/web.HTTPRequestURITooLong", "cookies").
 api_none(python, "aiohttp/web.HTTPRequestURITooLong", "force_close").
 api_none(python, "aiohttp/web.HTTPRequestURITooLong", "headers").
 api_none(python, "aiohttp/web.HTTPRequestURITooLong", "keep_alive").
@@ -3101,6 +3184,7 @@ api_none(python, "aiohttp/web.HTTPResetContent", "chunked").
 api_none(python, "aiohttp/web.HTTPResetContent", "compression").
 api_none(python, "aiohttp/web.HTTPResetContent", "content_length").
 api_none(python, "aiohttp/web.HTTPResetContent", "content_type").
+api_none(python, "aiohttp/web.HTTPResetContent", "cookies").
 api_none(python, "aiohttp/web.HTTPResetContent", "force_close").
 api_none(python, "aiohttp/web.HTTPResetContent", "headers").
 api_none(python, "aiohttp/web.HTTPResetContent", "keep_alive").
@@ -3114,6 +3198,7 @@ api_none(python, "aiohttp/web.HTTPSeeOther", "chunked").
 api_none(python, "aiohttp/web.HTTPSeeOther", "compression").
 api_none(python, "aiohttp/web.HTTPSeeOther", "content_length").
 api_none(python, "aiohttp/web.HTTPSeeOther", "content_type").
+api_none(python, "aiohttp/web.HTTPSeeOther", "cookies").
 api_none(python, "aiohttp/web.HTTPSeeOther", "force_close").
 api_none(python, "aiohttp/web.HTTPSeeOther", "headers").
 api_none(python, "aiohttp/web.HTTPSeeOther", "keep_alive").
@@ -3127,6 +3212,7 @@ api_none(python, "aiohttp/web.HTTPServerError", "chunked").
 api_none(python, "aiohttp/web.HTTPServerError", "compression").
 api_none(python, "aiohttp/web.HTTPServerError", "content_length").
 api_none(python, "aiohttp/web.HTTPServerError", "content_type").
+api_none(python, "aiohttp/web.HTTPServerError", "cookies").
 api_none(python, "aiohttp/web.HTTPServerError", "force_close").
 api_none(python, "aiohttp/web.HTTPServerError", "headers").
 api_none(python, "aiohttp/web.HTTPServerError", "keep_alive").
@@ -3140,6 +3226,7 @@ api_none(python, "aiohttp/web.HTTPServiceUnavailable", "chunked").
 api_none(python, "aiohttp/web.HTTPServiceUnavailable", "compression").
 api_none(python, "aiohttp/web.HTTPServiceUnavailable", "content_length").
 api_none(python, "aiohttp/web.HTTPServiceUnavailable", "content_type").
+api_none(python, "aiohttp/web.HTTPServiceUnavailable", "cookies").
 api_none(python, "aiohttp/web.HTTPServiceUnavailable", "force_close").
 api_none(python, "aiohttp/web.HTTPServiceUnavailable", "headers").
 api_none(python, "aiohttp/web.HTTPServiceUnavailable", "keep_alive").
@@ -3153,6 +3240,7 @@ api_none(python, "aiohttp/web.HTTPSuccessful", "chunked").
 api_none(python, "aiohttp/web.HTTPSuccessful", "compression").
 api_none(python, "aiohttp/web.HTTPSuccessful", "content_length").
 api_none(python, "aiohttp/web.HTTPSuccessful", "content_type").
+api_none(python, "aiohttp/web.HTTPSuccessful", "cookies").
 api_none(python, "aiohttp/web.HTTPSuccessful", "force_close").
 api_none(python, "aiohttp/web.HTTPSuccessful", "headers").
 api_none(python, "aiohttp/web.HTTPSuccessful", "keep_alive").
@@ -3166,6 +3254,7 @@ api_none(python, "aiohttp/web.HTTPTemporaryRedirect", "chunked").
 api_none(python, "aiohttp/web.HTTPTemporaryRedirect", "compression").
 api_none(python, "aiohttp/web.HTTPTemporaryRedirect", "content_length").
 api_none(python, "aiohttp/web.HTTPTemporaryRedirect", "content_type").
+api_none(python, "aiohttp/web.HTTPTemporaryRedirect", "cookies").
 api_none(python, "aiohttp/web.HTTPTemporaryRedirect", "force_close").
 api_none(python, "aiohttp/web.HTTPTemporaryRedirect", "headers").
 api_none(python, "aiohttp/web.HTTPTemporaryRedirect", "keep_alive").
@@ -3179,6 +3268,7 @@ api_none(python, "aiohttp/web.HTTPTooManyRequests", "chunked").
 api_none(python, "aiohttp/web.HTTPTooManyRequests", "compression").
 api_none(python, "aiohttp/web.HTTPTooManyRequests", "content_length").
 api_none(python, "aiohttp/web.HTTPTooManyRequests", "content_type").
+api_none(python, "aiohttp/web.HTTPTooManyRequests", "cookies").
 api_none(python, "aiohttp/web.HTTPTooManyRequests", "force_close").
 api_none(python, "aiohttp/web.HTTPTooManyRequests", "headers").
 api_none(python, "aiohttp/web.HTTPTooManyRequests", "keep_alive").
@@ -3192,6 +3282,7 @@ api_none(python, "aiohttp/web.HTTPUnauthorized", "chunked").
 api_none(python, "aiohttp/web.HTTPUnauthorized", "compression").
 api_none(python, "aiohttp/web.HTTPUnauthorized", "content_length").
 api_none(python, "aiohttp/web.HTTPUnauthorized", "content_type").
+api_none(python, "aiohttp/web.HTTPUnauthorized", "cookies").
 api_none(python, "aiohttp/web.HTTPUnauthorized", "force_close").
 api_none(python, "aiohttp/web.HTTPUnauthorized", "headers").
 api_none(python, "aiohttp/web.HTTPUnauthorized", "keep_alive").
@@ -3205,6 +3296,7 @@ api_none(python, "aiohttp/web.HTTPUnavailableForLegalReasons", "chunked").
 api_none(python, "aiohttp/web.HTTPUnavailableForLegalReasons", "compression").
 api_none(python, "aiohttp/web.HTTPUnavailableForLegalReasons", "content_length").
 api_none(python, "aiohttp/web.HTTPUnavailableForLegalReasons", "content_type").
+api_none(python, "aiohttp/web.HTTPUnavailableForLegalReasons", "cookies").
 api_none(python, "aiohttp/web.HTTPUnavailableForLegalReasons", "force_close").
 api_none(python, "aiohttp/web.HTTPUnavailableForLegalReasons", "headers").
 api_none(python, "aiohttp/web.HTTPUnavailableForLegalReasons", "keep_alive").
@@ -3219,6 +3311,7 @@ api_none(python, "aiohttp/web.HTTPUnprocessableEntity", "chunked").
 api_none(python, "aiohttp/web.HTTPUnprocessableEntity", "compression").
 api_none(python, "aiohttp/web.HTTPUnprocessableEntity", "content_length").
 api_none(python, "aiohttp/web.HTTPUnprocessableEntity", "content_type").
+api_none(python, "aiohttp/web.HTTPUnprocessableEntity", "cookies").
 api_none(python, "aiohttp/web.HTTPUnprocessableEntity", "force_close").
 api_none(python, "aiohttp/web.HTTPUnprocessableEntity", "headers").
 api_none(python, "aiohttp/web.HTTPUnprocessableEntity", "keep_alive").
@@ -3232,6 +3325,7 @@ api_none(python, "aiohttp/web.HTTPUnsupportedMediaType", "chunked").
 api_none(python, "aiohttp/web.HTTPUnsupportedMediaType", "compression").
 api_none(python, "aiohttp/web.HTTPUnsupportedMediaType", "content_length").
 api_none(python, "aiohttp/web.HTTPUnsupportedMediaType", "content_type").
+api_none(python, "aiohttp/web.HTTPUnsupportedMediaType", "cookies").
 api_none(python, "aiohttp/web.HTTPUnsupportedMediaType", "force_close").
 api_none(python, "aiohttp/web.HTTPUnsupportedMediaType", "headers").
 api_none(python, "aiohttp/web.HTTPUnsupportedMediaType", "keep_alive").
@@ -3245,6 +3339,7 @@ api_none(python, "aiohttp/web.HTTPUpgradeRequired", "chunked").
 api_none(python, "aiohttp/web.HTTPUpgradeRequired", "compression").
 api_none(python, "aiohttp/web.HTTPUpgradeRequired", "content_length").
 api_none(python, "aiohttp/web.HTTPUpgradeRequired", "content_type").
+api_none(python, "aiohttp/web.HTTPUpgradeRequired", "cookies").
 api_none(python, "aiohttp/web.HTTPUpgradeRequired", "force_close").
 api_none(python, "aiohttp/web.HTTPUpgradeRequired", "headers").
 api_none(python, "aiohttp/web.HTTPUpgradeRequired", "keep_alive").
@@ -3258,6 +3353,7 @@ api_none(python, "aiohttp/web.HTTPUseProxy", "chunked").
 api_none(python, "aiohttp/web.HTTPUseProxy", "compression").
 api_none(python, "aiohttp/web.HTTPUseProxy", "content_length").
 api_none(python, "aiohttp/web.HTTPUseProxy", "content_type").
+api_none(python, "aiohttp/web.HTTPUseProxy", "cookies").
 api_none(python, "aiohttp/web.HTTPUseProxy", "force_close").
 api_none(python, "aiohttp/web.HTTPUseProxy", "headers").
 api_none(python, "aiohttp/web.HTTPUseProxy", "keep_alive").
@@ -3271,6 +3367,7 @@ api_none(python, "aiohttp/web.HTTPVariantAlsoNegotiates", "chunked").
 api_none(python, "aiohttp/web.HTTPVariantAlsoNegotiates", "compression").
 api_none(python, "aiohttp/web.HTTPVariantAlsoNegotiates", "content_length").
 api_none(python, "aiohttp/web.HTTPVariantAlsoNegotiates", "content_type").
+api_none(python, "aiohttp/web.HTTPVariantAlsoNegotiates", "cookies").
 api_none(python, "aiohttp/web.HTTPVariantAlsoNegotiates", "force_close").
 api_none(python, "aiohttp/web.HTTPVariantAlsoNegotiates", "headers").
 api_none(python, "aiohttp/web.HTTPVariantAlsoNegotiates", "keep_alive").
@@ -3284,6 +3381,7 @@ api_none(python, "aiohttp/web.HTTPVersionNotSupported", "chunked").
 api_none(python, "aiohttp/web.HTTPVersionNotSupported", "compression").
 api_none(python, "aiohttp/web.HTTPVersionNotSupported", "content_length").
 api_none(python, "aiohttp/web.HTTPVersionNotSupported", "content_type").
+api_none(python, "aiohttp/web.HTTPVersionNotSupported", "cookies").
 api_none(python, "aiohttp/web.HTTPVersionNotSupported", "force_close").
 api_none(python, "aiohttp/web.HTTPVersionNotSupported", "headers").
 api_none(python, "aiohttp/web.HTTPVersionNotSupported", "keep_alive").
@@ -3356,6 +3454,7 @@ api_none(python, "aiohttp/web.Response", "chunked").
 api_none(python, "aiohttp/web.Response", "compression").
 api_none(python, "aiohttp/web.Response", "content_length").
 api_none(python, "aiohttp/web.Response", "content_type").
+api_none(python, "aiohttp/web.Response", "cookies").
 api_none(python, "aiohttp/web.Response", "force_close").
 api_none(python, "aiohttp/web.Response", "headers").
 api_none(python, "aiohttp/web.Response", "keep_alive").
@@ -3390,6 +3489,7 @@ api_none(python, "aiohttp/web.StreamResponse", "charset").
 api_none(python, "aiohttp/web.StreamResponse", "chunked").
 api_none(python, "aiohttp/web.StreamResponse", "compression").
 api_none(python, "aiohttp/web.StreamResponse", "content_type").
+api_none(python, "aiohttp/web.StreamResponse", "cookies").
 api_none(python, "aiohttp/web.StreamResponse", "force_close").
 api_none(python, "aiohttp/web.StreamResponse", "headers").
 api_none(python, "aiohttp/web.StreamResponse", "keep_alive").
@@ -3420,6 +3520,7 @@ api_none(python, "aiohttp/web.WebSocketResponse", "closed").
 api_none(python, "aiohttp/web.WebSocketResponse", "compress").
 api_none(python, "aiohttp/web.WebSocketResponse", "compression").
 api_none(python, "aiohttp/web.WebSocketResponse", "content_type").
+api_none(python, "aiohttp/web.WebSocketResponse", "cookies").
 api_none(python, "aiohttp/web.WebSocketResponse", "exception").
 api_none(python, "aiohttp/web.WebSocketResponse", "force_close").
 api_none(python, "aiohttp/web.WebSocketResponse", "headers").
@@ -3436,6 +3537,8 @@ api_none(python, "aiohttp/web_app", "AbstractRouter").
 api_none(python, "aiohttp/web_app", "AppKey").
 api_none(python, "aiohttp/web_app", "CleanupContext").
 api_none(python, "aiohttp/web_app", "CleanupError").
+api_none(python, "aiohttp/web_app", "Domain").
+api_none(python, "aiohttp/web_app", "MaskDomain").
 api_none(python, "aiohttp/web_app", "MatchedSubAppResource").
 api_none(python, "aiohttp/web_app", "Middleware").
 api_none(python, "aiohttp/web_app", "NotAppKeyWarning").
@@ -3561,6 +3664,7 @@ api_none(python, "aiohttp/web_app.StreamResponse", "charset").
 api_none(python, "aiohttp/web_app.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_app.StreamResponse", "compression").
 api_none(python, "aiohttp/web_app.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_app.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_app.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_app.StreamResponse", "headers").
 api_none(python, "aiohttp/web_app.StreamResponse", "keep_alive").
@@ -3588,6 +3692,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPAccepted", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPAccepted", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPAccepted", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPAccepted", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPAccepted", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPAccepted", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPAccepted", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPAccepted", "keep_alive").
@@ -3601,6 +3706,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPBadGateway", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPBadGateway", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPBadGateway", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPBadGateway", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPBadGateway", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPBadGateway", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPBadGateway", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPBadGateway", "keep_alive").
@@ -3614,6 +3720,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPBadRequest", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPBadRequest", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPBadRequest", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPBadRequest", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPBadRequest", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPBadRequest", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPBadRequest", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPBadRequest", "keep_alive").
@@ -3627,6 +3734,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPClientError", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPClientError", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPClientError", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPClientError", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPClientError", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPClientError", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPClientError", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPClientError", "keep_alive").
@@ -3640,6 +3748,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPConflict", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPConflict", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPConflict", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPConflict", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPConflict", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPConflict", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPConflict", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPConflict", "keep_alive").
@@ -3653,6 +3762,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPCreated", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPCreated", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPCreated", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPCreated", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPCreated", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPCreated", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPCreated", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPCreated", "keep_alive").
@@ -3666,6 +3776,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPError", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPError", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPError", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPError", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPError", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPError", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPError", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPError", "keep_alive").
@@ -3679,6 +3790,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPException", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPException", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPException", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPException", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPException", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPException", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPException", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPException", "keep_alive").
@@ -3692,6 +3804,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPExpectationFailed", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPExpectationFailed", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPExpectationFailed", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPExpectationFailed", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPExpectationFailed", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPExpectationFailed", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPExpectationFailed", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPExpectationFailed", "keep_alive").
@@ -3705,6 +3818,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPFailedDependency", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPFailedDependency", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPFailedDependency", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPFailedDependency", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPFailedDependency", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPFailedDependency", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPFailedDependency", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPFailedDependency", "keep_alive").
@@ -3718,6 +3832,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPForbidden", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPForbidden", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPForbidden", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPForbidden", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPForbidden", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPForbidden", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPForbidden", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPForbidden", "keep_alive").
@@ -3731,6 +3846,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPFound", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPFound", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPFound", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPFound", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPFound", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPFound", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPFound", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPFound", "keep_alive").
@@ -3744,6 +3860,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPGatewayTimeout", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPGatewayTimeout", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPGatewayTimeout", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPGatewayTimeout", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPGatewayTimeout", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPGatewayTimeout", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPGatewayTimeout", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPGatewayTimeout", "keep_alive").
@@ -3757,6 +3874,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPGone", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPGone", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPGone", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPGone", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPGone", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPGone", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPGone", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPGone", "keep_alive").
@@ -3770,6 +3888,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPInsufficientStorage", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPInsufficientStorage", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPInsufficientStorage", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPInsufficientStorage", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPInsufficientStorage", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPInsufficientStorage", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPInsufficientStorage", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPInsufficientStorage", "keep_alive").
@@ -3783,6 +3902,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPInternalServerError", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPInternalServerError", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPInternalServerError", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPInternalServerError", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPInternalServerError", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPInternalServerError", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPInternalServerError", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPInternalServerError", "keep_alive").
@@ -3796,6 +3916,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPLengthRequired", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPLengthRequired", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPLengthRequired", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPLengthRequired", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPLengthRequired", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPLengthRequired", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPLengthRequired", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPLengthRequired", "keep_alive").
@@ -3809,6 +3930,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPMethodNotAllowed", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPMethodNotAllowed", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPMethodNotAllowed", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPMethodNotAllowed", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPMethodNotAllowed", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPMethodNotAllowed", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPMethodNotAllowed", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPMethodNotAllowed", "keep_alive").
@@ -3822,6 +3944,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPMisdirectedRequest", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPMisdirectedRequest", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPMisdirectedRequest", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPMisdirectedRequest", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPMisdirectedRequest", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPMisdirectedRequest", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPMisdirectedRequest", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPMisdirectedRequest", "keep_alive").
@@ -3835,6 +3958,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPMove", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPMove", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPMove", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPMove", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPMove", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPMove", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPMove", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPMove", "keep_alive").
@@ -3848,6 +3972,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPMovedPermanently", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPMovedPermanently", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPMovedPermanently", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPMovedPermanently", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPMovedPermanently", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPMovedPermanently", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPMovedPermanently", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPMovedPermanently", "keep_alive").
@@ -3861,6 +3986,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPMultipleChoices", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPMultipleChoices", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPMultipleChoices", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPMultipleChoices", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPMultipleChoices", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPMultipleChoices", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPMultipleChoices", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPMultipleChoices", "keep_alive").
@@ -3874,6 +4000,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPNetworkAuthenticationRequired", "ch
 api_none(python, "aiohttp/web_exceptions.HTTPNetworkAuthenticationRequired", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPNetworkAuthenticationRequired", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPNetworkAuthenticationRequired", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPNetworkAuthenticationRequired", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPNetworkAuthenticationRequired", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPNetworkAuthenticationRequired", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPNetworkAuthenticationRequired", "keep_alive").
@@ -3887,6 +4014,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPNoContent", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPNoContent", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPNoContent", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPNoContent", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPNoContent", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPNoContent", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPNoContent", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPNoContent", "keep_alive").
@@ -3900,6 +4028,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPNonAuthoritativeInformation", "chun
 api_none(python, "aiohttp/web_exceptions.HTTPNonAuthoritativeInformation", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPNonAuthoritativeInformation", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPNonAuthoritativeInformation", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPNonAuthoritativeInformation", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPNonAuthoritativeInformation", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPNonAuthoritativeInformation", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPNonAuthoritativeInformation", "keep_alive").
@@ -3913,6 +4042,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPNotAcceptable", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPNotAcceptable", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPNotAcceptable", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPNotAcceptable", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPNotAcceptable", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPNotAcceptable", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPNotAcceptable", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPNotAcceptable", "keep_alive").
@@ -3926,6 +4056,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPNotExtended", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPNotExtended", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPNotExtended", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPNotExtended", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPNotExtended", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPNotExtended", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPNotExtended", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPNotExtended", "keep_alive").
@@ -3939,6 +4070,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPNotFound", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPNotFound", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPNotFound", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPNotFound", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPNotFound", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPNotFound", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPNotFound", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPNotFound", "keep_alive").
@@ -3952,6 +4084,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPNotImplemented", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPNotImplemented", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPNotImplemented", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPNotImplemented", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPNotImplemented", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPNotImplemented", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPNotImplemented", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPNotImplemented", "keep_alive").
@@ -3965,6 +4098,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPNotModified", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPNotModified", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPNotModified", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPNotModified", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPNotModified", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPNotModified", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPNotModified", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPNotModified", "keep_alive").
@@ -3978,6 +4112,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPOk", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPOk", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPOk", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPOk", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPOk", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPOk", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPOk", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPOk", "keep_alive").
@@ -3991,6 +4126,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPPartialContent", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPPartialContent", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPPartialContent", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPPartialContent", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPPartialContent", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPPartialContent", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPPartialContent", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPPartialContent", "keep_alive").
@@ -4004,6 +4140,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPPaymentRequired", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPPaymentRequired", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPPaymentRequired", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPPaymentRequired", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPPaymentRequired", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPPaymentRequired", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPPaymentRequired", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPPaymentRequired", "keep_alive").
@@ -4017,6 +4154,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPPermanentRedirect", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPPermanentRedirect", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPPermanentRedirect", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPPermanentRedirect", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPPermanentRedirect", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPPermanentRedirect", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPPermanentRedirect", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPPermanentRedirect", "keep_alive").
@@ -4030,6 +4168,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPPreconditionFailed", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionFailed", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionFailed", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionFailed", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPPreconditionFailed", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionFailed", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionFailed", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionFailed", "keep_alive").
@@ -4043,6 +4182,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPPreconditionRequired", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionRequired", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionRequired", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionRequired", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPPreconditionRequired", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionRequired", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionRequired", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPPreconditionRequired", "keep_alive").
@@ -4056,6 +4196,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPProxyAuthenticationRequired", "chun
 api_none(python, "aiohttp/web_exceptions.HTTPProxyAuthenticationRequired", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPProxyAuthenticationRequired", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPProxyAuthenticationRequired", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPProxyAuthenticationRequired", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPProxyAuthenticationRequired", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPProxyAuthenticationRequired", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPProxyAuthenticationRequired", "keep_alive").
@@ -4069,6 +4210,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPRedirection", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPRedirection", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPRedirection", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPRedirection", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPRedirection", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPRedirection", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPRedirection", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPRedirection", "keep_alive").
@@ -4082,6 +4224,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPRequestEntityTooLarge", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestEntityTooLarge", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestEntityTooLarge", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestEntityTooLarge", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPRequestEntityTooLarge", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestEntityTooLarge", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestEntityTooLarge", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestEntityTooLarge", "keep_alive").
@@ -4095,6 +4238,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPRequestHeaderFieldsTooLarge", "chun
 api_none(python, "aiohttp/web_exceptions.HTTPRequestHeaderFieldsTooLarge", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestHeaderFieldsTooLarge", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestHeaderFieldsTooLarge", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPRequestHeaderFieldsTooLarge", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestHeaderFieldsTooLarge", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestHeaderFieldsTooLarge", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestHeaderFieldsTooLarge", "keep_alive").
@@ -4108,6 +4252,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPRequestRangeNotSatisfiable", "chunk
 api_none(python, "aiohttp/web_exceptions.HTTPRequestRangeNotSatisfiable", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestRangeNotSatisfiable", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestRangeNotSatisfiable", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPRequestRangeNotSatisfiable", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestRangeNotSatisfiable", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestRangeNotSatisfiable", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestRangeNotSatisfiable", "keep_alive").
@@ -4121,6 +4266,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPRequestTimeout", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestTimeout", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestTimeout", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestTimeout", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPRequestTimeout", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestTimeout", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestTimeout", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestTimeout", "keep_alive").
@@ -4134,6 +4280,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPRequestURITooLong", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestURITooLong", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestURITooLong", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestURITooLong", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPRequestURITooLong", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestURITooLong", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestURITooLong", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPRequestURITooLong", "keep_alive").
@@ -4147,6 +4294,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPResetContent", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPResetContent", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPResetContent", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPResetContent", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPResetContent", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPResetContent", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPResetContent", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPResetContent", "keep_alive").
@@ -4160,6 +4308,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPSeeOther", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPSeeOther", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPSeeOther", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPSeeOther", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPSeeOther", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPSeeOther", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPSeeOther", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPSeeOther", "keep_alive").
@@ -4173,6 +4322,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPServerError", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPServerError", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPServerError", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPServerError", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPServerError", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPServerError", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPServerError", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPServerError", "keep_alive").
@@ -4186,6 +4336,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPServiceUnavailable", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPServiceUnavailable", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPServiceUnavailable", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPServiceUnavailable", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPServiceUnavailable", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPServiceUnavailable", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPServiceUnavailable", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPServiceUnavailable", "keep_alive").
@@ -4199,6 +4350,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPSuccessful", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPSuccessful", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPSuccessful", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPSuccessful", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPSuccessful", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPSuccessful", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPSuccessful", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPSuccessful", "keep_alive").
@@ -4212,6 +4364,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPTemporaryRedirect", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPTemporaryRedirect", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPTemporaryRedirect", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPTemporaryRedirect", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPTemporaryRedirect", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPTemporaryRedirect", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPTemporaryRedirect", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPTemporaryRedirect", "keep_alive").
@@ -4225,6 +4378,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPTooManyRequests", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPTooManyRequests", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPTooManyRequests", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPTooManyRequests", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPTooManyRequests", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPTooManyRequests", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPTooManyRequests", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPTooManyRequests", "keep_alive").
@@ -4238,6 +4392,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPUnauthorized", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPUnauthorized", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPUnauthorized", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPUnauthorized", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPUnauthorized", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPUnauthorized", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPUnauthorized", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPUnauthorized", "keep_alive").
@@ -4251,6 +4406,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPUnavailableForLegalReasons", "chunk
 api_none(python, "aiohttp/web_exceptions.HTTPUnavailableForLegalReasons", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPUnavailableForLegalReasons", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPUnavailableForLegalReasons", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPUnavailableForLegalReasons", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPUnavailableForLegalReasons", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPUnavailableForLegalReasons", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPUnavailableForLegalReasons", "keep_alive").
@@ -4265,6 +4421,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPUnprocessableEntity", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPUnprocessableEntity", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPUnprocessableEntity", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPUnprocessableEntity", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPUnprocessableEntity", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPUnprocessableEntity", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPUnprocessableEntity", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPUnprocessableEntity", "keep_alive").
@@ -4278,6 +4435,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPUnsupportedMediaType", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPUnsupportedMediaType", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPUnsupportedMediaType", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPUnsupportedMediaType", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPUnsupportedMediaType", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPUnsupportedMediaType", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPUnsupportedMediaType", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPUnsupportedMediaType", "keep_alive").
@@ -4291,6 +4449,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPUpgradeRequired", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPUpgradeRequired", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPUpgradeRequired", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPUpgradeRequired", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPUpgradeRequired", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPUpgradeRequired", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPUpgradeRequired", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPUpgradeRequired", "keep_alive").
@@ -4304,6 +4463,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPUseProxy", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPUseProxy", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPUseProxy", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPUseProxy", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPUseProxy", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPUseProxy", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPUseProxy", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPUseProxy", "keep_alive").
@@ -4317,6 +4477,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPVariantAlsoNegotiates", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPVariantAlsoNegotiates", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPVariantAlsoNegotiates", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPVariantAlsoNegotiates", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPVariantAlsoNegotiates", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPVariantAlsoNegotiates", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPVariantAlsoNegotiates", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPVariantAlsoNegotiates", "keep_alive").
@@ -4330,6 +4491,7 @@ api_none(python, "aiohttp/web_exceptions.HTTPVersionNotSupported", "chunked").
 api_none(python, "aiohttp/web_exceptions.HTTPVersionNotSupported", "compression").
 api_none(python, "aiohttp/web_exceptions.HTTPVersionNotSupported", "content_length").
 api_none(python, "aiohttp/web_exceptions.HTTPVersionNotSupported", "content_type").
+api_none(python, "aiohttp/web_exceptions.HTTPVersionNotSupported", "cookies").
 api_none(python, "aiohttp/web_exceptions.HTTPVersionNotSupported", "force_close").
 api_none(python, "aiohttp/web_exceptions.HTTPVersionNotSupported", "headers").
 api_none(python, "aiohttp/web_exceptions.HTTPVersionNotSupported", "keep_alive").
@@ -4343,6 +4505,7 @@ api_none(python, "aiohttp/web_exceptions.Response", "chunked").
 api_none(python, "aiohttp/web_exceptions.Response", "compression").
 api_none(python, "aiohttp/web_exceptions.Response", "content_length").
 api_none(python, "aiohttp/web_exceptions.Response", "content_type").
+api_none(python, "aiohttp/web_exceptions.Response", "cookies").
 api_none(python, "aiohttp/web_exceptions.Response", "force_close").
 api_none(python, "aiohttp/web_exceptions.Response", "headers").
 api_none(python, "aiohttp/web_exceptions.Response", "keep_alive").
@@ -4388,6 +4551,7 @@ api_none(python, "aiohttp/web_fileresponse.FileResponse", "charset").
 api_none(python, "aiohttp/web_fileresponse.FileResponse", "chunked").
 api_none(python, "aiohttp/web_fileresponse.FileResponse", "compression").
 api_none(python, "aiohttp/web_fileresponse.FileResponse", "content_type").
+api_none(python, "aiohttp/web_fileresponse.FileResponse", "cookies").
 api_none(python, "aiohttp/web_fileresponse.FileResponse", "force_close").
 api_none(python, "aiohttp/web_fileresponse.FileResponse", "headers").
 api_none(python, "aiohttp/web_fileresponse.FileResponse", "keep_alive").
@@ -4401,6 +4565,7 @@ api_none(python, "aiohttp/web_fileresponse.HTTPForbidden", "chunked").
 api_none(python, "aiohttp/web_fileresponse.HTTPForbidden", "compression").
 api_none(python, "aiohttp/web_fileresponse.HTTPForbidden", "content_length").
 api_none(python, "aiohttp/web_fileresponse.HTTPForbidden", "content_type").
+api_none(python, "aiohttp/web_fileresponse.HTTPForbidden", "cookies").
 api_none(python, "aiohttp/web_fileresponse.HTTPForbidden", "force_close").
 api_none(python, "aiohttp/web_fileresponse.HTTPForbidden", "headers").
 api_none(python, "aiohttp/web_fileresponse.HTTPForbidden", "keep_alive").
@@ -4414,6 +4579,7 @@ api_none(python, "aiohttp/web_fileresponse.HTTPNotFound", "chunked").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotFound", "compression").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotFound", "content_length").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotFound", "content_type").
+api_none(python, "aiohttp/web_fileresponse.HTTPNotFound", "cookies").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotFound", "force_close").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotFound", "headers").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotFound", "keep_alive").
@@ -4427,6 +4593,7 @@ api_none(python, "aiohttp/web_fileresponse.HTTPNotModified", "chunked").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotModified", "compression").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotModified", "content_length").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotModified", "content_type").
+api_none(python, "aiohttp/web_fileresponse.HTTPNotModified", "cookies").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotModified", "force_close").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotModified", "headers").
 api_none(python, "aiohttp/web_fileresponse.HTTPNotModified", "keep_alive").
@@ -4440,6 +4607,7 @@ api_none(python, "aiohttp/web_fileresponse.HTTPPartialContent", "chunked").
 api_none(python, "aiohttp/web_fileresponse.HTTPPartialContent", "compression").
 api_none(python, "aiohttp/web_fileresponse.HTTPPartialContent", "content_length").
 api_none(python, "aiohttp/web_fileresponse.HTTPPartialContent", "content_type").
+api_none(python, "aiohttp/web_fileresponse.HTTPPartialContent", "cookies").
 api_none(python, "aiohttp/web_fileresponse.HTTPPartialContent", "force_close").
 api_none(python, "aiohttp/web_fileresponse.HTTPPartialContent", "headers").
 api_none(python, "aiohttp/web_fileresponse.HTTPPartialContent", "keep_alive").
@@ -4453,6 +4621,7 @@ api_none(python, "aiohttp/web_fileresponse.HTTPPreconditionFailed", "chunked").
 api_none(python, "aiohttp/web_fileresponse.HTTPPreconditionFailed", "compression").
 api_none(python, "aiohttp/web_fileresponse.HTTPPreconditionFailed", "content_length").
 api_none(python, "aiohttp/web_fileresponse.HTTPPreconditionFailed", "content_type").
+api_none(python, "aiohttp/web_fileresponse.HTTPPreconditionFailed", "cookies").
 api_none(python, "aiohttp/web_fileresponse.HTTPPreconditionFailed", "force_close").
 api_none(python, "aiohttp/web_fileresponse.HTTPPreconditionFailed", "headers").
 api_none(python, "aiohttp/web_fileresponse.HTTPPreconditionFailed", "keep_alive").
@@ -4466,6 +4635,7 @@ api_none(python, "aiohttp/web_fileresponse.HTTPRequestRangeNotSatisfiable", "chu
 api_none(python, "aiohttp/web_fileresponse.HTTPRequestRangeNotSatisfiable", "compression").
 api_none(python, "aiohttp/web_fileresponse.HTTPRequestRangeNotSatisfiable", "content_length").
 api_none(python, "aiohttp/web_fileresponse.HTTPRequestRangeNotSatisfiable", "content_type").
+api_none(python, "aiohttp/web_fileresponse.HTTPRequestRangeNotSatisfiable", "cookies").
 api_none(python, "aiohttp/web_fileresponse.HTTPRequestRangeNotSatisfiable", "force_close").
 api_none(python, "aiohttp/web_fileresponse.HTTPRequestRangeNotSatisfiable", "headers").
 api_none(python, "aiohttp/web_fileresponse.HTTPRequestRangeNotSatisfiable", "keep_alive").
@@ -4478,6 +4648,7 @@ api_none(python, "aiohttp/web_fileresponse.StreamResponse", "charset").
 api_none(python, "aiohttp/web_fileresponse.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_fileresponse.StreamResponse", "compression").
 api_none(python, "aiohttp/web_fileresponse.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_fileresponse.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_fileresponse.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_fileresponse.StreamResponse", "headers").
 api_none(python, "aiohttp/web_fileresponse.StreamResponse", "keep_alive").
@@ -4519,6 +4690,7 @@ api_none(python, "aiohttp/web_log.StreamResponse", "charset").
 api_none(python, "aiohttp/web_log.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_log.StreamResponse", "compression").
 api_none(python, "aiohttp/web_log.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_log.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_log.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_log.StreamResponse", "headers").
 api_none(python, "aiohttp/web_log.StreamResponse", "keep_alive").
@@ -4545,6 +4717,7 @@ api_none(python, "aiohttp/web_middlewares.HTTPMove", "chunked").
 api_none(python, "aiohttp/web_middlewares.HTTPMove", "compression").
 api_none(python, "aiohttp/web_middlewares.HTTPMove", "content_length").
 api_none(python, "aiohttp/web_middlewares.HTTPMove", "content_type").
+api_none(python, "aiohttp/web_middlewares.HTTPMove", "cookies").
 api_none(python, "aiohttp/web_middlewares.HTTPMove", "force_close").
 api_none(python, "aiohttp/web_middlewares.HTTPMove", "headers").
 api_none(python, "aiohttp/web_middlewares.HTTPMove", "keep_alive").
@@ -4558,6 +4731,7 @@ api_none(python, "aiohttp/web_middlewares.HTTPPermanentRedirect", "chunked").
 api_none(python, "aiohttp/web_middlewares.HTTPPermanentRedirect", "compression").
 api_none(python, "aiohttp/web_middlewares.HTTPPermanentRedirect", "content_length").
 api_none(python, "aiohttp/web_middlewares.HTTPPermanentRedirect", "content_type").
+api_none(python, "aiohttp/web_middlewares.HTTPPermanentRedirect", "cookies").
 api_none(python, "aiohttp/web_middlewares.HTTPPermanentRedirect", "force_close").
 api_none(python, "aiohttp/web_middlewares.HTTPPermanentRedirect", "headers").
 api_none(python, "aiohttp/web_middlewares.HTTPPermanentRedirect", "keep_alive").
@@ -4595,6 +4769,7 @@ api_none(python, "aiohttp/web_middlewares.StreamResponse", "charset").
 api_none(python, "aiohttp/web_middlewares.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_middlewares.StreamResponse", "compression").
 api_none(python, "aiohttp/web_middlewares.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_middlewares.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_middlewares.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_middlewares.StreamResponse", "headers").
 api_none(python, "aiohttp/web_middlewares.StreamResponse", "keep_alive").
@@ -4665,6 +4840,7 @@ api_none(python, "aiohttp/web_protocol.HTTPException", "chunked").
 api_none(python, "aiohttp/web_protocol.HTTPException", "compression").
 api_none(python, "aiohttp/web_protocol.HTTPException", "content_length").
 api_none(python, "aiohttp/web_protocol.HTTPException", "content_type").
+api_none(python, "aiohttp/web_protocol.HTTPException", "cookies").
 api_none(python, "aiohttp/web_protocol.HTTPException", "force_close").
 api_none(python, "aiohttp/web_protocol.HTTPException", "headers").
 api_none(python, "aiohttp/web_protocol.HTTPException", "keep_alive").
@@ -4678,6 +4854,7 @@ api_none(python, "aiohttp/web_protocol.HTTPInternalServerError", "chunked").
 api_none(python, "aiohttp/web_protocol.HTTPInternalServerError", "compression").
 api_none(python, "aiohttp/web_protocol.HTTPInternalServerError", "content_length").
 api_none(python, "aiohttp/web_protocol.HTTPInternalServerError", "content_type").
+api_none(python, "aiohttp/web_protocol.HTTPInternalServerError", "cookies").
 api_none(python, "aiohttp/web_protocol.HTTPInternalServerError", "force_close").
 api_none(python, "aiohttp/web_protocol.HTTPInternalServerError", "headers").
 api_none(python, "aiohttp/web_protocol.HTTPInternalServerError", "keep_alive").
@@ -4698,6 +4875,7 @@ api_none(python, "aiohttp/web_protocol.Response", "chunked").
 api_none(python, "aiohttp/web_protocol.Response", "compression").
 api_none(python, "aiohttp/web_protocol.Response", "content_length").
 api_none(python, "aiohttp/web_protocol.Response", "content_type").
+api_none(python, "aiohttp/web_protocol.Response", "cookies").
 api_none(python, "aiohttp/web_protocol.Response", "force_close").
 api_none(python, "aiohttp/web_protocol.Response", "headers").
 api_none(python, "aiohttp/web_protocol.Response", "keep_alive").
@@ -4722,6 +4900,7 @@ api_none(python, "aiohttp/web_protocol.StreamResponse", "charset").
 api_none(python, "aiohttp/web_protocol.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_protocol.StreamResponse", "compression").
 api_none(python, "aiohttp/web_protocol.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_protocol.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_protocol.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_protocol.StreamResponse", "headers").
 api_none(python, "aiohttp/web_protocol.StreamResponse", "keep_alive").
@@ -4744,6 +4923,7 @@ api_none(python, "aiohttp/web_request", "RawRequestMessage").
 api_none(python, "aiohttp/web_request", "Request").
 api_none(python, "aiohttp/web_request", "RequestHandler").
 api_none(python, "aiohttp/web_request", "RequestKey").
+api_none(python, "aiohttp/web_request", "UrlMappingMatchInfo").
 api_none(python, "aiohttp/web_request.AbstractStreamWriter", "drain").
 api_none(python, "aiohttp/web_request.AbstractStreamWriter", "enable_chunking").
 api_none(python, "aiohttp/web_request.AbstractStreamWriter", "enable_compression").
@@ -4809,6 +4989,7 @@ api_none(python, "aiohttp/web_request.HTTPRequestEntityTooLarge", "chunked").
 api_none(python, "aiohttp/web_request.HTTPRequestEntityTooLarge", "compression").
 api_none(python, "aiohttp/web_request.HTTPRequestEntityTooLarge", "content_length").
 api_none(python, "aiohttp/web_request.HTTPRequestEntityTooLarge", "content_type").
+api_none(python, "aiohttp/web_request.HTTPRequestEntityTooLarge", "cookies").
 api_none(python, "aiohttp/web_request.HTTPRequestEntityTooLarge", "force_close").
 api_none(python, "aiohttp/web_request.HTTPRequestEntityTooLarge", "headers").
 api_none(python, "aiohttp/web_request.HTTPRequestEntityTooLarge", "keep_alive").
@@ -4866,6 +5047,7 @@ api_none(python, "aiohttp/web_request.StreamResponse", "charset").
 api_none(python, "aiohttp/web_request.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_request.StreamResponse", "compression").
 api_none(python, "aiohttp/web_request.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_request.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_request.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_request.StreamResponse", "headers").
 api_none(python, "aiohttp/web_request.StreamResponse", "keep_alive").
@@ -4937,6 +5119,7 @@ api_none(python, "aiohttp/web_response.Response", "chunked").
 api_none(python, "aiohttp/web_response.Response", "compression").
 api_none(python, "aiohttp/web_response.Response", "content_length").
 api_none(python, "aiohttp/web_response.Response", "content_type").
+api_none(python, "aiohttp/web_response.Response", "cookies").
 api_none(python, "aiohttp/web_response.Response", "force_close").
 api_none(python, "aiohttp/web_response.Response", "headers").
 api_none(python, "aiohttp/web_response.Response", "keep_alive").
@@ -4949,6 +5132,7 @@ api_none(python, "aiohttp/web_response.StreamResponse", "charset").
 api_none(python, "aiohttp/web_response.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_response.StreamResponse", "compression").
 api_none(python, "aiohttp/web_response.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_response.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_response.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_response.StreamResponse", "headers").
 api_none(python, "aiohttp/web_response.StreamResponse", "keep_alive").
@@ -5018,6 +5202,7 @@ api_none(python, "aiohttp/web_routedef.StreamResponse", "charset").
 api_none(python, "aiohttp/web_routedef.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_routedef.StreamResponse", "compression").
 api_none(python, "aiohttp/web_routedef.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_routedef.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_routedef.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_routedef.StreamResponse", "headers").
 api_none(python, "aiohttp/web_routedef.StreamResponse", "keep_alive").
@@ -5119,12 +5304,15 @@ api_none(python, "aiohttp/web_server.StreamReader", "total_raw_bytes").
 api_none(python, "aiohttp/web_urldispatcher", "AbstractResource").
 api_none(python, "aiohttp/web_urldispatcher", "AbstractRouter").
 api_none(python, "aiohttp/web_urldispatcher", "AbstractView").
+api_none(python, "aiohttp/web_urldispatcher", "Domain").
+api_none(python, "aiohttp/web_urldispatcher", "MaskDomain").
 api_none(python, "aiohttp/web_urldispatcher", "MatchedSubAppResource").
 api_none(python, "aiohttp/web_urldispatcher", "PlainResource").
 api_none(python, "aiohttp/web_urldispatcher", "Request").
 api_none(python, "aiohttp/web_urldispatcher", "Resource").
 api_none(python, "aiohttp/web_urldispatcher", "ResourcesView").
 api_none(python, "aiohttp/web_urldispatcher", "UrlDispatcher").
+api_none(python, "aiohttp/web_urldispatcher", "UrlMappingMatchInfo").
 api_none(python, "aiohttp/web_urldispatcher", "View").
 api_none(python, "aiohttp/web_urldispatcher.AbstractMatchInfo", "add_app").
 api_none(python, "aiohttp/web_urldispatcher.AbstractMatchInfo", "apps").
@@ -5182,6 +5370,7 @@ api_none(python, "aiohttp/web_urldispatcher.FileResponse", "charset").
 api_none(python, "aiohttp/web_urldispatcher.FileResponse", "chunked").
 api_none(python, "aiohttp/web_urldispatcher.FileResponse", "compression").
 api_none(python, "aiohttp/web_urldispatcher.FileResponse", "content_type").
+api_none(python, "aiohttp/web_urldispatcher.FileResponse", "cookies").
 api_none(python, "aiohttp/web_urldispatcher.FileResponse", "force_close").
 api_none(python, "aiohttp/web_urldispatcher.FileResponse", "headers").
 api_none(python, "aiohttp/web_urldispatcher.FileResponse", "keep_alive").
@@ -5195,6 +5384,7 @@ api_none(python, "aiohttp/web_urldispatcher.HTTPException", "chunked").
 api_none(python, "aiohttp/web_urldispatcher.HTTPException", "compression").
 api_none(python, "aiohttp/web_urldispatcher.HTTPException", "content_length").
 api_none(python, "aiohttp/web_urldispatcher.HTTPException", "content_type").
+api_none(python, "aiohttp/web_urldispatcher.HTTPException", "cookies").
 api_none(python, "aiohttp/web_urldispatcher.HTTPException", "force_close").
 api_none(python, "aiohttp/web_urldispatcher.HTTPException", "headers").
 api_none(python, "aiohttp/web_urldispatcher.HTTPException", "keep_alive").
@@ -5208,6 +5398,7 @@ api_none(python, "aiohttp/web_urldispatcher.HTTPExpectationFailed", "chunked").
 api_none(python, "aiohttp/web_urldispatcher.HTTPExpectationFailed", "compression").
 api_none(python, "aiohttp/web_urldispatcher.HTTPExpectationFailed", "content_length").
 api_none(python, "aiohttp/web_urldispatcher.HTTPExpectationFailed", "content_type").
+api_none(python, "aiohttp/web_urldispatcher.HTTPExpectationFailed", "cookies").
 api_none(python, "aiohttp/web_urldispatcher.HTTPExpectationFailed", "force_close").
 api_none(python, "aiohttp/web_urldispatcher.HTTPExpectationFailed", "headers").
 api_none(python, "aiohttp/web_urldispatcher.HTTPExpectationFailed", "keep_alive").
@@ -5221,6 +5412,7 @@ api_none(python, "aiohttp/web_urldispatcher.HTTPForbidden", "chunked").
 api_none(python, "aiohttp/web_urldispatcher.HTTPForbidden", "compression").
 api_none(python, "aiohttp/web_urldispatcher.HTTPForbidden", "content_length").
 api_none(python, "aiohttp/web_urldispatcher.HTTPForbidden", "content_type").
+api_none(python, "aiohttp/web_urldispatcher.HTTPForbidden", "cookies").
 api_none(python, "aiohttp/web_urldispatcher.HTTPForbidden", "force_close").
 api_none(python, "aiohttp/web_urldispatcher.HTTPForbidden", "headers").
 api_none(python, "aiohttp/web_urldispatcher.HTTPForbidden", "keep_alive").
@@ -5234,6 +5426,7 @@ api_none(python, "aiohttp/web_urldispatcher.HTTPMethodNotAllowed", "chunked").
 api_none(python, "aiohttp/web_urldispatcher.HTTPMethodNotAllowed", "compression").
 api_none(python, "aiohttp/web_urldispatcher.HTTPMethodNotAllowed", "content_length").
 api_none(python, "aiohttp/web_urldispatcher.HTTPMethodNotAllowed", "content_type").
+api_none(python, "aiohttp/web_urldispatcher.HTTPMethodNotAllowed", "cookies").
 api_none(python, "aiohttp/web_urldispatcher.HTTPMethodNotAllowed", "force_close").
 api_none(python, "aiohttp/web_urldispatcher.HTTPMethodNotAllowed", "headers").
 api_none(python, "aiohttp/web_urldispatcher.HTTPMethodNotAllowed", "keep_alive").
@@ -5247,6 +5440,7 @@ api_none(python, "aiohttp/web_urldispatcher.HTTPNotFound", "chunked").
 api_none(python, "aiohttp/web_urldispatcher.HTTPNotFound", "compression").
 api_none(python, "aiohttp/web_urldispatcher.HTTPNotFound", "content_length").
 api_none(python, "aiohttp/web_urldispatcher.HTTPNotFound", "content_type").
+api_none(python, "aiohttp/web_urldispatcher.HTTPNotFound", "cookies").
 api_none(python, "aiohttp/web_urldispatcher.HTTPNotFound", "force_close").
 api_none(python, "aiohttp/web_urldispatcher.HTTPNotFound", "headers").
 api_none(python, "aiohttp/web_urldispatcher.HTTPNotFound", "keep_alive").
@@ -5337,6 +5531,7 @@ api_none(python, "aiohttp/web_urldispatcher.Response", "chunked").
 api_none(python, "aiohttp/web_urldispatcher.Response", "compression").
 api_none(python, "aiohttp/web_urldispatcher.Response", "content_length").
 api_none(python, "aiohttp/web_urldispatcher.Response", "content_type").
+api_none(python, "aiohttp/web_urldispatcher.Response", "cookies").
 api_none(python, "aiohttp/web_urldispatcher.Response", "force_close").
 api_none(python, "aiohttp/web_urldispatcher.Response", "headers").
 api_none(python, "aiohttp/web_urldispatcher.Response", "keep_alive").
@@ -5355,6 +5550,7 @@ api_none(python, "aiohttp/web_urldispatcher.StreamResponse", "charset").
 api_none(python, "aiohttp/web_urldispatcher.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_urldispatcher.StreamResponse", "compression").
 api_none(python, "aiohttp/web_urldispatcher.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_urldispatcher.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_urldispatcher.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_urldispatcher.StreamResponse", "headers").
 api_none(python, "aiohttp/web_urldispatcher.StreamResponse", "keep_alive").
@@ -5430,6 +5626,7 @@ api_none(python, "aiohttp/web_ws.HTTPBadRequest", "chunked").
 api_none(python, "aiohttp/web_ws.HTTPBadRequest", "compression").
 api_none(python, "aiohttp/web_ws.HTTPBadRequest", "content_length").
 api_none(python, "aiohttp/web_ws.HTTPBadRequest", "content_type").
+api_none(python, "aiohttp/web_ws.HTTPBadRequest", "cookies").
 api_none(python, "aiohttp/web_ws.HTTPBadRequest", "force_close").
 api_none(python, "aiohttp/web_ws.HTTPBadRequest", "headers").
 api_none(python, "aiohttp/web_ws.HTTPBadRequest", "keep_alive").
@@ -5443,6 +5640,7 @@ api_none(python, "aiohttp/web_ws.HTTPException", "chunked").
 api_none(python, "aiohttp/web_ws.HTTPException", "compression").
 api_none(python, "aiohttp/web_ws.HTTPException", "content_length").
 api_none(python, "aiohttp/web_ws.HTTPException", "content_type").
+api_none(python, "aiohttp/web_ws.HTTPException", "cookies").
 api_none(python, "aiohttp/web_ws.HTTPException", "force_close").
 api_none(python, "aiohttp/web_ws.HTTPException", "headers").
 api_none(python, "aiohttp/web_ws.HTTPException", "keep_alive").
@@ -5455,6 +5653,7 @@ api_none(python, "aiohttp/web_ws.StreamResponse", "charset").
 api_none(python, "aiohttp/web_ws.StreamResponse", "chunked").
 api_none(python, "aiohttp/web_ws.StreamResponse", "compression").
 api_none(python, "aiohttp/web_ws.StreamResponse", "content_type").
+api_none(python, "aiohttp/web_ws.StreamResponse", "cookies").
 api_none(python, "aiohttp/web_ws.StreamResponse", "force_close").
 api_none(python, "aiohttp/web_ws.StreamResponse", "headers").
 api_none(python, "aiohttp/web_ws.StreamResponse", "keep_alive").
@@ -5471,6 +5670,7 @@ api_none(python, "aiohttp/web_ws.WebSocketResponse", "closed").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "compress").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "compression").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "content_type").
+api_none(python, "aiohttp/web_ws.WebSocketResponse", "cookies").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "exception").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "force_close").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "headers").
@@ -5481,6 +5681,8 @@ api_none(python, "aiohttp/web_ws.WebSocketResponse", "status").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "task").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "write").
 api_none(python, "aiohttp/web_ws.WebSocketResponse", "ws_protocol").
+api_none(python, "aiohttp/worker", "GunicornUVLoopWebWorker").
+api_none(python, "aiohttp/worker", "GunicornWebWorker").
 api_none(python, "aiohttp/worker.AccessLogger", "compile_format").
 api_none(python, "aiohttp/worker.AccessLogger", "enabled").
 api_none(python, "aiohttp/worker.Application", "cleanup_ctx").

@@ -6,7 +6,7 @@
 -- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
 -- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
 -- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
-pkg_derived(pypi, "fastapi", "0.168.0", "fastapi-0.168.0-py3-none-any.whl", 520, 244, 20261213).
+pkg_derived(pypi, "fastapi", "0.168.0", "fastapi-0.168.0-py3-none-any.whl", 520, 291, 20261213).
 pkg_module(pypi, "fastapi", "0.168.0", "fastapi").
 pkg_module(pypi, "fastapi", "0.168.0", "fastapi/applications").
 pkg_module(pypi, "fastapi", "0.168.0", "fastapi/background").
@@ -107,7 +107,6 @@ pkg_open_at(pypi, "fastapi", "0.168.0", "pydantic/fields", "FieldInfo", 4).
 pkg_open_at(pypi, "fastapi", "0.168.0", "starlette/_utils", "get_route_path", 2).
 pkg_open_at(pypi, "fastapi", "0.168.0", "starlette/_utils", "is_async_callable", 1).
 pkg_open_at(pypi, "fastapi", "0.168.0", "starlette/_utils.get_route_path", "endswith", 2).
-pkg_open_at(pypi, "fastapi", "0.168.0", "super", "__init__", 11).
 pkg_open_at(pypi, "fastapi", "0.168.0", "super", "add_route", 2).
 pkg_open_at(pypi, "fastapi", "0.168.0", "super", "add_task", 3).
 pkg_open_at(pypi, "fastapi", "0.168.0", "super", "add_websocket_route", 2).
@@ -228,7 +227,6 @@ pkg_via(pypi, "fastapi", "0.168.0", "fastapi/dependencies/utils.py:request_body_
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/dependencies/utils.py:request_params_to_args", 2).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/dependencies/utils.py:solve_dependencies", 2).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/encoders.py:jsonable_encoder", 15).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/exceptions.py:HTTPException.__init__", 13).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/exceptions.py:ResponseValidationError.__init__", 1).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/exceptions.py:ValidationException.__init__", 10).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/openapi/utils.py:_get_openapi_dependency_data", 1).
@@ -239,15 +237,6 @@ pkg_via(pypi, "fastapi", "0.168.0", "fastapi/openapi/utils.py:get_openapi", 2).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/openapi/utils.py:get_openapi_operation_metadata", 1).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/openapi/utils.py:get_openapi_operation_request_body", 1).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/openapi/utils.py:get_openapi_path", 3).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/param_functions.py:Form", 4).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/params.py:Body.__init__", 4).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/params.py:Cookie.__init__", 2).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/params.py:File.__init__", 3).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/params.py:Form.__init__", 4).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/params.py:Header.__init__", 2).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/params.py:Param.__init__", 4).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/params.py:Path.__init__", 3).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/params.py:Query.__init__", 3).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/routing.py:APIRoute.get_route_handler", 2).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/routing.py:APIRouter.__init__", 2).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/routing.py:APIRouter._match_low_priority", 2).
@@ -268,7 +257,6 @@ pkg_via(pypi, "fastapi", "0.168.0", "fastapi/routing.py:_wrap_gen_lifespan_conte
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/routing.py:get_request_handler", 2).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/routing.py:iter_route_contexts", 3).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/routing.py:request_response", 2).
-pkg_via(pypi, "fastapi", "0.168.0", "fastapi/security/oauth2.py:OAuth2PasswordRequestForm.__init__", 2).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/telemetry/_api.py:_get_request_telemetry", 2).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/telemetry/_api.py:_operation", 1).
 pkg_via(pypi, "fastapi", "0.168.0", "fastapi/telemetry/_api.py:_route_selected", 2).

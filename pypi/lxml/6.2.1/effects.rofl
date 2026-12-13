@@ -6,6 +6,7 @@
 api_effect(python, "lxml", "get_include", disk_meta).
 api_effect(python, "lxml/html", "open_http_urllib", net_request).
 api_none(python, "lxml/builder", "ElementMaker").
+api_none(python, "lxml/cssselect", "CSSSelector").
 api_none(python, "lxml/cssselect.LxmlHTMLTranslator", "xpath_contains_function").
 api_none(python, "lxml/cssselect.LxmlTranslator", "xpath_contains_function").
 api_none(python, "lxml/doctestcompare", "install").
@@ -182,10 +183,12 @@ api_none(python, "lxml/html/diff.fake_cython", "declare").
 api_none(python, "lxml/html/diff.href_token", "html").
 api_none(python, "lxml/html/diff.tag_token", "html").
 api_none(python, "lxml/html/diff.token", "html").
+api_none(python, "lxml/html/formfill", "DefaultErrorCreator").
 api_none(python, "lxml/html/formfill", "FormNotFound").
 api_none(python, "lxml/html/html5parser", "Element").
 api_none(python, "lxml/html/soupparser", "unescape").
 api_none(python, "lxml/isoschematron", "schematron_schema_valid").
+api_none(python, "lxml/isoschematron", "stylesheet_params").
 api_none(python, "lxml/isoschematron.Schematron", "schematron").
 api_none(python, "lxml/isoschematron.Schematron", "validation_report").
 api_none(python, "lxml/isoschematron.Schematron", "validator_xslt").

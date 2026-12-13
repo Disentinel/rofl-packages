@@ -342,6 +342,7 @@ api_none(python, "hatchling/builders/custom.BuilderInterface", "project_id").
 api_none(python, "hatchling/builders/custom.BuilderInterface", "raw_config").
 api_none(python, "hatchling/builders/custom.BuilderInterface", "root").
 api_none(python, "hatchling/builders/custom.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/custom.ProjectMetadata", "context").
 api_none(python, "hatchling/builders/custom.ProjectMetadata", "original_version").
 api_none(python, "hatchling/builders/custom.ProjectMetadata", "version").
 api_none(python, "hatchling/builders/hooks/custom", "BuildHookInterface").
@@ -393,6 +394,7 @@ api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface",
 api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "metadata").
 api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "root").
 api_none(python, "hatchling/builders/hooks/plugin/interface.BuildHookInterface", "target_name").
+api_none(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "context").
 api_none(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "original_version").
 api_none(python, "hatchling/builders/hooks/plugin/interface.ProjectMetadata", "version").
 api_none(python, "hatchling/builders/hooks/version", "BuildHookInterface").
@@ -552,6 +554,7 @@ api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "projec
 api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "raw_config").
 api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "root").
 api_none(python, "hatchling/builders/plugin/interface.BuilderInterface", "set_build_data_defaults").
+api_none(python, "hatchling/builders/plugin/interface.ProjectMetadata", "context").
 api_none(python, "hatchling/builders/plugin/interface.ProjectMetadata", "original_version").
 api_none(python, "hatchling/builders/plugin/interface.ProjectMetadata", "version").
 api_none(python, "hatchling/builders/sdist", "BuilderConfig").
@@ -725,6 +728,7 @@ api_none(python, "hatchling/cli/dep/core", "DistributionCache").
 api_none(python, "hatchling/cli/metadata", "metadata_command").
 api_none(python, "hatchling/cli/version", "version_command").
 api_none(python, "hatchling/metadata/core", "BuildMetadata").
+api_none(python, "hatchling/metadata/core", "Context").
 api_none(python, "hatchling/metadata/core", "CoreMetadata").
 api_none(python, "hatchling/metadata/core", "HatchMetadata").
 api_none(python, "hatchling/metadata/core", "HatchMetadataSettings").
@@ -762,6 +766,7 @@ api_none(python, "hatchling/metadata/core.MetadataHookInterface", "config").
 api_none(python, "hatchling/metadata/core.MetadataHookInterface", "get_known_classifiers").
 api_none(python, "hatchling/metadata/core.MetadataHookInterface", "root").
 api_none(python, "hatchling/metadata/core.MetadataHookInterface", "update").
+api_none(python, "hatchling/metadata/core.ProjectMetadata", "context").
 api_none(python, "hatchling/metadata/core.ProjectMetadata", "original_version").
 api_none(python, "hatchling/metadata/core.ProjectMetadata", "version").
 api_none(python, "hatchling/metadata/core.VersionSchemeInterface", "config").
@@ -794,6 +799,7 @@ api_none(python, "hatchling/metadata/spec", "construct_metadata_file_1_2").
 api_none(python, "hatchling/metadata/spec", "construct_metadata_file_2_1").
 api_none(python, "hatchling/metadata/spec", "get_core_metadata_constructors").
 api_none(python, "hatchling/metadata/spec", "split_import_name_annotation").
+api_none(python, "hatchling/metadata/spec.ProjectMetadata", "context").
 api_none(python, "hatchling/metadata/spec.ProjectMetadata", "original_version").
 api_none(python, "hatchling/metadata/spec.ProjectMetadata", "version").
 api_none(python, "hatchling/metadata/utils", "ProjectMetadata").
@@ -802,6 +808,7 @@ api_none(python, "hatchling/metadata/utils", "is_valid_project_name").
 api_none(python, "hatchling/metadata/utils", "normalize_project_name").
 api_none(python, "hatchling/metadata/utils", "resolve_metadata_fields").
 api_none(python, "hatchling/metadata/utils", "split_import_name_annotation").
+api_none(python, "hatchling/metadata/utils.ProjectMetadata", "context").
 api_none(python, "hatchling/metadata/utils.ProjectMetadata", "original_version").
 api_none(python, "hatchling/metadata/utils.ProjectMetadata", "version").
 api_none(python, "hatchling/plugin/exceptions", "UnknownPluginError").
@@ -846,7 +853,9 @@ api_none(python, "hatchling/plugin/utils.MetadataHookInterface", "get_known_clas
 api_none(python, "hatchling/plugin/utils.MetadataHookInterface", "root").
 api_none(python, "hatchling/plugin/utils.MetadataHookInterface", "update").
 api_none(python, "hatchling/utils/constants", "VersionEnvVars").
+api_none(python, "hatchling/utils/context", "Context").
 api_none(python, "hatchling/utils/context", "ContextFormatter").
+api_none(python, "hatchling/utils/context", "ContextStringFormatter").
 api_none(python, "hatchling/utils/context", "DefaultContextFormatter").
 api_none(python, "hatchling/utils/context.Context", "add_context").
 api_none(python, "hatchling/utils/context.Context", "apply_context").
