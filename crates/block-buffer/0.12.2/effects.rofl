@@ -1,0 +1,24 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of block-buffer 0.12.2 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "block_buffer::BlockBuffer", "drop").
+api_none(rust, "block_buffer::BlockBuffer", "size").
+api_none(rust, "block_buffer::BlockBuffer", "zeroize").
+api_none(rust, "block_buffer::Eager", "invariant").
+api_none(rust, "block_buffer::Error", "fmt").
+api_none(rust, "block_buffer::Lazy", "get_pos").
+api_none(rust, "block_buffer::Lazy", "invariant").
+api_none(rust, "block_buffer::Lazy", "set_pos").
+api_none(rust, "block_buffer::ReadBuffer", "clone").
+api_none(rust, "block_buffer::ReadBuffer", "default").
+api_none(rust, "block_buffer::ReadBuffer", "drop").
+api_none(rust, "block_buffer::ReadBuffer", "fmt").
+api_none(rust, "block_buffer::ReadBuffer", "get_pos").
+api_none(rust, "block_buffer::ReadBuffer", "read_cached").
+api_none(rust, "block_buffer::ReadBuffer", "remaining").
+api_none(rust, "block_buffer::ReadBuffer", "reset").
+api_none(rust, "block_buffer::ReadBuffer", "serialize").
+api_none(rust, "block_buffer::ReadBuffer", "size").
+api_none(rust, "block_buffer::ReadBuffer", "write_block").

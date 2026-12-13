@@ -1,0 +1,21 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "mio", "1.2.6", 4, 20261213).
+advisory(crates, "mio", "GHSA-pf3p-x6qj-6j7q", "moderate", "mio invalidly assumes the memory layout of std::net::SocketAddr").
+advisory_alias("GHSA-pf3p-x6qj-6j7q", "CVE-2020-35922").
+advisory_alias("GHSA-pf3p-x6qj-6j7q", "RUSTSEC-2020-0081").
+advisory_range("GHSA-pf3p-x6qj-6j7q", "mio", "0.7.0", "0.7.6").
+advisory(crates, "mio", "GHSA-r8w9-5wcg-vfj7", "high", "Mio's tokens for named pipes may be delivered after deregistration").
+advisory_alias("GHSA-r8w9-5wcg-vfj7", "CVE-2024-27308").
+advisory_alias("GHSA-r8w9-5wcg-vfj7", "RUSTSEC-2024-0019").
+advisory_range("GHSA-r8w9-5wcg-vfj7", "mio", "0.7.2", "0.8.11").
+advisory(crates, "mio", "RUSTSEC-2020-0081", "unrated", "`mio` invalidly assumes the memory layout of std::net::SocketAddr").
+advisory_alias("RUSTSEC-2020-0081", "CVE-2020-35922").
+advisory_alias("RUSTSEC-2020-0081", "GHSA-pf3p-x6qj-6j7q").
+advisory_range("RUSTSEC-2020-0081", "mio", "0.7.0", "0.7.6").
+advisory(crates, "mio", "RUSTSEC-2024-0019", "unrated", "Tokens for named pipes may be delivered after deregistration").
+advisory_alias("RUSTSEC-2024-0019", "CVE-2024-27308").
+advisory_alias("RUSTSEC-2024-0019", "GHSA-r8w9-5wcg-vfj7").
+advisory_range("RUSTSEC-2024-0019", "mio", "0.7.2", "0.8.11").

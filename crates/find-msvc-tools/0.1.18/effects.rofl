@@ -1,0 +1,15 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of find-msvc-tools 0.1.18 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "find_msvc_tools::Env", "as_ref").
+api_none(rust, "find_msvc_tools::Env", "deref").
+api_none(rust, "find_msvc_tools::Sdk", "include").
+api_none(rust, "find_msvc_tools::Sdk", "libs").
+api_none(rust, "find_msvc_tools::Sdk", "path").
+api_none(rust, "find_msvc_tools::Sdk", "sdk_version").
+api_none(rust, "find_msvc_tools::Tool", "env").
+api_none(rust, "find_msvc_tools::Tool", "is_clang_cl").
+api_none(rust, "find_msvc_tools::Tool", "path").
+api_none(rust, "find_msvc_tools::Tool", "to_command").

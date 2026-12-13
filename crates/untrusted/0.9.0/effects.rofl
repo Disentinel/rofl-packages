@@ -1,0 +1,22 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of untrusted 0.9.0 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "untrusted", "read_all_optional").
+api_none(rust, "untrusted::Input", "as_slice_less_safe").
+api_none(rust, "untrusted::Input", "fmt").
+api_none(rust, "untrusted::Input", "from").
+api_none(rust, "untrusted::Input", "is_empty").
+api_none(rust, "untrusted::Input", "len").
+api_none(rust, "untrusted::Input", "read_all").
+api_none(rust, "untrusted::Reader", "at_end").
+api_none(rust, "untrusted::Reader", "fmt").
+api_none(rust, "untrusted::Reader", "new").
+api_none(rust, "untrusted::Reader", "peek").
+api_none(rust, "untrusted::Reader", "read_byte").
+api_none(rust, "untrusted::Reader", "read_bytes").
+api_none(rust, "untrusted::Reader", "read_bytes_to_end").
+api_none(rust, "untrusted::Reader", "read_partial").
+api_none(rust, "untrusted::Reader", "skip").
+api_none(rust, "untrusted::Reader", "skip_to_end").

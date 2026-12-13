@@ -1,0 +1,18 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of bitflags 2.13.2 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "bitflags::Flag", "name").
+api_none(rust, "bitflags::Flag", "new").
+api_none(rust, "bitflags::Flag", "value").
+api_none(rust, "bitflags::Flags", "clear").
+api_none(rust, "bitflags::Flags", "empty").
+api_none(rust, "bitflags::Flags", "iter_defined_names").
+api_none(rust, "bitflags::iter::Iter", "__private_const_new").
+api_none(rust, "bitflags::iter::IterNames", "__private_const_new").
+api_none(rust, "bitflags::iter::IterNames", "remaining").
+api_none(rust, "bitflags::parser::ParseError", "empty_flag").
+api_none(rust, "bitflags::parser::ParseError", "fmt").
+api_none(rust, "bitflags::parser::ParseError", "invalid_hex_flag").
+api_none(rust, "bitflags::parser::ParseError", "invalid_named_flag").

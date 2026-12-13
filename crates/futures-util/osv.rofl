@@ -1,0 +1,21 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "futures-util", "0.3.34", 4, 20261213).
+advisory(crates, "futures-util", "GHSA-5r9g-j7jj-hw6c", "moderate", "Improper `Sync` implementation on `FuturesUnordered` in futures-utils can cause data corruption").
+advisory_alias("GHSA-5r9g-j7jj-hw6c", "CVE-2020-35908").
+advisory_alias("GHSA-5r9g-j7jj-hw6c", "RUSTSEC-2020-0062").
+advisory_range("GHSA-5r9g-j7jj-hw6c", "futures-util", "0.3.0", "0.3.2").
+advisory(crates, "futures-util", "GHSA-rh4w-94hh-9943", "moderate", "MutexGuard::map can cause a data race in safe code").
+advisory_alias("GHSA-rh4w-94hh-9943", "CVE-2020-35905").
+advisory_alias("GHSA-rh4w-94hh-9943", "RUSTSEC-2020-0059").
+advisory_range("GHSA-rh4w-94hh-9943", "futures-util", "0.3.2", "0.3.7").
+advisory(crates, "futures-util", "RUSTSEC-2020-0059", "unrated", "MutexGuard::map can cause a data race in safe code").
+advisory_alias("RUSTSEC-2020-0059", "CVE-2020-35905").
+advisory_alias("RUSTSEC-2020-0059", "GHSA-rh4w-94hh-9943").
+advisory_range("RUSTSEC-2020-0059", "futures-util", "0.3.2", "0.3.7").
+advisory(crates, "futures-util", "RUSTSEC-2020-0062", "unrated", "Improper `Sync` implementation on `FuturesUnordered` in futures-utils can cause data corruption").
+advisory_alias("RUSTSEC-2020-0062", "CVE-2020-35908").
+advisory_alias("RUSTSEC-2020-0062", "GHSA-5r9g-j7jj-hw6c").
+advisory_range("RUSTSEC-2020-0062", "futures-util", "0.3.0", "0.3.2").

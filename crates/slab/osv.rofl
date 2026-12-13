@@ -1,0 +1,13 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "slab", "0.4.12", 2, 20261213).
+advisory(crates, "slab", "GHSA-qx2v-8332-m4fv", "moderate", "slab allows out-of-bounds access in `get_disjoint_mut` due to incorrect bounds check").
+advisory_alias("GHSA-qx2v-8332-m4fv", "CVE-2025-55159").
+advisory_alias("GHSA-qx2v-8332-m4fv", "RUSTSEC-2025-0047").
+advisory_range("GHSA-qx2v-8332-m4fv", "slab", "0.4.10", "0.4.11").
+advisory(crates, "slab", "RUSTSEC-2025-0047", "unrated", "Out-of-bounds access in `get_disjoint_mut` due to incorrect bounds check").
+advisory_alias("RUSTSEC-2025-0047", "CVE-2025-55159").
+advisory_alias("RUSTSEC-2025-0047", "GHSA-qx2v-8332-m4fv").
+advisory_range("RUSTSEC-2025-0047", "slab", "0.4.10", "0.4.11").

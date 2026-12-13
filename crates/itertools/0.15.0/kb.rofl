@@ -1,0 +1,66 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read itertools 0.15.0:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "itertools", "0.15.0", "itertools", 635, 517, 20261213).
+pkg_depends(crates, "itertools", "0.15.0", "either").
+pkg_dep_as(crates, "itertools", "either", "either").
+pkg_derived_with(crates, "itertools", "0.15.0", "either/1.19.0/effects.rofl").
+pkg_open_at(crates, "itertools", "0.15.0", "?", "buffer_len", 2).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "by_ref", 2).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "collect", 1).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "collect_from_iter", 2).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "collect_from_iter_no_buf", 3).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "f", 12).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "filler", 4).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "fold", 1).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "for_each", 1).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "fuse", 2).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "generate", 4).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "into_iter", 1).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "kmerge_pred", 3).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "last", 2).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "left", 4).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "left_shift_push", 2).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "new_format", 1).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "next", 35).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "nth", 2).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "num_items", 6).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "peeking_next", 4).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "predicate", 2).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "rev", 1).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "right", 4).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "size_hint", 1).
+pkg_open_at(crates, "itertools", "0.15.0", "?", "skip", 1).
+pkg_open_at(crates, "itertools", "0.15.0", "Either", "Left", 3).
+pkg_open_at(crates, "itertools", "0.15.0", "Either", "Right", 3).
+pkg_open_at(crates, "itertools", "0.15.0", "either::Either", "Left", 3).
+pkg_open_at(crates, "itertools", "0.15.0", "either::Either", "Right", 3).
+pkg_via(crates, "itertools", "0.15.0", "itertools::Itertools::join", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::Itertools::next_tuple", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::Itertools::strip_prefix_by", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::Itertools::tree_reduce", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::Itertools::tree_reduce::inner", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::adaptors::multi_product::multi_cartesian_product", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::combinations::CombinationsGeneric::next", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::combinations::CombinationsGeneric::try_nth", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::combinations::array_combinations", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::combinations::combinations", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::combinations_with_replacement::array_combinations_with_replacement", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::combinations_with_replacement::combinations_with_replacement", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::duplicates_impl::duplicates_by_with_hasher", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::duplicates_impl::duplicates_with_hasher", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::exactly_one_err::ExactlyOneError::next", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::groupbylazy::ChunkBy::step", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::groupbylazy::GroupInner::step", 4).
+pkg_via(crates, "itertools", "0.15.0", "itertools::groupbylazy::IntoChunks::step", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::kmerge_impl::kmerge", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::kmerge_impl::kmerge_by", 3).
+pkg_via(crates, "itertools", "0.15.0", "itertools::merge_join::MergeBy::next", 2).
+pkg_via(crates, "itertools", "0.15.0", "itertools::powerset::powerset", 1).
+pkg_via(crates, "itertools", "0.15.0", "itertools::tuple_impl::TupleWindows::next", 2).

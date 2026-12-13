@@ -1,0 +1,121 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read generic-array 1.4.5:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "generic-array", "1.4.5", "generic_array", 149, 69, 20261213).
+pkg_depends(crates, "generic-array", "1.4.5", "arbitrary").
+pkg_depends(crates, "generic-array", "1.4.5", "as-slice").
+pkg_depends(crates, "generic-array", "1.4.5", "bitvec").
+pkg_depends(crates, "generic-array", "1.4.5", "bytecheck").
+pkg_depends(crates, "generic-array", "1.4.5", "bytemuck").
+pkg_depends(crates, "generic-array", "1.4.5", "const-default").
+pkg_depends(crates, "generic-array", "1.4.5", "faster-hex").
+pkg_depends(crates, "generic-array", "1.4.5", "generic-array").
+pkg_depends(crates, "generic-array", "1.4.5", "hybrid-array").
+pkg_depends(crates, "generic-array", "1.4.5", "rkyv").
+pkg_depends(crates, "generic-array", "1.4.5", "rustversion").
+pkg_depends(crates, "generic-array", "1.4.5", "serde_core").
+pkg_depends(crates, "generic-array", "1.4.5", "subtle").
+pkg_depends(crates, "generic-array", "1.4.5", "typenum").
+pkg_depends(crates, "generic-array", "1.4.5", "zeroize").
+pkg_dep_as(crates, "generic-array", "arbitrary", "arbitrary").
+pkg_dep_as(crates, "generic-array", "as-slice", "as_slice").
+pkg_dep_as(crates, "generic-array", "bitvec", "bitvec").
+pkg_dep_as(crates, "generic-array", "bytecheck", "bytecheck_0_8").
+pkg_dep_as(crates, "generic-array", "bytemuck", "bytemuck").
+pkg_dep_as(crates, "generic-array", "const-default", "const_default").
+pkg_dep_as(crates, "generic-array", "faster-hex", "faster_hex").
+pkg_dep_as(crates, "generic-array", "generic-array", "generic_array_0_14").
+pkg_dep_as(crates, "generic-array", "hybrid-array", "hybrid_array_0_4").
+pkg_dep_as(crates, "generic-array", "rkyv", "rkyv_0_8").
+pkg_dep_as(crates, "generic-array", "rustversion", "rustversion").
+pkg_dep_as(crates, "generic-array", "serde_core", "serde_core").
+pkg_dep_as(crates, "generic-array", "subtle", "subtle").
+pkg_dep_as(crates, "generic-array", "typenum", "typenum").
+pkg_dep_as(crates, "generic-array", "zeroize", "zeroize").
+pkg_derived_with(crates, "generic-array", "1.4.5", "generic-array/1.4.5/effects.rofl").
+pkg_derived_with(crates, "generic-array", "1.4.5", "rustversion/1.0.23/effects.rofl").
+pkg_derived_with(crates, "generic-array", "1.4.5", "serde_core/1.0.230/effects.rofl").
+pkg_derived_with(crates, "generic-array", "1.4.5", "typenum/1.20.1/effects.rofl").
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "add", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "arbitrary", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "arbitrary_take_rest", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "as_ptr", 4).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "cast", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "check_bytes", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "deserialize_tuple", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "drop", 2).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "from_raw_parts_mut", 2).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "generate", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "into_iter", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "inverted_zip", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "inverted_zip2", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "iter", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "serialize_element", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "serialize_tuple", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "try_size_hint", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "with_trace", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "?", "write", 9).
+pkg_open_at(crates, "generic-array", "1.4.5", "BitSlice", "from_slice", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "BitSlice", "from_slice_mut", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "BitSlice", "try_from_slice", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "BitSlice", "try_from_slice_mut", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "bitvec::slice::BitSlice", "from_slice", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "bitvec::slice::BitSlice", "from_slice_mut", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "bitvec::slice::BitSlice", "try_from_slice", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "bitvec::slice::BitSlice", "try_from_slice_mut", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "core::mem", "transmute", 13).
+pkg_open_at(crates, "generic-array", "1.4.5", "core::ptr", "addr_of!", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "core::ptr", "addr_of_mut!", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "mem", "transmute", 7).
+pkg_open_at(crates, "generic-array", "1.4.5", "ptr", "addr_of!", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "ptr", "addr_of_mut!", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "self", "as_mut_slice", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "self", "as_slice", 1).
+pkg_open_at(crates, "generic-array", "1.4.5", "self", "into_boxed_slice", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::GenericArray::generate", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::GenericArray::try_from_fallible_iter", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::GenericArray::try_from_iter", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::GenericArray::try_generate", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::GenericArray::zip", 7).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::compat::generic_array_0_14::GenericArray::as_0_14", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::compat::generic_array_0_14::GenericArray::as_0_14_mut", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::compat::generic_array_0_14::GenericArray::as_mut", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::compat::generic_array_0_14::GenericArray::as_ref", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::compat::hybrid_array_0_4::GenericArray::as_ha0_4", 2).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::compat::hybrid_array_0_4::GenericArray::as_ha0_4_mut", 2).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::compat::hybrid_array_0_4::GenericArray::as_mut", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::compat::hybrid_array_0_4::GenericArray::as_ref", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_arbitrary::GenericArray::arbitrary", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_arbitrary::GenericArray::try_size_hint", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_as_slice::GenericArray::as_mut_slice", 8).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_as_slice::GenericArray::as_slice", 10).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_rkyv_0_8::GenericArray::deserialize", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_rkyv_0_8::GenericArray::resolve", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_rkyv_0_8::GenericArray::serialize", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_rkyv_0_8::index_for_place_generic_array", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_serde::GenericArray::deserialize", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_serde::GenericArray::serialize", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_subtle::GenericArray::conditional_assign", 2).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_subtle::GenericArray::ct_eq", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::ext_impls::impl_zeroize::GenericArray::zeroize", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::functional::FunctionalSequence::map", 6).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::functional::FunctionalSequence::zip", 7).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::hex::generic_hex", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::impls::GenericArray::as_mut", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::impls::GenericArray::as_ref", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::impls::GenericArray::cmp", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::impls::GenericArray::hash", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::impls::GenericArray::partial_cmp", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::internal::IntrusiveArrayBuilder::extend", 2).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::internal::IntrusiveArrayBuilder::new_alt", 5).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::internal::IntrusiveArrayBuilder::try_extend", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::iter::GenericArrayIter::base_ptr", 2).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::iter::GenericArrayIter::next", 1).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::iter::GenericArrayIter::next_back", 2).
+pkg_via(crates, "generic-array", "1.4.5", "generic_array::sequence::GenericArray::swap_remove_unchecked", 1).

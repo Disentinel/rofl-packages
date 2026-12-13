@@ -1,0 +1,24 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of yoke 0.8.4 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "yoke::Yoke", "backing_cart").
+api_none(rust, "yoke::Yoke", "erase_arc_cart").
+api_none(rust, "yoke::Yoke", "erase_box_cart").
+api_none(rust, "yoke::Yoke", "erase_rc_cart").
+api_none(rust, "yoke::Yoke", "into_backing_cart").
+api_none(rust, "yoke::Yoke", "into_yokeable").
+api_none(rust, "yoke::Yoke", "new_always_owned").
+api_none(rust, "yoke::Yoke", "new_owned").
+api_none(rust, "yoke::Yoke", "replace_cart").
+api_none(rust, "yoke::Yoke", "try_into_yokeable").
+api_none(rust, "yoke::Yoke", "with_mut_return").
+api_none(rust, "yoke::Yoke", "wrap_cart_in_arc").
+api_none(rust, "yoke::Yoke", "wrap_cart_in_box").
+api_none(rust, "yoke::Yoke", "wrap_cart_in_either_a").
+api_none(rust, "yoke::Yoke", "wrap_cart_in_either_b").
+api_none(rust, "yoke::Yoke", "wrap_cart_in_option").
+api_none(rust, "yoke::Yoke", "wrap_cart_in_rc").
+api_none(rust, "yoke::cartable_ptr::CartableOptionPointer", "is_none").
+api_none(rust, "yoke::either::EitherCart", "deref").

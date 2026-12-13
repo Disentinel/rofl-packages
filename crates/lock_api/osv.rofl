@@ -1,0 +1,77 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "lock_api", "0.5.0", 6, 20261213).
+advisory(crates, "lock_api", "GHSA-5wg8-7c9q-794v", "moderate", "Data races in lock_api").
+advisory_alias("GHSA-5wg8-7c9q-794v", "CVE-2020-35910").
+advisory_alias("GHSA-5wg8-7c9q-794v", "CVE-2020-35911").
+advisory_alias("GHSA-5wg8-7c9q-794v", "CVE-2020-35912").
+advisory_alias("GHSA-5wg8-7c9q-794v", "CVE-2020-35913").
+advisory_alias("GHSA-5wg8-7c9q-794v", "CVE-2020-35914").
+advisory_alias("GHSA-5wg8-7c9q-794v", "GHSA-gmv4-vmx3-x9f3").
+advisory_alias("GHSA-5wg8-7c9q-794v", "GHSA-hj9h-wrgg-hgmx").
+advisory_alias("GHSA-5wg8-7c9q-794v", "GHSA-ppj3-7jw3-8vc4").
+advisory_alias("GHSA-5wg8-7c9q-794v", "GHSA-vh4p-6j7g-f4j9").
+advisory_alias("GHSA-5wg8-7c9q-794v", "RUSTSEC-2020-0070").
+advisory_range("GHSA-5wg8-7c9q-794v", "lock_api", "0", "0.4.2").
+advisory(crates, "lock_api", "GHSA-gmv4-vmx3-x9f3", "moderate", "Data races in lock_api").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "CVE-2020-35910").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "CVE-2020-35911").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "CVE-2020-35912").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "CVE-2020-35913").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "CVE-2020-35914").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "GHSA-5wg8-7c9q-794v").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "GHSA-hj9h-wrgg-hgmx").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "GHSA-ppj3-7jw3-8vc4").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "GHSA-vh4p-6j7g-f4j9").
+advisory_alias("GHSA-gmv4-vmx3-x9f3", "RUSTSEC-2020-0070").
+advisory_range("GHSA-gmv4-vmx3-x9f3", "lock_api", "0", "0.4.2").
+advisory(crates, "lock_api", "GHSA-hj9h-wrgg-hgmx", "moderate", "Data races in lock_api").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "CVE-2020-35910").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "CVE-2020-35911").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "CVE-2020-35912").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "CVE-2020-35913").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "CVE-2020-35914").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "GHSA-5wg8-7c9q-794v").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "GHSA-gmv4-vmx3-x9f3").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "GHSA-ppj3-7jw3-8vc4").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "GHSA-vh4p-6j7g-f4j9").
+advisory_alias("GHSA-hj9h-wrgg-hgmx", "RUSTSEC-2020-0070").
+advisory_range("GHSA-hj9h-wrgg-hgmx", "lock_api", "0", "0.4.2").
+advisory(crates, "lock_api", "GHSA-ppj3-7jw3-8vc4", "moderate", "Data races in lock_api").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "CVE-2020-35910").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "CVE-2020-35911").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "CVE-2020-35912").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "CVE-2020-35913").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "CVE-2020-35914").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "GHSA-5wg8-7c9q-794v").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "GHSA-gmv4-vmx3-x9f3").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "GHSA-hj9h-wrgg-hgmx").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "GHSA-vh4p-6j7g-f4j9").
+advisory_alias("GHSA-ppj3-7jw3-8vc4", "RUSTSEC-2020-0070").
+advisory_range("GHSA-ppj3-7jw3-8vc4", "lock_api", "0", "0.4.2").
+advisory(crates, "lock_api", "GHSA-vh4p-6j7g-f4j9", "moderate", "Data races in lock_api").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "CVE-2020-35910").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "CVE-2020-35911").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "CVE-2020-35912").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "CVE-2020-35913").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "CVE-2020-35914").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "GHSA-5wg8-7c9q-794v").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "GHSA-gmv4-vmx3-x9f3").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "GHSA-hj9h-wrgg-hgmx").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "GHSA-ppj3-7jw3-8vc4").
+advisory_alias("GHSA-vh4p-6j7g-f4j9", "RUSTSEC-2020-0070").
+advisory_range("GHSA-vh4p-6j7g-f4j9", "lock_api", "0", "0.4.2").
+advisory(crates, "lock_api", "RUSTSEC-2020-0070", "unrated", "Some lock_api lock guard objects can cause data races").
+advisory_alias("RUSTSEC-2020-0070", "CVE-2020-35910").
+advisory_alias("RUSTSEC-2020-0070", "CVE-2020-35911").
+advisory_alias("RUSTSEC-2020-0070", "CVE-2020-35912").
+advisory_alias("RUSTSEC-2020-0070", "CVE-2020-35913").
+advisory_alias("RUSTSEC-2020-0070", "CVE-2020-35914").
+advisory_alias("RUSTSEC-2020-0070", "GHSA-5wg8-7c9q-794v").
+advisory_alias("RUSTSEC-2020-0070", "GHSA-gmv4-vmx3-x9f3").
+advisory_alias("RUSTSEC-2020-0070", "GHSA-hj9h-wrgg-hgmx").
+advisory_alias("RUSTSEC-2020-0070", "GHSA-ppj3-7jw3-8vc4").
+advisory_alias("RUSTSEC-2020-0070", "GHSA-vh4p-6j7g-f4j9").
+advisory_range("RUSTSEC-2020-0070", "lock_api", "0.0.0-0", "0.4.2").

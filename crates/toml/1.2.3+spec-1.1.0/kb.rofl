@@ -1,0 +1,125 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read toml 1.2.3+spec-1.1.0:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "toml", "1.2.3+spec-1.1.0", "toml", 318, 163, 20261213).
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "anstream").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "anstyle").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "foldhash").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "indexmap").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "serde_core").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "serde_spanned").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "toml_datetime").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "toml_parser").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "toml_writer").
+pkg_depends(crates, "toml", "1.2.3+spec-1.1.0", "winnow").
+pkg_dep_as(crates, "toml", "anstream", "anstream").
+pkg_dep_as(crates, "toml", "anstyle", "anstyle").
+pkg_dep_as(crates, "toml", "foldhash", "foldhash").
+pkg_dep_as(crates, "toml", "indexmap", "indexmap").
+pkg_dep_as(crates, "toml", "serde_core", "serde_core").
+pkg_dep_as(crates, "toml", "serde_spanned", "serde_spanned").
+pkg_dep_as(crates, "toml", "toml_datetime", "toml_datetime").
+pkg_dep_as(crates, "toml", "toml_parser", "toml_parser").
+pkg_dep_as(crates, "toml", "toml_writer", "toml_writer").
+pkg_dep_as(crates, "toml", "winnow", "winnow").
+pkg_derived_with(crates, "toml", "1.2.3+spec-1.1.0", "foldhash/0.2.0/effects.rofl").
+pkg_derived_with(crates, "toml", "1.2.3+spec-1.1.0", "indexmap/2.15.0/effects.rofl").
+pkg_derived_with(crates, "toml", "1.2.3+spec-1.1.0", "serde_core/1.0.230/effects.rofl").
+pkg_derived_with(crates, "toml", "1.2.3+spec-1.1.0", "toml_datetime/1.1.3+spec-1.1.0/effects.rofl").
+pkg_derived_with(crates, "toml", "1.2.3+spec-1.1.0", "winnow/1.0.5/effects.rofl").
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "Borrowed", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "close_inline_table", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "custom", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "deserialize", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "deserialize_any", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "deserialize_map", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "into_deserializer", 3).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "keyval_sep", 3).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "make_owned", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "new", 3).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "newline", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "not", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "open_inline_table", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "serialize", 20).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "serialize_bool", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "serialize_entry", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "serialize_f64", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "serialize_i64", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "serialize_map", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "serialize_str", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "shift_remove", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "shift_remove_entry", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "space", 3).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "struct_", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "unsupported_none", 3).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "unsupported_type", 38).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "visit_borrowed_str", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "visit_enum", 3).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "visit_i128", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "visit_map", 6).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "visit_newtype_struct", 3).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "visit_u128", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "?", "with_style", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "DatetimeDeserializer", "new", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "IndexMap", "with_capacity_and_hasher", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "de::Deserialize", "deserialize", 4).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "de::Error", "invalid_length", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "de::Error", "invalid_type", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "indexmap::IndexMap", "with_capacity_and_hasher", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "serde_core::de::Deserialize", "deserialize", 4).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "serde_core::de::Error", "invalid_length", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "serde_core::de::Error", "invalid_type", 2).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "serde_spanned::de", "is_spanned", 1).
+pkg_open_at(crates, "toml", "1.2.3+spec-1.1.0", "toml_parser::Source", "new", 4).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::Deserializer::parse", 4).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::array::ArrayDeserializer::deserialize_any", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::table::TableDeserializer::deserialize_any", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::table::TableDeserializer::deserialize_enum", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::value::ValueDeserializer::deserialize_any", 5).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::value::ValueDeserializer::deserialize_enum", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::value::ValueDeserializer::deserialize_newtype_struct", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::value::ValueDeserializer::deserialize_option", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::value::ValueDeserializer::deserialize_struct", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::deserializer::value::ValueDeserializer::parse", 3).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::from_str", 4).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::parser::detable::DeTable::make_owned", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::parser::detable::DeTable::parse", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::parser::devalue::DeInteger::to_i64", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::parser::devalue::DeValue::make_owned", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::parser::devalue::DeValue::parse", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::parser::parse_document", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::de::parser::parse_value", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::macros::traverse", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::map::Map::mut_entries", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::map::Map::new", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::map::Map::remove_entry", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::document::Serializer::end", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::document::Serializer::serialize_seq", 4).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::document::array::SerializeDocumentTupleVariant::tuple", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::document::buffer::Buffer::child_table", 4).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::document::buffer::Buffer::ensure_body", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::document::buffer::Buffer::push", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::document::strategy::SerializationStrategy::from", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::to_string", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::value::ValueSerializer::serialize_seq", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::ser::value::array::SerializeValueArray::seq", 1).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::Value::deserialize", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::Value::deserialize_any", 4).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::Value::deserialize_enum", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::Value::deserialize_newtype_struct", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::Value::deserialize_option", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::Value::deserialize_struct", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::Value::serialize", 4).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::ValueVisitor::visit_bool", 3).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::ValueVisitor::visit_f64", 3).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::ValueVisitor::visit_i64", 3).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::ValueVisitor::visit_seq", 2).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::ValueVisitor::visit_some", 3).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::ValueVisitor::visit_string", 3).
+pkg_via(crates, "toml", "1.2.3+spec-1.1.0", "toml::value::ValueVisitor::visit_u64", 1).

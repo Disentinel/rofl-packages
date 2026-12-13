@@ -1,0 +1,14 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "rustix", "1.1.6", 2, 20261213).
+advisory(crates, "rustix", "GHSA-c827-hfw6-qwvm", "moderate", "rustix's `rustix::fs::Dir` iterator with the `linux_raw` backend can cause memory explosion").
+advisory_alias("GHSA-c827-hfw6-qwvm", "CVE-2024-43806").
+advisory_range("GHSA-c827-hfw6-qwvm", "rustix", "0.35.11", "0.35.15").
+advisory_range("GHSA-c827-hfw6-qwvm", "rustix", "0.36.0", "0.36.16").
+advisory_range("GHSA-c827-hfw6-qwvm", "rustix", "0.37.0", "0.37.25").
+advisory_range("GHSA-c827-hfw6-qwvm", "rustix", "0.38.0", "0.38.19").
+advisory(crates, "rustix", "RUSTSEC-2026-0486", "unrated", "xattr functions mark unwritten bytes as initialized when given a zero-length buffer").
+advisory_alias("RUSTSEC-2026-0486", "GHSA-jh2m-fhpj-3vr7").
+advisory_range("RUSTSEC-2026-0486", "rustix", "1.0.0", "1.1.6").

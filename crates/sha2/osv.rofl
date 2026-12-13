@@ -1,0 +1,20 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "sha2", "0.11.3", 3, 20261213).
+advisory(crates, "sha2", "GHSA-fc7x-2cmc-8j2g", "critical", "Incorrect hash in sha2").
+advisory_alias("GHSA-fc7x-2cmc-8j2g", "CVE-2021-45696").
+advisory_alias("GHSA-fc7x-2cmc-8j2g", "GHSA-xpww-g9jx-hp8r").
+advisory_alias("GHSA-fc7x-2cmc-8j2g", "RUSTSEC-2021-0100").
+advisory_range("GHSA-fc7x-2cmc-8j2g", "sha2", "0.9.7", "0.9.8").
+advisory(crates, "sha2", "GHSA-xpww-g9jx-hp8r", "high", "Miscomputed sha2 results when using AVX2 backend").
+advisory_alias("GHSA-xpww-g9jx-hp8r", "CVE-2021-45696").
+advisory_alias("GHSA-xpww-g9jx-hp8r", "GHSA-fc7x-2cmc-8j2g").
+advisory_alias("GHSA-xpww-g9jx-hp8r", "RUSTSEC-2021-0100").
+advisory_range("GHSA-xpww-g9jx-hp8r", "sha2", "0.9.7", "0.9.8").
+advisory(crates, "sha2", "RUSTSEC-2021-0100", "unrated", "Miscomputed results when using AVX2 backend").
+advisory_alias("RUSTSEC-2021-0100", "CVE-2021-45696").
+advisory_alias("RUSTSEC-2021-0100", "GHSA-fc7x-2cmc-8j2g").
+advisory_alias("RUSTSEC-2021-0100", "GHSA-xpww-g9jx-hp8r").
+advisory_range("RUSTSEC-2021-0100", "sha2", "0.9.7", "0.9.8").

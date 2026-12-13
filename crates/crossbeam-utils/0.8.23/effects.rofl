@@ -1,0 +1,53 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of crossbeam-utils 0.8.23 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "crossbeam_utils::Backoff", "default").
+api_none(rust, "crossbeam_utils::Backoff", "fmt").
+api_none(rust, "crossbeam_utils::Backoff", "is_completed").
+api_none(rust, "crossbeam_utils::Backoff", "new").
+api_none(rust, "crossbeam_utils::Backoff", "reset").
+api_none(rust, "crossbeam_utils::CachePadded", "deref").
+api_none(rust, "crossbeam_utils::CachePadded", "deref_mut").
+api_none(rust, "crossbeam_utils::CachePadded", "fmt").
+api_none(rust, "crossbeam_utils::CachePadded", "from").
+api_none(rust, "crossbeam_utils::CachePadded", "into_inner").
+api_none(rust, "crossbeam_utils::CachePadded", "new").
+api_none(rust, "crossbeam_utils::atomic::AtomicCell", "as_ptr").
+api_none(rust, "crossbeam_utils::atomic::AtomicCell", "default").
+api_none(rust, "crossbeam_utils::atomic::AtomicCell", "drop").
+api_none(rust, "crossbeam_utils::atomic::AtomicCell", "from").
+api_none(rust, "crossbeam_utils::atomic::AtomicCell", "into_inner").
+api_none(rust, "crossbeam_utils::atomic::AtomicCell", "is_lock_free").
+api_none(rust, "crossbeam_utils::atomic::AtomicCell", "new").
+api_none(rust, "crossbeam_utils::sync::Parker", "fmt").
+api_none(rust, "crossbeam_utils::sync::Parker", "from_raw").
+api_none(rust, "crossbeam_utils::sync::Parker", "into_raw").
+api_none(rust, "crossbeam_utils::sync::Parker", "unparker").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "default").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "fmt").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "from").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "get_mut").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "into_inner").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "is_poisoned").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "new").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "read").
+api_none(rust, "crossbeam_utils::sync::ShardedLock", "try_read").
+api_none(rust, "crossbeam_utils::sync::ShardedLockReadGuard", "deref").
+api_none(rust, "crossbeam_utils::sync::ShardedLockReadGuard", "fmt").
+api_none(rust, "crossbeam_utils::sync::ShardedLockWriteGuard", "deref").
+api_none(rust, "crossbeam_utils::sync::ShardedLockWriteGuard", "deref_mut").
+api_none(rust, "crossbeam_utils::sync::ShardedLockWriteGuard", "fmt").
+api_none(rust, "crossbeam_utils::sync::Unparker", "clone").
+api_none(rust, "crossbeam_utils::sync::Unparker", "fmt").
+api_none(rust, "crossbeam_utils::sync::Unparker", "from_raw").
+api_none(rust, "crossbeam_utils::sync::Unparker", "into_raw").
+api_none(rust, "crossbeam_utils::sync::WaitGroup", "clone").
+api_none(rust, "crossbeam_utils::sync::WaitGroup", "fmt").
+api_none(rust, "crossbeam_utils::thread::Scope", "builder").
+api_none(rust, "crossbeam_utils::thread::Scope", "fmt").
+api_none(rust, "crossbeam_utils::thread::ScopedJoinHandle", "fmt").
+api_none(rust, "crossbeam_utils::thread::ScopedJoinHandle", "thread").
+api_none(rust, "crossbeam_utils::thread::ScopedThreadBuilder", "name").
+api_none(rust, "crossbeam_utils::thread::ScopedThreadBuilder", "stack_size").

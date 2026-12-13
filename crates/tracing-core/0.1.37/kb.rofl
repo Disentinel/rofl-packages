@@ -1,0 +1,56 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read tracing-core 0.1.37:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "tracing-core", "0.1.37", "tracing_core", 290, 219, 20261213).
+pkg_depends(crates, "tracing-core", "0.1.37", "valuable").
+pkg_dep_as(crates, "tracing-core", "valuable", "valuable").
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "as_value", 1).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "clone_span", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "current_span", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "downcast_ref", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "drop", 1).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "drop_span", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "enabled", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "enter", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "event", 6).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "event_enabled", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "exit", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "finish", 8).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "is", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "is_null", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "new_span", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "not", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "record", 3).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "record_follows_from", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "register_callsite", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "try_close", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "?", "unknown", 2).
+pkg_open_at(crates, "tracing-core", "0.1.37", "AtomicU8", "new", 1).
+pkg_open_at(crates, "tracing-core", "0.1.37", "NonZeroU64", "new", 1).
+pkg_open_at(crates, "tracing-core", "0.1.37", "core::num::NonZeroU64", "new", 1).
+pkg_open_at(crates, "tracing-core", "0.1.37", "core::sync::atomic::AtomicU8", "new", 1).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::callsite::Callsites::rebuild_interest", 1).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::callsite::DefaultCallsite::register", 1).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::callsite::dispatchers::Dispatchers::rebuilder", 3).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::callsite::rebuild_callsite_interest", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::callsite::register_dispatch", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::dispatcher::Dispatch::new", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::field::Box::record", 1).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::field::Option::record", 1).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::field::Valuable::record", 1).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::field::ValueSet::record", 5).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::field::Wrapping::record", 1).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::span::Id::from_u64", 1).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::subscriber::Arc::downcast_raw", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::subscriber::Arc::drop_span", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::subscriber::Arc::enabled", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::subscriber::Box::downcast_raw", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::subscriber::Box::drop_span", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::subscriber::Box::enabled", 2).
+pkg_via(crates, "tracing-core", "0.1.37", "tracing_core::subscriber::Subscriber::downcast_ref", 2).

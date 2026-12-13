@@ -1,0 +1,236 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read syn 3.0.10:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "syn", "3.0.10", "syn", 268, 147, 20261213).
+pkg_depends(crates, "syn", "3.0.10", "proc-macro2").
+pkg_depends(crates, "syn", "3.0.10", "quote").
+pkg_depends(crates, "syn", "3.0.10", "unicode-ident").
+pkg_dep_as(crates, "syn", "proc-macro2", "proc_macro2").
+pkg_dep_as(crates, "syn", "quote", "quote").
+pkg_dep_as(crates, "syn", "unicode-ident", "unicode_ident").
+pkg_derived_with(crates, "syn", "3.0.10", "proc-macro2/1.0.107/effects.rofl").
+pkg_derived_with(crates, "syn", "3.0.10", "quote/1.0.47/effects.rofl").
+pkg_derived_with(crates, "syn", "3.0.10", "unicode-ident/1.0.27/effects.rofl").
+pkg_open_at(crates, "syn", "3.0.10", "", "Token!", 23).
+pkg_open_at(crates, "syn", "3.0.10", "", "braced!", 2).
+pkg_open_at(crates, "syn", "3.0.10", "", "bracketed!", 1).
+pkg_open_at(crates, "syn", "3.0.10", "", "parenthesized!", 1).
+pkg_open_at(crates, "syn", "3.0.10", "?", "append_all", 27).
+pkg_open_at(crates, "syn", "3.0.10", "?", "as_char", 2).
+pkg_open_at(crates, "syn", "3.0.10", "?", "delim_span", 2).
+pkg_open_at(crates, "syn", "3.0.10", "?", "delimiter", 2).
+pkg_open_at(crates, "syn", "3.0.10", "?", "into", 1).
+pkg_open_at(crates, "syn", "3.0.10", "?", "into_token_stream", 2).
+pkg_open_at(crates, "syn", "3.0.10", "?", "parse_args_with", 1).
+pkg_open_at(crates, "syn", "3.0.10", "?", "peek", 2).
+pkg_open_at(crates, "syn", "3.0.10", "?", "print_expr", 1).
+pkg_open_at(crates, "syn", "3.0.10", "?", "punct", 2).
+pkg_open_at(crates, "syn", "3.0.10", "?", "spacing", 1).
+pkg_open_at(crates, "syn", "3.0.10", "?", "span", 4).
+pkg_open_at(crates, "syn", "3.0.10", "?", "span_close", 1).
+pkg_open_at(crates, "syn", "3.0.10", "?", "surround", 7).
+pkg_open_at(crates, "syn", "3.0.10", "?", "to_tokens", 35).
+pkg_open_at(crates, "syn", "3.0.10", "Generics", "default", 3).
+pkg_open_at(crates, "syn", "3.0.10", "Ident", "new", 1).
+pkg_open_at(crates, "syn", "3.0.10", "Ident", "new_raw", 1).
+pkg_open_at(crates, "syn", "3.0.10", "Pat", "parse_multi_with_leading_vert_and_guard", 1).
+pkg_open_at(crates, "syn", "3.0.10", "Punct", "new_spanned", 1).
+pkg_open_at(crates, "syn", "3.0.10", "proc_macro2::Ident", "new", 1).
+pkg_open_at(crates, "syn", "3.0.10", "proc_macro2::Ident", "new_raw", 1).
+pkg_open_at(crates, "syn", "3.0.10", "proc_macro2::Punct", "new_spanned", 1).
+pkg_open_at(crates, "syn", "3.0.10", "proc_macro2::TokenStream", "from", 1).
+pkg_open_at(crates, "syn", "3.0.10", "proc_macro2::TokenStream", "from_str", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::attr::Attribute::parse_args_with", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::attr::parsing::Meta::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::attr::parsing::MetaList::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::attr::parsing::MetaNameValue::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::attr::parsing::parse_inner", 3).
+pkg_via(crates, "syn", "3.0.10", "syn::attr::parsing::single_parse_inner", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::attr::parsing::single_parse_outer", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::Cursor::group", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::Cursor::ident", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::Cursor::ignore_none", 5).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::Cursor::lifetime", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::Cursor::prev_span", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::Cursor::scope_delimiter", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::Cursor::span", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::TokenBuffer::new2", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::TokenBuffer::recursive_new", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::buffer::open_span_of_group", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::classify::expr_trailing_brace", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::data::parsing::FieldsNamed::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::data::parsing::FieldsUnnamed::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::data::parsing::Variant::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::derive::parsing::DeriveInput::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::derive::parsing::data_struct", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::error::Error::new_range::new_range", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::error::Error::new_spanned::new_spanned", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::error::Error::to_compile_error", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::error::ErrorMessage::to_compile_error", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::error::new_at", 3).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::Expr::parse_with_earlier_boundary_rule", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::Arm::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::Expr::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprArray::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprBlock::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprBreak::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprClosure::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprConst::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprContinue::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprForLoop::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprIf::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprLet::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprLoop::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprMatch::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprParen::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprPath::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprRawAddr::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprReference::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprRepeat::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprReturn::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprStruct::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprUnary::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprUnsafe::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprWhile::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ExprYield::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::FieldValue::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::Index::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::Label::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::Member::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::Option::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::RangeLimits::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::ambiguous_expr", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::parsing::parse_with_earlier_boundary_rule", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::printing::outer_attrs_to_tokens", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::printing::print_expr", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::expr::printing::print_subexpression", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::BoundLifetimes::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::CapturedParam::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::ConstParam::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::GenericParam::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::Generics::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::LifetimeParam::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::Option::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::PreciseCapture::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::TraitBound::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::TypeParam::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::TypeParamBound::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::WhereClause::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::parsing::WherePredicate::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::generics::printing::TypeGenerics::to_tokens", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ident::Ident::from", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ident::parsing::Ident::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::FlexibleItemType::parse_optional_bounds", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::FlexibleItemType::parse_optional_definition", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::FnArg::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ForeignItem::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ForeignItemFn::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ForeignItemMacro::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ImplItem::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ImplItemConst::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ImplItemFn::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ImplItemMacro::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ImplItemType::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::Item::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemConst::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemEnum::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemExternCrate::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemFn::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemForeignMod::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemImpl::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemMacro::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemMod::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemStruct::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemTrait::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemTraitAlias::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemUnion::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::ItemUse::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::Receiver::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::Signature::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::StaticMutability::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::TraitItem::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::TraitItemConst::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::TraitItemFn::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::TraitItemMacro::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::TraitItemType::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::UseTree::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::parse_fn_arg_or_variadic", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::parse_item_use", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::parse_rest_of_fn", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::parse_rest_of_item", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::parse_rest_of_trait_alias", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::item::parsing::parse_signature", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lifetime::Lifetime::parse_any", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lifetime::parsing::Lifetime::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lifetime::printing::Lifetime::to_tokens", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::Lit::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::LitBool::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::LitByte::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::LitByteStr::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::LitCStr::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::LitChar::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::LitFloat::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::LitInt::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lit::parsing::LitStr::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::lookahead::Lookahead1::error", 6).
+pkg_via(crates, "syn", "3.0.10", "syn::mac::parsing::Macro::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::meta::parse_nested_meta", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::meta::parser", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::op::parsing::BinOp::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::op::parsing::UnOp::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::F::parse2", 3).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::Group::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::Literal::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::Option::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::ParseBuffer::error", 2).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::ParseBuffer::peek", 8).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::ParseBuffer::peek2", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::ParseBuffer::peek2::peek2", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::ParseBuffer::peek3::peek3", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::Parser::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::Parser::parse_str", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::Punct::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::TokenTree::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse::span_of_unexpected_ignoring_nones", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::parse_str", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::pat::parsing::PatType::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::path::parsing::AngleBracketedGenericArguments::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::path::parsing::GenericArgument::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::path::parsing::ParenthesizedGenericArguments::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::path::parsing::Path::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::path::parsing::PathSegment::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::path::printing::print_path", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::print::TokensOrDefault::to_tokens", 6).
+pkg_via(crates, "syn", "3.0.10", "syn::punctuated::Punctuated::parse_separated_nonempty_with", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::punctuated::printing::Punctuated::to_tokens", 3).
+pkg_via(crates, "syn", "3.0.10", "syn::restriction::parsing::Visibility::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::span::Span::into_spans", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::stmt::parsing::Block::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::stmt::parsing::Stmt::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::stmt::parsing::parse_stmt", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::stmt::printing::Local::to_tokens", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::stmt::printing::StmtMacro::to_tokens", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::token::Underscore::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::token::printing::delim", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::NamedArg::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::Option::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::PointerMutability::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::ReturnType::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::Type::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeArray::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeFnPtr::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeGroup::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeImplTrait::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeParen::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypePath::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeReference::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeSlice::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeTraitObject::parse", 3).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::TypeTuple::parse", 1).
+pkg_via(crates, "syn", "3.0.10", "syn::ty::parsing::ambig_ty", 2).

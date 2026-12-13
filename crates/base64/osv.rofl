@@ -1,0 +1,13 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "base64", "0.23.1", 2, 20261213).
+advisory(crates, "base64", "GHSA-x67x-vg9m-65c3", "critical", "Integer overflow in base64").
+advisory_alias("GHSA-x67x-vg9m-65c3", "CVE-2017-1000430").
+advisory_alias("GHSA-x67x-vg9m-65c3", "RUSTSEC-2017-0004").
+advisory_range("GHSA-x67x-vg9m-65c3", "base64", "0", "0.5.2").
+advisory(crates, "base64", "RUSTSEC-2017-0004", "unrated", "Integer overflow leads to heap-based buffer overflow in encode_config_buf").
+advisory_alias("RUSTSEC-2017-0004", "CVE-2017-1000430").
+advisory_alias("RUSTSEC-2017-0004", "GHSA-x67x-vg9m-65c3").
+advisory_range("RUSTSEC-2017-0004", "base64", "0.0.0-0", "0.5.2").

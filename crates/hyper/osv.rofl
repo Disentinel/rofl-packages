@@ -1,0 +1,65 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "hyper", "1.13.1", 14, 20261213).
+advisory(crates, "hyper", "GHSA-5h46-h7hh-c6x9", "moderate", "Integer Overflow in Chunked Transfer-Encoding").
+advisory_alias("GHSA-5h46-h7hh-c6x9", "CVE-2021-32714").
+advisory_alias("GHSA-5h46-h7hh-c6x9", "RUSTSEC-2021-0079").
+advisory_range("GHSA-5h46-h7hh-c6x9", "hyper", "0", "0.14.10").
+advisory(crates, "hyper", "GHSA-6hfq-h8hq-87mf", "moderate", "HTTP Request Smuggling in hyper").
+advisory_alias("GHSA-6hfq-h8hq-87mf", "CVE-2021-21299").
+advisory_alias("GHSA-6hfq-h8hq-87mf", "RUSTSEC-2021-0020").
+advisory_range("GHSA-6hfq-h8hq-87mf", "hyper", "0.14.0", "0.14.3").
+advisory_range("GHSA-6hfq-h8hq-87mf", "hyper", "0.13.0", "0.13.10").
+advisory_range("GHSA-6hfq-h8hq-87mf", "hyper", "0.12.0", "0.12.36").
+advisory(crates, "hyper", "GHSA-9xjr-m6f3-v5wm", "moderate", "HTTPS MitM vulnerability due to lack of hostname verification").
+advisory_alias("GHSA-9xjr-m6f3-v5wm", "CVE-2016-10932").
+advisory_alias("GHSA-9xjr-m6f3-v5wm", "RUSTSEC-2016-0002").
+advisory_range("GHSA-9xjr-m6f3-v5wm", "hyper", "0", "0.9.4").
+advisory(crates, "hyper", "GHSA-f3pg-qwvg-p99c", "low", "Lenient Parsing of Content-Length Header When Prefixed with Plus Sign").
+advisory_alias("GHSA-f3pg-qwvg-p99c", "CVE-2021-32715").
+advisory_alias("GHSA-f3pg-qwvg-p99c", "RUSTSEC-2021-0078").
+advisory_range("GHSA-f3pg-qwvg-p99c", "hyper", "0", "0.14.10").
+advisory(crates, "hyper", "GHSA-f67m-9j94-qv9j", "high", "Parser creates invalid uninitialized value").
+advisory_alias("GHSA-f67m-9j94-qv9j", "RUSTSEC-2022-0022").
+advisory_range("GHSA-f67m-9j94-qv9j", "hyper", "0", "0.14.12").
+advisory(crates, "hyper", "GHSA-h3qr-rq2j-74w4", "critical", "HTTP Request Smuggling in hyper").
+advisory_alias("GHSA-h3qr-rq2j-74w4", "CVE-2020-35863").
+advisory_alias("GHSA-h3qr-rq2j-74w4", "RUSTSEC-2020-0008").
+advisory_range("GHSA-h3qr-rq2j-74w4", "hyper", "0.11.0", "0.12.34").
+advisory(crates, "hyper", "GHSA-q89x-f52w-6hj2", "moderate", "Headers containing newline characters can split messages in hyper").
+advisory_alias("GHSA-q89x-f52w-6hj2", "CVE-2017-18587").
+advisory_alias("GHSA-q89x-f52w-6hj2", "RUSTSEC-2017-0002").
+advisory_range("GHSA-q89x-f52w-6hj2", "hyper", "0.10.0", "0.10.2").
+advisory_range("GHSA-q89x-f52w-6hj2", "hyper", "0", "0.9.18").
+advisory(crates, "hyper", "RUSTSEC-2016-0002", "unrated", "HTTPS MitM vulnerability due to lack of hostname verification").
+advisory_alias("RUSTSEC-2016-0002", "CVE-2016-10932").
+advisory_alias("RUSTSEC-2016-0002", "GHSA-9xjr-m6f3-v5wm").
+advisory_range("RUSTSEC-2016-0002", "hyper", "0.0.0-0", "0.9.4").
+advisory(crates, "hyper", "RUSTSEC-2017-0002", "unrated", "headers containing newline characters can split messages").
+advisory_alias("RUSTSEC-2017-0002", "CVE-2017-18587").
+advisory_alias("RUSTSEC-2017-0002", "GHSA-q89x-f52w-6hj2").
+advisory_range("RUSTSEC-2017-0002", "hyper", "0.0.0-0", "0.9.18").
+advisory_range("RUSTSEC-2017-0002", "hyper", "0.10.0", "0.10.2").
+advisory(crates, "hyper", "RUSTSEC-2020-0008", "unrated", "Flaw in hyper allows request smuggling by sending a body in GET requests").
+advisory_alias("RUSTSEC-2020-0008", "CVE-2020-35863").
+advisory_alias("RUSTSEC-2020-0008", "GHSA-h3qr-rq2j-74w4").
+advisory_range("RUSTSEC-2020-0008", "hyper", "0.11.0", "0.12.34").
+advisory(crates, "hyper", "RUSTSEC-2021-0020", "unrated", "Multiple Transfer-Encoding headers misinterprets request payload").
+advisory_alias("RUSTSEC-2021-0020", "CVE-2021-21299").
+advisory_alias("RUSTSEC-2021-0020", "GHSA-6hfq-h8hq-87mf").
+advisory_range("RUSTSEC-2021-0020", "hyper", "0.12.0", "0.12.36").
+advisory_range("RUSTSEC-2021-0020", "hyper", "0.13.0-0", "0.13.10").
+advisory_range("RUSTSEC-2021-0020", "hyper", "0.14.0-0", "0.14.3").
+advisory(crates, "hyper", "RUSTSEC-2021-0078", "unrated", "Lenient `hyper` header parsing of `Content-Length` could allow request smuggling").
+advisory_alias("RUSTSEC-2021-0078", "CVE-2021-32715").
+advisory_alias("RUSTSEC-2021-0078", "GHSA-f3pg-qwvg-p99c").
+advisory_range("RUSTSEC-2021-0078", "hyper", "0.0.0-0", "0.14.10").
+advisory(crates, "hyper", "RUSTSEC-2021-0079", "unrated", "Integer overflow in `hyper`'s parsing of the `Transfer-Encoding` header leads to data loss").
+advisory_alias("RUSTSEC-2021-0079", "CVE-2021-32714").
+advisory_alias("RUSTSEC-2021-0079", "GHSA-5h46-h7hh-c6x9").
+advisory_range("RUSTSEC-2021-0079", "hyper", "0.0.0-0", "0.14.10").
+advisory(crates, "hyper", "RUSTSEC-2022-0022", "unrated", "Parser creates invalid uninitialized value").
+advisory_alias("RUSTSEC-2022-0022", "GHSA-f67m-9j94-qv9j").
+advisory_range("RUSTSEC-2022-0022", "hyper", "0.0.0-0", "0.14.12").

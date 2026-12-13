@@ -1,0 +1,219 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read serde_json 1.0.157:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "serde_json", "1.0.157", "serde_json", 639, 310, 20261213).
+pkg_depends(crates, "serde_json", "1.0.157", "foldhash").
+pkg_depends(crates, "serde_json", "1.0.157", "indexmap").
+pkg_depends(crates, "serde_json", "1.0.157", "itoa").
+pkg_depends(crates, "serde_json", "1.0.157", "memchr").
+pkg_depends(crates, "serde_json", "1.0.157", "serde").
+pkg_depends(crates, "serde_json", "1.0.157", "serde_core").
+pkg_depends(crates, "serde_json", "1.0.157", "zmij").
+pkg_dep_as(crates, "serde_json", "foldhash", "foldhash").
+pkg_dep_as(crates, "serde_json", "indexmap", "indexmap").
+pkg_dep_as(crates, "serde_json", "itoa", "itoa").
+pkg_dep_as(crates, "serde_json", "memchr", "memchr").
+pkg_dep_as(crates, "serde_json", "serde", "serde").
+pkg_dep_as(crates, "serde_json", "serde_core", "serde_core").
+pkg_dep_as(crates, "serde_json", "zmij", "zmij").
+pkg_derived_with(crates, "serde_json", "1.0.157", "foldhash/0.2.0/effects.rofl").
+pkg_derived_with(crates, "serde_json", "1.0.157", "indexmap/2.15.0/effects.rofl").
+pkg_derived_with(crates, "serde_json", "1.0.157", "itoa/1.0.19/effects.rofl").
+pkg_derived_with(crates, "serde_json", "1.0.157", "memchr/2.8.4/effects.rofl").
+pkg_derived_with(crates, "serde_json", "1.0.157", "serde/1.0.230/effects.rofl").
+pkg_derived_with(crates, "serde_json", "1.0.157", "serde_core/1.0.230/effects.rofl").
+pkg_derived_with(crates, "serde_json", "1.0.157", "zmij/1.0.23/effects.rofl").
+pkg_open_at(crates, "serde_json", "1.0.157", "", "tri!", 72).
+pkg_open_at(crates, "serde_json", "1.0.157", "", "write!", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "any", 8).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "as_bytes", 12).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "begin_array", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "begin_array_value", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "begin_object", 8).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "begin_object_key", 7).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "begin_object_value", 7).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "deserialize", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "deserialize_any", 6).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "deserialize_map", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "deserialize_newtype_struct", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "drop", 5).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "end_array", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "end_array_value", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "end_object", 5).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "end_object_value", 4).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "format", 14).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "format_finite", 8).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "index_into", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "index_or_insert", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "into", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "io", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "next", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "not", 7).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "parse_str", 4).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "parse_str_raw", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize", 18).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_bool", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_entry", 5).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_f64", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_field", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_i64", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_map", 5).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_str", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_struct", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_u64", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "serialize_unit", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "set_failed", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "shift_remove", 4).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "shift_remove_entry", 4).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "sort_unstable_keys", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "swap_remove_entry", 4).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "syntax", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "visit_borrowed_bytes", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "visit_bytes", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "visit_enum", 7).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "visit_map", 14).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "visit_newtype_struct", 4).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "visit_str", 4).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "visit_string", 6).
+pkg_open_at(crates, "serde_json", "1.0.157", "?", "visit_unit", 15).
+pkg_open_at(crates, "serde_json", "1.0.157", "IndexMap", "with_capacity_and_hasher", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "de::Deserialize", "deserialize", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "i64", "try_from", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "indexmap::IndexMap", "with_capacity_and_hasher", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "memchr", "memrchr", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "ser::SerializeMap", "end", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "ser::SerializeMap", "serialize_entry", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "ser::SerializeSeq", "end", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "ser::SerializeSeq", "serialize_element", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "ser::SerializeStruct", "serialize_field", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::de::Deserialize", "deserialize", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::de::Error", "invalid_length", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::de::Error", "invalid_type", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::de::Error", "invalid_value", 3).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::ser::SerializeMap", "end", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::ser::SerializeMap", "serialize_entry", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::ser::SerializeSeq", "end", 1).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::ser::SerializeSeq", "serialize_element", 2).
+pkg_open_at(crates, "serde_json", "1.0.157", "serde::ser::SerializeStruct", "serialize_field", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_any", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_bool", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_byte_buf", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_bytes", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_char", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_enum", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_identifier", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_ignored_any", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_map", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_newtype_struct", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_option", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_raw_value", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_seq", 7).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_str", 7).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_string", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_struct", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_tuple", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_tuple_struct", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_unit", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::deserialize_unit_struct", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::eat_char", 20).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::end_map", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::end_seq", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::ignore_value", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::parse_any_number", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::parse_any_signed_number", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::parse_ident", 8).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::parse_whitespace", 24).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::peek_error", 20).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::Deserializer::peek_invalid_type", 14).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::ParserNumber::visit", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::StreamDeserializer::peek_end_of_value", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::from_str", 7).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::de::from_trait", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::map::Map::get", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::map::Map::get_mut", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::map::Map::sort_keys", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::map::Map::swap_remove_entry", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::map::Map::with_capacity", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::map::OccupiedEntry::get_mut", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::map::OccupiedEntry::swap_remove_entry", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::number::Number::from_f32", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::number::Number::from_f64", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::number::Number::serialize", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::raw::RawValue::from_already_validated_owned", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::raw::RawValue::from_owned", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::raw::RawValue::to_owned", 9).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::raw::ReferenceFromString::visit_borrowed_str", 10).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::IoRead::parse_str_bytes", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::SliceRead::ignore_str", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::SliceRead::parse_str_bytes", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::SliceRead::parse_str_raw", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::SliceRead::peek_position", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::SliceRead::position", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::SliceRead::position_of_index", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::SliceRead::skip_to_escape", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::ignore_escape", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::read::next_or_eof", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Adapter::write_str", 5).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_byte_array", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_f32", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_f64", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_i128", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_i16", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_i32", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_i64", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_i8", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_u128", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_u16", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_u32", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_u64", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Formatter::write_u8", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::PrettyFormatter::begin_array_value", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::PrettyFormatter::end_array", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Serializer::serialize_map", 4).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Serializer::serialize_seq", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::Serializer::serialize_str", 10).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::format_escaped_str", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::indent", 4).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::to_string", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::to_vec", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::to_vec_pretty", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::to_writer", 4).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::ser::to_writer_pretty", 4).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::Value::get", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::Value::get_mut", 9).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Map::deserialize_any", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Map::deserialize_enum", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::deserialize_any", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::deserialize_byte_buf", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::deserialize_bytes", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::deserialize_enum", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::deserialize_seq", 4).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::deserialize_str", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::deserialize_string", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::deserialize_unit", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::invalid_type", 18).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::Value::unexpected", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::ValueVisitor::visit_bool", 8).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::ValueVisitor::visit_seq", 6).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::ValueVisitor::visit_some", 4).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::visit_array", 8).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::de::visit_array_ref", 8).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::from::Value::from", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::index::String::index_into", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::index::String::index_into_mut", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::index::Value::index", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::index::str::index_into", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::index::str::index_into_mut", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::index::usize::index_into", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::index::usize::index_into_mut", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::ser::Serializer::serialize_i64", 3).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::ser::Serializer::serialize_map", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::ser::Serializer::serialize_str", 1).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::ser::Value::serialize", 2).
+pkg_via(crates, "serde_json", "1.0.157", "serde_json::value::to_value", 1).

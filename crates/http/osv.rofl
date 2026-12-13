@@ -1,0 +1,25 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "http", "1.6.0", 4, 20261213).
+advisory(crates, "http", "GHSA-6rhx-hqxm-8p36", "critical", "Double free in http").
+advisory_alias("GHSA-6rhx-hqxm-8p36", "CVE-2019-25009").
+advisory_alias("GHSA-6rhx-hqxm-8p36", "RUSTSEC-2019-0034").
+advisory_range("GHSA-6rhx-hqxm-8p36", "http", "0", "0.1.20").
+advisory(crates, "http", "GHSA-x7vr-c387-8w57", "high", "Integer Overflow/Infinite Loop in the http crate").
+advisory_alias("GHSA-x7vr-c387-8w57", "CVE-2019-25008").
+advisory_alias("GHSA-x7vr-c387-8w57", "CVE-2020-25574").
+advisory_alias("GHSA-x7vr-c387-8w57", "GHSA-xvc9-xwgj-4cq9").
+advisory_alias("GHSA-x7vr-c387-8w57", "RUSTSEC-2019-0033").
+advisory_range("GHSA-x7vr-c387-8w57", "http", "0", "0.1.20").
+advisory(crates, "http", "RUSTSEC-2019-0033", "unrated", "Integer Overflow in HeaderMap::reserve() can cause Denial of Service").
+advisory_alias("RUSTSEC-2019-0033", "CVE-2019-25008").
+advisory_alias("RUSTSEC-2019-0033", "CVE-2020-25574").
+advisory_alias("RUSTSEC-2019-0033", "GHSA-x7vr-c387-8w57").
+advisory_alias("RUSTSEC-2019-0033", "GHSA-xvc9-xwgj-4cq9").
+advisory_range("RUSTSEC-2019-0033", "http", "0.0.0-0", "0.1.20").
+advisory(crates, "http", "RUSTSEC-2019-0034", "unrated", "HeaderMap::Drain API is unsound").
+advisory_alias("RUSTSEC-2019-0034", "CVE-2019-25009").
+advisory_alias("RUSTSEC-2019-0034", "GHSA-6rhx-hqxm-8p36").
+advisory_range("RUSTSEC-2019-0034", "http", "0.0.0-0", "0.1.20").

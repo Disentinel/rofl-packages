@@ -1,0 +1,18 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of parking_lot 0.13.0 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_effect(rust, "parking_lot::RawCondvar", "checked_duration_to_instant", clock).
+api_none(rust, "parking_lot::Once", "fmt").
+api_none(rust, "parking_lot::Once", "is_completed").
+api_none(rust, "parking_lot::Once", "state").
+api_none(rust, "parking_lot::OnceState", "done").
+api_none(rust, "parking_lot::OnceState", "is_completed").
+api_none(rust, "parking_lot::OnceState", "is_poisoned").
+api_none(rust, "parking_lot::OnceState", "poisoned").
+api_none(rust, "parking_lot::RawFairMutex", "is_locked").
+api_none(rust, "parking_lot::RawMutex", "is_locked").
+api_none(rust, "parking_lot::RawRwLock", "is_locked").
+api_none(rust, "parking_lot::RawRwLock", "is_locked_exclusive").
+api_none(rust, "parking_lot::RawRwLock", "try_upgrade").

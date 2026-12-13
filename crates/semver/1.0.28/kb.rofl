@@ -1,0 +1,34 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read semver 1.0.28:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "semver", "1.0.28", "semver", 38, 12, 20261213).
+pkg_depends(crates, "semver", "1.0.28", "serde").
+pkg_depends(crates, "semver", "1.0.28", "serde_core").
+pkg_dep_as(crates, "semver", "serde", "serde").
+pkg_dep_as(crates, "semver", "serde_core", "serde").
+pkg_derived_with(crates, "semver", "1.0.28", "serde/1.0.230/effects.rofl").
+pkg_derived_with(crates, "semver", "1.0.28", "serde_core/1.0.230/effects.rofl").
+pkg_open_at(crates, "semver", "1.0.28", "?", "collect_str", 3).
+pkg_open_at(crates, "semver", "1.0.28", "?", "deserialize_str", 3).
+pkg_open_at(crates, "semver", "1.0.28", "?", "next", 4).
+pkg_via(crates, "semver", "1.0.28", "semver::BuildMetadata::as_str", 2).
+pkg_via(crates, "semver", "1.0.28", "semver::Prerelease::as_str", 2).
+pkg_via(crates, "semver", "1.0.28", "semver::identifier::Identifier::as_str", 4).
+pkg_via(crates, "semver", "1.0.28", "semver::impls::BuildMetadata::cmp", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::impls::Prerelease::cmp", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::BuildMetadata::from_str", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::Comparator::from_str", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::Prerelease::from_str", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::Version::from_str", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::VersionReq::from_str", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::build_identifier", 2).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::comparator", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::numeric_identifier", 1).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::prerelease_identifier", 2).
+pkg_via(crates, "semver", "1.0.28", "semver::parse::version_req", 1).

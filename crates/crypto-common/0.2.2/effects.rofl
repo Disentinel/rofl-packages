@@ -1,0 +1,18 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of crypto-common 0.2.2 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "crypto_common::BlockSizeUser", "block_size").
+api_none(rust, "crypto_common::Generate", "generate_from_rng").
+api_none(rust, "crypto_common::Generate", "try_generate").
+api_none(rust, "crypto_common::InnerIvInit", "inner_iv_slice_init").
+api_none(rust, "crypto_common::InvalidKey", "fmt").
+api_none(rust, "crypto_common::InvalidLength", "fmt").
+api_none(rust, "crypto_common::IvSizeUser", "iv_size").
+api_none(rust, "crypto_common::KeyInit", "new_from_slice").
+api_none(rust, "crypto_common::KeyIvInit", "new_from_slices").
+api_none(rust, "crypto_common::KeySizeUser", "key_size").
+api_none(rust, "crypto_common::OutputSizeUser", "output_size").
+api_none(rust, "crypto_common::TryKeyInit", "new_from_slice").
+api_none(rust, "crypto_common::hazmat::DeserializeStateError", "fmt").
