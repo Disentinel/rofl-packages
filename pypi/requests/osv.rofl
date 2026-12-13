@@ -1,0 +1,69 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "requests", "2.34.2", 16, 20261213).
+advisory(pypi, "requests", "GHSA-652x-xj99-gmcc", moderate, "Exposure of Sensitive Information to an Unauthorized Actor in Requests").
+advisory_alias("GHSA-652x-xj99-gmcc", "CVE-2014-1830").
+advisory_alias("GHSA-652x-xj99-gmcc", "PYSEC-2014-14").
+advisory_range("GHSA-652x-xj99-gmcc", "requests", "0", "2.3.0").
+advisory(pypi, "requests", "GHSA-9hjg-9r4m-mvj7", moderate, "Requests vulnerable to .netrc credentials leak via malicious URLs").
+advisory_alias("GHSA-9hjg-9r4m-mvj7", "CVE-2024-47081").
+advisory_alias("GHSA-9hjg-9r4m-mvj7", "PYSEC-2026-1872").
+advisory_range("GHSA-9hjg-9r4m-mvj7", "requests", "0", "2.32.4").
+advisory(pypi, "requests", "GHSA-9wx4-h78v-vm56", moderate, "Requests `Session` object does not verify requests after making first request with verify=False").
+advisory_alias("GHSA-9wx4-h78v-vm56", "CVE-2024-35195").
+advisory_alias("GHSA-9wx4-h78v-vm56", "PYSEC-2026-1873").
+advisory_range("GHSA-9wx4-h78v-vm56", "requests", "0", "2.32.0").
+advisory(pypi, "requests", "GHSA-cfj3-7x9c-4p3h", moderate, "Exposure of Sensitive Information to an Unauthorized Actor in Requests").
+advisory_alias("GHSA-cfj3-7x9c-4p3h", "CVE-2014-1829").
+advisory_alias("GHSA-cfj3-7x9c-4p3h", "PYSEC-2014-13").
+advisory_range("GHSA-cfj3-7x9c-4p3h", "requests", "0", "2.3.0").
+advisory(pypi, "requests", "GHSA-gc5v-m9x4-r6x2", moderate, "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function").
+advisory_alias("GHSA-gc5v-m9x4-r6x2", "CVE-2026-25645").
+advisory_alias("GHSA-gc5v-m9x4-r6x2", "PYSEC-2026-2275").
+advisory_range("GHSA-gc5v-m9x4-r6x2", "requests", "0", "2.33.0").
+advisory(pypi, "requests", "GHSA-j8r2-6x86-q33q", moderate, "Unintended leak of Proxy-Authorization header in requests").
+advisory_alias("GHSA-j8r2-6x86-q33q", "CVE-2023-32681").
+advisory_alias("GHSA-j8r2-6x86-q33q", "PYSEC-2023-74").
+advisory_range("GHSA-j8r2-6x86-q33q", "requests", "2.3.0", "2.31.0").
+advisory(pypi, "requests", "GHSA-pg2w-x9wp-vw92", moderate, "Python Requests Session Fixation").
+advisory_alias("GHSA-pg2w-x9wp-vw92", "CVE-2015-2296").
+advisory_alias("GHSA-pg2w-x9wp-vw92", "PYSEC-2015-17").
+advisory_range("GHSA-pg2w-x9wp-vw92", "requests", "2.1.0", "2.6.0").
+advisory(pypi, "requests", "GHSA-x84v-xcm2-53pg", high, "Insufficiently Protected Credentials in Requests").
+advisory_alias("GHSA-x84v-xcm2-53pg", "CVE-2018-18074").
+advisory_alias("GHSA-x84v-xcm2-53pg", "PYSEC-2018-28").
+advisory_range("GHSA-x84v-xcm2-53pg", "requests", "0", "2.20.0").
+advisory(pypi, "requests", "PYSEC-2014-13", unrated, "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain a netrc password by reading the Authorization header in a redirected request.").
+advisory_alias("PYSEC-2014-13", "CVE-2014-1829").
+advisory_alias("PYSEC-2014-13", "GHSA-cfj3-7x9c-4p3h").
+advisory_range("PYSEC-2014-13", "requests", "0", "2.3.0").
+advisory(pypi, "requests", "PYSEC-2014-14", unrated, "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain sensitive information by reading the Proxy-Authorization header in a redirected request.").
+advisory_alias("PYSEC-2014-14", "CVE-2014-1830").
+advisory_alias("PYSEC-2014-14", "GHSA-652x-xj99-gmcc").
+advisory_range("PYSEC-2014-14", "requests", "0", "2.3.0").
+advisory(pypi, "requests", "PYSEC-2015-17", unrated, "The resolve_redirects function in sessions.py in requests 2.1.0 through 2.5.3 allows remote attackers to conduct session fixation attacks via a cookie without a host value in a redirect.").
+advisory_alias("PYSEC-2015-17", "CVE-2015-2296").
+advisory_alias("PYSEC-2015-17", "GHSA-pg2w-x9wp-vw92").
+advisory_range("PYSEC-2015-17", "requests", "2.1.0", "2.6.0").
+advisory(pypi, "requests", "PYSEC-2018-28", unrated, "The Requests package before 2.20.0 for Python sends an HTTP Authorization header to an http URI upon receiving a same-hostname https-to-http redirect, which makes it easier for remote attackers to dis").
+advisory_alias("PYSEC-2018-28", "CVE-2018-18074").
+advisory_alias("PYSEC-2018-28", "GHSA-x84v-xcm2-53pg").
+advisory_range("PYSEC-2018-28", "requests", "0", "2.20.0").
+advisory(pypi, "requests", "PYSEC-2023-74", unrated, "Requests is a HTTP library. Since Requests 2.3.0, Requests has been leaking Proxy-Authorization headers to destination servers when redirected to an HTTPS endpoint. This is a product of how we use `re").
+advisory_alias("PYSEC-2023-74", "CVE-2023-32681").
+advisory_alias("PYSEC-2023-74", "GHSA-j8r2-6x86-q33q").
+advisory_range("PYSEC-2023-74", "requests", "2.3.0", "2.31.0").
+advisory(pypi, "requests", "PYSEC-2026-1872", unrated, "Requests vulnerable to .netrc credentials leak via malicious URLs").
+advisory_alias("PYSEC-2026-1872", "CVE-2024-47081").
+advisory_alias("PYSEC-2026-1872", "GHSA-9hjg-9r4m-mvj7").
+advisory_range("PYSEC-2026-1872", "requests", "0", "2.32.4").
+advisory(pypi, "requests", "PYSEC-2026-1873", unrated, "Requests `Session` object does not verify requests after making first request with verify=False").
+advisory_alias("PYSEC-2026-1873", "CVE-2024-35195").
+advisory_alias("PYSEC-2026-1873", "GHSA-9wx4-h78v-vm56").
+advisory_range("PYSEC-2026-1873", "requests", "0", "2.32.0").
+advisory(pypi, "requests", "PYSEC-2026-2275", unrated, "Requests is a HTTP library. Prior to version 2.33.0, the `requests.utils.extract_zipped_paths()` utility function uses a predictable filename when extracting files from zip archives into the system te").
+advisory_alias("PYSEC-2026-2275", "CVE-2026-25645").
+advisory_alias("PYSEC-2026-2275", "GHSA-gc5v-m9x4-r6x2").
+advisory_range("PYSEC-2026-2275", "requests", "0", "2.33.0").

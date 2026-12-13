@@ -1,0 +1,40 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pyarrow", "26.0.1", 9, 20261213).
+advisory(pypi, "pyarrow", "GHSA-5wvp-7f3h-6wmm", critical, "PyArrow: Arbitrary code execution when loading a malicious data file").
+advisory_alias("GHSA-5wvp-7f3h-6wmm", "CVE-2023-47248").
+advisory_alias("GHSA-5wvp-7f3h-6wmm", "PYSEC-2023-238").
+advisory_range("GHSA-5wvp-7f3h-6wmm", "pyarrow", "0.14.0", "14.0.1").
+advisory(pypi, "pyarrow", "GHSA-8cw2-jv5c-c825", high, "Missing Initialization of Resource in Apache Arrow").
+advisory_alias("GHSA-8cw2-jv5c-c825", "CVE-2019-12408").
+advisory_alias("GHSA-8cw2-jv5c-c825", "PYSEC-2019-195").
+advisory_range("GHSA-8cw2-jv5c-c825", "pyarrow", "0.14.0", "0.15.1").
+advisory(pypi, "pyarrow", "GHSA-cjw4-2w9r-r8mv", high, "Missing Initialization of Resource in Apache Arrow").
+advisory_alias("GHSA-cjw4-2w9r-r8mv", "CVE-2019-12410").
+advisory_alias("GHSA-cjw4-2w9r-r8mv", "PYSEC-2019-196").
+advisory_range("GHSA-cjw4-2w9r-r8mv", "pyarrow", "0.12.0", "0.15.1").
+advisory(pypi, "pyarrow", "GHSA-rgxp-2hwp-jwgg", high, "Apache Arrow: Potential use-after-free when reading IPC file with pre-buffering").
+advisory_alias("GHSA-rgxp-2hwp-jwgg", "CVE-2026-25087").
+advisory_alias("GHSA-rgxp-2hwp-jwgg", "PYSEC-2026-113").
+advisory_range("GHSA-rgxp-2hwp-jwgg", "pyarrow", "15.0.0", "23.0.1").
+advisory(pypi, "pyarrow", "PYSEC-2019-195", unrated, "It was discovered that the C++ implementation (which underlies the R, Python and Ruby implementations) of Apache Arrow 0.14.0 to 0.14.1 had a uninitialized memory bug when building arrays with null va").
+advisory_alias("PYSEC-2019-195", "CVE-2019-12408").
+advisory_alias("PYSEC-2019-195", "GHSA-8cw2-jv5c-c825").
+advisory_range("PYSEC-2019-195", "pyarrow", "0.14.0", "0.15.0").
+advisory(pypi, "pyarrow", "PYSEC-2019-196", unrated, "While investigating UBSAN errors in https://github.com/apache/arrow/pull/5365 it was discovered Apache Arrow versions 0.12.0 to 0.14.1, left memory Array data uninitialized when reading RLE null data ").
+advisory_alias("PYSEC-2019-196", "CVE-2019-12410").
+advisory_alias("PYSEC-2019-196", "GHSA-cjw4-2w9r-r8mv").
+advisory_range("PYSEC-2019-196", "pyarrow", "0.12.0", "0.15.0").
+advisory(pypi, "pyarrow", "PYSEC-2023-238", unrated, "Deserialization of untrusted data in IPC and Parquet readers in PyArrow versions 0.14.0 to 14.0.0 allows arbitrary code execution. An application is vulnerable if it reads Arrow IPC, Feather or Parque").
+advisory_alias("PYSEC-2023-238", "CVE-2023-47248").
+advisory_alias("PYSEC-2023-238", "GHSA-5wvp-7f3h-6wmm").
+advisory_range("PYSEC-2023-238", "pyarrow", "0.14.0", "14.0.1").
+advisory(pypi, "pyarrow", "PYSEC-2024-161", unrated, "Deserialization of untrusted data in IPC and Parquet readers in the Apache Arrow R package versions 4.0.0 through 16.1.0 allows arbitrary code execution. An application is vulnerable if it  reads Arro").
+advisory_alias("PYSEC-2024-161", "CVE-2024-52338").
+advisory_range("PYSEC-2024-161", "pyarrow", "4.0.0", "17.0.0").
+advisory(pypi, "pyarrow", "PYSEC-2026-113", unrated, "Use After Free vulnerability in Apache Arrow C++.  This issue affects Apache Arrow C++ from 15.0.0 through 23.0.0. It can be triggered when reading an Arrow IPC file (but not an IPC stream) with pre-b").
+advisory_alias("PYSEC-2026-113", "CVE-2026-25087").
+advisory_alias("PYSEC-2026-113", "GHSA-rgxp-2hwp-jwgg").
+advisory_range("PYSEC-2026-113", "pyarrow", "15.0.0", "23.0.1").

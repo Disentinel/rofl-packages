@@ -1,0 +1,70 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of wrapt 2.5.2 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "wrapt", "patch_function_wrapper", stderr).
+api_effect(python, "wrapt/patches", "patch_function_wrapper", stderr).
+api_none(python, "wrapt", "AdapterFactory").
+api_none(python, "wrapt", "AttributeWrapper").
+api_none(python, "wrapt", "AutoObjectProxy").
+api_none(python, "wrapt", "BaseObjectProxy").
+api_none(python, "wrapt", "BoundFunctionWrapper").
+api_none(python, "wrapt", "CallableObjectProxy").
+api_none(python, "wrapt", "LazyObjectProxy").
+api_none(python, "wrapt", "ObjectProxy").
+api_none(python, "wrapt", "PartialCallableObjectProxy").
+api_none(python, "wrapt", "PathResolutionError").
+api_none(python, "wrapt", "TargetModuleNotFoundError").
+api_none(python, "wrapt", "WeakFunctionProxy").
+api_none(python, "wrapt", "WrapperChainTooDeepError").
+api_none(python, "wrapt", "WrapperNotFoundError").
+api_none(python, "wrapt", "WrapperNotInitializedError").
+api_none(python, "wrapt", "WrapperNotOutermostError").
+api_none(python, "wrapt", "apply_patch").
+api_none(python, "wrapt", "lazy_import").
+api_none(python, "wrapt", "partial").
+api_none(python, "wrapt", "transient_function_wrapper").
+api_none(python, "wrapt", "when_imported").
+api_none(python, "wrapt/caching", "BaseObjectProxy").
+api_none(python, "wrapt/caching", "BoundFunctionWrapper").
+api_none(python, "wrapt/decorators", "AdapterFactory").
+api_none(python, "wrapt/decorators", "BaseObjectProxy").
+api_none(python, "wrapt/decorators", "BoundFunctionWrapper").
+api_none(python, "wrapt/decorators", "CallableObjectProxy").
+api_none(python, "wrapt/doc", "BoundFunctionWrapper").
+api_none(python, "wrapt/exceptions", "PathResolutionError").
+api_none(python, "wrapt/exceptions", "TargetModuleNotFoundError").
+api_none(python, "wrapt/exceptions", "WrapperChainTooDeepError").
+api_none(python, "wrapt/exceptions", "WrapperNotFoundError").
+api_none(python, "wrapt/exceptions", "WrapperNotInitializedError").
+api_none(python, "wrapt/exceptions", "WrapperNotOutermostError").
+api_none(python, "wrapt/importer", "BaseObjectProxy").
+api_none(python, "wrapt/importer", "ImportHookFinder").
+api_none(python, "wrapt/importer", "when_imported").
+api_none(python, "wrapt/patches", "AttributeWrapper").
+api_none(python, "wrapt/patches", "BaseObjectProxy").
+api_none(python, "wrapt/patches", "PathResolutionError").
+api_none(python, "wrapt/patches", "TargetModuleNotFoundError").
+api_none(python, "wrapt/patches", "WrapperChainTooDeepError").
+api_none(python, "wrapt/patches", "WrapperNotFoundError").
+api_none(python, "wrapt/patches", "WrapperNotOutermostError").
+api_none(python, "wrapt/patches", "apply_patch").
+api_none(python, "wrapt/patches", "transient_function_wrapper").
+api_none(python, "wrapt/proxies", "AutoObjectProxy").
+api_none(python, "wrapt/proxies", "BaseObjectProxy").
+api_none(python, "wrapt/proxies", "LazyObjectProxy").
+api_none(python, "wrapt/proxies", "ObjectProxy").
+api_none(python, "wrapt/proxies", "lazy_import").
+api_none(python, "wrapt/signature", "BaseObjectProxy").
+api_none(python, "wrapt/signature", "BoundFunctionWrapper").
+api_none(python, "wrapt/signature", "CallableObjectProxy").
+api_none(python, "wrapt/synchronization", "BoundFunctionWrapper").
+api_none(python, "wrapt/synchronization", "CallableObjectProxy").
+api_none(python, "wrapt/weakrefs", "BaseObjectProxy").
+api_none(python, "wrapt/weakrefs", "WeakFunctionProxy").
+api_none(python, "wrapt/wrappers", "BoundFunctionWrapper").
+api_none(python, "wrapt/wrappers", "CallableObjectProxy").
+api_none(python, "wrapt/wrappers", "ObjectProxy").
+api_none(python, "wrapt/wrappers", "PartialCallableObjectProxy").
+api_none(python, "wrapt/wrappers", "WrapperNotInitializedError").

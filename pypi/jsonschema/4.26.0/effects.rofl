@@ -1,0 +1,47 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of jsonschema 4.26.0 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "jsonschema.FormatChecker", "cls_checks", stderr).
+api_none(python, "jsonschema", "SchemaError").
+api_none(python, "jsonschema", "TypeChecker").
+api_none(python, "jsonschema", "ValidationError").
+api_none(python, "jsonschema.FormatChecker", "checks").
+api_none(python, "jsonschema.SchemaError", "absolute_path").
+api_none(python, "jsonschema.SchemaError", "absolute_schema_path").
+api_none(python, "jsonschema.ValidationError", "absolute_path").
+api_none(python, "jsonschema.ValidationError", "absolute_schema_path").
+api_none(python, "jsonschema/cli", "SchemaError").
+api_none(python, "jsonschema/cli.SchemaError", "absolute_path").
+api_none(python, "jsonschema/cli.SchemaError", "absolute_schema_path").
+api_none(python, "jsonschema/exceptions", "ErrorTree").
+api_none(python, "jsonschema/exceptions", "FormatError").
+api_none(python, "jsonschema/exceptions", "SchemaError").
+api_none(python, "jsonschema/exceptions", "UndefinedTypeCheck").
+api_none(python, "jsonschema/exceptions", "UnknownType").
+api_none(python, "jsonschema/exceptions", "ValidationError").
+api_none(python, "jsonschema/exceptions", "by_relevance").
+api_none(python, "jsonschema/exceptions.ErrorTree", "total_errors").
+api_none(python, "jsonschema/exceptions.SchemaError", "absolute_path").
+api_none(python, "jsonschema/exceptions.SchemaError", "absolute_schema_path").
+api_none(python, "jsonschema/exceptions.ValidationError", "absolute_path").
+api_none(python, "jsonschema/exceptions.ValidationError", "absolute_schema_path").
+api_none(python, "jsonschema/protocols", "ValidationError").
+api_none(python, "jsonschema/protocols", "Validator").
+api_none(python, "jsonschema/protocols.ValidationError", "absolute_path").
+api_none(python, "jsonschema/protocols.ValidationError", "absolute_schema_path").
+api_none(python, "jsonschema/protocols.Validator", "check_schema").
+api_none(python, "jsonschema/protocols.Validator", "evolve").
+api_none(python, "jsonschema/protocols.Validator", "is_type").
+api_none(python, "jsonschema/protocols.Validator", "is_valid").
+api_none(python, "jsonschema/protocols.Validator", "iter_errors").
+api_none(python, "jsonschema/protocols.Validator", "validate").
+api_none(python, "jsonschema/validators", "Validator").
+api_none(python, "jsonschema/validators", "validates").
+api_none(python, "jsonschema/validators.Validator", "check_schema").
+api_none(python, "jsonschema/validators.Validator", "evolve").
+api_none(python, "jsonschema/validators.Validator", "is_type").
+api_none(python, "jsonschema/validators.Validator", "is_valid").
+api_none(python, "jsonschema/validators.Validator", "iter_errors").
+api_none(python, "jsonschema/validators.Validator", "validate").

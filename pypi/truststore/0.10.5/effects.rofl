@@ -1,0 +1,16 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of truststore 0.10.5 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_none(python, "truststore", "SSLContext").
+api_none(python, "truststore", "extract_from_ssl").
+api_none(python, "truststore", "inject_into_ssl").
+api_none(python, "truststore.SSLContext", "cert_store_stats").
+api_none(python, "truststore.SSLContext", "check_hostname").
+api_none(python, "truststore.SSLContext", "get_ca_certs").
+api_none(python, "truststore.SSLContext", "hostname_checks_common_name").
+api_none(python, "truststore.SSLContext", "keylog_filename").
+api_none(python, "truststore.SSLContext", "post_handshake_auth").
+api_none(python, "truststore.SSLContext", "protocol").
+api_none(python, "truststore.SSLContext", "security_level").

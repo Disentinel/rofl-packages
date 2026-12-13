@@ -1,0 +1,64 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read httpx2 2.18.1:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "httpx2", "2.18.1", "httpx2-2.18.1-py3-none-any.whl", 34, 13, 20261213).
+pkg_module(pypi, "httpx2", "2.18.1", "httpx2").
+pkg_module(pypi, "httpx2", "2.18.1", "httpx2/websockets").
+pkg_depends(pypi, "httpx2", "2.18.1", "anyio").
+pkg_depends(pypi, "httpx2", "2.18.1", "httpcore2").
+pkg_depends(pypi, "httpx2", "2.18.1", "httpx2-jsfetch").
+pkg_depends(pypi, "httpx2", "2.18.1", "idna").
+pkg_depends(pypi, "httpx2", "2.18.1", "truststore").
+pkg_depends(pypi, "httpx2", "2.18.1", "typing-extensions").
+pkg_derived_with(pypi, "httpx2", "2.18.1", "anyio/4.16.0/effects.rofl").
+pkg_derived_with(pypi, "httpx2", "2.18.1", "httpcore2/2.18.1/effects.rofl").
+pkg_derived_with(pypi, "httpx2", "2.18.1", "idna/3.22/effects.rofl").
+pkg_derived_with(pypi, "httpx2", "2.18.1", "truststore/0.10.5/effects.rofl").
+pkg_derived_with(pypi, "httpx2", "2.18.1", "typing-extensions/4.16.0/effects.rofl").
+pkg_open_at(pypi, "httpx2", "2.18.1", "anyio", "fail_after", 1).
+pkg_open_at(pypi, "httpx2", "2.18.1", "concurrent.ThreadPoolExecutor", "shutdown", 1).
+pkg_open_at(pypi, "httpx2", "2.18.1", "k", "lower", 1).
+pkg_open_at(pypi, "httpx2", "2.18.1", "subprotocols_header", "split", 1).
+pkg_open_at(pypi, "httpx2", "2.18.1", "wsproto", "BytesMessage", 2).
+pkg_open_at(pypi, "httpx2", "2.18.1", "wsproto", "CloseConnection", 2).
+pkg_open_at(pypi, "httpx2", "2.18.1", "wsproto", "Connection", 2).
+pkg_open_at(pypi, "httpx2", "2.18.1", "wsproto", "Ping", 2).
+pkg_open_at(pypi, "httpx2", "2.18.1", "wsproto", "TextMessage", 2).
+pkg_open_at(pypi, "httpx2", "2.18.1", "wsproto.Connection", "send", 4).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:106", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:1071", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:1074", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:1290", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:1304", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:1539", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:1553", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:190", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:222", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:501", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:504", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:664", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:726", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:763", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:890", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_transport.py:234", 1).
+pkg_unplaced_at(pypi, "httpx2", "2.18.1", "httpx2/websockets/_transport.py:236", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/_models.py:Headers.__init__", 2).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/_transports/asgi.py:ASGITransport.handle_async_request", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:AsyncWebSocketSession.close", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:AsyncWebSocketSession.receive", 2).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:AsyncWebSocketSession.receive_bytes", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:AsyncWebSocketSession.receive_text", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:AsyncWebSocketSession.send", 3).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:AsyncWebSocketSession.send_bytes", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:AsyncWebSocketSession.send_text", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:WebSocketSession.close", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:WebSocketSession.send", 3).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:WebSocketSession.send_bytes", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:WebSocketSession.send_text", 1).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_api.py:_get_headers", 2).
+pkg_via(pypi, "httpx2", "2.18.1", "httpx2/websockets/_transport.py:ASGIWebSocketTransport._handle_ws_request", 1).

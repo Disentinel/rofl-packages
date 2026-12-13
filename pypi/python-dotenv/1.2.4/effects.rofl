@@ -1,0 +1,28 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of python-dotenv 1.2.4 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "dotenv/cli", "enumerate_env", os_info).
+api_effect(python, "dotenv/cli", "stream_file", disk_read).
+api_effect(python, "dotenv/cli", "stream_file", proc_exit).
+api_effect(python, "dotenv/cli", "stream_file", stderr).
+api_none(python, "dotenv/cli", "DotEnv").
+api_none(python, "dotenv/cli", "cli").
+api_none(python, "dotenv/main", "Binding").
+api_none(python, "dotenv/main", "DotEnv").
+api_none(python, "dotenv/parser", "Binding").
+api_none(python, "dotenv/parser", "Error").
+api_none(python, "dotenv/parser", "Original").
+api_none(python, "dotenv/parser", "Position").
+api_none(python, "dotenv/parser", "make_regex").
+api_none(python, "dotenv/parser.Position", "advance").
+api_none(python, "dotenv/parser.Position", "set").
+api_none(python, "dotenv/parser.Reader", "get_marked").
+api_none(python, "dotenv/parser.Reader", "has_next").
+api_none(python, "dotenv/parser.Reader", "peek").
+api_none(python, "dotenv/variables", "Atom").
+api_none(python, "dotenv/variables", "Literal").
+api_none(python, "dotenv/variables", "Variable").
+api_none(python, "dotenv/variables.Atom", "resolve").
+api_none(python, "dotenv/variables.Literal", "resolve").

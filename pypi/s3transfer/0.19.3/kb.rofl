@@ -1,0 +1,274 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read s3transfer 0.19.3:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "s3transfer", "0.19.3", "s3transfer-0.19.3-py3-none-any.whl", 614, 379, 20261213).
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/compat").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/constants").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/copies").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/crt").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/delete").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/download").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/exceptions").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/futures").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/manager").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/processpool").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/subscribers").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/tasks").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/upload").
+pkg_module(pypi, "s3transfer", "0.19.3", "s3transfer/utils").
+pkg_depends(pypi, "s3transfer", "0.19.3", "botocore").
+pkg_derived_with(pypi, "s3transfer", "0.19.3", "botocore/1.44.23/effects.rofl").
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt", "CrossProcessLock", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt.CrossProcessLock", "acquire", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/auth.AwsCredentialsProvider", "new_delegate", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/io", "ClientBootstrap", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/io", "ClientTlsContext", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/io", "DefaultHostResolver", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/io", "EventLoopGroup", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/io", "TlsContextOptions", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/io.ClientTlsContext", "new_connection_options", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/io.TlsContextOptions", "override_default_trust_store_from_path", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "awscrt/s3", "S3Client", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "botocore", "Session", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "botocore/config", "Config", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "concurrent", "wait", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "getattr", "signal_transferring", 2).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "inspect", "getfullargspec", 2).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "logging.getLogger", "debug", 25).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "logging.getLogger", "warning", 2).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "multiprocessing", "Queue", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "multiprocessing.Queue", "put", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "os", "posix_fallocate", 2).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "queue", "put", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "stat", "S_ISBLK", 4).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "stat", "S_ISCHR", 4).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "stat", "S_ISFIFO", 4).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "stat", "S_ISSOCK", 4).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "super", "__init__", 1).
+pkg_open_at(pypi, "s3transfer", "0.19.3", "sys", "exc_info", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:159", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:166", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:173", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:226", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:267", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:283", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:286", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:296", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:299", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:303", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:339", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:341", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:402", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:416", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:420", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:421", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:424", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:534", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:545", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:550", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:716", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:745", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:750", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:756", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:803", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:806", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:149", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:158", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:161", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:190", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:193", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:203", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:267", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:268", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:353", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/compat.py:59", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/compat.py:64", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/compat.py:81", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/compat.py:88", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/compat.py:90", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:146", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:147", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:459", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:462", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:465", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:474", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:514", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:517", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:520", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:523", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:664", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:720", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:726", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:729", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:741", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:755", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:837", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/download.py:102", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/download.py:1115", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/download.py:169", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/download.py:239", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/download.py:270", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/exceptions.py:42", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:104", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:111", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:117", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:126", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:300", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:342", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:346", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:372", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:379", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:486", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:495", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:502", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:520", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:536", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:539", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:561", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:603", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:622", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:343", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:466", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:467", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:476", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:477", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:487", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:761", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:773", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:358", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:510", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:514", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:529", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:534", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:535", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:572", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:622", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:632", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:651", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:653", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:678", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:729", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:746", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:101", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:244", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:245", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:267", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:297", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:344", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:345", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:346", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:347", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:348", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:417", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:92", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:95", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:98", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:128", 7).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:149", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:169", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:185", 4).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:244", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:255", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:386", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:390", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:394", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:399", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:403", 3).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:457", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:512", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:526", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:535", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:54", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:540", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:561", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:575", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:576", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:61", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:614", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:733", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:736", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:745", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:748", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:824", 1).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:833", 2).
+pkg_unplaced_at(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:844", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:MultipartDownloader._process_future_results", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:MultipartUploader._upload_parts", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:ReadFileChunk.from_filename", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:S3Transfer._download_file", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:S3Transfer._multipart_upload", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:S3Transfer._object_size", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:S3Transfer._put_object", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:S3Transfer._validate_all_known_args", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/__init__.py:random_file_extension", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:BandwidthLimitedStream._consume_through_leaky_bucket", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:LeakyBucket._projected_to_exceed_max_rate", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:LeakyBucket._raise_request_exceeded_exception", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:LeakyBucket._release_requested_amt", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/bandwidth.py:LeakyBucket._release_requested_amt_for_scheduled_request", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/compat.py:fallocate", 4).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/compat.py:readable", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/compat.py:seekable", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:BotocoreCRTRequestSerializer._convert_to_crt_http_request", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:BotocoreCRTRequestSerializer._get_botocore_http_request", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:BotocoreCRTRequestSerializer._resolve_client_config", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:BotocoreCRTRequestSerializer._translate_crt_s3_response_error", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferCoordinator.cancel", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferCoordinator.done", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferCoordinator.handle_exception", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferFuture.done", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferManager._shutdown", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferManager._submit_transfer", 3).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferManager._validate_all_known_args", 3).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferManager._validate_checksum_algorithm_supported", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:CRTTransferManager._validate_if_bucket_supported", 3).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/crt.py:_get_crt_throughput_target_gbps", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/download.py:DownloadFilenameOutputManager._get_temp_fileobj", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/download.py:DownloadOutputManager._get_fileobj_from_filename", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/download.py:DownloadOutputManager.queue_file_io_task", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:ExecutorFuture.add_done_callback", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:NonThreadedExecutorFuture._invoke_done_callback", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:NonThreadedExecutorFuture._set_done", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:NonThreadedExecutorFuture.set_exception_info", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:NonThreadedExecutorFuture.set_result", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:TransferCoordinator._run_done_callbacks", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:TransferCoordinator._run_failure_cleanups", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:TransferCoordinator.announce_done", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:TransferFuture.cancel", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/futures.py:TransferFuture.done", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferConfig.__init__", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferConfig._validate_attrs_are_nonzero", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferManager._add_operation_defaults", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferManager._register_handlers", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferManager._shutdown", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferManager._submit_transfer", 8).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferManager._validate_all_known_args", 8).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/manager.py:TransferManager._validate_if_bucket_supported", 8).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:BaseS3TransferProcess.__init__", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:ClientFactory.__init__", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:ProcessPoolDownloader._shutdown_if_needed", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:ProcessPoolDownloader._start_if_needed", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:ProcessPoolDownloader._validate_all_known_args", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/processpool.py:ProcessPoolTransferFuture.cancel", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:AggregatedProgressCallback._trigger_callbacks", 1).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:UploadInputManager._get_progress_callbacks", 6).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:UploadInputManager._wrap_fileobj", 4).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:UploadNonSeekableInputManager._read", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/upload.py:UploadNonSeekableInputManager._wrap_data", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:CallArgs.__init__", 12).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:ChunksizeAdjuster._adjust_for_chunksize_limits", 3).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:ChunksizeAdjuster._adjust_for_max_parts", 3).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:DeferredOpenFile._open_if_needed", 9).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:ReadFileChunk.__init__", 4).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:ReadFileChunk.from_filename", 4).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:create_client", 3).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:create_nested_client", 2).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:invoke_progress_callbacks", 4).
+pkg_via(pypi, "s3transfer", "0.19.3", "s3transfer/utils.py:random_file_extension", 4).

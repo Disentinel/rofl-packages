@@ -1,0 +1,396 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of s3transfer 0.19.3 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "s3transfer.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer.OSUtils", "open", disk_read).
+api_effect(python, "s3transfer.OSUtils", "open", disk_write).
+api_effect(python, "s3transfer.OSUtils", "remove_file", disk_delete).
+api_effect(python, "s3transfer.OSUtils", "rename_file", disk_delete).
+api_effect(python, "s3transfer.OSUtils", "rename_file", disk_write).
+api_effect(python, "s3transfer/bandwidth.TimeUtils", "sleep", sleep).
+api_effect(python, "s3transfer/bandwidth.TimeUtils", "time", clock).
+api_effect(python, "s3transfer/compat", "rename_file", disk_delete).
+api_effect(python, "s3transfer/compat", "rename_file", disk_write).
+api_effect(python, "s3transfer/crt.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer/crt.OSUtils", "open", disk_read).
+api_effect(python, "s3transfer/crt.OSUtils", "open", disk_write).
+api_effect(python, "s3transfer/crt.OSUtils", "remove_file", disk_delete).
+api_effect(python, "s3transfer/crt.OSUtils", "rename_file", disk_delete).
+api_effect(python, "s3transfer/crt.OSUtils", "rename_file", disk_write).
+api_effect(python, "s3transfer/manager.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer/manager.OSUtils", "open", disk_read).
+api_effect(python, "s3transfer/manager.OSUtils", "open", disk_write).
+api_effect(python, "s3transfer/manager.OSUtils", "remove_file", disk_delete).
+api_effect(python, "s3transfer/manager.OSUtils", "rename_file", disk_delete).
+api_effect(python, "s3transfer/manager.OSUtils", "rename_file", disk_write).
+api_effect(python, "s3transfer/processpool", "ignore_ctrl_c", proc_signal).
+api_effect(python, "s3transfer/processpool.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer/processpool.OSUtils", "open", disk_read).
+api_effect(python, "s3transfer/processpool.OSUtils", "open", disk_write).
+api_effect(python, "s3transfer/processpool.OSUtils", "remove_file", disk_delete).
+api_effect(python, "s3transfer/processpool.OSUtils", "rename_file", disk_delete).
+api_effect(python, "s3transfer/processpool.OSUtils", "rename_file", disk_write).
+api_effect(python, "s3transfer/utils", "rename_file", disk_delete).
+api_effect(python, "s3transfer/utils", "rename_file", disk_write).
+api_effect(python, "s3transfer/utils.OSUtils", "get_file_size", disk_meta).
+api_effect(python, "s3transfer/utils.OSUtils", "open", disk_read).
+api_effect(python, "s3transfer/utils.OSUtils", "open", disk_write).
+api_effect(python, "s3transfer/utils.OSUtils", "remove_file", disk_delete).
+api_effect(python, "s3transfer/utils.OSUtils", "rename_file", disk_delete).
+api_effect(python, "s3transfer/utils.OSUtils", "rename_file", disk_write).
+api_none(python, "s3transfer", "MultipartDownloader").
+api_none(python, "s3transfer", "MultipartUploader").
+api_none(python, "s3transfer", "OSUtils").
+api_none(python, "s3transfer", "QueueShutdownError").
+api_none(python, "s3transfer", "RetriesExceededError").
+api_none(python, "s3transfer", "S3UploadFailedError").
+api_none(python, "s3transfer", "ShutdownQueue").
+api_none(python, "s3transfer", "StreamReaderProgress").
+api_none(python, "s3transfer", "TransferConfig").
+api_none(python, "s3transfer.ReadFileChunk", "disable_callback").
+api_none(python, "s3transfer.ReadFileChunk", "enable_callback").
+api_none(python, "s3transfer.ReadFileChunk", "tell").
+api_none(python, "s3transfer/bandwidth", "BandwidthLimitedStream").
+api_none(python, "s3transfer/bandwidth", "BandwidthLimiter").
+api_none(python, "s3transfer/bandwidth", "BandwidthRateTracker").
+api_none(python, "s3transfer/bandwidth", "ConsumptionScheduler").
+api_none(python, "s3transfer/bandwidth", "LeakyBucket").
+api_none(python, "s3transfer/bandwidth", "RequestExceededException").
+api_none(python, "s3transfer/bandwidth", "RequestToken").
+api_none(python, "s3transfer/bandwidth", "TimeUtils").
+api_none(python, "s3transfer/bandwidth.BandwidthLimitedStream", "disable_bandwidth_limiting").
+api_none(python, "s3transfer/bandwidth.BandwidthLimitedStream", "enable_bandwidth_limiting").
+api_none(python, "s3transfer/bandwidth.BandwidthLimitedStream", "signal_not_transferring").
+api_none(python, "s3transfer/bandwidth.BandwidthLimitedStream", "signal_transferring").
+api_none(python, "s3transfer/bandwidth.BandwidthLimiter", "get_bandwith_limited_stream").
+api_none(python, "s3transfer/bandwidth.BandwidthRateTracker", "current_rate").
+api_none(python, "s3transfer/bandwidth.BandwidthRateTracker", "get_projected_rate").
+api_none(python, "s3transfer/bandwidth.BandwidthRateTracker", "record_consumption_rate").
+api_none(python, "s3transfer/bandwidth.ConsumptionScheduler", "is_scheduled").
+api_none(python, "s3transfer/bandwidth.ConsumptionScheduler", "schedule_consumption").
+api_none(python, "s3transfer/copies", "ChunksizeAdjuster").
+api_none(python, "s3transfer/copies", "CompleteMultipartUploadTask").
+api_none(python, "s3transfer/copies", "CopyCompleteMultipartUploadTask").
+api_none(python, "s3transfer/copies", "CopyObjectTask").
+api_none(python, "s3transfer/copies", "CopyPartTask").
+api_none(python, "s3transfer/copies", "CopySubmissionTask").
+api_none(python, "s3transfer/copies", "CreateMultipartUploadTask").
+api_none(python, "s3transfer/copies", "S3CopyFailedError").
+api_none(python, "s3transfer/copies", "SubmissionTask").
+api_none(python, "s3transfer/copies", "Task").
+api_none(python, "s3transfer/copies", "calculate_range_parameter").
+api_none(python, "s3transfer/copies.CompleteMultipartUploadTask", "transfer_id").
+api_none(python, "s3transfer/copies.CopyCompleteMultipartUploadTask", "transfer_id").
+api_none(python, "s3transfer/copies.CopyObjectTask", "transfer_id").
+api_none(python, "s3transfer/copies.CopyPartTask", "transfer_id").
+api_none(python, "s3transfer/copies.CopySubmissionTask", "transfer_id").
+api_none(python, "s3transfer/copies.CreateMultipartUploadTask", "transfer_id").
+api_none(python, "s3transfer/copies.SubmissionTask", "transfer_id").
+api_none(python, "s3transfer/copies.Task", "transfer_id").
+api_none(python, "s3transfer/crt", "AfterDoneHandler").
+api_none(python, "s3transfer/crt", "BaseCRTRequestSerializer").
+api_none(python, "s3transfer/crt", "BaseTransferFuture").
+api_none(python, "s3transfer/crt", "BaseTransferMeta").
+api_none(python, "s3transfer/crt", "BotocoreCRTCredentialsWrapper").
+api_none(python, "s3transfer/crt", "CRTTransferCoordinator").
+api_none(python, "s3transfer/crt", "CRTTransferFuture").
+api_none(python, "s3transfer/crt", "CRTTransferManager").
+api_none(python, "s3transfer/crt", "CRTTransferMeta").
+api_none(python, "s3transfer/crt", "FakeRawResponse").
+api_none(python, "s3transfer/crt", "OSUtils").
+api_none(python, "s3transfer/crt", "OnBodyFileObjWriter").
+api_none(python, "s3transfer/crt", "RenameTempFileHandler").
+api_none(python, "s3transfer/crt", "S3ClientArgsCreator").
+api_none(python, "s3transfer/crt", "TransferNotDoneError").
+api_none(python, "s3transfer/crt.BaseCRTRequestSerializer", "serialize_http_request").
+api_none(python, "s3transfer/crt.BaseCRTRequestSerializer", "translate_crt_exception").
+api_none(python, "s3transfer/crt.BaseTransferFuture", "cancel").
+api_none(python, "s3transfer/crt.BaseTransferFuture", "done").
+api_none(python, "s3transfer/crt.BaseTransferFuture", "meta").
+api_none(python, "s3transfer/crt.BaseTransferFuture", "result").
+api_none(python, "s3transfer/crt.BaseTransferMeta", "call_args").
+api_none(python, "s3transfer/crt.BaseTransferMeta", "transfer_id").
+api_none(python, "s3transfer/crt.BaseTransferMeta", "user_context").
+api_none(python, "s3transfer/crt.CRTTransferCoordinator", "s3_request").
+api_none(python, "s3transfer/crt.CRTTransferCoordinator", "set_done_callbacks_complete").
+api_none(python, "s3transfer/crt.CRTTransferCoordinator", "set_s3_request").
+api_none(python, "s3transfer/crt.CRTTransferCoordinator", "wait_until_on_done_callbacks_complete").
+api_none(python, "s3transfer/crt.CRTTransferFuture", "meta").
+api_none(python, "s3transfer/crt.CRTTransferMeta", "call_args").
+api_none(python, "s3transfer/crt.CRTTransferMeta", "transfer_id").
+api_none(python, "s3transfer/crt.CRTTransferMeta", "user_context").
+api_none(python, "s3transfer/crt.S3ClientArgsCreator", "get_crt_callback").
+api_none(python, "s3transfer/crt.TransferManager", "client").
+api_none(python, "s3transfer/crt.TransferManager", "config").
+api_none(python, "s3transfer/delete", "DeleteObjectTask").
+api_none(python, "s3transfer/delete", "DeleteSubmissionTask").
+api_none(python, "s3transfer/delete", "SubmissionTask").
+api_none(python, "s3transfer/delete", "Task").
+api_none(python, "s3transfer/delete.DeleteObjectTask", "transfer_id").
+api_none(python, "s3transfer/delete.DeleteSubmissionTask", "transfer_id").
+api_none(python, "s3transfer/delete.SubmissionTask", "transfer_id").
+api_none(python, "s3transfer/delete.Task", "transfer_id").
+api_none(python, "s3transfer/download", "CompleteDownloadNOOPTask").
+api_none(python, "s3transfer/download", "CountCallbackInvoker").
+api_none(python, "s3transfer/download", "DeferQueue").
+api_none(python, "s3transfer/download", "DeferredOpenFile").
+api_none(python, "s3transfer/download", "DownloadChunkIterator").
+api_none(python, "s3transfer/download", "DownloadFilenameOutputManager").
+api_none(python, "s3transfer/download", "DownloadNonSeekableOutputManager").
+api_none(python, "s3transfer/download", "DownloadOutputManager").
+api_none(python, "s3transfer/download", "DownloadSeekableOutputManager").
+api_none(python, "s3transfer/download", "DownloadSpecialFilenameOutputManager").
+api_none(python, "s3transfer/download", "DownloadSubmissionTask").
+api_none(python, "s3transfer/download", "FunctionContainer").
+api_none(python, "s3transfer/download", "GetObjectFirstChunkOnDoneCallback").
+api_none(python, "s3transfer/download", "GetObjectTask").
+api_none(python, "s3transfer/download", "IOCloseTask").
+api_none(python, "s3transfer/download", "IORenameFileTask").
+api_none(python, "s3transfer/download", "IOStreamingWriteTask").
+api_none(python, "s3transfer/download", "IOWriteTask").
+api_none(python, "s3transfer/download", "ImmediatelyWriteIOGetObjectTask").
+api_none(python, "s3transfer/download", "RetriesExceededError").
+api_none(python, "s3transfer/download", "S3DownloadFailedError").
+api_none(python, "s3transfer/download", "S3ValidationError").
+api_none(python, "s3transfer/download", "StreamReaderProgress").
+api_none(python, "s3transfer/download", "SubmissionTask").
+api_none(python, "s3transfer/download", "Task").
+api_none(python, "s3transfer/download", "calculate_num_parts").
+api_none(python, "s3transfer/download", "calculate_range_parameter").
+api_none(python, "s3transfer/download.CompleteDownloadNOOPTask", "transfer_id").
+api_none(python, "s3transfer/download.CountCallbackInvoker", "current_count").
+api_none(python, "s3transfer/download.CountCallbackInvoker", "increment").
+api_none(python, "s3transfer/download.DeferredOpenFile", "name").
+api_none(python, "s3transfer/download.DownloadFilenameOutputManager", "get_download_task_tag").
+api_none(python, "s3transfer/download.DownloadFilenameOutputManager", "get_final_io_task").
+api_none(python, "s3transfer/download.DownloadFilenameOutputManager", "get_io_write_task").
+api_none(python, "s3transfer/download.DownloadFilenameOutputManager", "is_compatible").
+api_none(python, "s3transfer/download.DownloadNonSeekableOutputManager", "get_download_task_tag").
+api_none(python, "s3transfer/download.DownloadNonSeekableOutputManager", "get_fileobj_for_io_writes").
+api_none(python, "s3transfer/download.DownloadNonSeekableOutputManager", "get_final_io_task").
+api_none(python, "s3transfer/download.DownloadNonSeekableOutputManager", "get_io_write_task").
+api_none(python, "s3transfer/download.DownloadNonSeekableOutputManager", "is_compatible").
+api_none(python, "s3transfer/download.DownloadOutputManager", "get_download_task_tag").
+api_none(python, "s3transfer/download.DownloadOutputManager", "get_fileobj_for_io_writes").
+api_none(python, "s3transfer/download.DownloadOutputManager", "get_final_io_task").
+api_none(python, "s3transfer/download.DownloadOutputManager", "get_io_write_task").
+api_none(python, "s3transfer/download.DownloadOutputManager", "is_compatible").
+api_none(python, "s3transfer/download.DownloadSeekableOutputManager", "get_download_task_tag").
+api_none(python, "s3transfer/download.DownloadSeekableOutputManager", "get_fileobj_for_io_writes").
+api_none(python, "s3transfer/download.DownloadSeekableOutputManager", "get_final_io_task").
+api_none(python, "s3transfer/download.DownloadSeekableOutputManager", "get_io_write_task").
+api_none(python, "s3transfer/download.DownloadSpecialFilenameOutputManager", "get_download_task_tag").
+api_none(python, "s3transfer/download.DownloadSpecialFilenameOutputManager", "get_final_io_task").
+api_none(python, "s3transfer/download.DownloadSpecialFilenameOutputManager", "get_io_write_task").
+api_none(python, "s3transfer/download.DownloadSubmissionTask", "transfer_id").
+api_none(python, "s3transfer/download.GetObjectFirstChunkOnDoneCallback", "set_task").
+api_none(python, "s3transfer/download.GetObjectTask", "get_response").
+api_none(python, "s3transfer/download.GetObjectTask", "transfer_id").
+api_none(python, "s3transfer/download.IOCloseTask", "transfer_id").
+api_none(python, "s3transfer/download.IORenameFileTask", "transfer_id").
+api_none(python, "s3transfer/download.IOStreamingWriteTask", "transfer_id").
+api_none(python, "s3transfer/download.IOWriteTask", "transfer_id").
+api_none(python, "s3transfer/download.ImmediatelyWriteIOGetObjectTask", "get_response").
+api_none(python, "s3transfer/download.ImmediatelyWriteIOGetObjectTask", "transfer_id").
+api_none(python, "s3transfer/download.SubmissionTask", "transfer_id").
+api_none(python, "s3transfer/download.Task", "transfer_id").
+api_none(python, "s3transfer/exceptions", "InvalidSubscriberMethodError").
+api_none(python, "s3transfer/exceptions", "RetriesExceededError").
+api_none(python, "s3transfer/exceptions", "S3CopyFailedError").
+api_none(python, "s3transfer/exceptions", "S3DownloadFailedError").
+api_none(python, "s3transfer/exceptions", "S3UploadFailedError").
+api_none(python, "s3transfer/exceptions", "S3ValidationError").
+api_none(python, "s3transfer/exceptions", "TransferNotDoneError").
+api_none(python, "s3transfer/futures", "BaseExecutor").
+api_none(python, "s3transfer/futures", "BaseTransferFuture").
+api_none(python, "s3transfer/futures", "BaseTransferMeta").
+api_none(python, "s3transfer/futures", "BoundedExecutor").
+api_none(python, "s3transfer/futures", "ExecutorFuture").
+api_none(python, "s3transfer/futures", "FunctionContainer").
+api_none(python, "s3transfer/futures", "NonThreadedExecutor").
+api_none(python, "s3transfer/futures", "NonThreadedExecutorFuture").
+api_none(python, "s3transfer/futures", "TaskSemaphore").
+api_none(python, "s3transfer/futures", "TransferCoordinator").
+api_none(python, "s3transfer/futures", "TransferFuture").
+api_none(python, "s3transfer/futures", "TransferMeta").
+api_none(python, "s3transfer/futures", "TransferNotDoneError").
+api_none(python, "s3transfer/futures", "get_context").
+api_none(python, "s3transfer/futures.BaseExecutor", "shutdown").
+api_none(python, "s3transfer/futures.BaseExecutor", "submit").
+api_none(python, "s3transfer/futures.BaseTransferFuture", "cancel").
+api_none(python, "s3transfer/futures.BaseTransferFuture", "done").
+api_none(python, "s3transfer/futures.BaseTransferFuture", "meta").
+api_none(python, "s3transfer/futures.BaseTransferFuture", "result").
+api_none(python, "s3transfer/futures.BaseTransferMeta", "call_args").
+api_none(python, "s3transfer/futures.BaseTransferMeta", "transfer_id").
+api_none(python, "s3transfer/futures.BaseTransferMeta", "user_context").
+api_none(python, "s3transfer/futures.NonThreadedExecutor", "shutdown").
+api_none(python, "s3transfer/futures.NonThreadedExecutorFuture", "done").
+api_none(python, "s3transfer/futures.TransferCoordinator", "add_associated_future").
+api_none(python, "s3transfer/futures.TransferCoordinator", "associated_futures").
+api_none(python, "s3transfer/futures.TransferCoordinator", "done").
+api_none(python, "s3transfer/futures.TransferCoordinator", "exception").
+api_none(python, "s3transfer/futures.TransferCoordinator", "failure_cleanups").
+api_none(python, "s3transfer/futures.TransferCoordinator", "remove_associated_future").
+api_none(python, "s3transfer/futures.TransferCoordinator", "result").
+api_none(python, "s3transfer/futures.TransferCoordinator", "set_exception").
+api_none(python, "s3transfer/futures.TransferCoordinator", "set_result").
+api_none(python, "s3transfer/futures.TransferCoordinator", "set_status_to_queued").
+api_none(python, "s3transfer/futures.TransferCoordinator", "set_status_to_running").
+api_none(python, "s3transfer/futures.TransferCoordinator", "status").
+api_none(python, "s3transfer/futures.TransferFuture", "meta").
+api_none(python, "s3transfer/futures.TransferMeta", "call_args").
+api_none(python, "s3transfer/futures.TransferMeta", "etag").
+api_none(python, "s3transfer/futures.TransferMeta", "provide_object_etag").
+api_none(python, "s3transfer/futures.TransferMeta", "provide_transfer_size").
+api_none(python, "s3transfer/futures.TransferMeta", "size").
+api_none(python, "s3transfer/futures.TransferMeta", "transfer_id").
+api_none(python, "s3transfer/futures.TransferMeta", "user_context").
+api_none(python, "s3transfer/manager", "BandwidthLimiter").
+api_none(python, "s3transfer/manager", "BoundedExecutor").
+api_none(python, "s3transfer/manager", "CopySubmissionTask").
+api_none(python, "s3transfer/manager", "DeleteSubmissionTask").
+api_none(python, "s3transfer/manager", "DownloadSubmissionTask").
+api_none(python, "s3transfer/manager", "LeakyBucket").
+api_none(python, "s3transfer/manager", "OSUtils").
+api_none(python, "s3transfer/manager", "SlidingWindowSemaphore").
+api_none(python, "s3transfer/manager", "TaskSemaphore").
+api_none(python, "s3transfer/manager", "TransferCoordinator").
+api_none(python, "s3transfer/manager", "TransferCoordinatorController").
+api_none(python, "s3transfer/manager", "TransferFuture").
+api_none(python, "s3transfer/manager", "TransferMeta").
+api_none(python, "s3transfer/manager", "UploadSubmissionTask").
+api_none(python, "s3transfer/manager.BandwidthLimiter", "get_bandwith_limited_stream").
+api_none(python, "s3transfer/manager.CopySubmissionTask", "transfer_id").
+api_none(python, "s3transfer/manager.DeleteSubmissionTask", "transfer_id").
+api_none(python, "s3transfer/manager.DownloadSubmissionTask", "transfer_id").
+api_none(python, "s3transfer/manager.SlidingWindowSemaphore", "current_count").
+api_none(python, "s3transfer/manager.TransferConfig", "get_deep_attr").
+api_none(python, "s3transfer/manager.TransferCoordinator", "add_associated_future").
+api_none(python, "s3transfer/manager.TransferCoordinator", "associated_futures").
+api_none(python, "s3transfer/manager.TransferCoordinator", "done").
+api_none(python, "s3transfer/manager.TransferCoordinator", "exception").
+api_none(python, "s3transfer/manager.TransferCoordinator", "failure_cleanups").
+api_none(python, "s3transfer/manager.TransferCoordinator", "remove_associated_future").
+api_none(python, "s3transfer/manager.TransferCoordinator", "result").
+api_none(python, "s3transfer/manager.TransferCoordinator", "set_exception").
+api_none(python, "s3transfer/manager.TransferCoordinator", "set_result").
+api_none(python, "s3transfer/manager.TransferCoordinator", "set_status_to_queued").
+api_none(python, "s3transfer/manager.TransferCoordinator", "set_status_to_running").
+api_none(python, "s3transfer/manager.TransferCoordinator", "status").
+api_none(python, "s3transfer/manager.TransferCoordinatorController", "add_transfer_coordinator").
+api_none(python, "s3transfer/manager.TransferCoordinatorController", "remove_transfer_coordinator").
+api_none(python, "s3transfer/manager.TransferCoordinatorController", "tracked_transfer_coordinators").
+api_none(python, "s3transfer/manager.TransferFuture", "meta").
+api_none(python, "s3transfer/manager.TransferManager", "client").
+api_none(python, "s3transfer/manager.TransferManager", "config").
+api_none(python, "s3transfer/manager.TransferMeta", "call_args").
+api_none(python, "s3transfer/manager.TransferMeta", "etag").
+api_none(python, "s3transfer/manager.TransferMeta", "provide_object_etag").
+api_none(python, "s3transfer/manager.TransferMeta", "provide_transfer_size").
+api_none(python, "s3transfer/manager.TransferMeta", "size").
+api_none(python, "s3transfer/manager.TransferMeta", "transfer_id").
+api_none(python, "s3transfer/manager.TransferMeta", "user_context").
+api_none(python, "s3transfer/manager.UploadSubmissionTask", "transfer_id").
+api_none(python, "s3transfer/processpool", "BaseTransferFuture").
+api_none(python, "s3transfer/processpool", "BaseTransferMeta").
+api_none(python, "s3transfer/processpool", "OSUtils").
+api_none(python, "s3transfer/processpool", "ProcessPoolTransferFuture").
+api_none(python, "s3transfer/processpool", "ProcessPoolTransferMeta").
+api_none(python, "s3transfer/processpool", "ProcessTransferConfig").
+api_none(python, "s3transfer/processpool", "RetriesExceededError").
+api_none(python, "s3transfer/processpool", "TransferMonitor").
+api_none(python, "s3transfer/processpool", "TransferState").
+api_none(python, "s3transfer/processpool", "calculate_num_parts").
+api_none(python, "s3transfer/processpool", "calculate_range_parameter").
+api_none(python, "s3transfer/processpool.BaseTransferFuture", "cancel").
+api_none(python, "s3transfer/processpool.BaseTransferFuture", "done").
+api_none(python, "s3transfer/processpool.BaseTransferFuture", "meta").
+api_none(python, "s3transfer/processpool.BaseTransferFuture", "result").
+api_none(python, "s3transfer/processpool.BaseTransferMeta", "call_args").
+api_none(python, "s3transfer/processpool.BaseTransferMeta", "transfer_id").
+api_none(python, "s3transfer/processpool.BaseTransferMeta", "user_context").
+api_none(python, "s3transfer/processpool.ProcessPoolTransferFuture", "meta").
+api_none(python, "s3transfer/processpool.ProcessPoolTransferMeta", "call_args").
+api_none(python, "s3transfer/processpool.ProcessPoolTransferMeta", "transfer_id").
+api_none(python, "s3transfer/processpool.ProcessPoolTransferMeta", "user_context").
+api_none(python, "s3transfer/processpool.TransferMonitor", "get_exception").
+api_none(python, "s3transfer/processpool.TransferMonitor", "is_done").
+api_none(python, "s3transfer/processpool.TransferMonitor", "notify_exception").
+api_none(python, "s3transfer/processpool.TransferMonitor", "notify_expected_jobs_to_complete").
+api_none(python, "s3transfer/processpool.TransferMonitor", "notify_new_transfer").
+api_none(python, "s3transfer/processpool.TransferState", "decrement_jobs_to_complete").
+api_none(python, "s3transfer/processpool.TransferState", "done").
+api_none(python, "s3transfer/processpool.TransferState", "exception").
+api_none(python, "s3transfer/processpool.TransferState", "jobs_to_complete").
+api_none(python, "s3transfer/processpool.TransferState", "set_done").
+api_none(python, "s3transfer/processpool.TransferState", "wait_till_done").
+api_none(python, "s3transfer/subscribers", "BaseSubscriber").
+api_none(python, "s3transfer/subscribers", "InvalidSubscriberMethodError").
+api_none(python, "s3transfer/subscribers.BaseSubscriber", "on_done").
+api_none(python, "s3transfer/subscribers.BaseSubscriber", "on_progress").
+api_none(python, "s3transfer/subscribers.BaseSubscriber", "on_queued").
+api_none(python, "s3transfer/tasks", "CompleteMultipartUploadTask").
+api_none(python, "s3transfer/tasks", "CreateMultipartUploadTask").
+api_none(python, "s3transfer/tasks", "SubmissionTask").
+api_none(python, "s3transfer/tasks", "Task").
+api_none(python, "s3transfer/tasks.CompleteMultipartUploadTask", "transfer_id").
+api_none(python, "s3transfer/tasks.CreateMultipartUploadTask", "transfer_id").
+api_none(python, "s3transfer/tasks.SubmissionTask", "transfer_id").
+api_none(python, "s3transfer/tasks.Task", "transfer_id").
+api_none(python, "s3transfer/upload", "AggregatedProgressCallback").
+api_none(python, "s3transfer/upload", "ChunksizeAdjuster").
+api_none(python, "s3transfer/upload", "CompleteMultipartUploadTask").
+api_none(python, "s3transfer/upload", "CreateMultipartUploadTask").
+api_none(python, "s3transfer/upload", "DeferredOpenFile").
+api_none(python, "s3transfer/upload", "InterruptReader").
+api_none(python, "s3transfer/upload", "PutObjectTask").
+api_none(python, "s3transfer/upload", "SubmissionTask").
+api_none(python, "s3transfer/upload", "Task").
+api_none(python, "s3transfer/upload", "UploadFilenameInputManager").
+api_none(python, "s3transfer/upload", "UploadInputManager").
+api_none(python, "s3transfer/upload", "UploadNonSeekableInputManager").
+api_none(python, "s3transfer/upload", "UploadPartTask").
+api_none(python, "s3transfer/upload", "UploadSeekableInputManager").
+api_none(python, "s3transfer/upload", "UploadSubmissionTask").
+api_none(python, "s3transfer/upload.CompleteMultipartUploadTask", "transfer_id").
+api_none(python, "s3transfer/upload.CreateMultipartUploadTask", "transfer_id").
+api_none(python, "s3transfer/upload.DeferredOpenFile", "name").
+api_none(python, "s3transfer/upload.PutObjectTask", "transfer_id").
+api_none(python, "s3transfer/upload.SubmissionTask", "transfer_id").
+api_none(python, "s3transfer/upload.Task", "transfer_id").
+api_none(python, "s3transfer/upload.UploadFilenameInputManager", "is_compatible").
+api_none(python, "s3transfer/upload.UploadFilenameInputManager", "requires_multipart_upload").
+api_none(python, "s3transfer/upload.UploadFilenameInputManager", "stores_body_in_memory").
+api_none(python, "s3transfer/upload.UploadInputManager", "get_put_object_body").
+api_none(python, "s3transfer/upload.UploadInputManager", "is_compatible").
+api_none(python, "s3transfer/upload.UploadInputManager", "provide_transfer_size").
+api_none(python, "s3transfer/upload.UploadInputManager", "requires_multipart_upload").
+api_none(python, "s3transfer/upload.UploadInputManager", "stores_body_in_memory").
+api_none(python, "s3transfer/upload.UploadInputManager", "yield_upload_part_bodies").
+api_none(python, "s3transfer/upload.UploadNonSeekableInputManager", "provide_transfer_size").
+api_none(python, "s3transfer/upload.UploadNonSeekableInputManager", "stores_body_in_memory").
+api_none(python, "s3transfer/upload.UploadPartTask", "transfer_id").
+api_none(python, "s3transfer/upload.UploadSeekableInputManager", "requires_multipart_upload").
+api_none(python, "s3transfer/upload.UploadSeekableInputManager", "stores_body_in_memory").
+api_none(python, "s3transfer/upload.UploadSubmissionTask", "transfer_id").
+api_none(python, "s3transfer/utils", "ChunksizeAdjuster").
+api_none(python, "s3transfer/utils", "CountCallbackInvoker").
+api_none(python, "s3transfer/utils", "DeferredOpenFile").
+api_none(python, "s3transfer/utils", "FunctionContainer").
+api_none(python, "s3transfer/utils", "NoResourcesAvailable").
+api_none(python, "s3transfer/utils", "OSUtils").
+api_none(python, "s3transfer/utils", "SlidingWindowSemaphore").
+api_none(python, "s3transfer/utils", "StreamReaderProgress").
+api_none(python, "s3transfer/utils", "TaskSemaphore").
+api_none(python, "s3transfer/utils", "calculate_num_parts").
+api_none(python, "s3transfer/utils", "calculate_range_parameter").
+api_none(python, "s3transfer/utils.CountCallbackInvoker", "current_count").
+api_none(python, "s3transfer/utils.CountCallbackInvoker", "increment").
+api_none(python, "s3transfer/utils.DeferredOpenFile", "name").
+api_none(python, "s3transfer/utils.ReadFileChunk", "disable_callback").
+api_none(python, "s3transfer/utils.ReadFileChunk", "enable_callback").
+api_none(python, "s3transfer/utils.ReadFileChunk", "tell").
+api_none(python, "s3transfer/utils.SlidingWindowSemaphore", "current_count").

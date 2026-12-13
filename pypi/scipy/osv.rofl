@@ -1,0 +1,21 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "scipy", "1.18.1", 4, 20261213).
+advisory(pypi, "scipy", "GHSA-xp76-357g-9wqq", high, "SciPy creates insecure temporary directories").
+advisory_alias("GHSA-xp76-357g-9wqq", "CVE-2013-4251").
+advisory_alias("GHSA-xp76-357g-9wqq", "PYSEC-2019-156").
+advisory_range("GHSA-xp76-357g-9wqq", "scipy", "0", "0.12.1").
+advisory(pypi, "scipy", "PYSEC-2019-156", unrated, "The scipy.weave component in SciPy before 0.12.1 creates insecure temporary directories.").
+advisory_alias("PYSEC-2019-156", "CVE-2013-4251").
+advisory_alias("PYSEC-2019-156", "GHSA-xp76-357g-9wqq").
+advisory_range("PYSEC-2019-156", "scipy", "0", "0.12.1").
+advisory(pypi, "scipy", "PYSEC-2023-102", unrated, "A refcounting issue which leads to potential memory leak was discovered in scipy commit 8627df31ab in Py_FindObjects() function.").
+advisory_alias("PYSEC-2023-102", "CVE-2023-25399").
+advisory_alias("PYSEC-2023-102", "GHSA-9jx5-6pgf-crrp").
+advisory_range("PYSEC-2023-102", "scipy", "0", "1.10.0").
+advisory(pypi, "scipy", "PYSEC-2023-114", unrated, "** DISPUTED ** A use-after-free issue was discovered in Py_FindObjects() function in SciPy versions prior to 1.8.0. NOTE: the vendor and discoverer indicate that this is not a security issue.").
+advisory_alias("PYSEC-2023-114", "CVE-2023-29824").
+advisory_alias("PYSEC-2023-114", "GHSA-jrfm-2h82-xg28").
+advisory_range("PYSEC-2023-114", "scipy", "0", "1.8.0").

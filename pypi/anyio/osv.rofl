@@ -1,0 +1,29 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "anyio", "4.16.0", 6, 20261213).
+advisory(pypi, "anyio", "GHSA-3w57-8xmc-8v26", high, "AnyIO run_process/open_process ignores extra_groups and can retain parent supplementary groups").
+advisory_alias("GHSA-3w57-8xmc-8v26", "CVE-2026-63349").
+advisory_alias("GHSA-3w57-8xmc-8v26", "PYSEC-2026-4023").
+advisory_range("GHSA-3w57-8xmc-8v26", "anyio", "4.14.0", "4.14.2").
+advisory(pypi, "anyio", "GHSA-5p39-cfhj-2xmp", moderate, "AnyIO process-pool workers can block indefinitely on undrained stderr").
+advisory_alias("GHSA-5p39-cfhj-2xmp", "CVE-2026-64847").
+advisory_alias("GHSA-5p39-cfhj-2xmp", "PYSEC-2026-4024").
+advisory_range("GHSA-5p39-cfhj-2xmp", "anyio", "0", "4.14.2").
+advisory(pypi, "anyio", "GHSA-82r6-8w77-94w6", critical, "AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing").
+advisory_alias("GHSA-82r6-8w77-94w6", "CVE-2026-63374").
+advisory_alias("GHSA-82r6-8w77-94w6", "PYSEC-2026-4025").
+advisory_range("GHSA-82r6-8w77-94w6", "anyio", "0", "4.14.2").
+advisory(pypi, "anyio", "PYSEC-2026-4023", unrated, "AnyIO run_process/open_process ignores extra_groups and can retain parent supplementary groups").
+advisory_alias("PYSEC-2026-4023", "CVE-2026-63349").
+advisory_alias("PYSEC-2026-4023", "GHSA-3w57-8xmc-8v26").
+advisory_range("PYSEC-2026-4023", "anyio", "4.14.0", "4.14.2").
+advisory(pypi, "anyio", "PYSEC-2026-4024", unrated, "AnyIO process-pool workers can block indefinitely on undrained stderr").
+advisory_alias("PYSEC-2026-4024", "CVE-2026-64847").
+advisory_alias("PYSEC-2026-4024", "GHSA-5p39-cfhj-2xmp").
+advisory_range("PYSEC-2026-4024", "anyio", "0", "4.14.2").
+advisory(pypi, "anyio", "PYSEC-2026-4025", unrated, "AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing").
+advisory_alias("PYSEC-2026-4025", "CVE-2026-63374").
+advisory_alias("PYSEC-2026-4025", "GHSA-82r6-8w77-94w6").
+advisory_range("PYSEC-2026-4025", "anyio", "0", "4.14.2").

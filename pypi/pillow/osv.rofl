@@ -1,0 +1,1017 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pillow", "13.0.0", 214, 20261213).
+advisory(pypi, "pillow", "GHSA-22hg-r758-rrw9", high, "Pillow: Infinite loop in MIC n_frames when the embedded TIFF").
+advisory_alias("GHSA-22hg-r758-rrw9", "BIT-pillow-2026-112390").
+advisory_alias("GHSA-22hg-r758-rrw9", "CVE-2026-112390").
+advisory_range("GHSA-22hg-r758-rrw9", "pillow", "7.2.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-24rc-8hj2-v98c", moderate, "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode").
+advisory_alias("GHSA-24rc-8hj2-v98c", "BIT-pillow-2026-96638").
+advisory_alias("GHSA-24rc-8hj2-v98c", "CVE-2026-96638").
+advisory_range("GHSA-24rc-8hj2-v98c", "pillow", "9.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-254f-3936-288h", moderate, "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()").
+advisory_alias("GHSA-254f-3936-288h", "BIT-pillow-2026-112391").
+advisory_alias("GHSA-254f-3936-288h", "CVE-2026-112391").
+advisory_range("GHSA-254f-3936-288h", "pillow", "5.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-27h8-gf7j-v5hc", high, "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images").
+advisory_alias("GHSA-27h8-gf7j-v5hc", "BIT-pillow-2026-112392").
+advisory_alias("GHSA-27h8-gf7j-v5hc", "CVE-2026-112392").
+advisory_alias("GHSA-27h8-gf7j-v5hc", "PYSEC-2026-4326").
+advisory_range("GHSA-27h8-gf7j-v5hc", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-332p-7hrc-92wf", critical, "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO").
+advisory_alias("GHSA-332p-7hrc-92wf", "BIT-pillow-2026-112393").
+advisory_alias("GHSA-332p-7hrc-92wf", "CVE-2026-112393").
+advisory_range("GHSA-332p-7hrc-92wf", "pillow", "2.0.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-3c5c-7235-994j", high, "Pillow buffer overflow in ImagingPcdDecode").
+advisory_alias("GHSA-3c5c-7235-994j", "CVE-2016-2533").
+advisory_alias("GHSA-3c5c-7235-994j", "PYSEC-2016-19").
+advisory_range("GHSA-3c5c-7235-994j", "pillow", "0", "3.1.1").
+advisory(pypi, "pillow", "GHSA-3f63-hfp8-52jq", critical, "Arbitrary Code Execution in Pillow").
+advisory_alias("GHSA-3f63-hfp8-52jq", "BIT-pillow-2023-50447").
+advisory_alias("GHSA-3f63-hfp8-52jq", "CVE-2023-50447").
+advisory_alias("GHSA-3f63-hfp8-52jq", "PYSEC-2026-457").
+advisory_range("GHSA-3f63-hfp8-52jq", "pillow", "0", "10.2.0").
+advisory(pypi, "pillow", "GHSA-3j72-p6qg-6xp7", high, "Pillow: TarIO negative size field causes infinite CPU-spin loop").
+advisory_alias("GHSA-3j72-p6qg-6xp7", "BIT-pillow-2026-96642").
+advisory_alias("GHSA-3j72-p6qg-6xp7", "CVE-2026-96642").
+advisory_alias("GHSA-3j72-p6qg-6xp7", "PYSEC-2026-4341").
+advisory_range("GHSA-3j72-p6qg-6xp7", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-3wvg-mj6g-m9cv", high, "Pillow Uncontrolled Resource Consumption").
+advisory_alias("GHSA-3wvg-mj6g-m9cv", "BIT-pillow-2021-27922").
+advisory_alias("GHSA-3wvg-mj6g-m9cv", "CVE-2021-27922").
+advisory_alias("GHSA-3wvg-mj6g-m9cv", "PYSEC-2021-41").
+advisory_range("GHSA-3wvg-mj6g-m9cv", "pillow", "0", "8.1.2").
+advisory(pypi, "pillow", "GHSA-3xv8-3j54-hgrp", high, "Out-of-bounds read in Pillow").
+advisory_alias("GHSA-3xv8-3j54-hgrp", "BIT-pillow-2020-10378").
+advisory_alias("GHSA-3xv8-3j54-hgrp", "CVE-2020-10378").
+advisory_alias("GHSA-3xv8-3j54-hgrp", "PYSEC-2020-77").
+advisory_range("GHSA-3xv8-3j54-hgrp", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "GHSA-43fq-w8qq-v88h", critical, "Out-of-bounds read in Pillow").
+advisory_alias("GHSA-43fq-w8qq-v88h", "BIT-pillow-2020-11538").
+advisory_alias("GHSA-43fq-w8qq-v88h", "CVE-2020-11538").
+advisory_alias("GHSA-43fq-w8qq-v88h", "PYSEC-2020-80").
+advisory_range("GHSA-43fq-w8qq-v88h", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "GHSA-44wm-f244-xhp3", high, "Pillow buffer overflow vulnerability").
+advisory_alias("GHSA-44wm-f244-xhp3", "BIT-pillow-2024-28219").
+advisory_alias("GHSA-44wm-f244-xhp3", "CVE-2024-28219").
+advisory_alias("GHSA-44wm-f244-xhp3", "PYSEC-2026-1793").
+advisory_range("GHSA-44wm-f244-xhp3", "pillow", "0", "10.3.0").
+advisory(pypi, "pillow", "GHSA-4558-3h8r-v8xp", moderate, "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size").
+advisory_alias("GHSA-4558-3h8r-v8xp", "BIT-pillow-2026-112394").
+advisory_alias("GHSA-4558-3h8r-v8xp", "CVE-2026-112394").
+advisory_alias("GHSA-4558-3h8r-v8xp", "PYSEC-2026-4327").
+advisory_range("GHSA-4558-3h8r-v8xp", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-45hq-cxwh-f6vc", high, "Pillow `BdfFontFile`: `Image.new()` called without `_decompression_bomb_check()` — bomb protection bypass via font loading").
+advisory_alias("GHSA-45hq-cxwh-f6vc", "BIT-pillow-2026-55379").
+advisory_alias("GHSA-45hq-cxwh-f6vc", "CVE-2026-55379").
+advisory_alias("GHSA-45hq-cxwh-f6vc", "PYSEC-2026-2255").
+advisory_range("GHSA-45hq-cxwh-f6vc", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-462x-pgg6-55fp", moderate, "Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)").
+advisory_alias("GHSA-462x-pgg6-55fp", "BIT-pillow-2026-112395").
+advisory_alias("GHSA-462x-pgg6-55fp", "CVE-2026-112395").
+advisory_range("GHSA-462x-pgg6-55fp", "pillow", "8.2.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-4fx9-vc88-q2xc", low, "Infinite loop in Pillow").
+advisory_range("GHSA-4fx9-vc88-q2xc", "pillow", "0", "9.0.0").
+advisory(pypi, "pillow", "GHSA-4rm8-3hmm-39fg", moderate, "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise").
+advisory_alias("GHSA-4rm8-3hmm-39fg", "BIT-pillow-2026-96641").
+advisory_alias("GHSA-4rm8-3hmm-39fg", "CVE-2026-96641").
+advisory_alias("GHSA-4rm8-3hmm-39fg", "PYSEC-2026-4340").
+advisory_range("GHSA-4rm8-3hmm-39fg", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-4rr5-89j8-mwwm", moderate, "Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer").
+advisory_alias("GHSA-4rr5-89j8-mwwm", "BIT-pillow-2026-112396").
+advisory_alias("GHSA-4rr5-89j8-mwwm", "CVE-2026-112396").
+advisory_alias("GHSA-4rr5-89j8-mwwm", "PYSEC-2026-4328").
+advisory_range("GHSA-4rr5-89j8-mwwm", "pillow", "11.3.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-4x4j-2g7c-83w6", moderate, "Pillow: WindowsViewer.get_command() OS command injection via unescaped shell path").
+advisory_alias("GHSA-4x4j-2g7c-83w6", "BIT-pillow-2026-55798").
+advisory_alias("GHSA-4x4j-2g7c-83w6", "CVE-2026-55798").
+advisory_alias("GHSA-4x4j-2g7c-83w6", "PYSEC-2026-2257").
+advisory_range("GHSA-4x4j-2g7c-83w6", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-57h3-9rgr-c24m", critical, "Out of bounds write in Pillow").
+advisory_alias("GHSA-57h3-9rgr-c24m", "BIT-pillow-2021-25289").
+advisory_alias("GHSA-57h3-9rgr-c24m", "CVE-2021-25289").
+advisory_alias("GHSA-57h3-9rgr-c24m", "PYSEC-2021-35").
+advisory_range("GHSA-57h3-9rgr-c24m", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "GHSA-58r4-6rv3-gfh8", high, "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image").
+advisory_alias("GHSA-58r4-6rv3-gfh8", "BIT-pillow-2026-112397").
+advisory_alias("GHSA-58r4-6rv3-gfh8", "CVE-2026-112397").
+advisory_alias("GHSA-58r4-6rv3-gfh8", "PYSEC-2026-4329").
+advisory_range("GHSA-58r4-6rv3-gfh8", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-5gm3-px64-rw72", high, "Uncontrolled Resource Consumption in Pillow").
+advisory_alias("GHSA-5gm3-px64-rw72", "CVE-2019-19911").
+advisory_alias("GHSA-5gm3-px64-rw72", "PYSEC-2020-172").
+advisory_range("GHSA-5gm3-px64-rw72", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "GHSA-5x8w-8jj5-q52h", critical, "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution").
+advisory_alias("GHSA-5x8w-8jj5-q52h", "BIT-pillow-2026-112398").
+advisory_alias("GHSA-5x8w-8jj5-q52h", "CVE-2026-112398").
+advisory_alias("GHSA-5x8w-8jj5-q52h", "PYSEC-2026-4330").
+advisory_range("GHSA-5x8w-8jj5-q52h", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-5x94-69rx-g8h2", high, "Pillow: `FontFile.compile()`: `Image.new()` called without `_decompression_bomb_check()`").
+advisory_alias("GHSA-5x94-69rx-g8h2", "BIT-pillow-2026-54060").
+advisory_alias("GHSA-5x94-69rx-g8h2", "CVE-2026-54060").
+advisory_alias("GHSA-5x94-69rx-g8h2", "PYSEC-2026-2254").
+advisory_range("GHSA-5x94-69rx-g8h2", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-5xm2-6676-qcp9", high, "Pillow: APNG background disposal allocates full canvas before decompression bomb check").
+advisory_alias("GHSA-5xm2-6676-qcp9", "BIT-pillow-2026-112399").
+advisory_alias("GHSA-5xm2-6676-qcp9", "CVE-2026-112399").
+advisory_range("GHSA-5xm2-6676-qcp9", "pillow", "8.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-5xmw-vc9v-4wf2", moderate, "Pillow has a heap buffer overflow with nested list coordinates").
+advisory_alias("GHSA-5xmw-vc9v-4wf2", "BIT-pillow-2026-42309").
+advisory_alias("GHSA-5xmw-vc9v-4wf2", "CVE-2026-42309").
+advisory_alias("GHSA-5xmw-vc9v-4wf2", "PYSEC-2026-2251").
+advisory_range("GHSA-5xmw-vc9v-4wf2", "pillow", "11.2.1", "12.2.0").
+advisory(pypi, "pillow", "GHSA-62p4-gmf7-7g93", high, "Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files)").
+advisory_alias("GHSA-62p4-gmf7-7g93", "BIT-pillow-2026-54058").
+advisory_alias("GHSA-62p4-gmf7-7g93", "CVE-2026-54058").
+advisory_alias("GHSA-62p4-gmf7-7g93", "PYSEC-2026-3493").
+advisory_range("GHSA-62p4-gmf7-7g93", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-654x-cwwv-5j9c", moderate, "Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1").
+advisory_alias("GHSA-654x-cwwv-5j9c", "BIT-pillow-2026-114501").
+advisory_alias("GHSA-654x-cwwv-5j9c", "CVE-2026-114501").
+advisory_alias("GHSA-654x-cwwv-5j9c", "PYSEC-2026-4336").
+advisory_range("GHSA-654x-cwwv-5j9c", "pillow", "11.2.1", "13.0.0").
+advisory(pypi, "pillow", "GHSA-65qm-jvmh-6pqg", high, "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS").
+advisory_alias("GHSA-65qm-jvmh-6pqg", "BIT-pillow-2026-112400").
+advisory_alias("GHSA-65qm-jvmh-6pqg", "CVE-2026-112400").
+advisory_range("GHSA-65qm-jvmh-6pqg", "pillow", "9.2.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-6r8x-57c9-28j4", high, "Pillow: Heap out-of-bounds write `Image.paste()` / `Image.crop()` via signed coordinate overflow").
+advisory_alias("GHSA-6r8x-57c9-28j4", "BIT-pillow-2026-59199").
+advisory_alias("GHSA-6r8x-57c9-28j4", "CVE-2026-59199").
+advisory_alias("GHSA-6r8x-57c9-28j4", "PYSEC-2026-3451").
+advisory_range("GHSA-6r8x-57c9-28j4", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-74r2-7ff9-mjj2", moderate, "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()").
+advisory_alias("GHSA-74r2-7ff9-mjj2", "BIT-pillow-2026-112401").
+advisory_alias("GHSA-74r2-7ff9-mjj2", "CVE-2026-112401").
+advisory_range("GHSA-74r2-7ff9-mjj2", "pillow", "5.4.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-7534-mm45-c74v", critical, "Buffer Overflow in Pillow").
+advisory_alias("GHSA-7534-mm45-c74v", "BIT-pillow-2021-34552").
+advisory_alias("GHSA-7534-mm45-c74v", "CVE-2021-34552").
+advisory_alias("GHSA-7534-mm45-c74v", "PYSEC-2021-331").
+advisory_range("GHSA-7534-mm45-c74v", "pillow", "0", "8.3.0").
+advisory(pypi, "pillow", "GHSA-77gc-v2xv-rvvh", high, "Out-of-bounds Read in Pillow").
+advisory_alias("GHSA-77gc-v2xv-rvvh", "BIT-pillow-2021-25287").
+advisory_alias("GHSA-77gc-v2xv-rvvh", "CVE-2021-25287").
+advisory_alias("GHSA-77gc-v2xv-rvvh", "PYSEC-2021-137").
+advisory_range("GHSA-77gc-v2xv-rvvh", "pillow", "2.4.0", "8.2.0").
+advisory(pypi, "pillow", "GHSA-78g4-xqwv-q3g8", high, "Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()").
+advisory_range("GHSA-78g4-xqwv-q3g8", "pillow", "11.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-7mwm-ghpf-9vrm", high, "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform").
+advisory_alias("GHSA-7mwm-ghpf-9vrm", "BIT-pillow-2026-112402").
+advisory_alias("GHSA-7mwm-ghpf-9vrm", "CVE-2026-112402").
+advisory_alias("GHSA-7mwm-ghpf-9vrm", "PYSEC-2026-4331").
+advisory_range("GHSA-7mwm-ghpf-9vrm", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-7r7m-5h27-29hp", high, "Potential infinite loop in Pillow").
+advisory_alias("GHSA-7r7m-5h27-29hp", "BIT-pillow-2021-28676").
+advisory_alias("GHSA-7r7m-5h27-29hp", "CVE-2021-28676").
+advisory_alias("GHSA-7r7m-5h27-29hp", "PYSEC-2021-92").
+advisory_range("GHSA-7r7m-5h27-29hp", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "GHSA-8843-m7mw-mxqm", high, "Buffer overflow in Pillow").
+advisory_alias("GHSA-8843-m7mw-mxqm", "BIT-pillow-2020-10379").
+advisory_alias("GHSA-8843-m7mw-mxqm", "CVE-2020-10379").
+advisory_alias("GHSA-8843-m7mw-mxqm", "PYSEC-2020-78").
+advisory_range("GHSA-8843-m7mw-mxqm", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "GHSA-8g5g-8vmr-9782", critical, "Pillow: Heap buffer overflow in ImagingJpegDecode").
+advisory_alias("GHSA-8g5g-8vmr-9782", "BIT-pillow-2026-112403").
+advisory_alias("GHSA-8g5g-8vmr-9782", "CVE-2026-112403").
+advisory_alias("GHSA-8g5g-8vmr-9782", "PYSEC-2026-4332").
+advisory_range("GHSA-8g5g-8vmr-9782", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-8ghj-p4vj-mr35", high, "Pillow Denial of Service vulnerability").
+advisory_alias("GHSA-8ghj-p4vj-mr35", "BIT-pillow-2023-44271").
+advisory_alias("GHSA-8ghj-p4vj-mr35", "CVE-2023-44271").
+advisory_alias("GHSA-8ghj-p4vj-mr35", "PYSEC-2023-227").
+advisory_range("GHSA-8ghj-p4vj-mr35", "pillow", "0", "10.0.0").
+advisory(pypi, "pillow", "GHSA-8m9x-pxwq-j236", critical, "Pillow command injection").
+advisory_alias("GHSA-8m9x-pxwq-j236", "CVE-2014-3007").
+advisory_alias("GHSA-8m9x-pxwq-j236", "PYSEC-2014-87").
+advisory_range("GHSA-8m9x-pxwq-j236", "pillow", "0", "2.5.0").
+advisory(pypi, "pillow", "GHSA-8v84-f9pq-wr9x", high, "Pillow `PcfFontFile._load_bitmaps()`: `Image.frombytes()` called without `_decompression_bomb_check()` — bomb protection bypass via PCF font loading").
+advisory_alias("GHSA-8v84-f9pq-wr9x", "BIT-pillow-2026-54059").
+advisory_alias("GHSA-8v84-f9pq-wr9x", "CVE-2026-54059").
+advisory_alias("GHSA-8v84-f9pq-wr9x", "PYSEC-2026-2253").
+advisory_range("GHSA-8v84-f9pq-wr9x", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-8vj2-vxx3-667w", critical, "Arbitrary expression injection in Pillow").
+advisory_alias("GHSA-8vj2-vxx3-667w", "BIT-pillow-2022-22817").
+advisory_alias("GHSA-8vj2-vxx3-667w", "CVE-2022-22817").
+advisory_alias("GHSA-8vj2-vxx3-667w", "PYSEC-2022-10").
+advisory_range("GHSA-8vj2-vxx3-667w", "pillow", "0", "9.0.1").
+advisory(pypi, "pillow", "GHSA-8xjq-8fcg-g5hw", high, "Out-of-bounds Write in Pillow").
+advisory_alias("GHSA-8xjq-8fcg-g5hw", "BIT-pillow-2021-25290").
+advisory_alias("GHSA-8xjq-8fcg-g5hw", "CVE-2021-25290").
+advisory_alias("GHSA-8xjq-8fcg-g5hw", "PYSEC-2021-36").
+advisory_range("GHSA-8xjq-8fcg-g5hw", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "GHSA-8xjv-v9xq-m5h9", high, "Pillow Buffer overflow in ImagingFliDecode").
+advisory_alias("GHSA-8xjv-v9xq-m5h9", "CVE-2016-0775").
+advisory_alias("GHSA-8xjv-v9xq-m5h9", "PYSEC-2016-6").
+advisory_range("GHSA-8xjv-v9xq-m5h9", "pillow", "0", "3.1.1").
+advisory(pypi, "pillow", "GHSA-95q3-8gr9-gm8w", high, "Pillow Denial of Service by Uncontrolled Resource Consumption").
+advisory_alias("GHSA-95q3-8gr9-gm8w", "BIT-pillow-2021-27923").
+advisory_alias("GHSA-95q3-8gr9-gm8w", "CVE-2021-27923").
+advisory_alias("GHSA-95q3-8gr9-gm8w", "PYSEC-2021-42").
+advisory_range("GHSA-95q3-8gr9-gm8w", "pillow", "0", "8.1.2").
+advisory(pypi, "pillow", "GHSA-98vv-pw6r-q6q4", high, "Uncontrolled Resource Consumption in pillow").
+advisory_alias("GHSA-98vv-pw6r-q6q4", "BIT-pillow-2021-23437").
+advisory_alias("GHSA-98vv-pw6r-q6q4", "CVE-2021-23437").
+advisory_alias("GHSA-98vv-pw6r-q6q4", "PYSEC-2021-317").
+advisory_alias("GHSA-98vv-pw6r-q6q4", "SNYK-PYTHON-PILLOW-1319443").
+advisory_range("GHSA-98vv-pw6r-q6q4", "pillow", "5.2.0", "8.3.2").
+advisory(pypi, "pillow", "GHSA-9hw9-ch79-4vh6", high, "Pillow: Controlled heap out-of-bounds write in Pillow `ImageCmsTransform.apply()` via output mode mismatch").
+advisory_alias("GHSA-9hw9-ch79-4vh6", "BIT-pillow-2026-59205").
+advisory_alias("GHSA-9hw9-ch79-4vh6", "CVE-2026-59205").
+advisory_alias("GHSA-9hw9-ch79-4vh6", "PYSEC-2026-3453").
+advisory_range("GHSA-9hw9-ch79-4vh6", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-9hx2-hgq2-2g4f", moderate, "Regular Expression Denial of Service (ReDoS) in Pillow").
+advisory_alias("GHSA-9hx2-hgq2-2g4f", "BIT-pillow-2021-25292").
+advisory_alias("GHSA-9hx2-hgq2-2g4f", "CVE-2021-25292").
+advisory_alias("GHSA-9hx2-hgq2-2g4f", "PYSEC-2021-38").
+advisory_range("GHSA-9hx2-hgq2-2g4f", "pillow", "5.1.0", "8.1.1").
+advisory(pypi, "pillow", "GHSA-9j59-75qj-795w", high, "Path traversal in Pillow").
+advisory_alias("GHSA-9j59-75qj-795w", "BIT-pillow-2022-24303").
+advisory_alias("GHSA-9j59-75qj-795w", "CVE-2022-24303").
+advisory_alias("GHSA-9j59-75qj-795w", "PYSEC-2022-168").
+advisory_range("GHSA-9j59-75qj-795w", "pillow", "0", "9.0.1").
+advisory(pypi, "pillow", "GHSA-9v9v-9qvf-h2hj", high, "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)").
+advisory_alias("GHSA-9v9v-9qvf-h2hj", "BIT-pillow-2026-96644").
+advisory_alias("GHSA-9v9v-9qvf-h2hj", "CVE-2026-96644").
+advisory_alias("GHSA-9v9v-9qvf-h2hj", "PYSEC-2026-4343").
+advisory_range("GHSA-9v9v-9qvf-h2hj", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-c6hw-5grf-ff96", high, "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels").
+advisory_alias("GHSA-c6hw-5grf-ff96", "BIT-pillow-2026-112404").
+advisory_alias("GHSA-c6hw-5grf-ff96", "CVE-2026-112404").
+advisory_range("GHSA-c6hw-5grf-ff96", "pillow", "8.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-cfh3-3jmp-rvhc", high, "Pillow affected by out-of-bounds write when loading PSD images").
+advisory_alias("GHSA-cfh3-3jmp-rvhc", "BIT-pillow-2026-25990").
+advisory_alias("GHSA-cfh3-3jmp-rvhc", "CVE-2026-25990").
+advisory_alias("GHSA-cfh3-3jmp-rvhc", "PYSEC-2026-2249").
+advisory_range("GHSA-cfh3-3jmp-rvhc", "pillow", "10.3.0", "12.1.1").
+advisory(pypi, "pillow", "GHSA-cfmr-38g9-f2h7", high, "Pillow denial of service via Crafted Block Size").
+advisory_alias("GHSA-cfmr-38g9-f2h7", "CVE-2014-3589").
+advisory_alias("GHSA-cfmr-38g9-f2h7", "PYSEC-2014-10").
+advisory_range("GHSA-cfmr-38g9-f2h7", "pillow", "0", "2.3.2").
+advisory_range("GHSA-cfmr-38g9-f2h7", "pillow", "2.5", "2.5.2").
+advisory(pypi, "pillow", "GHSA-cp9v-662q-vvx9", high, "Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0").
+advisory_alias("GHSA-cp9v-662q-vvx9", "BIT-pillow-2026-112405").
+advisory_alias("GHSA-cp9v-662q-vvx9", "CVE-2026-112405").
+advisory_alias("GHSA-cp9v-662q-vvx9", "PYSEC-2026-4333").
+advisory_range("GHSA-cp9v-662q-vvx9", "pillow", "12.0.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-cqhg-xjhh-p8hf", high, "Out-of-bounds reads in Pillow").
+advisory_alias("GHSA-cqhg-xjhh-p8hf", "BIT-pillow-2020-10177").
+advisory_alias("GHSA-cqhg-xjhh-p8hf", "CVE-2020-10177").
+advisory_alias("GHSA-cqhg-xjhh-p8hf", "PYSEC-2020-76").
+advisory_range("GHSA-cqhg-xjhh-p8hf", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "GHSA-f2g6-542v-9j58", high, "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle").
+advisory_alias("GHSA-f2g6-542v-9j58", "BIT-pillow-2026-112406").
+advisory_alias("GHSA-f2g6-542v-9j58", "CVE-2026-112406").
+advisory_range("GHSA-f2g6-542v-9j58", "pillow", "5.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-f4w8-cv6p-x6r5", high, "Pillow Denial of Service by Uncontrolled Resource Consumption").
+advisory_alias("GHSA-f4w8-cv6p-x6r5", "BIT-pillow-2021-27921").
+advisory_alias("GHSA-f4w8-cv6p-x6r5", "CVE-2021-27921").
+advisory_alias("GHSA-f4w8-cv6p-x6r5", "PYSEC-2021-40").
+advisory_range("GHSA-f4w8-cv6p-x6r5", "pillow", "0", "8.1.2").
+advisory(pypi, "pillow", "GHSA-f5g8-5qq7-938w", high, "Pillow Out-of-bounds Read").
+advisory_alias("GHSA-f5g8-5qq7-938w", "BIT-pillow-2020-35653").
+advisory_alias("GHSA-f5g8-5qq7-938w", "CVE-2020-35653").
+advisory_alias("GHSA-f5g8-5qq7-938w", "PYSEC-2021-69").
+advisory_range("GHSA-f5g8-5qq7-938w", "pillow", "0", "8.1.0").
+advisory(pypi, "pillow", "GHSA-fc9g-5qg7-mf45", moderate, "Pillow: Quadratic GIF comment copying during save").
+advisory_alias("GHSA-fc9g-5qg7-mf45", "BIT-pillow-2026-112891").
+advisory_alias("GHSA-fc9g-5qg7-mf45", "CVE-2026-112891").
+advisory_range("GHSA-fc9g-5qg7-mf45", "pillow", "9.2.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-fj7v-r99m-22gq", moderate, "Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images").
+advisory_alias("GHSA-fj7v-r99m-22gq", "BIT-pillow-2026-59198").
+advisory_alias("GHSA-fj7v-r99m-22gq", "CVE-2026-59198").
+advisory_alias("GHSA-fj7v-r99m-22gq", "PYSEC-2026-3494").
+advisory_range("GHSA-fj7v-r99m-22gq", "pillow", "5.2.0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-g4qv-2jxx-769h", high, "Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time").
+advisory_alias("GHSA-g4qv-2jxx-769h", "BIT-pillow-2026-96643").
+advisory_alias("GHSA-g4qv-2jxx-769h", "CVE-2026-96643").
+advisory_alias("GHSA-g4qv-2jxx-769h", "PYSEC-2026-4342").
+advisory_range("GHSA-g4qv-2jxx-769h", "pillow", "11.0.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-g6rj-rv7j-xwp4", high, "Pillow denial of service").
+advisory_alias("GHSA-g6rj-rv7j-xwp4", "BIT-pillow-2021-28675").
+advisory_alias("GHSA-g6rj-rv7j-xwp4", "CVE-2021-28675").
+advisory_alias("GHSA-g6rj-rv7j-xwp4", "PYSEC-2021-139").
+advisory_range("GHSA-g6rj-rv7j-xwp4", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "GHSA-g7cr-3p24-7wf7", high, "Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer").
+advisory_alias("GHSA-g7cr-3p24-7wf7", "BIT-pillow-2026-96778").
+advisory_alias("GHSA-g7cr-3p24-7wf7", "CVE-2026-96778").
+advisory_range("GHSA-g7cr-3p24-7wf7", "pillow", "9.4.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-g842-9rc4-69pw", high, "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS").
+advisory_alias("GHSA-g842-9rc4-69pw", "BIT-pillow-2026-96637").
+advisory_alias("GHSA-g842-9rc4-69pw", "CVE-2026-96637").
+advisory_alias("GHSA-g842-9rc4-69pw", "PYSEC-2026-4338").
+advisory_range("GHSA-g842-9rc4-69pw", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-gg2r-wvfm-q9rx", high, "Pillow: MSP RLE decoder expands a tiny file into unbounded memory").
+advisory_alias("GHSA-gg2r-wvfm-q9rx", "BIT-pillow-2026-112892").
+advisory_alias("GHSA-gg2r-wvfm-q9rx", "CVE-2026-112892").
+advisory_range("GHSA-gg2r-wvfm-q9rx", "pillow", "4.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-h5rf-vgqx-wjv2", high, "Pillow denial of service via PNG bomb").
+advisory_alias("GHSA-h5rf-vgqx-wjv2", "CVE-2014-9601").
+advisory_alias("GHSA-h5rf-vgqx-wjv2", "PYSEC-2015-16").
+advisory_range("GHSA-h5rf-vgqx-wjv2", "pillow", "0", "2.7.0").
+advisory(pypi, "pillow", "GHSA-hf64-x4gq-p99h", moderate, "Pillow Out-of-bounds Read").
+advisory_alias("GHSA-hf64-x4gq-p99h", "BIT-pillow-2020-35655").
+advisory_alias("GHSA-hf64-x4gq-p99h", "CVE-2020-35655").
+advisory_alias("GHSA-hf64-x4gq-p99h", "PYSEC-2021-71").
+advisory_range("GHSA-hf64-x4gq-p99h", "pillow", "4.3.0", "8.1.0").
+advisory(pypi, "pillow", "GHSA-hggx-3h72-49ww", moderate, "Pillow Buffer overflow in ImagingLibTiffDecode").
+advisory_alias("GHSA-hggx-3h72-49ww", "CVE-2016-0740").
+advisory_alias("GHSA-hggx-3h72-49ww", "PYSEC-2016-5").
+advisory_range("GHSA-hggx-3h72-49ww", "pillow", "0", "3.1.1").
+advisory(pypi, "pillow", "GHSA-hj69-c76v-86wr", high, "Out-of-bounds Read in Pillow").
+advisory_alias("GHSA-hj69-c76v-86wr", "BIT-pillow-2020-5313").
+advisory_alias("GHSA-hj69-c76v-86wr", "CVE-2020-5313").
+advisory_alias("GHSA-hj69-c76v-86wr", "PYSEC-2020-84").
+advisory_range("GHSA-hj69-c76v-86wr", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "GHSA-hjfx-8p6c-g7gx", moderate, "Insufficient Verification of Data Authenticity in Pillow").
+advisory_alias("GHSA-hjfx-8p6c-g7gx", "BIT-pillow-2021-28678").
+advisory_alias("GHSA-hjfx-8p6c-g7gx", "CVE-2021-28678").
+advisory_alias("GHSA-hjfx-8p6c-g7gx", "PYSEC-2021-94").
+advisory_range("GHSA-hjfx-8p6c-g7gx", "pillow", "5.1.0", "8.2.0").
+advisory(pypi, "pillow", "GHSA-hr8g-f6r6-mr22", high, "Buffer over-flow in Pillow").
+advisory_alias("GHSA-hr8g-f6r6-mr22", "BIT-pillow-2022-30595").
+advisory_alias("GHSA-hr8g-f6r6-mr22", "CVE-2022-30595").
+advisory_alias("GHSA-hr8g-f6r6-mr22", "PYSEC-2022-43145").
+advisory_range("GHSA-hr8g-f6r6-mr22", "pillow", "9.1.0", "9.1.1").
+advisory(pypi, "pillow", "GHSA-hvr8-466p-75rh", critical, "Pillow Integer overflow in ImagingResampleHorizontal").
+advisory_alias("GHSA-hvr8-466p-75rh", "CVE-2016-4009").
+advisory_alias("GHSA-hvr8-466p-75rh", "PYSEC-2016-7").
+advisory_range("GHSA-hvr8-466p-75rh", "pillow", "0", "3.1.1").
+advisory(pypi, "pillow", "GHSA-j4m9-6w36-pw47", high, "Pillow: Invalid free in FreeType glyph rendering when a stroker is active").
+advisory_alias("GHSA-j4m9-6w36-pw47", "BIT-pillow-2026-112893").
+advisory_alias("GHSA-j4m9-6w36-pw47", "CVE-2026-112893").
+advisory_range("GHSA-j4m9-6w36-pw47", "pillow", "10.0.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-j6f7-g425-4gmx", high, "Pillow is vulnerable to Denial of Service (DOS) in the Jpeg2KImagePlugin").
+advisory_alias("GHSA-j6f7-g425-4gmx", "CVE-2014-3598").
+advisory_alias("GHSA-j6f7-g425-4gmx", "PYSEC-2015-15").
+advisory_range("GHSA-j6f7-g425-4gmx", "pillow", "0", "2.5.3").
+advisory(pypi, "pillow", "GHSA-j7hp-h8jx-5ppr", high, "libwebp: OOB write in BuildHuffmanTable").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "A-299477569").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "ASB-A-299477569").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "CVE-2023-4863").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "CVE-2023-5129").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "PYSEC-2026-1794").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "RUSTSEC-2023-0060").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "RUSTSEC-2023-0061").
+advisory_range("GHSA-j7hp-h8jx-5ppr", "pillow", "0", "10.0.1").
+advisory(pypi, "pillow", "GHSA-j7mj-748x-7p78", high, "DOS attack in Pillow when processing specially crafted image files").
+advisory_alias("GHSA-j7mj-748x-7p78", "CVE-2019-16865").
+advisory_alias("GHSA-j7mj-748x-7p78", "PYSEC-2019-110").
+advisory_range("GHSA-j7mj-748x-7p78", "pillow", "0", "6.2.0").
+advisory(pypi, "pillow", "GHSA-jg86-v3jv-hrpm", high, "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)").
+advisory_alias("GHSA-jg86-v3jv-hrpm", "BIT-pillow-2026-112894").
+advisory_alias("GHSA-jg86-v3jv-hrpm", "CVE-2026-112894").
+advisory_range("GHSA-jg86-v3jv-hrpm", "pillow", "5.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-jjj6-mw9f-p565", high, "Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode()").
+advisory_alias("GHSA-jjj6-mw9f-p565", "BIT-pillow-2026-59200").
+advisory_alias("GHSA-jjj6-mw9f-p565", "CVE-2026-59200").
+advisory_alias("GHSA-jjj6-mw9f-p565", "PYSEC-2026-3495").
+advisory_range("GHSA-jjj6-mw9f-p565", "pillow", "5.1.0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-m2vv-5vj5-2hm7", high, "Pillow vulnerable to Data Amplification attack.").
+advisory_alias("GHSA-m2vv-5vj5-2hm7", "BIT-pillow-2022-45198").
+advisory_alias("GHSA-m2vv-5vj5-2hm7", "CVE-2022-45198").
+advisory_alias("GHSA-m2vv-5vj5-2hm7", "PYSEC-2022-42979").
+advisory_range("GHSA-m2vv-5vj5-2hm7", "pillow", "0", "9.2.0").
+advisory(pypi, "pillow", "GHSA-mrfp-p49p-3hf2", high, "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion").
+advisory_alias("GHSA-mrfp-p49p-3hf2", "BIT-pillow-2026-96640").
+advisory_alias("GHSA-mrfp-p49p-3hf2", "CVE-2026-96640").
+advisory_range("GHSA-mrfp-p49p-3hf2", "pillow", "5.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-mvg9-xffr-p774", high, "Out of bounds read in Pillow").
+advisory_alias("GHSA-mvg9-xffr-p774", "BIT-pillow-2021-25291").
+advisory_alias("GHSA-mvg9-xffr-p774", "CVE-2021-25291").
+advisory_alias("GHSA-mvg9-xffr-p774", "PYSEC-2021-37").
+advisory_range("GHSA-mvg9-xffr-p774", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "GHSA-p43w-g3c5-g5mq", high, "Out of bounds read in Pillow").
+advisory_alias("GHSA-p43w-g3c5-g5mq", "BIT-pillow-2021-25293").
+advisory_alias("GHSA-p43w-g3c5-g5mq", "CVE-2021-25293").
+advisory_alias("GHSA-p43w-g3c5-g5mq", "PYSEC-2021-39").
+advisory_range("GHSA-p43w-g3c5-g5mq", "pillow", "4.3.0", "8.1.1").
+advisory(pypi, "pillow", "GHSA-p49h-hjvm-jg3h", critical, "PCX P mode buffer overflow in Pillow").
+advisory_alias("GHSA-p49h-hjvm-jg3h", "BIT-pillow-2020-5312").
+advisory_alias("GHSA-p49h-hjvm-jg3h", "CVE-2020-5312").
+advisory_alias("GHSA-p49h-hjvm-jg3h", "PYSEC-2020-83").
+advisory_range("GHSA-p49h-hjvm-jg3h", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "GHSA-p4wg-p73j-c528", high, "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)").
+advisory_alias("GHSA-p4wg-p73j-c528", "BIT-pillow-2026-112895").
+advisory_alias("GHSA-p4wg-p73j-c528", "CVE-2026-112895").
+advisory_range("GHSA-p4wg-p73j-c528", "pillow", "5.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-p8hx-v2p6-rp84", moderate, "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)").
+advisory_alias("GHSA-p8hx-v2p6-rp84", "BIT-pillow-2026-96636").
+advisory_alias("GHSA-p8hx-v2p6-rp84", "CVE-2026-96636").
+advisory_alias("GHSA-p8hx-v2p6-rp84", "PYSEC-2026-4337").
+advisory_range("GHSA-p8hx-v2p6-rp84", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-pchr-8j38-3x4p", high, "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read").
+advisory_alias("GHSA-pchr-8j38-3x4p", "BIT-pillow-2026-112896").
+advisory_alias("GHSA-pchr-8j38-3x4p", "CVE-2026-112896").
+advisory_alias("GHSA-pchr-8j38-3x4p", "PYSEC-2026-4334").
+advisory_range("GHSA-pchr-8j38-3x4p", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-pg7v-jwj7-p798", moderate, "Pillow EpsImagePlugin negative %%BeginBinary byte count causes infinite loop denial of service").
+advisory_alias("GHSA-pg7v-jwj7-p798", "BIT-pillow-2026-59203").
+advisory_alias("GHSA-pg7v-jwj7-p798", "CVE-2026-59203").
+advisory_alias("GHSA-pg7v-jwj7-p798", "PYSEC-2026-3452").
+advisory_range("GHSA-pg7v-jwj7-p798", "pillow", "12.0.0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-phj9-mv4w-65pm", high, "Pillow `GdImageFile._open()`: image dimensions accepted without `_decompression_bomb_check()`").
+advisory_alias("GHSA-phj9-mv4w-65pm", "BIT-pillow-2026-55380").
+advisory_alias("GHSA-phj9-mv4w-65pm", "CVE-2026-55380").
+advisory_alias("GHSA-phj9-mv4w-65pm", "PYSEC-2026-2256").
+advisory_range("GHSA-phj9-mv4w-65pm", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-pw3c-h7wp-cvhx", moderate, "Improper Initialization in Pillow").
+advisory_alias("GHSA-pw3c-h7wp-cvhx", "BIT-pillow-2022-22815").
+advisory_alias("GHSA-pw3c-h7wp-cvhx", "CVE-2022-22815").
+advisory_alias("GHSA-pw3c-h7wp-cvhx", "PYSEC-2022-8").
+advisory_range("GHSA-pw3c-h7wp-cvhx", "pillow", "0", "9.0.0").
+advisory(pypi, "pillow", "GHSA-pwv6-vv43-88gr", high, "Pillow has an OOB Write with Invalid PSD Tile Extents (Integer Overflow)").
+advisory_alias("GHSA-pwv6-vv43-88gr", "BIT-pillow-2026-42311").
+advisory_alias("GHSA-pwv6-vv43-88gr", "CVE-2026-42311").
+advisory_alias("GHSA-pwv6-vv43-88gr", "PYSEC-2026-2252").
+advisory_range("GHSA-pwv6-vv43-88gr", "pillow", "10.3.0", "12.2.0").
+advisory(pypi, "pillow", "GHSA-q45j-58j2-45rg", high, "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips").
+advisory_alias("GHSA-q45j-58j2-45rg", "BIT-pillow-2026-112897").
+advisory_alias("GHSA-q45j-58j2-45rg", "CVE-2026-112897").
+advisory_range("GHSA-q45j-58j2-45rg", "pillow", "5.3.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-q4mp-jvh2-76fj", high, "Pillow subject to DoS via SAMPLESPERPIXEL tag").
+advisory_alias("GHSA-q4mp-jvh2-76fj", "BIT-pillow-2022-45199").
+advisory_alias("GHSA-q4mp-jvh2-76fj", "CVE-2022-45199").
+advisory_alias("GHSA-q4mp-jvh2-76fj", "PYSEC-2022-42980").
+advisory_range("GHSA-q4mp-jvh2-76fj", "pillow", "9.2.0", "9.3.0").
+advisory(pypi, "pillow", "GHSA-q5hq-fp76-qmrc", high, "Uncontrolled Resource Consumption in Pillow").
+advisory_alias("GHSA-q5hq-fp76-qmrc", "BIT-pillow-2021-28677").
+advisory_alias("GHSA-q5hq-fp76-qmrc", "CVE-2021-28677").
+advisory_alias("GHSA-q5hq-fp76-qmrc", "PYSEC-2021-93").
+advisory_range("GHSA-q5hq-fp76-qmrc", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "GHSA-r73j-pqj5-w3x7", moderate, "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)").
+advisory_alias("GHSA-r73j-pqj5-w3x7", "BIT-pillow-2026-42310").
+advisory_alias("GHSA-r73j-pqj5-w3x7", "CVE-2026-42310").
+advisory_alias("GHSA-r73j-pqj5-w3x7", "PYSEC-2026-2874").
+advisory_range("GHSA-r73j-pqj5-w3x7", "pillow", "4.2.0", "12.2.0").
+advisory(pypi, "pillow", "GHSA-r7rm-8j6h-r933", critical, "Buffer Copy without Checking Size of Input in Pillow").
+advisory_alias("GHSA-r7rm-8j6h-r933", "BIT-pillow-2020-5311").
+advisory_alias("GHSA-r7rm-8j6h-r933", "CVE-2020-5311").
+advisory_alias("GHSA-r7rm-8j6h-r933", "PYSEC-2020-82").
+advisory_range("GHSA-r7rm-8j6h-r933", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "GHSA-r854-96gq-rfg3", moderate, "Pillow Temporary file name leakage").
+advisory_alias("GHSA-r854-96gq-rfg3", "CVE-2014-1933").
+advisory_alias("GHSA-r854-96gq-rfg3", "PYSEC-2014-23").
+advisory_range("GHSA-r854-96gq-rfg3", "pillow", "0", "2.3.1").
+advisory(pypi, "pillow", "GHSA-rfgq-q3w2-pmv2", moderate, "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory").
+advisory_alias("GHSA-rfgq-q3w2-pmv2", "BIT-pillow-2026-112898").
+advisory_alias("GHSA-rfgq-q3w2-pmv2", "CVE-2026-112898").
+advisory_range("GHSA-rfgq-q3w2-pmv2", "pillow", "9.1.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-rwr3-c2q8-gm56", moderate, "Pillow Integer overflow in Map.c").
+advisory_alias("GHSA-rwr3-c2q8-gm56", "CVE-2016-9189").
+advisory_alias("GHSA-rwr3-c2q8-gm56", "PYSEC-2016-8").
+advisory_range("GHSA-rwr3-c2q8-gm56", "pillow", "0", "3.3.2").
+advisory(pypi, "pillow", "GHSA-rwv7-3v45-hg29", high, "Pillow Out-of-bounds Read vulnerability").
+advisory_alias("GHSA-rwv7-3v45-hg29", "BIT-pillow-2021-25288").
+advisory_alias("GHSA-rwv7-3v45-hg29", "CVE-2021-25288").
+advisory_alias("GHSA-rwv7-3v45-hg29", "PYSEC-2021-138").
+advisory_range("GHSA-rwv7-3v45-hg29", "pillow", "2.4.0", "8.2.0").
+advisory(pypi, "pillow", "GHSA-v9pc-9mvp-x87g", high, "Pillow Buffer overflow in Jpeg2KEncode.c").
+advisory_alias("GHSA-v9pc-9mvp-x87g", "CVE-2016-3076").
+advisory_alias("GHSA-v9pc-9mvp-x87g", "PYSEC-2017-92").
+advisory_range("GHSA-v9pc-9mvp-x87g", "pillow", "2.5.0", "3.1.2").
+advisory(pypi, "pillow", "GHSA-v9pv-5gc8-w2m6", critical, "Pillow multi-frame loaders can reuse stale native image storage after mode transitions").
+advisory_alias("GHSA-v9pv-5gc8-w2m6", "BIT-pillow-2026-96639").
+advisory_alias("GHSA-v9pv-5gc8-w2m6", "CVE-2026-96639").
+advisory_alias("GHSA-v9pv-5gc8-w2m6", "PYSEC-2026-4339").
+advisory_range("GHSA-v9pv-5gc8-w2m6", "pillow", "11.0.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-vcqg-3p29-xw73", critical, "Integer overflow in Pillow").
+advisory_alias("GHSA-vcqg-3p29-xw73", "BIT-pillow-2020-5310").
+advisory_alias("GHSA-vcqg-3p29-xw73", "CVE-2020-5310").
+advisory_alias("GHSA-vcqg-3p29-xw73", "PYSEC-2020-81").
+advisory_range("GHSA-vcqg-3p29-xw73", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "GHSA-vj42-xq3r-hr3r", high, "Out-of-bounds reads in Pillow").
+advisory_alias("GHSA-vj42-xq3r-hr3r", "BIT-pillow-2020-10994").
+advisory_alias("GHSA-vj42-xq3r-hr3r", "CVE-2020-10994").
+advisory_alias("GHSA-vj42-xq3r-hr3r", "PYSEC-2020-79").
+advisory_range("GHSA-vj42-xq3r-hr3r", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "GHSA-vjc4-5qp5-m44j", high, "Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service").
+advisory_alias("GHSA-vjc4-5qp5-m44j", "BIT-pillow-2026-59204").
+advisory_alias("GHSA-vjc4-5qp5-m44j", "CVE-2026-59204").
+advisory_alias("GHSA-vjc4-5qp5-m44j", "PYSEC-2026-3496").
+advisory_range("GHSA-vjc4-5qp5-m44j", "pillow", "8.2.0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-vqcj-wrf2-7v73", high, "Pillow Out-of-bounds Write").
+advisory_alias("GHSA-vqcj-wrf2-7v73", "BIT-pillow-2020-35654").
+advisory_alias("GHSA-vqcj-wrf2-7v73", "CVE-2020-35654").
+advisory_alias("GHSA-vqcj-wrf2-7v73", "PYSEC-2021-70").
+advisory_range("GHSA-vqcj-wrf2-7v73", "pillow", "0", "8.1.0").
+advisory(pypi, "pillow", "GHSA-vx6w-vv9f-6gvg", moderate, "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit").
+advisory_alias("GHSA-vx6w-vv9f-6gvg", "BIT-pillow-2026-112899").
+advisory_alias("GHSA-vx6w-vv9f-6gvg", "CVE-2026-112899").
+advisory_range("GHSA-vx6w-vv9f-6gvg", "pillow", "2.3.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-w4vg-rf63-f3j3", high, "Arbitrary code using \"crafted image file\" approach affecting Pillow").
+advisory_alias("GHSA-w4vg-rf63-f3j3", "CVE-2016-9190").
+advisory_alias("GHSA-w4vg-rf63-f3j3", "PYSEC-2016-9").
+advisory_range("GHSA-w4vg-rf63-f3j3", "pillow", "0", "3.3.2").
+advisory(pypi, "pillow", "GHSA-w889-685w-c8fh", critical, "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE").
+advisory_alias("GHSA-w889-685w-c8fh", "BIT-pillow-2026-112900").
+advisory_alias("GHSA-w889-685w-c8fh", "CVE-2026-112900").
+advisory_range("GHSA-w889-685w-c8fh", "pillow", "2.6.0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-whj4-6x5x-4v2j", high, "FITS GZIP decompression bomb in Pillow").
+advisory_alias("GHSA-whj4-6x5x-4v2j", "BIT-pillow-2026-40192").
+advisory_alias("GHSA-whj4-6x5x-4v2j", "CVE-2026-40192").
+advisory_alias("GHSA-whj4-6x5x-4v2j", "PYSEC-2026-2250").
+advisory_range("GHSA-whj4-6x5x-4v2j", "pillow", "10.3.0", "12.2.0").
+advisory(pypi, "pillow", "GHSA-wjx4-4jcj-g98j", moderate, "Pillow has an integer overflow when processing fonts").
+advisory_alias("GHSA-wjx4-4jcj-g98j", "BIT-pillow-2026-42308").
+advisory_alias("GHSA-wjx4-4jcj-g98j", "CVE-2026-42308").
+advisory_alias("GHSA-wjx4-4jcj-g98j", "PYSEC-2026-165").
+advisory_range("GHSA-wjx4-4jcj-g98j", "pillow", "0", "12.2.0").
+advisory(pypi, "pillow", "GHSA-wqgw-9xfh-qf2g", moderate, "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data").
+advisory_alias("GHSA-wqgw-9xfh-qf2g", "BIT-pillow-2026-128066").
+advisory_alias("GHSA-wqgw-9xfh-qf2g", "CVE-2026-128066").
+advisory_range("GHSA-wqgw-9xfh-qf2g", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-x895-2wrm-hvp7", high, "PIL and Pillow Vulnerable to Symlink Attack on Tmpfiles").
+advisory_alias("GHSA-x895-2wrm-hvp7", "CVE-2014-1932").
+advisory_alias("GHSA-x895-2wrm-hvp7", "PYSEC-2014-22").
+advisory_range("GHSA-x895-2wrm-hvp7", "pillow", "0", "2.3.1").
+advisory(pypi, "pillow", "GHSA-xcvg-w56q-r89m", high, "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size").
+advisory_alias("GHSA-xcvg-w56q-r89m", "BIT-pillow-2026-128067").
+advisory_alias("GHSA-xcvg-w56q-r89m", "CVE-2026-128067").
+advisory_range("GHSA-xcvg-w56q-r89m", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-xg8h-j46f-w952", high, "Pillow vulnerability can cause write buffer overflow on BCn encoding").
+advisory_alias("GHSA-xg8h-j46f-w952", "BIT-pillow-2025-48379").
+advisory_alias("GHSA-xg8h-j46f-w952", "CVE-2025-48379").
+advisory_alias("GHSA-xg8h-j46f-w952", "PYSEC-2025-61").
+advisory_range("GHSA-xg8h-j46f-w952", "pillow", "11.2.0", "11.3.0").
+advisory(pypi, "pillow", "GHSA-xgh8-jp6q-p5x8", moderate, "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes").
+advisory_alias("GHSA-xgh8-jp6q-p5x8", "BIT-pillow-2026-112901").
+advisory_alias("GHSA-xgh8-jp6q-p5x8", "CVE-2026-112901").
+advisory_alias("GHSA-xgh8-jp6q-p5x8", "PYSEC-2026-4335").
+advisory_range("GHSA-xgh8-jp6q-p5x8", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "GHSA-xj96-63gp-2gmr", high, "Pillow: Heap out-of-bounds write in `ImageFilter.RankFilter` via integer overflow in `ImagingExpand`").
+advisory_alias("GHSA-xj96-63gp-2gmr", "BIT-pillow-2026-59197").
+advisory_alias("GHSA-xj96-63gp-2gmr", "CVE-2026-59197").
+advisory_alias("GHSA-xj96-63gp-2gmr", "PYSEC-2026-3454").
+advisory_range("GHSA-xj96-63gp-2gmr", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "GHSA-xrcv-f9gm-v42c", moderate, "Out-of-bounds Read in Pillow").
+advisory_alias("GHSA-xrcv-f9gm-v42c", "BIT-pillow-2022-22816").
+advisory_alias("GHSA-xrcv-f9gm-v42c", "CVE-2022-22816").
+advisory_alias("GHSA-xrcv-f9gm-v42c", "PYSEC-2022-9").
+advisory_range("GHSA-xrcv-f9gm-v42c", "pillow", "0", "9.0.0").
+advisory(pypi, "pillow", "GHSA-xvh5-g6gv-559v", high, " Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags").
+advisory_alias("GHSA-xvh5-g6gv-559v", "BIT-pillow-2026-112902").
+advisory_alias("GHSA-xvh5-g6gv-559v", "CVE-2026-112902").
+advisory_alias("GHSA-xvh5-g6gv-559v", "PYSEC-2026-4363").
+advisory_range("GHSA-xvh5-g6gv-559v", "pillow", "5.4.0", "13.0.0").
+advisory(pypi, "pillow", "OSV-2022-1074", unrated, "Invalid-free in _dealloc").
+advisory(pypi, "pillow", "OSV-2022-715", unrated, "Segv on unknown address in jpeg_read_scanlines").
+advisory(pypi, "pillow", "PYSEC-2014-10", unrated, "PIL/IcnsImagePlugin.py in Python Imaging Library (PIL) and Pillow before 2.3.2 and 2.5.x before 2.5.2 allows remote attackers to cause a denial of service via a crafted block size.").
+advisory_alias("PYSEC-2014-10", "CVE-2014-3589").
+advisory_alias("PYSEC-2014-10", "GHSA-cfmr-38g9-f2h7").
+advisory_range("PYSEC-2014-10", "pillow", "0", "2.3.2").
+advisory_range("PYSEC-2014-10", "pillow", "2.5", "2.5.2").
+advisory(pypi, "pillow", "PYSEC-2014-22", unrated, "The (1) load_djpeg function in JpegImagePlugin.py, (2) Ghostscript function in EpsImagePlugin.py, (3) load function in IptcImagePlugin.py, and (4) _copy function in Image.py in Python Image Library (P").
+advisory_alias("PYSEC-2014-22", "CVE-2014-1932").
+advisory_alias("PYSEC-2014-22", "GHSA-x895-2wrm-hvp7").
+advisory_range("PYSEC-2014-22", "pillow", "0", "2.3.1").
+advisory(pypi, "pillow", "PYSEC-2014-23", unrated, "The (1) JpegImagePlugin.py and (2) EpsImagePlugin.py scripts in Python Image Library (PIL) 1.1.7 and earlier and Pillow before 2.3.1 uses the names of temporary files on the command line, which makes ").
+advisory_alias("PYSEC-2014-23", "CVE-2014-1933").
+advisory_alias("PYSEC-2014-23", "GHSA-r854-96gq-rfg3").
+advisory_range("PYSEC-2014-23", "pillow", "0", "2.3.1").
+advisory(pypi, "pillow", "PYSEC-2014-87", unrated, "Python Image Library (PIL) 1.1.7 and earlier and Pillow 2.3 might allow remote attackers to execute arbitrary commands via shell metacharacters in unspecified vectors related to CVE-2014-1932, possibl").
+advisory_alias("PYSEC-2014-87", "CVE-2014-3007").
+advisory_alias("PYSEC-2014-87", "GHSA-8m9x-pxwq-j236").
+advisory_range("PYSEC-2014-87", "pillow", "0", "2.5.0").
+advisory(pypi, "pillow", "PYSEC-2015-15", unrated, "The Jpeg2KImagePlugin plugin in Pillow before 2.5.3 allows remote attackers to cause a denial of service via a crafted image.").
+advisory_alias("PYSEC-2015-15", "CVE-2014-3598").
+advisory_alias("PYSEC-2015-15", "GHSA-j6f7-g425-4gmx").
+advisory_range("PYSEC-2015-15", "pillow", "0", "2.5.3").
+advisory(pypi, "pillow", "PYSEC-2015-16", unrated, "Pillow before 2.7.0 allows remote attackers to cause a denial of service via a compressed text chunk in a PNG image that has a large size when it is decompressed.").
+advisory_alias("PYSEC-2015-16", "CVE-2014-9601").
+advisory_alias("PYSEC-2015-16", "GHSA-h5rf-vgqx-wjv2").
+advisory_range("PYSEC-2015-16", "pillow", "0", "2.7.0").
+advisory(pypi, "pillow", "PYSEC-2016-19", unrated, "Buffer overflow in the ImagingPcdDecode function in PcdDecode.c in Pillow before 3.1.1 and Python Imaging Library (PIL) 1.1.7 and earlier allows remote attackers to cause a denial of service (crash) v").
+advisory_alias("PYSEC-2016-19", "CVE-2016-2533").
+advisory_alias("PYSEC-2016-19", "GHSA-3c5c-7235-994j").
+advisory_range("PYSEC-2016-19", "pillow", "0", "3.1.1").
+advisory(pypi, "pillow", "PYSEC-2016-5", unrated, "Buffer overflow in the ImagingLibTiffDecode function in libImaging/TiffDecode.c in Pillow before 3.1.1 allows remote attackers to overwrite memory via a crafted TIFF file.").
+advisory_alias("PYSEC-2016-5", "CVE-2016-0740").
+advisory_alias("PYSEC-2016-5", "GHSA-hggx-3h72-49ww").
+advisory_range("PYSEC-2016-5", "pillow", "0", "3.1.1").
+advisory(pypi, "pillow", "PYSEC-2016-6", unrated, "Buffer overflow in the ImagingFliDecode function in libImaging/FliDecode.c in Pillow before 3.1.1 allows remote attackers to cause a denial of service (crash) via a crafted FLI file.").
+advisory_alias("PYSEC-2016-6", "CVE-2016-0775").
+advisory_alias("PYSEC-2016-6", "GHSA-8xjv-v9xq-m5h9").
+advisory_range("PYSEC-2016-6", "pillow", "0", "3.1.1").
+advisory(pypi, "pillow", "PYSEC-2016-7", unrated, "Integer overflow in the ImagingResampleHorizontal function in libImaging/Resample.c in Pillow before 3.1.1 allows remote attackers to have unspecified impact via negative values of the new size, which").
+advisory_alias("PYSEC-2016-7", "CVE-2016-4009").
+advisory_alias("PYSEC-2016-7", "GHSA-hvr8-466p-75rh").
+advisory_range("PYSEC-2016-7", "pillow", "0", "3.1.1").
+advisory(pypi, "pillow", "PYSEC-2016-8", unrated, "Pillow before 3.3.2 allows context-dependent attackers to obtain sensitive information by using the \"crafted image file\" approach, related to an \"Integer Overflow\" issue affecting the Image.core.map_b").
+advisory_alias("PYSEC-2016-8", "CVE-2016-9189").
+advisory_alias("PYSEC-2016-8", "GHSA-rwr3-c2q8-gm56").
+advisory_range("PYSEC-2016-8", "pillow", "0", "3.3.2").
+advisory(pypi, "pillow", "PYSEC-2016-9", unrated, "Pillow before 3.3.2 allows context-dependent attackers to execute arbitrary code by using the \"crafted image file\" approach, related to an \"Insecure Sign Extension\" issue affecting the ImagingNew in S").
+advisory_alias("PYSEC-2016-9", "CVE-2016-9190").
+advisory_alias("PYSEC-2016-9", "GHSA-w4vg-rf63-f3j3").
+advisory_range("PYSEC-2016-9", "pillow", "0", "3.3.2").
+advisory(pypi, "pillow", "PYSEC-2017-92", unrated, "Heap-based buffer overflow in the j2k_encode_entry function in Pillow 2.5.0 through 3.1.1 allows remote attackers to cause a denial of service (memory corruption) via a crafted Jpeg2000 file.").
+advisory_alias("PYSEC-2017-92", "CVE-2016-3076").
+advisory_alias("PYSEC-2017-92", "GHSA-v9pc-9mvp-x87g").
+advisory_range("PYSEC-2017-92", "pillow", "2.5.0", "3.1.2").
+advisory(pypi, "pillow", "PYSEC-2019-110", unrated, "An issue was discovered in Pillow before 6.2.0. When reading specially crafted invalid image files, the library can either allocate very large amounts of memory or take an extremely long period of tim").
+advisory_alias("PYSEC-2019-110", "CVE-2019-16865").
+advisory_alias("PYSEC-2019-110", "GHSA-j7mj-748x-7p78").
+advisory_range("PYSEC-2019-110", "pillow", "0", "6.2.0").
+advisory(pypi, "pillow", "PYSEC-2020-172", unrated, "There is a DoS vulnerability in Pillow before 6.2.2 caused by FpxImagePlugin.py calling the range function on an unvalidated 32-bit integer if the number of bands is large. On Windows running 32-bit P").
+advisory_alias("PYSEC-2020-172", "CVE-2019-19911").
+advisory_alias("PYSEC-2020-172", "GHSA-5gm3-px64-rw72").
+advisory_range("PYSEC-2020-172", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "PYSEC-2020-76", unrated, "Pillow before 7.1.0 has multiple out-of-bounds reads in libImaging/FliDecode.c.").
+advisory_alias("PYSEC-2020-76", "BIT-pillow-2020-10177").
+advisory_alias("PYSEC-2020-76", "CVE-2020-10177").
+advisory_alias("PYSEC-2020-76", "GHSA-cqhg-xjhh-p8hf").
+advisory_range("PYSEC-2020-76", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "PYSEC-2020-77", unrated, "In libImaging/PcxDecode.c in Pillow before 7.1.0, an out-of-bounds read can occur when reading PCX files where state->shuffle is instructed to read beyond state->buffer.").
+advisory_alias("PYSEC-2020-77", "BIT-pillow-2020-10378").
+advisory_alias("PYSEC-2020-77", "CVE-2020-10378").
+advisory_alias("PYSEC-2020-77", "GHSA-3xv8-3j54-hgrp").
+advisory_range("PYSEC-2020-77", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "PYSEC-2020-78", unrated, "In Pillow before 7.1.0, there are two Buffer Overflows in libImaging/TiffDecode.c.").
+advisory_alias("PYSEC-2020-78", "BIT-pillow-2020-10379").
+advisory_alias("PYSEC-2020-78", "CVE-2020-10379").
+advisory_alias("PYSEC-2020-78", "GHSA-8843-m7mw-mxqm").
+advisory_range("PYSEC-2020-78", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "PYSEC-2020-79", unrated, "In libImaging/Jpeg2KDecode.c in Pillow before 7.1.0, there are multiple out-of-bounds reads via a crafted JP2 file.").
+advisory_alias("PYSEC-2020-79", "BIT-pillow-2020-10994").
+advisory_alias("PYSEC-2020-79", "CVE-2020-10994").
+advisory_alias("PYSEC-2020-79", "GHSA-vj42-xq3r-hr3r").
+advisory_range("PYSEC-2020-79", "pillow", "0", "7.0.0").
+advisory(pypi, "pillow", "PYSEC-2020-80", unrated, "In libImaging/SgiRleDecode.c in Pillow through 7.0.0, a number of out-of-bounds reads exist in the parsing of SGI image files, a different issue than CVE-2020-5311.").
+advisory_alias("PYSEC-2020-80", "BIT-pillow-2020-11538").
+advisory_alias("PYSEC-2020-80", "CVE-2020-11538").
+advisory_alias("PYSEC-2020-80", "GHSA-43fq-w8qq-v88h").
+advisory_range("PYSEC-2020-80", "pillow", "0", "7.1.0").
+advisory(pypi, "pillow", "PYSEC-2020-81", unrated, "libImaging/TiffDecode.c in Pillow before 6.2.2 has a TIFF decoding integer overflow, related to realloc.").
+advisory_alias("PYSEC-2020-81", "BIT-pillow-2020-5310").
+advisory_alias("PYSEC-2020-81", "CVE-2020-5310").
+advisory_alias("PYSEC-2020-81", "GHSA-vcqg-3p29-xw73").
+advisory_range("PYSEC-2020-81", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "PYSEC-2020-82", unrated, "libImaging/SgiRleDecode.c in Pillow before 6.2.2 has an SGI buffer overflow.").
+advisory_alias("PYSEC-2020-82", "BIT-pillow-2020-5311").
+advisory_alias("PYSEC-2020-82", "CVE-2020-5311").
+advisory_alias("PYSEC-2020-82", "GHSA-r7rm-8j6h-r933").
+advisory_range("PYSEC-2020-82", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "PYSEC-2020-83", unrated, "libImaging/PcxDecode.c in Pillow before 6.2.2 has a PCX P mode buffer overflow.").
+advisory_alias("PYSEC-2020-83", "BIT-pillow-2020-5312").
+advisory_alias("PYSEC-2020-83", "CVE-2020-5312").
+advisory_alias("PYSEC-2020-83", "GHSA-p49h-hjvm-jg3h").
+advisory_range("PYSEC-2020-83", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "PYSEC-2020-84", unrated, "libImaging/FliDecode.c in Pillow before 6.2.2 has an FLI buffer overflow.").
+advisory_alias("PYSEC-2020-84", "BIT-pillow-2020-5313").
+advisory_alias("PYSEC-2020-84", "CVE-2020-5313").
+advisory_alias("PYSEC-2020-84", "GHSA-hj69-c76v-86wr").
+advisory_range("PYSEC-2020-84", "pillow", "0", "6.2.2").
+advisory(pypi, "pillow", "PYSEC-2021-137", unrated, "An issue was discovered in Pillow before 8.2.0. There is an out-of-bounds read in J2kDecode, in j2ku_graya_la.").
+advisory_alias("PYSEC-2021-137", "BIT-pillow-2021-25287").
+advisory_alias("PYSEC-2021-137", "CVE-2021-25287").
+advisory_alias("PYSEC-2021-137", "GHSA-77gc-v2xv-rvvh").
+advisory_range("PYSEC-2021-137", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "PYSEC-2021-138", unrated, "An issue was discovered in Pillow before 8.2.0. There is an out-of-bounds read in J2kDecode, in j2ku_gray_i.").
+advisory_alias("PYSEC-2021-138", "BIT-pillow-2021-25288").
+advisory_alias("PYSEC-2021-138", "CVE-2021-25288").
+advisory_alias("PYSEC-2021-138", "GHSA-rwv7-3v45-hg29").
+advisory_range("PYSEC-2021-138", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "PYSEC-2021-139", unrated, "An issue was discovered in Pillow before 8.2.0. PSDImagePlugin.PsdImageFile lacked a sanity check on the number of input layers relative to the size of the data block. This could lead to a DoS on Imag").
+advisory_alias("PYSEC-2021-139", "BIT-pillow-2021-28675").
+advisory_alias("PYSEC-2021-139", "CVE-2021-28675").
+advisory_alias("PYSEC-2021-139", "GHSA-g6rj-rv7j-xwp4").
+advisory_range("PYSEC-2021-139", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "PYSEC-2021-317", unrated, "The package pillow from 0 and before 8.3.2 are vulnerable to Regular Expression Denial of Service (ReDoS) via the getrgb function.").
+advisory_alias("PYSEC-2021-317", "BIT-pillow-2021-23437").
+advisory_alias("PYSEC-2021-317", "CVE-2021-23437").
+advisory_alias("PYSEC-2021-317", "GHSA-98vv-pw6r-q6q4").
+advisory_alias("PYSEC-2021-317", "SNYK-PYTHON-PILLOW-1319443").
+advisory_range("PYSEC-2021-317", "pillow", "0", "8.3.2").
+advisory(pypi, "pillow", "PYSEC-2021-331", unrated, "Pillow through 8.2.0 and PIL (aka Python Imaging Library) through 1.1.7 allow an attacker to pass controlled parameters directly into a convert function to trigger a buffer overflow in Convert.c.").
+advisory_alias("PYSEC-2021-331", "BIT-pillow-2021-34552").
+advisory_alias("PYSEC-2021-331", "CVE-2021-34552").
+advisory_alias("PYSEC-2021-331", "GHSA-7534-mm45-c74v").
+advisory_range("PYSEC-2021-331", "pillow", "0", "8.3.0").
+advisory(pypi, "pillow", "PYSEC-2021-35", unrated, "An issue was discovered in Pillow before 8.1.1. TiffDecode has a heap-based buffer overflow when decoding crafted YCbCr files because of certain interpretation conflicts with LibTIFF in RGBA mode. NOT").
+advisory_alias("PYSEC-2021-35", "BIT-pillow-2021-25289").
+advisory_alias("PYSEC-2021-35", "CVE-2021-25289").
+advisory_alias("PYSEC-2021-35", "GHSA-57h3-9rgr-c24m").
+advisory_range("PYSEC-2021-35", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "PYSEC-2021-36", unrated, "An issue was discovered in Pillow before 8.1.1. In TiffDecode.c, there is a negative-offset memcpy with an invalid size.").
+advisory_alias("PYSEC-2021-36", "BIT-pillow-2021-25290").
+advisory_alias("PYSEC-2021-36", "CVE-2021-25290").
+advisory_alias("PYSEC-2021-36", "GHSA-8xjq-8fcg-g5hw").
+advisory_range("PYSEC-2021-36", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "PYSEC-2021-37", unrated, "An issue was discovered in Pillow before 8.1.1. In TiffDecode.c, there is an out-of-bounds read in TiffreadRGBATile via invalid tile boundaries.").
+advisory_alias("PYSEC-2021-37", "BIT-pillow-2021-25291").
+advisory_alias("PYSEC-2021-37", "CVE-2021-25291").
+advisory_alias("PYSEC-2021-37", "GHSA-mvg9-xffr-p774").
+advisory_range("PYSEC-2021-37", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "PYSEC-2021-38", unrated, "An issue was discovered in Pillow before 8.1.1. The PDF parser allows a regular expression DoS (ReDoS) attack via a crafted PDF file because of a catastrophic backtracking regex.").
+advisory_alias("PYSEC-2021-38", "BIT-pillow-2021-25292").
+advisory_alias("PYSEC-2021-38", "CVE-2021-25292").
+advisory_alias("PYSEC-2021-38", "GHSA-9hx2-hgq2-2g4f").
+advisory_range("PYSEC-2021-38", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "PYSEC-2021-39", unrated, "An issue was discovered in Pillow before 8.1.1. There is an out-of-bounds read in SGIRleDecode.c.").
+advisory_alias("PYSEC-2021-39", "BIT-pillow-2021-25293").
+advisory_alias("PYSEC-2021-39", "CVE-2021-25293").
+advisory_alias("PYSEC-2021-39", "GHSA-p43w-g3c5-g5mq").
+advisory_range("PYSEC-2021-39", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "PYSEC-2021-40", unrated, "Pillow before 8.1.1 allows attackers to cause a denial of service (memory consumption) because the reported size of a contained image is not properly checked for a BLP container, and thus an attempted").
+advisory_alias("PYSEC-2021-40", "BIT-pillow-2021-27921").
+advisory_alias("PYSEC-2021-40", "CVE-2021-27921").
+advisory_alias("PYSEC-2021-40", "GHSA-f4w8-cv6p-x6r5").
+advisory_range("PYSEC-2021-40", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "PYSEC-2021-41", unrated, "Pillow before 8.1.1 allows attackers to cause a denial of service (memory consumption) because the reported size of a contained image is not properly checked for an ICNS container, and thus an attempt").
+advisory_alias("PYSEC-2021-41", "BIT-pillow-2021-27922").
+advisory_alias("PYSEC-2021-41", "CVE-2021-27922").
+advisory_alias("PYSEC-2021-41", "GHSA-3wvg-mj6g-m9cv").
+advisory_range("PYSEC-2021-41", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "PYSEC-2021-42", unrated, "Pillow before 8.1.1 allows attackers to cause a denial of service (memory consumption) because the reported size of a contained image is not properly checked for an ICO container, and thus an attempte").
+advisory_alias("PYSEC-2021-42", "BIT-pillow-2021-27923").
+advisory_alias("PYSEC-2021-42", "CVE-2021-27923").
+advisory_alias("PYSEC-2021-42", "GHSA-95q3-8gr9-gm8w").
+advisory_range("PYSEC-2021-42", "pillow", "0", "8.1.1").
+advisory(pypi, "pillow", "PYSEC-2021-69", unrated, "In Pillow before 8.1.0, PcxDecode has a buffer over-read when decoding a crafted PCX file because the user-supplied stride value is trusted for buffer calculations.").
+advisory_alias("PYSEC-2021-69", "BIT-pillow-2020-35653").
+advisory_alias("PYSEC-2021-69", "CVE-2020-35653").
+advisory_alias("PYSEC-2021-69", "GHSA-f5g8-5qq7-938w").
+advisory_range("PYSEC-2021-69", "pillow", "0", "8.1.0").
+advisory(pypi, "pillow", "PYSEC-2021-70", unrated, "In Pillow before 8.1.0, TiffDecode has a heap-based buffer overflow when decoding crafted YCbCr files because of certain interpretation conflicts with LibTIFF in RGBA mode.").
+advisory_alias("PYSEC-2021-70", "BIT-pillow-2020-35654").
+advisory_alias("PYSEC-2021-70", "CVE-2020-35654").
+advisory_alias("PYSEC-2021-70", "GHSA-vqcj-wrf2-7v73").
+advisory_range("PYSEC-2021-70", "pillow", "0", "8.1.0").
+advisory(pypi, "pillow", "PYSEC-2021-71", unrated, "In Pillow before 8.1.0, SGIRleDecode has a 4-byte buffer over-read when decoding crafted SGI RLE image files because offsets and length tables are mishandled.").
+advisory_alias("PYSEC-2021-71", "BIT-pillow-2020-35655").
+advisory_alias("PYSEC-2021-71", "CVE-2020-35655").
+advisory_alias("PYSEC-2021-71", "GHSA-hf64-x4gq-p99h").
+advisory_range("PYSEC-2021-71", "pillow", "4.3.0", "8.1.0").
+advisory(pypi, "pillow", "PYSEC-2021-92", unrated, "An issue was discovered in Pillow before 8.2.0. For FLI data, FliDecode did not properly check that the block advance was non-zero, potentially leading to an infinite loop on load.").
+advisory_alias("PYSEC-2021-92", "BIT-pillow-2021-28676").
+advisory_alias("PYSEC-2021-92", "CVE-2021-28676").
+advisory_alias("PYSEC-2021-92", "GHSA-7r7m-5h27-29hp").
+advisory_range("PYSEC-2021-92", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "PYSEC-2021-93", unrated, "An issue was discovered in Pillow before 8.2.0. For EPS data, the readline implementation used in EPSImageFile has to deal with any combination of \\r and \\n as line endings. It used an accidentally qu").
+advisory_alias("PYSEC-2021-93", "BIT-pillow-2021-28677").
+advisory_alias("PYSEC-2021-93", "CVE-2021-28677").
+advisory_alias("PYSEC-2021-93", "GHSA-q5hq-fp76-qmrc").
+advisory_range("PYSEC-2021-93", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "PYSEC-2021-94", unrated, "An issue was discovered in Pillow before 8.2.0. For BLP data, BlpImagePlugin did not properly check that reads (after jumping to file offsets) returned data. This could lead to a DoS where the decoder").
+advisory_alias("PYSEC-2021-94", "BIT-pillow-2021-28678").
+advisory_alias("PYSEC-2021-94", "CVE-2021-28678").
+advisory_alias("PYSEC-2021-94", "GHSA-hjfx-8p6c-g7gx").
+advisory_range("PYSEC-2021-94", "pillow", "0", "8.2.0").
+advisory(pypi, "pillow", "PYSEC-2022-10", unrated, "PIL.ImageMath.eval in Pillow before 9.0.0 allows evaluation of arbitrary expressions, such as ones that use the Python exec method.").
+advisory_alias("PYSEC-2022-10", "BIT-pillow-2022-22817").
+advisory_alias("PYSEC-2022-10", "CVE-2022-22817").
+advisory_alias("PYSEC-2022-10", "GHSA-8vj2-vxx3-667w").
+advisory_range("PYSEC-2022-10", "pillow", "0", "9.0.0").
+advisory(pypi, "pillow", "PYSEC-2022-168", unrated, "Pillow before 9.0.1 allows attackers to delete files because spaces in temporary pathnames are mishandled.").
+advisory_alias("PYSEC-2022-168", "BIT-pillow-2022-24303").
+advisory_alias("PYSEC-2022-168", "CVE-2022-24303").
+advisory_alias("PYSEC-2022-168", "GHSA-9j59-75qj-795w").
+advisory_range("PYSEC-2022-168", "pillow", "0", "9.0.1").
+advisory(pypi, "pillow", "PYSEC-2022-42979", unrated, "Pillow before 9.2.0 performs Improper Handling of Highly Compressed GIF Data (Data Amplification).").
+advisory_alias("PYSEC-2022-42979", "BIT-pillow-2022-45198").
+advisory_alias("PYSEC-2022-42979", "CVE-2022-45198").
+advisory_alias("PYSEC-2022-42979", "GHSA-m2vv-5vj5-2hm7").
+advisory_range("PYSEC-2022-42979", "pillow", "0", "9.2.0").
+advisory(pypi, "pillow", "PYSEC-2022-42980", unrated, "Pillow before 9.3.0 allows denial of service via SAMPLESPERPIXEL.").
+advisory_alias("PYSEC-2022-42980", "BIT-pillow-2022-45199").
+advisory_alias("PYSEC-2022-42980", "CVE-2022-45199").
+advisory_alias("PYSEC-2022-42980", "GHSA-q4mp-jvh2-76fj").
+advisory_range("PYSEC-2022-42980", "pillow", "9.2.0", "9.3.0").
+advisory(pypi, "pillow", "PYSEC-2022-43145", unrated, "libImaging/TgaRleDecode.c in Pillow 9.1.0 has a heap buffer overflow in the processing of invalid TGA image files.").
+advisory_alias("PYSEC-2022-43145", "BIT-pillow-2022-30595").
+advisory_alias("PYSEC-2022-43145", "CVE-2022-30595").
+advisory_alias("PYSEC-2022-43145", "GHSA-hr8g-f6r6-mr22").
+advisory_range("PYSEC-2022-43145", "pillow", "9.1.0", "9.1.1").
+advisory(pypi, "pillow", "PYSEC-2022-8", unrated, "path_getbbox in path.c in Pillow before 9.0.0 improperly initializes ImagePath.Path.").
+advisory_alias("PYSEC-2022-8", "BIT-pillow-2022-22815").
+advisory_alias("PYSEC-2022-8", "CVE-2022-22815").
+advisory_alias("PYSEC-2022-8", "GHSA-pw3c-h7wp-cvhx").
+advisory_range("PYSEC-2022-8", "pillow", "0", "9.0.0").
+advisory(pypi, "pillow", "PYSEC-2022-9", unrated, "path_getbbox in path.c in Pillow before 9.0.0 has a buffer over-read during initialization of ImagePath.Path.").
+advisory_alias("PYSEC-2022-9", "BIT-pillow-2022-22816").
+advisory_alias("PYSEC-2022-9", "CVE-2022-22816").
+advisory_alias("PYSEC-2022-9", "GHSA-xrcv-f9gm-v42c").
+advisory_range("PYSEC-2022-9", "pillow", "0", "9.0.0").
+advisory(pypi, "pillow", "PYSEC-2023-175", unrated, "Pillow versions before v10.0.1 bundled libwebp binaries in wheels that are vulnerable to CVE-2023-5129 (previously CVE-2023-4863). Pillow v10.0.1 upgrades the bundled libwebp binary to v1.3.2.").
+advisory_range("PYSEC-2023-175", "pillow", "0", "10.0.1").
+advisory(pypi, "pillow", "PYSEC-2023-227", unrated, "An issue was discovered in Pillow before 10.0.0. It is a Denial of Service that uncontrollably allocates memory to process a given task, potentially causing a service to crash by having it run out of ").
+advisory_alias("PYSEC-2023-227", "BIT-pillow-2023-44271").
+advisory_alias("PYSEC-2023-227", "CVE-2023-44271").
+advisory_alias("PYSEC-2023-227", "GHSA-8ghj-p4vj-mr35").
+advisory_range("PYSEC-2023-227", "pillow", "0", "10.0.0").
+advisory(pypi, "pillow", "PYSEC-2025-61", unrated, "Pillow is a Python imaging library. In versions 11.2.0 to before 11.3.0, there is a heap buffer overflow when writing a sufficiently large (>64k encoded with default settings) image in the DDS format ").
+advisory_alias("PYSEC-2025-61", "BIT-pillow-2025-48379").
+advisory_alias("PYSEC-2025-61", "CVE-2025-48379").
+advisory_alias("PYSEC-2025-61", "GHSA-xg8h-j46f-w952").
+advisory_range("PYSEC-2025-61", "pillow", "11.2.0", "11.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-165", unrated, "Pillow is a Python imaging library. Prior to version 12.2.0, if a font advances for each glyph by an exceeding large amount, when Pillow keeps track of the current position, it may lead to an integer ").
+advisory_alias("PYSEC-2026-165", "BIT-pillow-2026-42308").
+advisory_alias("PYSEC-2026-165", "CVE-2026-42308").
+advisory_alias("PYSEC-2026-165", "GHSA-wjx4-4jcj-g98j").
+advisory_range("PYSEC-2026-165", "pillow", "0", "12.2.0").
+advisory(pypi, "pillow", "PYSEC-2026-1793", unrated, "Pillow buffer overflow vulnerability").
+advisory_alias("PYSEC-2026-1793", "BIT-pillow-2024-28219").
+advisory_alias("PYSEC-2026-1793", "CVE-2024-28219").
+advisory_alias("PYSEC-2026-1793", "GHSA-44wm-f244-xhp3").
+advisory_range("PYSEC-2026-1793", "pillow", "0", "10.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-1794", unrated, "libwebp: OOB write in BuildHuffmanTable").
+advisory_alias("PYSEC-2026-1794", "A-299477569").
+advisory_alias("PYSEC-2026-1794", "ASB-A-299477569").
+advisory_alias("PYSEC-2026-1794", "CVE-2023-4863").
+advisory_alias("PYSEC-2026-1794", "CVE-2023-5129").
+advisory_alias("PYSEC-2026-1794", "GHSA-j7hp-h8jx-5ppr").
+advisory_alias("PYSEC-2026-1794", "RUSTSEC-2023-0060").
+advisory_alias("PYSEC-2026-1794", "RUSTSEC-2023-0061").
+advisory_range("PYSEC-2026-1794", "pillow", "0", "10.0.1").
+advisory(pypi, "pillow", "PYSEC-2026-2249", unrated, "Pillow is a Python imaging library. From 10.3.0 to before 12.1.1, an out-of-bounds write may be triggered when loading a specially crafted PSD image. This vulnerability is fixed in 12.1.1.").
+advisory_alias("PYSEC-2026-2249", "BIT-pillow-2026-25990").
+advisory_alias("PYSEC-2026-2249", "CVE-2026-25990").
+advisory_alias("PYSEC-2026-2249", "GHSA-cfh3-3jmp-rvhc").
+advisory_range("PYSEC-2026-2249", "pillow", "10.3.0", "12.1.1").
+advisory(pypi, "pillow", "PYSEC-2026-2250", unrated, "Pillow is a Python imaging library. Versions 10.3.0 through 12.1.1 did not limit the amount of GZIP-compressed data read when decoding a FITS image, making them vulnerable to decompression bomb attack").
+advisory_alias("PYSEC-2026-2250", "BIT-pillow-2026-40192").
+advisory_alias("PYSEC-2026-2250", "CVE-2026-40192").
+advisory_alias("PYSEC-2026-2250", "GHSA-whj4-6x5x-4v2j").
+advisory_range("PYSEC-2026-2250", "pillow", "10.3.0", "12.2.0").
+advisory(pypi, "pillow", "PYSEC-2026-2251", unrated, "Pillow is a Python imaging library. From version 11.2.1 to before version 12.2.0, passing nested lists as coordinates to APIs that accept coordinates such as ImagePath.Path, ImageDraw.ImageDraw.polygo").
+advisory_alias("PYSEC-2026-2251", "BIT-pillow-2026-42309").
+advisory_alias("PYSEC-2026-2251", "CVE-2026-42309").
+advisory_alias("PYSEC-2026-2251", "GHSA-5xmw-vc9v-4wf2").
+advisory_range("PYSEC-2026-2251", "pillow", "11.2.1", "12.2.0").
+advisory(pypi, "pillow", "PYSEC-2026-2252", unrated, "Pillow is a Python imaging library. From version 10.3.0 to before version 12.2.0, processing a malicious PSD file could lead to memory corruption, potentially resulting in a crash or arbitrary code ex").
+advisory_alias("PYSEC-2026-2252", "BIT-pillow-2026-42311").
+advisory_alias("PYSEC-2026-2252", "CVE-2026-42311").
+advisory_alias("PYSEC-2026-2252", "GHSA-pwv6-vv43-88gr").
+advisory_range("PYSEC-2026-2252", "pillow", "10.3.0", "12.2.0").
+advisory(pypi, "pillow", "PYSEC-2026-2253", unrated, "Pillow is a Python imaging library. Prior to 12.3.0, PIL/PcfFontFile.py _load_bitmaps() read glyph dimensions from the PCF METRICS section and passed them directly to Image.frombytes() without calling").
+advisory_alias("PYSEC-2026-2253", "BIT-pillow-2026-54059").
+advisory_alias("PYSEC-2026-2253", "CVE-2026-54059").
+advisory_alias("PYSEC-2026-2253", "GHSA-8v84-f9pq-wr9x").
+advisory_range("PYSEC-2026-2253", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-2254", unrated, "Pillow is a Python imaging library. Prior to 12.3.0, PIL/FontFile.py FontFile.compile() assembled per-glyph images into a combined bitmap with Image.new(\"1\", (xsize, ysize)) without calling Image._dec").
+advisory_alias("PYSEC-2026-2254", "BIT-pillow-2026-54060").
+advisory_alias("PYSEC-2026-2254", "CVE-2026-54060").
+advisory_alias("PYSEC-2026-2254", "GHSA-5x94-69rx-g8h2").
+advisory_range("PYSEC-2026-2254", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-2255", unrated, "Pillow is a Python imaging library. Prior to 12.3.0, PIL/BdfFontFile.py bdf_char() read the BBX width and height field from a BDF font file and passed attacker-controlled dimensions to Image.new() wit").
+advisory_alias("PYSEC-2026-2255", "BIT-pillow-2026-55379").
+advisory_alias("PYSEC-2026-2255", "CVE-2026-55379").
+advisory_alias("PYSEC-2026-2255", "GHSA-45hq-cxwh-f6vc").
+advisory_range("PYSEC-2026-2255", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-2256", unrated, "Pillow is a Python imaging library. Prior to 12.3.0, PIL/GdImageFile.py GdImageFile._open() read image dimensions from the GD 2.x header and stored them in self._size without calling Image._decompress").
+advisory_alias("PYSEC-2026-2256", "BIT-pillow-2026-55380").
+advisory_alias("PYSEC-2026-2256", "CVE-2026-55380").
+advisory_alias("PYSEC-2026-2256", "GHSA-phj9-mv4w-65pm").
+advisory_range("PYSEC-2026-2256", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-2257", unrated, "Pillow is a Python imaging library. Prior to 12.3.0, WindowsViewer.get_command() constructed a cmd.exe shell command by directly embedding a file path into an f-string without escaping and passed the ").
+advisory_alias("PYSEC-2026-2257", "BIT-pillow-2026-55798").
+advisory_alias("PYSEC-2026-2257", "CVE-2026-55798").
+advisory_alias("PYSEC-2026-2257", "GHSA-4x4j-2g7c-83w6").
+advisory_range("PYSEC-2026-2257", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-2874", unrated, "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)").
+advisory_alias("PYSEC-2026-2874", "BIT-pillow-2026-42310").
+advisory_alias("PYSEC-2026-2874", "CVE-2026-42310").
+advisory_alias("PYSEC-2026-2874", "GHSA-r73j-pqj5-w3x7").
+advisory_range("PYSEC-2026-2874", "pillow", "4.2.0", "12.2.0").
+advisory(pypi, "pillow", "PYSEC-2026-3451", unrated, "Pillow is a Python imaging library. Prior to 12.3.0, Pillow public image coordinate APIs can trigger a native heap out-of-bounds write when given coordinates near the signed 32-bit integer limits in I").
+advisory_alias("PYSEC-2026-3451", "BIT-pillow-2026-59199").
+advisory_alias("PYSEC-2026-3451", "CVE-2026-59199").
+advisory_alias("PYSEC-2026-3451", "GHSA-6r8x-57c9-28j4").
+advisory_range("PYSEC-2026-3451", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-3452", unrated, "Pillow is a Python imaging library. From 12.0.0 through 12.2.0, Pillow's EPS parser in PIL/EpsImagePlugin.py accepts a negative byte count in the %%BeginBinary directive, allowing a crafted EPS file t").
+advisory_alias("PYSEC-2026-3452", "BIT-pillow-2026-59203").
+advisory_alias("PYSEC-2026-3452", "CVE-2026-59203").
+advisory_alias("PYSEC-2026-3452", "GHSA-pg7v-jwj7-p798").
+advisory_range("PYSEC-2026-3452", "pillow", "12.0.0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-3453", unrated, "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image who").
+advisory_alias("PYSEC-2026-3453", "BIT-pillow-2026-59205").
+advisory_alias("PYSEC-2026-3453", "CVE-2026-59205").
+advisory_alias("PYSEC-2026-3453", "GHSA-9hw9-ch79-4vh6").
+advisory_range("PYSEC-2026-3453", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-3454", unrated, "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's public rank-filter API can trigger a native heap out-of-bounds write when given a very large odd filter size because ImageFilter.RankFilte").
+advisory_alias("PYSEC-2026-3454", "BIT-pillow-2026-59197").
+advisory_alias("PYSEC-2026-3454", "CVE-2026-59197").
+advisory_alias("PYSEC-2026-3454", "GHSA-xj96-63gp-2gmr").
+advisory_range("PYSEC-2026-3454", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-3493", unrated, "Pillow: Out-of-bounds read via attacker-controlled row stride on Pillow's mmap path (McIdas AREA files)").
+advisory_alias("PYSEC-2026-3493", "BIT-pillow-2026-54058").
+advisory_alias("PYSEC-2026-3493", "CVE-2026-54058").
+advisory_alias("PYSEC-2026-3493", "GHSA-62p4-gmf7-7g93").
+advisory_range("PYSEC-2026-3493", "pillow", "0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-3494", unrated, "Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap data into generated images").
+advisory_alias("PYSEC-2026-3494", "BIT-pillow-2026-59198").
+advisory_alias("PYSEC-2026-3494", "CVE-2026-59198").
+advisory_alias("PYSEC-2026-3494", "GHSA-fj7v-r99m-22gq").
+advisory_range("PYSEC-2026-3494", "pillow", "5.2.0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-3495", unrated, "Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode()").
+advisory_alias("PYSEC-2026-3495", "BIT-pillow-2026-59200").
+advisory_alias("PYSEC-2026-3495", "CVE-2026-59200").
+advisory_alias("PYSEC-2026-3495", "GHSA-jjj6-mw9f-p565").
+advisory_range("PYSEC-2026-3495", "pillow", "5.1.0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-3496", unrated, "Pillow JPEG2000 tiled decode retains a growing scratch buffer and can be used for denial of service").
+advisory_alias("PYSEC-2026-3496", "BIT-pillow-2026-59204").
+advisory_alias("PYSEC-2026-3496", "CVE-2026-59204").
+advisory_alias("PYSEC-2026-3496", "GHSA-vjc4-5qp5-m44j").
+advisory_range("PYSEC-2026-3496", "pillow", "8.2.0", "12.3.0").
+advisory(pypi, "pillow", "PYSEC-2026-4326", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's rank-based filters can dereference invalid image storage for a zero-size image. ImagingExpand() allocates a non-empty output and then faul").
+advisory_alias("PYSEC-2026-4326", "BIT-pillow-2026-112392").
+advisory_alias("PYSEC-2026-4326", "CVE-2026-112392").
+advisory_alias("PYSEC-2026-4326", "GHSA-27h8-gf7j-v5hc").
+advisory_range("PYSEC-2026-4326", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4327", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's P;2L and P;4L raw decoders can read past the end of an input buffer. ImagingRawDecode calculates a packed-pixel row size, while the unpack").
+advisory_alias("PYSEC-2026-4327", "BIT-pillow-2026-112394").
+advisory_alias("PYSEC-2026-4327", "CVE-2026-112394").
+advisory_alias("PYSEC-2026-4327", "GHSA-4558-3h8r-v8xp").
+advisory_range("PYSEC-2026-4327", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4328", unrated, "Pillow is a Python imaging library. From 11.3.0 until 13.0.0, Pillow has a heap use-after-free when libtiff rejects a tag while encoding TIFF data to an in-memory buffer. When an application saves att").
+advisory_alias("PYSEC-2026-4328", "BIT-pillow-2026-112396").
+advisory_alias("PYSEC-2026-4328", "CVE-2026-112396").
+advisory_alias("PYSEC-2026-4328", "GHSA-4rr5-89j8-mwwm").
+advisory_range("PYSEC-2026-4328", "pillow", "11.3.0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4329", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's ImageMorph.MorphOp.apply() can access memory before a row buffer for a zero-width image. PPM and PGM input can create an image with width ").
+advisory_alias("PYSEC-2026-4329", "BIT-pillow-2026-112397").
+advisory_alias("PYSEC-2026-4329", "CVE-2026-112397").
+advisory_alias("PYSEC-2026-4329", "GHSA-58r4-6rv3-gfh8").
+advisory_range("PYSEC-2026-4329", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4330", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's FlashPix JPEG-tile decoder can write decoded scanlines beyond the allocated tile buffer. FlashPix (FPX) JPEG decoding selects raw mode LA ").
+advisory_alias("PYSEC-2026-4330", "BIT-pillow-2026-112398").
+advisory_alias("PYSEC-2026-4330", "CVE-2026-112398").
+advisory_alias("PYSEC-2026-4330", "GHSA-5x8w-8jj5-q52h").
+advisory_range("PYSEC-2026-4330", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4331", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXT").
+advisory_alias("PYSEC-2026-4331", "BIT-pillow-2026-112402").
+advisory_alias("PYSEC-2026-4331", "CVE-2026-112402").
+advisory_alias("PYSEC-2026-4331", "GHSA-7mwm-ghpf-9vrm").
+advisory_range("PYSEC-2026-4331", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4332", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's JPEG decoder can write a full-width scanline into a buffer sized for a requested draft scale. ImagingJpegDecode does not verify libjpeg's ").
+advisory_alias("PYSEC-2026-4332", "BIT-pillow-2026-112403").
+advisory_alias("PYSEC-2026-4332", "CVE-2026-112403").
+advisory_alias("PYSEC-2026-4332", "GHSA-8g5g-8vmr-9782").
+advisory_range("PYSEC-2026-4332", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4333", unrated, "Pillow is a Python imaging library. From 12.0.0 until 13.0.0, Pillow's Image.merge() can dereference a null image8 plane. Validation skips the first input band, allowing a 32-bit integer or floating-p").
+advisory_alias("PYSEC-2026-4333", "BIT-pillow-2026-112405").
+advisory_alias("PYSEC-2026-4333", "CVE-2026-112405").
+advisory_alias("PYSEC-2026-4333", "GHSA-cp9v-662q-vvx9").
+advisory_range("PYSEC-2026-4333", "pillow", "12.0.0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4334", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's TIFF encoder can read beyond a ColorMap buffer when retained TIFF metadata has a plane size inconsistent with BitsPerSample. A small TIFF ").
+advisory_alias("PYSEC-2026-4334", "BIT-pillow-2026-112896").
+advisory_alias("PYSEC-2026-4334", "CVE-2026-112896").
+advisory_alias("PYSEC-2026-4334", "GHSA-pchr-8j38-3x4p").
+advisory_range("PYSEC-2026-4334", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4335", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's XBM header parser is vulnerable to regular-expression denial of service. In XbmImageFile._open, when an application calls Image.open() on ").
+advisory_alias("PYSEC-2026-4335", "BIT-pillow-2026-112901").
+advisory_alias("PYSEC-2026-4335", "CVE-2026-112901").
+advisory_alias("PYSEC-2026-4335", "GHSA-xgh8-jp6q-p5x8").
+advisory_range("PYSEC-2026-4335", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4336", unrated, "Pillow is a Python imaging library. From 11.2.1 until 13.0.0, Arrow export assumes that an image's rows are tightly contiguous and exports from im->blocks[0].ptr even when PILLOW_ALIGNMENT makes align").
+advisory_alias("PYSEC-2026-4336", "BIT-pillow-2026-114501").
+advisory_alias("PYSEC-2026-4336", "CVE-2026-114501").
+advisory_alias("PYSEC-2026-4336", "GHSA-654x-cwwv-5j9c").
+advisory_range("PYSEC-2026-4336", "pillow", "11.2.1", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4337", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_chec").
+advisory_alias("PYSEC-2026-4337", "BIT-pillow-2026-96636").
+advisory_alias("PYSEC-2026-4337", "CVE-2026-96636").
+advisory_alias("PYSEC-2026-4337", "GHSA-p8hx-v2p6-rp84").
+advisory_range("PYSEC-2026-4337", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4338", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, SpiderImageFile.seek() in src/PIL/SpiderImagePlugin.py reparses a later SPIDER stack frame and replaces self._size without rerunning Image._decompr").
+advisory_alias("PYSEC-2026-4338", "BIT-pillow-2026-96637").
+advisory_alias("PYSEC-2026-4338", "CVE-2026-96637").
+advisory_alias("PYSEC-2026-4338", "GHSA-g842-9rc4-69pw").
+advisory_range("PYSEC-2026-4338", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4339", unrated, "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, multi-frame loaders can retain an ImagingCore allocation created for a narrow frame mode while a later frame of the same dimensions change").
+advisory_alias("PYSEC-2026-4339", "BIT-pillow-2026-96639").
+advisory_alias("PYSEC-2026-4339", "CVE-2026-96639").
+advisory_alias("PYSEC-2026-4339", "GHSA-v9pv-5gc8-w2m6").
+advisory_range("PYSEC-2026-4339", "pillow", "11.0.0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4340", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, PILfont text-width accumulation in src/_imaging.c checks positive glyph advances against INT_MAX but does not check negative advances against INT_M").
+advisory_alias("PYSEC-2026-4340", "BIT-pillow-2026-96641").
+advisory_alias("PYSEC-2026-4340", "CVE-2026-96641").
+advisory_alias("PYSEC-2026-4340", "GHSA-4rm8-3hmm-39fg").
+advisory_range("PYSEC-2026-4340", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4341", unrated, "Pillow is a Python imaging library. Prior to 13.0.0, the TarIO initializer in src/PIL/TarIO.py accepts a negative octal member size and computes a backward seek that returns to the same 512-byte heade").
+advisory_alias("PYSEC-2026-4341", "BIT-pillow-2026-96642").
+advisory_alias("PYSEC-2026-4341", "CVE-2026-96642").
+advisory_alias("PYSEC-2026-4341", "GHSA-3j72-p6qg-6xp7").
+advisory_range("PYSEC-2026-4341", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4342", unrated, "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, Exif.load() in src/PIL/Image.py repeatedly slices the remaining EXIF data while it begins with the six-byte Exif header. src/PIL/PngImageP").
+advisory_alias("PYSEC-2026-4342", "BIT-pillow-2026-96643").
+advisory_alias("PYSEC-2026-4342", "CVE-2026-96643").
+advisory_alias("PYSEC-2026-4342", "GHSA-g4qv-2jxx-769h").
+advisory_range("PYSEC-2026-4342", "pillow", "11.0.0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4343", unrated, "Pillow is a Python imaging library. Prior to 13.0.0 on Windows, src/PIL/WmfImagePlugin.py passes unchecked 32-bit WMF or EMF dimensions to the native drawwmf handler in src/display.c. The handler size").
+advisory_alias("PYSEC-2026-4343", "BIT-pillow-2026-96644").
+advisory_alias("PYSEC-2026-4343", "CVE-2026-96644").
+advisory_alias("PYSEC-2026-4343", "GHSA-9v9v-9qvf-h2hj").
+advisory_range("PYSEC-2026-4343", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-4363", unrated, "Pillow is a Python imaging library. In versions through 12.3.0, the libtiff TIFF encoder can pass arguments to  TIFFSetField()  that do not match libtiff’s definition of the corresponding tag. When an").
+advisory_alias("PYSEC-2026-4363", "BIT-pillow-2026-112902").
+advisory_alias("PYSEC-2026-4363", "CVE-2026-112902").
+advisory_alias("PYSEC-2026-4363", "GHSA-xvh5-g6gv-559v").
+advisory_range("PYSEC-2026-4363", "pillow", "0", "13.0.0").
+advisory(pypi, "pillow", "PYSEC-2026-457", unrated, "Arbitrary Code Execution in Pillow").
+advisory_alias("PYSEC-2026-457", "BIT-pillow-2023-50447").
+advisory_alias("PYSEC-2026-457", "CVE-2023-50447").
+advisory_alias("PYSEC-2026-457", "GHSA-3f63-hfp8-52jq").
+advisory_range("PYSEC-2026-457", "pillow", "0", "10.2.0").

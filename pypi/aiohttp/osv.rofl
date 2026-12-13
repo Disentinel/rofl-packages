@@ -1,0 +1,511 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "aiohttp", "3.14.5", 127, 20261213).
+advisory(pypi, "aiohttp", "GHSA-24c4-3p7v-29cm", high, "AIOHTTP: Base64 multipart parts bypass client_max_size").
+advisory_alias("GHSA-24c4-3p7v-29cm", "CVE-2026-128127").
+advisory_alias("GHSA-24c4-3p7v-29cm", "PYSEC-2026-4394").
+advisory_range("GHSA-24c4-3p7v-29cm", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-27mf-ghqm-j3j8", moderate, "aiohttp has a memory leak when middleware is enabled when requesting a resource with a non-allowed method").
+advisory_alias("GHSA-27mf-ghqm-j3j8", "CVE-2024-52303").
+advisory_alias("GHSA-27mf-ghqm-j3j8", "PYSEC-2026-1096").
+advisory_range("GHSA-27mf-ghqm-j3j8", "aiohttp", "3.10.6", "3.10.11").
+advisory(pypi, "aiohttp", "GHSA-28qf-cpwq-vmc2", high, "AIOHTTP: Pure-Python parser request replay and buffer growth behind a declined upgrade").
+advisory_alias("GHSA-28qf-cpwq-vmc2", "CVE-2026-128130").
+advisory_alias("GHSA-28qf-cpwq-vmc2", "PYSEC-2026-4398").
+advisory_range("GHSA-28qf-cpwq-vmc2", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-2fqr-mr3j-6wp8", low, "aiohttp: Host-Only Cookies Become Domain Cookies After CookieJar Persistence").
+advisory_alias("GHSA-2fqr-mr3j-6wp8", "CVE-2026-54279").
+advisory_alias("GHSA-2fqr-mr3j-6wp8", "PYSEC-2026-2112").
+advisory_range("GHSA-2fqr-mr3j-6wp8", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "GHSA-2g87-pp6c-29x5", high, "aiohttp: Multiple instances of excessive or unbounded memory/CPU use").
+advisory_alias("GHSA-2g87-pp6c-29x5", "CVE-2026-123817").
+advisory_alias("GHSA-2g87-pp6c-29x5", "PYSEC-2026-4389").
+advisory_range("GHSA-2g87-pp6c-29x5", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-2vrm-gr82-f7m5", low, "AIOHTTP has CRLF injection through multipart part content type header construction").
+advisory_alias("GHSA-2vrm-gr82-f7m5", "CVE-2026-34514").
+advisory_alias("GHSA-2vrm-gr82-f7m5", "PYSEC-2026-2096").
+advisory_range("GHSA-2vrm-gr82-f7m5", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-3rp8-rxj8-mvjw", high, "AIOHTTP: WebSocket max_msg_size bypass via integer overflow").
+advisory_alias("GHSA-3rp8-rxj8-mvjw", "CVE-2026-128128").
+advisory_alias("GHSA-3rp8-rxj8-mvjw", "PYSEC-2026-4395").
+advisory_range("GHSA-3rp8-rxj8-mvjw", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-3wq7-rqq7-wx6j", low, "AIOHTTP has late size enforcement for non-file multipart fields causes memory DoS").
+advisory_alias("GHSA-3wq7-rqq7-wx6j", "CVE-2026-34517").
+advisory_alias("GHSA-3wq7-rqq7-wx6j", "PYSEC-2026-2099").
+advisory_range("GHSA-3wq7-rqq7-wx6j", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-45c4-8wx5-qw6w", moderate, "aiohttp.web.Application vulnerable to HTTP request smuggling via llhttp HTTP request parser").
+advisory_alias("GHSA-45c4-8wx5-qw6w", "CVE-2023-37276").
+advisory_alias("GHSA-45c4-8wx5-qw6w", "PYSEC-2023-120").
+advisory_range("GHSA-45c4-8wx5-qw6w", "aiohttp", "0", "3.8.5").
+advisory(pypi, "aiohttp", "GHSA-494j-54xm-rwp3", moderate, "AIOHTTP: Secure attribute not enforced for shared cookie").
+advisory_alias("GHSA-494j-54xm-rwp3", "CVE-2026-111063").
+advisory_alias("GHSA-494j-54xm-rwp3", "PYSEC-2026-4365").
+advisory_range("GHSA-494j-54xm-rwp3", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-4fvr-rgm6-gqmc", moderate, "aiohttp: HTTP/1 Pipelined Requests Queue Without Limit").
+advisory_alias("GHSA-4fvr-rgm6-gqmc", "CVE-2026-54273").
+advisory_alias("GHSA-4fvr-rgm6-gqmc", "PYSEC-2026-2107").
+advisory_range("GHSA-4fvr-rgm6-gqmc", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "GHSA-4m7w-qmgq-4wj5", low, "aiohttp: TLS Server Hostname Override Is Ignored When Reusing HTTPS Connections").
+advisory_alias("GHSA-4m7w-qmgq-4wj5", "CVE-2026-54275").
+advisory_alias("GHSA-4m7w-qmgq-4wj5", "PYSEC-2026-237").
+advisory_range("GHSA-4m7w-qmgq-4wj5", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "GHSA-54jq-c3m8-4m76", low, "AIOHTTP vulnerable to brute-force leak of internal static ﬁle path components").
+advisory_alias("GHSA-54jq-c3m8-4m76", "CVE-2025-69226").
+advisory_alias("GHSA-54jq-c3m8-4m76", "PYSEC-2026-1097").
+advisory_range("GHSA-54jq-c3m8-4m76", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "GHSA-5h86-8mv2-jq9f", high, "aiohttp is vulnerable to directory traversal").
+advisory_alias("GHSA-5h86-8mv2-jq9f", "CVE-2024-23334").
+advisory_alias("GHSA-5h86-8mv2-jq9f", "PYSEC-2024-24").
+advisory_range("GHSA-5h86-8mv2-jq9f", "aiohttp", "1.0.5", "3.9.2").
+advisory(pypi, "aiohttp", "GHSA-5m98-qgg9-wh84", high, "aiohttp vulnerable to Denial of Service when trying to parse malformed POST requests").
+advisory_alias("GHSA-5m98-qgg9-wh84", "CVE-2024-30251").
+advisory_alias("GHSA-5m98-qgg9-wh84", "PYSEC-2026-1098").
+advisory_range("GHSA-5m98-qgg9-wh84", "aiohttp", "0", "3.9.4").
+advisory(pypi, "aiohttp", "GHSA-5pv8-vvhc-h7jv", moderate, "AIOHTTP: Unbounded cookie storage in client CookieJar").
+advisory_alias("GHSA-5pv8-vvhc-h7jv", "CVE-2026-128125").
+advisory_alias("GHSA-5pv8-vvhc-h7jv", "PYSEC-2026-4392").
+advisory_range("GHSA-5pv8-vvhc-h7jv", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-5rmc-48h2-hvcm", high, "AIOHTTP: WebSocket receive queue limits bypassed by small or compressed messages").
+advisory_alias("GHSA-5rmc-48h2-hvcm", "CVE-2026-128132").
+advisory_alias("GHSA-5rmc-48h2-hvcm", "PYSEC-2026-4400").
+advisory_range("GHSA-5rmc-48h2-hvcm", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-5wr8-gcqf-gqf3", high, "aiohttp server lacks an initial request/header timeout").
+advisory_alias("GHSA-5wr8-gcqf-gqf3", "CVE-2026-111064").
+advisory_alias("GHSA-5wr8-gcqf-gqf3", "PYSEC-2026-4366").
+advisory_range("GHSA-5wr8-gcqf-gqf3", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-63hf-3vf5-4wqf", low, "AIOHTTP's C parser (llhttp) accepts null bytes and control characters in response header values - header injection/security bypass").
+advisory_alias("GHSA-63hf-3vf5-4wqf", "CVE-2026-34520").
+advisory_alias("GHSA-63hf-3vf5-4wqf", "PYSEC-2026-2102").
+advisory_range("GHSA-63hf-3vf5-4wqf", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-63hw-fmq6-xxg2", moderate, "aiohttp: C HTTP Parser Bypasses max_line_size for Fragmented Lines").
+advisory_alias("GHSA-63hw-fmq6-xxg2", "CVE-2026-54277").
+advisory_alias("GHSA-63hw-fmq6-xxg2", "PYSEC-2026-2110").
+advisory_range("GHSA-63hw-fmq6-xxg2", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "GHSA-69f9-5gxw-wvc2", low, "AIOHTTP's unicode processing of header values could cause parsing discrepancies").
+advisory_alias("GHSA-69f9-5gxw-wvc2", "CVE-2025-69224").
+advisory_alias("GHSA-69f9-5gxw-wvc2", "PYSEC-2026-1099").
+advisory_range("GHSA-69f9-5gxw-wvc2", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "GHSA-6cjc-53gc-5rqm", moderate, "AIOHTTP: Connector pool exhaustion via Max-Age overflow").
+advisory_alias("GHSA-6cjc-53gc-5rqm", "CVE-2026-111065").
+advisory_alias("GHSA-6cjc-53gc-5rqm", "PYSEC-2026-4367").
+advisory_range("GHSA-6cjc-53gc-5rqm", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-6jhg-hg63-jvvf", moderate, "AIOHTTP vulnerable to  denial of service through large payloads").
+advisory_alias("GHSA-6jhg-hg63-jvvf", "CVE-2025-69228").
+advisory_alias("GHSA-6jhg-hg63-jvvf", "PYSEC-2026-1100").
+advisory_range("GHSA-6jhg-hg63-jvvf", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "GHSA-6mq8-rvhq-8wgg", high, "AIOHTTP's HTTP Parser auto_decompress feature is vulnerable to zip bomb").
+advisory_alias("GHSA-6mq8-rvhq-8wgg", "CVE-2025-69223").
+advisory_alias("GHSA-6mq8-rvhq-8wgg", "PYSEC-2026-1101").
+advisory_range("GHSA-6mq8-rvhq-8wgg", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "GHSA-7gpw-8wmc-pm8g", moderate, "aiohttp Cross-site Scripting vulnerability on index pages for static file handling").
+advisory_alias("GHSA-7gpw-8wmc-pm8g", "CVE-2024-27306").
+advisory_alias("GHSA-7gpw-8wmc-pm8g", "PYSEC-2026-1102").
+advisory_range("GHSA-7gpw-8wmc-pm8g", "aiohttp", "0", "3.9.4").
+advisory(pypi, "aiohttp", "GHSA-8495-4g3g-x7pr", moderate, "aiohttp allows request smuggling due to incorrect parsing of chunk extensions").
+advisory_alias("GHSA-8495-4g3g-x7pr", "CVE-2024-52304").
+advisory_alias("GHSA-8495-4g3g-x7pr", "PYSEC-2026-1103").
+advisory_range("GHSA-8495-4g3g-x7pr", "aiohttp", "0", "3.10.11").
+advisory(pypi, "aiohttp", "GHSA-8qpw-xqxj-h4r2", moderate, "aiohttp's HTTP parser (the python one, not llhttp) still overly lenient about separators").
+advisory_alias("GHSA-8qpw-xqxj-h4r2", "CVE-2024-23829").
+advisory_alias("GHSA-8qpw-xqxj-h4r2", "PYSEC-2024-26").
+advisory_range("GHSA-8qpw-xqxj-h4r2", "aiohttp", "0", "3.9.2").
+advisory(pypi, "aiohttp", "GHSA-9548-qrrj-x5pj", low, " AIOHTTP is vulnerable to HTTP Request/Response Smuggling through incorrect parsing of chunked trailer sections").
+advisory_alias("GHSA-9548-qrrj-x5pj", "CVE-2025-53643").
+advisory_alias("GHSA-9548-qrrj-x5pj", "PYSEC-2026-1104").
+advisory_range("GHSA-9548-qrrj-x5pj", "aiohttp", "0", "3.12.14").
+advisory(pypi, "aiohttp", "GHSA-966j-vmvw-g2g9", low, "AIOHTTP leaks Cookie and Proxy-Authorization headers on cross-origin redirect").
+advisory_alias("GHSA-966j-vmvw-g2g9", "CVE-2026-34518").
+advisory_alias("GHSA-966j-vmvw-g2g9", "PYSEC-2026-2100").
+advisory_range("GHSA-966j-vmvw-g2g9", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-9x8q-7h8h-wcw9", low, "aiohttp: Payload Response Resources Are Not Closed After Mid-Body Disconnect").
+advisory_alias("GHSA-9x8q-7h8h-wcw9", "CVE-2026-54280").
+advisory_alias("GHSA-9x8q-7h8h-wcw9", "PYSEC-2026-2113").
+advisory_range("GHSA-9x8q-7h8h-wcw9", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "GHSA-9xw5-w5jj-pvcg", high, "AIOHTTP: File descriptor exhaustion in multipart requests").
+advisory_alias("GHSA-9xw5-w5jj-pvcg", "CVE-2026-111066").
+advisory_alias("GHSA-9xw5-w5jj-pvcg", "PYSEC-2026-4368").
+advisory_range("GHSA-9xw5-w5jj-pvcg", "aiohttp", "2.0.0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-c427-h43c-vf67", moderate, "AIOHTTP accepts duplicate Host headers").
+advisory_alias("GHSA-c427-h43c-vf67", "CVE-2026-34525").
+advisory_alias("GHSA-c427-h43c-vf67", "PYSEC-2026-2103").
+advisory_range("GHSA-c427-h43c-vf67", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-cq5v-8q36-5273", high, "AIOHTTP: Out-of-bounds heap read in C HTTP response parser error path (malformed chunked response)").
+advisory_alias("GHSA-cq5v-8q36-5273", "CVE-2026-69244").
+advisory_alias("GHSA-cq5v-8q36-5273", "PYSEC-2026-3545").
+advisory_range("GHSA-cq5v-8q36-5273", "aiohttp", "0", "3.14.3").
+advisory(pypi, "aiohttp", "GHSA-f9xw-jh8m-3mwq", moderate, "AIOHTTP: Absolute-form request targets can spoof Request.scheme").
+advisory_alias("GHSA-f9xw-jh8m-3mwq", "CVE-2026-111748").
+advisory_alias("GHSA-f9xw-jh8m-3mwq", "PYSEC-2026-4369").
+advisory_range("GHSA-f9xw-jh8m-3mwq", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-fh55-r93g-j68g", low, "AIOHTTP Vulnerable to Cookie Parser Warning Storm").
+advisory_alias("GHSA-fh55-r93g-j68g", "CVE-2025-69230").
+advisory_alias("GHSA-fh55-r93g-j68g", "PYSEC-2026-1105").
+advisory_range("GHSA-fh55-r93g-j68g", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "GHSA-g3cq-j2xw-wf74", moderate, "aiohttp: Unread Compressed Request Bodies Bypass client_max_size During Cleanup").
+advisory_alias("GHSA-g3cq-j2xw-wf74", "CVE-2026-54278").
+advisory_alias("GHSA-g3cq-j2xw-wf74", "PYSEC-2026-2111").
+advisory_range("GHSA-g3cq-j2xw-wf74", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "GHSA-g84x-mcqj-x9qq", moderate, "AIOHTTP vulnerable to DoS through chunked messages").
+advisory_alias("GHSA-g84x-mcqj-x9qq", "CVE-2025-69229").
+advisory_alias("GHSA-g84x-mcqj-x9qq", "PYSEC-2026-1106").
+advisory_range("GHSA-g84x-mcqj-x9qq", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "GHSA-gfw2-4jvh-wgfg", moderate, "AIOHTTP has problems in HTTP parser (the python one, not llhttp)").
+advisory_alias("GHSA-gfw2-4jvh-wgfg", "CVE-2023-47627").
+advisory_alias("GHSA-gfw2-4jvh-wgfg", "PYSEC-2023-246").
+advisory_range("GHSA-gfw2-4jvh-wgfg", "aiohttp", "0", "3.8.6").
+advisory(pypi, "aiohttp", "GHSA-gx76-c99x-2c96", low, "AIOHTTP: Cookie from subdomain can remove Host-Only Scope from existing cookies").
+advisory_alias("GHSA-gx76-c99x-2c96", "CVE-2026-111749").
+advisory_alias("GHSA-gx76-c99x-2c96", "PYSEC-2026-4370").
+advisory_range("GHSA-gx76-c99x-2c96", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-h4cc-hm5h-fmm9", high, "AIOHTTP: Concatenated compressed streams cause excessive CPU use").
+advisory_alias("GHSA-h4cc-hm5h-fmm9", "CVE-2026-128131").
+advisory_alias("GHSA-h4cc-hm5h-fmm9", "PYSEC-2026-4399").
+advisory_range("GHSA-h4cc-hm5h-fmm9", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-hcc4-c3v8-rx92", low, "AIOHTTP Affected by Denial of Service (DoS) via Unbounded DNS Cache in TCPConnector").
+advisory_alias("GHSA-hcc4-c3v8-rx92", "CVE-2026-34513").
+advisory_alias("GHSA-hcc4-c3v8-rx92", "PYSEC-2026-2095").
+advisory_range("GHSA-hcc4-c3v8-rx92", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-hg6j-4rv6-33pg", moderate, "AIOHTTP is vulnerable to cross-origin redirect with per-request cookies").
+advisory_alias("GHSA-hg6j-4rv6-33pg", "CVE-2026-47265").
+advisory_alias("GHSA-hg6j-4rv6-33pg", "PYSEC-2026-2105").
+advisory_range("GHSA-hg6j-4rv6-33pg", "aiohttp", "0", "3.14.0").
+advisory(pypi, "aiohttp", "GHSA-hpj7-wq8m-9hgp", moderate, "aiohttp: DigestAuthMiddleware Applies Credentials to Cross-Origin Redirect Challenges").
+advisory_alias("GHSA-hpj7-wq8m-9hgp", "CVE-2026-54276").
+advisory_alias("GHSA-hpj7-wq8m-9hgp", "PYSEC-2026-2109").
+advisory_range("GHSA-hpj7-wq8m-9hgp", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "GHSA-jg22-mg44-37j8", moderate, "AIOHTTP is Vulnerable to Deserialization of Untrusted Data").
+advisory_alias("GHSA-jg22-mg44-37j8", "CVE-2026-34993").
+advisory_alias("GHSA-jg22-mg44-37j8", "PYSEC-2026-2104").
+advisory_range("GHSA-jg22-mg44-37j8", "aiohttp", "0", "3.14.0").
+advisory(pypi, "aiohttp", "GHSA-jj3x-wxrx-4x23", moderate, "AIOHTTP vulnerable to DoS when bypassing asserts").
+advisory_alias("GHSA-jj3x-wxrx-4x23", "CVE-2025-69227").
+advisory_alias("GHSA-jj3x-wxrx-4x23", "PYSEC-2026-1107").
+advisory_range("GHSA-jj3x-wxrx-4x23", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "GHSA-jm3w-gw2p-xjfj", high, "AIOHTTP: Event loop stall in add_domain() wildcard matching").
+advisory_alias("GHSA-jm3w-gw2p-xjfj", "CVE-2026-128124").
+advisory_alias("GHSA-jm3w-gw2p-xjfj", "PYSEC-2026-4391").
+advisory_range("GHSA-jm3w-gw2p-xjfj", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-jwhx-xcg6-8xhj", moderate, "In aiohttp, compressed files as symlinks are not protected from path traversal").
+advisory_alias("GHSA-jwhx-xcg6-8xhj", "CVE-2024-42367").
+advisory_alias("GHSA-jwhx-xcg6-8xhj", "PYSEC-2026-1108").
+advisory_range("GHSA-jwhx-xcg6-8xhj", "aiohttp", "3.10.0b1", "3.10.2").
+advisory(pypi, "aiohttp", "GHSA-m5qp-6w8w-w647", moderate, "AIOHTTP has a Multipart Header Size Bypass").
+advisory_alias("GHSA-m5qp-6w8w-w647", "CVE-2026-34516").
+advisory_alias("GHSA-m5qp-6w8w-w647", "PYSEC-2026-2098").
+advisory_range("GHSA-m5qp-6w8w-w647", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-m6qw-4cw2-hm4m", low, "aiohttp: CRLF injection in multipart headers").
+advisory_alias("GHSA-m6qw-4cw2-hm4m", "CVE-2026-50269").
+advisory_alias("GHSA-m6qw-4cw2-hm4m", "PYSEC-2026-2106").
+advisory_range("GHSA-m6qw-4cw2-hm4m", "aiohttp", "0", "3.14.0").
+advisory(pypi, "aiohttp", "GHSA-mfx4-hv73-q22v", moderate, "AIOHTTP: HTTP request smuggling via WebSocket upgrade").
+advisory_alias("GHSA-mfx4-hv73-q22v", "CVE-2026-69243").
+advisory_alias("GHSA-mfx4-hv73-q22v", "PYSEC-2026-3546").
+advisory_range("GHSA-mfx4-hv73-q22v", "aiohttp", "0", "3.14.2").
+advisory(pypi, "aiohttp", "GHSA-mq44-7p77-q5h7", moderate, "AIOHTTP: WebSocket client accepts compressed frames without negotiated permessage-deflate").
+advisory_alias("GHSA-mq44-7p77-q5h7", "CVE-2026-59881").
+advisory_alias("GHSA-mq44-7p77-q5h7", "PYSEC-2026-3547").
+advisory_range("GHSA-mq44-7p77-q5h7", "aiohttp", "0", "3.14.2").
+advisory(pypi, "aiohttp", "GHSA-mqqc-3gqh-h2x8", low, "AIOHTTP has unicode match groups in regexes for ASCII protocol elements").
+advisory_alias("GHSA-mqqc-3gqh-h2x8", "CVE-2025-69225").
+advisory_alias("GHSA-mqqc-3gqh-h2x8", "PYSEC-2026-1109").
+advisory_range("GHSA-mqqc-3gqh-h2x8", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "GHSA-mwh4-6h8g-pg8w", low, "AIOHTTP has HTTP response splitting via \\r in reason phrase").
+advisory_alias("GHSA-mwh4-6h8g-pg8w", "CVE-2026-34519").
+advisory_alias("GHSA-mwh4-6h8g-pg8w", "PYSEC-2026-2101").
+advisory_range("GHSA-mwh4-6h8g-pg8w", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-p998-jp59-783m", moderate, "AIOHTTP affected by UNC SSRF/NTLMv2 Credential Theft/Local File Read in static resource handler on Windows").
+advisory_alias("GHSA-p998-jp59-783m", "CVE-2026-34515").
+advisory_alias("GHSA-p998-jp59-783m", "PYSEC-2026-2097").
+advisory_range("GHSA-p998-jp59-783m", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-pjjw-qhg8-p2p9", moderate, "aiohttp has vulnerable dependency that is vulnerable to request smuggling").
+advisory_range("GHSA-pjjw-qhg8-p2p9", "aiohttp", "0", "3.8.6").
+advisory(pypi, "aiohttp", "GHSA-pqxq-w44r-73xw", moderate, "AIOHTTP: Pure-Python parser request smuggling").
+advisory_alias("GHSA-pqxq-w44r-73xw", "CVE-2026-111750").
+advisory_alias("GHSA-pqxq-w44r-73xw", "PYSEC-2026-4371").
+advisory_range("GHSA-pqxq-w44r-73xw", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-pw86-h8fm-j323", high, "AIOHTTP: Unbounded buffering of data received during an upgrade request").
+advisory_alias("GHSA-pw86-h8fm-j323", "CVE-2026-128129").
+advisory_alias("GHSA-pw86-h8fm-j323", "PYSEC-2026-4397").
+advisory_range("GHSA-pw86-h8fm-j323", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-q3qx-c6g2-7pw2", moderate, "aiohttp's ClientSession is vulnerable to CRLF injection via version").
+advisory_alias("GHSA-q3qx-c6g2-7pw2", "CVE-2023-49081").
+advisory_alias("GHSA-q3qx-c6g2-7pw2", "PYSEC-2023-250").
+advisory_range("GHSA-q3qx-c6g2-7pw2", "aiohttp", "0", "3.9.0").
+advisory(pypi, "aiohttp", "GHSA-qvrw-v9rv-5rjx", moderate, "aiohttp's ClientSession is vulnerable to CRLF injection via method").
+advisory_alias("GHSA-qvrw-v9rv-5rjx", "CVE-2023-49082").
+advisory_alias("GHSA-qvrw-v9rv-5rjx", "PYSEC-2023-251").
+advisory_range("GHSA-qvrw-v9rv-5rjx", "aiohttp", "0", "3.9.0").
+advisory(pypi, "aiohttp", "GHSA-v6wp-4m6f-gcjg", low, "`aiohttp` Open Redirect vulnerability (`normalize_path_middleware` middleware)").
+advisory_alias("GHSA-v6wp-4m6f-gcjg", "CVE-2021-21330").
+advisory_alias("GHSA-v6wp-4m6f-gcjg", "PYSEC-2021-76").
+advisory_range("GHSA-v6wp-4m6f-gcjg", "aiohttp", "0", "3.7.4").
+advisory(pypi, "aiohttp", "GHSA-w2fm-2cpv-w7v5", moderate, "aiohttp allows unlimited trailer headers, leading to possible uncapped memory usage").
+advisory_alias("GHSA-w2fm-2cpv-w7v5", "CVE-2026-22815").
+advisory_alias("GHSA-w2fm-2cpv-w7v5", "PYSEC-2026-2094").
+advisory_range("GHSA-w2fm-2cpv-w7v5", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "GHSA-xcgm-r5h9-7989", moderate, "aiohttp: Incomplete websocket frame payloads bypass memory limits").
+advisory_alias("GHSA-xcgm-r5h9-7989", "CVE-2026-54274").
+advisory_alias("GHSA-xcgm-r5h9-7989", "PYSEC-2026-2108").
+advisory_range("GHSA-xcgm-r5h9-7989", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "GHSA-xgw8-8ccx-rmqh", high, "AIOHTTP: Too many URL-encoded form fields block the event loop").
+advisory_alias("GHSA-xgw8-8ccx-rmqh", "CVE-2026-128126").
+advisory_alias("GHSA-xgw8-8ccx-rmqh", "PYSEC-2026-4393").
+advisory_range("GHSA-xgw8-8ccx-rmqh", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "GHSA-xx9p-xxvh-7g8j", low, "Aiohttp has inconsistent interpretation of `Content-Length` vs. `Transfer-Encoding` differing in C and Python fallbacks").
+advisory_alias("GHSA-xx9p-xxvh-7g8j", "CVE-2023-47641").
+advisory_alias("GHSA-xx9p-xxvh-7g8j", "PYSEC-2023-247").
+advisory_range("GHSA-xx9p-xxvh-7g8j", "aiohttp", "0", "3.8.0").
+advisory(pypi, "aiohttp", "PYSEC-2021-76", unrated, "aiohttp is an asynchronous HTTP client/server framework for asyncio and Python. In aiohttp before version 3.7.4 there is an open redirect vulnerability. A maliciously crafted link to an aiohttp-based ").
+advisory_alias("PYSEC-2021-76", "CVE-2021-21330").
+advisory_alias("PYSEC-2021-76", "GHSA-v6wp-4m6f-gcjg").
+advisory_range("PYSEC-2021-76", "aiohttp", "0", "3.7.4").
+advisory(pypi, "aiohttp", "PYSEC-2023-120", unrated, "aiohttp.web.Application vulnerable to HTTP request smuggling via llhttp HTTP request parser").
+advisory_alias("PYSEC-2023-120", "CVE-2023-37276").
+advisory_alias("PYSEC-2023-120", "GHSA-45c4-8wx5-qw6w").
+advisory_range("PYSEC-2023-120", "aiohttp", "0", "3.8.5").
+advisory(pypi, "aiohttp", "PYSEC-2023-246", unrated, "aiohttp is an asynchronous HTTP client/server framework for asyncio and Python. The HTTP parser in AIOHTTP has numerous problems with header parsing, which could lead to request smuggling. This parser").
+advisory_alias("PYSEC-2023-246", "CVE-2023-47627").
+advisory_alias("PYSEC-2023-246", "GHSA-gfw2-4jvh-wgfg").
+advisory_range("PYSEC-2023-246", "aiohttp", "0", "3.8.6").
+advisory(pypi, "aiohttp", "PYSEC-2023-247", unrated, "aiohttp is an asynchronous HTTP client/server framework for asyncio and Python. Affected versions of aiohttp have a security vulnerability regarding the inconsistent interpretation of the http protoco").
+advisory_alias("PYSEC-2023-247", "CVE-2023-47641").
+advisory_alias("PYSEC-2023-247", "GHSA-xx9p-xxvh-7g8j").
+advisory_range("PYSEC-2023-247", "aiohttp", "0", "3.8.0").
+advisory(pypi, "aiohttp", "PYSEC-2023-250", unrated, "aiohttp is an asynchronous HTTP client/server framework for asyncio and Python. Improper validation made it possible for an attacker to modify the HTTP request (e.g. to insert a new header) or create ").
+advisory_alias("PYSEC-2023-250", "CVE-2023-49081").
+advisory_alias("PYSEC-2023-250", "GHSA-q3qx-c6g2-7pw2").
+advisory_range("PYSEC-2023-250", "aiohttp", "0", "3.9.0").
+advisory(pypi, "aiohttp", "PYSEC-2023-251", unrated, "aiohttp is an asynchronous HTTP client/server framework for asyncio and Python. Improper validation makes it possible for an attacker to modify the HTTP request (e.g. insert a new header) or even crea").
+advisory_alias("PYSEC-2023-251", "CVE-2023-49082").
+advisory_alias("PYSEC-2023-251", "GHSA-qvrw-v9rv-5rjx").
+advisory_range("PYSEC-2023-251", "aiohttp", "0", "3.9.0").
+advisory(pypi, "aiohttp", "PYSEC-2024-24", unrated, "aiohttp is an asynchronous HTTP client/server framework for asyncio and Python. When using aiohttp as a web server and configuring static routes, it is necessary to specify the root path for static fi").
+advisory_alias("PYSEC-2024-24", "CVE-2024-23334").
+advisory_alias("PYSEC-2024-24", "GHSA-5h86-8mv2-jq9f").
+advisory_range("PYSEC-2024-24", "aiohttp", "1.0.5", "3.9.2").
+advisory(pypi, "aiohttp", "PYSEC-2024-26", unrated, "aiohttp is an asynchronous HTTP client/server framework for asyncio and Python. Security-sensitive parts of the Python HTTP parser retained minor differences in allowable character sets, that must tri").
+advisory_alias("PYSEC-2024-26", "CVE-2024-23829").
+advisory_alias("PYSEC-2024-26", "GHSA-8qpw-xqxj-h4r2").
+advisory_range("PYSEC-2024-26", "aiohttp", "0", "3.9.2").
+advisory(pypi, "aiohttp", "PYSEC-2026-1096", unrated, "aiohttp has a memory leak when middleware is enabled when requesting a resource with a non-allowed method").
+advisory_alias("PYSEC-2026-1096", "CVE-2024-52303").
+advisory_alias("PYSEC-2026-1096", "GHSA-27mf-ghqm-j3j8").
+advisory_range("PYSEC-2026-1096", "aiohttp", "3.10.6", "3.10.11").
+advisory(pypi, "aiohttp", "PYSEC-2026-1097", unrated, "AIOHTTP vulnerable to brute-force leak of internal static ﬁle path components").
+advisory_alias("PYSEC-2026-1097", "CVE-2025-69226").
+advisory_alias("PYSEC-2026-1097", "GHSA-54jq-c3m8-4m76").
+advisory_range("PYSEC-2026-1097", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-1098", unrated, "aiohttp vulnerable to Denial of Service when trying to parse malformed POST requests").
+advisory_alias("PYSEC-2026-1098", "CVE-2024-30251").
+advisory_alias("PYSEC-2026-1098", "GHSA-5m98-qgg9-wh84").
+advisory_range("PYSEC-2026-1098", "aiohttp", "0", "3.9.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-1099", unrated, "AIOHTTP's unicode processing of header values could cause parsing discrepancies").
+advisory_alias("PYSEC-2026-1099", "CVE-2025-69224").
+advisory_alias("PYSEC-2026-1099", "GHSA-69f9-5gxw-wvc2").
+advisory_range("PYSEC-2026-1099", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-1100", unrated, "AIOHTTP vulnerable to  denial of service through large payloads").
+advisory_alias("PYSEC-2026-1100", "CVE-2025-69228").
+advisory_alias("PYSEC-2026-1100", "GHSA-6jhg-hg63-jvvf").
+advisory_range("PYSEC-2026-1100", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-1101", unrated, "AIOHTTP's HTTP Parser auto_decompress feature is vulnerable to zip bomb").
+advisory_alias("PYSEC-2026-1101", "CVE-2025-69223").
+advisory_alias("PYSEC-2026-1101", "GHSA-6mq8-rvhq-8wgg").
+advisory_range("PYSEC-2026-1101", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-1102", unrated, "aiohttp Cross-site Scripting vulnerability on index pages for static file handling").
+advisory_alias("PYSEC-2026-1102", "CVE-2024-27306").
+advisory_alias("PYSEC-2026-1102", "GHSA-7gpw-8wmc-pm8g").
+advisory_range("PYSEC-2026-1102", "aiohttp", "0", "3.9.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-1103", unrated, "aiohttp allows request smuggling due to incorrect parsing of chunk extensions").
+advisory_alias("PYSEC-2026-1103", "CVE-2024-52304").
+advisory_alias("PYSEC-2026-1103", "GHSA-8495-4g3g-x7pr").
+advisory_range("PYSEC-2026-1103", "aiohttp", "0", "3.10.11").
+advisory(pypi, "aiohttp", "PYSEC-2026-1104", unrated, " AIOHTTP is vulnerable to HTTP Request/Response Smuggling through incorrect parsing of chunked trailer sections").
+advisory_alias("PYSEC-2026-1104", "CVE-2025-53643").
+advisory_alias("PYSEC-2026-1104", "GHSA-9548-qrrj-x5pj").
+advisory_range("PYSEC-2026-1104", "aiohttp", "0", "3.12.14").
+advisory(pypi, "aiohttp", "PYSEC-2026-1105", unrated, "AIOHTTP Vulnerable to Cookie Parser Warning Storm").
+advisory_alias("PYSEC-2026-1105", "CVE-2025-69230").
+advisory_alias("PYSEC-2026-1105", "GHSA-fh55-r93g-j68g").
+advisory_range("PYSEC-2026-1105", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-1106", unrated, "AIOHTTP vulnerable to DoS through chunked messages").
+advisory_alias("PYSEC-2026-1106", "CVE-2025-69229").
+advisory_alias("PYSEC-2026-1106", "GHSA-g84x-mcqj-x9qq").
+advisory_range("PYSEC-2026-1106", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-1107", unrated, "AIOHTTP vulnerable to DoS when bypassing asserts").
+advisory_alias("PYSEC-2026-1107", "CVE-2025-69227").
+advisory_alias("PYSEC-2026-1107", "GHSA-jj3x-wxrx-4x23").
+advisory_range("PYSEC-2026-1107", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-1108", unrated, "In aiohttp, compressed files as symlinks are not protected from path traversal").
+advisory_alias("PYSEC-2026-1108", "CVE-2024-42367").
+advisory_alias("PYSEC-2026-1108", "GHSA-jwhx-xcg6-8xhj").
+advisory_range("PYSEC-2026-1108", "aiohttp", "3.10.0b1", "3.10.2").
+advisory(pypi, "aiohttp", "PYSEC-2026-1109", unrated, "AIOHTTP has unicode match groups in regexes for ASCII protocol elements").
+advisory_alias("PYSEC-2026-1109", "CVE-2025-69225").
+advisory_alias("PYSEC-2026-1109", "GHSA-mqqc-3gqh-h2x8").
+advisory_range("PYSEC-2026-1109", "aiohttp", "0", "3.13.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-2094", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, insufficient restrictions in header/trailer handling could cause uncapped memory usage. This is").
+advisory_alias("PYSEC-2026-2094", "CVE-2026-22815").
+advisory_alias("PYSEC-2026-2094", "GHSA-w2fm-2cpv-w7v5").
+advisory_range("PYSEC-2026-2094", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2095", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, an unbounded DNS cache could result in excessive memory usage possibly resulting in a DoS situa").
+advisory_alias("PYSEC-2026-2095", "CVE-2026-34513").
+advisory_alias("PYSEC-2026-2095", "GHSA-hcc4-c3v8-rx92").
+advisory_range("PYSEC-2026-2095", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2096", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, an attacker who controls the content_type parameter in aiohttp could use this to inject extra h").
+advisory_alias("PYSEC-2026-2096", "CVE-2026-34514").
+advisory_alias("PYSEC-2026-2096", "GHSA-2vrm-gr82-f7m5").
+advisory_range("PYSEC-2026-2096", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2097", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, on Windows the static resource handler may expose information about a NTLMv2 remote path. This ").
+advisory_alias("PYSEC-2026-2097", "CVE-2026-34515").
+advisory_alias("PYSEC-2026-2097", "GHSA-p998-jp59-783m").
+advisory_range("PYSEC-2026-2097", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2098", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, a response with an excessive number of multipart headers may be allowed to use more memory than").
+advisory_alias("PYSEC-2026-2098", "CVE-2026-34516").
+advisory_alias("PYSEC-2026-2098", "GHSA-m5qp-6w8w-w647").
+advisory_range("PYSEC-2026-2098", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2099", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, for some multipart form fields, aiohttp read the entire field into memory before checking clien").
+advisory_alias("PYSEC-2026-2099", "CVE-2026-34517").
+advisory_alias("PYSEC-2026-2099", "GHSA-3wq7-rqq7-wx6j").
+advisory_range("PYSEC-2026-2099", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2100", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, when following redirects to a different origin, aiohttp drops the Authorization header, but ret").
+advisory_alias("PYSEC-2026-2100", "CVE-2026-34518").
+advisory_alias("PYSEC-2026-2100", "GHSA-966j-vmvw-g2g9").
+advisory_range("PYSEC-2026-2100", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2101", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, an attacker who controls the reason parameter when creating a Response may be able to inject ex").
+advisory_alias("PYSEC-2026-2101", "CVE-2026-34519").
+advisory_alias("PYSEC-2026-2101", "GHSA-mwh4-6h8g-pg8w").
+advisory_range("PYSEC-2026-2101", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2102", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, the C parser (the default for most installs) accepted null bytes and control characters in resp").
+advisory_alias("PYSEC-2026-2102", "CVE-2026-34520").
+advisory_alias("PYSEC-2026-2102", "GHSA-63hf-3vf5-4wqf").
+advisory_range("PYSEC-2026-2102", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2103", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, multiple Host headers were allowed in aiohttp. This issue has been patched in version 3.13.4.").
+advisory_alias("PYSEC-2026-2103", "CVE-2026-34525").
+advisory_alias("PYSEC-2026-2103", "GHSA-c427-h43c-vf67").
+advisory_range("PYSEC-2026-2103", "aiohttp", "0", "3.13.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-2104", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.14.0, using ``CookieJar.load()`` with untrusted input may allow arbitrary code execution. Most applic").
+advisory_alias("PYSEC-2026-2104", "CVE-2026-34993").
+advisory_alias("PYSEC-2026-2104", "GHSA-jg22-mg44-37j8").
+advisory_range("PYSEC-2026-2104", "aiohttp", "0", "3.14.0").
+advisory(pypi, "aiohttp", "PYSEC-2026-2105", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.14.0, cookies set with the `cookies` parameter on requests are sent after following a cross-origin re").
+advisory_alias("PYSEC-2026-2105", "CVE-2026-47265").
+advisory_alias("PYSEC-2026-2105", "GHSA-hg6j-4rv6-33pg").
+advisory_range("PYSEC-2026-2105", "aiohttp", "0", "3.14.0").
+advisory(pypi, "aiohttp", "PYSEC-2026-2106", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.0, attacker-controlled input included into multipart/payload headers can be used to modify a request to in").
+advisory_alias("PYSEC-2026-2106", "CVE-2026-50269").
+advisory_alias("PYSEC-2026-2106", "GHSA-m6qw-4cw2-hm4m").
+advisory_range("PYSEC-2026-2106", "aiohttp", "0", "3.14.0").
+advisory(pypi, "aiohttp", "PYSEC-2026-2107", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.1, no limit was present on the number of pipelined requests that could be queued. An attacker may be able ").
+advisory_alias("PYSEC-2026-2107", "CVE-2026-54273").
+advisory_alias("PYSEC-2026-2107", "GHSA-4fvr-rgm6-gqmc").
+advisory_range("PYSEC-2026-2107", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "PYSEC-2026-2108", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.1, if an attacker sends large incomplete websocket frame payloads, it may be possible to bypass the usual ").
+advisory_alias("PYSEC-2026-2108", "CVE-2026-54274").
+advisory_alias("PYSEC-2026-2108", "GHSA-xcgm-r5h9-7989").
+advisory_range("PYSEC-2026-2108", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "PYSEC-2026-2109", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.1, DigestAuthMiddleware can send an authentication response after following a cross-origin redirect. This ").
+advisory_alias("PYSEC-2026-2109", "CVE-2026-54276").
+advisory_alias("PYSEC-2026-2109", "GHSA-hpj7-wq8m-9hgp").
+advisory_range("PYSEC-2026-2109", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "PYSEC-2026-2110", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.1, it is possible to bypass the max_line_size check in parts of an HTTP request in the C parser. If using ").
+advisory_alias("PYSEC-2026-2110", "CVE-2026-54277").
+advisory_alias("PYSEC-2026-2110", "GHSA-63hw-fmq6-xxg2").
+advisory_range("PYSEC-2026-2110", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "PYSEC-2026-2111", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.1, during cleanup it is possible for a compressed request body to be decompressed into memory in one chunk").
+advisory_alias("PYSEC-2026-2111", "CVE-2026-54278").
+advisory_alias("PYSEC-2026-2111", "GHSA-g3cq-j2xw-wf74").
+advisory_range("PYSEC-2026-2111", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "PYSEC-2026-2112", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.1, host-only cookies that are saved with CookieJar.save() and then restored later with CookieJar.load() lo").
+advisory_alias("PYSEC-2026-2112", "CVE-2026-54279").
+advisory_alias("PYSEC-2026-2112", "GHSA-2fqr-mr3j-6wp8").
+advisory_range("PYSEC-2026-2112", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "PYSEC-2026-2113", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.1, payload resources are not closed correctly when a client disconnects in the middle of a write. If a pay").
+advisory_alias("PYSEC-2026-2113", "CVE-2026-54280").
+advisory_alias("PYSEC-2026-2113", "GHSA-9x8q-7h8h-wcw9").
+advisory_range("PYSEC-2026-2113", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "PYSEC-2026-237", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.1, the server_hostname TLS SNI check can be bypassed when an existing connection is reused. If an applicat").
+advisory_alias("PYSEC-2026-237", "CVE-2026-54275").
+advisory_alias("PYSEC-2026-237", "GHSA-4m7w-qmgq-4wj5").
+advisory_range("PYSEC-2026-237", "aiohttp", "0", "3.14.1").
+advisory(pypi, "aiohttp", "PYSEC-2026-3545", unrated, "AIOHTTP: Out-of-bounds heap read in C HTTP response parser error path (malformed chunked response)").
+advisory_alias("PYSEC-2026-3545", "CVE-2026-69244").
+advisory_alias("PYSEC-2026-3545", "GHSA-cq5v-8q36-5273").
+advisory_range("PYSEC-2026-3545", "aiohttp", "0", "3.14.3").
+advisory(pypi, "aiohttp", "PYSEC-2026-3546", unrated, "AIOHTTP: HTTP request smuggling via WebSocket upgrade").
+advisory_alias("PYSEC-2026-3546", "CVE-2026-69243").
+advisory_alias("PYSEC-2026-3546", "GHSA-mfx4-hv73-q22v").
+advisory_range("PYSEC-2026-3546", "aiohttp", "0", "3.14.2").
+advisory(pypi, "aiohttp", "PYSEC-2026-3547", unrated, "AIOHTTP: WebSocket client accepts compressed frames without negotiated permessage-deflate").
+advisory_alias("PYSEC-2026-3547", "CVE-2026-59881").
+advisory_alias("PYSEC-2026-3547", "GHSA-mq44-7p77-q5h7").
+advisory_range("PYSEC-2026-3547", "aiohttp", "0", "3.14.2").
+advisory(pypi, "aiohttp", "PYSEC-2026-4365", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, the Secure attribute for a shared cookie is not enforced. An attacker can consequently cause a shared c").
+advisory_alias("PYSEC-2026-4365", "CVE-2026-111063").
+advisory_alias("PYSEC-2026-4365", "GHSA-494j-54xm-rwp3").
+advisory_range("PYSEC-2026-4365", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4366", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, keepalive timeout handling is absent during the initial portion of a request. An attacker can keep an i").
+advisory_alias("PYSEC-2026-4366", "CVE-2026-111064").
+advisory_alias("PYSEC-2026-4366", "GHSA-5wr8-gcqf-gqf3").
+advisory_range("PYSEC-2026-4366", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4367", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, Max-Age processing can overflow and skip closing a connection. An attacker can consequently exhaust the").
+advisory_alias("PYSEC-2026-4367", "CVE-2026-111065").
+advisory_alias("PYSEC-2026-4367", "GHSA-6cjc-53gc-5rqm").
+advisory_range("PYSEC-2026-4367", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4368", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. From 2.0.0 until 3.14.4, multipart request processing can retain an unbounded number of open file descriptors. An unauth").
+advisory_alias("PYSEC-2026-4368", "CVE-2026-111066").
+advisory_alias("PYSEC-2026-4368", "GHSA-9xw5-w5jj-pvcg").
+advisory_range("PYSEC-2026-4368", "aiohttp", "2.0.0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4369", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, an attacker can send an absolute-form request that causes Request.scheme to use attacker-controlled req").
+advisory_alias("PYSEC-2026-4369", "CVE-2026-111748").
+advisory_alias("PYSEC-2026-4369", "GHSA-f9xw-jh8m-3mwq").
+advisory_range("PYSEC-2026-4369", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4370", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, Host-Only scope on an existing parent-domain cookie can be removed by a subdomain. A user who accesses ").
+advisory_alias("PYSEC-2026-4370", "CVE-2026-111749").
+advisory_alias("PYSEC-2026-4370", "GHSA-gx76-c99x-2c96").
+advisory_range("PYSEC-2026-4370", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4371", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, the pure Python parser accepts ambiguous HTTP request framing. An unauthenticated attacker can conseque").
+advisory_alias("PYSEC-2026-4371", "CVE-2026-111750").
+advisory_alias("PYSEC-2026-4371", "GHSA-pqxq-w44r-73xw").
+advisory_range("PYSEC-2026-4371", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4389", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, the WebSocket reader retains one bytes object for each transport read while reassembling an incomplete ").
+advisory_alias("PYSEC-2026-4389", "CVE-2026-123817").
+advisory_alias("PYSEC-2026-4389", "GHSA-2g87-pp6c-29x5").
+advisory_range("PYSEC-2026-4389", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4391", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, Application.add_domain() converts every asterisk wildcard in a domain mask into a greedy regular-expres").
+advisory_alias("PYSEC-2026-4391", "CVE-2026-128124").
+advisory_alias("PYSEC-2026-4391", "GHSA-jm3w-gw2p-xjfj").
+advisory_range("PYSEC-2026-4391", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4392", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, Set-Cookie parsing treats unrecognized name=value attributes as additional cookies, while CookieJar doe").
+advisory_alias("PYSEC-2026-4392", "CVE-2026-128125").
+advisory_alias("PYSEC-2026-4392", "GHSA-5pv8-vvhc-h7jv").
+advisory_range("PYSEC-2026-4392", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4393", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, Request.post() does not limit the number of fields in a URL-encoded form body, and inserting many repea").
+advisory_alias("PYSEC-2026-4393", "CVE-2026-128126").
+advisory_alias("PYSEC-2026-4393", "GHSA-xgw8-8ccx-rmqh").
+advisory_range("PYSEC-2026-4393", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4394", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, BodyPartReader.read_chunk() processing a multipart part with Content-Transfer-Encoding set to base64 ke").
+advisory_alias("PYSEC-2026-4394", "CVE-2026-128127").
+advisory_alias("PYSEC-2026-4394", "GHSA-24c4-3p7v-29cm").
+advisory_range("PYSEC-2026-4394", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4395", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, the C WebSocket reader adds a declared frame length to the size of an already buffered partial message ").
+advisory_alias("PYSEC-2026-4395", "CVE-2026-128128").
+advisory_alias("PYSEC-2026-4395", "GHSA-3rp8-rxj8-mvjw").
+advisory_range("PYSEC-2026-4395", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4397", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, aiohttp buffers all additional connection data received while a request marked for upgrade, such as a W").
+advisory_alias("PYSEC-2026-4397", "CVE-2026-128129").
+advisory_alias("PYSEC-2026-4397", "GHSA-pw86-h8fm-j323").
+advisory_range("PYSEC-2026-4397", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4398", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, when the pipelined request queue is full, the pure-Python parser stores the unparsed remainder internal").
+advisory_alias("PYSEC-2026-4398", "CVE-2026-128130").
+advisory_alias("PYSEC-2026-4398", "GHSA-28qf-cpwq-vmc2").
+advisory_range("PYSEC-2026-4398", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4399", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, aiohttp decompresses each member of a payload containing many concatenated gzip, deflate, or zstd strea").
+advisory_alias("PYSEC-2026-4399", "CVE-2026-128131").
+advisory_alias("PYSEC-2026-4399", "GHSA-h4cc-hm5h-fmm9").
+advisory_range("PYSEC-2026-4399", "aiohttp", "0", "3.14.4").
+advisory(pypi, "aiohttp", "PYSEC-2026-4400", unrated, "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, the WebSocket reader continues parsing frames already received after the receive queue pauses the trans").
+advisory_alias("PYSEC-2026-4400", "CVE-2026-128132").
+advisory_alias("PYSEC-2026-4400", "GHSA-5rmc-48h2-hvcm").
+advisory_range("PYSEC-2026-4400", "aiohttp", "0", "3.14.4").

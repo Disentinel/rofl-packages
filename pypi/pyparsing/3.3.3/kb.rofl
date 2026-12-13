@@ -1,0 +1,423 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read pyparsing 3.3.3:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "pyparsing", "3.3.3", "pyparsing-3.3.3-py3-none-any.whl", 2593, 934, 20261213).
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/actions").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/common").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/core").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/helpers").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/results").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/testing").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/unicode").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/util").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/warnings").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/ai").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/ai/show_best_practices").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/diagram").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/tools").
+pkg_module(pypi, "pyparsing", "3.3.3", "pyparsing/tools/cvt_pyparsing_pep8_names").
+pkg_open_at(pypi, "pyparsing", "3.3.3", "Any", "upper", 2).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "ParseException", "", 2).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "ParseException", "with_traceback", 2).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "c", "isupper", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "c", "lower", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "datetime", "datetime", 2).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "e", "copy", 5).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "importlib.resources", "files", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "importlib.resources.files", "joinpath", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "inspect", "getinnerframes", 5).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "inspect", "signature", 5).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "io", "StringIO", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "io.StringIO", "getvalue", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "jinja2.Template", "render", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "railroad", "Choice", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "railroad", "OneOrMore", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "repr", "replace", 5).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "res", "as_list", 3).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "super", "__init__", 2).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "sym", "lower", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "sys", "getrecursionlimit", 5).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "traceback", "extract_stack", 2).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "traceback", "format_tb", 50).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "traceback", "walk_tb", 50).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "tt", "lower", 2).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "tt", "upper", 2).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "_parse", 7).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "copy", 36).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "ignore", 17).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "ignore_whitespace", 18).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "leave_whitespace", 18).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "read", 50).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "recurse", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "rstrip", 50).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "split", 1).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "streamline", 18).
+pkg_open_at(pypi, "pyparsing", "3.3.3", "typing.cast", "validate", 18).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/__init__.py:226", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/__init__.py:227", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/actions.py:177", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/actions.py:179", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/common.py:421", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/common.py:471", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1139", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1143", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1330", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1338", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1346", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1400", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1431", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1452", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1490", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1497", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1499", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1501", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1503", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1505", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1511", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:1570", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2118", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2216", 26).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2252", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2445", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2465", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2472", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2475", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2482", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2483", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2485", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2500", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2502", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2509", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2512", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2514", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2516", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2518", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2519", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2523", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2524", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2527", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2529", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2589", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2755", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2879", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2880", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2883", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2899", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:2958", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3076", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3079", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3204", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3206", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3210", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3374", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3378", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3516", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3529", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3562", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3564", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3566", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3579", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3580", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3591", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3740", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3743", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3746", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3748", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3757", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3762", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3767", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3771", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3780", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3818", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3825", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3838", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3851", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3862", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:3993", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4055", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4103", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4111", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4115", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4132", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4337", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4339", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4349", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4351", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4364", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4368", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4381", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4416", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4423", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4519", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4521", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4594", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4612", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4623", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4634", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4713", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4717", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4734", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4739", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4745", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4754", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4772", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4774", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:484", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:4874", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5041", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5046", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5067", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5068", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5071", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5075", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5076", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5078", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5080", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5082", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5084", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5091", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5093", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5098", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5110", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5145", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5220", 18).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5338", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5353", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5362", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5462", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5501", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5521", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5528", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5539", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:555", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5583", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5632", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5682", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5683", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5689", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5694", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:572", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:5953", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6104", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6112", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6121", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6139", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6271", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6306", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6365", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6369", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6380", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6506", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6509", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6512", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6549", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6634", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6645", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6652", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6839", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6840", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6900", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6906", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:6909", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:852", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:853", 50).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:199", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:200", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:202", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:206", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:222", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:226", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:276", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:279", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:290", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:104", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:106", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:113", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:117", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:124", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:130", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:188", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:197", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:247", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:92", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:93", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:94", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:97", 5).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:1630", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:1636", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:1667", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:1686", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:1689", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:229", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:238", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:239", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:242", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:261", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:264", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:277", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:279", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:286", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:292", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:297", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:312", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:313", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:419", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:427", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:429", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:458", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:466", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:467", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:468", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:891", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:99", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:223", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:234", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:238", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:384", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:451", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:481", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:511", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:621", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:693", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:697", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:698", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:699", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:701", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:702", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:788", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:791", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:797", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:798", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:800", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:804", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:807", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:816", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:823", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:829", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:833", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:837", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:900", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:901", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:905", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:907", 3).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/testing.py:323", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/testing.py:370", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/testing.py:382", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/testing.py:393", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/tools/cvt_pyparsing_pep8_names.py:104", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/tools/cvt_pyparsing_pep8_names.py:11", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/tools/cvt_pyparsing_pep8_names.py:53", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/tools/cvt_pyparsing_pep8_names.py:60", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/unicode.py:106", 6).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/unicode.py:108", 6).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/unicode.py:120", 6).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/unicode.py:68", 6).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/unicode.py:73", 6).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/unicode.py:78", 6).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/unicode.py:88", 6).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:166", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:167", 1).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:389", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:393", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:397", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:404", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:412", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:416", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:417", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:427", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:430", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:431", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:434", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:435", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:436", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:442", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:444", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:446", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:447", 2).
+pkg_unplaced_at(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:506", 4).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/actions.py:with_attribute", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Combine.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:DelimitedList.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Dict.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Empty.__init__", 106).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Forward.__init__", 4).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Group.__init__", 4).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:IndentedBlock._Indent.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:IndentedBlock._IndentGreater.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:IndentedBlock.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Keyword.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:LineEnd.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Literal.__init__", 54).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Opt.__init__", 3).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParseElementEnhance.__init__", 12).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParseElementEnhance._checkRecursion", 19).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParseElementEnhance.ignore", 2).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParseElementEnhance.leave_whitespace", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParseElementEnhance.parseImpl", 3).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParseExpression.streamline", 4).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement._checkRecursion", 31).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement._setResultsName", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement._skipIgnorables", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.add_parse_action", 58).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.disable_memoization", 100).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.ignore", 73).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.matches", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.parse_string", 150).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.preParse", 104).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.reset_cache", 150).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.scan_string", 150).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.set_debug", 101).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.set_name", 61).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.set_parse_action", 4).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.suppress", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.transform_string", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:ParserElement.visit_all", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Regex.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:SkipTo.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:SkipTo._update_ignorer", 2).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:StringEnd.__init__", 52).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Suppress.__init__", 76).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:TokenConverter.__init__", 5).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:Word.__init__", 2).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:_MultipleMatch.__init__", 4).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:_MultipleMatch.parseImpl", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:_trim_arity", 103).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/core.py:condition_as_parse_action", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:ConverterState.extract_into_diagram", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:_make_bookmark", 2).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:_to_diagram_element", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:_worth_extracting", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:railroad_to_html", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:resolve_partial", 2).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/diagram/__init__.py:to_railroad", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:ParseBaseException._from_exception", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/exceptions.py:ParseBaseException.explain_exception", 5).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:_InfixNotation.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:_NestedExpr.__init__", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/helpers.py:_makeTags", 2).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:ParseResults.__iadd__", 3).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:ParseResults.__init__", 64).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:ParseResults.as_dict.to_item", 3).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:ParseResults.as_list", 6).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:ParseResults.copy", 3).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:ParseResults.dump", 53).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/results.py:ParseResults.from_dict", 3).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/testing.py:pyparsing_test.with_line_numbers", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:_collapse_string_to_ranges", 1).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:_flatten", 50).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:_to_pep8_name", 4).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:deprecate_argument", 527).
+pkg_via(pypi, "pyparsing", "3.3.3", "pyparsing/util.py:make_compressed_re", 2).
+pkg_load_effect(pypi, "pyparsing", "3.3.3", disk_meta).
+pkg_load_effect(pypi, "pyparsing", "3.3.3", disk_read).
+pkg_load_effect(pypi, "pyparsing", "3.3.3", disk_write).
+pkg_load_effect(pypi, "pyparsing", "3.3.3", env_read).
+pkg_load_effect(pypi, "pyparsing", "3.3.3", proc_exit).
+pkg_load_effect(pypi, "pyparsing", "3.3.3", stdout).

@@ -1,0 +1,1203 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read fsspec 2026.9.0:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "fsspec", "2026.9.0", "fsspec-2026.9.0-py3-none-any.whl", 5947, 1465, 20261213).
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/archive").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/asyn").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/caching").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/callbacks").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/compression").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/config").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/core").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/dircache").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/exceptions").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/fuse").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/generic").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/gui").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/json").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/mapping").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/parquet").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/registry").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/spec").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/transaction").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/utils").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/asyn_wrapper").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_mapper").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/chained").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/data").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/gist").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/git").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/libarchive").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/tar").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs").
+pkg_module(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip").
+pkg_open_at(pypi, "fsspec", "2026.9.0", "Any", "items", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "Any", "to_dict", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "Detail", "items", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "_", "endswith", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "_", "split", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "_", "startswith", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "aiohttp", "ClientSession", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio", "create_task", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio", "gather", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio", "get_running_loop", 5).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio", "iscoroutine", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio", "new_event_loop", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio", "run_coroutine_threadsafe", 5).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio", "to_thread", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio.create_task", "cancel", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio.create_task", "done", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "asyncio.run_coroutine_threadsafe", "result", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "backports.zstd", "ZstdCompressor", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "backports.zstd", "ZstdDecompressor", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "backports.zstd.ZstdCompressor", "stream_reader", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "backports.zstd.ZstdCompressor", "stream_writer", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "backports.zstd.ZstdDecompressor", "stream_reader", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "backports.zstd.ZstdDecompressor", "stream_writer", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "bytes", "view", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "concurrent/futures", "ThreadPoolExecutor", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "concurrent/futures.ThreadPoolExecutor", "shutdown", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "configparser", "ConfigParser", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "configparser.ConfigParser", "read", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "copy.copy", "copy", 4).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "copy.copy", "pop", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "ctypes", "cast", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "ctypes", "create_string_buffer", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "d", "lstrip", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "d", "startswith", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "datetime", "fromtimestamp", 12).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "datetime.datetime", "fromtimestamp", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "datetime.datetime", "now", 10).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "dirn", "replace", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "distributed", "default_client", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "distributed.default_client", "submit", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "f", "get", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "f", "lstrip", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "f", "rstrip", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "f", "startswith", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "getattr", "_close", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "glob", "has_magic", 334).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "i", "match", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "importlib", "import_module", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "importlib/metadata", "entry_points", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "importlib/metadata.entry_points", "get", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "importlib/metadata.entry_points", "select", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "importlib/util", "find_spec", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "inspect", "isasyncgenfunction", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "inspect", "iscoroutine", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "inspect", "iscoroutinefunction", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "int", "lower", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "io", "TextIOWrapper", 67).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "io.BytesIO", "seek", 27).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "io.BytesIO", "tell", 54).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "io.BytesIO", "write", 27).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "isal.igzip", "IGzipFile", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "js.Blob", "new", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "js.XMLHttpRequest", "new", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "js.XMLHttpRequest.new", "open", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "js.XMLHttpRequest.new", "send", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "js.XMLHttpRequest.new", "setRequestHeader", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "k", "startswith", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "kerchunk", "_proc_raw", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "libarchive/ffi", "READ_CALLBACK", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "libarchive/ffi", "read_open", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging", "Formatter", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging", "StreamHandler", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging", "basicConfig", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging", "getLogger", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging.StreamHandler", "setFormatter", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging.getLogger", "debug", 123).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging.getLogger", "error", 3).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging.getLogger", "info", 6).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "logging.getLogger", "warning", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "numpy", "full", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "numpy", "zeros", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "numpy.full", "add_categories", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "obj_cls", "", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "os", "fspath", 61).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "os.normcase", "rstrip", 4).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "os.normcase", "startswith", 4).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "p", "replace", 5).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "p", "rsplit", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "p", "split", 5).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "p", "startswith", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "p.replace", "rstrip", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "pandas", "DataFrame", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "pandas.DataFrame", "to_parquet", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "panel.PaneBase", "show", 3).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "pyarrow/fs", "FileSelector", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "pyarrow/fs", "HadoopFileSystem", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "pygit2", "Repository", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "re.match", "groups", 9).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "requests", "Session", 3).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "requests.Session", "mount", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "requests.delete", "json", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "requests.delete", "raise_for_status", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "requests.get", "json", 6).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "requests.get", "raise_for_status", 6).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "requests/adapters", "HTTPAdapter", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "requests/adapters", "Retry", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "s", "startswith", 4).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "copyfile", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "listdir", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "makedirs", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "mkdir", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "remove", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "rename", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "replace", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "rmdir", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "smbclient", "stat", 3).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "snappy", "StreamCompressor", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "snappy", "StreamDecompressor", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "stat", "S_ISDIR", 6).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "stat", "S_ISLNK", 6).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "stat", "S_ISREG", 5).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "sub_item", "get", 68).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "super", "__init__", 8).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "super", "default", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "sys", "is_finalizing", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "tarfile", "TarFile", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "tarfile.TarFile", "close", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "task", "done", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "ujson", "dumps", 4).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "ujson", "load", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "ujson", "loads", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "ujson.dumps", "encode", 3).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "yarl", "URL", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "zipfile.ZipFile", "close", 2).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "zipfile.ZipFile", "namelist", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "zstandard", "ZstdCompressor", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "zstandard", "ZstdDecompressor", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "zstandard.ZstdCompressor", "stream_reader", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "zstandard.ZstdCompressor", "stream_writer", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "zstandard.ZstdDecompressor", "stream_reader", 1).
+pkg_open_at(pypi, "fsspec", "2026.9.0", "zstandard.ZstdDecompressor", "stream_writer", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/__init__.py:66", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:40", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:52", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:54", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:55", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:57", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:60", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:64", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:67", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:71", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:78", 7).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:1085", 10).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:1106", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:1230", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:1231", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:174", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:179", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:182", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:183", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:193", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:78", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:88", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:379", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:480", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:491", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:694", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:741", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:743", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:748", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:750", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:751", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:931", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:944", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:139", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:140", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:144", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:145", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:146", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:304", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:311", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:313", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:317", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:71", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/compression.py:114", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/compression.py:61", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:123", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:125", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:36", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:38", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:42", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:43", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:47", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:48", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:54", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:60", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:61", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:85", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:91", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:92", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:94", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/config.py:96", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:153", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:154", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:155", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:311", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:314", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:423", 6).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:586", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:618", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:620", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:629", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:631", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:697", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/core.py:707", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/dircache.py:51", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/dircache.py:65", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/exceptions.py:15", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:100", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:107", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:112", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:116", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:119", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:121", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:123", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:129", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:130", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:137", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:138", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:186", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:187", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:199", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:21", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:240", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:241", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:242", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:243", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:244", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:250", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:253", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:259", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:265", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:272", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:276", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:278", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:280", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:282", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:286", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:31", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:33", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:35", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:37", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:38", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:56", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:57", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:62", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:63", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:67", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:68", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:78", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:79", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:85", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:86", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:91", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:92", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:93", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:101", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:102", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:106", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:109", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:113", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:114", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:116", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:117", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:122", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:124", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:126", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:132", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:138", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:139", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:142", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:93", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:94", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:95", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:96", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:98", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:112", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:319", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:366", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:367", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:379", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:384", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:387", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:392", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:399", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:400", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:402", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:416", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:102", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:135", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:136", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:143", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:146", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:151", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:152", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:153", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:158", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:162", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:165", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:169", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:200", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:205", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:210", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:215", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:218", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:222", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:261", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:262", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:91", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:100", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:120", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:122", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:128", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:129", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:144", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:146", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:170", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:171", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:197", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:203", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:208", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:209", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:97", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:1072", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:213", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:218", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:225", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:275", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:294", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:37", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:38", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:420", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:427", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:436", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:440", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:589", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:600", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:606", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:612", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:615", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:620", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:633", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:634", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:666", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:672", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:677", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:678", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:681", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:687", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:690", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:693", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:697", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:841", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:886", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:887", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:898", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:906", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:914", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:917", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:918", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:920", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:921", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:922", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:923", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:926", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:927", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:939", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:944", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:950", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:961", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:131", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:132", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:134", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:71", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:73", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:77", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:79", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:83", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:85", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:89", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:91", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:95", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:97", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/data.py:41", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/data.py:42", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/data.py:47", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/data.py:49", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:112", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:412", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:414", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:58", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:99", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:117", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:123", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:129", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:132", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:138", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:155", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:166", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:172", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:177", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:190", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:205", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:212", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:222", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:228", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:245", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:256", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:262", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:268", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:274", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:280", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:286", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:291", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:294", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:297", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:303", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:312", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:313", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:330", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:334", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:336", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:360", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:375", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:376", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:390", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:391", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:395", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:405", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:406", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:417", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:423", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:429", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:432", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:435", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:442", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:445", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:448", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:451", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:462", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:474", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:62", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:113", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:155", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:162", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:163", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:179", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:190", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:210", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:227", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:235", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:277", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:292", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:298", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:307", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:309", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:345", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:348", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:351", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:38", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/gist.py:231", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/gist.py:74", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:151", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:169", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:198", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:298", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:299", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:308", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:319", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:60", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:126", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:139", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:659", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:661", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:662", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:693", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:694", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:697", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:698", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:704", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:713", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:718", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:731", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:734", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:740", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:756", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:811", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:812", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:814", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:816", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:822", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:829", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:830", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:832", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:833", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:835", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:106", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:114", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:156", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:162", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:166", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:30", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:358", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:364", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:376", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:381", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:382", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:387", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:391", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:393", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:428", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:430", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:437", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:468", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:51", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:554", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:563", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:590", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:608", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:610", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:613", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:625", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:68", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:832", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:833", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:834", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:847", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:85", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:851", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:855", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:865", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:871", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:872", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:874", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:875", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:33", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:34", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:46", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:47", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:54", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:55", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:67", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:68", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:71", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:79", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:91", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:93", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/libarchive.py:129", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/libarchive.py:63", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/libarchive.py:64", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/libarchive.py:66", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/libarchive.py:69", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:307", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:342", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:365", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:508", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:71", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:82", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:83", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:84", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:86", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:94", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:101", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:127", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:128", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:133", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:139", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:145", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:147", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:167", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:174", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:177", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:182", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:187", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:190", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:199", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:203", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:207", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:209", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:224", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:226", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:232", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:256", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:340", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:344", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:352", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:421", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:425", 5).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1186", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1206", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1236", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1253", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1294", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1297", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1299", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1303", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1330", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1339", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:1351", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:154", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:165", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:166", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:177", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:178", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:224", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:225", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:226", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:227", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:237", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:274", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:275", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:449", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:463", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:493", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:494", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:499", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:521", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:522", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:547", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:549", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:551", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:552", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:557", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:65", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:715", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:736", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:740", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:754", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:756", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:764", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:766", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:78", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:781", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:854", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:873", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:875", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:878", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:879", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:899", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:909", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:926", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:927", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:928", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:929", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:945", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:946", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:947", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:948", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:952", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:953", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:954", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:955", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:966", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:984", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:125", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:131", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:138", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:143", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:147", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:155", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:163", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:196", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:206", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:212", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:244", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:248", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:252", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:90", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:92", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb.py:135", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb.py:282", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/tar.py:45", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/tar.py:72", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/tar.py:86", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:268", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:276", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:284", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:291", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:294", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:303", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:311", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:312", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:314", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:315", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:320", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:334", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:342", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:408", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:435", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:436", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:437", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:438", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:439", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:440", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:441", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:442", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:500", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:503", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip.py:175", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip.py:184", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip.py:192", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip.py:64", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip.py:69", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/json.py:11", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/json.py:97", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:108", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:115", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:118", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:130", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:131", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:135", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:45", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:46", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:57", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:58", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:60", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:66", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:67", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:80", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:81", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/parquet.py:120", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/parquet.py:121", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/parquet.py:124", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/parquet.py:144", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/parquet.py:158", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:187", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:200", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:205", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:207", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:217", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:219", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:222", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:223", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:225", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:242", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/registry.py:270", 6).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/registry.py:329", 8).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1000", 56).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1004", 56).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1073", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1074", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1075", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1090", 60).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1097", 60).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1100", 60).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1165", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1166", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1167", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1173", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1178", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1179", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1180", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1397", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1400", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1416", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1426", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1433", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1526", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1558", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1634", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1675", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1739", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1744", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1745", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1770", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1772", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1773", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1791", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1792", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1796", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1798", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1799", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1801", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1814", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1818", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1980", 16).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:1991", 16).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2003", 27).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:214", 29).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:217", 29).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2189", 20).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2196", 20).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2231", 27).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2233", 27).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2236", 27).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2237", 27).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2259", 27).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2261", 27).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2285", 21).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2292", 21).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2293", 21).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2342", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:2352", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:291", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:294", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:315", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:320", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:337", 64).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:34", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:484", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:491", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:497", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:498", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:563", 64).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:564", 64).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:605", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:655", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:657", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:660", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:661", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:662", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:666", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:667", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:681", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:683", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:686", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:690", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:691", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:705", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:751", 43).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:755", 43).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:756", 43).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:781", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:818", 68).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:843", 67).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:861", 59).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:863", 59).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:867", 59).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:868", 59).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:877", 62).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:896", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:927", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:930", 66).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:997", 56).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:101", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:107", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:109", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:49", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:51", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:64", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:78", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:79", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:83", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:84", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/transaction.py:87", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:130", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:135", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:149", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:207", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:215", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:222", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:223", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:277", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:280", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:281", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:284", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:286", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:299", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:303", 2).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:353", 6).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:363", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:364", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:378", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:409", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:412", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:418", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:476", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:534", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:535", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:536", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:632", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:633", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:634", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:639", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:640", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:641", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:658", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:659", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:660", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:670", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:671", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:672", 3).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:682", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:684", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:686", 1).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:77", 9).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:795", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:807", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:810", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:817", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:819", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:820", 4).
+pkg_unplaced_at(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:98", 9).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/archive.py:AbstractArchiveFileSystem.info", 7).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:AbstractAsyncStreamedFile.close", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:AbstractAsyncStreamedFile.flush", 5).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:AsyncFileSystem.__init__", 6).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:_defer_task", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:_on_loop_thread", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:_run_coros_in_chunks", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:_runner", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:get_loop", 7).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:running_async", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:sync", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/asyn.py:sync_teardown", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/caching.py:AllBytes.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:Callback.call", 15).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/callbacks.py:Callback.relative_update", 5).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:OpenFile.__enter__", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:OpenFile.__init__", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:_expand_paths", 3).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:_un_chain", 8).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:expand_paths_if_needed", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:get_compression", 70).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:get_fs_token_paths", 3).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:open", 5).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:open_files", 6).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:split_protocol", 6).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/core.py:url_to_fs", 6).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/dircache.py:DirCache.__init__", 29).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/fuse.py:run", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:GenericFileSystem.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:_copy_file_op", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/generic.py:rsync", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:FileSelector.go_clicked", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:SigSlot.__init__", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:SigSlot._emit", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/gui.py:SigSlot._setup", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:ArrowFSWrapper.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:ArrowFSWrapper._make_entry", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:ArrowFSWrapper._open", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:ArrowFSWrapper._strip_protocol", 22).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:ArrowFSWrapper.info", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/arrow.py:ArrowFSWrapper.makedirs", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/asyn_wrapper.py:AsyncFileSystemWrapper.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/asyn_wrapper.py:AsyncFileSystemWrapper._wrap_all_sync_methods", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:CacheMetadata._load", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:CacheMetadata._save", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:CacheMetadata.check_file", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cache_metadata.py:CacheMetadata.save", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:CachingFileSystem.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:CachingFileSystem._check_cache", 3).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:CachingFileSystem._check_file", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:CachingFileSystem.load_cache", 10).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:CachingFileSystem.save_cache", 8).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:LocalTempFile.commit", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:SimpleCacheFileSystem.pipe_file", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:WholeFileCacheFileSystem._local_paths_for_ranges", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/cached.py:WholeFileCacheFileSystem._make_local_details", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:DaskWorkerFileSystem._determine_worker", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dask.py:DaskWorkerFileSystem._open", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/data.py:DataFileSystem.cat_file", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:DatabricksFileSystem._ls_from_cache", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:DatabricksFileSystem._send_to_api", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:DatabricksFileSystem.invalidate_cache", 3).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dbfs.py:DatabricksFileSystem.rm", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:DirFileSystem.__init__", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:DirFileSystem._join", 40).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:DirFileSystem._relpath", 8).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:DirFileSystem._relpath_detail", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/dirfs.py:DirFileSystem._relpath_walk_entries", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:FTPFileSystem._connect", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:FTPFileSystem._strip_protocol", 6).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:FTPFileSystem.info", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:FTPFileSystem.invalidate_cache", 3).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:FTPFileSystem.ls", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:FTPFileSystem.mkdir", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:FTPFileSystem.rmdir", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/ftp.py:_mlsd2", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/gist.py:GistFileSystem._fetch_file_list", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/gist.py:GistFileSystem._strip_protocol", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/git.py:GitFileSystem._object_to_info", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/git.py:GitFileSystem._path_to_object", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/git.py:GitFileSystem._strip_protocol", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/git.py:GitFileSystem.info", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:GithubFileSystem._get_sha_from_cache", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:GithubFileSystem._strip_protocol", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:GithubFileSystem.invalidate_cache", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:GithubFileSystem.ls", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/github.py:GithubFileSystem.rm_file", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:AsyncStreamFile.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:HTTPFile._parse_content_range", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:HTTPFileSystem.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:HTTPFileSystem._info", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:HTTPFileSystem.set_session", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http.py:HTTPStreamFile._close", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFile._fetch_all", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem._ls_real", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem._process_limits", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem._raise_not_found_for_status", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem._strip_protocol", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem.encode_url", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem.exists", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem.info", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem.ls", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:HTTPFileSystem.put_file.gen_chunks", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:RequestsSessionShim.request", 6).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/http_sync.py:_file_info", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/jupyter.py:JupyterFileSystem.mkdir", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileOpener._open", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem.__init__", 190).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem._parent", 71).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem._strip_protocol", 80).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem.cp_file", 10).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem.info", 15).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem.isdir", 143).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem.isfile", 5).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem.islink", 5).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:LocalFileSystem.makedirs", 76).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:make_path_posix", 136).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/local.py:trailing_sep", 198).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:MemoryFile.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:MemoryFileSystem._strip_protocol", 11).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:MemoryFileSystem.find.add_ancestor_dirs", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:MemoryFileSystem.info", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:MemoryFileSystem.isfile", 3).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:MemoryFileSystem.ls", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:MemoryFileSystem.mkdir", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/memory.py:MemoryFileSystem.rmdir", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:LazyReferenceMapper.__init__", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:LazyReferenceMapper._generate_all_records", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:LazyReferenceMapper._keys_in_field", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:LazyReferenceMapper.listdir", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:LazyReferenceMapper.write", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:ReferenceFileSystem._cat_common", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:ReferenceFileSystem._dircache_from_items", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:ReferenceFileSystem._process_references", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:ReferenceFileSystem.cat", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:ReferenceFileSystem.cat_file", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:ReferenceFileSystem.isdir", 3).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:ReferenceFileSystem.ls", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:_first", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/reference.py:_protocol_groups", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:SFTPFileSystem._connect", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:SFTPFileSystem._decode_stat", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:SFTPFileSystem._strip_protocol", 6).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:SFTPFileSystem.info", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:SFTPFileSystem.makedirs", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/sftp.py:_resolve_host_key_policy", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb.py:SMBFileOpener._open", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb.py:SMBFileSystem._connect", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb.py:SMBFileSystem.info", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb.py:SMBFileSystem.makedirs", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb.py:_as_unc_path", 9).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/smb.py:_share_has_path", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/tar.py:TarFileSystem._index", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:WebHDFS._apply_proxy", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:WebHDFS._call", 14).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:WebHDFS._connect", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:WebHDFS._process_info", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:WebHDFS.info", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:WebHDFS.mkdir", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:WebHDFS.mv", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/webhdfs.py:WebHDFS.rm", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip.py:ZipFileSystem._get_dirs", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip.py:ZipFileSystem._strip_protocol", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/implementations/zip.py:ZipFileSystem.find.to_parts", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/json.py:FilesystemJSONDecoder.__init__", 68).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/json.py:FilesystemJSONDecoder.custom_object_hook", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/json.py:FilesystemJSONDecoder.try_resolve_fs_cls", 69).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/json.py:FilesystemJSONDecoder.try_resolve_path_cls", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/json.py:FilesystemJSONDecoder.unmake_serializable", 69).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/json.py:FilesystemJSONEncoder.default", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/json.py:FilesystemJSONEncoder.make_serializable", 69).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:FSMap.__init__", 70).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:FSMap._key_to_str", 6).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/mapping.py:maybe_convert", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/parquet.py:_get_parquet_byte_ranges", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/parquet.py:open_parquet_files", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:BackgroundPrefetcher.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:BackgroundPrefetcher.__init__._start", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:BackgroundPrefetcher._async_close", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:BackgroundPrefetcher._async_fetch", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:PrefetchConsumer._advance", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:PrefetchProducer._loop", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:PrefetchProducer.start", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:PrefetchProducer.stop", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/prefetcher.py:RunningAverageTracker.__init__", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/registry.py:_import_class", 8).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/registry.py:filesystem", 22).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/registry.py:get_filesystem_class", 12).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractBufferedFile.__init__", 12).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractBufferedFile.close", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractBufferedFile.flush", 45).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractBufferedFile.read", 83).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractBufferedFile.readinto", 27).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractBufferedFile.readuntil", 27).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.__init__", 34).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem._ls_from_cache", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem._open", 67).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem._parent", 115).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem._strip_protocol", 594).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.cat_file", 200).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.cat_ranges", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.copy", 121).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.du", 68).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.exists", 396).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.expand_path", 389).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.find", 202).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.from_dict", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.get", 68).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.get_file", 68).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.glob", 67).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.info", 637).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.invalidate_cache", 70).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.isdir", 391).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.isfile", 65).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.mv", 136).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.open", 711).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.pipe_file", 135).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.put", 68).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.put_file", 67).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.rm", 120).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.size", 67).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.tree", 68).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/spec.py:AbstractFileSystem.walk", 131).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:_translate", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:check_contained", 67).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:common_prefix", 4).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:get_package_version_without_import", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:get_protocol", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:glob_translate", 66).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:infer_compression", 3).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:merge_offset_ranges", 1).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:other_paths", 199).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:read_block", 68).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:seek_delimiter", 2).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:stringify_path", 22).
+pkg_via(pypi, "fsspec", "2026.9.0", "fsspec/utils.py:update_storage_options", 9).
+pkg_load_effect(pypi, "fsspec", "2026.9.0", disk_meta).
+pkg_load_effect(pypi, "fsspec", "2026.9.0", disk_read).
+pkg_load_effect(pypi, "fsspec", "2026.9.0", disk_write).
+pkg_load_effect(pypi, "fsspec", "2026.9.0", env_read).
+pkg_load_effect(pypi, "fsspec", "2026.9.0", os_info).
+pkg_load_effect(pypi, "fsspec", "2026.9.0", stderr).
+pkg_load_effect(pypi, "fsspec", "2026.9.0", thread_start).

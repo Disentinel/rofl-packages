@@ -1,0 +1,503 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read starlette 1.10.0:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "starlette", "1.10.0", "starlette-1.10.0-py3-none-any.whl", 1220, 353, 20261213).
+pkg_module(pypi, "starlette", "1.10.0", "starlette").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/applications").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/authentication").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/background").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/concurrency").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/config").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/convertors").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/datastructures").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/endpoints").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/exceptions").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/formparsers").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/requests").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/responses").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/routing").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/schemas").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/staticfiles").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/status").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/templating").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/testclient").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/types").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/websockets").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/authentication").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/base").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/body_limit").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/cors").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/errors").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/exceptions").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/gzip").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/httpsredirect").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/opentelemetry").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/sessions").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/trustedhost").
+pkg_module(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi").
+pkg_depends(pypi, "starlette", "1.10.0", "anyio").
+pkg_depends(pypi, "starlette", "1.10.0", "typing-extensions").
+pkg_derived_with(pypi, "starlette", "1.10.0", "anyio/4.16.0/effects.rofl").
+pkg_derived_with(pypi, "starlette", "1.10.0", "typing-extensions/4.16.0/effects.rofl").
+pkg_open_at(pypi, "starlette", "1.10.0", "Any", "cast", 37).
+pkg_open_at(pypi, "starlette", "1.10.0", "Any", "encode", 37).
+pkg_open_at(pypi, "starlette", "1.10.0", "Any", "tobytes", 37).
+pkg_open_at(pypi, "starlette", "1.10.0", "Message", "get", 9).
+pkg_open_at(pypi, "starlette", "1.10.0", "Message", "setdefault", 3).
+pkg_open_at(pypi, "starlette", "1.10.0", "Scope", "get", 14).
+pkg_open_at(pypi, "starlette", "1.10.0", "Scope", "update", 3).
+pkg_open_at(pypi, "starlette", "1.10.0", "anyio", "create_task_group", 4).
+pkg_open_at(pypi, "starlette", "1.10.0", "anyio", "run", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "anyio", "run_sync", 11).
+pkg_open_at(pypi, "starlette", "1.10.0", "anyio.create_task_group", "start_soon", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "anyio/streams/stapled.StapledObjectStream", "send", 3).
+pkg_open_at(pypi, "starlette", "1.10.0", "asyncio", "iscoroutinefunction", 6).
+pkg_open_at(pypi, "starlette", "1.10.0", "codecs", "lookup", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "contextlib", "aclosing", 11).
+pkg_open_at(pypi, "starlette", "1.10.0", "contextlib", "asynccontextmanager", 3).
+pkg_open_at(pypi, "starlette", "1.10.0", "h", "lower", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "http", "SimpleCookie", 39).
+pkg_open_at(pypi, "starlette", "1.10.0", "http", "get", 8).
+pkg_open_at(pypi, "starlette", "1.10.0", "http.SimpleCookie", "output", 39).
+pkg_open_at(pypi, "starlette", "1.10.0", "http.cookies", "_unquote", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "if_none_match", "split", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "if_none_match", "strip", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "importlib", "find_spec", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "inspect", "getinnerframes", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "inspect", "isasyncgenfunction", 3).
+pkg_open_at(pypi, "starlette", "1.10.0", "inspect", "iscoroutinefunction", 6).
+pkg_open_at(pypi, "starlette", "1.10.0", "inspect", "isfunction", 5).
+pkg_open_at(pypi, "starlette", "1.10.0", "inspect", "isgeneratorfunction", 3).
+pkg_open_at(pypi, "starlette", "1.10.0", "inspect", "ismethod", 5).
+pkg_open_at(pypi, "starlette", "1.10.0", "item", "strip", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "item_value", "decode", 5).
+pkg_open_at(pypi, "starlette", "1.10.0", "itsdangerous", "TimestampSigner", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "jinja2", "Environment", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "jinja2", "FileSystemLoader", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "jinja2", "select_autoescape", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "jinja2.Environment", "get_template", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "method", "lower", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "method", "upper", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "multipart", "MultipartParser", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "multipart", "QuerystringParser", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "multipart.MultipartParser", "finalize", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "multipart.MultipartParser", "write", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "multipart.QuerystringParser", "finalize", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "multipart.QuerystringParser", "write", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "pattern", "strip", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "python_multipart", "MultipartParser", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "python_multipart", "QuerystringParser", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "python_multipart.MultipartParser", "finalize", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "python_multipart.MultipartParser", "write", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "python_multipart.QuerystringParser", "finalize", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "python_multipart.QuerystringParser", "write", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "re.match", "groups", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "stat", "S_ISDIR", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "stat", "S_ISLNK", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "stat", "S_ISREG", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "super", "__init__", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "super", "__setattr__", 3).
+pkg_open_at(pypi, "starlette", "1.10.0", "super", "clear", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "super", "pop", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "super", "popitem", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "super", "request", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "super", "setdefault", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "super", "update", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "tag", "strip", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "tag.strip", "removeprefix", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "traceback", "format_exc", 3).
+pkg_open_at(pypi, "starlette", "1.10.0", "traceback", "format_exception", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "traceback", "from_exception", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "typing.cast", "items", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "typing.cast", "multi_items", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "uuid", "UUID", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "value", "encode", 11).
+pkg_open_at(pypi, "starlette", "1.10.0", "yaml", "dump", 1).
+pkg_open_at(pypi, "starlette", "1.10.0", "yaml", "safe_load", 2).
+pkg_open_at(pypi, "starlette", "1.10.0", "yaml.dump", "encode", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/_utils.py:143", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:102", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:107", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:124", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:68", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:76", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:78", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:82", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:90", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/applications.py:99", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/background.py:32", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/convertors.py:66", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:122", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:123", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:124", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:125", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:129", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:132", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:133", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:152", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:153", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:157", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:158", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:162", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:171", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:217", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:304", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:307", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:310", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:348", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:351", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:361", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:362", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:367", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:37", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:38", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:380", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:389", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:39", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:390", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:391", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:40", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:411", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:415", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:45", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:450", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:475", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:479", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:484", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:490", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:511", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:513", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:53", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:531", 15).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:545", 15).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:548", 15).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:551", 15).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:554", 15).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:555", 15).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:60", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:64", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:652", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:658", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:662", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:669", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:671", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:674", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/datastructures.py:70", 9).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/endpoints.py:109", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/endpoints.py:35", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/endpoints.py:47", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/endpoints.py:53", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/endpoints.py:84", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:116", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:174", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:176", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:180", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:187", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:191", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:200", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:203", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:219", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:238", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:240", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:274", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:277", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:278", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:279", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/formparsers.py:284", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/body_limit.py:110", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/body_limit.py:120", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:105", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:106", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:117", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:120", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:127", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:128", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:129", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:136", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:142", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:149", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:153", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:158", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:170", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:172", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:177", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:45", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:52", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:54", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:60", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:196", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:197", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:200", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:222", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:244", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:247", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:250", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/exceptions.py:33", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:116", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:117", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:118", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:119", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:120", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:122", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:126", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:133", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:134", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:143", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:149", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:150", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:162", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:163", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:171", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:173", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:176", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:177", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/opentelemetry.py:43", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/opentelemetry.py:45", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/trustedhost.py:25", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/trustedhost.py:26", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/trustedhost.py:28", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:120", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:134", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:151", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:31", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:32", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:33", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:40", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:62", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:68", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/middleware/wsgi.py:71", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:125", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:147", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:154", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:157", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:165", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:176", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:193", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:200", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:203", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:204", 5).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:243", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:245", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:246", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:260", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:261", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:330", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:339", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:341", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:347", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:350", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:351", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:352", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:355", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:357", 11).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:62", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/requests.py:67", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:123", 39).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:134", 39).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:135", 39).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:249", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:254", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:257", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:258", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:260", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:324", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:331", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:340", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:342", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:343", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:344", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:608", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:64", 39).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:76", 39).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:80", 39).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/responses.py:82", 39).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:104", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:107", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:137", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:138", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:142", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:145", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:153", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:156", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:163", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:164", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:238", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:247", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:255", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:257", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:258", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:259", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:270", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:271", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:282", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:287", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:289", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:332", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:340", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:342", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:343", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:344", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:352", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:353", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:363", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:37", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:393", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:408", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:410", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:411", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:412", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:413", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:439", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:450", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:457", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:458", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:464", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:490", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:493", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:495", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:497", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:498", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:499", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:509", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:523", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:530", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:625", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:632", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:642", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:647", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:659", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:661", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:665", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:666", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:668", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:672", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:674", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:677", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:700", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:704", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:716", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:723", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:728", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:732", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:735", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:742", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:746", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:763", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/routing.py:772", 3).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/schemas.py:111", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/schemas.py:62", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/schemas.py:68", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/schemas.py:78", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/schemas.py:85", 2).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/staticfiles.py:146", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/staticfiles.py:216", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/staticfiles.py:70", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/staticfiles.py:84", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/templating.py:144", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/templating.py:146", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:157", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:176", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:194", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:476", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:517", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:541", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:542", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:543", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:544", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:546", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/testclient.py:589", 1).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/websockets.py:102", 6).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/websockets.py:147", 6).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/websockets.py:190", 6).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/websockets.py:191", 6).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/websockets.py:46", 6).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/websockets.py:53", 6).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/websockets.py:82", 6).
+pkg_unplaced_at(pypi, "starlette", "1.10.0", "starlette/websockets.py:92", 6).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/_utils.py:get_route_path", 10).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/_utils.py:is_async_callable", 5).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/background.py:BackgroundTask.__init__", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/concurrency.py:iterate_in_threadpool", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/concurrency.py:run_in_threadpool", 9).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/config.py:Config._perform_cast", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/config.py:Config._read_file", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:Headers.__init__", 69).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:Headers.getlist", 7).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:Headers.items", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:ImmutableMultiDict.__init__", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:MultiDict.pop", 11).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:MultiDict.update", 9).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:MutableHeaders.add_vary_header", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:MutableHeaders.update", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:QueryParams.__init__", 5).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:State.__init__", 7).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:URL.__init__", 26).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:URL.replace", 37).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:UploadFile.__init__", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/datastructures.py:UploadFile._will_roll", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/endpoints.py:HTTPEndpoint.method_not_allowed", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/endpoints.py:WebSocketEndpoint.decode", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/endpoints.py:WebSocketEndpoint.on_connect", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/exceptions.py:HTTPException.__init__", 7).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/formparsers.py:_user_safe_decode", 4).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/cors.py:CORSMiddleware.allow_explicit_origin", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:ServerErrorMiddleware.format_line", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:ServerErrorMiddleware.generate_frame_html", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:ServerErrorMiddleware.generate_html", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/errors.py:ServerErrorMiddleware.generate_plain_text", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:GZipResponder._compress_body", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:IdentityResponder.__init__", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:_get_gzip_capacity_limiter", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/middleware/gzip.py:_normalize_content_types", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/requests.py:Request._get_form", 11).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/requests.py:Request.body", 11).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/requests.py:Request.stream", 11).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/requests.py:cookie_parser", 5).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/responses.py:FileResponse.__init__", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/responses.py:FileResponse.set_stat_headers", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/responses.py:RedirectResponse.__init__", 4).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/responses.py:Response.__init__", 25).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/responses.py:Response.init_headers", 31).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/responses.py:Response.render", 28).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/responses.py:Response.set_cookie", 39).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:Host.__init__", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:Mount.__init__", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:NoMatchFound.__init__", 11).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:Route.__init__", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:Router.__init__", 5).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:Router.lifespan", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:WebSocketRoute.__init__", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:_wrap_gen_lifespan_context", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:compile_path", 8).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:replace_params", 8).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/routing.py:request_response", 2).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/schemas.py:BaseSchemaGenerator.get_endpoints", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/schemas.py:BaseSchemaGenerator.parse_docstring", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/staticfiles.py:NotModifiedResponse.__init__", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/staticfiles.py:StaticFiles.file_response", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/staticfiles.py:StaticFiles.get_directories", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/staticfiles.py:StaticFiles.is_not_modified", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/templating.py:Jinja2Templates._setup_env_defaults", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/templating.py:Jinja2Templates.get_template", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/templating.py:_TemplateResponse.__init__", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/testclient.py:TestClient.wait_shutdown.receive", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/testclient.py:TestClient.wait_startup.receive", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/testclient.py:WebSocketTestSession._raise_on_close", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/testclient.py:WebSocketTestSession.receive", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/testclient.py:WebSocketTestSession.send", 4).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/testclient.py:_is_asgi3", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/websockets.py:WebSocket._raise_on_disconnect", 18).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/websockets.py:WebSocket.accept", 1).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/websockets.py:WebSocket.close", 3).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/websockets.py:WebSocket.receive", 25).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/websockets.py:WebSocket.receive_bytes", 6).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/websockets.py:WebSocket.receive_json", 6).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/websockets.py:WebSocket.receive_text", 6).
+pkg_via(pypi, "starlette", "1.10.0", "starlette/websockets.py:WebSocket.send", 30).
+pkg_load_effect(pypi, "starlette", "1.10.0", stderr).

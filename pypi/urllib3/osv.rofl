@@ -1,0 +1,187 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "urllib3", "2.8.0", 44, 20261213).
+advisory(pypi, "urllib3", "GHSA-2xpw-w6gg-jr37", high, "urllib3 streaming API improperly handles highly compressed data").
+advisory_alias("GHSA-2xpw-w6gg-jr37", "CVE-2025-66471").
+advisory_alias("GHSA-2xpw-w6gg-jr37", "PYSEC-2026-1994").
+advisory_range("GHSA-2xpw-w6gg-jr37", "urllib3", "1.0", "2.6.0").
+advisory(pypi, "urllib3", "GHSA-34jh-p97f-mpxf", moderate, "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects").
+advisory_alias("GHSA-34jh-p97f-mpxf", "CVE-2024-37891").
+advisory_alias("GHSA-34jh-p97f-mpxf", "PYSEC-2026-1995").
+advisory_range("GHSA-34jh-p97f-mpxf", "urllib3", "0", "1.26.19").
+advisory_range("GHSA-34jh-p97f-mpxf", "urllib3", "2.0.0", "2.2.2").
+advisory(pypi, "urllib3", "GHSA-38jv-5279-wg99", high, "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)").
+advisory_alias("GHSA-38jv-5279-wg99", "CVE-2026-21441").
+advisory_alias("GHSA-38jv-5279-wg99", "PYSEC-2026-1996").
+advisory_range("GHSA-38jv-5279-wg99", "urllib3", "1.22", "2.6.3").
+advisory(pypi, "urllib3", "GHSA-48p4-8xcf-vxj5", moderate, "urllib3 does not control redirects in browsers and Node.js").
+advisory_alias("GHSA-48p4-8xcf-vxj5", "CVE-2025-50182").
+advisory_alias("GHSA-48p4-8xcf-vxj5", "PYSEC-2026-1997").
+advisory_range("GHSA-48p4-8xcf-vxj5", "urllib3", "2.2.0", "2.5.0").
+advisory(pypi, "urllib3", "GHSA-5phf-pp7p-vc2r", moderate, "Using default SSLContext for HTTPS requests in an HTTPS proxy doesn't verify certificate hostname for proxy connection").
+advisory_alias("GHSA-5phf-pp7p-vc2r", "CVE-2021-28363").
+advisory_alias("GHSA-5phf-pp7p-vc2r", "PYSEC-2021-59").
+advisory_range("GHSA-5phf-pp7p-vc2r", "urllib3", "1.26.0", "1.26.4").
+advisory(pypi, "urllib3", "GHSA-8988-9cw3-xx77", high, "urllib3: HTTPS proxy TLS configuration may be ignored or overridden").
+advisory_alias("GHSA-8988-9cw3-xx77", "CVE-2026-97687").
+advisory_alias("GHSA-8988-9cw3-xx77", "PYSEC-2026-4175").
+advisory_range("GHSA-8988-9cw3-xx77", "urllib3", "1.26.0", "2.8.0").
+advisory(pypi, "urllib3", "GHSA-g4mx-q9vg-27p4", moderate, "urllib3's request body not stripped after redirect from 303 status changes request method to GET").
+advisory_alias("GHSA-g4mx-q9vg-27p4", "CVE-2023-45803").
+advisory_alias("GHSA-g4mx-q9vg-27p4", "PYSEC-2023-212").
+advisory_range("GHSA-g4mx-q9vg-27p4", "urllib3", "2.0.0", "2.0.7").
+advisory_range("GHSA-g4mx-q9vg-27p4", "urllib3", "0", "1.26.18").
+advisory(pypi, "urllib3", "GHSA-gh4c-6fx4-qh6g", moderate, "urllib3: Chunked Deflate streaming can enter an infinite loop").
+advisory_alias("GHSA-gh4c-6fx4-qh6g", "CVE-2026-97688").
+advisory_alias("GHSA-gh4c-6fx4-qh6g", "PYSEC-2026-4176").
+advisory_range("GHSA-gh4c-6fx4-qh6g", "urllib3", "2.6.2", "2.8.0").
+advisory(pypi, "urllib3", "GHSA-gm62-xv2j-4w53", high, "urllib3 allows an unbounded number of links in the decompression chain").
+advisory_alias("GHSA-gm62-xv2j-4w53", "CVE-2025-66418").
+advisory_alias("GHSA-gm62-xv2j-4w53", "PYSEC-2026-1998").
+advisory_range("GHSA-gm62-xv2j-4w53", "urllib3", "1.24", "2.6.0").
+advisory(pypi, "urllib3", "GHSA-gwvm-45gx-3cf8", moderate, "Authorization Header forwarded on redirect").
+advisory_alias("GHSA-gwvm-45gx-3cf8", "CVE-2018-25091").
+advisory_alias("GHSA-gwvm-45gx-3cf8", "PYSEC-2023-207").
+advisory_range("GHSA-gwvm-45gx-3cf8", "urllib3", "0", "1.24.2").
+advisory(pypi, "urllib3", "GHSA-hmv2-79q8-fv6g", high, "Uncontrolled Resource Consumption in urllib3").
+advisory_alias("GHSA-hmv2-79q8-fv6g", "CVE-2020-7212").
+advisory_alias("GHSA-hmv2-79q8-fv6g", "PYSEC-2020-149").
+advisory_range("GHSA-hmv2-79q8-fv6g", "urllib3", "1.25.2", "1.25.8").
+advisory(pypi, "urllib3", "GHSA-mf9v-mfxr-j63j", high, "urllib3: Decompression-bomb safeguards bypassed in parts of the streaming API").
+advisory_alias("GHSA-mf9v-mfxr-j63j", "CVE-2026-44432").
+advisory_alias("GHSA-mf9v-mfxr-j63j", "PYSEC-2026-142").
+advisory_range("GHSA-mf9v-mfxr-j63j", "urllib3", "2.6.0", "2.7.0").
+advisory(pypi, "urllib3", "GHSA-mh33-7rrq-662w", high, "Improper Certificate Validation in urllib3").
+advisory_alias("GHSA-mh33-7rrq-662w", "CVE-2019-11324").
+advisory_alias("GHSA-mh33-7rrq-662w", "PYSEC-2019-133").
+advisory_range("GHSA-mh33-7rrq-662w", "urllib3", "0", "1.24.2").
+advisory(pypi, "urllib3", "GHSA-pq67-6m6q-mj2v", moderate, "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation").
+advisory_alias("GHSA-pq67-6m6q-mj2v", "CVE-2025-50181").
+advisory_alias("GHSA-pq67-6m6q-mj2v", "PYSEC-2026-1999").
+advisory_range("GHSA-pq67-6m6q-mj2v", "urllib3", "0", "2.5.0").
+advisory(pypi, "urllib3", "GHSA-q2q7-5pp4-w6pg", high, "Catastrophic backtracking in URL authority parser when passed URL containing many @ characters").
+advisory_alias("GHSA-q2q7-5pp4-w6pg", "CVE-2021-33503").
+advisory_alias("GHSA-q2q7-5pp4-w6pg", "PYSEC-2021-108").
+advisory_range("GHSA-q2q7-5pp4-w6pg", "urllib3", "1.25.4", "1.26.5").
+advisory(pypi, "urllib3", "GHSA-qccp-gfcp-xxvc", high, "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects").
+advisory_alias("GHSA-qccp-gfcp-xxvc", "CVE-2026-44431").
+advisory_alias("GHSA-qccp-gfcp-xxvc", "PYSEC-2026-141").
+advisory_range("GHSA-qccp-gfcp-xxvc", "urllib3", "1.23", "2.7.0").
+advisory(pypi, "urllib3", "GHSA-r64q-w8jr-g9qp", moderate, "Improper Neutralization of CRLF Sequences in urllib3 library for Python").
+advisory_alias("GHSA-r64q-w8jr-g9qp", "CVE-2019-11236").
+advisory_alias("GHSA-r64q-w8jr-g9qp", "PYSEC-2019-132").
+advisory_range("GHSA-r64q-w8jr-g9qp", "urllib3", "0", "1.24.3").
+advisory(pypi, "urllib3", "GHSA-v4w5-p2hg-8fh6", moderate, "Urllib3 Incorrect Certificate Validation").
+advisory_alias("GHSA-v4w5-p2hg-8fh6", "CVE-2016-9015").
+advisory_alias("GHSA-v4w5-p2hg-8fh6", "PYSEC-2017-98").
+advisory_range("GHSA-v4w5-p2hg-8fh6", "urllib3", "1.17", "1.18.1").
+advisory(pypi, "urllib3", "GHSA-v845-jxx5-vc9f", high, "`Cookie` HTTP header isn't stripped on cross-origin redirects").
+advisory_alias("GHSA-v845-jxx5-vc9f", "CVE-2023-43804").
+advisory_alias("GHSA-v845-jxx5-vc9f", "PYSEC-2023-192").
+advisory_range("GHSA-v845-jxx5-vc9f", "urllib3", "2.0.0", "2.0.6").
+advisory_range("GHSA-v845-jxx5-vc9f", "urllib3", "0", "1.26.17").
+advisory(pypi, "urllib3", "GHSA-vxq7-64xx-v4gw", high, "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory").
+advisory_alias("GHSA-vxq7-64xx-v4gw", "CVE-2026-97689").
+advisory_alias("GHSA-vxq7-64xx-v4gw", "PYSEC-2026-4177").
+advisory_range("GHSA-vxq7-64xx-v4gw", "urllib3", "1.10.3", "2.8.0").
+advisory(pypi, "urllib3", "GHSA-wqvq-5m8c-6g24", moderate, "CRLF injection in urllib3").
+advisory_alias("GHSA-wqvq-5m8c-6g24", "CVE-2020-26137").
+advisory_alias("GHSA-wqvq-5m8c-6g24", "PYSEC-2020-148").
+advisory_range("GHSA-wqvq-5m8c-6g24", "urllib3", "0", "1.25.9").
+advisory(pypi, "urllib3", "GHSA-www2-v7xj-xrc6", critical, "Exposure of Sensitive Information to an Unauthorized Actor in urllib3").
+advisory_alias("GHSA-www2-v7xj-xrc6", "CVE-2018-20060").
+advisory_alias("GHSA-www2-v7xj-xrc6", "PYSEC-2018-32").
+advisory_range("GHSA-www2-v7xj-xrc6", "urllib3", "0", "1.23").
+advisory(pypi, "urllib3", "PYSEC-2017-98", unrated, "Versions 1.17 and 1.18 of the Python urllib3 library suffer from a vulnerability that can cause them, in certain configurations, to not correctly validate TLS certificates. This places users of the li").
+advisory_alias("PYSEC-2017-98", "CVE-2016-9015").
+advisory_alias("PYSEC-2017-98", "GHSA-v4w5-p2hg-8fh6").
+advisory_range("PYSEC-2017-98", "urllib3", "1.17", "1.18.1").
+advisory(pypi, "urllib3", "PYSEC-2018-32", unrated, "urllib3 before version 1.23 does not remove the Authorization HTTP header when following a cross-origin redirect (i.e., a redirect that differs in host, port, or scheme). This can allow for credential").
+advisory_alias("PYSEC-2018-32", "CVE-2018-20060").
+advisory_alias("PYSEC-2018-32", "GHSA-www2-v7xj-xrc6").
+advisory_range("PYSEC-2018-32", "urllib3", "0", "1.23").
+advisory(pypi, "urllib3", "PYSEC-2019-132", unrated, "In the urllib3 library through 1.24.1 for Python, CRLF injection is possible if the attacker controls the request parameter.").
+advisory_alias("PYSEC-2019-132", "CVE-2019-11236").
+advisory_alias("PYSEC-2019-132", "GHSA-r64q-w8jr-g9qp").
+advisory_range("PYSEC-2019-132", "urllib3", "0", "1.24.3").
+advisory(pypi, "urllib3", "PYSEC-2019-133", unrated, "The urllib3 library before 1.24.2 for Python mishandles certain cases where the desired set of CA certificates is different from the OS store of CA certificates, which results in SSL connections succe").
+advisory_alias("PYSEC-2019-133", "CVE-2019-11324").
+advisory_alias("PYSEC-2019-133", "GHSA-mh33-7rrq-662w").
+advisory_range("PYSEC-2019-133", "urllib3", "0", "1.24.2").
+advisory(pypi, "urllib3", "PYSEC-2020-148", unrated, "urllib3 before 1.25.9 allows CRLF injection if the attacker controls the HTTP request method, as demonstrated by inserting CR and LF control characters in the first argument of putrequest(). NOTE: thi").
+advisory_alias("PYSEC-2020-148", "CVE-2020-26137").
+advisory_alias("PYSEC-2020-148", "GHSA-wqvq-5m8c-6g24").
+advisory_range("PYSEC-2020-148", "urllib3", "0", "1.25.9").
+advisory(pypi, "urllib3", "PYSEC-2020-149", unrated, "The _encode_invalid_chars function in util/url.py in the urllib3 library 1.25.2 through 1.25.7 for Python allows a denial of service (CPU consumption) because of an inefficient algorithm. The percent_").
+advisory_alias("PYSEC-2020-149", "CVE-2020-7212").
+advisory_alias("PYSEC-2020-149", "GHSA-hmv2-79q8-fv6g").
+advisory_range("PYSEC-2020-149", "urllib3", "1.25.2", "1.25.8").
+advisory(pypi, "urllib3", "PYSEC-2021-108", unrated, "An issue was discovered in urllib3 before 1.26.5. When provided with a URL containing many @ characters in the authority component, the authority regular expression exhibits catastrophic backtracking,").
+advisory_alias("PYSEC-2021-108", "CVE-2021-33503").
+advisory_alias("PYSEC-2021-108", "GHSA-q2q7-5pp4-w6pg").
+advisory_range("PYSEC-2021-108", "urllib3", "1.25.4", "1.26.5").
+advisory(pypi, "urllib3", "PYSEC-2021-59", unrated, "The urllib3 library 1.26.x before 1.26.4 for Python omits SSL certificate validation in some cases involving HTTPS to HTTPS proxies. The initial connection to the HTTPS proxy (if an SSLContext isn't g").
+advisory_alias("PYSEC-2021-59", "CVE-2021-28363").
+advisory_alias("PYSEC-2021-59", "GHSA-5phf-pp7p-vc2r").
+advisory_range("PYSEC-2021-59", "urllib3", "1.26.0", "1.26.4").
+advisory(pypi, "urllib3", "PYSEC-2023-192", unrated, "urllib3 is a user-friendly HTTP client library for Python. urllib3 doesn't treat the `Cookie` HTTP header special or provide any helpers for managing cookies over HTTP, that is the responsibility of t").
+advisory_alias("PYSEC-2023-192", "CVE-2023-43804").
+advisory_alias("PYSEC-2023-192", "GHSA-v845-jxx5-vc9f").
+advisory_range("PYSEC-2023-192", "urllib3", "2.0.0", "2.0.6").
+advisory_range("PYSEC-2023-192", "urllib3", "0", "1.26.17").
+advisory(pypi, "urllib3", "PYSEC-2023-207", unrated, "urllib3 before 1.24.2 does not remove the authorization HTTP header when following a cross-origin redirect (i.e., a redirect that differs in host, port, or scheme). This can allow for credentials in t").
+advisory_alias("PYSEC-2023-207", "CVE-2018-25091").
+advisory_alias("PYSEC-2023-207", "GHSA-gwvm-45gx-3cf8").
+advisory_range("PYSEC-2023-207", "urllib3", "0", "1.24.2").
+advisory(pypi, "urllib3", "PYSEC-2023-212", unrated, "urllib3 is a user-friendly HTTP client library for Python. urllib3 previously wouldn't remove the HTTP request body when an HTTP redirect response using status 301, 302, or 303 after the request had i").
+advisory_alias("PYSEC-2023-212", "CVE-2023-45803").
+advisory_alias("PYSEC-2023-212", "GHSA-g4mx-q9vg-27p4").
+advisory_range("PYSEC-2023-212", "urllib3", "2.0.0", "2.0.7").
+advisory_range("PYSEC-2023-212", "urllib3", "0", "1.26.18").
+advisory(pypi, "urllib3", "PYSEC-2026-141", unrated, "urllib3 is an HTTP client library for Python. From 1.23 to before 2.7.0, cross-origin redirects followed from the low-level API via ProxyManager.connection_from_url().urlopen(..., assert_same_host=Fal").
+advisory_alias("PYSEC-2026-141", "CVE-2026-44431").
+advisory_alias("PYSEC-2026-141", "GHSA-qccp-gfcp-xxvc").
+advisory_range("PYSEC-2026-141", "urllib3", "1.23", "2.7.0").
+advisory(pypi, "urllib3", "PYSEC-2026-142", unrated, "urllib3 is an HTTP client library for Python. From 2.6.0 to before 2.7.0, urllib3 could decompress the whole response instead of the requested portion (1) during the second HTTPResponse.read(amt=N) ca").
+advisory_alias("PYSEC-2026-142", "CVE-2026-44432").
+advisory_alias("PYSEC-2026-142", "GHSA-mf9v-mfxr-j63j").
+advisory_range("PYSEC-2026-142", "urllib3", "2.6.0", "2.7.0").
+advisory(pypi, "urllib3", "PYSEC-2026-1994", unrated, "urllib3 streaming API improperly handles highly compressed data").
+advisory_alias("PYSEC-2026-1994", "CVE-2025-66471").
+advisory_alias("PYSEC-2026-1994", "GHSA-2xpw-w6gg-jr37").
+advisory_range("PYSEC-2026-1994", "urllib3", "1.0", "2.6.0").
+advisory(pypi, "urllib3", "PYSEC-2026-1995", unrated, "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects").
+advisory_alias("PYSEC-2026-1995", "CVE-2024-37891").
+advisory_alias("PYSEC-2026-1995", "GHSA-34jh-p97f-mpxf").
+advisory_range("PYSEC-2026-1995", "urllib3", "0", "1.26.19").
+advisory_range("PYSEC-2026-1995", "urllib3", "2.0.0", "2.2.2").
+advisory(pypi, "urllib3", "PYSEC-2026-1996", unrated, "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)").
+advisory_alias("PYSEC-2026-1996", "CVE-2026-21441").
+advisory_alias("PYSEC-2026-1996", "GHSA-38jv-5279-wg99").
+advisory_range("PYSEC-2026-1996", "urllib3", "1.22", "2.6.3").
+advisory(pypi, "urllib3", "PYSEC-2026-1997", unrated, "urllib3 does not control redirects in browsers and Node.js").
+advisory_alias("PYSEC-2026-1997", "CVE-2025-50182").
+advisory_alias("PYSEC-2026-1997", "GHSA-48p4-8xcf-vxj5").
+advisory_range("PYSEC-2026-1997", "urllib3", "2.2.0", "2.5.0").
+advisory(pypi, "urllib3", "PYSEC-2026-1998", unrated, "urllib3 allows an unbounded number of links in the decompression chain").
+advisory_alias("PYSEC-2026-1998", "CVE-2025-66418").
+advisory_alias("PYSEC-2026-1998", "GHSA-gm62-xv2j-4w53").
+advisory_range("PYSEC-2026-1998", "urllib3", "1.24", "2.6.0").
+advisory(pypi, "urllib3", "PYSEC-2026-1999", unrated, "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation").
+advisory_alias("PYSEC-2026-1999", "CVE-2025-50181").
+advisory_alias("PYSEC-2026-1999", "GHSA-pq67-6m6q-mj2v").
+advisory_range("PYSEC-2026-1999", "urllib3", "0", "2.5.0").
+advisory(pypi, "urllib3", "PYSEC-2026-4175", unrated, "urllib3: HTTPS proxy TLS configuration may be ignored or overridden").
+advisory_alias("PYSEC-2026-4175", "CVE-2026-97687").
+advisory_alias("PYSEC-2026-4175", "GHSA-8988-9cw3-xx77").
+advisory_range("PYSEC-2026-4175", "urllib3", "1.26.0", "2.8.0").
+advisory(pypi, "urllib3", "PYSEC-2026-4176", unrated, "urllib3: Chunked Deflate streaming can enter an infinite loop").
+advisory_alias("PYSEC-2026-4176", "CVE-2026-97688").
+advisory_alias("PYSEC-2026-4176", "GHSA-gh4c-6fx4-qh6g").
+advisory_range("PYSEC-2026-4176", "urllib3", "2.6.2", "2.8.0").
+advisory(pypi, "urllib3", "PYSEC-2026-4177", unrated, "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory").
+advisory_alias("PYSEC-2026-4177", "CVE-2026-97689").
+advisory_alias("PYSEC-2026-4177", "GHSA-vxq7-64xx-v4gw").
+advisory_range("PYSEC-2026-4177", "urllib3", "1.10.3", "2.8.0").

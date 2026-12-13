@@ -1,0 +1,8 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pydantic-settings", "2.16.4", 1, 20261213).
+advisory(pypi, "pydantic-settings", "GHSA-4xgf-cpjx-pc3j", moderate, "pydantic-settings: NestedSecretsSettingsSource follows symlinks outside secrets_dir, enabling local file read and bypassing secrets_dir_max_size").
+advisory_alias("GHSA-4xgf-cpjx-pc3j", "CVE-2026-58203").
+advisory_range("GHSA-4xgf-cpjx-pc3j", "pydantic-settings", "2.12.0", "2.14.2").

@@ -1,0 +1,694 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read aiobotocore 3.10.0:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "aiobotocore", "3.10.0", "aiobotocore-3.10.0-py3-none-any.whl", 579, 105, 20261213).
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/args").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/awsrequest").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/client").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/config").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/context").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/eventstream").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/hooks").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/response").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/session").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/tokens").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/special").
+pkg_module(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard").
+pkg_depends(pypi, "aiobotocore", "3.10.0", "aiohttp").
+pkg_depends(pypi, "aiobotocore", "3.10.0", "aioitertools").
+pkg_depends(pypi, "aiobotocore", "3.10.0", "botocore").
+pkg_depends(pypi, "aiobotocore", "3.10.0", "jmespath").
+pkg_depends(pypi, "aiobotocore", "3.10.0", "multidict").
+pkg_depends(pypi, "aiobotocore", "3.10.0", "python-dateutil").
+pkg_depends(pypi, "aiobotocore", "3.10.0", "typing-extensions").
+pkg_depends(pypi, "aiobotocore", "3.10.0", "wrapt").
+pkg_derived_with(pypi, "aiobotocore", "3.10.0", "aiohttp/3.14.5/effects.rofl").
+pkg_derived_with(pypi, "aiobotocore", "3.10.0", "botocore/1.44.23/effects.rofl").
+pkg_derived_with(pypi, "aiobotocore", "3.10.0", "jmespath/1.1.0/effects.rofl").
+pkg_derived_with(pypi, "aiobotocore", "3.10.0", "multidict/7.2.1/effects.rofl").
+pkg_derived_with(pypi, "aiobotocore", "3.10.0", "python-dateutil/4.0.0/effects.rofl").
+pkg_derived_with(pypi, "aiobotocore", "3.10.0", "typing-extensions/4.16.0/effects.rofl").
+pkg_derived_with(pypi, "aiobotocore", "3.10.0", "wrapt/2.5.2/effects.rofl").
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "asyncio", "Lock", 4).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "NoRegionError", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "SSLError", 4).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "create_serializer", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "from_pairs", 4).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore", "get", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/auth", "resolve_auth_type", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/compat", "get_current_datetime", 1).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/compat", "total_seconds", 1).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/docs/docstring", "WaiterDocstring", 1).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/exceptions", "OperationNotPageableError", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/exceptions", "UnknownClientMethodError", 1).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/useragent", "register_feature_id", 11).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "botocore/useragent", "register_feature_ids", 5).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "checker", "is_retryable", 1).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "contextlib", "AsyncExitStack", 4).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "copy.copy", "emit", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "copy.copy", "update", 4).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "dateutil/tz", "tzutc", 1).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "inspect", "isawaitable", 8).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "jmespath", "compile", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "jmespath.compile", "search", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "logging.getLogger", "debug", 16).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "logging.getLogger", "info", 8).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "super", "__init__", 27).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "super", "read", 2).
+pkg_open_at(pypi, "aiobotocore", "3.10.0", "super", "readinto", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/args.py:14", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/args.py:144", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/args.py:32", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/args.py:48", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/awsrequest.py:5", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:111", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:121", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:122", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:330", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:351", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:42", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:56", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:59", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:592", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:60", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:616", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:62", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:625", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:637", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:640", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:65", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:659", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:662", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:665", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:69", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:76", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:79", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:82", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:85", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:89", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:93", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/config.py:66", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:15", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:19", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:20", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:21", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:27", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:4", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:9", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/context.py:17", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/context.py:19", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/context.py:22", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/context.py:26", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:101", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:104", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1079", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:108", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1132", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1144", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1145", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1256", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1265", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1279", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1330", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1334", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1344", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:135", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1351", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1353", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1356", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1359", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1361", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1374", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1380", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1381", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1389", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1390", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1392", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1397", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1401", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1403", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1407", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1415", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1417", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1419", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1420", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1423", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1431", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1433", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1438", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1447", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1454", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1456", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1459", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1463", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1464", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1465", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1471", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1481", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1491", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:1497", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:158", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:186", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:196", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:298", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:340", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:355", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:528", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:562", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:568", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:657", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:658", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:667", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:669", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:766", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:771", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:779", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:791", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:795", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:799", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:800", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:805", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:831", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:837", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:850", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:853", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:863", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:866", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:867", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:878", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:881", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:891", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:894", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:895", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:908", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:916", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:926", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:935", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:943", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:944", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:945", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:946", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:95", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:96", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:97", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:98", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:12", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:31", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:35", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:42", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:43", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:45", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:47", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:52", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:54", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:55", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:58", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:66", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:68", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:73", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:75", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:78", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:82", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:84", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:86", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:104", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:106", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:111", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:322", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:339", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:341", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:345", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:348", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:349", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:352", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:57", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:93", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:96", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/eventstream.py:42", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/eventstream.py:49", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/eventstream.py:9", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:32", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:35", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:48", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:51", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:67", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:78", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:93", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:94", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/handlers.py:95", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/hooks.py:48", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:102", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:158", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:159", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:186", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:19", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:191", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:214", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:215", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:222", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:224", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:228", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:229", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:89", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:274", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:275", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:280", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:287", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:291", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:300", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:309", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:325", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:341", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:343", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:344", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:351", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:355", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:356", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:358", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:364", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:366", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:371", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:372", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:89", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:141", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:163", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:164", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:166", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:441", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:447", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:492", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:502", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:504", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:532", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:533", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:535", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:537", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:539", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:541", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:543", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:545", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:546", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:549", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:559", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:560", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:13", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:143", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:146", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:149", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:157", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:160", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:165", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:183", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:104", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:110", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:116", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:121", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:150", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:154", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:172", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:177", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:195", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:29", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:32", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:39", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:41", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:42", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:44", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:45", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:46", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:47", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:51", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:53", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:56", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:62", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:68", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:70", 16).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:79", 5).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:83", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:87", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:91", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:95", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:99", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:12", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:33", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:37", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:49", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:52", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:59", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:61", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:135", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:143", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:151", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:155", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:163", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:171", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:175", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:180", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:240", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:246", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:248", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:258", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:273", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:283", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:310", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:316", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:32", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:37", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:85", 9).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:87", 9).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:90", 9).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:97", 9).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:106", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:118", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:31", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:32", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:33", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:36", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:37", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:38", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:47", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:51", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:90", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:94", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:95", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:97", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:98", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket.py:51", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/special.py:11", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/special.py:14", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/special.py:16", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/special.py:4", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:110", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:111", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:114", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:115", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:116", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:122", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:123", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:126", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:127", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:131", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:138", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:143", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:144", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:155", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:158", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:166", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:169", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:170", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:171", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:174", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:182", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:185", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:189", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:32", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:33", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:55", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:57", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:60", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:61", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:62", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:64", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:69", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:79", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:80", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:85", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:91", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:95", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:117", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:170", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:184", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:23", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:34", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:38", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:39", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:41", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:42", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:45", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:46", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:50", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:90", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:116", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:125", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:132", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:135", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:136", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:149", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:152", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:153", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:154", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:155", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:156", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:161", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:165", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:169", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:174", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:177", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:183", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:341", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:345", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:348", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:146", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:154", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:157", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:164", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:169", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:176", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:190", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:20", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:200", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:262", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:263", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:353", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:374", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:379", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:382", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:386", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:427", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:437", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:438", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:443", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:448", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:455", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:469", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:49", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:492", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:499", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:50", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:506", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:507", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:512", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:517", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:524", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:534", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:538", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:539", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:541", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:67", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:68", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:70", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:72", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:76", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:77", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:86", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:92", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub.py:100", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub.py:108", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub.py:6", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub.py:89", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub.py:92", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub.py:96", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub.py:97", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/stub.py:98", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/tokens.py:104", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/tokens.py:32", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/tokens.py:33", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/tokens.py:35", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:118", 7).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:122", 7).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:124", 7).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:126", 7).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:131", 7).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:252", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:260", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:324", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:407", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:409", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:410", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:411", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:436", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:448", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:492", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:511", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:512", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:519", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:525", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:526", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:527", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:540", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:566", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:596", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:601", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:605", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:607", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:611", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:635", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:641", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:645", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:646", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:650", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:659", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:665", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:671", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:672", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:673", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:686", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:707", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:728", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:739", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:754", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:761", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:766", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:782", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:794", 4).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:867", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:868", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:872", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:874", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:880", 3).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:105", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:106", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:107", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:112", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:115", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:123", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:126", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:128", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:129", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:130", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:135", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:141", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:154", 2).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:43", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:44", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:74", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:83", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:88", 1).
+pkg_unplaced_at(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:96", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/_endpoint_helpers.py:_text", 8).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/_helpers.py:async_any", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/_helpers.py:resolve_awaitable", 19).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/args.py:AioClientArgsCreator._build_endpoint_resolver", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/awsrequest.py:AioAWSResponse._content_prop", 3).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/awsrequest.py:AioAWSResponse._text_prop", 3).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._create_client_class", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._get_client_args", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._register_endpoint_discovery", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._register_retries", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._register_s3_events", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/client.py:AioClientCreator._register_s3express_events", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/config.py:AioConfig.__init__", 7).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/config.py:AioConfig._validate_connector_args", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/configprovider.py:AioSmartDefaultsConfigStoreFactory.resolve_auto_mode", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioAssumeRoleProvider._load_creds_via_assume_role", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioAssumeRoleWithWebIdentityProvider._assume_role_with_web_identity", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioCachedCredentialFetcher._get_cached_credentials", 5).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioCanonicalNameCredentialSourcer._get_provider", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioContainerProvider.__init__", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioContainerProvider._retrieve_or_fail", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioDeferredRefreshableCredentials.__init__", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioProcessProvider.__init__", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioProcessProvider._retrieve_credentials_using", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioRefreshableCredentials.__init__", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioRefreshableCredentials._create_lock", 6).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:AioRefreshableCredentials._refresh", 30).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/credentials.py:create_credential_resolver", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/discovery.py:AioEndpointDiscoveryManager._refresh_current_endpoints", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:AioEndpoint.__init__", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/endpoint.py:AioEndpointCreator.create_endpoint", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/hooks.py:AioHierarchicalEmitter._emit", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:AioAwsChunkedWrapper._make_chunk", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:_ChecksumMixin._validate_checksum", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:_apply_request_trailer_checksum", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:_handle_bytes_response", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpchecksum.py:_handle_streaming_response", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:AIOHTTPSession.__aexit__", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:AIOHTTPSession.__init__", 9).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:AIOHTTPSession._chunked", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:AIOHTTPSession._get_request_timeout", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpsession.py:AIOHTTPSession._get_session", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:HttpxSession.__aexit__", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:HttpxSession._get_request_timeout", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:HttpxSession._get_session", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:HttpxSession.send.to_async_iterable", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/httpxsession.py:_find_ssl_error", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/paginate.py:AioPageIterator._tee", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:AioResponseParserFactory.create_parser", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/parsers.py:create_parser", 3).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/regions.py:AioEndpointRulesetResolver._get_provider_params", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioHttpxStreamingBody.__init__", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioHttpxStreamingBody._ensure_stream", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioHttpxStreamingBody._fill_buffer", 8).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioStreamingBody.close", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioStreamingBodyBase.iter_chunks", 9).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/response.py:AioStreamingBodyBase.iter_lines", 9).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:AsyncClientRateLimiter.__init__", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/adaptive.py:AsyncClientRateLimiter._create_lock", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket.py:AsyncTokenBucket.__init__", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket.py:AsyncTokenBucket._acquire", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket.py:AsyncTokenBucket._create_condition", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/bucket.py:AsyncTokenBucket._set_max_rate", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:AioRetryHandler.__init__", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retries/standard.py:AioStandardRetryConditions.__init__", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:_create_single_checker", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/retryhandler.py:create_checker_from_retry_config", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:AioSession.__init__", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:AioSession._create_client", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/session.py:AioSession.get_service_data", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:AioRequestSigner._choose_signer", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:AioRequestSigner.get_auth_instance", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:AioRequestSigner.sign", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:AioS3PostPresigner.generate_presigned_post", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/signers.py:_dsql_generate_db_auth_token", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/tokens.py:AioDeferredRefreshableToken.__init__", 3).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/tokens.py:AioDeferredRefreshableToken._create_lock", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/tokens.py:AioDeferredRefreshableToken._refresh", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioContainerMetadataFetcher.__init__", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioContainerMetadataFetcher._retrieve_credentials", 8).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioIMDSFetcher.__init__", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioIMDSFetcher._fetch_metadata_token", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioIMDSRegionProvider._get_instance_metadata_region", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioIdentityCache.get_credentials", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioInstanceMetadataFetcher._get_credentials", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioInstanceMetadataFetcher._get_iam_role", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioInstanceMetadataRegionFetcher._get_region", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioS3ExpressIdentityCache.__init__", 4).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioS3ExpressIdentityCache._create_lock", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioS3RegionRedirector.get_bucket_region", 1).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/utils.py:AioS3RegionRedirectorv2.get_bucket_region", 2).
+pkg_via(pypi, "aiobotocore", "3.10.0", "aiobotocore/waiter.py:create_waiter_with_client", 2).

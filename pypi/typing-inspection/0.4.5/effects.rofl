@@ -1,0 +1,14 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of typing-inspection 0.4.5 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_none(python, "typing_inspection/introspection", "AnnotationSource").
+api_none(python, "typing_inspection/introspection", "ForbiddenQualifier").
+api_none(python, "typing_inspection/introspection", "InspectedAnnotation").
+api_none(python, "typing_inspection/introspection", "inspect_annotation").
+api_none(python, "typing_inspection/introspection", "is_union_origin").
+api_none(python, "typing_inspection/introspection.AnnotationSource", "allowed_qualifiers").
+api_none(python, "typing_inspection/typing_objects", "is_deprecated").
+api_none(python, "typing_inspection/typing_objects", "is_namedtuple").
+api_none(python, "typing_inspection/typing_objects", "is_typealiastype").

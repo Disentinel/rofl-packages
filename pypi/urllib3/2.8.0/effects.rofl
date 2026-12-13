@@ -1,0 +1,553 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of urllib3 2.8.0 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "urllib3.Retry", "get_backoff_time", random).
+api_effect(python, "urllib3.Retry", "parse_retry_after", clock).
+api_effect(python, "urllib3.Timeout", "get_connect_duration", clock).
+api_effect(python, "urllib3.Timeout", "start_connect", clock).
+api_effect(python, "urllib3/connection.HTTPSConnection", "set_cert", env_read).
+api_effect(python, "urllib3/connection.HTTPSConnection", "set_cert", stderr).
+api_effect(python, "urllib3/connection.NameResolutionError", "pool", stderr).
+api_effect(python, "urllib3/connection.NewConnectionError", "pool", stderr).
+api_effect(python, "urllib3/connection.Timeout", "get_connect_duration", clock).
+api_effect(python, "urllib3/connection.Timeout", "start_connect", clock).
+api_effect(python, "urllib3/connectionpool.HTTPSConnection", "set_cert", env_read).
+api_effect(python, "urllib3/connectionpool.HTTPSConnection", "set_cert", stderr).
+api_effect(python, "urllib3/connectionpool.NewConnectionError", "pool", stderr).
+api_effect(python, "urllib3/connectionpool.Retry", "get_backoff_time", random).
+api_effect(python, "urllib3/connectionpool.Retry", "parse_retry_after", clock).
+api_effect(python, "urllib3/connectionpool.Timeout", "get_connect_duration", clock).
+api_effect(python, "urllib3/connectionpool.Timeout", "start_connect", clock).
+api_effect(python, "urllib3/contrib/emscripten", "EmscriptenHTTPSConnection", env_read).
+api_effect(python, "urllib3/contrib/emscripten/connection", "EmscriptenHTTPSConnection", env_read).
+api_effect(python, "urllib3/contrib/socks.HTTPSConnection", "set_cert", env_read).
+api_effect(python, "urllib3/contrib/socks.HTTPSConnection", "set_cert", stderr).
+api_effect(python, "urllib3/contrib/socks.NewConnectionError", "pool", stderr).
+api_effect(python, "urllib3/contrib/socks.SOCKSHTTPSConnection", "set_cert", env_read).
+api_effect(python, "urllib3/contrib/socks.SOCKSHTTPSConnection", "set_cert", stderr).
+api_effect(python, "urllib3/exceptions.NameResolutionError", "pool", stderr).
+api_effect(python, "urllib3/exceptions.NewConnectionError", "pool", stderr).
+api_effect(python, "urllib3/exceptions.Retry", "get_backoff_time", random).
+api_effect(python, "urllib3/exceptions.Retry", "parse_retry_after", clock).
+api_effect(python, "urllib3/fields", "RequestField", stderr).
+api_effect(python, "urllib3/filepost", "RequestField", stderr).
+api_effect(python, "urllib3/filepost", "choose_boundary", random).
+api_effect(python, "urllib3/http2/connection.HTTP2Connection", "set_cert", env_read).
+api_effect(python, "urllib3/http2/connection.HTTP2Connection", "set_cert", stderr).
+api_effect(python, "urllib3/http2/connection.HTTPSConnection", "set_cert", env_read).
+api_effect(python, "urllib3/http2/connection.HTTPSConnection", "set_cert", stderr).
+api_effect(python, "urllib3/poolmanager.Retry", "get_backoff_time", random).
+api_effect(python, "urllib3/poolmanager.Retry", "parse_retry_after", clock).
+api_effect(python, "urllib3/poolmanager.Timeout", "get_connect_duration", clock).
+api_effect(python, "urllib3/poolmanager.Timeout", "start_connect", clock).
+api_effect(python, "urllib3/response.BrotliDecoder", "decompress", stderr).
+api_effect(python, "urllib3/response.Retry", "get_backoff_time", random).
+api_effect(python, "urllib3/response.Retry", "parse_retry_after", clock).
+api_effect(python, "urllib3/util.Retry", "get_backoff_time", random).
+api_effect(python, "urllib3/util.Retry", "parse_retry_after", clock).
+api_effect(python, "urllib3/util.Timeout", "get_connect_duration", clock).
+api_effect(python, "urllib3/util.Timeout", "start_connect", clock).
+api_effect(python, "urllib3/util/retry.Retry", "get_backoff_time", random).
+api_effect(python, "urllib3/util/retry.Retry", "parse_retry_after", clock).
+api_effect(python, "urllib3/util/timeout.Timeout", "get_connect_duration", clock).
+api_effect(python, "urllib3/util/timeout.Timeout", "start_connect", clock).
+api_none(python, "urllib3", "Timeout").
+api_none(python, "urllib3", "inject_into_urllib3").
+api_none(python, "urllib3.BaseHTTPResponse", "close").
+api_none(python, "urllib3.BaseHTTPResponse", "connection").
+api_none(python, "urllib3.BaseHTTPResponse", "data").
+api_none(python, "urllib3.BaseHTTPResponse", "drain_conn").
+api_none(python, "urllib3.BaseHTTPResponse", "getheaders").
+api_none(python, "urllib3.BaseHTTPResponse", "geturl").
+api_none(python, "urllib3.BaseHTTPResponse", "info").
+api_none(python, "urllib3.BaseHTTPResponse", "read").
+api_none(python, "urllib3.BaseHTTPResponse", "read1").
+api_none(python, "urllib3.BaseHTTPResponse", "read_chunked").
+api_none(python, "urllib3.BaseHTTPResponse", "readinto").
+api_none(python, "urllib3.BaseHTTPResponse", "release_conn").
+api_none(python, "urllib3.BaseHTTPResponse", "retries").
+api_none(python, "urllib3.BaseHTTPResponse", "shutdown").
+api_none(python, "urllib3.BaseHTTPResponse", "stream").
+api_none(python, "urllib3.BaseHTTPResponse", "url").
+api_none(python, "urllib3.HTTPHeaderDict", "discard").
+api_none(python, "urllib3.HTTPHeaderDict", "items").
+api_none(python, "urllib3.HTTPResponse", "connection").
+api_none(python, "urllib3.HTTPResponse", "getheaders").
+api_none(python, "urllib3.HTTPResponse", "geturl").
+api_none(python, "urllib3.HTTPResponse", "info").
+api_none(python, "urllib3.HTTPResponse", "readable").
+api_none(python, "urllib3.HTTPResponse", "readinto").
+api_none(python, "urllib3.HTTPResponse", "retries").
+api_none(python, "urllib3.HTTPResponse", "supports_chunked_reads").
+api_none(python, "urllib3.HTTPResponse", "tell").
+api_none(python, "urllib3.HTTPResponse", "url").
+api_none(python, "urllib3.Retry", "is_exhausted").
+api_none(python, "urllib3.Retry", "is_retry").
+api_none(python, "urllib3.Timeout", "clone").
+api_none(python, "urllib3.Timeout", "connect_timeout").
+api_none(python, "urllib3.Timeout", "from_float").
+api_none(python, "urllib3/connection", "BaseSSLError").
+api_none(python, "urllib3/connection", "CertificateError").
+api_none(python, "urllib3/connection", "ConnectTimeoutError").
+api_none(python, "urllib3/connection", "DummyConnection").
+api_none(python, "urllib3/connection", "ProxyConfig").
+api_none(python, "urllib3/connection", "SystemTimeWarning").
+api_none(python, "urllib3/connection", "Timeout").
+api_none(python, "urllib3/connection", "Url").
+api_none(python, "urllib3/connection", "resolve_cert_reqs").
+api_none(python, "urllib3/connection", "resolve_ssl_version").
+api_none(python, "urllib3/connection.HTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/connection.HTTPConnection", "is_closed").
+api_none(python, "urllib3/connection.HTTPConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/connection.HTTPConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/connection.HTTPHeaderDict", "discard").
+api_none(python, "urllib3/connection.HTTPHeaderDict", "items").
+api_none(python, "urllib3/connection.HTTPResponse", "connection").
+api_none(python, "urllib3/connection.HTTPResponse", "getheaders").
+api_none(python, "urllib3/connection.HTTPResponse", "geturl").
+api_none(python, "urllib3/connection.HTTPResponse", "info").
+api_none(python, "urllib3/connection.HTTPResponse", "readable").
+api_none(python, "urllib3/connection.HTTPResponse", "readinto").
+api_none(python, "urllib3/connection.HTTPResponse", "retries").
+api_none(python, "urllib3/connection.HTTPResponse", "supports_chunked_reads").
+api_none(python, "urllib3/connection.HTTPResponse", "tell").
+api_none(python, "urllib3/connection.HTTPResponse", "url").
+api_none(python, "urllib3/connection.HTTPSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/connection.HTTPSConnection", "is_closed").
+api_none(python, "urllib3/connection.HTTPSConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/connection.HTTPSConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/connection.Timeout", "clone").
+api_none(python, "urllib3/connection.Timeout", "connect_timeout").
+api_none(python, "urllib3/connection.Timeout", "from_float").
+api_none(python, "urllib3/connection.Url", "auth_decoded_joined").
+api_none(python, "urllib3/connection.Url", "authority").
+api_none(python, "urllib3/connection.Url", "hostname").
+api_none(python, "urllib3/connection.Url", "netloc").
+api_none(python, "urllib3/connection.Url", "request_uri").
+api_none(python, "urllib3/connection.Url", "url").
+api_none(python, "urllib3/connectionpool", "BaseHTTPConnection").
+api_none(python, "urllib3/connectionpool", "BaseHTTPSConnection").
+api_none(python, "urllib3/connectionpool", "BaseSSLError").
+api_none(python, "urllib3/connectionpool", "CertificateError").
+api_none(python, "urllib3/connectionpool", "DummyConnection").
+api_none(python, "urllib3/connectionpool", "InsecureRequestWarning").
+api_none(python, "urllib3/connectionpool", "LocationValueError").
+api_none(python, "urllib3/connectionpool", "ProtocolError").
+api_none(python, "urllib3/connectionpool", "ProxyConfig").
+api_none(python, "urllib3/connectionpool", "RequestMethods").
+api_none(python, "urllib3/connectionpool", "SSLError").
+api_none(python, "urllib3/connectionpool", "Timeout").
+api_none(python, "urllib3/connectionpool", "TimeoutError").
+api_none(python, "urllib3/connectionpool", "Url").
+api_none(python, "urllib3/connectionpool", "connection_requires_http_tunnel").
+api_none(python, "urllib3/connectionpool", "is_connection_dropped").
+api_none(python, "urllib3/connectionpool.BaseHTTPConnection", "close").
+api_none(python, "urllib3/connectionpool.BaseHTTPConnection", "connect").
+api_none(python, "urllib3/connectionpool.BaseHTTPConnection", "getresponse").
+api_none(python, "urllib3/connectionpool.BaseHTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/connectionpool.BaseHTTPConnection", "is_closed").
+api_none(python, "urllib3/connectionpool.BaseHTTPConnection", "is_connected").
+api_none(python, "urllib3/connectionpool.BaseHTTPConnection", "request").
+api_none(python, "urllib3/connectionpool.BaseHTTPConnection", "set_tunnel").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "close").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "connection").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "data").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "drain_conn").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "getheaders").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "geturl").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "info").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "read").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "read1").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "read_chunked").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "readinto").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "release_conn").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "retries").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "shutdown").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "stream").
+api_none(python, "urllib3/connectionpool.BaseHTTPResponse", "url").
+api_none(python, "urllib3/connectionpool.BaseHTTPSConnection", "close").
+api_none(python, "urllib3/connectionpool.BaseHTTPSConnection", "connect").
+api_none(python, "urllib3/connectionpool.BaseHTTPSConnection", "getresponse").
+api_none(python, "urllib3/connectionpool.BaseHTTPSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/connectionpool.BaseHTTPSConnection", "is_closed").
+api_none(python, "urllib3/connectionpool.BaseHTTPSConnection", "is_connected").
+api_none(python, "urllib3/connectionpool.BaseHTTPSConnection", "request").
+api_none(python, "urllib3/connectionpool.BaseHTTPSConnection", "set_tunnel").
+api_none(python, "urllib3/connectionpool.ConnectionPool", "close").
+api_none(python, "urllib3/connectionpool.HTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/connectionpool.HTTPConnection", "is_closed").
+api_none(python, "urllib3/connectionpool.HTTPConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/connectionpool.HTTPConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/connectionpool.HTTPHeaderDict", "discard").
+api_none(python, "urllib3/connectionpool.HTTPHeaderDict", "items").
+api_none(python, "urllib3/connectionpool.HTTPSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/connectionpool.HTTPSConnection", "is_closed").
+api_none(python, "urllib3/connectionpool.HTTPSConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/connectionpool.HTTPSConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/connectionpool.RequestMethods", "urlopen").
+api_none(python, "urllib3/connectionpool.Retry", "is_exhausted").
+api_none(python, "urllib3/connectionpool.Retry", "is_retry").
+api_none(python, "urllib3/connectionpool.Timeout", "clone").
+api_none(python, "urllib3/connectionpool.Timeout", "connect_timeout").
+api_none(python, "urllib3/connectionpool.Timeout", "from_float").
+api_none(python, "urllib3/connectionpool.Url", "auth_decoded_joined").
+api_none(python, "urllib3/connectionpool.Url", "authority").
+api_none(python, "urllib3/connectionpool.Url", "hostname").
+api_none(python, "urllib3/connectionpool.Url", "netloc").
+api_none(python, "urllib3/connectionpool.Url", "request_uri").
+api_none(python, "urllib3/connectionpool.Url", "url").
+api_none(python, "urllib3/contrib/emscripten", "EmscriptenHTTPConnection").
+api_none(python, "urllib3/contrib/emscripten", "inject_into_urllib3").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPConnection", "close").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPConnection", "connect").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPConnection", "is_closed").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPConnection", "is_connected").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPConnection", "set_tunnel").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPSConnection", "close").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPSConnection", "connect").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPSConnection", "is_closed").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPSConnection", "is_connected").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPSConnection", "set_cert").
+api_none(python, "urllib3/contrib/emscripten.EmscriptenHTTPSConnection", "set_tunnel").
+api_none(python, "urllib3/contrib/emscripten/connection", "EmscriptenHTTPConnection").
+api_none(python, "urllib3/contrib/emscripten/connection", "EmscriptenRequest").
+api_none(python, "urllib3/contrib/emscripten/connection", "EmscriptenResponse").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPConnection", "close").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPConnection", "connect").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPConnection", "is_closed").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPConnection", "is_connected").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPConnection", "set_tunnel").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPSConnection", "close").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPSConnection", "connect").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPSConnection", "is_closed").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPSConnection", "is_connected").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPSConnection", "set_cert").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHTTPSConnection", "set_tunnel").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHttpResponseWrapper", "connection").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHttpResponseWrapper", "retries").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenHttpResponseWrapper", "url").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenRequest", "set_body").
+api_none(python, "urllib3/contrib/emscripten/connection.EmscriptenRequest", "set_header").
+api_none(python, "urllib3/contrib/emscripten/fetch", "EmscriptenRequest").
+api_none(python, "urllib3/contrib/emscripten/fetch", "EmscriptenResponse").
+api_none(python, "urllib3/contrib/emscripten/fetch", "is_cross_origin_isolated").
+api_none(python, "urllib3/contrib/emscripten/fetch", "is_in_browser_main_thread").
+api_none(python, "urllib3/contrib/emscripten/fetch", "is_in_node").
+api_none(python, "urllib3/contrib/emscripten/fetch", "is_worker_available").
+api_none(python, "urllib3/contrib/emscripten/fetch", "streaming_ready").
+api_none(python, "urllib3/contrib/emscripten/fetch", "wait_for_streaming_ready").
+api_none(python, "urllib3/contrib/emscripten/fetch.EmscriptenRequest", "set_body").
+api_none(python, "urllib3/contrib/emscripten/fetch.EmscriptenRequest", "set_header").
+api_none(python, "urllib3/contrib/emscripten/request", "EmscriptenRequest").
+api_none(python, "urllib3/contrib/emscripten/request.EmscriptenRequest", "set_body").
+api_none(python, "urllib3/contrib/emscripten/request.EmscriptenRequest", "set_header").
+api_none(python, "urllib3/contrib/emscripten/response", "EmscriptenRequest").
+api_none(python, "urllib3/contrib/emscripten/response", "EmscriptenResponse").
+api_none(python, "urllib3/contrib/emscripten/response.EmscriptenHttpResponseWrapper", "connection").
+api_none(python, "urllib3/contrib/emscripten/response.EmscriptenHttpResponseWrapper", "retries").
+api_none(python, "urllib3/contrib/emscripten/response.EmscriptenHttpResponseWrapper", "url").
+api_none(python, "urllib3/contrib/emscripten/response.EmscriptenRequest", "set_body").
+api_none(python, "urllib3/contrib/emscripten/response.EmscriptenRequest", "set_header").
+api_none(python, "urllib3/contrib/pyopenssl", "UnsupportedExtension").
+api_none(python, "urllib3/contrib/pyopenssl", "WrappedSocket").
+api_none(python, "urllib3/contrib/pyopenssl", "extract_from_urllib3").
+api_none(python, "urllib3/contrib/socks", "ConnectTimeoutError").
+api_none(python, "urllib3/contrib/socks", "DependencyWarning").
+api_none(python, "urllib3/contrib/socks.HTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/contrib/socks.HTTPConnection", "is_closed").
+api_none(python, "urllib3/contrib/socks.HTTPConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/contrib/socks.HTTPConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/contrib/socks.HTTPSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/contrib/socks.HTTPSConnection", "is_closed").
+api_none(python, "urllib3/contrib/socks.HTTPSConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/contrib/socks.HTTPSConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/contrib/socks.SOCKSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/contrib/socks.SOCKSConnection", "is_closed").
+api_none(python, "urllib3/contrib/socks.SOCKSConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/contrib/socks.SOCKSConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/contrib/socks.SOCKSHTTPSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/contrib/socks.SOCKSHTTPSConnection", "is_closed").
+api_none(python, "urllib3/contrib/socks.SOCKSHTTPSConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/contrib/socks.SOCKSHTTPSConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/exceptions", "BodyNotHttplibCompatible").
+api_none(python, "urllib3/exceptions", "ConnectTimeoutError").
+api_none(python, "urllib3/exceptions", "DecodeError").
+api_none(python, "urllib3/exceptions", "DependencyWarning").
+api_none(python, "urllib3/exceptions", "HTTPError").
+api_none(python, "urllib3/exceptions", "HTTPWarning").
+api_none(python, "urllib3/exceptions", "IncompleteRead").
+api_none(python, "urllib3/exceptions", "InsecurePlatformWarning").
+api_none(python, "urllib3/exceptions", "InsecureRequestWarning").
+api_none(python, "urllib3/exceptions", "InvalidChunkLength").
+api_none(python, "urllib3/exceptions", "InvalidHeader").
+api_none(python, "urllib3/exceptions", "LocationValueError").
+api_none(python, "urllib3/exceptions", "NotOpenSSLWarning").
+api_none(python, "urllib3/exceptions", "ProtocolError").
+api_none(python, "urllib3/exceptions", "ProxySchemeUnsupported").
+api_none(python, "urllib3/exceptions", "ResponseError").
+api_none(python, "urllib3/exceptions", "ResponseNotChunked").
+api_none(python, "urllib3/exceptions", "SSLError").
+api_none(python, "urllib3/exceptions", "SecurityWarning").
+api_none(python, "urllib3/exceptions", "SystemTimeWarning").
+api_none(python, "urllib3/exceptions", "TimeoutError").
+api_none(python, "urllib3/exceptions", "TimeoutStateError").
+api_none(python, "urllib3/exceptions", "UnrewindableBodyError").
+api_none(python, "urllib3/exceptions.ConnectionPool", "close").
+api_none(python, "urllib3/exceptions.HTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/exceptions.HTTPConnection", "is_closed").
+api_none(python, "urllib3/exceptions.HTTPConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/exceptions.HTTPConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/exceptions.HTTPResponse", "connection").
+api_none(python, "urllib3/exceptions.HTTPResponse", "getheaders").
+api_none(python, "urllib3/exceptions.HTTPResponse", "geturl").
+api_none(python, "urllib3/exceptions.HTTPResponse", "info").
+api_none(python, "urllib3/exceptions.HTTPResponse", "readable").
+api_none(python, "urllib3/exceptions.HTTPResponse", "readinto").
+api_none(python, "urllib3/exceptions.HTTPResponse", "retries").
+api_none(python, "urllib3/exceptions.HTTPResponse", "supports_chunked_reads").
+api_none(python, "urllib3/exceptions.HTTPResponse", "tell").
+api_none(python, "urllib3/exceptions.HTTPResponse", "url").
+api_none(python, "urllib3/exceptions.Retry", "is_exhausted").
+api_none(python, "urllib3/exceptions.Retry", "is_retry").
+api_none(python, "urllib3/fields", "guess_content_type").
+api_none(python, "urllib3/http2", "extract_from_urllib3").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "close").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "connection").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "data").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "drain_conn").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "getheaders").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "geturl").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "info").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "read").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "read1").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "read_chunked").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "readinto").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "release_conn").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "retries").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "shutdown").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "stream").
+api_none(python, "urllib3/http2/connection.BaseHTTPResponse", "url").
+api_none(python, "urllib3/http2/connection.HTTP2Connection", "has_connected_to_proxy").
+api_none(python, "urllib3/http2/connection.HTTP2Connection", "is_closed").
+api_none(python, "urllib3/http2/connection.HTTP2Connection", "proxy_is_forwarding").
+api_none(python, "urllib3/http2/connection.HTTP2Connection", "proxy_is_tunneling").
+api_none(python, "urllib3/http2/connection.HTTP2Connection", "set_tunnel").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "close").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "connection").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "data").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "drain_conn").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "get_redirect_location").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "getheaders").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "geturl").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "info").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "read").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "read1").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "read_chunked").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "readinto").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "release_conn").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "retries").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "shutdown").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "stream").
+api_none(python, "urllib3/http2/connection.HTTP2Response", "url").
+api_none(python, "urllib3/http2/connection.HTTPHeaderDict", "discard").
+api_none(python, "urllib3/http2/connection.HTTPHeaderDict", "items").
+api_none(python, "urllib3/http2/connection.HTTPSConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/http2/connection.HTTPSConnection", "is_closed").
+api_none(python, "urllib3/http2/connection.HTTPSConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/http2/connection.HTTPSConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/poolmanager", "LocationValueError").
+api_none(python, "urllib3/poolmanager", "PoolKey").
+api_none(python, "urllib3/poolmanager", "ProxyConfig").
+api_none(python, "urllib3/poolmanager", "RecentlyUsedContainer").
+api_none(python, "urllib3/poolmanager", "RequestMethods").
+api_none(python, "urllib3/poolmanager", "Timeout").
+api_none(python, "urllib3/poolmanager", "Url").
+api_none(python, "urllib3/poolmanager", "connection_requires_http_tunnel").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "close").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "connection").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "data").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "drain_conn").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "getheaders").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "geturl").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "info").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "read").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "read1").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "read_chunked").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "readinto").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "release_conn").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "retries").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "shutdown").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "stream").
+api_none(python, "urllib3/poolmanager.BaseHTTPResponse", "url").
+api_none(python, "urllib3/poolmanager.HTTPHeaderDict", "discard").
+api_none(python, "urllib3/poolmanager.HTTPHeaderDict", "items").
+api_none(python, "urllib3/poolmanager.RecentlyUsedContainer", "clear").
+api_none(python, "urllib3/poolmanager.RecentlyUsedContainer", "keys").
+api_none(python, "urllib3/poolmanager.RequestMethods", "urlopen").
+api_none(python, "urllib3/poolmanager.Retry", "is_exhausted").
+api_none(python, "urllib3/poolmanager.Retry", "is_retry").
+api_none(python, "urllib3/poolmanager.Timeout", "clone").
+api_none(python, "urllib3/poolmanager.Timeout", "connect_timeout").
+api_none(python, "urllib3/poolmanager.Timeout", "from_float").
+api_none(python, "urllib3/poolmanager.Url", "auth_decoded_joined").
+api_none(python, "urllib3/poolmanager.Url", "authority").
+api_none(python, "urllib3/poolmanager.Url", "hostname").
+api_none(python, "urllib3/poolmanager.Url", "netloc").
+api_none(python, "urllib3/poolmanager.Url", "request_uri").
+api_none(python, "urllib3/poolmanager.Url", "url").
+api_none(python, "urllib3/response", "BaseHTTPConnection").
+api_none(python, "urllib3/response", "BaseSSLError").
+api_none(python, "urllib3/response", "BodyNotHttplibCompatible").
+api_none(python, "urllib3/response", "BytesQueueBuffer").
+api_none(python, "urllib3/response", "ContentDecoder").
+api_none(python, "urllib3/response", "DecodeError").
+api_none(python, "urllib3/response", "DeflateDecoder").
+api_none(python, "urllib3/response", "DependencyWarning").
+api_none(python, "urllib3/response", "GzipDecoder").
+api_none(python, "urllib3/response", "GzipDecoderState").
+api_none(python, "urllib3/response", "HTTPError").
+api_none(python, "urllib3/response", "IncompleteRead").
+api_none(python, "urllib3/response", "InvalidChunkLength").
+api_none(python, "urllib3/response", "InvalidHeader").
+api_none(python, "urllib3/response", "ProtocolError").
+api_none(python, "urllib3/response", "ResponseNotChunked").
+api_none(python, "urllib3/response", "SSLError").
+api_none(python, "urllib3/response.BaseHTTPConnection", "close").
+api_none(python, "urllib3/response.BaseHTTPConnection", "connect").
+api_none(python, "urllib3/response.BaseHTTPConnection", "getresponse").
+api_none(python, "urllib3/response.BaseHTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/response.BaseHTTPConnection", "is_closed").
+api_none(python, "urllib3/response.BaseHTTPConnection", "is_connected").
+api_none(python, "urllib3/response.BaseHTTPConnection", "request").
+api_none(python, "urllib3/response.BaseHTTPConnection", "set_tunnel").
+api_none(python, "urllib3/response.BaseHTTPResponse", "close").
+api_none(python, "urllib3/response.BaseHTTPResponse", "connection").
+api_none(python, "urllib3/response.BaseHTTPResponse", "data").
+api_none(python, "urllib3/response.BaseHTTPResponse", "drain_conn").
+api_none(python, "urllib3/response.BaseHTTPResponse", "getheaders").
+api_none(python, "urllib3/response.BaseHTTPResponse", "geturl").
+api_none(python, "urllib3/response.BaseHTTPResponse", "info").
+api_none(python, "urllib3/response.BaseHTTPResponse", "read").
+api_none(python, "urllib3/response.BaseHTTPResponse", "read1").
+api_none(python, "urllib3/response.BaseHTTPResponse", "read_chunked").
+api_none(python, "urllib3/response.BaseHTTPResponse", "readinto").
+api_none(python, "urllib3/response.BaseHTTPResponse", "release_conn").
+api_none(python, "urllib3/response.BaseHTTPResponse", "retries").
+api_none(python, "urllib3/response.BaseHTTPResponse", "shutdown").
+api_none(python, "urllib3/response.BaseHTTPResponse", "stream").
+api_none(python, "urllib3/response.BaseHTTPResponse", "url").
+api_none(python, "urllib3/response.BytesQueueBuffer", "put").
+api_none(python, "urllib3/response.ContentDecoder", "decompress").
+api_none(python, "urllib3/response.ContentDecoder", "flush").
+api_none(python, "urllib3/response.ContentDecoder", "has_unconsumed_tail").
+api_none(python, "urllib3/response.DeflateDecoder", "has_unconsumed_tail").
+api_none(python, "urllib3/response.GzipDecoder", "has_unconsumed_tail").
+api_none(python, "urllib3/response.HTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/response.HTTPConnection", "is_closed").
+api_none(python, "urllib3/response.HTTPConnection", "proxy_is_forwarding").
+api_none(python, "urllib3/response.HTTPConnection", "proxy_is_tunneling").
+api_none(python, "urllib3/response.HTTPHeaderDict", "discard").
+api_none(python, "urllib3/response.HTTPHeaderDict", "items").
+api_none(python, "urllib3/response.HTTPResponse", "connection").
+api_none(python, "urllib3/response.HTTPResponse", "getheaders").
+api_none(python, "urllib3/response.HTTPResponse", "geturl").
+api_none(python, "urllib3/response.HTTPResponse", "info").
+api_none(python, "urllib3/response.HTTPResponse", "readable").
+api_none(python, "urllib3/response.HTTPResponse", "readinto").
+api_none(python, "urllib3/response.HTTPResponse", "retries").
+api_none(python, "urllib3/response.HTTPResponse", "supports_chunked_reads").
+api_none(python, "urllib3/response.HTTPResponse", "tell").
+api_none(python, "urllib3/response.HTTPResponse", "url").
+api_none(python, "urllib3/response.MultiDecoder", "has_unconsumed_tail").
+api_none(python, "urllib3/response.Retry", "is_exhausted").
+api_none(python, "urllib3/response.Retry", "is_retry").
+api_none(python, "urllib3/response.ZstdDecoder", "flush").
+api_none(python, "urllib3/response.ZstdDecoder", "has_unconsumed_tail").
+api_none(python, "urllib3/util", "Timeout").
+api_none(python, "urllib3/util", "Url").
+api_none(python, "urllib3/util", "is_connection_dropped").
+api_none(python, "urllib3/util", "resolve_cert_reqs").
+api_none(python, "urllib3/util", "resolve_ssl_version").
+api_none(python, "urllib3/util.Retry", "is_exhausted").
+api_none(python, "urllib3/util.Retry", "is_retry").
+api_none(python, "urllib3/util.Timeout", "clone").
+api_none(python, "urllib3/util.Timeout", "connect_timeout").
+api_none(python, "urllib3/util.Timeout", "from_float").
+api_none(python, "urllib3/util.Url", "auth_decoded_joined").
+api_none(python, "urllib3/util.Url", "authority").
+api_none(python, "urllib3/util.Url", "hostname").
+api_none(python, "urllib3/util.Url", "netloc").
+api_none(python, "urllib3/util.Url", "request_uri").
+api_none(python, "urllib3/util.Url", "url").
+api_none(python, "urllib3/util/connection", "BaseHTTPConnection").
+api_none(python, "urllib3/util/connection", "allowed_gai_family").
+api_none(python, "urllib3/util/connection", "is_connection_dropped").
+api_none(python, "urllib3/util/connection.BaseHTTPConnection", "close").
+api_none(python, "urllib3/util/connection.BaseHTTPConnection", "connect").
+api_none(python, "urllib3/util/connection.BaseHTTPConnection", "getresponse").
+api_none(python, "urllib3/util/connection.BaseHTTPConnection", "has_connected_to_proxy").
+api_none(python, "urllib3/util/connection.BaseHTTPConnection", "is_closed").
+api_none(python, "urllib3/util/connection.BaseHTTPConnection", "is_connected").
+api_none(python, "urllib3/util/connection.BaseHTTPConnection", "request").
+api_none(python, "urllib3/util/connection.BaseHTTPConnection", "set_tunnel").
+api_none(python, "urllib3/util/proxy", "ProxyConfig").
+api_none(python, "urllib3/util/proxy", "Url").
+api_none(python, "urllib3/util/proxy", "connection_requires_http_tunnel").
+api_none(python, "urllib3/util/proxy.Url", "auth_decoded_joined").
+api_none(python, "urllib3/util/proxy.Url", "authority").
+api_none(python, "urllib3/util/proxy.Url", "hostname").
+api_none(python, "urllib3/util/proxy.Url", "netloc").
+api_none(python, "urllib3/util/proxy.Url", "request_uri").
+api_none(python, "urllib3/util/proxy.Url", "url").
+api_none(python, "urllib3/util/request", "ChunksAndContentLength").
+api_none(python, "urllib3/util/request", "UnrewindableBodyError").
+api_none(python, "urllib3/util/retry", "ConnectTimeoutError").
+api_none(python, "urllib3/util/retry", "InvalidHeader").
+api_none(python, "urllib3/util/retry", "ProtocolError").
+api_none(python, "urllib3/util/retry", "RequestHistory").
+api_none(python, "urllib3/util/retry", "ResponseError").
+api_none(python, "urllib3/util/retry", "reraise").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "close").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "connection").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "data").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "drain_conn").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "getheaders").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "geturl").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "info").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "read").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "read1").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "read_chunked").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "readinto").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "release_conn").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "retries").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "shutdown").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "stream").
+api_none(python, "urllib3/util/retry.BaseHTTPResponse", "url").
+api_none(python, "urllib3/util/retry.ConnectionPool", "close").
+api_none(python, "urllib3/util/retry.Retry", "is_exhausted").
+api_none(python, "urllib3/util/retry.Retry", "is_retry").
+api_none(python, "urllib3/util/ssl_", "ProxySchemeUnsupported").
+api_none(python, "urllib3/util/ssl_", "SSLError").
+api_none(python, "urllib3/util/ssl_", "resolve_cert_reqs").
+api_none(python, "urllib3/util/ssl_", "resolve_ssl_version").
+api_none(python, "urllib3/util/ssl_match_hostname", "CertificateError").
+api_none(python, "urllib3/util/ssltransport", "ProxySchemeUnsupported").
+api_none(python, "urllib3/util/timeout", "Timeout").
+api_none(python, "urllib3/util/timeout", "TimeoutStateError").
+api_none(python, "urllib3/util/timeout.Timeout", "clone").
+api_none(python, "urllib3/util/timeout.Timeout", "connect_timeout").
+api_none(python, "urllib3/util/timeout.Timeout", "from_float").
+api_none(python, "urllib3/util/url", "Url").
+api_none(python, "urllib3/util/url.Url", "auth_decoded_joined").
+api_none(python, "urllib3/util/url.Url", "authority").
+api_none(python, "urllib3/util/url.Url", "hostname").
+api_none(python, "urllib3/util/url.Url", "netloc").
+api_none(python, "urllib3/util/url.Url", "request_uri").
+api_none(python, "urllib3/util/url.Url", "url").
+api_none(python, "urllib3/util/util", "reraise").

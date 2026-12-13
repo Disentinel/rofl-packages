@@ -1,0 +1,13 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "httpx", "0.29.0", 2, 20261213).
+advisory(pypi, "httpx", "GHSA-h8pj-cxx2-jfg2", critical, "Improper Input Validation in httpx").
+advisory_alias("GHSA-h8pj-cxx2-jfg2", "CVE-2021-41945").
+advisory_alias("GHSA-h8pj-cxx2-jfg2", "PYSEC-2022-183").
+advisory_range("GHSA-h8pj-cxx2-jfg2", "httpx", "0", "0.23.0").
+advisory(pypi, "httpx", "PYSEC-2022-183", unrated, "Encode OSS httpx <=1.0.0.beta0 is affected by improper input validation in `httpx.URL`, `httpx.Client` and some functions using `httpx.URL.copy_with`.").
+advisory_alias("PYSEC-2022-183", "CVE-2021-41945").
+advisory_alias("PYSEC-2022-183", "GHSA-h8pj-cxx2-jfg2").
+advisory_range("PYSEC-2022-183", "httpx", "0", "0.20.0").

@@ -1,0 +1,483 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of markdown-it-py 4.3.0 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "markdown_it/cli/parse", "print_heading", stdout).
+api_effect(python, "markdown_it/helpers/parse_link_label.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/main.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/parser_block.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/parser_core.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/parser_inline.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/ruler.StateBase", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/blockquote.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/code.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/fence.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/heading.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/hr.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/html_block.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/lheading.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/list.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/paragraph.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/reference.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/state_block.StateBase", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/state_block.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_block/table.StateBlock", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/block.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/inline.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/linkify.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/normalize.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/replacements.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/smartquotes.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/state_core.StateBase", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/state_core.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_core/text_join.StateCore", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/autolink.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/backticks.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/balance_pairs.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/emphasis.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/entity.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/escape.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/fragments_join.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/html_inline.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/image.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/link.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/linkify.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/newline.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/state_inline.StateBase", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/state_inline.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/strikethrough.StateInline", "srcCharCode", stderr).
+api_effect(python, "markdown_it/rules_inline/text.StateInline", "srcCharCode", stderr).
+api_none(python, "markdown_it.MarkdownIt", "set").
+api_none(python, "markdown_it/cli/parse.MarkdownIt", "set").
+api_none(python, "markdown_it/common/utils", "arrayReplaceAt").
+api_none(python, "markdown_it/common/utils", "charCodeAt").
+api_none(python, "markdown_it/common/utils", "charStrAt").
+api_none(python, "markdown_it/common/utils", "escapeHtml").
+api_none(python, "markdown_it/common/utils", "escapeRE").
+api_none(python, "markdown_it/common/utils", "fromCodePoint").
+api_none(python, "markdown_it/common/utils", "isLinkClose").
+api_none(python, "markdown_it/common/utils", "isLinkOpen").
+api_none(python, "markdown_it/common/utils", "isMdAsciiPunct").
+api_none(python, "markdown_it/common/utils", "isPunctChar").
+api_none(python, "markdown_it/common/utils", "isSpace").
+api_none(python, "markdown_it/common/utils", "isStrSpace").
+api_none(python, "markdown_it/common/utils", "isValidEntityCode").
+api_none(python, "markdown_it/common/utils", "isWhiteSpace").
+api_none(python, "markdown_it/common/utils", "mdTrim").
+api_none(python, "markdown_it/common/utils", "stripEscape").
+api_none(python, "markdown_it/common/utils", "unescapeAll").
+api_none(python, "markdown_it/helpers", "parseLinkDestination").
+api_none(python, "markdown_it/helpers", "parseLinkTitle").
+api_none(python, "markdown_it/helpers/parse_link_destination", "charCodeAt").
+api_none(python, "markdown_it/helpers/parse_link_destination", "parseLinkDestination").
+api_none(python, "markdown_it/helpers/parse_link_destination", "unescapeAll").
+api_none(python, "markdown_it/helpers/parse_link_label", "StateInline").
+api_none(python, "markdown_it/helpers/parse_link_label.StateInline", "scanDelims").
+api_none(python, "markdown_it/helpers/parse_link_title", "charCodeAt").
+api_none(python, "markdown_it/helpers/parse_link_title", "parseLinkTitle").
+api_none(python, "markdown_it/helpers/parse_link_title", "unescapeAll").
+api_none(python, "markdown_it/main", "OptionsDict").
+api_none(python, "markdown_it/main", "OptionsType").
+api_none(python, "markdown_it/main", "PresetType").
+api_none(python, "markdown_it/main", "RendererProtocol").
+api_none(python, "markdown_it/main", "StateCore").
+api_none(python, "markdown_it/main", "Token").
+api_none(python, "markdown_it/main.MarkdownIt", "set").
+api_none(python, "markdown_it/main.OptionsDict", "breaks").
+api_none(python, "markdown_it/main.OptionsDict", "highlight").
+api_none(python, "markdown_it/main.OptionsDict", "html").
+api_none(python, "markdown_it/main.OptionsDict", "langPrefix").
+api_none(python, "markdown_it/main.OptionsDict", "linkify").
+api_none(python, "markdown_it/main.OptionsDict", "maxNesting").
+api_none(python, "markdown_it/main.OptionsDict", "quotes").
+api_none(python, "markdown_it/main.OptionsDict", "typographer").
+api_none(python, "markdown_it/main.OptionsDict", "xhtmlOut").
+api_none(python, "markdown_it/main.RendererHTML", "hardbreak").
+api_none(python, "markdown_it/main.RendererHTML", "html_block").
+api_none(python, "markdown_it/main.RendererHTML", "html_inline").
+api_none(python, "markdown_it/main.RendererHTML", "softbreak").
+api_none(python, "markdown_it/main.RendererHTML", "text").
+api_none(python, "markdown_it/main.RendererProtocol", "render").
+api_none(python, "markdown_it/main.Token", "attrJoin").
+api_none(python, "markdown_it/main.Token", "attrPush").
+api_none(python, "markdown_it/main.Token", "attrSet").
+api_none(python, "markdown_it/main.Token", "copy").
+api_none(python, "markdown_it/parser_block", "Ruler").
+api_none(python, "markdown_it/parser_block", "Token").
+api_none(python, "markdown_it/parser_block.MarkdownIt", "set").
+api_none(python, "markdown_it/parser_block.Ruler", "get_active_rules").
+api_none(python, "markdown_it/parser_block.Ruler", "get_all_rules").
+api_none(python, "markdown_it/parser_block.StateBlock", "isEmpty").
+api_none(python, "markdown_it/parser_block.StateBlock", "is_code_block").
+api_none(python, "markdown_it/parser_block.StateBlock", "skipChars").
+api_none(python, "markdown_it/parser_block.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/parser_block.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/parser_block.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/parser_block.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/parser_block.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/parser_block.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/parser_block.Token", "attrJoin").
+api_none(python, "markdown_it/parser_block.Token", "attrPush").
+api_none(python, "markdown_it/parser_block.Token", "attrSet").
+api_none(python, "markdown_it/parser_block.Token", "copy").
+api_none(python, "markdown_it/parser_core", "Ruler").
+api_none(python, "markdown_it/parser_core", "StateCore").
+api_none(python, "markdown_it/parser_core", "normalize").
+api_none(python, "markdown_it/parser_core", "replace").
+api_none(python, "markdown_it/parser_core.Ruler", "get_active_rules").
+api_none(python, "markdown_it/parser_core.Ruler", "get_all_rules").
+api_none(python, "markdown_it/parser_inline", "Ruler").
+api_none(python, "markdown_it/parser_inline", "StateInline").
+api_none(python, "markdown_it/parser_inline", "Token").
+api_none(python, "markdown_it/parser_inline.MarkdownIt", "set").
+api_none(python, "markdown_it/parser_inline.Ruler", "get_active_rules").
+api_none(python, "markdown_it/parser_inline.Ruler", "get_all_rules").
+api_none(python, "markdown_it/parser_inline.StateInline", "scanDelims").
+api_none(python, "markdown_it/parser_inline.Token", "attrJoin").
+api_none(python, "markdown_it/parser_inline.Token", "attrPush").
+api_none(python, "markdown_it/parser_inline.Token", "attrSet").
+api_none(python, "markdown_it/parser_inline.Token", "copy").
+api_none(python, "markdown_it/presets", "PresetType").
+api_none(python, "markdown_it/presets", "gfm_like").
+api_none(python, "markdown_it/presets", "gfm_like2").
+api_none(python, "markdown_it/presets/commonmark", "PresetType").
+api_none(python, "markdown_it/presets/commonmark", "make").
+api_none(python, "markdown_it/presets/default", "PresetType").
+api_none(python, "markdown_it/presets/default", "make").
+api_none(python, "markdown_it/presets/zero", "PresetType").
+api_none(python, "markdown_it/presets/zero", "make").
+api_none(python, "markdown_it/renderer", "OptionsDict").
+api_none(python, "markdown_it/renderer", "RendererProtocol").
+api_none(python, "markdown_it/renderer", "Token").
+api_none(python, "markdown_it/renderer", "escapeHtml").
+api_none(python, "markdown_it/renderer", "mdTrim").
+api_none(python, "markdown_it/renderer", "unescapeAll").
+api_none(python, "markdown_it/renderer.OptionsDict", "breaks").
+api_none(python, "markdown_it/renderer.OptionsDict", "highlight").
+api_none(python, "markdown_it/renderer.OptionsDict", "html").
+api_none(python, "markdown_it/renderer.OptionsDict", "langPrefix").
+api_none(python, "markdown_it/renderer.OptionsDict", "linkify").
+api_none(python, "markdown_it/renderer.OptionsDict", "maxNesting").
+api_none(python, "markdown_it/renderer.OptionsDict", "quotes").
+api_none(python, "markdown_it/renderer.OptionsDict", "typographer").
+api_none(python, "markdown_it/renderer.OptionsDict", "xhtmlOut").
+api_none(python, "markdown_it/renderer.RendererHTML", "hardbreak").
+api_none(python, "markdown_it/renderer.RendererHTML", "html_block").
+api_none(python, "markdown_it/renderer.RendererHTML", "html_inline").
+api_none(python, "markdown_it/renderer.RendererHTML", "softbreak").
+api_none(python, "markdown_it/renderer.RendererHTML", "text").
+api_none(python, "markdown_it/renderer.RendererProtocol", "render").
+api_none(python, "markdown_it/renderer.Token", "attrJoin").
+api_none(python, "markdown_it/renderer.Token", "attrPush").
+api_none(python, "markdown_it/renderer.Token", "attrSet").
+api_none(python, "markdown_it/renderer.Token", "copy").
+api_none(python, "markdown_it/ruler", "Rule").
+api_none(python, "markdown_it/ruler", "RuleOptionsType").
+api_none(python, "markdown_it/ruler", "Ruler").
+api_none(python, "markdown_it/ruler", "StateBase").
+api_none(python, "markdown_it/ruler.MarkdownIt", "set").
+api_none(python, "markdown_it/ruler.Ruler", "get_active_rules").
+api_none(python, "markdown_it/ruler.Ruler", "get_all_rules").
+api_none(python, "markdown_it/rules_block", "make_fence_rule").
+api_none(python, "markdown_it/rules_block.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/blockquote", "isStrSpace").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/blockquote.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/code.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/fence", "make_fence_rule").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/fence.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/heading", "isStrSpace").
+api_none(python, "markdown_it/rules_block/heading", "mdTrim").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/heading.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/hr", "isStrSpace").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/hr.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/html_block.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/lheading", "mdTrim").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/lheading.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/list", "isStrSpace").
+api_none(python, "markdown_it/rules_block/list", "markTightParagraphs").
+api_none(python, "markdown_it/rules_block/list", "skipBulletListMarker").
+api_none(python, "markdown_it/rules_block/list", "skipOrderedListMarker").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/list.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/paragraph", "mdTrim").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/paragraph.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/reference", "charCodeAt").
+api_none(python, "markdown_it/rules_block/reference", "isSpace").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/reference.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/state_block", "StateBase").
+api_none(python, "markdown_it/rules_block/state_block", "Token").
+api_none(python, "markdown_it/rules_block/state_block", "isStrSpace").
+api_none(python, "markdown_it/rules_block/state_block.MarkdownIt", "set").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/state_block.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_block/state_block.Token", "attrJoin").
+api_none(python, "markdown_it/rules_block/state_block.Token", "attrPush").
+api_none(python, "markdown_it/rules_block/state_block.Token", "attrSet").
+api_none(python, "markdown_it/rules_block/state_block.Token", "copy").
+api_none(python, "markdown_it/rules_block/table", "charStrAt").
+api_none(python, "markdown_it/rules_block/table", "getLine").
+api_none(python, "markdown_it/rules_block/table", "isStrSpace").
+api_none(python, "markdown_it/rules_block/table", "mdTrim").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "isEmpty").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "is_code_block").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "skipChars").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "skipCharsBack").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "skipCharsStr").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "skipCharsStrBack").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "skipEmptyLines").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "skipSpaces").
+api_none(python, "markdown_it/rules_block/table.StateBlock", "skipSpacesBack").
+api_none(python, "markdown_it/rules_core", "StateCore").
+api_none(python, "markdown_it/rules_core", "normalize").
+api_none(python, "markdown_it/rules_core", "replace").
+api_none(python, "markdown_it/rules_core/block", "StateCore").
+api_none(python, "markdown_it/rules_core/block", "Token").
+api_none(python, "markdown_it/rules_core/block.Token", "attrJoin").
+api_none(python, "markdown_it/rules_core/block.Token", "attrPush").
+api_none(python, "markdown_it/rules_core/block.Token", "attrSet").
+api_none(python, "markdown_it/rules_core/block.Token", "copy").
+api_none(python, "markdown_it/rules_core/inline", "StateCore").
+api_none(python, "markdown_it/rules_core/linkify", "StateCore").
+api_none(python, "markdown_it/rules_core/linkify", "Token").
+api_none(python, "markdown_it/rules_core/linkify", "arrayReplaceAt").
+api_none(python, "markdown_it/rules_core/linkify", "isLinkClose").
+api_none(python, "markdown_it/rules_core/linkify", "isLinkOpen").
+api_none(python, "markdown_it/rules_core/linkify.Token", "attrJoin").
+api_none(python, "markdown_it/rules_core/linkify.Token", "attrPush").
+api_none(python, "markdown_it/rules_core/linkify.Token", "attrSet").
+api_none(python, "markdown_it/rules_core/linkify.Token", "copy").
+api_none(python, "markdown_it/rules_core/normalize", "StateCore").
+api_none(python, "markdown_it/rules_core/normalize", "normalize").
+api_none(python, "markdown_it/rules_core/replacements", "StateCore").
+api_none(python, "markdown_it/rules_core/replacements", "Token").
+api_none(python, "markdown_it/rules_core/replacements", "replace").
+api_none(python, "markdown_it/rules_core/replacements", "replace_rare").
+api_none(python, "markdown_it/rules_core/replacements", "replace_scoped").
+api_none(python, "markdown_it/rules_core/replacements.Token", "attrJoin").
+api_none(python, "markdown_it/rules_core/replacements.Token", "attrPush").
+api_none(python, "markdown_it/rules_core/replacements.Token", "attrSet").
+api_none(python, "markdown_it/rules_core/replacements.Token", "copy").
+api_none(python, "markdown_it/rules_core/smartquotes", "StateCore").
+api_none(python, "markdown_it/rules_core/smartquotes", "Token").
+api_none(python, "markdown_it/rules_core/smartquotes", "charCodeAt").
+api_none(python, "markdown_it/rules_core/smartquotes", "isMdAsciiPunct").
+api_none(python, "markdown_it/rules_core/smartquotes", "isPunctChar").
+api_none(python, "markdown_it/rules_core/smartquotes", "isWhiteSpace").
+api_none(python, "markdown_it/rules_core/smartquotes", "replaceAt").
+api_none(python, "markdown_it/rules_core/smartquotes.Token", "attrJoin").
+api_none(python, "markdown_it/rules_core/smartquotes.Token", "attrPush").
+api_none(python, "markdown_it/rules_core/smartquotes.Token", "attrSet").
+api_none(python, "markdown_it/rules_core/smartquotes.Token", "copy").
+api_none(python, "markdown_it/rules_core/state_core", "StateBase").
+api_none(python, "markdown_it/rules_core/state_core", "StateCore").
+api_none(python, "markdown_it/rules_core/state_core", "Token").
+api_none(python, "markdown_it/rules_core/state_core.MarkdownIt", "set").
+api_none(python, "markdown_it/rules_core/state_core.Token", "attrJoin").
+api_none(python, "markdown_it/rules_core/state_core.Token", "attrPush").
+api_none(python, "markdown_it/rules_core/state_core.Token", "attrSet").
+api_none(python, "markdown_it/rules_core/state_core.Token", "copy").
+api_none(python, "markdown_it/rules_core/text_join", "StateCore").
+api_none(python, "markdown_it/rules_core/text_join", "Token").
+api_none(python, "markdown_it/rules_core/text_join.Token", "attrJoin").
+api_none(python, "markdown_it/rules_core/text_join.Token", "attrPush").
+api_none(python, "markdown_it/rules_core/text_join.Token", "attrSet").
+api_none(python, "markdown_it/rules_core/text_join.Token", "copy").
+api_none(python, "markdown_it/rules_inline", "StateInline").
+api_none(python, "markdown_it/rules_inline.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/autolink", "StateInline").
+api_none(python, "markdown_it/rules_inline/autolink.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/backticks", "StateInline").
+api_none(python, "markdown_it/rules_inline/backticks.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/balance_pairs", "Delimiter").
+api_none(python, "markdown_it/rules_inline/balance_pairs", "StateInline").
+api_none(python, "markdown_it/rules_inline/balance_pairs.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/emphasis", "Delimiter").
+api_none(python, "markdown_it/rules_inline/emphasis", "StateInline").
+api_none(python, "markdown_it/rules_inline/emphasis", "postProcess").
+api_none(python, "markdown_it/rules_inline/emphasis.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/entity", "StateInline").
+api_none(python, "markdown_it/rules_inline/entity", "fromCodePoint").
+api_none(python, "markdown_it/rules_inline/entity", "isValidEntityCode").
+api_none(python, "markdown_it/rules_inline/entity.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/escape", "StateInline").
+api_none(python, "markdown_it/rules_inline/escape", "isStrSpace").
+api_none(python, "markdown_it/rules_inline/escape.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/fragments_join", "StateInline").
+api_none(python, "markdown_it/rules_inline/fragments_join.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/html_inline", "StateInline").
+api_none(python, "markdown_it/rules_inline/html_inline", "isLetter").
+api_none(python, "markdown_it/rules_inline/html_inline", "isLinkClose").
+api_none(python, "markdown_it/rules_inline/html_inline", "isLinkOpen").
+api_none(python, "markdown_it/rules_inline/html_inline.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/image", "StateInline").
+api_none(python, "markdown_it/rules_inline/image", "Token").
+api_none(python, "markdown_it/rules_inline/image", "isStrSpace").
+api_none(python, "markdown_it/rules_inline/image.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/image.Token", "attrJoin").
+api_none(python, "markdown_it/rules_inline/image.Token", "attrPush").
+api_none(python, "markdown_it/rules_inline/image.Token", "attrSet").
+api_none(python, "markdown_it/rules_inline/image.Token", "copy").
+api_none(python, "markdown_it/rules_inline/link", "StateInline").
+api_none(python, "markdown_it/rules_inline/link", "isStrSpace").
+api_none(python, "markdown_it/rules_inline/link.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/linkify", "StateInline").
+api_none(python, "markdown_it/rules_inline/linkify.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/newline", "StateInline").
+api_none(python, "markdown_it/rules_inline/newline", "charStrAt").
+api_none(python, "markdown_it/rules_inline/newline", "isStrSpace").
+api_none(python, "markdown_it/rules_inline/newline.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/state_inline", "Delimiter").
+api_none(python, "markdown_it/rules_inline/state_inline", "Scanned").
+api_none(python, "markdown_it/rules_inline/state_inline", "StateBase").
+api_none(python, "markdown_it/rules_inline/state_inline", "StateInline").
+api_none(python, "markdown_it/rules_inline/state_inline", "Token").
+api_none(python, "markdown_it/rules_inline/state_inline", "isMdAsciiPunct").
+api_none(python, "markdown_it/rules_inline/state_inline", "isPunctChar").
+api_none(python, "markdown_it/rules_inline/state_inline", "isWhiteSpace").
+api_none(python, "markdown_it/rules_inline/state_inline.MarkdownIt", "set").
+api_none(python, "markdown_it/rules_inline/state_inline.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/state_inline.Token", "attrJoin").
+api_none(python, "markdown_it/rules_inline/state_inline.Token", "attrPush").
+api_none(python, "markdown_it/rules_inline/state_inline.Token", "attrSet").
+api_none(python, "markdown_it/rules_inline/state_inline.Token", "copy").
+api_none(python, "markdown_it/rules_inline/strikethrough", "Delimiter").
+api_none(python, "markdown_it/rules_inline/strikethrough", "StateInline").
+api_none(python, "markdown_it/rules_inline/strikethrough.StateInline", "scanDelims").
+api_none(python, "markdown_it/rules_inline/text", "StateInline").
+api_none(python, "markdown_it/rules_inline/text.StateInline", "scanDelims").
+api_none(python, "markdown_it/token", "Token").
+api_none(python, "markdown_it/token", "convert_attrs").
+api_none(python, "markdown_it/token.Token", "attrJoin").
+api_none(python, "markdown_it/token.Token", "attrPush").
+api_none(python, "markdown_it/token.Token", "attrSet").
+api_none(python, "markdown_it/token.Token", "copy").
+api_none(python, "markdown_it/tree", "Token").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "attrs").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "block").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "children").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "content").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "hidden").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "info").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "is_nested").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "is_root").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "level").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "map").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "markup").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "meta").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "parent").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "siblings").
+api_none(python, "markdown_it/tree.SyntaxTreeNode", "tag").
+api_none(python, "markdown_it/tree.Token", "attrJoin").
+api_none(python, "markdown_it/tree.Token", "attrPush").
+api_none(python, "markdown_it/tree.Token", "attrSet").
+api_none(python, "markdown_it/tree.Token", "copy").
+api_none(python, "markdown_it/utils", "OptionsDict").
+api_none(python, "markdown_it/utils", "OptionsType").
+api_none(python, "markdown_it/utils", "PresetType").
+api_none(python, "markdown_it/utils.OptionsDict", "breaks").
+api_none(python, "markdown_it/utils.OptionsDict", "highlight").
+api_none(python, "markdown_it/utils.OptionsDict", "html").
+api_none(python, "markdown_it/utils.OptionsDict", "langPrefix").
+api_none(python, "markdown_it/utils.OptionsDict", "linkify").
+api_none(python, "markdown_it/utils.OptionsDict", "maxNesting").
+api_none(python, "markdown_it/utils.OptionsDict", "quotes").
+api_none(python, "markdown_it/utils.OptionsDict", "typographer").
+api_none(python, "markdown_it/utils.OptionsDict", "xhtmlOut").

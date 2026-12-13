@@ -1,0 +1,25 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "uvicorn", "0.56.0", 4, 20261213).
+advisory(pypi, "uvicorn", "GHSA-33c7-2mpw-hg34", high, "Log injection in uvicorn").
+advisory_alias("GHSA-33c7-2mpw-hg34", "CVE-2020-7694").
+advisory_alias("GHSA-33c7-2mpw-hg34", "PYSEC-2020-150").
+advisory_alias("GHSA-33c7-2mpw-hg34", "SNYK-PYTHON-UVICORN-575560").
+advisory_range("GHSA-33c7-2mpw-hg34", "uvicorn", "0", "0.11.7").
+advisory(pypi, "uvicorn", "GHSA-f97h-2pfx-f59f", high, "HTTP response splitting in uvicorn").
+advisory_alias("GHSA-f97h-2pfx-f59f", "CVE-2020-7695").
+advisory_alias("GHSA-f97h-2pfx-f59f", "PYSEC-2020-151").
+advisory_alias("GHSA-f97h-2pfx-f59f", "SNYK-PYTHON-UVICORN-570471").
+advisory_range("GHSA-f97h-2pfx-f59f", "uvicorn", "0", "0.11.7").
+advisory(pypi, "uvicorn", "PYSEC-2020-150", unrated, "This affects all versions of package uvicorn. The request logger provided by the package is vulnerable to ASNI escape sequence injection. Whenever any HTTP request is received, the default behaviour o").
+advisory_alias("PYSEC-2020-150", "CVE-2020-7694").
+advisory_alias("PYSEC-2020-150", "GHSA-33c7-2mpw-hg34").
+advisory_alias("PYSEC-2020-150", "SNYK-PYTHON-UVICORN-575560").
+advisory_range("PYSEC-2020-150", "uvicorn", "0", "0.11.7").
+advisory(pypi, "uvicorn", "PYSEC-2020-151", unrated, "Uvicorn before 0.11.7 is vulnerable to HTTP response splitting. CRLF sequences are not escaped in the value of HTTP headers. Attackers can exploit this to add arbitrary headers to HTTP responses, or e").
+advisory_alias("PYSEC-2020-151", "CVE-2020-7695").
+advisory_alias("PYSEC-2020-151", "GHSA-f97h-2pfx-f59f").
+advisory_alias("PYSEC-2020-151", "SNYK-PYTHON-UVICORN-570471").
+advisory_range("PYSEC-2020-151", "uvicorn", "0", "0.11.7").

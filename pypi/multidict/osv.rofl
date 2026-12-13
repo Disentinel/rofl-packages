@@ -1,0 +1,13 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "multidict", "7.2.1", 2, 20261213).
+advisory(pypi, "multidict", "GHSA-54p9-h82j-f925", moderate, "Multidict: Reference leak in CIMultiDict/MultiDict items-view union and subtraction").
+advisory_alias("GHSA-54p9-h82j-f925", "CVE-2026-104874").
+advisory_alias("GHSA-54p9-h82j-f925", "PYSEC-2026-4244").
+advisory_range("GHSA-54p9-h82j-f925", "multidict", "6.7.0", "6.9.1").
+advisory(pypi, "multidict", "PYSEC-2026-4244", unrated, "Multidict: Reference leak in CIMultiDict/MultiDict items-view union and subtraction").
+advisory_alias("PYSEC-2026-4244", "CVE-2026-104874").
+advisory_alias("PYSEC-2026-4244", "GHSA-54p9-h82j-f925").
+advisory_range("PYSEC-2026-4244", "multidict", "6.7.0", "6.9.1").

@@ -1,0 +1,22 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "tqdm", "4.70.1", 4, 20261213).
+advisory(pypi, "tqdm", "GHSA-g7vv-2v7x-gj9p", low, "tqdm CLI arguments injection attack").
+advisory_alias("GHSA-g7vv-2v7x-gj9p", "CVE-2024-34062").
+advisory_alias("GHSA-g7vv-2v7x-gj9p", "PYSEC-2026-1976").
+advisory_range("GHSA-g7vv-2v7x-gj9p", "tqdm", "4.4.0", "4.66.3").
+advisory(pypi, "tqdm", "GHSA-r7q7-xcjw-qx8q", high, "TDQM Arbitrary Code Execution").
+advisory_alias("GHSA-r7q7-xcjw-qx8q", "CVE-2016-10075").
+advisory_alias("GHSA-r7q7-xcjw-qx8q", "PYSEC-2017-74").
+advisory_range("GHSA-r7q7-xcjw-qx8q", "tqdm", "4.4.1", "4.11.2").
+advisory_range("GHSA-r7q7-xcjw-qx8q", "tqdm", "4.10.0", "4.11.2").
+advisory(pypi, "tqdm", "PYSEC-2017-74", unrated, "The tqdm._version module in tqdm versions 4.4.1 and 4.10 allows local users to execute arbitrary code via a crafted repo with a malicious git log in the current working directory.").
+advisory_alias("PYSEC-2017-74", "CVE-2016-10075").
+advisory_alias("PYSEC-2017-74", "GHSA-r7q7-xcjw-qx8q").
+advisory_range("PYSEC-2017-74", "tqdm", "0", "4.11.2").
+advisory(pypi, "tqdm", "PYSEC-2026-1976", unrated, "tqdm CLI arguments injection attack").
+advisory_alias("PYSEC-2026-1976", "CVE-2024-34062").
+advisory_alias("PYSEC-2026-1976", "GHSA-g7vv-2v7x-gj9p").
+advisory_range("PYSEC-2026-1976", "tqdm", "4.4.0", "4.66.3").

@@ -1,0 +1,45 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pygments", "2.21.0", 10, 20261213).
+advisory(pypi, "pygments", "GHSA-5239-wwwm-4pmq", low, "Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching").
+advisory_alias("GHSA-5239-wwwm-4pmq", "CVE-2026-4539").
+advisory_alias("GHSA-5239-wwwm-4pmq", "PYSEC-2026-2987").
+advisory_range("GHSA-5239-wwwm-4pmq", "pygments", "0", "2.20.0").
+advisory(pypi, "pygments", "GHSA-9w8r-397f-prfh", high, "Infinite Loop in Pygments").
+advisory_alias("GHSA-9w8r-397f-prfh", "CVE-2021-20270").
+advisory_alias("GHSA-9w8r-397f-prfh", "PYSEC-2021-140").
+advisory_range("GHSA-9w8r-397f-prfh", "pygments", "1.5", "2.7.4").
+advisory(pypi, "pygments", "GHSA-fff8-4w9p-7v76", critical, "Command Injection in Pygments").
+advisory_alias("GHSA-fff8-4w9p-7v76", "CVE-2015-8557").
+advisory_alias("GHSA-fff8-4w9p-7v76", "PYSEC-2016-32").
+advisory_range("GHSA-fff8-4w9p-7v76", "pygments", "1.2.2", "2.1").
+advisory(pypi, "pygments", "GHSA-mrwq-x4v8-fh7p", moderate, "Pygments vulnerable to ReDoS").
+advisory_alias("GHSA-mrwq-x4v8-fh7p", "CVE-2022-40896").
+advisory_alias("GHSA-mrwq-x4v8-fh7p", "PYSEC-2023-117").
+advisory_range("GHSA-mrwq-x4v8-fh7p", "pygments", "0", "2.15.0").
+advisory(pypi, "pygments", "GHSA-pq64-v7f5-gqh8", high, "Pygments vulnerable to Regular Expression Denial of Service (ReDoS)").
+advisory_alias("GHSA-pq64-v7f5-gqh8", "CVE-2021-27291").
+advisory_alias("GHSA-pq64-v7f5-gqh8", "PYSEC-2021-141").
+advisory_range("GHSA-pq64-v7f5-gqh8", "pygments", "1.1", "2.7.4").
+advisory(pypi, "pygments", "PYSEC-2016-32", unrated, "The FontManager._get_nix_font_path function in formatters/img.py in Pygments 1.2.2 through 2.0.2 allows remote attackers to execute arbitrary commands via shell metacharacters in a font name.").
+advisory_alias("PYSEC-2016-32", "CVE-2015-8557").
+advisory_alias("PYSEC-2016-32", "GHSA-fff8-4w9p-7v76").
+advisory_range("PYSEC-2016-32", "pygments", "1.2.2", "2.1").
+advisory(pypi, "pygments", "PYSEC-2021-140", unrated, "An infinite loop in SMLLexer in Pygments versions 1.5 to 2.7.3 may lead to denial of service when performing syntax highlighting of a Standard ML (SML) source file, as demonstrated by input that only ").
+advisory_alias("PYSEC-2021-140", "CVE-2021-20270").
+advisory_alias("PYSEC-2021-140", "GHSA-9w8r-397f-prfh").
+advisory_range("PYSEC-2021-140", "pygments", "1.5", "2.7.4").
+advisory(pypi, "pygments", "PYSEC-2021-141", unrated, "In pygments 1.1+, fixed in 2.7.4, the lexers used to parse programming languages rely heavily on regular expressions. Some of the regular expressions have exponential or cubic worst-case complexity an").
+advisory_alias("PYSEC-2021-141", "CVE-2021-27291").
+advisory_alias("PYSEC-2021-141", "GHSA-pq64-v7f5-gqh8").
+advisory_range("PYSEC-2021-141", "pygments", "1.1", "2.7.4").
+advisory(pypi, "pygments", "PYSEC-2023-117", unrated, "A ReDoS issue was discovered in pygments/lexers/smithy.py in pygments through 2.15.0 via SmithyLexer.").
+advisory_alias("PYSEC-2023-117", "CVE-2022-40896").
+advisory_alias("PYSEC-2023-117", "GHSA-mrwq-x4v8-fh7p").
+advisory_range("PYSEC-2023-117", "pygments", "0", "2.15.1").
+advisory(pypi, "pygments", "PYSEC-2026-2987", unrated, "Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching").
+advisory_alias("PYSEC-2026-2987", "CVE-2026-4539").
+advisory_alias("PYSEC-2026-2987", "GHSA-5239-wwwm-4pmq").
+advisory_range("PYSEC-2026-2987", "pygments", "0", "2.20.0").

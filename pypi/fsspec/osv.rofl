@@ -1,0 +1,13 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "fsspec", "2026.9.0", 2, 20261213).
+advisory(pypi, "fsspec", "GHSA-27vj-qcqg-25rc", high, "fsspec: Server-Side Template Injection in ReferenceFileSystem leads to Remote Code Execution").
+advisory_alias("GHSA-27vj-qcqg-25rc", "CVE-2026-104851").
+advisory_alias("GHSA-27vj-qcqg-25rc", "PYSEC-2026-4217").
+advisory_range("GHSA-27vj-qcqg-25rc", "fsspec", "0.9.0", "2026.6.0").
+advisory(pypi, "fsspec", "PYSEC-2026-4217", unrated, "fsspec: Server-Side Template Injection in ReferenceFileSystem leads to Remote Code Execution").
+advisory_alias("PYSEC-2026-4217", "CVE-2026-104851").
+advisory_alias("PYSEC-2026-4217", "GHSA-27vj-qcqg-25rc").
+advisory_range("PYSEC-2026-4217", "fsspec", "0.9.0", "2026.6.0").

@@ -1,0 +1,53 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "protobuf", "7.37.0", 9, 20261213).
+advisory(pypi, "protobuf", "GHSA-7gcm-g887-7qv7", high, "protobuf affected by a JSON recursion depth bypass").
+advisory_alias("GHSA-7gcm-g887-7qv7", "CVE-2026-0994").
+advisory_alias("GHSA-7gcm-g887-7qv7", "PYSEC-2026-1805").
+advisory_range("GHSA-7gcm-g887-7qv7", "protobuf", "6.30.0rc1", "6.33.5").
+advisory_range("GHSA-7gcm-g887-7qv7", "protobuf", "0", "5.29.6").
+advisory(pypi, "protobuf", "GHSA-8gq9-2x98-w8hf", high, "protobuf-cpp and protobuf-python have potential Denial of Service issue").
+advisory_alias("GHSA-8gq9-2x98-w8hf", "CVE-2022-1941").
+advisory_alias("GHSA-8gq9-2x98-w8hf", "PYSEC-2026-899").
+advisory_range("GHSA-8gq9-2x98-w8hf", "protobuf", "0", "3.18.3").
+advisory_range("GHSA-8gq9-2x98-w8hf", "protobuf", "3.19.0", "3.19.5").
+advisory_range("GHSA-8gq9-2x98-w8hf", "protobuf", "3.20.0", "3.20.2").
+advisory_range("GHSA-8gq9-2x98-w8hf", "protobuf", "4.0.0", "4.21.6").
+advisory(pypi, "protobuf", "GHSA-8qvm-5x2c-j2w7", high, "protobuf-python has a potential Denial of Service issue").
+advisory_alias("GHSA-8qvm-5x2c-j2w7", "CVE-2025-4565").
+advisory_alias("GHSA-8qvm-5x2c-j2w7", "PYSEC-2026-1806").
+advisory_range("GHSA-8qvm-5x2c-j2w7", "protobuf", "0", "4.25.8").
+advisory_range("GHSA-8qvm-5x2c-j2w7", "protobuf", "5.26.0rc1", "5.29.5").
+advisory_range("GHSA-8qvm-5x2c-j2w7", "protobuf", "6.30.0rc1", "6.31.1").
+advisory(pypi, "protobuf", "GHSA-jwvw-v7c5-m82h", high, "protobuf susceptible to buffer overflow").
+advisory_alias("GHSA-jwvw-v7c5-m82h", "CVE-2015-5237").
+advisory_alias("GHSA-jwvw-v7c5-m82h", "PYSEC-2017-65").
+advisory_range("GHSA-jwvw-v7c5-m82h", "protobuf", "0", "3.4.0").
+advisory(pypi, "protobuf", "PYSEC-2017-65", unrated, "protobuf allows remote authenticated attackers to cause a heap-based buffer overflow.").
+advisory_alias("PYSEC-2017-65", "CVE-2015-5237").
+advisory_alias("PYSEC-2017-65", "GHSA-jwvw-v7c5-m82h").
+advisory_range("PYSEC-2017-65", "protobuf", "0", "3.4.0").
+advisory(pypi, "protobuf", "PYSEC-2022-48", unrated, "Nullptr dereference when a null char is present in a proto symbol. The symbol is parsed incorrectly, leading to an unchecked call into the proto file's name during generation of the resulting error me").
+advisory_alias("PYSEC-2022-48", "CVE-2021-22570").
+advisory_alias("PYSEC-2022-48", "GHSA-77rm-9x9h-xj3g").
+advisory_range("PYSEC-2022-48", "protobuf", "0", "3.15.0").
+advisory(pypi, "protobuf", "PYSEC-2026-1805", unrated, "protobuf affected by a JSON recursion depth bypass").
+advisory_alias("PYSEC-2026-1805", "CVE-2026-0994").
+advisory_alias("PYSEC-2026-1805", "GHSA-7gcm-g887-7qv7").
+advisory_range("PYSEC-2026-1805", "protobuf", "0", "5.29.6").
+advisory_range("PYSEC-2026-1805", "protobuf", "6.30.0rc1", "6.33.5").
+advisory(pypi, "protobuf", "PYSEC-2026-1806", unrated, "protobuf-python has a potential Denial of Service issue").
+advisory_alias("PYSEC-2026-1806", "CVE-2025-4565").
+advisory_alias("PYSEC-2026-1806", "GHSA-8qvm-5x2c-j2w7").
+advisory_range("PYSEC-2026-1806", "protobuf", "0", "4.25.8").
+advisory_range("PYSEC-2026-1806", "protobuf", "5.26.0rc1", "5.29.5").
+advisory_range("PYSEC-2026-1806", "protobuf", "6.30.0rc1", "6.31.1").
+advisory(pypi, "protobuf", "PYSEC-2026-899", unrated, "protobuf-cpp and protobuf-python have potential Denial of Service issue").
+advisory_alias("PYSEC-2026-899", "CVE-2022-1941").
+advisory_alias("PYSEC-2026-899", "GHSA-8gq9-2x98-w8hf").
+advisory_range("PYSEC-2026-899", "protobuf", "0", "3.18.3").
+advisory_range("PYSEC-2026-899", "protobuf", "3.19.0", "3.19.5").
+advisory_range("PYSEC-2026-899", "protobuf", "3.20.0", "3.20.2").
+advisory_range("PYSEC-2026-899", "protobuf", "4.0.0", "4.21.6").

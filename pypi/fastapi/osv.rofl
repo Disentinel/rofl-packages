@@ -1,0 +1,19 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "fastapi", "0.168.0", 3, 20261213).
+advisory(pypi, "fastapi", "GHSA-8h2j-cgx8-6xv7", high, "Cross-Site Request Forgery (CSRF) in FastAPI").
+advisory_alias("GHSA-8h2j-cgx8-6xv7", "CVE-2021-32677").
+advisory_alias("GHSA-8h2j-cgx8-6xv7", "PYSEC-2021-100").
+advisory_range("GHSA-8h2j-cgx8-6xv7", "fastapi", "0", "0.65.2").
+advisory(pypi, "fastapi", "PYSEC-2021-100", unrated, "FastAPI is a web framework for building APIs with Python 3.6+ based on standard Python type hints. FastAPI versions lower than 0.65.2 that used cookies for authentication in path operations that recei").
+advisory_alias("PYSEC-2021-100", "CVE-2021-32677").
+advisory_alias("PYSEC-2021-100", "GHSA-8h2j-cgx8-6xv7").
+advisory_range("PYSEC-2021-100", "fastapi", "0", "0.65.2").
+advisory(pypi, "fastapi", "PYSEC-2024-38", unrated, "FastAPI is a web framework for building APIs with Python 3.8+ based on standard Python type hints. When using form data, `python-multipart` uses a Regular Expression to parse the HTTP `Content-Type` h").
+advisory_alias("PYSEC-2024-38", "CVE-2024-24762").
+advisory_alias("PYSEC-2024-38", "GHSA-2jv5-9r88-3w3p").
+advisory_alias("PYSEC-2024-38", "GHSA-qf9m-vfgh-m389").
+advisory_alias("PYSEC-2024-38", "PYSEC-2026-1850").
+advisory_range("PYSEC-2024-38", "fastapi", "0", "0.109.1").

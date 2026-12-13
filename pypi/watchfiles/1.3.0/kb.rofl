@@ -1,0 +1,82 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. How far @python read watchfiles 1.3.0:
+-- pkg_derived(pypi, Name, Version, File, Members, Closed, Day): File the wheel or sdist read, a member a
+-- public name of a public module (one re-exported is a member of each module that gives it); pkg_module: such a
+-- module; pkg_depends: what it requires (no extras); pkg_derived_with: the rows of other projects it was read
+-- with. Why the open members are open, counted: pkg_open_at(pypi, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(pypi, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(pypi, Name, Version, Fn, N): N members call the project's
+-- function Fn, which is open; pkg_load_effect: what importing its modules does; pkg_no_entry: no Python read.
+pkg_derived(pypi, "watchfiles", "1.3.0", "watchfiles-1.3.0-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", 55, 27, 20261213).
+pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles").
+pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles/cli").
+pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles/filters").
+pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles/main").
+pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles/run").
+pkg_module(pypi, "watchfiles", "1.3.0", "watchfiles/version").
+pkg_depends(pypi, "watchfiles", "1.3.0", "anyio").
+pkg_derived_with(pypi, "watchfiles", "1.3.0", "anyio/4.16.0/effects.rofl").
+pkg_open_at(pypi, "watchfiles", "1.3.0", "anyio", "create_task_group", 3).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "anyio", "get_cancelled_exc_class", 3).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "anyio", "run_sync", 5).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "anyio", "sleep", 2).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "argparse.ArgumentParser", "parse_args", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "importlib", "import_module", 2).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "inspect", "isawaitable", 2).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging", "Formatter", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging", "StreamHandler", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging", "getLogger", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.StreamHandler", "setFormatter", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.StreamHandler", "setLevel", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.getLogger", "addHandler", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.getLogger", "debug", 14).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.getLogger", "info", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.getLogger", "setLevel", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "logging.getLogger", "warning", 8).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "multiprocessing.get_context", "Process", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "os", "ttyname", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "pathlib", "Path", 2).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "signal", "Signals", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "subprocess.Popen", "start", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "sys", "append", 1).
+pkg_open_at(pypi, "watchfiles", "1.3.0", "sys.stdin", "fileno", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:133", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:166", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:203", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:216", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:222", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:44", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:127", 3).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:131", 3).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:257", 3).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:271", 3).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:149", 3).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:150", 3).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:154", 3).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:227", 2).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:246", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:260", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:310", 2).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:349", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:351", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:360", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:362", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:375", 1).
+pkg_unplaced_at(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:384", 2).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:build_filter", 1).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:import_exit", 2).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/cli.py:resolve_path", 1).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:_default_force_polling", 6).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:_default_poll_delay_ms", 6).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:_log_changes", 6).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:_prep_changes", 6).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:awatch", 2).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/main.py:watch", 3).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:CombinedProcess.is_alive", 1).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:CombinedProcess.join", 1).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:catch_sigterm", 5).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:detect_target_type", 6).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:get_tty_path", 1).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:import_string", 2).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:run_process", 1).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:split_cmd", 1).
+pkg_via(pypi, "watchfiles", "1.3.0", "watchfiles/run.py:start_process", 3).

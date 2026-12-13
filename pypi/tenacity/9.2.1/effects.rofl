@@ -1,0 +1,150 @@
+-- written by rofl/scanners/pypi_kb.py derive; do not edit. What the members of tenacity 9.2.1 do outside the
+-- program, read by @python from the project's own code (rofl: domains/cs/software/code/python/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and
+-- none has an effect. A member with no row is open (kb.rofl says why). Roots are modules as an import names
+-- them (`a/b`); a class C of module M: constructing it is (M, C), its methods the rows of the root "M.C".
+api_effect(python, "tenacity", "RetryCallState", clock).
+api_effect(python, "tenacity", "sleep", sleep).
+api_effect(python, "tenacity/after", "RetryCallState", clock).
+api_effect(python, "tenacity/asyncio", "RetryCallState", clock).
+api_effect(python, "tenacity/asyncio/retry", "RetryCallState", clock).
+api_effect(python, "tenacity/before", "RetryCallState", clock).
+api_effect(python, "tenacity/before_sleep", "RetryCallState", clock).
+api_effect(python, "tenacity/nap", "sleep", sleep).
+api_effect(python, "tenacity/retry", "RetryCallState", clock).
+api_effect(python, "tenacity/stop", "RetryCallState", clock).
+api_effect(python, "tenacity/tornadoweb", "RetryCallState", clock).
+api_effect(python, "tenacity/wait", "RetryCallState", clock).
+api_none(python, "tenacity", "AttemptManager").
+api_none(python, "tenacity", "BaseAction").
+api_none(python, "tenacity", "DoAttempt").
+api_none(python, "tenacity", "DoSleep").
+api_none(python, "tenacity", "Future").
+api_none(python, "tenacity", "IterState").
+api_none(python, "tenacity", "RetryAction").
+api_none(python, "tenacity", "RetryError").
+api_none(python, "tenacity", "TryAgain").
+api_none(python, "tenacity", "after_log").
+api_none(python, "tenacity", "after_nothing").
+api_none(python, "tenacity", "before_log").
+api_none(python, "tenacity", "before_nothing").
+api_none(python, "tenacity", "before_sleep_log").
+api_none(python, "tenacity", "before_sleep_nothing").
+api_none(python, "tenacity", "override").
+api_none(python, "tenacity", "retry_all").
+api_none(python, "tenacity", "retry_any").
+api_none(python, "tenacity", "retry_base").
+api_none(python, "tenacity", "retry_if_exception").
+api_none(python, "tenacity", "retry_if_exception_cause_type").
+api_none(python, "tenacity", "retry_if_exception_message").
+api_none(python, "tenacity", "retry_if_exception_type").
+api_none(python, "tenacity", "retry_if_not_exception_message").
+api_none(python, "tenacity", "retry_if_not_exception_type").
+api_none(python, "tenacity", "retry_if_not_result").
+api_none(python, "tenacity", "retry_if_result").
+api_none(python, "tenacity", "retry_unless_exception_type").
+api_none(python, "tenacity", "sleep_using_event").
+api_none(python, "tenacity", "stop_after_attempt").
+api_none(python, "tenacity", "stop_all").
+api_none(python, "tenacity", "stop_any").
+api_none(python, "tenacity", "stop_when_event_set").
+api_none(python, "tenacity", "wait_chain").
+api_none(python, "tenacity", "wait_combine").
+api_none(python, "tenacity", "wait_exception").
+api_none(python, "tenacity.AsyncRetrying", "iter_state").
+api_none(python, "tenacity.AsyncRetrying", "statistics").
+api_none(python, "tenacity.AsyncRetrying", "wraps").
+api_none(python, "tenacity.BaseRetrying", "iter_state").
+api_none(python, "tenacity.BaseRetrying", "statistics").
+api_none(python, "tenacity.BaseRetrying", "wraps").
+api_none(python, "tenacity.IterState", "reset").
+api_none(python, "tenacity.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity.Retrying", "iter_state").
+api_none(python, "tenacity.Retrying", "statistics").
+api_none(python, "tenacity.Retrying", "wraps").
+api_none(python, "tenacity.TornadoRetrying", "iter_state").
+api_none(python, "tenacity.TornadoRetrying", "statistics").
+api_none(python, "tenacity.TornadoRetrying", "wraps").
+api_none(python, "tenacity/after", "after_log").
+api_none(python, "tenacity/after", "after_nothing").
+api_none(python, "tenacity/after.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/after.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity/asyncio", "AttemptManager").
+api_none(python, "tenacity/asyncio", "DoAttempt").
+api_none(python, "tenacity/asyncio", "DoSleep").
+api_none(python, "tenacity/asyncio", "RetryError").
+api_none(python, "tenacity/asyncio", "after_nothing").
+api_none(python, "tenacity/asyncio", "before_nothing").
+api_none(python, "tenacity/asyncio", "override").
+api_none(python, "tenacity/asyncio", "retry_all").
+api_none(python, "tenacity/asyncio", "retry_any").
+api_none(python, "tenacity/asyncio", "retry_if_exception").
+api_none(python, "tenacity/asyncio", "retry_if_result").
+api_none(python, "tenacity/asyncio.AsyncRetrying", "iter_state").
+api_none(python, "tenacity/asyncio.AsyncRetrying", "statistics").
+api_none(python, "tenacity/asyncio.AsyncRetrying", "wraps").
+api_none(python, "tenacity/asyncio.BaseRetrying", "iter_state").
+api_none(python, "tenacity/asyncio.BaseRetrying", "statistics").
+api_none(python, "tenacity/asyncio.BaseRetrying", "wraps").
+api_none(python, "tenacity/asyncio.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/asyncio.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity/asyncio/retry", "async_retry_base").
+api_none(python, "tenacity/asyncio/retry", "override").
+api_none(python, "tenacity/asyncio/retry", "retry_all").
+api_none(python, "tenacity/asyncio/retry", "retry_any").
+api_none(python, "tenacity/asyncio/retry", "retry_base").
+api_none(python, "tenacity/asyncio/retry", "retry_if_exception").
+api_none(python, "tenacity/asyncio/retry", "retry_if_result").
+api_none(python, "tenacity/asyncio/retry.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/asyncio/retry.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity/before", "before_log").
+api_none(python, "tenacity/before", "before_nothing").
+api_none(python, "tenacity/before.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/before.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity/before_sleep", "before_sleep_log").
+api_none(python, "tenacity/before_sleep", "before_sleep_nothing").
+api_none(python, "tenacity/before_sleep.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/before_sleep.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity/nap", "sleep_using_event").
+api_none(python, "tenacity/retry", "override").
+api_none(python, "tenacity/retry", "retry_all").
+api_none(python, "tenacity/retry", "retry_any").
+api_none(python, "tenacity/retry", "retry_base").
+api_none(python, "tenacity/retry", "retry_if_exception").
+api_none(python, "tenacity/retry", "retry_if_exception_cause_type").
+api_none(python, "tenacity/retry", "retry_if_exception_message").
+api_none(python, "tenacity/retry", "retry_if_exception_type").
+api_none(python, "tenacity/retry", "retry_if_not_exception_message").
+api_none(python, "tenacity/retry", "retry_if_not_exception_type").
+api_none(python, "tenacity/retry", "retry_if_not_result").
+api_none(python, "tenacity/retry", "retry_if_result").
+api_none(python, "tenacity/retry", "retry_unless_exception_type").
+api_none(python, "tenacity/retry.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/retry.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity/stop", "override").
+api_none(python, "tenacity/stop", "stop_after_attempt").
+api_none(python, "tenacity/stop", "stop_all").
+api_none(python, "tenacity/stop", "stop_any").
+api_none(python, "tenacity/stop", "stop_base").
+api_none(python, "tenacity/stop", "stop_when_event_set").
+api_none(python, "tenacity/stop.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/stop.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity/tornadoweb", "DoAttempt").
+api_none(python, "tenacity/tornadoweb", "DoSleep").
+api_none(python, "tenacity/tornadoweb", "override").
+api_none(python, "tenacity/tornadoweb.BaseRetrying", "iter_state").
+api_none(python, "tenacity/tornadoweb.BaseRetrying", "statistics").
+api_none(python, "tenacity/tornadoweb.BaseRetrying", "wraps").
+api_none(python, "tenacity/tornadoweb.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/tornadoweb.RetryCallState", "seconds_since_start").
+api_none(python, "tenacity/tornadoweb.TornadoRetrying", "iter_state").
+api_none(python, "tenacity/tornadoweb.TornadoRetrying", "statistics").
+api_none(python, "tenacity/tornadoweb.TornadoRetrying", "wraps").
+api_none(python, "tenacity/wait", "override").
+api_none(python, "tenacity/wait", "wait_base").
+api_none(python, "tenacity/wait", "wait_chain").
+api_none(python, "tenacity/wait", "wait_combine").
+api_none(python, "tenacity/wait", "wait_exception").
+api_none(python, "tenacity/wait.RetryCallState", "prepare_for_next_attempt").
+api_none(python, "tenacity/wait.RetryCallState", "seconds_since_start").

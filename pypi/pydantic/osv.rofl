@@ -1,0 +1,27 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pydantic", "2.14.4", 4, 20261213).
+advisory(pypi, "pydantic", "GHSA-5jqp-qgf6-3pvh", moderate, "Use of \"infinity\" as an input to datetime and date fields causes infinite loop in pydantic").
+advisory_alias("GHSA-5jqp-qgf6-3pvh", "CVE-2021-29510").
+advisory_alias("GHSA-5jqp-qgf6-3pvh", "PYSEC-2021-47").
+advisory_range("GHSA-5jqp-qgf6-3pvh", "pydantic", "0", "1.6.2").
+advisory_range("GHSA-5jqp-qgf6-3pvh", "pydantic", "1.8", "1.8.2").
+advisory_range("GHSA-5jqp-qgf6-3pvh", "pydantic", "1.7", "1.7.4").
+advisory(pypi, "pydantic", "GHSA-mr82-8j83-vxmv", moderate, "Pydantic regular expression denial of service").
+advisory_alias("GHSA-mr82-8j83-vxmv", "CVE-2024-3772").
+advisory_alias("GHSA-mr82-8j83-vxmv", "PYSEC-2026-1812").
+advisory_range("GHSA-mr82-8j83-vxmv", "pydantic", "2.0.0", "2.4.0").
+advisory_range("GHSA-mr82-8j83-vxmv", "pydantic", "0", "1.10.13").
+advisory(pypi, "pydantic", "PYSEC-2021-47", unrated, "Pydantic is a data validation and settings management using Python type hinting. In affected versions passing either `'infinity'`, `'inf'` or `float('inf')` (or their negatives) to `datetime` or `date").
+advisory_alias("PYSEC-2021-47", "CVE-2021-29510").
+advisory_alias("PYSEC-2021-47", "GHSA-5jqp-qgf6-3pvh").
+advisory_range("PYSEC-2021-47", "pydantic", "0", "1.6.2").
+advisory_range("PYSEC-2021-47", "pydantic", "1.7", "1.7.4").
+advisory_range("PYSEC-2021-47", "pydantic", "1.8", "1.8.2").
+advisory(pypi, "pydantic", "PYSEC-2026-1812", unrated, "Pydantic regular expression denial of service").
+advisory_alias("PYSEC-2026-1812", "CVE-2024-3772").
+advisory_alias("PYSEC-2026-1812", "GHSA-mr82-8j83-vxmv").
+advisory_range("PYSEC-2026-1812", "pydantic", "0", "1.10.13").
+advisory_range("PYSEC-2026-1812", "pydantic", "2.0.0", "2.4.0").

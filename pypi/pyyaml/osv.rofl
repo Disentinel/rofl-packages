@@ -1,0 +1,37 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "pyyaml", "6.0.4", 8, 20261213).
+advisory(pypi, "pyyaml", "GHSA-3pqx-4fqf-j49f", critical, "Deserialization of Untrusted Data in PyYAML").
+advisory_alias("GHSA-3pqx-4fqf-j49f", "CVE-2019-20477").
+advisory_alias("GHSA-3pqx-4fqf-j49f", "PYSEC-2020-176").
+advisory_range("GHSA-3pqx-4fqf-j49f", "pyyaml", "5.1", "5.2").
+advisory(pypi, "pyyaml", "GHSA-6757-jp84-gxfx", critical, "Improper Input Validation in PyYAML").
+advisory_alias("GHSA-6757-jp84-gxfx", "CVE-2020-1747").
+advisory_alias("GHSA-6757-jp84-gxfx", "PYSEC-2020-96").
+advisory_range("GHSA-6757-jp84-gxfx", "pyyaml", "5.1b7", "5.3.1").
+advisory(pypi, "pyyaml", "GHSA-8q59-q68h-6hv4", critical, "Improper Input Validation in PyYAML").
+advisory_alias("GHSA-8q59-q68h-6hv4", "CVE-2020-14343").
+advisory_alias("GHSA-8q59-q68h-6hv4", "PYSEC-2021-142").
+advisory_range("GHSA-8q59-q68h-6hv4", "pyyaml", "0", "5.4").
+advisory(pypi, "pyyaml", "GHSA-rprw-h62v-c2w7", critical, "PyYAML insecurely deserializes YAML strings leading to arbitrary code execution").
+advisory_alias("GHSA-rprw-h62v-c2w7", "CVE-2017-18342").
+advisory_alias("GHSA-rprw-h62v-c2w7", "PYSEC-2018-49").
+advisory_range("GHSA-rprw-h62v-c2w7", "pyyaml", "0", "5.1").
+advisory(pypi, "pyyaml", "PYSEC-2018-49", unrated, "In PyYAML before 5.1, the yaml.load() API could execute arbitrary code if used with untrusted data. The load() function has been deprecated in version 5.1 and the 'UnsafeLoader' has been introduced fo").
+advisory_alias("PYSEC-2018-49", "CVE-2017-18342").
+advisory_alias("PYSEC-2018-49", "GHSA-rprw-h62v-c2w7").
+advisory_range("PYSEC-2018-49", "pyyaml", "0", "5.1").
+advisory(pypi, "pyyaml", "PYSEC-2020-176", unrated, "PyYAML 5.1 through 5.1.2 has insufficient restrictions on the load and load_all functions because of a class deserialization issue, e.g., Popen is a class in the subprocess module. NOTE: this issue ex").
+advisory_alias("PYSEC-2020-176", "CVE-2019-20477").
+advisory_alias("PYSEC-2020-176", "GHSA-3pqx-4fqf-j49f").
+advisory_range("PYSEC-2020-176", "pyyaml", "5.1", "5.2b1").
+advisory(pypi, "pyyaml", "PYSEC-2020-96", unrated, "A vulnerability was discovered in the PyYAML library in versions before 5.3.1, where it is susceptible to arbitrary code execution when it processes untrusted YAML files through the full_load method o").
+advisory_alias("PYSEC-2020-96", "CVE-2020-1747").
+advisory_alias("PYSEC-2020-96", "GHSA-6757-jp84-gxfx").
+advisory_range("PYSEC-2020-96", "pyyaml", "5.1", "5.3.1").
+advisory(pypi, "pyyaml", "PYSEC-2021-142", unrated, "A vulnerability was discovered in the PyYAML library in versions before 5.4, where it is susceptible to arbitrary code execution when it processes untrusted YAML files through the full_load method or ").
+advisory_alias("PYSEC-2021-142", "CVE-2020-14343").
+advisory_alias("PYSEC-2021-142", "GHSA-8q59-q68h-6hv4").
+advisory_range("PYSEC-2021-142", "pyyaml", "0", "5.4").

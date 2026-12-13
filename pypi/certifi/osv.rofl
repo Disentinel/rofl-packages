@@ -1,0 +1,37 @@
+-- written by rofl/scanners/pypi_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem PyPI) says of
+-- this project: osv_checked(pypi, Name, LatestVersion, Advisories, Day), advisory(pypi, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(pypi, Name, Version, Id).
+osv_checked(pypi, "certifi", "2026.11.20", 8, 20261213).
+advisory(pypi, "certifi", "GHSA-248v-346w-9cwc", low, "Certifi removes GLOBALTRUST root certificate").
+advisory_alias("GHSA-248v-346w-9cwc", "CVE-2024-39689").
+advisory_alias("GHSA-248v-346w-9cwc", "PYSEC-2024-230").
+advisory_range("GHSA-248v-346w-9cwc", "certifi", "2021.5.30", "2024.7.4").
+advisory(pypi, "certifi", "GHSA-43fp-rhv2-5gv8", moderate, "Certifi removing TrustCor root certificate").
+advisory_alias("GHSA-43fp-rhv2-5gv8", "CVE-2022-23491").
+advisory_alias("GHSA-43fp-rhv2-5gv8", "PYSEC-2022-42986").
+advisory_range("GHSA-43fp-rhv2-5gv8", "certifi", "2017.11.05", "2022.12.07").
+advisory(pypi, "certifi", "GHSA-6q48-6c7w-9gw2", critical, "certifi bundles emSign root CAs with compromised intermediate CA keys").
+advisory_alias("GHSA-6q48-6c7w-9gw2", "CVE-2026-144304").
+advisory_alias("GHSA-6q48-6c7w-9gw2", "PYSEC-2026-4320").
+advisory_range("GHSA-6q48-6c7w-9gw2", "certifi", "2019.03.09", "2026.10.18").
+advisory(pypi, "certifi", "GHSA-xqr8-7jwr-rhp7", high, "Removal of e-Tugra root certificate").
+advisory_alias("GHSA-xqr8-7jwr-rhp7", "CVE-2023-37920").
+advisory_alias("GHSA-xqr8-7jwr-rhp7", "PYSEC-2023-135").
+advisory_range("GHSA-xqr8-7jwr-rhp7", "certifi", "2015.4.28", "2023.7.22").
+advisory(pypi, "certifi", "PYSEC-2022-42986", unrated, "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. Certifi 2022.12.07 removes root certificates from").
+advisory_alias("PYSEC-2022-42986", "CVE-2022-23491").
+advisory_alias("PYSEC-2022-42986", "GHSA-43fp-rhv2-5gv8").
+advisory_range("PYSEC-2022-42986", "certifi", "2017.11.5", "2022.12.7").
+advisory(pypi, "certifi", "PYSEC-2023-135", unrated, "Certifi 2023.07.22 removes root certificates from \"e-Tugra\" from the root store. These are in the process of being removed from Mozilla's trust store. e-Tugra's root certificates are being removed pur").
+advisory_alias("PYSEC-2023-135", "CVE-2023-37920").
+advisory_alias("PYSEC-2023-135", "GHSA-xqr8-7jwr-rhp7").
+advisory_range("PYSEC-2023-135", "certifi", "2015.4.28", "2023.7.22").
+advisory(pypi, "certifi", "PYSEC-2024-230", unrated, "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. Certifi starting in 2021.05.30 and prior to 2024.").
+advisory_alias("PYSEC-2024-230", "CVE-2024-39689").
+advisory_alias("PYSEC-2024-230", "GHSA-248v-346w-9cwc").
+advisory_range("PYSEC-2024-230", "certifi", "2021.5.30", "2024.7.4").
+advisory(pypi, "certifi", "PYSEC-2026-4320", unrated, "certifi bundles emSign root CAs with compromised intermediate CA keys").
+advisory_alias("PYSEC-2026-4320", "CVE-2026-144304").
+advisory_alias("PYSEC-2026-4320", "GHSA-6q48-6c7w-9gw2").
+advisory_range("PYSEC-2026-4320", "certifi", "2019.03.09", "2026.10.18").
