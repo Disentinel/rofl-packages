@@ -1,0 +1,25 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of version_check 0.9.5 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "version_check::Channel", "fmt").
+api_none(rust, "version_check::Channel", "is_beta").
+api_none(rust, "version_check::Channel", "is_dev").
+api_none(rust, "version_check::Channel", "is_nightly").
+api_none(rust, "version_check::Channel", "is_stable").
+api_none(rust, "version_check::Channel", "parse").
+api_none(rust, "version_check::Channel", "supports_features").
+api_none(rust, "version_check::Date", "at_least").
+api_none(rust, "version_check::Date", "at_most").
+api_none(rust, "version_check::Date", "exactly").
+api_none(rust, "version_check::Date", "fmt").
+api_none(rust, "version_check::Date", "from_ymd").
+api_none(rust, "version_check::Date", "parse").
+api_none(rust, "version_check::Version", "at_least").
+api_none(rust, "version_check::Version", "at_most").
+api_none(rust, "version_check::Version", "exactly").
+api_none(rust, "version_check::Version", "fmt").
+api_none(rust, "version_check::Version", "from_mmp").
+api_none(rust, "version_check::Version", "parse").
+api_none(rust, "version_check::Version", "to_mmp").

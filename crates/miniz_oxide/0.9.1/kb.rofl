@@ -1,0 +1,42 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read miniz_oxide 0.9.1:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "miniz_oxide", "0.9.1", "miniz_oxide", 55, 41, 20261213).
+pkg_depends(crates, "miniz_oxide", "0.9.1", "adler2").
+pkg_depends(crates, "miniz_oxide", "0.9.1", "rustc-std-workspace-alloc").
+pkg_depends(crates, "miniz_oxide", "0.9.1", "rustc-std-workspace-core").
+pkg_depends(crates, "miniz_oxide", "0.9.1", "serde").
+pkg_depends(crates, "miniz_oxide", "0.9.1", "simd-adler32").
+pkg_dep_as(crates, "miniz_oxide", "adler2", "adler2").
+pkg_dep_as(crates, "miniz_oxide", "rustc-std-workspace-alloc", "alloc").
+pkg_dep_as(crates, "miniz_oxide", "rustc-std-workspace-core", "core").
+pkg_dep_as(crates, "miniz_oxide", "serde", "serde").
+pkg_dep_as(crates, "miniz_oxide", "simd-adler32", "simd_adler32").
+pkg_derived_with(crates, "miniz_oxide", "0.9.1", "serde/1.0.230/effects.rofl").
+pkg_open_at(crates, "miniz_oxide", "0.9.1", "?", "checksum", 1).
+pkg_open_at(crates, "miniz_oxide", "0.9.1", "?", "finish", 1).
+pkg_open_at(crates, "miniz_oxide", "0.9.1", "?", "write", 1).
+pkg_open_at(crates, "miniz_oxide", "0.9.1", "adler2::Adler32", "from_checksum", 1).
+pkg_open_at(crates, "miniz_oxide", "0.9.1", "cmp", "min", 1).
+pkg_open_at(crates, "miniz_oxide", "0.9.1", "simd_adler32::Adler32", "from_checksum", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::deflate::compress_to_vec_inner", 2).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::deflate::core::compress", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::deflate::core::compress_inner", 2).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::HuffmanTable::lookup", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::apply_match", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::decode_huffman_code", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::decompress", 2).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::decompress_fast", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::decompress_with_limit", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::init_tree", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::transfer", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::core::undo_bytes", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::decompress_to_vec_inner", 4).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::inflate::stream::inflate_loop", 1).
+pkg_via(crates, "miniz_oxide", "0.9.1", "miniz_oxide::shared::update_adler32", 1).

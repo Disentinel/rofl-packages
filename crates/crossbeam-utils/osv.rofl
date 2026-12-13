@@ -1,0 +1,13 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "crossbeam-utils", "0.8.23", 2, 20261213).
+advisory(crates, "crossbeam-utils", "GHSA-qc84-gqf4-9926", "high", "crossbeam-utils Unsoundness of AtomicCell<{i,u}64> arithmetics on 32-bit targets that support Atomic{I,U}64").
+advisory_alias("GHSA-qc84-gqf4-9926", "CVE-2022-23639").
+advisory_alias("GHSA-qc84-gqf4-9926", "RUSTSEC-2022-0041").
+advisory_range("GHSA-qc84-gqf4-9926", "crossbeam-utils", "0", "0.8.7").
+advisory(crates, "crossbeam-utils", "RUSTSEC-2022-0041", "unrated", "Unsoundness of AtomicCell<*64> arithmetics on 32-bit targets that support Atomic*64").
+advisory_alias("RUSTSEC-2022-0041", "CVE-2022-23639").
+advisory_alias("RUSTSEC-2022-0041", "GHSA-qc84-gqf4-9926").
+advisory_range("RUSTSEC-2022-0041", "crossbeam-utils", "0.0.0-0", "0.8.7").

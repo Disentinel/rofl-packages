@@ -1,0 +1,165 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read mio 1.2.6:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "mio", "1.2.6", "mio", 254, 76, 20261213).
+pkg_depends(crates, "mio", "1.2.6", "libc").
+pkg_depends(crates, "mio", "1.2.6", "log").
+pkg_depends(crates, "mio", "1.2.6", "wasi").
+pkg_depends(crates, "mio", "1.2.6", "windows-sys").
+pkg_dep_as(crates, "mio", "libc", "libc").
+pkg_dep_as(crates, "mio", "log", "log").
+pkg_dep_as(crates, "mio", "wasi", "wasi").
+pkg_dep_as(crates, "mio", "windows-sys", "windows_sys").
+pkg_derived_with(crates, "mio", "1.2.6", "libc/0.2.191/effects.rofl").
+pkg_derived_with(crates, "mio", "1.2.6", "log/0.4.35/effects.rofl").
+pkg_derived_with(crates, "mio", "1.2.6", "windows-sys/0.101.0/effects.rofl").
+pkg_open_at(crates, "mio", "1.2.6", "", "trace!", 3).
+pkg_open_at(crates, "mio", "1.2.6", "?", "all", 1).
+pkg_open_at(crates, "mio", "1.2.6", "?", "any", 1).
+pkg_open_at(crates, "mio", "1.2.6", "?", "as_raw_socket", 3).
+pkg_open_at(crates, "mio", "1.2.6", "?", "as_socket", 3).
+pkg_open_at(crates, "mio", "1.2.6", "?", "connect", 2).
+pkg_open_at(crates, "mio", "1.2.6", "?", "deregister", 1).
+pkg_open_at(crates, "mio", "1.2.6", "?", "into_raw_socket", 3).
+pkg_open_at(crates, "mio", "1.2.6", "?", "local_addr", 6).
+pkg_open_at(crates, "mio", "1.2.6", "?", "new", 1).
+pkg_open_at(crates, "mio", "1.2.6", "?", "not", 1).
+pkg_open_at(crates, "mio", "1.2.6", "?", "peek", 2).
+pkg_open_at(crates, "mio", "1.2.6", "?", "peer_addr", 4).
+pkg_open_at(crates, "mio", "1.2.6", "?", "read", 4).
+pkg_open_at(crates, "mio", "1.2.6", "?", "recv", 2).
+pkg_open_at(crates, "mio", "1.2.6", "?", "recv_from", 2).
+pkg_open_at(crates, "mio", "1.2.6", "?", "register", 1).
+pkg_open_at(crates, "mio", "1.2.6", "?", "reregister", 1).
+pkg_open_at(crates, "mio", "1.2.6", "?", "send", 2).
+pkg_open_at(crates, "mio", "1.2.6", "?", "send_to", 2).
+pkg_open_at(crates, "mio", "1.2.6", "?", "set_ttl", 3).
+pkg_open_at(crates, "mio", "1.2.6", "?", "shutdown", 3).
+pkg_open_at(crates, "mio", "1.2.6", "?", "take_error", 6).
+pkg_open_at(crates, "mio", "1.2.6", "?", "ttl", 3).
+pkg_open_at(crates, "mio", "1.2.6", "?", "write", 4).
+pkg_open_at(crates, "mio", "1.2.6", "File", "from", 2).
+pkg_open_at(crates, "mio", "1.2.6", "File", "from_raw_fd", 2).
+pkg_open_at(crates, "mio", "1.2.6", "FromRawFd", "from_raw_fd", 6).
+pkg_open_at(crates, "mio", "1.2.6", "FromRawSocket", "from_raw_socket", 3).
+pkg_open_at(crates, "mio", "1.2.6", "NonZeroU8", "new", 1).
+pkg_open_at(crates, "mio", "1.2.6", "NonZeroU8", "new_unchecked", 1).
+pkg_open_at(crates, "mio", "1.2.6", "std::num::NonZeroU8", "new", 1).
+pkg_open_at(crates, "mio", "1.2.6", "std::num::NonZeroU8", "new_unchecked", 1).
+pkg_open_at(crates, "mio", "1.2.6", "std::os::windows::io::FromRawSocket", "from_raw_socket", 3).
+pkg_open_at(crates, "mio", "1.2.6", "windows_sys::Win32::Storage::FileSystem", "GetFileType", 1).
+pkg_open_at(crates, "mio", "1.2.6", "windows_sys::Win32::System::Pipes", "CreateNamedPipeW", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::is_aio", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::is_error", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::is_lio", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::is_priority", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::is_read_closed", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::is_readable", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::is_writable", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::is_write_closed", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::event::event::Event::token", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::interest::Interest::add", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::io_source::IoSource::deregister", 8).
+pkg_via(crates, "mio", "1.2.6", "mio::io_source::IoSource::do_io", 34).
+pkg_via(crates, "mio", "1.2.6", "mio::io_source::IoSource::new", 10).
+pkg_via(crates, "mio", "1.2.6", "mio::io_source::IoSource::register", 8).
+pkg_via(crates, "mio", "1.2.6", "mio::io_source::IoSource::reregister", 8).
+pkg_via(crates, "mio", "1.2.6", "mio::io_source::SelectorId::clone", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::tcp::listener::TcpListener::from_raw_fd", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::tcp::listener::TcpListener::from_raw_socket", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::tcp::listener::TcpListener::from_std", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::net::tcp::stream::TcpStream::from_raw_fd", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::tcp::stream::TcpStream::from_raw_socket", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::tcp::stream::TcpStream::from_std", 4).
+pkg_via(crates, "mio", "1.2.6", "mio::net::udp::UdpSocket::from_std", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::net::udp::UdpSocket::peek_from", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::uds::datagram::UnixDatagram::bind_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::uds::datagram::UnixDatagram::from_std", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::net::uds::listener::UnixListener::bind_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::uds::listener::UnixListener::from_std", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::net::uds::stream::UnixStream::connect_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::net::uds::stream::UnixStream::from_std", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::poll::Registry::as_raw_fd", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::Selector::as_fd", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::Selector::as_raw_fd", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::Selector::deregister", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::Selector::register", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::Selector::reregister", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::Selector::select", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::Selector::try_clone", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::is_aio", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::is_error", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::is_lio", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::is_priority", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::is_read_closed", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::is_readable", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::is_writable", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::is_write_closed", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::selector::event::token", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::tcp::accept", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::tcp::bind", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::tcp::connect", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::tcp::listen", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::tcp::new_for_addr", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::tcp::set_reuseaddr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::udp::bind", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::udp::only_v6", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::uds::datagram::bind_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::uds::datagram::pair", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::uds::datagram::unbound", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::uds::listener::bind_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::uds::stream::connect_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::uds::stream::pair", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::waker::Waker::new", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::shell::waker::Waker::wake", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::pipe::Receiver::from_raw_fd", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::pipe::Sender::from_raw_fd", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::pipe::new_raw", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::pipe::set_nonblocking", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::tcp::accept", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::tcp::bind", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::tcp::connect", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::tcp::listen", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::tcp::new_for_addr", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::tcp::set_reuseaddr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::udp::bind", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::udp::only_v6", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::uds::datagram::bind_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::uds::datagram::pair", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::uds::datagram::unbound", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::uds::listener::bind_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::uds::stream::connect_addr", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::unix::uds::stream::pair", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::wasip1::Selector::select", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::wasip1::Selector::try_clone", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::wasip1::tcp::accept", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::iocp::CompletionPort::add_handle", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::Inner::cancel", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::Inner::connect_overlapped", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::Inner::disconnect", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::Inner::post_register", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::Io::submit", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::NamedPipe::from_raw_handle", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::NamedPipe::read", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::NamedPipe::read_vectored", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::NamedPipe::read_with", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::named_pipe::NamedPipe::write_bufs", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::selector::Selector::clone_port", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::selector::Selector::register", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::selector::Selector::reregister", 3).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::selector::Selector::select", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::selector::Selector::try_clone", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::tcp::bind", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::tcp::connect", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::tcp::listen", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::tcp::new_for_addr", 2).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::udp::bind", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::udp::only_v6", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::waker::Waker::new", 1).
+pkg_via(crates, "mio", "1.2.6", "mio::sys::windows::waker::Waker::wake", 1).

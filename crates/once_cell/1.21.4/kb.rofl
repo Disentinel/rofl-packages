@@ -1,0 +1,61 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read once_cell 1.21.4:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "once_cell", "1.21.4", "once_cell", 82, 38, 20261213).
+pkg_depends(crates, "once_cell", "1.21.4", "critical-section").
+pkg_depends(crates, "once_cell", "1.21.4", "parking_lot_core").
+pkg_depends(crates, "once_cell", "1.21.4", "portable-atomic").
+pkg_dep_as(crates, "once_cell", "critical-section", "critical_section").
+pkg_dep_as(crates, "once_cell", "parking_lot_core", "parking_lot_core").
+pkg_dep_as(crates, "once_cell", "portable-atomic", "portable_atomic").
+pkg_derived_with(crates, "once_cell", "1.21.4", "parking_lot_core/0.10.0/effects.rofl").
+pkg_open_at(crates, "once_cell", "1.21.4", "?", "drop", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "?", "initialize", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "?", "into_inner", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "?", "is_initialized", 3).
+pkg_open_at(crates, "once_cell", "1.21.4", "?", "is_null", 2).
+pkg_open_at(crates, "once_cell", "1.21.4", "?", "null_mut", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "?", "read", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "?", "wait", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "AtomicUsize", "new", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "Imp", "new", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "Imp", "with_value", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "NonZeroUsize", "new", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "NonZeroUsize", "new_unchecked", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "atomic::AtomicUsize", "new", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "core::num::NonZeroUsize", "new", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "core::num::NonZeroUsize", "new_unchecked", 1).
+pkg_open_at(crates, "once_cell", "1.21.4", "core::sync::atomic::AtomicUsize", "new", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceBool::from_usize", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceBool::to_usize", 2).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceNonZeroUsize::compare_exchange", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceNonZeroUsize::get", 2).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceNonZeroUsize::get_or_init", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceNonZeroUsize::get_or_try_init", 2).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceNonZeroUsize::get_unchecked::as_const_ptr", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceNonZeroUsize::init", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceNonZeroUsize::new", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceNonZeroUsize::set", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceRef::compare_exchange", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceRef::get_or_try_init", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::OnceRef::init", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::once_box::OnceBox::get", 2).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::once_box::OnceBox::get_or_try_init", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::race::once_box::OnceBox::init", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::Lazy::force", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::Lazy::force_mut", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::Lazy::new", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::OnceCell::clone", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::OnceCell::get", 6).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::OnceCell::get_or_init", 2).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::OnceCell::get_or_try_init", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::OnceCell::into_inner", 2).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::OnceCell::new", 3).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::OnceCell::try_insert", 1).
+pkg_via(crates, "once_cell", "1.21.4", "once_cell::sync::OnceCell::with_value", 3).

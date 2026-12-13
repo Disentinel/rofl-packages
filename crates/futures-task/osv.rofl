@@ -1,0 +1,21 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "futures-task", "0.3.34", 4, 20261213).
+advisory(crates, "futures-task", "GHSA-p9m5-3hj7-cp5r", "moderate", "futures_task::noop_waker_ref can segfault due to dereferencing a NULL pointer").
+advisory_alias("GHSA-p9m5-3hj7-cp5r", "CVE-2020-35907").
+advisory_alias("GHSA-p9m5-3hj7-cp5r", "RUSTSEC-2020-0061").
+advisory_range("GHSA-p9m5-3hj7-cp5r", "futures-task", "0", "0.3.5").
+advisory(crates, "futures-task", "GHSA-r93v-9p5q-vhpf", "high", "futures_task::waker may cause a use-after-free if used on a type that isn't 'static").
+advisory_alias("GHSA-r93v-9p5q-vhpf", "CVE-2020-35906").
+advisory_alias("GHSA-r93v-9p5q-vhpf", "RUSTSEC-2020-0060").
+advisory_range("GHSA-r93v-9p5q-vhpf", "futures-task", "0.2.1", "0.3.6").
+advisory(crates, "futures-task", "RUSTSEC-2020-0060", "unrated", "futures_task::waker may cause a use-after-free if used on a type that isn't 'static").
+advisory_alias("RUSTSEC-2020-0060", "CVE-2020-35906").
+advisory_alias("RUSTSEC-2020-0060", "GHSA-r93v-9p5q-vhpf").
+advisory_range("RUSTSEC-2020-0060", "futures-task", "0.2.2-0", "0.3.6").
+advisory(crates, "futures-task", "RUSTSEC-2020-0061", "unrated", "futures_task::noop_waker_ref can segfault due to dereferencing a NULL pointer").
+advisory_alias("RUSTSEC-2020-0061", "CVE-2020-35907").
+advisory_alias("RUSTSEC-2020-0061", "GHSA-p9m5-3hj7-cp5r").
+advisory_range("RUSTSEC-2020-0061", "futures-task", "0.0.0-0", "0.3.5").

@@ -1,0 +1,35 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of smallvec 1.16.6 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "smallvec::CollectionAllocErr", "fmt").
+api_none(rust, "smallvec::CollectionAllocErr", "from").
+api_none(rust, "smallvec::Drain", "fmt").
+api_none(rust, "smallvec::Drain", "len").
+api_none(rust, "smallvec::Drain", "next").
+api_none(rust, "smallvec::Drain", "next_back").
+api_none(rust, "smallvec::Drain", "size_hint").
+api_none(rust, "smallvec::DrainFilter", "drop").
+api_none(rust, "smallvec::DrainFilter", "fmt").
+api_none(rust, "smallvec::DrainFilter", "size_hint").
+api_none(rust, "smallvec::IntoIter", "drop").
+api_none(rust, "smallvec::IntoIter", "size_hint").
+api_none(rust, "smallvec::SmallVec", "as_mut").
+api_none(rust, "smallvec::SmallVec", "as_mut_slice").
+api_none(rust, "smallvec::SmallVec", "as_ref").
+api_none(rust, "smallvec::SmallVec", "as_slice").
+api_none(rust, "smallvec::SmallVec", "borrow").
+api_none(rust, "smallvec::SmallVec", "borrow_mut").
+api_none(rust, "smallvec::SmallVec", "cmp").
+api_none(rust, "smallvec::SmallVec", "eq").
+api_none(rust, "smallvec::SmallVec", "flush").
+api_none(rust, "smallvec::SmallVec", "fmt").
+api_none(rust, "smallvec::SmallVec", "from_buf_and_len_unchecked").
+api_none(rust, "smallvec::SmallVec", "from_const").
+api_none(rust, "smallvec::SmallVec", "from_const_with_len_unchecked").
+api_none(rust, "smallvec::SmallVec", "hash").
+api_none(rust, "smallvec::SmallVec", "index").
+api_none(rust, "smallvec::SmallVec", "index_mut").
+api_none(rust, "smallvec::SmallVec", "new_const").
+api_none(rust, "smallvec::SmallVec", "partial_cmp").

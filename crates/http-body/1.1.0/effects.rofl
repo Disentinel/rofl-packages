@@ -1,0 +1,27 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of http-body 1.1.0 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "http_body::Body", "is_end_stream").
+api_none(rust, "http_body::Body", "size_hint").
+api_none(rust, "http_body::Frame", "data").
+api_none(rust, "http_body::Frame", "data_mut").
+api_none(rust, "http_body::Frame", "data_ref").
+api_none(rust, "http_body::Frame", "into_data").
+api_none(rust, "http_body::Frame", "into_trailers").
+api_none(rust, "http_body::Frame", "is_data").
+api_none(rust, "http_body::Frame", "is_trailers").
+api_none(rust, "http_body::Frame", "map_data").
+api_none(rust, "http_body::Frame", "trailers").
+api_none(rust, "http_body::Frame", "trailers_mut").
+api_none(rust, "http_body::Frame", "trailers_ref").
+api_none(rust, "http_body::SizeHint", "add").
+api_none(rust, "http_body::SizeHint", "exact").
+api_none(rust, "http_body::SizeHint", "lower").
+api_none(rust, "http_body::SizeHint", "new").
+api_none(rust, "http_body::SizeHint", "set_exact").
+api_none(rust, "http_body::SizeHint", "set_lower").
+api_none(rust, "http_body::SizeHint", "set_upper").
+api_none(rust, "http_body::SizeHint", "upper").
+api_none(rust, "http_body::SizeHint", "with_exact").

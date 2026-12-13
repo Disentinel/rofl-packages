@@ -1,0 +1,26 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of writeable 0.6.4 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "writeable::LengthHint", "add").
+api_none(rust, "writeable::LengthHint", "add_assign").
+api_none(rust, "writeable::LengthHint", "at_least").
+api_none(rust, "writeable::LengthHint", "at_most").
+api_none(rust, "writeable::LengthHint", "between").
+api_none(rust, "writeable::LengthHint", "bitor").
+api_none(rust, "writeable::LengthHint", "bitor_assign").
+api_none(rust, "writeable::LengthHint", "capacity").
+api_none(rust, "writeable::LengthHint", "exact").
+api_none(rust, "writeable::LengthHint", "is_zero").
+api_none(rust, "writeable::LengthHint", "mul").
+api_none(rust, "writeable::LengthHint", "mul_assign").
+api_none(rust, "writeable::LengthHint", "sum").
+api_none(rust, "writeable::LengthHint", "undefined").
+api_none(rust, "writeable::TryWriteable", "try_writeable_borrow").
+api_none(rust, "writeable::TryWriteable", "writeable_length_hint").
+api_none(rust, "writeable::Writeable", "writeable_borrow").
+api_none(rust, "writeable::Writeable", "writeable_length_hint").
+api_none(rust, "writeable::adapters::CoreWriteAsPartsWrite", "with_part").
+api_none(rust, "writeable::adapters::CoreWriteAsPartsWrite", "write_char").
+api_none(rust, "writeable::adapters::CoreWriteAsPartsWrite", "write_str").

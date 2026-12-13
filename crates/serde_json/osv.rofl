@@ -1,0 +1,11 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "serde_json", "1.0.157", 3, 20261213).
+advisory(crates, "serde_json", "RUSTSEC-2026-0649", "unrated", "Deserializing RawValue from Map skips JSON validation").
+advisory_range("RUSTSEC-2026-0649", "serde_json", "1.0.131", "1.0.157").
+advisory(crates, "serde_json", "RUSTSEC-2026-0650", "unrated", "Parsing Value from untrusted input can overflow stack").
+advisory_range("RUSTSEC-2026-0650", "serde_json", "1.0.29", "1.0.157").
+advisory(crates, "serde_json", "RUSTSEC-2026-0659", "unrated", "Deserialization of `bool` in a map key can produce non-UTF-8 error message").
+advisory_range("RUSTSEC-2026-0659", "serde_json", "1.0.105", "1.0.156").

@@ -1,0 +1,39 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read quote 1.0.47:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "quote", "1.0.47", "quote", 3, 1, 20261213).
+pkg_depends(crates, "quote", "1.0.47", "proc-macro2").
+pkg_dep_as(crates, "quote", "proc-macro2", "proc_macro2").
+pkg_derived_with(crates, "quote", "1.0.47", "proc-macro2/1.0.107/effects.rofl").
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::Arc::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::Box::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::CStr::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::CString::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::Cow::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::Option::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::Rc::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::String::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::ToTokens::to_token_stream", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::TokenStream::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::bool::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::f32::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::f64::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::i128::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::i16::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::i32::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::i64::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::i8::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::isize::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::str::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::u128::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::u16::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::u32::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::u64::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::u8::to_tokens", 1).
+pkg_via(crates, "quote", "1.0.47", "quote::to_tokens::usize::to_tokens", 1).

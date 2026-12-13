@@ -1,0 +1,21 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. What the public functions of rustc-hash 2.1.4 do
+-- outside the program, read by @rust with @rust_std from the crate's own source (rofl:
+-- domains/cs/software/code/rust/packages/derive.rofl): api_effect where a function reaches the effect, api_none
+-- where every call it reaches is placed and none has an effect. A function with no row is open (kb.rofl says
+-- why). Roots are paths as a program writes them: a module (`serde_json`) or a type (`serde_json::Value`).
+api_none(rust, "rustc_hash::FxBuildHasher", "build_hasher").
+api_none(rust, "rustc_hash::FxHasher", "default").
+api_none(rust, "rustc_hash::FxHasher", "finish").
+api_none(rust, "rustc_hash::FxHasher", "with_seed").
+api_none(rust, "rustc_hash::FxHasher", "write").
+api_none(rust, "rustc_hash::FxHasher", "write_length_prefix").
+api_none(rust, "rustc_hash::FxHasher", "write_str").
+api_none(rust, "rustc_hash::FxHasher", "write_u128").
+api_none(rust, "rustc_hash::FxHasher", "write_u16").
+api_none(rust, "rustc_hash::FxHasher", "write_u32").
+api_none(rust, "rustc_hash::FxHasher", "write_u64").
+api_none(rust, "rustc_hash::FxHasher", "write_u8").
+api_none(rust, "rustc_hash::FxHasher", "write_usize").
+api_none(rust, "rustc_hash::FxRandomState", "build_hasher").
+api_none(rust, "rustc_hash::FxSeededState", "build_hasher").
+api_none(rust, "rustc_hash::FxSeededState", "with_seed").

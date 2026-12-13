@@ -1,0 +1,637 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read rustix 1.1.6:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "rustix", "1.1.6", "rustix", 955, 269, 20261213).
+pkg_depends(crates, "rustix", "1.1.6", "bitflags").
+pkg_depends(crates, "rustix", "1.1.6", "errno").
+pkg_depends(crates, "rustix", "1.1.6", "libc").
+pkg_depends(crates, "rustix", "1.1.6", "linux-raw-sys").
+pkg_depends(crates, "rustix", "1.1.6", "rustc-std-workspace-alloc").
+pkg_depends(crates, "rustix", "1.1.6", "rustc-std-workspace-core").
+pkg_depends(crates, "rustix", "1.1.6", "windows-sys").
+pkg_dep_as(crates, "rustix", "bitflags", "bitflags").
+pkg_dep_as(crates, "rustix", "errno", "libc_errno").
+pkg_dep_as(crates, "rustix", "libc", "libc").
+pkg_dep_as(crates, "rustix", "linux-raw-sys", "linux_raw_sys").
+pkg_dep_as(crates, "rustix", "rustc-std-workspace-alloc", "rustc_std_workspace_alloc").
+pkg_dep_as(crates, "rustix", "rustc-std-workspace-core", "core").
+pkg_dep_as(crates, "rustix", "windows-sys", "windows_sys").
+pkg_derived_with(crates, "rustix", "1.1.6", "bitflags/2.13.2/effects.rofl").
+pkg_derived_with(crates, "rustix", "1.1.6", "errno/0.3.15/effects.rofl").
+pkg_derived_with(crates, "rustix", "1.1.6", "libc/0.2.191/effects.rofl").
+pkg_derived_with(crates, "rustix", "1.1.6", "linux-raw-sys/0.12.1/effects.rofl").
+pkg_derived_with(crates, "rustix", "1.1.6", "windows-sys/0.101.0/effects.rofl").
+pkg_open_at(crates, "rustix", "1.1.6", "", "bitcast!", 7).
+pkg_open_at(crates, "rustix", "1.1.6", "", "cstr!", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "MountFlagsArg", 6).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "ScmCredentials", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "ScmRights", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "TxTime", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "all", 6).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "and", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "any", 16).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "as_ptr", 9).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "as_unsigned", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "bits", 17).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "div_mod_10", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "eq_zero", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "futex_timeout", 5).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "futex_val2", 9).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "get", 5).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "getdents_uninit", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "index_to_name", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "into", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "into_with_c_str", 42).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "map", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "name_to_index", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "noaddr_msghdr", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "not", 7).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "output_from_ptr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "parts_mut", 15).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "read", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "?", "read_sa_family", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "BorrowedFd", "borrow_raw", 3).
+pkg_open_at(crates, "rustix", "1.1.6", "CapabilitiesSecureBits", "from_bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "EventFlags", "from_bits_retain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "FileType", "from_dirent_d_type", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "FloatingPointEmulationControl", "from_bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "InternalMountFlags::MOVE", "bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "InternalMountFlags::REMOUNT", "bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "KillFlags", "empty", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "Mode", "empty", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "MountFlags::BIND", "bits", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "MountPropagationFlags::REC", "bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "NonZeroI32", "new", 7).
+pkg_open_at(crates, "rustix", "1.1.6", "NonZeroI32", "new_unchecked", 6).
+pkg_open_at(crates, "rustix", "1.1.6", "NonZeroU32", "new_unchecked", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "NonZeroU8", "new", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "NonZeroUsize", "from", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "OsStrExt", "from_bytes", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "OwnedFd", "from_raw_fd", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "PidInfoFlags", "from_bits_retain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "PointerAuthenticationKeys", "from_bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "ProcessEvents", "from_bits_retain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "ReadFlags", "from_bits_retain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "ReaperStatusFlags", "from_bits_retain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "ResolveFlags", "empty", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "SocketAddrUnix", "try_from", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "SpeculationFeatureState", "from_bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "TaggedAddressMode", "from_bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "UnalignedAccessControl", "from_bits", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "UserFlags", "from_bits_retain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "VnodeEvents", "from_bits_retain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "WaitFlags", "empty", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::event::syscalls", "eventfd", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::event::syscalls", "kevent", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::event::syscalls", "kqueue", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::event::syscalls", "pause", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::event::syscalls", "poll", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::event::syscalls", "select", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fd::BorrowedFd", "borrow_raw", 3).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fd::OwnedFd", "from_raw_fd", 3).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::makedev", "major", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::makedev", "makedev", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::makedev", "minor", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "access", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "accessat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "chmod", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "chmodat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "chown", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "chownat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "copy_file_range", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "copyfile_state_alloc", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "copyfile_state_free", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "copyfile_state_get", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "copyfile_state_get_copied", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fadvise", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fallocate", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fchmod", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fchown", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fclonefileat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_add_seals", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_fullfsync", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_get_seals", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_getfl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_global_nocache", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_lock", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_nocache", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_rdadvise", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcntl_setfl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fcopyfile", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fdatasync", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fgetxattr", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "flistxattr", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "flock", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fremovexattr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fsetxattr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fstat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fstatfs", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fstatvfs", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "fsync", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "ftruncate", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "futimens", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "getpath", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "getxattr", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "lgetxattr", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "link", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "linkat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "listxattr", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "llistxattr", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "lremovexattr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "lsetxattr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "memfd_create", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "mkdir", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "mkdirat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "mknodat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "open", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "openat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "openat2", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "readlinkat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "removexattr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "rename", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "renameat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "renameat2", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "seek", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "sendfile", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "setxattr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "statat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "symlink", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "symlinkat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "sync", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "syncfs", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "tell", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "unlinkat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::fs::syscalls", "utimensat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "close", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "dup", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "dup2", 4).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "dup3", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "fcntl_dupfd", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "fcntl_dupfd_cloexec", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "fcntl_getfd", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "fcntl_setfd", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "pread", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "preadv", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "preadv2", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "pwrite", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "pwritev", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "pwritev2", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "read", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "readv", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "try_close", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "write", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io::syscalls", "writev", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io_uring::syscalls", "io_uring_enter", 3).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io_uring::syscalls", "io_uring_register", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io_uring::syscalls", "io_uring_register_with", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::io_uring::syscalls", "io_uring_setup", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "madvise", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "mlock", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "mlock_with", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "mlockall", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "mmap", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "mmap_anonymous", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "mprotect", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "mremap", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "mremap_fixed", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "msync", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "munlock", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "munlockall", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "munmap", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mm::syscalls", "userfaultfd", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_create", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_create_excl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_reconfigure", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_set_binary", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_set_fd", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_set_flag", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_set_path", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_set_path_empty", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsconfig_set_string", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsmount", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fsopen", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "fspick", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "mount", 6).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "move_mount", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "open_tree", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::mount::syscalls", "unmount", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "get_txtime", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_freebind", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_mtu", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_mtu_discover", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_multicast_if", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_multicast_loop", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_multicast_ttl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_original_dst", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_recvtos", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_tos", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ip_ttl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_freebind", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_mtu", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_mtu_discover", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_multicast_hops", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_multicast_if", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_multicast_loop", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_original_dst", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_recvtclass", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_tclass", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_unicast_hops", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "ipv6_v6only", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_add_membership", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_add_membership_with_ifindex", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_add_source_membership", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_drop_membership", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_drop_membership_with_ifindex", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_drop_source_membership", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_freebind", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_mtu_discover", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_multicast_if", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_multicast_if_with_ifindex", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_multicast_loop", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_multicast_ttl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_recvtos", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_tos", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ip_ttl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_add_membership", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_drop_membership", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_freebind", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_mtu_discover", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_multicast_hops", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_multicast_if", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_multicast_loop", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_recvtclass", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_tclass", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_unicast_hops", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_ipv6_v6only", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_broadcast", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_incoming_cpu", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_keepalive", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_linger", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_nosigpipe", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_oobinline", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_passcred", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_recv_buffer_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_recv_buffer_size_force", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_reuseaddr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_reuseport", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_reuseport_lb", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_send_buffer_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_send_buffer_size_force", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_socket_timeout", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_congestion", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_cork", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_keepcnt", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_keepidle", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_keepintvl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_nodelay", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_quickack", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_thin_linear_timeouts", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_tcp_user_timeout", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_txtime", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_xdp_rx_ring_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_xdp_tx_ring_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_xdp_umem_completion_ring_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_xdp_umem_fill_ring_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "set_xdp_umem_reg", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_acceptconn", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_broadcast", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_cookie", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_domain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_error", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_incoming_cpu", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_keepalive", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_linger", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_nosigpipe", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_oobinline", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_passcred", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_peercred", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_protocol", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_recv_buffer_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_reuseaddr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_reuseport", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_reuseport_lb", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_send_buffer_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_timeout", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "socket_type", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_congestion", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_cork", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_keepcnt", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_keepidle", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_keepintvl", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_nodelay", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_quickack", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_thin_linear_timeouts", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "tcp_user_timeout", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "xdp_mmap_offsets", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "xdp_options", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::sockopt", "xdp_statistics", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "accept", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "accept_with", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "acceptfrom", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "acceptfrom_with", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "bind", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "connect", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "connect_unspec", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "getpeername", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "getsockname", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "listen", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "recv", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "recvfrom", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "recvmsg", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "send", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "sendmmsg", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "sendmsg", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "sendmsg_addr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "sendto", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "shutdown", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "socket", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "socket_with", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::net::syscalls", "socketpair", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "clock_ticks_per_second", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "entry", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "exe_phdrs", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "init", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "linux_execfn", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "linux_hwcap", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "linux_minsigstksz", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "linux_secure", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "page_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::param::auxv", "random", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pid::syscalls", "getpid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pipe::syscalls", "fcntl_getpipe_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pipe::syscalls", "fcntl_setpipe_size", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pipe::syscalls", "pipe", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pipe::syscalls", "pipe_with", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pipe::syscalls", "splice", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pipe::syscalls", "tee", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pipe::syscalls", "vmsplice", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "fchdir", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "fcntl_getlk", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getgroups", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getpgid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getpgrp", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getppid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getpriority_pgrp", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getpriority_process", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getpriority_user", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getrlimit", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "getsid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "kill_current_process_group", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "kill_process", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "kill_process_group", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "nice", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "pidfd_getfd", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "pidfd_open", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "pidfd_send_signal", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "pivot_root", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "prlimit", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "setpgid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "setpriority_pgrp", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "setpriority_process", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "setpriority_user", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "setrlimit", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "setsid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "test_kill_current_process_group", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "test_kill_process", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "test_kill_process_group", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "umask", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "wait", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "waitid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "waitpgid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::syscalls", "waitpid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::wait", "WEXITSTATUS", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::wait", "WIFCONTINUED", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::wait", "WIFEXITED", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::wait", "WIFSIGNALED", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::wait", "WIFSTOPPED", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::wait", "WSTOPSIG", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::process::wait", "WTERMSIG", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pty::syscalls", "grantpt", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pty::syscalls", "openpt", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pty::syscalls", "ptsname", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::pty::syscalls", "unlockpt", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::rand::syscalls", "getrandom", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "execve", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "execveat", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "exit_group", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_brk", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_fork", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_sigaction", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_sigaltstack", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_sigpending", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_sigprocmask", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_sigsuspend", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_sigtimedwait", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_sigwait", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "kernel_sigwaitinfo", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls", "tkill", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls::tls", "arm_set_tls", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls::tls", "exit_thread", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls::tls", "set_fs", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls::tls", "set_thread_area", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::runtime::syscalls::tls", "set_tid_address", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::shm::syscalls", "shm_open", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::system::syscalls", "delete_module", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::system::syscalls", "finit_module", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::system::syscalls", "init_module", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::system::syscalls", "reboot", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::system::syscalls", "setdomainname", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::system::syscalls", "sethostname", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::system::syscalls", "sysinfo", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::system::syscalls", "uname", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "cfmakeraw", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "isatty", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcdrain", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcflow", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcflush", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcgetattr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcgetpgrp", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcgetsid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcgetwinsize", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcsendbreak", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcsetattr", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcsetpgrp", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::termios::syscalls", "tcsetwinsize", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::cpu_set", "CPU_CLR", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::cpu_set", "CPU_COUNT", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::cpu_set", "CPU_EQUAL", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::cpu_set", "CPU_ISSET", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::cpu_set", "CPU_SET", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::cpu_set", "CPU_ZERO", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::futex::WaitFlags", "empty", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "clock_nanosleep_absolute", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "clock_nanosleep_relative", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "futex_waitv", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "gettid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "membarrier", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "membarrier_cpu", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "membarrier_query", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "nanosleep", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "sched_getaffinity", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "sched_getcpu", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "sched_setaffinity", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "sched_yield", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "setgid_thread", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "setgroups_thread", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "setresgid_thread", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "setresuid_thread", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::syscalls", "setuid_thread", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::thread::types", "raw_cpu_set_new", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::time::syscalls", "clock_getres", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::time::syscalls", "clock_gettime", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::time::syscalls", "clock_gettime_dynamic", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::time::syscalls", "clock_settime", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::time::syscalls", "timerfd_create", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::time::syscalls", "timerfd_gettime", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::time::syscalls", "timerfd_settime", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::ugid::syscalls", "getegid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::ugid::syscalls", "geteuid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::ugid::syscalls", "getgid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "backend::ugid::syscalls", "getuid", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "c", "CMSG_SPACE", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "c", "cfgetispeed", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "c", "cfgetospeed", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "core::mem", "transmute", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "core::num::NonZeroI32", "new", 7).
+pkg_open_at(crates, "rustix", "1.1.6", "core::num::NonZeroI32", "new_unchecked", 6).
+pkg_open_at(crates, "rustix", "1.1.6", "core::num::NonZeroU32", "new_unchecked", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "core::num::NonZeroU8", "new", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "core::num::NonZeroUsize", "from", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "linux_raw_sys::signal_macros", "sig_ign", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "mem", "transmute", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "std::os::unix::ffi::OsStrExt", "from_bytes", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "std::os::wasi::ffi::OsStrExt", "from_bytes", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "epoll_add", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "epoll_create", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "epoll_del", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "epoll_mod", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "epoll_wait", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "inotify_add_watch", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "inotify_init1", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "inotify_rm_watch", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "kevent", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "kqueue", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "port_associate", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "port_create", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "port_dissociate", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "port_get", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "port_getn", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "port_getn_query", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "port_send", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "prctl", 8).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "setns", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "syscalls", "unshare", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "windows_sys::Win32::Networking::WinSock", "WSACleanup", 1).
+pkg_open_at(crates, "rustix", "1.1.6", "windows_sys::Win32::Networking::WinSock", "WSAGetLastError", 2).
+pkg_open_at(crates, "rustix", "1.1.6", "windows_sys::Win32::Networking::WinSock", "WSAStartup", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::event::kqueue::kevent_timespec", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::fs::abs::_readlink", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::fs::abs::open", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::fs::at::_readlinkat", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::fs::at::mknodat", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::fs::raw_dir::RawDirEntry::file_type", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::fs::statx::compat::statx", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::io::read_write::read", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::io_uring::io_uring_ptr::new", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::io_uring::io_uring_ptr::null", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::ioctl::_ioctl", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::ioctl::_ioctl_readonly", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::ioctl::ioctl", 14).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::addr::SocketAddr::with_sockaddr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::addr::SocketAddrArg::as_any", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::addr::SocketAddrArg::write_sockaddr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::addr::SocketAddrUnix::with_sockaddr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::addr::SocketAddrV4::with_sockaddr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::addr::SocketAddrV6::with_sockaddr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::send_recv::msg::AncillaryDrain::advance", 5).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::send_recv::msg::AncillaryDrain::fold", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::send_recv::msg::RecvAncillaryBuffer::clear", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::send_recv::msg::SendAncillaryBuffer::push", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::send_recv::msg::SendAncillaryBuffer::push_ancillary", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::send_recv::msg::__cmsg_aligned_space", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::send_recv::msg::messages::Messages::new", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::send_recv::msg::messages::Messages::size_hint", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::socket_addr_any::SocketAddrAny::address_family", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::socket_addr_any::SocketAddrAny::fmt", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::socket_addr_any::SocketAddrAny::new", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::types::netlink::SocketAddrNetlink::try_from", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::types::xdp::SocketAddrXdp::try_from", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::types::xdp::SocketAddrXdp::with_sockaddr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::net::types::xdp::SocketAddrXdpWithSharedUmem::with_sockaddr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::Component::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::Components::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::Cow::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::DecInt::as_str", 3).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::DecInt::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::Iter::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::OsStr::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::OsString::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::Path::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::PathBuf::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::String::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::Vec::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::option_into_with_c_str", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::arg::str::into_with_c_str", 32).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::dec_int::DecInt::as_bytes", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::dec_int::DecInt::as_bytes_with_nul", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::dec_int::DecInt::as_c_str", 3).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::dec_int::DecInt::as_str", 3).
+pkg_via(crates, "rustix", "1.1.6", "rustix::path::dec_int::DecInt::new", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::pid::Pid::from_raw", 6).
+pkg_via(crates, "rustix", "1.1.6", "rustix::pid::Pid::from_raw_unchecked", 3).
+pkg_via(crates, "rustix", "1.1.6", "rustix::prctl::prctl_1arg", 15).
+pkg_via(crates, "rustix", "1.1.6", "rustix::prctl::prctl_2args", 28).
+pkg_via(crates, "rustix", "1.1.6", "rustix::prctl::prctl_3args", 8).
+pkg_via(crates, "rustix", "1.1.6", "rustix::prctl::prctl_get_at_arg2", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::prctl::prctl_get_at_arg2_optional", 6).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::chdir::_getcwd", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::procctl::procctl", 4).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::procctl::procctl_get_optional", 5).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::procctl::procctl_set", 3).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::continued", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::dumped", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::exit_status", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::exited", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::killed", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::si_status", 4).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::stopped", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::stopping_signal", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::terminating_signal", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::trapped", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitIdStatus::trapping_signal", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitStatus::continued", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitStatus::exit_status", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitStatus::exited", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitStatus::signaled", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitStatus::stopped", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitStatus::stopping_signal", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::process::wait::WaitStatus::terminating_signal", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::pty::Tiocgptpeer::as_ptr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::signal::Signal::from_named_raw_nonzero", 3).
+pkg_via(crates, "rustix", "1.1.6", "rustix::signal::Signal::from_raw_unchecked", 3).
+pkg_via(crates, "rustix", "1.1.6", "rustix::stdio::take_stderr", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::stdio::take_stdin", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::stdio::take_stdout", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::system::Uname::domainname", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::system::Uname::machine", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::system::Uname::nodename", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::system::Uname::release", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::system::Uname::sysname", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::system::Uname::version", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::termios::tty::_ttyname", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::termios::types::Termios::input_speed", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::termios::types::Termios::output_speed", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::termios::types::speed::decode", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::thread::futex::Wait::new", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::thread::futex::WaitPtr::new", 6).
+pkg_via(crates, "rustix", "1.1.6", "rustix::thread::libcap::capget", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::thread::libcap::capset", 1).
+pkg_via(crates, "rustix", "1.1.6", "rustix::thread::sched::CpuSet::is_set", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::thread::sched::CpuSet::new", 2).
+pkg_via(crates, "rustix", "1.1.6", "rustix::thread::sched::CpuSet::set", 1).

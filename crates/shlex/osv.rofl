@@ -1,0 +1,13 @@
+-- written by rofl/scanners/crates_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem crates.io, which
+-- carries RustSec) says of this crate: osv_checked(crates, Name, LatestVersion, Advisories, Day), advisory(crates,
+-- Name, Id, Severity, Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not
+-- fixed, "<=V" last affected), affects_latest(crates, Name, Version, Id).
+osv_checked(crates, "shlex", "2.0.1", 2, 20261213).
+advisory(crates, "shlex", "GHSA-r7qv-8r2h-pg27", "low", "Multiple issues involving quote API in shlex").
+advisory_alias("GHSA-r7qv-8r2h-pg27", "CVE-2024-58266").
+advisory_alias("GHSA-r7qv-8r2h-pg27", "RUSTSEC-2024-0006").
+advisory_range("GHSA-r7qv-8r2h-pg27", "shlex", "0", "1.3.0").
+advisory(crates, "shlex", "RUSTSEC-2024-0006", "unrated", "Multiple issues involving quote API").
+advisory_alias("RUSTSEC-2024-0006", "CVE-2024-58266").
+advisory_alias("RUSTSEC-2024-0006", "GHSA-r7qv-8r2h-pg27").
+advisory_range("RUSTSEC-2024-0006", "shlex", "0.0.0-0", "1.3.0").

@@ -1,0 +1,126 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read hyper 1.13.1:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "hyper", "1.13.1", "hyper", 171, 119, 20261213).
+pkg_depends(crates, "hyper", "1.13.1", "atomic-waker").
+pkg_depends(crates, "hyper", "1.13.1", "bytes").
+pkg_depends(crates, "hyper", "1.13.1", "futures-channel").
+pkg_depends(crates, "hyper", "1.13.1", "futures-core").
+pkg_depends(crates, "hyper", "1.13.1", "futures-util").
+pkg_depends(crates, "hyper", "1.13.1", "h2").
+pkg_depends(crates, "hyper", "1.13.1", "http").
+pkg_depends(crates, "hyper", "1.13.1", "http-body").
+pkg_depends(crates, "hyper", "1.13.1", "http-body-util").
+pkg_depends(crates, "hyper", "1.13.1", "httparse").
+pkg_depends(crates, "hyper", "1.13.1", "httpdate").
+pkg_depends(crates, "hyper", "1.13.1", "itoa").
+pkg_depends(crates, "hyper", "1.13.1", "pin-project-lite").
+pkg_depends(crates, "hyper", "1.13.1", "smallvec").
+pkg_depends(crates, "hyper", "1.13.1", "tokio").
+pkg_depends(crates, "hyper", "1.13.1", "tracing").
+pkg_depends(crates, "hyper", "1.13.1", "want").
+pkg_dep_as(crates, "hyper", "atomic-waker", "atomic_waker").
+pkg_dep_as(crates, "hyper", "bytes", "bytes").
+pkg_dep_as(crates, "hyper", "futures-channel", "futures_channel").
+pkg_dep_as(crates, "hyper", "futures-core", "futures_core").
+pkg_dep_as(crates, "hyper", "futures-util", "futures_util").
+pkg_dep_as(crates, "hyper", "h2", "h2").
+pkg_dep_as(crates, "hyper", "http", "http").
+pkg_dep_as(crates, "hyper", "http-body", "http_body").
+pkg_dep_as(crates, "hyper", "http-body-util", "http_body_util").
+pkg_dep_as(crates, "hyper", "httparse", "httparse").
+pkg_dep_as(crates, "hyper", "httpdate", "httpdate").
+pkg_dep_as(crates, "hyper", "itoa", "itoa").
+pkg_dep_as(crates, "hyper", "pin-project-lite", "pin_project_lite").
+pkg_dep_as(crates, "hyper", "smallvec", "smallvec").
+pkg_dep_as(crates, "hyper", "tokio", "tokio").
+pkg_dep_as(crates, "hyper", "tracing", "tracing").
+pkg_dep_as(crates, "hyper", "want", "want").
+pkg_derived_with(crates, "hyper", "1.13.1", "bytes/1.12.2/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "futures-channel/0.3.34/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "futures-core/0.3.34/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "futures-util/0.3.34/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "http/1.6.0/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "http-body/1.1.0/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "itoa/1.0.19/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "pin-project-lite/0.2.19/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "smallvec/1.16.6/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "tokio/1.54.2/effects.rofl").
+pkg_derived_with(crates, "hyper", "1.13.1", "tracing/0.1.44/effects.rofl").
+pkg_open_at(crates, "hyper", "1.13.1", "", "debug!", 4).
+pkg_open_at(crates, "hyper", "1.13.1", "", "trace!", 2).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "__hyper_downcast", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "all", 3).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "any", 3).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "clone", 5).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "flow_control", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "graceful_shutdown", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "ignore_invalid_headers_in_requests", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "into_inner", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "is_closed", 2).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "lock", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "new", 2).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "poll_flush", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "poll_read", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "poll_ready", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "poll_shutdown", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "poll_trailers", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "poll_write", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "poll_write_vectored", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "release_capacity", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "?", "send", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "Bytes", "from", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "ParserConfig", "default", 2).
+pkg_open_at(crates, "hyper", "1.13.1", "SizeHint", "default", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "bytes::Bytes", "from", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "dispatch", "channel", 2).
+pkg_open_at(crates, "hyper", "1.13.1", "h2::ext::Protocol", "from", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "h2::ext::Protocol", "from_static", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "http_body::SizeHint", "default", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "httparse::ParserConfig", "default", 2).
+pkg_open_at(crates, "hyper", "1.13.1", "self", "poll_write", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "self", "read", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "self", "write", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "std::mem", "transmute", 1).
+pkg_open_at(crates, "hyper", "1.13.1", "std::ptr", "addr_of!", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::body::chan::Receiver::poll_next", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::body::incoming::Incoming::is_end_stream", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::body::incoming::Incoming::size_hint::opt_len", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::conn::http1::Builder::handshake", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::conn::http1::Builder::new", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::conn::http1::Connection::into_parts", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::conn::http1::Connection::poll_without_shutdown", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::conn::http1::SendRequest::poll_ready", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::conn::http2::Builder::handshake", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::conn::http2::SendRequest::is_closed", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::conn::http2::SendRequest::poll_ready", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::client::dispatch::Sender::unbound", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::common::io::rewind::Rewind::is_write_vectored", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::common::time::Time::check", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::error::Error::description", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::error::Error::find_source", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::error::Error::new_h2", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::ext::informational::on_informational_raw", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::ffi::body::UserBody::poll_data", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::ffi::task::hyper_context::wrap", 2).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h1::conn::Conn::disable_keep_alive", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h1::conn::Conn::new", 2).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h1::conn::Conn::set_flush_pipeline", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h1::dispatch::Dispatcher::into_inner", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h1::dispatch::Dispatcher::poll_without_shutdown", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h2::client::ClientTask::current_max_recv_streams", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h2::client::ClientTask::current_max_send_streams", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h2::client::ClientTask::is_extended_connect_protocol_enabled", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h2::client::handshake", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h2::ping::Recorder::record_data", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::proto::h2::ping::Recorder::record_non_data", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::upgrade::Pending::fulfill", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::upgrade::Pending::manual", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::upgrade::sealed::Request::on_upgrade", 1).
+pkg_via(crates, "hyper", "1.13.1", "hyper::upgrade::sealed::Response::on_upgrade", 1).

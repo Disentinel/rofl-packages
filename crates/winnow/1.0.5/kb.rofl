@@ -1,0 +1,207 @@
+-- written by rofl/scanners/crates_kb.py derive; do not edit. How far @rust read winnow 1.0.5:
+-- pkg_derived(crates, Name, Version, Lib, Members, Closed, Day): Lib the library's name as a path writes it, a
+-- member a public function (a method of a public type: its root is the type's path); pkg_depends: the crates its
+-- library depends on (pkg_dep_as: the name its code writes it by); pkg_derived_with: the rows of other crates it was read
+-- with. Why the open members are open, counted: pkg_open_at(crates, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says ("?" a method of a value of no known type); pkg_via(crates, Name, Version, Fn, N):
+-- N members call the crate's function Fn, which is open; pkg_ffi: N members are foreign (extern) functions, said
+-- by the C beneath them; pkg_proc_macro: a procedural macro, run by the compiler and never by the program;
+-- pkg_no_entry: no library read.
+pkg_derived(crates, "winnow", "1.0.5", "winnow", 723, 328, 20261213).
+pkg_depends(crates, "winnow", "1.0.5", "anstream").
+pkg_depends(crates, "winnow", "1.0.5", "anstyle").
+pkg_depends(crates, "winnow", "1.0.5", "is_terminal_polyfill").
+pkg_depends(crates, "winnow", "1.0.5", "memchr").
+pkg_depends(crates, "winnow", "1.0.5", "terminal_size").
+pkg_dep_as(crates, "winnow", "anstream", "anstream").
+pkg_dep_as(crates, "winnow", "anstyle", "anstyle").
+pkg_dep_as(crates, "winnow", "is_terminal_polyfill", "is_terminal_polyfill").
+pkg_dep_as(crates, "winnow", "memchr", "memchr").
+pkg_dep_as(crates, "winnow", "terminal_size", "terminal_size").
+pkg_derived_with(crates, "winnow", "1.0.5", "memchr/2.8.4/effects.rofl").
+pkg_open_at(crates, "winnow", "1.0.5", "", "dispatch!", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "accumulate", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "add_context", 2).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "as_bstr", 12).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "as_ptr", 2).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "backtrack", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "checkpoint", 29).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "choice", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "clone", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "cloned", 4).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "complete", 8).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "contains_token", 4).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "current_token_start", 7).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "cut", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "enumerate", 4).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "eof_offset", 14).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "find_slice", 11).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "finish", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "from_external_error", 2).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "from_input", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "from_recoverable_error", 2).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "g", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "initial", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "into_inner", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "is_backtrack", 4).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "is_hex_digit", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "is_incomplete", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "is_partial", 10).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "is_partial_supported", 26).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "is_recovery_supported", 2).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "iter", 4).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "iter_offsets", 7).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "map_input", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "max_nibbles", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "needed", 3).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "new", 13).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "next_slice", 15).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "next_slice_unchecked", 8).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "next_token", 7).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "offset_at", 9).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "offset_for", 8).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "parse_next", 43).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "parse_slice", 2).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "peek_slice", 9).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "peek_slice_unchecked", 8).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "peek_token", 7).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "previous_token_end", 7).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "reset", 24).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "restore_partial", 7).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "slice_len", 9).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "to_usize", 4).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "trace", 8).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "try_from_dec_int", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "try_from_dec_uint", 1).
+pkg_open_at(crates, "winnow", "1.0.5", "?", "update_slice", 9).
+pkg_open_at(crates, "winnow", "1.0.5", "NonZeroUsize", "new", 2).
+pkg_open_at(crates, "winnow", "1.0.5", "core::num::NonZeroUsize", "new", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::ascii::caseless::Caseless::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::ascii::escaped_internal", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::ascii::escaped_transform_internal", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::ascii::take_float_or_exceptions", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::ascii::till_line_ending_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::be_uint", 12).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::stream::Bits::checkpoint", 3).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::stream::Bits::eof_offset", 5).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::stream::Bits::iter_offsets", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::stream::Bits::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::stream::Bits::peek_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::stream::Bits::reset", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::stream::next_bit", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::stream::peek_bit", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::take", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::bits::take_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::i8", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::le_uint", 12).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::length_take", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::u8", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::binary::u8_", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::branch::alt", 3).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::core::opt", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::debug::internals::Trace::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::debug::trace_result", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::expression::Expression::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::expression::expression_impl", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::AndThen::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::ByRef::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::CompleteErr::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::Context::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::ContextWith::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::DefaultValue::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::ErrInto::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::FlatMap::parse_next", 69).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::Map::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::MapErr::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::OutputInto::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::ParseTo::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::ResumeAfter::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::RetryAfter::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::Span::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::Take::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::TryMap::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::Value::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::Verify::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::VerifyMap::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::Void::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::WithSpan::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::WithTaken::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::resume_after_inner", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::impls::retry_after_inner", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::Repeat::parse_next", 70).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::fold_repeat0_", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::fold_repeat1_", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::fold_repeat_m_n_", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::fold_repeat_n_", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::repeat_till0_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::repeat_till_m_n_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::separated0_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::separated1_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::separated_m_n_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::separated_n_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::try_fold_m_n", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::combinator::multi::verify_fold_m_n", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::error::ParseError::new", 3).
+pkg_via(crates, "winnow", "1.0.5", "winnow::error::TreeError::map_input", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::parser::Box::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::parser::char::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::parser::str::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::parser::u8::parse_next", 68).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::Needed::new", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::bstr::BStr::checkpoint", 3).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::bstr::BStr::from_bytes", 6).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::bstr::BStr::new", 8).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::bstr::BStr::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::bytes::Bytes::checkpoint", 3).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::bytes::Bytes::from_bytes", 6).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::bytes::Bytes::new", 8).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::bytes::Bytes::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::locating::LocatingSlice::checkpoint", 3).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::locating::LocatingSlice::eof_offset", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::locating::LocatingSlice::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::locating::LocatingSlice::offset_from", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::locating::LocatingSlice::peek_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::locating::LocatingSlice::reset", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::partial::Partial::checkpoint", 3).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::partial::Partial::eof_offset", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::partial::Partial::new", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::partial::Partial::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::partial::Partial::offset_from", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::partial::Partial::peek_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::partial::Partial::reset", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::recoverable::Recoverable::checkpoint", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::recoverable::Recoverable::eof_offset", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::recoverable::Recoverable::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::recoverable::Recoverable::offset_from", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::recoverable::Recoverable::peek_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::recoverable::Recoverable::reset", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::stateful::Stateful::checkpoint", 3).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::stateful::Stateful::eof_offset", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::stateful::Stateful::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::stateful::Stateful::offset_from", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::stateful::Stateful::peek_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::stateful::Stateful::reset", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::str::checkpoint", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::str::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::token::TokenSlice::checkpoint", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::token::TokenSlice::complete", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::token::TokenSlice::current_token_start", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::token::TokenSlice::eof_offset", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::token::TokenSlice::next_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::token::TokenSlice::offset_from", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::token::TokenSlice::peek_slice", 4).
+pkg_via(crates, "winnow", "1.0.5", "winnow::stream::token::TokenSlice::previous_token_end", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::any_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::literal", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::literal_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::one_of", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take_till0", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take_till1", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take_till_m_n", 2).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take_until0_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take_until1_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take_until_m_n_", 1).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::take_while", 14).
+pkg_via(crates, "winnow", "1.0.5", "winnow::token::tests::TokenKind::parse_next", 68).
