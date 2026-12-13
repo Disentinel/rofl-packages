@@ -4,7 +4,7 @@
 -- was read with; pkg_open(npm, Name, Version, Member, Root, Key): the outside call no row says that keeps the
 -- member open; pkg_unplaced(npm, Name, Version, Member, File, Line): a call the model could not place;
 -- pkg_load_effect: what loading the entry does; pkg_no_entry: no JS entry (types or a binary only).
-pkg_derived(npm, "agent-base", "9.0.0", "dist/index.js", 12, 8, 20261213).
+pkg_derived(npm, "agent-base", "9.0.0", "dist/index.js", 12, 9, 20261213).
 pkg_member(npm, "agent-base", "9.0.0", "Agent").
 pkg_member(npm, "agent-base", "9.0.0", "Agent.createConnection").
 pkg_member(npm, "agent-base", "9.0.0", "Agent.createSocket").
@@ -18,10 +18,8 @@ pkg_member(npm, "agent-base", "9.0.0", "json").
 pkg_member(npm, "agent-base", "9.0.0", "req").
 pkg_member(npm, "agent-base", "9.0.0", "toBuffer").
 pkg_open(npm, "agent-base", "9.0.0", "Agent.createSocket", "http.Agent", "getName").
-pkg_open(npm, "agent-base", "9.0.0", "Agent.createSocket", "https", "call").
-pkg_open(npm, "agent-base", "9.0.0", "Agent.createSocket", "net", "Socket").
+pkg_open(npm, "agent-base", "9.0.0", "Agent.createSocket", "https", "getName").
 pkg_open(npm, "agent-base", "9.0.0", "Agent.getName", "http.Agent", "getName").
-pkg_open(npm, "agent-base", "9.0.0", "Agent.getName", "https", "call").
-pkg_open(npm, "agent-base", "9.0.0", "Agent.incrementSockets", "net", "Socket").
+pkg_open(npm, "agent-base", "9.0.0", "Agent.getName", "https", "getName").
 pkg_open(npm, "agent-base", "9.0.0", "req", "http.request", "once").
 pkg_open(npm, "agent-base", "9.0.0", "req", "https.request", "once").
