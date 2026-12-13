@@ -1,0 +1,15 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "sharpcompress", "0.50.12", 3, 20261213).
+advisory(nuget, "sharpcompress", "GHSA-6c8g-7p36-r338", moderate, "SharpCompress has directory traversal via directory entries in WriteToDirectory (zip slip variant)").
+advisory_alias("GHSA-6c8g-7p36-r338", "CVE-2026-44788").
+advisory_range("GHSA-6c8g-7p36-r338", "sharpcompress", "0", "0.48.0").
+advisory(nuget, "sharpcompress", "GHSA-fxh6-w476-hgr4", moderate, "Directory Traversal in SharpCompress").
+advisory_alias("GHSA-fxh6-w476-hgr4", "CVE-2018-1002206").
+advisory_alias("GHSA-fxh6-w476-hgr4", "SNYK-DOTNET-SHARPCOMPRESS-60246").
+advisory_range("GHSA-fxh6-w476-hgr4", "sharpcompress", "0", "0.21.0").
+advisory(nuget, "sharpcompress", "GHSA-jp7f-grcv-6mjf", moderate, "Partial path traversal in sharpcompress").
+advisory_alias("GHSA-jp7f-grcv-6mjf", "CVE-2021-39208").
+advisory_range("GHSA-jp7f-grcv-6mjf", "sharpcompress", "0", "0.29").

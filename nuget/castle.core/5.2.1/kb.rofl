@@ -1,0 +1,745 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read castle.core 5.2.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "castle.core", "5.2.1", "https://github.com/castleproject/Core 4d62205a258dcdf4c14452b37840d6a2d64cf813 nuspec src/Castle.Core/Castle.Core.csproj", 1100, 483, 20261213).
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "AbstractDictionaryAdapter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "AbstractDictionaryAdapterVisitor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "BindingList").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "BindingListInitializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "CascadingDictionaryAdapter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "ComponentAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DefaultPropertyGetter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DictionaryAdapterAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DictionaryAdapterBase").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DictionaryAdapterExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DictionaryAdapterFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DictionaryAdapterInstance").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DictionaryAdapterMeta").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DictionaryBehaviorAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DictionaryValidateGroup").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DynamicDictionary").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DynamicValue").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "DynamicValueDelegate").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "EditableBindingList").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "EditableList").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "FetchAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "GenericDictionaryAdapter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "GroupAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "IfExistsAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "KeyAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "KeyPrefixAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "KeySubstitutionAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "ListProjection").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "MemberwiseEqualityHashCodeStrategy").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "MultiLevelEditAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "NameValueCollectionAdapter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "NewGuidAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "OnDemandAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "PropertyChangedEventArgsEx").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "PropertyChangingEventArgsEx").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "PropertyDescriptor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "ReferenceAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "RemoveIfAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "RemoveIfEmptyAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "SetProjection").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "StringFormatAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "StringListAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "StringStorageAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "StringValuesAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "SuppressNotificationsAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "TypeKeyPrefixAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "VirtualObject").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "VirtualSite").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "VolatileAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "XmlDefaultsAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter", "XmlNamespaceAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "CompiledXPath").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "CompiledXPathNode").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "CompiledXPathStep").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "CursorFlagsExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "DefaultXmlReferenceFormat").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "DictionaryAdapterExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "RealizableExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "SingletonDispenser").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "SysXmlCursor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "SysXmlExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "SysXmlNode").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "SysXmlSubtreeIterator").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "Try").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "TypeExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "Wsdl").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XPathAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XPathBehaviorAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XPathCompiler").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XPathExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XPathFunctionAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XPathNode").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XPathReadOnlyCursor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XPathVariableAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XRef").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlAdapter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlArrayBehaviorAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlArraySerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlAttributeBehaviorAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlCollectionSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlComponentSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlContext").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlContextBase").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlCustomSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlDefaultBehaviorAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlDefaultSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlDynamicSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlElementBehaviorAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlEnumerationSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlIgnoreBehaviorAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlIncludedType").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlIncludedTypeMapExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlIncludedTypeSet").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlKnownType").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlKnownTypeMapExtensions").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlKnownTypeSet").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlListSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlMetadata").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlMetadataBehavior").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlName").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlNameComparer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlNodeAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlNodeBase").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlPositionComparer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlReferenceManager").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlSelfAccessor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlSelfCursor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlSetSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlSimpleSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlStringSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlSubtreeReader").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlSubtreeWriter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlTypeSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "XmlXmlNodeSerializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "Xmlns").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "Xsd").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Components/DictionaryAdapter/Xml", "Xsi").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core", "ProxyServices").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core", "ReferenceEqualityComparer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core", "ReflectionBasedDictionaryAdapter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core", "StringObjectDictionaryAdapter").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Configuration", "AbstractConfiguration").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Configuration", "ConfigurationAttributeCollection").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Configuration", "ConfigurationCollection").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Configuration", "MutableConfiguration").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Configuration/Xml", "XmlConfigurationDeserializer").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Internal", "AttributesUtil").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Internal", "InternalsVisible").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "AbstractExtendedLoggerFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "AbstractLoggerFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "ConsoleFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "ConsoleLogger").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "DiagnosticsLogger").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "DiagnosticsLoggerFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "LevelFilteredLogger").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "LoggerException").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "NullLogFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "NullLogger").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "StreamLogger").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "StreamLoggerFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "TraceLogger").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Logging", "TraceLoggerFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "AbstractResource").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "AbstractStreamResource").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "AssemblyBundleResource").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "AssemblyResource").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "AssemblyResourceFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "ConfigResource").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "ConfigResourceFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "CustomUri").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "FileResource").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "FileResourceFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "ResourceException").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "StaticContentResource").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "UncResource").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Resource", "UncResourceFactory").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/Core/Smtp", "DefaultSmtpSender").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "AbstractInvocation").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "AllMethodsHook").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "CustomAttributeInfo").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "DefaultProxyBuilder").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "DynamicProxyException").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "FEATURE_SERIALIZATION").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "MixinData").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "ModuleScope").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "PersistentProxyBuilder").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "ProxyGenerator").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "ProxyUtil").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy", "StandardInterceptor").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Generators", "AttributesToAlwaysReplicate").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Generators", "AttributesToAvoidReplicating").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Internal", "CompositionInvocation").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Internal", "InheritanceInvocation").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Internal", "InheritanceInvocationWithoutTarget").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Internal", "InterfaceMethodWithoutTargetInvocation").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Internal", "TypeUtil").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Serialization", "CacheMappingsAttribute").
+pkg_type(nuget, "castle.core", "5.2.1", "Castle/DynamicProxy/Serialization", "ProxyObjectReference").
+pkg_depends(nuget, "castle.core", "5.2.1", "system.diagnostics.eventlog").
+pkg_depends(nuget, "castle.core", "5.2.1", "system.reflection.emit").
+pkg_open_at(nuget, "castle.core", "5.2.1", "AddRange", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "Array", "GetType", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "AssemblyBuilder", "Save", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "Clear", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "ConfigurationErrorsException", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "ConfigurationManager", "GetSection", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "CustomAttributeBuilder", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "Enum", "Parse", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "Equals", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "EventLog", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "EventLog", "CreateEventSource", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "EventLog", "SourceExists", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "EventSourceCreationData", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "FormatterServices", "GetSafeUninitializedObject", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "Func", "Invoke", 30).
+pkg_open_at(nuget, "castle.core", "5.2.1", "GC", "SuppressFinalize", 10).
+pkg_open_at(nuget, "castle.core", "5.2.1", "GetType", "", 3).
+pkg_open_at(nuget, "castle.core", "5.2.1", "GetType", "GetHashCode", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "HybridDictionary", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "ISupportInitialize", "BeginInit", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "ISupportInitialize", "EndInit", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "IXPathNavigable", "CreateNavigator", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "IXmlSerializable", "ReadXml", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "IXmlSerializable", "WriteXml", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "MailMessage", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "NameTable", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "ProxyGenerationOptions", "Initialize", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "ReferenceEquals", "", 8).
+pkg_open_at(nuget, "castle.core", "5.2.1", "RuntimeHelpers", "GetHashCode", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "StreamReader", "", 4).
+pkg_open_at(nuget, "castle.core", "5.2.1", "StreamWriter", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "TypeConverter", "CanConvertFrom", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "TypeConverter", "ConvertFrom", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathExpression", "Compile", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathExpression", "SetContext", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "AppendChild", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "Clone", 3).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "CreateAttributes", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "DeleteSelf", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "Evaluate", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "LookupNamespace", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "LookupPrefix", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "MoveToAttribute", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "MoveToFirstAttribute", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "MoveToFirstChild", 3).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "MoveToNext", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "MoveToNextAttribute", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "MoveToParent", 3).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "MoveToRoot", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNavigator", "ReadSubtree", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XPathNodeIterator", "MoveNext", 3).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlConvert", "EncodeLocalName", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlDocument", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlElement", "GetAttributeNode", 3).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlElement", "SetAttributeNode", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlNode", "CreateNavigator", 11).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlNode", "GetNamespaceOfPrefix", 3).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlNode", "GetPrefixOfNamespace", 3).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlNode", "WriteTo", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "Close", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "GetAttribute", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "LookupNamespace", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "MoveToAttribute", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "MoveToElement", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "MoveToFirstAttribute", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "MoveToNextAttribute", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "Read", 7).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "ReadAttributeValue", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlReader", "ResolveEntity", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlSerializer", "", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlSerializer", "CanDeserialize", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlSerializer", "Deserialize", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlSerializer", "Serialize", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlWriter", "LookupPrefix", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlWriter", "WriteAttributes", 6).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlWriter", "WriteNode", 6).
+pkg_open_at(nuget, "castle.core", "5.2.1", "XmlWriter", "WriteStartElement", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "accessor", "DynProxyGetTarget", 2).
+pkg_open_at(nuget, "castle.core", "5.2.1", "ctor", "GetParameters", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "delegateType", "IsDelegateType", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "interMixin", "GetType", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "key", "ToString", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "object", "GetType", 9).
+pkg_open_at(nuget, "castle.core", "5.2.1", "remove", "ShouldRemove", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "string", "Concat", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "Close", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "Flush", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteBase64", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteCData", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteCharEntity", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteChars", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteComment", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteEndAttribute", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteEndDocument", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteEndElement", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteEntityRef", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteFullEndElement", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteProcessingInstruction", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteRaw", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteStartAttribute", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteString", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteSurrogateCharEntity", 1).
+pkg_open_at(nuget, "castle.core", "5.2.1", "w", "WriteWhitespace", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/AbstractDictionaryAdapter.cs:24", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/DictionaryBehaviorAttribute.cs:22", 9).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/IfExistsAttribute.cs:23", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/OnDemandAttribute.cs:119", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/OnDemandAttribute.cs:128", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/OnDemandAttribute.cs:76", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/ReferenceAttribute.cs:23", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/VolatileAttribute.cs:23", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/XmlDefaultsAttribute.cs:20", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Coerce.cs:34", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Coerce.cs:37", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Copy.cs:42", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Copy.cs:52", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Create.cs:42", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Create.cs:46", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:104", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:131", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:141", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:83", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.cs:136", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.cs:160", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.cs:163", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.cs:175", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.cs:177", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterExtensions.cs:25", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterMeta.cs:113", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterMeta.cs:81", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterMeta.cs:84", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryValidateGroup.cs:34", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryValidateGroup.cs:35", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryValidateGroup.cs:87", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/GenericDictionaryAdapter.cs:36", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/MemberwiseEqualityHashCodeStrategy.cs:22", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/NameValueCollectionAdapter.cs:68", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:268", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:285", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:295", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:321", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:326", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:343", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:446", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/DynamicValue.cs:31", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/DynamicValue.cs:33", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:173", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:215", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:248", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:273", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:275", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:321", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:327", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:388", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:393", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:400", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:401", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:51", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:116", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:122", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:128", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:88", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:96", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/VirtualObject.cs:64", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/VirtualObject.cs:70", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/VirtualSite.cs:46", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/DefaultXmlReferenceFormat.cs:29", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/DefaultXmlReferenceFormat.cs:35", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/DefaultXmlReferenceFormat.cs:41", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/DefaultXmlReferenceFormat.cs:46", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/DefaultXmlReferenceFormat.cs:51", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/DefaultXmlReferenceFormat.cs:56", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlAdapter.cs:493", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:102", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:207", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:209", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:78", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:79", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:95", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:96", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:217", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:218", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:101", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:135", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:147", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:148", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:153", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:158", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:159", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:79", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:84", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:92", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:135", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:146", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:191", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:210", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:226", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:230", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:251", 9).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:263", 9).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:269", 9).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlArrayBehaviorAccessor.cs:53", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlArrayBehaviorAccessor.cs:64", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAttributeBehaviorAccessor.cs:56", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlDefaultBehaviorAccessor.cs:36", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlDefaultBehaviorAccessor.cs:47", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlElementBehaviorAccessor.cs:57", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlElementBehaviorAccessor.cs:64", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlElementBehaviorAccessor.cs:66", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlElementBehaviorAccessor.cs:76", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlElementBehaviorAccessor.cs:81", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlSelfAccessor.cs:34", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:105", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:114", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:129", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:74", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:91", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:98", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlExtensions.cs:29", 6).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlExtensions.cs:34", 6).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlExtensions.cs:40", 6).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlPositionComparer.cs:31", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:107", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:112", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:117", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:128", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:133", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:138", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:143", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:148", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:175", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:186", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:191", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:196", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:201", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:206", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:211", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:216", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlSelfCursor.cs:237", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:110", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:264", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:269", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:51", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlExtensions.cs:27", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlNode.cs:101", 3).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlNode.cs:232", 3).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlNode.cs:254", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlNode.cs:96", 3).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlSubtreeIterator.cs:30", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathNode.cs:163", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathNode.cs:168", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathNode.cs:173", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathReadOnlyCursor.cs:45", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathReadOnlyCursor.cs:47", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathReadOnlyCursor.cs:87", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/XRef.cs:24", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/XRef.cs:29", 4).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/XRef.cs:34", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/XRef.cs:39", 4).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/Xsi.cs:23", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/Xsi.cs:30", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/Xsi.cs:40", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/Xsi.cs:43", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/Xsi.cs:48", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/Xsi.cs:56", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Namespaces/Xsi.cs:60", 7).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlArraySerializer.cs:51", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlArraySerializer.cs:64", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlArraySerializer.cs:65", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlArraySerializer.cs:75", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlArraySerializer.cs:89", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlCollectionSerializer.cs:46", 3).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlCollectionSerializer.cs:69", 3).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlCollectionSerializer.cs:72", 3).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlComponentSerializer.cs:41", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlComponentSerializer.cs:46", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlComponentSerializer.cs:47", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlComponentSerializer.cs:63", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlComponentSerializer.cs:66", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlComponentSerializer.cs:69", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlDynamicSerializer.cs:33", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlDynamicSerializer.cs:39", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlDynamicSerializer.cs:41", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlXmlNodeSerializer.cs:34", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Types/IXmlIncludedTypeMap.cs:32", 4).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Types/IXmlKnownTypeMap.cs:32", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Types/XmlIncludedTypeSet.cs:61", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Types/XmlKnownTypeSet.cs:101", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Types/XmlKnownTypeSet.cs:106", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/DictionaryAdapterExtensions.cs:37", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/IRealizable.cs:34", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/IRealizable.cs:36", 8).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/XmlSubtreeReader.cs:39", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/XmlSubtreeReader.cs:40", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/XmlSubtreeWriter.cs:126", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Configuration/MutableConfiguration.cs:64", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Configuration/MutableConfiguration.cs:71", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Configuration/Xml/XmlConfigurationDeserializer.cs:59", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Configuration/Xml/XmlConfigurationDeserializer.cs:67", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Internal/AttributesUtil.cs:124", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/AbstractExtendedLoggerFactory.cs:32", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/AbstractExtendedLoggerFactory.cs:50", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/AbstractLoggerFactory.cs:32", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/AbstractLoggerFactory.cs:42", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:100", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:113", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:126", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:140", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:154", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:169", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:188", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:198", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:213", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:228", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:244", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:260", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:277", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:295", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:305", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:320", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:335", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:351", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:367", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:384", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:402", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:412", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:427", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:442", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:458", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:474", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:491", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:509", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:519", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:534", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:549", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:565", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:581", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:598", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:616", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:626", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:641", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:656", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:672", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:688", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:705", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:88", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Resource/IResource.cs:25", 2).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/AbstractInvocation.cs:107", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/AbstractInvocation.cs:116", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/AbstractInvocation.cs:126", 5).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/CustomAttributeInfo.cs:61", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/MixinData.cs:108", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/MixinData.cs:174", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/MixinData.cs:196", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/MixinData.cs:90", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ModuleScope.cs:168", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ModuleScope.cs:526", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerationOptions.cs:241", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerationOptions.cs:244", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerationOptions.cs:297", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerationOptions.cs:44", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:1022", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:1055", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:1090", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:861", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:891", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:924", 1).
+pkg_unplaced_at(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyUtil.cs:68", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Attributes/OnDemandAttribute.cs:OnDemandAttribute.GetInferredType", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Coerce.cs:DictionaryAdapterBase.Coerce", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Copy.cs:DictionaryAdapterBase.CopyTo", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Create.cs:DictionaryAdapterBase.Create", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:DictionaryAdapterBase.AddEditDependency", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:DictionaryAdapterBase.CancelEdit", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:DictionaryAdapterBase.ClearEditProperty", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:DictionaryAdapterBase.EndEdit", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Edit.cs:DictionaryAdapterBase.GetEditedProperty", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Notify.cs:DictionaryAdapterBase.NotifyPropertyChanged", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Notify.cs:DictionaryAdapterBase.TrackPropertyChangeScope.Notify", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.Validate.cs:DictionaryAdapterBase.Invalidate", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.cs:DictionaryAdapterBase.GetKey", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.cs:DictionaryAdapterBase.GetProperty", 4).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterBase.cs:DictionaryAdapterBase.Initialize", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterFactory.cs:DictionaryAdapterFactory.GetAdapter", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterFactory.cs:DictionaryAdapterFactory.GetAdapterMeta", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterFactory.cs:DictionaryAdapterFactory.InternalGetAdapter", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterFactory.cs:DictionaryAdapterFactory.InternalGetAdapterMeta", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterInstance.cs:DictionaryAdapterInstance.DictionaryAdapterInstance", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterInstance.cs:DictionaryAdapterInstance.MergeProperties", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterMeta.cs:DictionaryAdapterMeta.CollectSharedBehaviors", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterMeta.cs:DictionaryAdapterMeta.CreateDescriptor", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryAdapterMeta.cs:DictionaryAdapterMeta.InitializeMeta", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/DictionaryValidateGroup.cs:DictionaryValidateGroup.DictionaryValidateGroup", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:PropertyDescriptor.AddBehavior", 5).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:PropertyDescriptor.CopyBehaviors", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:PropertyDescriptor.GetKey", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:PropertyDescriptor.GetPropertyValue", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:PropertyDescriptor.ObtainTypeConverter", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:PropertyDescriptor.PropertyDescriptor", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/PropertyDescriptor.cs:PropertyDescriptor.SetPropertyValue", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/EditableList.cs:EditableList.CancelEdit", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:ListProjection.BeginEdit", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:ListProjection.CancelEdit", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:ListProjection.CancelNew", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:ListProjection.NotifyListReset", 5).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/ListProjection.cs:ListProjection.RemoveAt", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:SetProjection.Add", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:SetProjection.ExceptWith", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:SetProjection.Remove", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:SetProjection.Repopulate", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/SetProjection.cs:SetProjection.UnionWith", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Util/VirtualSite.cs:VirtualSite.Equals", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlAdapter.cs:XmlAdapter.HasProperty", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlAdapter.cs:XmlAdapter.TryGetAccessor", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlAdapter.cs:XmlAdapter.XmlAdapter", 4).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:XmlMetadata.GetDefaultXsiType", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:XmlMetadata.GetIncludedTypes", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:XmlMetadata.GetXmlMetadata", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlMetadata.cs:XmlMetadata.TryGetXmlMetadata", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.AddReference", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.OnAssignedValue", 8).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.OnAssigningValue", 9).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.OnGetStarting", 18).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.OnReplacingValue", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.Populate", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.RedirectNode", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.SetNotInGraph", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.TryGetCompatibleValue", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Core/XmlReferenceManager.cs:XmlReferenceManager.TryGetEntry", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:XPathBehaviorAccessor.GetDefaultPropertyValue", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XPathBehaviorAccessor.cs:XPathBehaviorAccessor.GetPropertyValueCore", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:XmlAccessor.CloneContext", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:XmlAccessor.Coerce", 8).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:XmlAccessor.GetValue", 8).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:XmlAccessor.GetValueCore", 9).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:XmlAccessor.IsPropertyDefined", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlAccessor.cs:XmlAccessor.SetValue", 8).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlArrayBehaviorAccessor.cs:XmlArrayBehaviorAccessor.ItemAccessor.Prepare", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlDefaultBehaviorAccessor.cs:XmlDefaultBehaviorAccessor.SelectPropertyNode", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlNodeAccessor.cs:XmlNodeAccessor.ConfigureDefaultAndIncludedTypes", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlNodeAccessor.cs:XmlNodeAccessor.ConfigureIncludedTypes", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlNodeAccessor.cs:XmlNodeAccessor.ConfigureKnownTypesFromAttributes", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Accessors/XmlNodeAccessor.cs:XmlNodeAccessor.IsMatch", 5).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:XmlContextBase.AddNamespace", 4).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:XmlContextBase.GeneratePrefix", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:XmlContextBase.LookupNamespace", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:XmlContextBase.LookupPrefix", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:XmlContextBase.TryGetDefinedPrefix", 4).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlContextBase.cs:XmlContextBase.TryGetPreferredPrefix", 4).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlExtensions.cs:XmlExtensions.PositionEquals", 4).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlName.cs:XmlName.ToString", 7).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlPositionComparer.cs:XmlPositionComparer.ComparandIterator.MoveNext", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/Base/XmlPositionComparer.cs:XmlPositionComparer.Equals", 6).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.Coerce", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.CoerceAttribute", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.CoerceElement", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.Create", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.CreateAttribute", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.CreateElement", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.IsAtEnd", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.MoveNext", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.MoveNextCore", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.MoveToEnd", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.Remove", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.RemoveAttribute", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.RequireCreatable", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlCursor.cs:SysXmlCursor.SysXmlCursor", 5).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlExtensions.cs:SysXmlExtensions.DefineNamespace", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlNode.cs:SysXmlNode.ClearAttribute", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlNode.cs:SysXmlNode.ClearAttributes", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlNode.cs:SysXmlNode.ClearChildren", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlNode.cs:SysXmlNode.SetAttributeCore", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/SystemXml/SysXmlSubtreeIterator.cs:SysXmlSubtreeIterator.SysXmlSubtreeIterator", 5).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/CompiledXPath.cs:CompiledXPath.Prepare", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/CompiledXPath.cs:CompiledXPath.SetContext", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/CompiledXPathStep.cs:CompiledXPathStep.SetContext", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathCompiler.cs:XPathCompiler.Compile", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathCompiler.cs:XPathCompiler.ParsePath", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathExtensions.cs:XPathExtensions.DeleteChildren", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathExtensions.cs:XPathExtensions.GetParent", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathExtensions.cs:XPathExtensions.GetRootElement", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathNode.cs:XPathNode.ClearAttribute", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathNode.cs:XPathNode.SetAttributeCore", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathReadOnlyCursor.cs:XPathReadOnlyCursor.Reset", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathReadOnlyCursor.cs:XPathReadOnlyCursor.SetAtNext", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Cursors/XPath/XPathReadOnlyCursor.cs:XPathReadOnlyCursor.XPathReadOnlyCursor", 5).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlCollectionSerializer.cs:XmlCollectionSerializer.GetValue", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Serializers/XmlCollectionSerializer.cs:XmlCollectionSerializer.GetValueCore", 6).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Types/IXmlKnownTypeMap.cs:XmlKnownTypeMapExtensions.Require", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/DictionaryAdapterExtensions.cs:DictionaryAdapterExtensions.CreateChildAdapter", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/Error.cs:Error.XPathNotCreatable", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/TypeExtensions.cs:TypeExtensions.GetComponentType", 11).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/XmlSubtreeReader.cs:XmlSubtreeReader.XmlSubtreeReader", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/XmlSubtreeWriter.cs:XmlSubtreeWriter.WriteEndElement", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Components.DictionaryAdapter/Xml/Internal/Utilities/XmlSubtreeWriter.cs:XmlSubtreeWriter.WriteStartElement", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Configuration/Xml/XmlConfigurationDeserializer.cs:XmlConfigurationDeserializer.GetDeserializedNode", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/AbstractExtendedLoggerFactory.cs:AbstractExtendedLoggerFactory.Create", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/AbstractLoggerFactory.cs:AbstractLoggerFactory.Create", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/DiagnosticsLogger.cs:DiagnosticsLogger.DiagnosticsLogger", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/DiagnosticsLogger.cs:DiagnosticsLogger.Dispose", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/LevelFilteredLogger.cs:LevelFilteredLogger.Log", 60).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/StreamLogger.cs:StreamLogger.Dispose", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/StreamLogger.cs:StreamLogger.StreamLogger", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/TraceLogger.cs:TraceLogger.Initialize", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/TraceLogger.cs:TraceLogger.InternalCreateChildLogger", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/TraceLogger.cs:TraceLogger.TraceLogger", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/TraceLoggerFactory.cs:TraceLoggerFactory.Create", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Logging/TraceLoggerFactory.cs:TraceLoggerFactory.InternalCreate", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/ReferenceEqualityComparer.cs:ReferenceEqualityComparer.Equals", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/ReferenceEqualityComparer.cs:ReferenceEqualityComparer.GetHashCode", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/ReflectionBasedDictionaryAdapter.cs:ReflectionBasedDictionaryAdapter.Read", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Resource/AbstractResource.cs:AbstractResource.Dispose", 8).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Resource/ConfigResource.cs:ConfigResource.ConfigResource", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Resource/ConfigResourceFactory.cs:ConfigResourceFactory.Create", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Smtp/DefaultSmtpSender.cs:DefaultSmtpSender.InternalSend", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/Core/Smtp/DefaultSmtpSender.cs:DefaultSmtpSender.Send", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/CustomAttributeInfo.cs:CustomAttributeInfo.AreMembersEquivalent", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/CustomAttributeInfo.cs:CustomAttributeInfo.CombineHashCodes", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/CustomAttributeInfo.cs:CustomAttributeInfo.CombineMemberHashCodes", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/CustomAttributeInfo.cs:CustomAttributeInfo.CustomAttributeInfo", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/CustomAttributeInfo.cs:CustomAttributeInfo.Equals", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/CustomAttributeInfo.cs:CustomAttributeInfo.GetAttributeArgumentValue", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/DefaultProxyBuilder.cs:DefaultProxyBuilder.AssertValidMixins", 10).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/DefaultProxyBuilder.cs:DefaultProxyBuilder.AssertValidType", 10).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/DefaultProxyBuilder.cs:DefaultProxyBuilder.AssertValidTypes", 10).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/Generators/BaseProxyGenerator.cs:BaseProxyGenerator.GetProxyType", 12).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/MixinData.cs:MixinData.GetHashCode", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ModuleScope.cs:ModuleScope.AddCacheMappings", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ModuleScope.cs:ModuleScope.SaveAssembly", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerationOptions.cs:FEATURE_SERIALIZATION.AddMixinImpl", 3).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerationOptions.cs:FEATURE_SERIALIZATION.Equals", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerationOptions.cs:FEATURE_SERIALIZATION.GetAdditionalAttributesHashCode", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerationOptions.cs:FEATURE_SERIALIZATION.HasEquivalentAdditionalAttributes", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateClassProxy", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateClassProxyInstance", 2).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateClassProxyType", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateClassProxyTypeWithTarget", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateClassProxyWithTarget", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateInterfaceProxyTypeWithTarget", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateInterfaceProxyTypeWithTargetInterface", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateInterfaceProxyTypeWithoutTarget", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateInterfaceProxyWithTarget", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateInterfaceProxyWithTargetInterface", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyGenerator.cs:ProxyGenerator.CreateInterfaceProxyWithoutTarget", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyUtil.cs:ProxyUtil.CreateDelegateToMixin", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyUtil.cs:ProxyUtil.CreateMessageForInaccessibleMethod", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyUtil.cs:ProxyUtil.IsAccessible", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyUtil.cs:ProxyUtil.IsAccessibleMethod", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/ProxyUtil.cs:ProxyUtil.IsAccessibleType", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/Serialization/ProxyObjectReference.cs:ProxyObjectReference.DeserializeProxyMembers", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/Serialization/ProxyObjectReference.cs:ProxyObjectReference.DeserializeProxyState", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/Serialization/ProxyObjectReference.cs:ProxyObjectReference.InstantiateClassProxy", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/Serialization/ProxyObjectReference.cs:ProxyObjectReference.SetInterceptors", 1).
+pkg_via(nuget, "castle.core", "5.2.1", "src/Castle.Core/DynamicProxy/StandardInterceptor.cs:StandardInterceptor.PerformProceed", 1).

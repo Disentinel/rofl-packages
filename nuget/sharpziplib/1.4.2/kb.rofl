@@ -1,0 +1,275 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read sharpziplib 1.4.2:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "sharpziplib", "1.4.2", "https://github.com/icsharpcode/SharpZipLib 33f64eb0f28cdd2b084cb822fcc224c7c5aba553 nuspec src/ICSharpCode.SharpZipLib/ICSharpCode.SharpZipLib.csproj", 451, 302, 20261213).
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib", "SharpZipBaseException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib", "StreamDecodingException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib", "StreamUnsupportedException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib", "UnexpectedEndOfStreamException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib", "ValueOutOfRangeException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/BZip2", "BZip2").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/BZip2", "BZip2Exception").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/BZip2", "BZip2InputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/BZip2", "BZip2OutputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Checksum", "Adler32").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Checksum", "BZip2Crc").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Checksum", "Crc32").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "DirectoryEventArgs").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "ExtendedPathFilter").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "FileSystemScanner").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "InvalidNameException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "NameAndSizeFilter").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "NameFilter").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "PathFilter").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "PathUtils").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "ProgressEventArgs").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "ScanEventArgs").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "ScanFailureEventArgs").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Core", "StreamUtils").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Encryption", "PkzipClassic").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Encryption", "PkzipClassicManaged").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/GZip", "GZip").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/GZip", "GZipConstants").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/GZip", "GZipException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/GZip", "GZipInputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/GZip", "GZipOutputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Lzw", "LzwConstants").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Lzw", "LzwException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Lzw", "LzwInputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "InvalidHeaderException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "TarArchive").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "TarBuffer").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "TarEntry").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "TarException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "TarExtendedHeaderReader").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "TarHeader").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "TarInputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Tar", "TarOutputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "BaseArchiveStorage").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "DescriptorData").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "DiskArchiveStorage").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "DynamicDiskDataSource").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ExtendedUnixData").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "FastZip").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "FastZipEvents").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "GeneralBitFlagsExtensions").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "GenericBitFlagsExtensions").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "KeysRequiredEventArgs").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "MemoryArchiveStorage").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "NTTaggedData").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "PathTransformer").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "RawTaggedData").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "StaticDiskDataSource").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "StringCodec").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "TestStatus").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "WindowsNameTransform").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipConstants").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipEntry").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipEntryExtensions").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipEntryFactory").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipException").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipExtraData").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipFile").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipInputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipNameTransform").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipOutputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip", "ZipStrings").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression", "Deflater").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression", "DeflaterConstants").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression", "DeflaterEngine").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression", "DeflaterHuffman").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression", "DeflaterPending").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression", "Inflater").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression", "InflaterHuffmanTree").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression", "PendingBuffer").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression/Streams", "DeflaterOutputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression/Streams", "InflaterInputBuffer").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression/Streams", "InflaterInputStream").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression/Streams", "OutputWindow").
+pkg_type(nuget, "sharpziplib", "1.4.2", "ICSharpCode/SharpZipLib/Zip/Compression/Streams", "StreamManipulator").
+pkg_depends(nuget, "sharpziplib", "1.4.2", "system.memory").
+pkg_depends(nuget, "sharpziplib", "1.4.2", "system.threading.tasks.extensions").
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "BZip2InputStream", "", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "Core", "Copy", 4).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "GC", "SuppressFinalize", 2).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "ICryptoTransform", "Dispose", 4).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "ICryptoTransform", "TransformBlock", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "MemberwiseClone", "", 2).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "MemoryStream", "ReadLEInt", 2).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "MemoryStream", "ReadLELong", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "MemoryStream", "ReadLEShort", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "MemoryStream", "WriteLEInt", 2).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "MemoryStream", "WriteLELong", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "MemoryStream", "WriteLEShort", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "Path", "ToString", 2).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "RandomNumberGenerator.Create", "GetBytes", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "ReadDataHandler", "", 2).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "Regex", "", 2).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "System", "Copy", 13).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "System", "GetLastWriteTime", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "System.GetLastWriteTime", "ToUniversalTime", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "T", "", 1).
+pkg_open_at(nuget, "sharpziplib", "1.4.2", "T", "SetData", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Core/PathFilter.cs:124", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Core/PathFilter.cs:264", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Encryption/PkzipClassic.cs:12", 2).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipInputStream.cs:135", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:240", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:256", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:266", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:287", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:305", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarEntry.cs:418", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:206", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:237", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:260", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:389", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Inflater.cs:199", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Inflater.cs:611", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Inflater.cs:617", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Inflater.cs:763", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipEntryFactory.cs:207", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipEntryFactory.cs:295", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipExtraData.cs:519", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipExtraData.cs:540", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipExtraData.cs:550", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipExtraData.cs:678", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1033", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1045", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1051", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1057", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1084", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1719", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1744", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1762", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1784", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1805", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1830", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1859", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:1936", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:555", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:831", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:963", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:990", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipOutputStream.cs:956", 1).
+pkg_unplaced_at(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipStrings.cs:104", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2InputStream.cs:BZip2InputStream.BZip2InputStream", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2InputStream.cs:BZip2InputStream.InitBlock", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2InputStream.cs:BZip2InputStream.ReadByte", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2InputStream.cs:BZip2InputStream.SetupBlock", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2InputStream.cs:BZip2InputStream.SetupNoRandPartB", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2InputStream.cs:BZip2InputStream.SetupNoRandPartC", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2InputStream.cs:BZip2InputStream.SetupRandPartB", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2InputStream.cs:BZip2InputStream.SetupRandPartC", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2OutputStream.cs:BZip2OutputStream.BZip2OutputStream", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2OutputStream.cs:BZip2OutputStream.InitBlock", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2OutputStream.cs:BZip2OutputStream.WriteByte", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/BZip2/BZip2OutputStream.cs:BZip2OutputStream.WriteRun", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Core/FileSystemScanner.cs:FileSystemScanner.FileSystemScanner", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Core/FileSystemScanner.cs:FileSystemScanner.ScanDir", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Core/NameFilter.cs:NameFilter.Compile", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Core/NameFilter.cs:NameFilter.NameFilter", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Core/PathFilter.cs:PathFilter.PathFilter", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Encryption/ZipAESTransform.cs:ZipAESTransform.GetAuthCode", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipInputStream.cs:GZipInputStream.ReadFooter", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipInputStream.cs:GZipInputStream.ReadHeader", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:GZipOutputStream.FinishAsync", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:GZipOutputStream.GZipOutputStream", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:GZipOutputStream.SetLevel", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:GZipOutputStream.WriteHeader", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:GZipOutputStream.WriteHeaderAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/GZip/GzipOutputStream.cs:GZipOutputStream.WriteSyncOrAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarArchive.cs:TarArchive.Close", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarArchive.cs:TarArchive.Dispose", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarArchive.cs:TarArchive.ExtractContents", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarArchive.cs:TarArchive.ExtractEntry", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarArchive.cs:TarArchive.WriteEntryCore", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarEntry.cs:TarEntry.CreateEntryFromFile", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarEntry.cs:TarEntry.GetFileTarHeader", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarEntry.cs:TarEntry.TarEntry", 3).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarHeader.cs:TarHeader.Clone", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarInputStream.cs:TarInputStream.CopyEntryContentsAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarInputStream.cs:TarInputStream.GetNextEntry", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarInputStream.cs:TarInputStream.GetNextEntryAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarInputStream.cs:TarInputStream.Read", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarInputStream.cs:TarInputStream.ReadAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarOutputStream.cs:TarOutputStream.Write", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Tar/TarOutputStream.cs:TarOutputStream.WriteAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Deflater.cs:Deflater.Deflate", 3).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Deflater.cs:Deflater.Deflater", 3).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Deflater.cs:Deflater.Reset", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Deflater.cs:Deflater.SetDictionary", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Deflater.cs:Deflater.SetLevel", 3).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.Deflate", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.DeflateFast", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.DeflateSlow", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.DeflateStored", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.FillWindow", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.Reset", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.ResetAdler", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.SetDictionary", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterEngine.cs:DeflaterEngine.SetLevel", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterHuffman.cs:DeflaterHuffman.FlushBlock", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/DeflaterHuffman.cs:DeflaterHuffman.FlushStoredBlock", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Inflater.cs:Inflater.Decode", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Inflater.cs:Inflater.Inflate", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Inflater.cs:Inflater.SetDictionary", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/PendingBuffer.cs:PendingBuffer.Flush", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/PendingBuffer.cs:PendingBuffer.WriteBlock", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/DeflaterOutputStream.cs:DeflaterOutputStream.Deflate", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/DeflaterOutputStream.cs:DeflaterOutputStream.DeflateSyncOrAsync", 4).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/DeflaterOutputStream.cs:DeflaterOutputStream.EncryptBlock", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/DeflaterOutputStream.cs:DeflaterOutputStream.FinishAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/DeflaterOutputStream.cs:DeflaterOutputStream.GetAuthCodeIfAES", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/DeflaterOutputStream.cs:DeflaterOutputStream.Write", 3).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/InflaterInputStream.cs:InflaterInputBuffer.Fill", 3).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/InflaterInputStream.cs:InflaterInputBuffer.ReadLeByte", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/InflaterInputStream.cs:InflaterInputBuffer.ReadLeInt", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/InflaterInputStream.cs:InflaterInputBuffer.ReadLeShort", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/InflaterInputStream.cs:InflaterInputBuffer.ReadRawBuffer", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/InflaterInputStream.cs:InflaterInputStream.Fill", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/OutputWindow.cs:OutputWindow.CopyDict", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/OutputWindow.cs:OutputWindow.CopyOutput", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/Compression/Streams/StreamManipulator.cs:StreamManipulator.CopyBytes", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/FastZip.cs:FastZip.CreateZip", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/FastZip.cs:FastZip.ExtractEntry", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/FastZip.cs:FastZip.ExtractZip", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/WindowsNameTransform.cs:WindowsNameTransform.MakeValidName", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/WindowsNameTransform.cs:WindowsNameTransform.TransformFile", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipEntry.cs:ZipEntry.ProcessExtraData", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipEntryFactory.cs:ZipEntryFactory.MakeDirectoryEntry", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipEntryFactory.cs:ZipEntryFactory.MakeFileEntry", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipExtraData.cs:ZipExtraData.AddEntry", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipExtraData.cs:ZipExtraData.Clear", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.AddUpdate", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.CreateAndInitDecryptionStream", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.DisposeInternal", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.FindExistingUpdate", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.GetInputStream", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.LocateEntry", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.PostUpdateCleanup", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.ReadEntries", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.RunUpdates", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.TestArchive", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.TestLocalHeader", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.UpdateCommentOnly", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFile.cs:ZipFile.ZipFile", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipFormat.cs:ZipFormat.WriteEndEntry", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipInputStream.cs:ZipInputStream.CloseEntry", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipInputStream.cs:ZipInputStream.CompleteCloseEntry", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipInputStream.cs:ZipInputStream.Dispose", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipInputStream.cs:ZipInputStream.SkipUntilNextEntry", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipOutputStream.cs:ZipOutputStream.CloseEntry", 3).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipOutputStream.cs:ZipOutputStream.CloseEntryAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipOutputStream.cs:ZipOutputStream.FinishCompressionSyncOrAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipOutputStream.cs:ZipOutputStream.GetEntryEncryptionHeader", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipOutputStream.cs:ZipOutputStream.PutNextEntry", 3).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipOutputStream.cs:ZipOutputStream.WriteSyncOrAsync", 2).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipStrings.cs:ZipStrings.ConvertToArray", 1).
+pkg_via(nuget, "sharpziplib", "1.4.2", "src/ICSharpCode.SharpZipLib/Zip/ZipStrings.cs:ZipStrings.HasUnicodeFlag", 2).

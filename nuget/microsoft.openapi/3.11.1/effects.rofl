@@ -1,0 +1,220 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of microsoft.openapi 3.11.1 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "JsonPointer", "ToString", os_info).
+api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", os_info).
+api_effect(csharp, "OpenApiJsonWriter", "FlushAsync", sleep).
+api_effect(csharp, "OpenApiValidator", "Enter", os_info).
+api_effect(csharp, "OpenApiVisitorBase", "Enter", os_info).
+api_effect(csharp, "OpenApiWriterBase", "FlushAsync", os_info).
+api_effect(csharp, "OpenApiWriterBase", "FlushAsync", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "FlushAsync", sleep).
+api_effect(csharp, "OpenApiYamlWriter", "WriteNull", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WritePropertyName", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteRaw", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartArray", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteStartObject", os_info).
+api_effect(csharp, "OpenApiYamlWriter", "WriteValue", clock).
+api_effect(csharp, "OpenApiYamlWriter", "WriteValue", os_info).
+api_effect(csharp, "OperationSearch", "Enter", os_info).
+api_none(csharp, "BodyExpression", "GetHashCode").
+api_none(csharp, "BodyExpression", "ToString").
+api_none(csharp, "CompositeExpression", "GetHashCode").
+api_none(csharp, "CompositeExpression", "ToString").
+api_none(csharp, "CurrentKeys", "").
+api_none(csharp, "DefaultStreamLoader", "").
+api_none(csharp, "DisplayAttribute", "").
+api_none(csharp, "FormattingStreamWriter", "").
+api_none(csharp, "HeaderExpression", "").
+api_none(csharp, "HeaderExpression", "GetHashCode").
+api_none(csharp, "HeaderExpression", "ToString").
+api_none(csharp, "JsonNodeExtension", "").
+api_none(csharp, "JsonNullSentinel", "IsJsonNullSentinel").
+api_none(csharp, "JsonPointer", "").
+api_none(csharp, "JsonSchemaReference", "").
+api_none(csharp, "MethodExpression", "").
+api_none(csharp, "MethodExpression", "GetHashCode").
+api_none(csharp, "MethodExpression", "ToString").
+api_none(csharp, "OpenApiCallback", "").
+api_none(csharp, "OpenApiCallback", "CreateShallowCopy").
+api_none(csharp, "OpenApiCallback", "SerializeAsV2").
+api_none(csharp, "OpenApiCallbackReference", "").
+api_none(csharp, "OpenApiCallbackReference", "CopyReferenceAsTargetElementWithOverrides").
+api_none(csharp, "OpenApiCallbackReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiComponents", "").
+api_none(csharp, "OpenApiComponents", "SerializeAsV2").
+api_none(csharp, "OpenApiContact", "").
+api_none(csharp, "OpenApiDeprecationExtension", "").
+api_none(csharp, "OpenApiDiagnostic", "").
+api_none(csharp, "OpenApiDiagnostic", "AppendDiagnostic").
+api_none(csharp, "OpenApiDiscriminator", "").
+api_none(csharp, "OpenApiDiscriminator", "SerializeAsV2").
+api_none(csharp, "OpenApiEncoding", "").
+api_none(csharp, "OpenApiEncoding", "SerializeAsV2").
+api_none(csharp, "OpenApiEnumFlagsExtension", "").
+api_none(csharp, "OpenApiEnumValuesDescriptionExtension", "").
+api_none(csharp, "OpenApiError", "").
+api_none(csharp, "OpenApiError", "ToString").
+api_none(csharp, "OpenApiExample", "").
+api_none(csharp, "OpenApiExampleReference", "").
+api_none(csharp, "OpenApiExampleReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiException", "").
+api_none(csharp, "OpenApiExtensibleExtensions", "AddExtension").
+api_none(csharp, "OpenApiExternalDocs", "").
+api_none(csharp, "OpenApiHeader", "").
+api_none(csharp, "OpenApiHeaderReference", "").
+api_none(csharp, "OpenApiHeaderReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiInfo", "").
+api_none(csharp, "OpenApiJsonReader", "").
+api_none(csharp, "OpenApiJsonWriter", "").
+api_none(csharp, "OpenApiJsonWriter", "DecreaseIndentation").
+api_none(csharp, "OpenApiJsonWriter", "IncreaseIndentation").
+api_none(csharp, "OpenApiJsonWriterSettings", "").
+api_none(csharp, "OpenApiLicense", "").
+api_none(csharp, "OpenApiLink", "").
+api_none(csharp, "OpenApiLink", "CreateShallowCopy").
+api_none(csharp, "OpenApiLink", "SerializeAsV2").
+api_none(csharp, "OpenApiLinkReference", "").
+api_none(csharp, "OpenApiLinkReference", "CopyReferenceAsTargetElementWithOverrides").
+api_none(csharp, "OpenApiLinkReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiLinkReference", "SerializeAsV2").
+api_none(csharp, "OpenApiMediaType", "SerializeAsV2").
+api_none(csharp, "OpenApiMediaTypeReference", "").
+api_none(csharp, "OpenApiMediaTypeReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiOAuthFlow", "").
+api_none(csharp, "OpenApiOAuthFlow", "SerializeAsV2").
+api_none(csharp, "OpenApiOAuthFlows", "").
+api_none(csharp, "OpenApiOAuthFlows", "SerializeAsV2").
+api_none(csharp, "OpenApiPagingExtension", "").
+api_none(csharp, "OpenApiParameter", "").
+api_none(csharp, "OpenApiParameterReference", "").
+api_none(csharp, "OpenApiParameterReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiPathItem", "").
+api_none(csharp, "OpenApiPathItem", "AddOperation").
+api_none(csharp, "OpenApiPathItem", "CreateShallowCopy").
+api_none(csharp, "OpenApiPathItemReference", "").
+api_none(csharp, "OpenApiPathItemReference", "CopyReferenceAsTargetElementWithOverrides").
+api_none(csharp, "OpenApiPathItemReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiPaths", "").
+api_none(csharp, "OpenApiPrimaryErrorMessageExtension", "").
+api_none(csharp, "OpenApiReaderException", "").
+api_none(csharp, "OpenApiReaderSettings", "").
+api_none(csharp, "OpenApiReaderSettings", "AddJsonReader").
+api_none(csharp, "OpenApiReaderSettings", "TryAddReader").
+api_none(csharp, "OpenApiReferenceError", "").
+api_none(csharp, "OpenApiReferenceError", "ToString").
+api_none(csharp, "OpenApiReferenceWithDescription", "").
+api_none(csharp, "OpenApiReferenceWithDescriptionAndSummary", "").
+api_none(csharp, "OpenApiRequestBody", "").
+api_none(csharp, "OpenApiRequestBody", "CreateShallowCopy").
+api_none(csharp, "OpenApiRequestBody", "SerializeAsV2").
+api_none(csharp, "OpenApiRequestBodyReference", "").
+api_none(csharp, "OpenApiRequestBodyReference", "CopyReferenceAsTargetElementWithOverrides").
+api_none(csharp, "OpenApiRequestBodyReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiRequestBodyReference", "SerializeAsV2").
+api_none(csharp, "OpenApiReservedParameterExtension", "").
+api_none(csharp, "OpenApiResponse", "").
+api_none(csharp, "OpenApiResponse", "CreateShallowCopy").
+api_none(csharp, "OpenApiResponseReference", "").
+api_none(csharp, "OpenApiResponseReference", "CopyReferenceAsTargetElementWithOverrides").
+api_none(csharp, "OpenApiResponseReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiResponses", "").
+api_none(csharp, "OpenApiSchema", "").
+api_none(csharp, "OpenApiSchemaJsonConverter", "").
+api_none(csharp, "OpenApiSchemaReference", "").
+api_none(csharp, "OpenApiSchemaReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiSecurityRequirement", "").
+api_none(csharp, "OpenApiSecurityScheme", "").
+api_none(csharp, "OpenApiSecurityScheme", "CreateShallowCopy").
+api_none(csharp, "OpenApiSecuritySchemeReference", "").
+api_none(csharp, "OpenApiSecuritySchemeReference", "CopyReferenceAsTargetElementWithOverrides").
+api_none(csharp, "OpenApiSecuritySchemeReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiServer", "").
+api_none(csharp, "OpenApiServer", "SerializeAsV2").
+api_none(csharp, "OpenApiServerVariable", "").
+api_none(csharp, "OpenApiServerVariable", "SerializeAsV2").
+api_none(csharp, "OpenApiTag", "").
+api_none(csharp, "OpenApiTag", "CreateShallowCopy").
+api_none(csharp, "OpenApiTagReference", "").
+api_none(csharp, "OpenApiTagReference", "CopyReferenceAsTargetElementWithOverrides").
+api_none(csharp, "OpenApiTagReference", "CreateShallowCopy").
+api_none(csharp, "OpenApiUnsupportedSpecVersionException", "").
+api_none(csharp, "OpenApiUrlTreeNode", "AddAdditionalData").
+api_none(csharp, "OpenApiUrlTreeNode", "HasOperations").
+api_none(csharp, "OpenApiValidator", "").
+api_none(csharp, "OpenApiValidator", "AddError").
+api_none(csharp, "OpenApiValidator", "AddWarning").
+api_none(csharp, "OpenApiValidator", "Exit").
+api_none(csharp, "OpenApiValidatorError", "").
+api_none(csharp, "OpenApiValidatorError", "ToString").
+api_none(csharp, "OpenApiValidatorWarning", "").
+api_none(csharp, "OpenApiValidatorWarning", "ToString").
+api_none(csharp, "OpenApiVersionExtensionMethods", "is2_0").
+api_none(csharp, "OpenApiVersionExtensionMethods", "is3_0").
+api_none(csharp, "OpenApiVersionExtensionMethods", "is3_1").
+api_none(csharp, "OpenApiVersionExtensionMethods", "is3_2").
+api_none(csharp, "OpenApiVisitorBase", "").
+api_none(csharp, "OpenApiVisitorBase", "Exit").
+api_none(csharp, "OpenApiVisitorBase", "Visit").
+api_none(csharp, "OpenApiWalker", "").
+api_none(csharp, "OpenApiWorkspace", "").
+api_none(csharp, "OpenApiWorkspace", "AddDocumentId").
+api_none(csharp, "OpenApiWorkspace", "ComponentsCount").
+api_none(csharp, "OpenApiWorkspace", "Contains").
+api_none(csharp, "OpenApiWorkspace", "GetDocumentId").
+api_none(csharp, "OpenApiWorkspace", "ResolveReference").
+api_none(csharp, "OpenApiWriterBase", "DecreaseIndentation").
+api_none(csharp, "OpenApiWriterBase", "IncreaseIndentation").
+api_none(csharp, "OpenApiWriterBase", "WriteIndentation").
+api_none(csharp, "OpenApiWriterException", "").
+api_none(csharp, "OpenApiWriterSettings", "").
+api_none(csharp, "OpenApiXml", "").
+api_none(csharp, "OpenApiYamlWriter", "").
+api_none(csharp, "OpenApiYamlWriter", "DecreaseIndentation").
+api_none(csharp, "OpenApiYamlWriter", "IncreaseIndentation").
+api_none(csharp, "OpenApiYamlWriter", "WriteEndArray").
+api_none(csharp, "OpenApiYamlWriter", "WriteEndObject").
+api_none(csharp, "OpenApiYamlWriter", "WriteIndentation").
+api_none(csharp, "OperationSearch", "").
+api_none(csharp, "OperationSearch", "Exit").
+api_none(csharp, "ParsingContext", "").
+api_none(csharp, "ParsingContext", "EndObject").
+api_none(csharp, "ParsingContext", "GetLocation").
+api_none(csharp, "ParsingContext", "StartObject").
+api_none(csharp, "PathExpression", "").
+api_none(csharp, "PathExpression", "GetHashCode").
+api_none(csharp, "PathExpression", "ToString").
+api_none(csharp, "QueryExpression", "").
+api_none(csharp, "QueryExpression", "GetHashCode").
+api_none(csharp, "QueryExpression", "ToString").
+api_none(csharp, "ReadResult", "").
+api_none(csharp, "ReadResult", "Deconstruct").
+api_none(csharp, "RequestExpression", "").
+api_none(csharp, "RequestExpression", "GetHashCode").
+api_none(csharp, "RequestExpression", "ToString").
+api_none(csharp, "ResponseExpression", "").
+api_none(csharp, "ResponseExpression", "GetHashCode").
+api_none(csharp, "ResponseExpression", "ToString").
+api_none(csharp, "RuntimeExpression", "GetHashCode").
+api_none(csharp, "RuntimeExpression", "ToString").
+api_none(csharp, "Scope", "").
+api_none(csharp, "SearchResult", "").
+api_none(csharp, "SourceExpression", "GetHashCode").
+api_none(csharp, "SourceExpression", "ToString").
+api_none(csharp, "StatusCodeExpression", "").
+api_none(csharp, "StatusCodeExpression", "GetHashCode").
+api_none(csharp, "StatusCodeExpression", "ToString").
+api_none(csharp, "UrlExpression", "").
+api_none(csharp, "UrlExpression", "GetHashCode").
+api_none(csharp, "UrlExpression", "ToString").
+api_none(csharp, "ValidationRule", "").
+api_none(csharp, "ValidationRuleSet", "Clear").
+api_none(csharp, "ValidationRuleSet", "ContainsKey").
+api_none(csharp, "ValidationRuleSet", "FindRules").
+api_none(csharp, "ValidationRuleSet", "GetEmptyRuleSet").
+api_none(csharp, "ValidationRuleSet", "GetEnumerator").
+api_none(csharp, "ValidationRuleSet", "TryGetValue").

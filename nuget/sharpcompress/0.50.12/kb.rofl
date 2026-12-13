@@ -1,0 +1,1285 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read sharpcompress 0.50.12:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "sharpcompress", "0.50.12", "https://github.com/adamhathcock/sharpcompress 6dc071ecdd5ad2ae9a5c562e64260a3d590ce66f nuspec src/SharpCompress/SharpCompress.csproj", 1665, 715, 20261213).
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress", "AsyncEnumerableEx").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress", "AsyncEnumerableExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress", "BinaryReaderExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress", "EnumerableExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress", "NotNullAttribute").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress", "StreamExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "AbstractArchive").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "AbstractWritableArchive").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "ArchiveFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "ArchiveInformation").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "IArchiveEntryExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "IArchiveExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "IAsyncArchiveExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "IWritableArchiveExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives", "IWritableAsyncArchiveExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/GZip", "GZipArchive").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/GZip", "GZipArchiveEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/GZip", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Rar", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Rar", "RarArchive").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Rar", "RarArchiveEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Rar", "RarArchiveExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/SevenZip", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/SevenZip", "SevenZipArchive").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/SevenZip", "SevenZipArchiveEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Tar", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Tar", "TarArchive").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Tar", "TarArchiveEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Zip", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Zip", "ZipArchive").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Archives/Zip", "ZipArchiveEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "ArchiveEncoding").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "ArchiveEncodingExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "ArchiveException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "ArchiveOperationException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "Constants").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "CryptographicException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "DictionarySizeLimits").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "Entry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "EntryStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "ExtractionException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "ExtractionOptions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "FilePart").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "IncompleteArchiveException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "InvalidFormatException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "MultiVolumeExtractionException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "MultipartStreamRequiredException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "ProgressReport").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "ReaderCancelledException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "SharpCompressException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common", "Volume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Ace", "AceCrc").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Ace", "AceEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Ace", "AceFilePart").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Ace", "AceVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Ace/Headers", "AceFileHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Ace/Headers", "AceHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Ace/Headers", "AceMainHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Ace/Headers", "HeaderFlags").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arc", "ArcEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arc", "ArcEntryHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arc", "ArcFilePart").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arc", "ArcVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arj", "ArjEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arj", "ArjFilePart").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arj", "ArjVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arj/Headers", "ArjHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arj/Headers", "ArjLocalHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arj/Headers", "ArjMainHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Arj/Headers", "DosDateTime").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/GZip", "GZipEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/GZip", "GZipVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Lzw", "LzwEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Lzw", "LzwVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Rar", "RarEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Rar", "RarVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Rar/Headers", "RarHeaderFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/SevenZip", "SevenZipEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/SevenZip", "SevenZipVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Tar", "TarEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Tar", "TarVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Zip", "ZipEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Common/Zip", "ZipVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ADC", "ADCBase").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ADC", "ADCStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ADC", "AdcDecompressResult").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ArcLzw", "ArcLzwStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "BitReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "HistoryIterator").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "HuffTree").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "LHDecoderStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "Lh5DecoderCfg").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "Lh7DecoderCfg").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "LhaStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "RingBuffer").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Arj", "TreeEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/BZip2", "BZip2Stream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Deflate", "CRC32").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Deflate", "DeflateStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Deflate", "GZipStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Deflate", "ZlibException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Deflate", "ZlibStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Deflate64", "Deflate64Stream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Explode", "ExplodeStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Explode", "HuftTree").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Explode", "huftNode").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Filters", "BranchExecFilter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/LZMA", "Decoder").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/LZMA", "LZipStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/LZMA", "LzmaEncoderProperties").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/LZMA", "LzmaStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/LZMA/Utilities", "CrcCheckStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Lzw", "LzwConstants").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Lzw", "LzwStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/PPMd", "PpmdProperties").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/PPMd", "PpmdStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/RLE90", "RLE").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/RLE90", "RunLength90Stream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Reduce", "ReduceStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Shrink", "HwUnshrink").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Squeezed", "BitReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Squeezed", "SqueezeStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "BinaryUtils").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "Crc32").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "Crc64").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "ReadOnlyStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "XZBlock").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "XZFooter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "XZHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "XZIndex").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "XZIndexMarkerReachedException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "XZIndexRecord").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "XZReadOnlyStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz", "XZStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz/Filters", "ArmFilter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz/Filters", "ArmThumbFilter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz/Filters", "BlockFilter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz/Filters", "IA64Filter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz/Filters", "Lzma2Filter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz/Filters", "PowerPCFilter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz/Filters", "SparcFilter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/Xz/Filters", "X86Filter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard", "CompressionStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard", "Compressor").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard", "DecompressionStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard", "Decompressor").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard", "ThrowHelper").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard", "UnsafeHelper").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard", "ZstdException").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "BIT_CStream_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "BIT_DStream_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "BlockSummary").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "COVER_best_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "COVER_ctx_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "COVER_dictSelection").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "COVER_epoch_info_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "COVER_map_pair_t_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "COVER_map_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "COVER_segment_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "COVER_tryParameters_data_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "DTableDesc").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "EStats_ress_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "EstimatedBlockSize").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FASTCOVER_accel_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FASTCOVER_ctx_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FASTCOVER_tryParameters_data_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FPStats").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FSE_CState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FSE_DState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FSE_DTableHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FSE_DecompressWksp").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FSE_decode_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "FSE_symbolCompressionTransform").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "Fingerprint").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_CStream_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_CTableHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_CompressWeightsWksp").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_DEltX1").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_DEltX2").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_DecompressFastArgs").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_ReadDTableX1_Workspace").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_ReadDTableX2_Workspace").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_WriteCTableWksp").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_buildCTable_wksp_tables").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "HUF_compress_tables_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "InBuff_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "Methods").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "RSyncState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "Range").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "RawSeqStore_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "RoundBuff_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "SeqCollector").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "SeqDef_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "SeqStore_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "SerialState").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "SyncPoint").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "XXH32_canonical_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "XXH32_state_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "XXH64_canonical_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "XXH64_state_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZDICT_cover_params_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZDICT_fastCover_params_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZDICT_legacy_params_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZDICT_params_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTDMT_CCtxPool").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTDMT_CCtx_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTDMT_bufferPool_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTDMT_jobDescription").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_BuildCTableWksp").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_CCtx_params_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_CCtx_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_CDict_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_DCtx_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_DDictHashSet").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_DDict_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_MatchState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_OffsetInfo").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_Sequence").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_SequenceLength").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_SequencePosition").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_blockSplitCtx").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_blockState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_bounds").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_compressedBlockState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_compressionParameters").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_customMem").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_cwksp").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_entropyCTablesMetadata_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_entropyCTables_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_entropyDTables_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_frameHeader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_frameParameters").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_frameProgression").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_frameSizeInfo").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_fseCTablesMetadata_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_fseCTables_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_fseState").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_hufCTablesMetadata_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_hufCTables_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_inBuffer_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_localDict").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_match_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_optLdm_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_optimal_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_outBuffer_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_parameters").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_prefixDict_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_seqSymbol").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_seqSymbol_header").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_symbolEncodingTypeStats_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ZSTD_window_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "_wksps_e__Union").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "algo_time_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "blockProperties_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "buffer_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "dictItem").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ldmEntry_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ldmMatchCandidate_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ldmParams_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ldmRollingHashState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "ldmState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "nodeElt_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "offsetCount_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "optState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "rankPos").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "rankValCol_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "rawSeq").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "repcodes_s").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "seqState_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "seqStoreSplits").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "seq_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Compressors/ZStandard/Unsafe", "sortedSymbol_t").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Crypto", "Crc32Stream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "AceFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "ArcFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "ArjFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "Factory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "GZipFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "LzwFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "RarFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "SevenZipFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "TarFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "TarWrapper").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Factories", "ZipFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/IO", "AsyncBinaryReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/IO", "DataDescriptorStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/IO", "PooledMemoryStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/IO", "SharpCompressStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/IO", "SourceStream").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/IO", "StreamStackExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers", "CompressionContext").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers", "CompressionContextExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers", "CompressionProviderBase").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers", "CompressionProviderRegistry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers", "ContextRequiredDecompressionProviderBase").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers", "DecompressionOnlyProviderBase").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "BZip2CompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "Deflate64CompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "DeflateCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "ExplodeCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "GZipCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "LZipCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "LzmaCompressingProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "LzwCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "PpmdCompressingProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "Reduce1CompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "Reduce2CompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "Reduce3CompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "Reduce4CompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "ReduceCompressionProviderBase").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "ShrinkCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "XzCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/Default", "ZStandardCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/System", "SystemDeflateCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Providers/System", "SystemGZipCompressionProvider").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers", "AbstractReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers", "IAsyncReaderExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers", "IReaderExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers", "ReaderFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers", "ReaderOptions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers", "ReaderOptionsExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Ace", "AceReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Ace", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Arc", "ArcReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Arj", "ArjReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/GZip", "GZipReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/GZip", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Lzw", "LzwReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Lzw", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Rar", "RarReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Rar", "RarReaderEntry").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Rar", "RarReaderVolume").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Tar", "NET8_0_OR_GREATER").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Tar", "TarReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Readers/Zip", "ZipReader").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers", "AbstractWriter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers", "IWriterExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers", "WriterFactory").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers", "WriterOptions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers", "WriterOptionsExtensions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/GZip", "GZipWriter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/GZip", "GZipWriterOptions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/SevenZip", "SevenZipWriter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/SevenZip", "SevenZipWriterOptions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/Tar", "TarWriter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/Tar", "TarWriterOptions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/Zip", "ZipWriter").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/Zip", "ZipWriterEntryOptions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "SharpCompress/Writers/Zip", "ZipWriterOptions").
+pkg_type(nuget, "sharpcompress", "0.50.12", "System/Numerics", "BitOperations").
+pkg_depends(nuget, "sharpcompress", "0.50.12", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "sharpcompress", "0.50.12", "system.text.encoding.codepages").
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "BaseStream", "DisposeAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "BaseStream", "FlushAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "BaseStream", "ReadAsync", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "BaseStream", "WriteAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "BaseStream.DisposeAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "BaseStream.FlushAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "BaseStream.ReadAsync", "ConfigureAwait", 7).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "BaseStream.WriteAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "CheckMagicBytes", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "CompressionStream", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "ConfiguredCancelableAsyncEnumerable", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "ConvertDosDateTime", "", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "DecompressionStream", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "DeflateStream", "", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Dispose", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "EntriesAsync", "Where", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "EntriesAsync.Where", "ToListAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Enum", "IsDefined", 3).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "FileInfo", "NotNull", 14).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "GC", "SuppressFinalize", 33).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "GZipStream", "", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "IReadOnlyList", "NotNull", 4).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "IReadOnlyList", "RequireReadable", 4).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "OutputStream", "NotNull", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "OutputStream.NotNull", "SetLength", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "OutputStream.NotNull", "WriteAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Parts", "Single", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "ReadExtendedHeadersAsync", "", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "ReadExtendedHeadersAsync", "ConfigureAwait", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "ReadHeaderAsync", "", 4).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "ReadHeaderAsync", "ConfigureAwait", 4).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "ReleaseUnmanagedResources", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "RuntimeHelpers", "AllocateTypeAssociatedMemory", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "SHA256", "Create", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "SharpCompress", "ThrowIfNegative", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "SharpCompress", "ThrowIfNull", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Skip", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "SkipAsync", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "SkipAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Stream", "NotNull", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "System", "CopyBlockUnaligned", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "System", "InitBlockUnaligned", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Task", "FromCanceled", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZDICT_getErrorName", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZDICT_isError", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_CCtx_getParameter", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_CCtx_loadDictionary", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_CCtx_setParameter", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_CCtx_setPledgedSrcSize", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_DCtx_getParameter", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_DCtx_loadDictionary", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_DCtx_setMaxWindowSize", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_DCtx_setParameter", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_DStreamInSize", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_compress2", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_compressBound", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_decompressBound", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_decompressDCtx", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_getErrorName", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe", "ZSTD_isError", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_CCtx_getParameter", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_CCtx_loadDictionary", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_CCtx_setParameter", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_CCtx_setPledgedSrcSize", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_DCtx_getParameter", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_DCtx_loadDictionary", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_DCtx_setMaxWindowSize", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_DCtx_setParameter", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_DStreamInSize", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_compress2", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_decompressBound", "EnsureContentSizeOk", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "Unsafe.ZSTD_decompressDCtx", "EnsureZstdSuccess", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "WrapWithProgress", "", 4).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "WrapWithProgress", "CopyToAsync", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "WrapWithProgress", "TransferToAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "a", "GetSupportedExtensions", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "a.GetSupportedExtensions", "Contains", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive", "ExtractAllEntries", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive", "ExtractAllEntriesAsync", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive", "IsSolidAsync", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive", "TotalUncompressedSizeAsync", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive", "WriteToDirectoryAsyncInternal", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive", "WriteToDirectoryInternal", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive.ExtractAllEntries", "WriteAllToDirectory", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive.ExtractAllEntriesAsync", "ConfigureAwait", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive.IsSolidAsync", "ConfigureAwait", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive.TotalUncompressedSizeAsync", "ConfigureAwait", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archive.WriteToDirectoryAsyncInternal", "ConfigureAwait", 8).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archiveEntry", "WriteTo", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archiveEntry", "WriteToAsync", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "archiveEntry.WriteToAsync", "ConfigureAwait", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "assert", "", 24).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "asyncDisposable", "DisposeAsync", 13).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "asyncDisposable.DisposeAsync", "ConfigureAwait", 13).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "asyncDisposableInputStream", "DisposeAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "asyncDisposableInputStream.DisposeAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "asyncDisposableOutputStream", "DisposeAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "asyncDisposableOutputStream.DisposeAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "calloc", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "createFilter", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "createFilter", "Init", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "deflateStream", "FlushAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "deflateStream.FlushAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "encoding", "Decode", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "encoding", "GetBytes", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "encoding", "GetDecoder", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "encoding", "GetEncoding", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "encoding.GetEncoding", "GetString", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "PreserveExtractionOptions", 32).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "WriteEntryToDirectory", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "WriteEntryToDirectoryAsync", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "WriteEntryToFile", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "WriteEntryToFileAsync", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "WriteTo", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "WriteToAsync", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "WriteToFile", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry", "WriteToFileAsync", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry.WriteEntryToDirectoryAsync", "ConfigureAwait", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry.WriteEntryToFileAsync", "ConfigureAwait", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry.WriteToAsync", "ConfigureAwait", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "entry.WriteToFileAsync", "ConfigureAwait", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "finishable", "FinishAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "finishable.FinishAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "folder", "Skip", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "folder.Skip", "Any", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "free", "", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "lzmaStream", "FlushAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "lzmaStream.FlushAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "malloc", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "memcpy", "", 11).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "memmove", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "memset", "", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "output", "FinishAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "output.FinishAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "MoveToNextEntry", 10).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "MoveToNextEntryAsync", 10).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "ReadExactAsync", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "WriteEntryTo", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "WriteEntryToAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "WriteEntryToDirectory", 20).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "WriteEntryToDirectoryAsync", 20).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "WriteEntryToFile", 20).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader", "WriteEntryToFileAsync", 21).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader.MoveToNextEntryAsync", "ConfigureAwait", 10).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader.ReadExactAsync", "ConfigureAwait", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader.WriteEntryToAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader.WriteEntryToDirectoryAsync", "ConfigureAwait", 20).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "reader.WriteEntryToFileAsync", "ConfigureAwait", 21).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "seekablePart", "GetCompressedStreamAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "seekablePart.GetCompressedStreamAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "source", "ConfigureAwait", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "source", "GetAsyncEnumerator", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "source", "Where", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "source", "WithCancellation", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "source.GetAsyncEnumerator", "MoveNextAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "source.Where", "GetAsyncEnumerator", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "source.WithCancellation", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "ss", "BaseStream", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "stream", "CopyTo", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "stream", "CopyToAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "stream.CopyToAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "streamStack", "BaseStream", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "unpackV1", "Dispose", 3).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "unpackV2017", "Dispose", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "v", "Dispose", 2).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writableArchive", "AddEntry", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writableArchive", "AddEntryAsync", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writableArchive", "PauseEntryRebuilding", 10).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writableArchive.AddEntryAsync", "ConfigureAwait", 5).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writer", "Write", 7).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writer", "WriteAll", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writer", "WriteAllAsync", 6).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writer", "WriteAsync", 7).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writer", "WriteDirectory", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writer", "WriteDirectoryAsync", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "writer.WriteAsync", "ConfigureAwait", 7).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "x", "Close", 10).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "x", "OpenRead", 1).
+pkg_open_at(nuget, "sharpcompress", "0.50.12", "x", "Seek", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.Async.cs:36", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.Async.cs:38", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.Async.cs:40", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.Async.cs:42", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.Async.cs:83", 7).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.cs:126", 7).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.cs:92", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.cs:93", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.cs:94", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:134", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:148", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:151", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:157", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:158", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:159", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:160", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:206", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:216", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:219", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:258", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:259", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:260", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:261", 4).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Async.cs:101", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Async.cs:109", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Async.cs:118", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Async.cs:26", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Async.cs:55", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Async.cs:80", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Async.cs:89", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:19", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:247", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:250", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:255", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:26", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:32", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:48", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:69", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:72", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:78", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:90", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:93", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchive.Factory.cs:79", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchiveEntry.cs:24", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchiveEntry.cs:38", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchiveEntry.cs:39", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IAsyncArchiveExtensions.cs:37", 8).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IAsyncArchiveExtensions.cs:41", 8).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IAsyncArchiveExtensions.cs:55", 8).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IWritableArchiveExtensions.cs:70", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IWritableArchiveExtensions.cs:80", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IWritableArchiveFactory.cs:16", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IWritableAsyncArchiveExtensions.cs:76", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IWritableAsyncArchiveExtensions.cs:87", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.Async.cs:28", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.Async.cs:53", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.Extensions.cs:14", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.Extensions.cs:19", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.Extensions.cs:29", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.Extensions.cs:37", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.Factory.cs:90", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.cs:54", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchiveEntry.Async.cs:25", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchiveEntry.Async.cs:35", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchiveEntry.cs:74", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/SevenZip/SevenZipArchive.Factory.cs:74", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/SevenZip/SevenZipArchiveEntry.cs:23", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchive.Factory.cs:132", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchive.Factory.cs:63", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchiveEntry.cs:21", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchiveEntry.cs:26", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchiveEntry.cs:27", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchive.Factory.cs:223", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchive.Factory.cs:259", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchive.Factory.cs:70", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchiveEntry.Async.cs:18", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchiveEntry.cs:19", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.Async.cs:26", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.Async.cs:33", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.Async.cs:44", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.cs:71", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.cs:78", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.cs:85", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/ArchiveEncodingExtensions.cs:85", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.Async.cs:26", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.Async.cs:40", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.Async.cs:46", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.cs:42", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.cs:56", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.cs:62", 3).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/EntryStream.Async.cs:45", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/IEntryExtensions.Async.cs:108", 16).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/IEntryExtensions.cs:142", 16).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ADC/ADCStream.Async.cs:53", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ADC/ADCStream.cs:116", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ArcLzw/ArcLzwStream.Async.cs:29", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ArcLzw/ArcLzwStream.Async.cs:51", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ArcLzw/ArcLzwStream.cs:195", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ArcLzw/ArcLzwStream.cs:92", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Arj/HistoryIterator.cs:27", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/BZip2/BZip2Stream.Async.cs:140", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/BZip2/BZip2Stream.cs:59", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/BZip2/BZip2Stream.cs:61", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/CRC32.cs:131", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/CRC32.cs:137", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/DeflateStream.Async.cs:21", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/DeflateStream.Async.cs:26", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/DeflateStream.cs:327", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/DeflateStream.cs:388", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/GZipStream.Async.cs:141", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/GZipStream.cs:40", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibStream.Async.cs:30", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibStream.Async.cs:32", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibStream.cs:287", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibStream.cs:341", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate64/Deflate64Stream.Async.cs:75", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate64/Deflate64Stream.Async.cs:98", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Explode/ExplodeStream.Async.cs:403", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:50", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:56", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:62", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:72", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:114", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:115", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:119", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:122", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:129", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaDecoder.Async.cs:160", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaDecoder.Async.cs:166", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaDecoder.cs:19", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaDecoder.cs:330", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:274", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:279", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:400", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:405", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:499", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:506", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:55", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.cs:379", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.cs:384", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.cs:474", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.cs:479", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Lzw/LzwStream.Async.cs:296", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:166", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:216", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:220", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:346", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/RLE90/RunLength90Stream.Async.cs:105", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Reduce/ReduceStream.Async.cs:216", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/ReadOnlyStream.cs:8", 9).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.Async.cs:33", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.cs:62", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZFooter.Async.cs:25", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/CompressionStream.Async.cs:111", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/CompressionStream.Async.cs:128", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/CompressionStream.Async.cs:24", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/CompressionStream.Async.cs:42", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/CompressionStream.cs:10", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Compressor.cs:181", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.Async.cs:19", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.Async.cs:32", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.cs:111", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.cs:67", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.cs:73", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.cs:79", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Decompressor.cs:186", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Decompressor.cs:26", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/AceFactory.cs:36", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/AceFactory.cs:45", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/Factory.cs:42", 10).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:105", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:114", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:124", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:200", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:210", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:215", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:258", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:48", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:55", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:63", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:95", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/LzwFactory.cs:115", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/LzwFactory.cs:125", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:100", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:109", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:119", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:35", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:42", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:54", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:69", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:90", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:108", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:118", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:38", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:45", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:53", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:68", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:89", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:99", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:135", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:143", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:173", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:227", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:235", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:241", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:249", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:261", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:271", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:280", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:290", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:308", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:316", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:355", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:462", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:53", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:63", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:104", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:127", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:142", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:163", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:173", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:182", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:192", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:252", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:49", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:64", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:86", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/AsyncBinaryReader.cs:9", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/IStreamStack.cs:23", 6).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/IStreamStack.cs:30", 6).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/IStreamStack.cs:44", 6).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:329", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:371", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:414", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:485", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SharpCompressStream.Async.cs:275", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SharpCompressStream.Async.cs:279", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SharpCompressStream.cs:455", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SourceStream.cs:248", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SourceStream.cs:86", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SourceStream.cs:98", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/AsyncEnumerableExtensions.cs:164", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/BinaryReaderExtensions.cs:34", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/StreamExtensions.cs:23", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/StringExtensions.cs:18", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionContextExtensions.cs:17", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderBase.cs:39", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderBase.cs:46", 2).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderBase.cs:59", 20).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderBase.cs:74", 20).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderBase.cs:87", 9).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:123", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:148", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:175", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:200", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:229", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:256", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:76", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:96", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.Async.cs:19", 9).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.Async.cs:29", 9).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:60", 8).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:63", 8).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/IReaderFactory.cs:7", 8).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Rar/RarReader.cs:40", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/ReaderFactory.Async.cs:68", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/ReaderFactory.Async.cs:96", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/ReaderFactory.cs:41", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/ReaderFactory.cs:52", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/ReaderFactory.cs:69", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Tar/TarReader.Factory.cs:123", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Tar/TarReader.Factory.cs:186", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Tar/TarReader.Factory.cs:198", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/GZip/GZipWriter.cs:69", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/GZip/GZipWriter.cs:89", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/IAsyncWriter.cs:9", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/IWriter.cs:7", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.Async.cs:210", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.Async.cs:38", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.Async.cs:41", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.cs:119", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.cs:139", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.Async.cs:40", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.Async.cs:43", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.cs:117", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.cs:134", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.cs:137", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/WriterFactory.cs:109", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/WriterFactory.cs:115", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/WriterFactory.cs:33", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/WriterFactory.cs:66", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/WriterFactory.cs:80", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/WriterFactory.cs:86", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.Async.cs:32", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.Async.cs:36", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.Async.cs:44", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.Async.cs:47", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.cs:125", 1).
+pkg_unplaced_at(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.cs:130", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractArchive.cs:AbstractArchive.EnsureEntriesLoaded", 7).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:AbstractWritableArchive.DoesKeyMatchExistingAsync", 8).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.Async.cs:AbstractWritableArchive.SaveToAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:AbstractWritableArchive.AddEntry", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:AbstractWritableArchive.CreateEntry", 8).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/AbstractWritableArchive.cs:AbstractWritableArchive.SaveTo", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Async.cs:ArchiveFactory.OpenAsyncArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Detection.cs:ArchiveFactory.FindFactoryAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Detection.cs:ArchiveFactory.GetArchiveInformation", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Detection.cs:ArchiveFactory.GetArchiveInformationAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Detection.cs:ArchiveFactory.TryFindFactory", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.Detection.cs:ArchiveFactory.TryFindFactoryAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:ArchiveFactory.FindFactory", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:ArchiveFactory.GetFileParts", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:ArchiveFactory.IsArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:ArchiveFactory.IsArchiveAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveFactory.cs:ArchiveFactory.OpenArchive", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/ArchiveVolumeFactory.cs:ArchiveVolumeFactory.GetFilePart", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchive.Async.cs:GZipArchive.SaveToAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchive.Factory.cs:NET8_0_OR_GREATER.IsGZipFile", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchive.Factory.cs:NET8_0_OR_GREATER.OpenArchive", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchive.Factory.cs:NET8_0_OR_GREATER.OpenAsyncArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/GZip/GZipArchive.cs:GZipArchive.SaveTo", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IArchiveExtensions.cs:IArchiveExtensions.WriteToDirectory", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IWritableArchiveExtensions.cs:IWritableArchiveExtensions.SaveTo", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/IWritableAsyncArchiveExtensions.cs:IWritableAsyncArchiveExtensions.SaveToAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchive.Factory.cs:NET8_0_OR_GREATER.OpenArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Rar/RarArchiveVolumeFactory.cs:RarArchiveVolumeFactory.GetFilePart", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/SevenZip/SevenZipArchive.Factory.cs:NET8_0_OR_GREATER.IsSevenZipFile", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/SevenZip/SevenZipArchive.Factory.cs:NET8_0_OR_GREATER.IsSevenZipFileAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/SevenZip/SevenZipArchive.Factory.cs:NET8_0_OR_GREATER.OpenArchive", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/SevenZip/SevenZipArchive.Factory.cs:NET8_0_OR_GREATER.SignatureMatch", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/SevenZip/SevenZipArchive.Factory.cs:NET8_0_OR_GREATER.SignatureMatchAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchive.Factory.cs:NET8_0_OR_GREATER.IsDefined", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchive.Factory.cs:NET8_0_OR_GREATER.IsTarFile", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchive.Factory.cs:NET8_0_OR_GREATER.OpenArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchive.Factory.cs:NET8_0_OR_GREATER.OpenAsyncArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchive.Factory.cs:NET8_0_OR_GREATER.OpenValidatedArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Tar/TarArchive.Factory.cs:NET8_0_OR_GREATER.OpenValidatedArchiveAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchive.Factory.cs:NET8_0_OR_GREATER.IsDefined", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchive.Factory.cs:NET8_0_OR_GREATER.IsZipFile", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchive.Factory.cs:NET8_0_OR_GREATER.OpenArchive", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchive.cs:ZipArchive.SaveTo", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchiveEntry.cs:ZipArchiveEntry.OpenEntryStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Archives/Zip/ZipArchiveVolumeFactory.cs:ZipArchiveVolumeFactory.GetFilePart", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.Async.cs:AceHeader.IsArchiveAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.cs:AceHeader.IsArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Ace/Headers/AceHeader.cs:AceHeader.ReadHeader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/ArchiveEncodingExtensions.cs:ArchiveEncodingExtensions.Decode", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.Async.cs:ArjHeader.IsArchiveAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.cs:ArjHeader.FileTypeFromByte", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.cs:ArjHeader.IsArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.cs:ArjHeader.ReadExtendedHeaders", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjHeader.cs:ArjHeader.ReadHeader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjLocalHeader.cs:ArjLocalHeader.LoadFrom", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Arj/Headers/ArjMainHeader.cs:ArjMainHeader.LoadFrom", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/EntryStream.Async.cs:EntryStream.SkipEntryAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Rar/Headers/RarHeaderFactory.Async.cs:RarHeaderFactory.TryReadNextHeaderAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Rar/Headers/RarHeaderFactory.cs:RarHeaderFactory.TryReadNextHeader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Rar/RarVolume.cs:RarVolume.EnsureArchiveHeaderLoadedAsync", 6).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/SevenZip/SevenZipFilePart.cs:SevenZipFilePart.GetCompressedStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/SevenZip/SevenZipFilePart.cs:SevenZipFilePart.GetCompressedStreamAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/SevenZip/SevenZipStreamsCompressor.cs:SevenZipStreamsCompressor.Compress", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/SevenZip/SevenZipStreamsCompressor.cs:SevenZipStreamsCompressor.CompressAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Tar/Headers/TarHeader.Async.cs:TarHeader.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Tar/Headers/TarHeader.Async.cs:TarHeader.WriteAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Tar/Headers/TarHeader.cs:TarHeader.Read", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Tar/Headers/TarHeader.cs:TarHeader.Write", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Volume.cs:Volume.Dispose", 11).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Zip/SeekableZipHeaderFactory.Async.cs:SeekableZipHeaderFactory.ReadSeekableHeaderAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Zip/SeekableZipHeaderFactory.cs:SeekableZipHeaderFactory.ReadSeekableHeader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Common/Zip/StreamingZipHeaderFactory.cs:StreamingZipHeaderFactory.ReadStreamHeader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ArcLzw/ArcLzwStream.Async.cs:ArcLzwStream.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ArcLzw/ArcLzwStream.cs:ArcLzwStream.FinishDecompression", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ArcLzw/ArcLzwStream.cs:ArcLzwStream.Read", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Arj/HuffmanTree.cs:HuffTree.ToString.FormatStep", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Arj/LhaStream.Async.cs:LhaStream.CopyFromHistory", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Arj/LhaStream.Async.cs:LhaStream.FillBufferAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Arj/LhaStream.cs:LhaStream.CopyFromHistory", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Arj/LhaStream.cs:LhaStream.FillBuffer", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/BZip2/BZip2Stream.Async.cs:BZip2Stream.CreateAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/BZip2/BZip2Stream.cs:BZip2Stream.Create", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/BZip2/CBZip2InputStream.Async.cs:CBZip2InputStream.CreateAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/BZip2/CBZip2InputStream.cs:CBZip2InputStream.Create", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/CRC32.cs:CRC32.GetCrc32AndCopy", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/GZipStream.cs:EmitHeaderAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibBaseStream.cs:ZlibBaseStream.DisposeAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibBaseStream.cs:ZlibBaseStream.Flush", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibBaseStream.cs:ZlibBaseStream.FlushAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibBaseStream.cs:ZlibBaseStream.Read", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibBaseStream.cs:ZlibBaseStream.ReadAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibBaseStream.cs:ZlibBaseStream.Write", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate/ZlibBaseStream.cs:ZlibBaseStream.WriteAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Deflate64/Deflate64Stream.Async.cs:Deflate64Stream.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Explode/ExplodeStream.Async.cs:ExplodeStream.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZ/LzOutWindow.Async.cs:OutWindow.CopyStreamAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZ/LzOutWindow.Async.cs:OutWindow.TrainAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZ/LzOutWindow.cs:OutWindow.CopyStream", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZ/LzOutWindow.cs:OutWindow.Read", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZ/LzOutWindow.cs:OutWindow.Train", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:LZipStream.Create", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:LZipStream.CreateAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:LZipStream.FinishWrappedStreamAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:LZipStream.ReadAndValidateAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.Async.cs:LZipStream.ValidateAndReadSizeAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:LZipStream.LZipStream", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:LZipStream.UpdateAndValidateAtEof", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:LZipStream.UpdateChecksum", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:LZipStream.ValidateAndReadSize", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LZipStream.cs:LZipStream.ValidateTrailer", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaDecoder.Async.cs:Decoder.CodeAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaDecoder.cs:Decoder.Code", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaDecoder.cs:Decoder.Init", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaDecoder.cs:Decoder.SetDecoderProperties", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaEncoder.cs:Encoder.Code", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaEncoder.cs:Encoder.CodeAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaEncoder.cs:Encoder.SetStreams", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaEncoder.cs:Encoder.Train", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:LzmaStream.CreateAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:LzmaStream.DecodeChunkHeaderAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.Async.cs:LzmaStream.ReleaseBuffersAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.cs:LzmaStream.Create", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.cs:LzmaStream.DecodeChunkHeader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.cs:LzmaStream.LzmaStream", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/LZMA/LzmaStream.cs:LzmaStream.ReleaseBuffers", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Lzw/LzwStream.Async.cs:LzwStream.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/H/ModelPPM.cs:ModelPpm.DecodeChar", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/H/ModelPPM.cs:ModelPpm.DecodeCharAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/H/ModelPPM.cs:ModelPpm.DecodeInitAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/I1/Model.cs:Model.DecodeBlock", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/I1/Model.cs:Model.DecodeBlockAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/I1/Model.cs:Model.DecodeStartAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/I1/Model.cs:Model.EncodeBlock", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/I1/Model.cs:Model.EncodeBlockAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/I1/Model.cs:Model.EncodeStart", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:PpmdStream.Create", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:PpmdStream.CreateAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:PpmdStream.Dispose", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:PpmdStream.DisposeAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/PPMd/PpmdStream.cs:PpmdStream.PpmdStream", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/RLE90/RunLength90Stream.Async.cs:RunLength90Stream.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Rar/MultiVolumeReadOnlyAsyncStream.Async.cs:MultiVolumeReadOnlyAsyncStream.Create", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Rar/RarBLAKE2spStream.cs:RarBLAKE2spStream.Create", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Rar/RarStream.Async.cs:RarStream.InitializeAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Rar/RarStream.cs:RarStream.Initialize", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Reduce/ReduceStream.Async.cs:ReduceStream.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Shrink/HwUnshrink.cs:HwUnshrink.UnshrinkCore", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Shrink/ShrinkStream.Async.cs:ShrinkStream.CreateAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Squeezed/SqueezedStream.Async.cs:SqueezeStream.BuildDecodedStreamAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Squeezed/SqueezedStream.cs:SqueezeStream.BuildDecodedStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Squeezed/SqueezedStream.cs:SqueezeStream.Dispose", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/BinaryUtils.cs:BinaryUtils.ReadLittleEndianUInt32", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/MultiByteIntegers.Async.cs:MultiByteIntegers.ReadXZIntegerAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.Async.cs:XZBlock.CheckCrcAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.Async.cs:XZBlock.LoadHeaderAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.Async.cs:XZBlock.SkipPaddingAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.cs:XZBlock.CheckCrc", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.cs:XZBlock.ConnectStream", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.cs:XZBlock.LoadHeader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZBlock.cs:XZBlock.UpdateCheck", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZFooter.Async.cs:XZFooter.ProcessAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZFooter.cs:XZFooter.Process", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZHeader.Async.cs:XZHeader.FromStreamAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZHeader.Async.cs:XZHeader.ProcessAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZHeader.Async.cs:XZHeader.ProcessStreamFlagsAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZHeader.cs:XZHeader.FromStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZHeader.cs:XZHeader.Process", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZHeader.cs:XZHeader.ProcessStreamFlags", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZIndex.Async.cs:XZIndex.ProcessAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZIndex.Async.cs:XZIndex.SkipPaddingAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZIndex.Async.cs:XZIndex.VerifyCrc32Async", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZIndex.Async.cs:XZIndex.VerifyIndexMarkerAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZIndex.cs:XZIndex.Process", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZIndex.cs:XZIndex.VerifyCrc32", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZIndexRecord.Async.cs:XZIndexRecord.FromBinaryReaderAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZStream.Async.cs:XZStream.ReadBlocksAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZStream.Async.cs:XZStream.ReadFooterAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZStream.Async.cs:XZStream.ReadHeaderAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZStream.Async.cs:XZStream.ReadIndexAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZStream.cs:XZStream.ReadBlocks", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZStream.cs:XZStream.ReadFooter", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZStream.cs:XZStream.ReadHeader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/Xz/XZStream.cs:XZStream.ReadIndex", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/CompressionStream.Async.cs:CompressionStream.FlushInternalAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/CompressionStream.Async.cs:CompressionStream.WriteAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/CompressionStream.Async.cs:CompressionStream.WriteInternalAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Compressor.cs:Compressor.GetCompressBound", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Compressor.cs:Compressor.LoadDictionary", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Compressor.cs:Compressor.TryWrap", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Compressor.cs:Compressor.Wrap", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.Async.cs:DecompressionStream.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.cs:DecompressionStream.DecompressStream", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.cs:DecompressionStream.Dispose", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/DecompressionStream.cs:DecompressionStream.Read", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Decompressor.cs:Decompressor.Decompressor", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Decompressor.cs:Decompressor.GetDecompressedSize", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Decompressor.cs:Decompressor.LoadDictionary", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Decompressor.cs:Decompressor.TryUnwrap", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Decompressor.cs:Decompressor.Unwrap", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/SafeHandles.cs:SafeCctxHandle.Create", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/SafeHandles.cs:SafeDctxHandle.Create", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/ThrowHelper.cs:ThrowHelper.EnsureZstdSuccess", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Allocations.cs:Methods.ZSTD_customFree", 7).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Allocations.cs:Methods.ZSTD_customMalloc", 5).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Bits.cs:Methods.ZSTD_highbit32", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Cover.cs:Methods.COVER_best_destroy", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Cover.cs:Methods.COVER_best_start", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Cover.cs:Methods.COVER_best_wait", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Fastcover.cs:Methods.FASTCOVER_buildDictionary", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Fastcover.cs:Methods.FASTCOVER_ctx_destroy", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Fastcover.cs:Methods.FASTCOVER_ctx_init", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Fastcover.cs:Methods.FASTCOVER_tryParameters", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Fastcover.cs:Methods.ZDICT_optimizeTrainFromBuffer_fastCover", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Mem.cs:Methods.MEM_readLE16", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Mem.cs:Methods.MEM_readLE32", 8).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Mem.cs:Methods.MEM_readLE64", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Mem.cs:Methods.MEM_writeLE32", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Pool.cs:Methods.POOL_add", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Pool.cs:Methods.POOL_free", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Xxhash.cs:Methods.ZSTD_XXH64", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Xxhash.cs:Methods.ZSTD_XXH64_digest", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Xxhash.cs:Methods.ZSTD_XXH64_update", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Zdict.cs:Methods.ZDICT_addEntropyTablesFromBuffer_advanced", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Zdict.cs:Methods.ZDICT_analyzeEntropy", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/Zdict.cs:Methods.ZDICT_finalizeDictionary", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtxParams_getParameter", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtxParams_init_internal", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtxParams_registerSequenceProducer", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtxParams_setParameter", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtxParams_setZstdParams", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_getParameter", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_init_compressStream2", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_loadDictionary", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_loadDictionary_advanced", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_refCDict", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_refPrefix_advanced", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_reset", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_setCParams", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_setFParams", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_CCtx_setParameter", 5).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_adjustCParams_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_clearAllDicts", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compress2", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressBegin_advanced_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressBegin_usingCDict_deprecated", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressBegin_usingCDict_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressBegin_usingDict_deprecated", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressBlock_deprecated", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressCCtx", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressContinue_public", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressEnd_public", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressSequencesAndLiterals_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressSequences_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressStream2", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressStream2_simpleArgs", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compressStream_generic", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compress_advanced_internal", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compress_usingCDict_internal", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_compress_usingDict", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_copyCCtx_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_createCCtxParams_advanced", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_createCCtx_advanced", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_createCDict_advanced", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_createCDict_advanced2", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_createCDict_advanced_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_createCStream_advanced", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_dedicatedDictSearch_getCParams", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_estimateCCtxSize_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_estimateCCtxSize_usingCCtxParams", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_estimateCCtxSize_usingCCtxParams_internal", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_estimateCDictSize_advanced", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_estimateCStreamSize_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_estimateCStreamSize_usingCCtxParams", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_freeCCtx", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_freeCCtxContent", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_freeCDict", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_getBlockSize_deprecated", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_getCParamsFromCCtxParams", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_getCParams_internal", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_getParams_internal", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_initCCtx", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_initCDict_internal", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_initStaticCCtx", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_makeCCtxParamsFromCParams", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_nextInputSizeHint_MTorST", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_sizeof_CCtx", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_sizeof_matchState", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_sizeof_mtctx", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCompress.cs:Methods.ZSTD_writeFrameHeader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCwksp.cs:Methods.ZSTD_cwksp_align", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCwksp.cs:Methods.ZSTD_cwksp_free", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCwksp.cs:Methods.ZSTD_cwksp_init", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdCwksp.cs:Methods.ZSTD_cwksp_reserve_object", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDdict.cs:Methods.ZSTD_DDict_dictContent", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDdict.cs:Methods.ZSTD_DDict_dictSize", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDdict.cs:Methods.ZSTD_copyDDictParameters", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDdict.cs:Methods.ZSTD_createDDict_advanced", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDdict.cs:Methods.ZSTD_freeDDict", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDdict.cs:Methods.ZSTD_initDDict_internal", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_DCtx_loadDictionary", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_DCtx_loadDictionary_advanced", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_DCtx_refDDict", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_DCtx_refPrefix_advanced", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_DCtx_reset", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_DCtx_resetParameters", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_DCtx_selectFrameDDict", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_DDictHashSet_addDDict", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_clearDict", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_copyRawBlock", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_createDCtx_internal", 5).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_createDDictHashSet", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decodeFrameHeader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decompressBegin", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decompressBegin_usingDDict", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decompressContinueStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decompressDCtx", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decompressMultiFrame", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decompressStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decompress_insertDictionary", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_decompress_usingDDict", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_findFrameCompressedSize", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_findFrameCompressedSize_advanced", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_findFrameSizeInfo", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_frameHeaderSize_internal", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_freeDCtx", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_freeDDictHashSet", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_getDDict", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_getFrameContentSize", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_getFrameHeader", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_getFrameHeader_advanced", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_initDCtx_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_initStaticDCtx", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_isSkippableFrame", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_nextInputType", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_setRleBlock", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.ZSTD_startingInputLength", 7).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompress.cs:Methods.readSkippableFrameSize", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompressBlock.cs:Methods.ZSTD_decompressBlock_deprecated", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompressBlock.cs:Methods.ZSTD_decompressBlock_internal", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdDecompressBlock.cs:Methods.ZSTD_getcBlockSize", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdInternal.cs:Methods.ZSTD_limitCopy", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdmtCompress.cs:Methods.ZSTDMT_compressStream_generic", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdmtCompress.cs:Methods.ZSTDMT_getFrameProgression", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdmtCompress.cs:Methods.ZSTDMT_toFlushNow", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/Unsafe/ZstdmtCompress.cs:Methods.ZSTDMT_updateCParams_whileCompressing", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Compressors/ZStandard/UnsafeHelper.cs:UnsafeHelper.memset", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/Factory.cs:Factory.TryOpenReaderAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:GZipFactory.OpenArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/GZipFactory.cs:GZipFactory.OpenWriter", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/RarFactory.cs:RarFactory.OpenArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/SevenZipFactory.cs:SevenZipFactory.OpenArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:TarFactory.CreateProbeDecompressionStream", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/TarFactory.cs:TarFactory.CreateProbeDecompressionStreamAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Factories/ZipFactory.cs:ZipFactory.OpenArchive", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:PooledMemoryStream.EnsureCapacityForAppend", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:PooledMemoryStream.EnsureSegmentedAllocated", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:PooledMemoryStream.PooledMemoryStream", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:PooledMemoryStream.Read", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:PooledMemoryStream.ReturnPooledBuffers", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/PooledMemoryStream.cs:PooledMemoryStream.Write", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SharpCompressStream.Async.cs:SharpCompressStream.ReadAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SharpCompressStream.Async.cs:SharpCompressStream.ReadAsyncCore", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SharpCompressStream.Async.cs:SharpCompressStream.ReadWithRingBufferAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SourceStream.cs:SourceStream.LoadStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/IO/SourceStream.cs:SourceStream.SetStream", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/NotNullExtensions.cs:NotNullExtensions.NotNullOrEmpty", 28).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/AsyncEnumerableExtensions.cs:AsyncEnumerableExtensions.AllAsync", 7).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/AsyncEnumerableExtensions.cs:AsyncEnumerableExtensions.Where", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/BinaryReaderExtensions.cs:BinaryReaderExtensions.ReadBytesAsync", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/StreamExtensions.cs:StreamExtensions.Read", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Polyfills/StreamExtensions.cs:StreamExtensions.Write", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionContextExtensions.cs:CompressionContextExtensions.ResolveArchiveEncoding", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderBase.cs:CompressionProviderBase.CreateCompressStream", 21).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderBase.cs:CompressionProviderBase.CreateDecompressStream", 11).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderBase.cs:CompressionProviderBase.CreateDecompressStreamAsync", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:CompressionProviderRegistry.CreateCompressStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/CompressionProviderRegistry.cs:CompressionProviderRegistry.CreateCompressStreamAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/Default/GZipCompressionProvider.cs:GZipCompressionProvider.CreateDecompressStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Providers/Default/PpmdCompressingProvider.cs:PpmdCompressingProvider.CreateCompressStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.Async.cs:AbstractReader.GetEntryStreamAsync", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.Async.cs:AbstractReader.LoadStreamForReadingAsync", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.Async.cs:AbstractReader.NextEntryForCurrentStreamAsync", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.Async.cs:AbstractReader.SkipEntryAsync", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.Async.cs:AbstractReader.WriteAsync", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:AbstractReader.GetEntryStream", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:AbstractReader.LoadStreamForReading", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:AbstractReader.NextEntryForCurrentStream", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:AbstractReader.RequestInitialStream", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:AbstractReader.RequestInitialStreamAsync", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:AbstractReader.SkipEntry", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/AbstractReader.cs:AbstractReader.WriteEntryTo", 9).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Ace/AceReader.Factory.cs:NET8_0_OR_GREATER.OpenReader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Arc/ArcReader.Factory.cs:ArcReader.OpenReader", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Arc/ArcReader.cs:ArcReader.OpenReader", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Arj/ArjReader.Factory.cs:ArjReader.OpenReader", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Arj/ArjReader.cs:ArjReader.OpenReader", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/GZip/GZipReader.Factory.cs:NET8_0_OR_GREATER.OpenReader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/IAsyncReaderExtensions.cs:IAsyncReaderExtensions.CopyEntryToAsync", 11).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/IReaderExtensions.cs:IReaderExtensions.CopyEntryTo", 10).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Lzw/LzwReader.Factory.cs:NET8_0_OR_GREATER.OpenReader", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Rar/RarReader.cs:RarReader.OpenReader", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/ReaderFactory.Async.cs:ReaderFactory.OpenAsyncReader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/ReaderFactory.cs:ReaderFactory.OpenReader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Tar/TarReader.Factory.cs:NET8_0_OR_GREATER.CreateProbeDecompressionStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Tar/TarReader.Factory.cs:NET8_0_OR_GREATER.CreateProbeDecompressionStreamAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Tar/TarReader.Factory.cs:NET8_0_OR_GREATER.OpenAsyncReader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Tar/TarReader.Factory.cs:NET8_0_OR_GREATER.OpenReader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Zip/ZipReader.Factory.cs:ZipReader.OpenReader", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Readers/Zip/ZipReader.cs:ZipReader.OpenReader", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/StreamValidationExtensions.cs:StreamValidationExtensions.RequireReadable", 14).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/StreamValidationExtensions.cs:StreamValidationExtensions.RequireSeekable", 6).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/StreamValidationExtensions.cs:StreamValidationExtensions.RequireWritable", 6).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Utility.Async.cs:Utility.OpenAsyncReadStream", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Utility.Async.cs:Utility.OpenAsyncWriteStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Utility.Async.cs:Utility.ReadExactAsync", 4).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Utility.Async.cs:Utility.ReadFullyAsync", 16).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Utility.cs:Utility.ReadExact", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Utility.cs:Utility.ReadFully", 17).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Utility.cs:Utility.TransferTo", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/AbstractWriter.cs:AbstractWriter.Dispose", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/GZip/GZipWriter.Factory.cs:GZipWriter.OpenWriter", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/GZip/GZipWriter.cs:GZipWriter.GZipWriter", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.Async.cs:SevenZipWriter.FinalizeArchiveAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.Factory.cs:SevenZipWriter.OpenWriter", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.cs:SevenZipWriter.EnsurePlaceholderWritten", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/SevenZip/SevenZipWriter.cs:SevenZipWriter.EnsurePlaceholderWrittenAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.Async.cs:TarWriter.PadTo512Async", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.Async.cs:TarWriter.WriteAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.Factory.cs:TarWriter.OpenWriter", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.cs:TarWriter.CreateOutputStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.cs:TarWriter.PadTo512", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.cs:TarWriter.TarWriter", 3).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Tar/TarWriter.cs:TarWriter.Write", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/WriterFactory.cs:WriterFactory.OpenAsyncWriter", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/WriterFactory.cs:WriterFactory.OpenWriter", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.Async.cs:ZipWriter.WriteAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.Async.cs:ZipWriter.WriteDirectoryEntryAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.Async.cs:ZipWriter.WriteToStreamAsync", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.Factory.cs:ZipWriter.OpenWriter", 2).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.cs:ZipWriter.Write", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.cs:ZipWriter.WriteDirectoryEntry", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.cs:ZipWriter.WriteEndRecord", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.cs:ZipWriter.WriteHeader", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWriter.cs:ZipWriter.WriteToStream", 1).
+pkg_via(nuget, "sharpcompress", "0.50.12", "src/SharpCompress/Writers/Zip/ZipWritingStream.cs:ZipWriter.ZipWritingStream.ZipWritingStream", 1).

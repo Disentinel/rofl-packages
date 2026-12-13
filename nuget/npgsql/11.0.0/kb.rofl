@@ -1,0 +1,471 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read npgsql 11.0.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "npgsql", "11.0.0", "https://github.com/npgsql/npgsql 4d174200ed48e3e3ab16419dbf84dd655da59de6 nuspec src/Npgsql/Npgsql.csproj", 618, 300, 20261213).
+pkg_type(nuget, "npgsql", "11.0.0", "Microsoft/Extensions/DependencyInjection", "NpgsqlServiceCollectionExtensions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlBatch").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlBatchCommand").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlBatchCommandCollection").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlBinaryExporter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlBinaryImporter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlCommandBuilder").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlConnectionStringBuilder").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlCopyTextReader").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlCopyTextWriter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlDataAdapter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlDataSourceBuilder").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlEventId").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlException").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlFactory").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlLoggingConfiguration").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlMetricsOptions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlMultiHostDataSource").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlNestedDataReader").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlNoticeEventArgs").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlNotificationEventArgs").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlOperationInProgressException").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlParameter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlParameterCollection").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlRawCopyStream").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlRowUpdatedEventArgs").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlRowUpdatingEventArgs").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlSlimDataSourceBuilder").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlTracingOptionsBuilder").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlTransaction").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "NpgsqlTypeLoadingOptionsBuilder").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "PostgresErrorCodes").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "PostgresException").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql", "PostgresNotice").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/BackendMessages", "FieldDescription").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "BindContext").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "BufferRequirements").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "ConverterDescriptor").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "DbTypeResolverFactory").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "DescriptorContext").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "DynamicTypeInfoResolver").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "NestedReadScope").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgBufferedConverter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgConcreteTypeInfo").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgConcreteTypeInfoProvider").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgConversionContext").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgConverter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgConverterFactory").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgProviderTypeInfo").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgSerializerOptions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgStreamingConverter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgTypeInfo").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "PgTypeInfoResolverFactory").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "ProviderFieldContext").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "ProviderValueContext").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "Size").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "SizeContext").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "TypeInfoMapping").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "TypeInfoMappingCollection").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "TypeInfoMappingHelpers").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal", "ValueMetadata").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal/Converters", "CastingConverter").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal/Postgres", "DataTypeName").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal/Postgres", "Field").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal/Postgres", "Oid").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Internal/Postgres", "PgTypeId").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/NameTranslation", "NpgsqlNullNameTranslator").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/NameTranslation", "NpgsqlSnakeCaseNameTranslator").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "PostgresArrayType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "PostgresBaseType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "PostgresCompositeType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "PostgresDomainType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "PostgresEnumType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "PostgresMultirangeType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "PostgresRangeType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "PostgresType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/PostgresTypes", "UnknownBackendType").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "LogicalReplicationConnection").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "PgOutputConnectionExtensions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "PhysicalReplicationConnection").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "PhysicalReplicationSlot").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "ReplicationConnection").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "ReplicationMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "ReplicationSlot").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "ReplicationSlotOptions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "ReplicationSystemIdentification").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "TestDecodingConnectionExtensions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "TimelineHistoryFile").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication", "XLogDataMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/Internal", "LogicalReplicationConnectionExtensions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/Internal", "LogicalReplicationSlot").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput", "PgOutputReplicationOptions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput", "PgOutputReplicationSlot").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput", "ReplicationTuple").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput", "ReplicationValue").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "BeginMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "BeginPrepareMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "CommitMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "CommitPreparedMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "DefaultUpdateMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "DeleteMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "FullDeleteMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "FullUpdateMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "IndexUpdateMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "InsertMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "KeyDeleteMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "LogicalDecodingMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "OriginMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "ParallelStreamAbortMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "PgOutputReplicationMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "PrepareMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "PrepareMessageBase").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "PreparedTransactionControlMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "RelationMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "RelationMessageColumn").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "RollbackPreparedMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "StreamAbortMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "StreamCommitMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "StreamPrepareMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "StreamStartMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "StreamStopMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "TransactionControlMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "TransactionalMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "TruncateMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "TypeMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/PgOutput/Messages", "UpdateMessage").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/TestDecoding", "TestDecodingData").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/TestDecoding", "TestDecodingOptions").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Replication/TestDecoding", "TestDecodingReplicationSlot").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Schema", "NpgsqlDbColumn").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/TypeMapping", "UserTypeMapping").
+pkg_type(nuget, "npgsql", "11.0.0", "Npgsql/Util", "NpgsqlTimeout").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlBox").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlCidr").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlCircle").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlCube").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlInet").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlInterval").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlLSeg").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlLine").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlLogSequenceNumber").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlPath").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlPoint").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlPolygon").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlRange").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTid").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsQuery").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsQueryAnd").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsQueryBinOp").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsQueryEmpty").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsQueryFollowedBy").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsQueryLexeme").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsQueryNot").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsQueryOr").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "NpgsqlTsVector").
+pkg_type(nuget, "npgsql", "11.0.0", "NpgsqlTypes", "PgNameAttribute").
+pkg_depends(nuget, "npgsql", "11.0.0", "microsoft.extensions.dependencyinjection.abstractions").
+pkg_depends(nuget, "npgsql", "11.0.0", "microsoft.extensions.logging.abstractions").
+pkg_open_at(nuget, "npgsql", "11.0.0", "DbEnumerator", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "EquivalentTo", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "GC", "SuppressFinalize", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "GetType", "", 32).
+pkg_open_at(nuget, "npgsql", "11.0.0", "HashCode", "", 5).
+pkg_open_at(nuget, "npgsql", "11.0.0", "IPAddress", "Parse", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "IPAddress", "ToString", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlCommand", "", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlConnection", "", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlConnection", "Close", 3).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlConnection", "Dispose", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlConnection", "DisposeAsync", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlConnection", "FromDataSource", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlConnection", "Open", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlConnection", "OpenAsync", 4).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlDataSource", "Create", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlDatabaseInfo", "FindPostgresType", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "NpgsqlDatabaseInfo", "GetPostgresType", 7).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PgReader", "BeginNestedRead", 3).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PgReader", "Consume", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PgReader", "GetFieldOffset", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PgReader", "ReadBytes", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PgReader", "ReadInt32", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PgReader", "ReadUInt32", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PgReader", "RevertNestedReadScope", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PgReader", "Seek", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "PolymorphicArrayConverter", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "Postgres", "NormalizeName", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "QuoteIdentifier", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "QuoteName", "", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "ReadAsObjectAsyncAsT", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "ReadOnlySpan", "EndsWith", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "ReadOnlySpan", "IndexOf", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "ReadOnlySpan", "StartsWith", 3).
+pkg_open_at(nuget, "npgsql", "11.0.0", "ReferenceEquals", "", 14).
+pkg_open_at(nuget, "npgsql", "11.0.0", "TypeDescriptor", "GetConverter", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "WordEntryPos", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "X509Certificate2Collection", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "X509CertificateCollection", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "certs", "AddRange", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "chain", "Add", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "column", "ReadAsObject", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "fbMapping", "Factory", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "instance", "AppendDefaultFactories", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "instance", "AppendResolverFactory", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "other", "Equals", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "pred", "", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "providerT", "GetForValue", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "query", "Equals", 2).
+pkg_open_at(nuget, "npgsql", "11.0.0", "string", "Concat", 4).
+pkg_open_at(nuget, "npgsql", "11.0.0", "value", "Equals", 1).
+pkg_open_at(nuget, "npgsql", "11.0.0", "void", "GetAwaiter", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Converters/CastingConverter.cs:22", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Converters/CastingConverter.cs:36", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Converters/CastingConverter.cs:45", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/DynamicTypeInfoResolver.cs:17", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/DynamicTypeInfoResolver.cs:18", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConcreteTypeInfoProvider.cs:123", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConcreteTypeInfoProvider.cs:136", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConcreteTypeInfoProvider.cs:17", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConcreteTypeInfoProvider.cs:36", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConcreteTypeInfoProvider.cs:56", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:106", 2).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:107", 2).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:119", 2).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:136", 2).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:139", 2).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:147", 2).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:175", 4).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:208", 4).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:237", 4).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:242", 4).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:251", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:254", 4).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:261", 2).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:264", 4).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:414", 4).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:419", 4).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Postgres/Oid.cs:7", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Size.cs:75", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:141", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:322", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:327", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:328", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:463", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:464", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:469", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:470", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:475", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:476", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:73", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:137", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:147", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:153", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:157", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:161", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:165", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:169", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:173", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:177", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:180", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:189", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlCommandBuilder.cs:123", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlCommandBuilder.cs:150", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlCommandBuilder.cs:177", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlCommandBuilder.cs:99", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:144", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:1553", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:173", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:194", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:49", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:55", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:62", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlDataAdapter.cs:221", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlDataAdapter.cs:228", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlDataSourceBuilder.cs:452", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlDataSourceBuilder.cs:459", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlMultiHostDataSource.cs:107", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlMultiHostDataSource.cs:112", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlMultiHostDataSource.cs:380", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:344", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:368", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:371", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlRawCopyStream.cs:586", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlRawCopyStream.cs:591", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlRawCopyStream.cs:626", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlRawCopyStream.cs:631", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:129", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:141", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:426", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:433", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:153", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:185", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:232", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:234", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:283", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:315", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypeLoadingOptions.cs:79", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlCube.cs:120", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlCube.cs:125", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlCube.cs:126", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlCube.cs:142", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlCube.cs:147", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlCube.cs:148", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlRange.cs:320", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlRange.cs:321", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlRange.cs:326", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTsQuery.cs:559", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTsQuery.cs:60", 8).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTsQuery.cs:730", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTsVector.cs:273", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTypes.cs:20", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTypes.cs:51", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTypes.cs:586", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/PostgresException.cs:147", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/PostgresException.cs:171", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/Internal/LogicalReplicationConnectionExtensions.cs:114", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/PgOutput/PgOutputConnectionExtensions.cs:63", 2).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/PhysicalReplicationConnection.cs:71", 1).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:234", 3).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:237", 3).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:262", 3).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:265", 3).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:281", 3).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:295", 3).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:614", 3).
+pkg_unplaced_at(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/TestDecoding/TestDecodingConnectionExtensions.cs:63", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/AdoSerializerHelpers.cs:AdoSerializerHelpers.GetTypeInfoForReading", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Converters/MultirangeConverter.cs:MultirangeConverter", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/NpgsqlConnector.FrontendMessages.cs:NpgsqlConnector.WriteQuery", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConcreteTypeInfoProvider.cs:PgConcreteTypeInfoProvider.GetDefault", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConcreteTypeInfoProvider.cs:PgConcreteTypeInfoProvider.GetForValueAsObject", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:BindContext.CreateNested", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.Bind", 4).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.BindAsObject", 4).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.GetDescriptor", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.IsDbNull", 4).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.IsDbNullAsObject", 8).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.IsDbNullValue", 4).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.Read", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.ReadAsObject", 8).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.ReadAsObjectAsync", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.ReadAsync", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.ThrowDbNullPredicateOutOfRange", 8).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.UnsafeAs", 16).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.Write", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.WriteAsObject", 9).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.WriteAsObjectAsync", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgConverter.cs:PgConverter.WriteAsync", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgReader.cs:GetStream", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgReader.cs:GetTextReader", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgReader.cs:NestedReadScope.DisposeAsync", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgReader.cs:NestedReadScope.DisposeAsync.AsyncCore", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgSerializerOptions.cs:PgSerializerOptions.GetCanonicalTypeId", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgSerializerOptions.cs:PgSerializerOptions.GetTypeInfoCore", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgSerializerOptions.cs:PgSerializerOptions.TryGetDataTypeName", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgTypeInfo.cs:PgProviderTypeInfo.GetDefault", 9).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgTypeInfo.cs:PgProviderTypeInfo.GetForField", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgTypeInfo.cs:PgProviderTypeInfo.GetForValue", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgTypeInfo.cs:PgProviderTypeInfo.GetForValueAsObject", 6).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgTypeInfo.cs:PgProviderTypeInfo.ValidateConcrete", 4).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgTypeInfo.cs:PgTypeInfo.MakeConcreteForField", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgTypeInfo.cs:PgTypeInfo.MakeConcreteForValue", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/PgTypeInfo.cs:PgTypeInfo.MakeConcreteForValueAsObject", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Postgres/DataTypeName.cs:DataTypeName.DataTypeName", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/Postgres/DataTypeName.cs:DataTypeName.ToArrayName", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMapping.DataTypeNameEqualsCore", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddArrayType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddArrayType.AddArrayType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddProviderArrayType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddProviderArrayType.AddProviderArrayType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddProviderStructArrayType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddProviderStructType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddProviderType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddStructArrayType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddStructType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.AddType", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.CreateComposedFactory", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.Find.ResolveFullyQualifiedDataTypeName", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.GetArrayDataTypeName", 4).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.GetArrayTypeMatchPredicate", 4).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.GetMapping", 4).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Internal/TypeInfoMapping.cs:TypeInfoMappingCollection.TryGetMapping", 5).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NameTranslation/NpgsqlSnakeCaseNameTranslator.cs:NpgsqlSnakeCaseNameTranslator.TranslateMemberName", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NameTranslation/NpgsqlSnakeCaseNameTranslator.cs:NpgsqlSnakeCaseNameTranslator.TranslateMemberName.LegacyModeMap", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlBatch.cs:NpgsqlBatch.NpgsqlBatch", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlCommandBuilder.cs:NpgsqlCommandBuilder.GetDeleteCommand", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlCommandBuilder.cs:NpgsqlCommandBuilder.GetInsertCommand", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlCommandBuilder.cs:NpgsqlCommandBuilder.GetUpdateCommand", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:NpgsqlConnectionStringBuilder.NpgsqlConnectionStringBuilder", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:NpgsqlConnectionStringBuilder.PostProcessAndValidate", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:NpgsqlConnectionStringBuilder.Remove", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlConnectionStringBuilder.cs:NpgsqlConnectionStringBuilder.TryGetValue", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlDataAdapter.cs:NpgsqlDataAdapter.NpgsqlDataAdapter", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlMultiHostDataSource.cs:NpgsqlMultiHostDataSource.CreateConnection", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlMultiHostDataSource.cs:NpgsqlMultiHostDataSource.NpgsqlMultiHostDataSource", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:NpgsqlNestedDataReader.CheckRowAndColumnAndSeek", 5).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:NpgsqlNestedDataReader.GetFieldValue", 12).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:NpgsqlNestedDataReader.GetOrAddConverterInfo", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:NpgsqlNestedDataReader.GetValue", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:NpgsqlNestedDataReader.Init", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:NpgsqlNestedDataReader.InitArray", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:NpgsqlNestedDataReader.InitSingleRow", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlNestedDataReader.cs:NpgsqlNestedDataReader.NpgsqlNestedDataReader", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameter.cs:NpgsqlParameter.ResetTypeInfo", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:NpgsqlParameterCollection.IndexOf", 5).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:NpgsqlParameterCollection.Insert", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:NpgsqlParameterCollection.LookupClear", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:NpgsqlParameterCollection.LookupInsert", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:NpgsqlParameterCollection.LookupRemove", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:NpgsqlParameterCollection.Remove", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlParameterCollection.cs:NpgsqlParameterCollection.RemoveAt", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlRawCopyStream.cs:Dispose", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlServiceCollectionExtensions.cs:NpgsqlServiceCollectionExtensions.AddMultiHostNpgsqlDataSourceCore", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlServiceCollectionExtensions.cs:NpgsqlServiceCollectionExtensions.AddMultiHostNpgsqlSlimDataSourceCore", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlServiceCollectionExtensions.cs:NpgsqlServiceCollectionExtensions.AddNpgsqlDataSourceCore", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlServiceCollectionExtensions.cs:NpgsqlServiceCollectionExtensions.AddNpgsqlSlimDataSourceCore", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.Build", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.BuildMultiHost", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.ConfigureTracing", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.ConfigureTypeLoading", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.MapComposite", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.MapEnum", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.PrepareConfiguration", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.UnmapComposite", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.UnmapEnum", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.UseClientCertificate", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.UseClientCertificates", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.UseRootCertificate", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlSlimDataSourceBuilder.cs:NpgsqlSlimDataSourceBuilder.UseRootCertificateCallback", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:NpgsqlTransaction.Commit", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:NpgsqlTransaction.DisposeAsync.DisposeAsyncInternal", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:NpgsqlTransaction.Release", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:NpgsqlTransaction.Rollback", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTransaction.cs:NpgsqlTransaction.Save", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlCube.cs:NpgsqlCube.NpgsqlCube", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlRange.cs:NpgsqlRange.Equals", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlRange.cs:NpgsqlRange.NpgsqlRange", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTsQuery.cs:NpgsqlTsQuery.Write", 8).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTsVector.cs:NpgsqlTsVector.Equals", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTsVector.cs:NpgsqlTsVector.NpgsqlTsVector", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTypes.cs:NpgsqlPath.Equals", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/NpgsqlTypes/NpgsqlTypes.cs:NpgsqlPolygon.Equals", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/PostgresException.cs:PostgresException.GetMessage", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/PostgresException.cs:PostgresException.PostgresException.AddData", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/Internal/LogicalReplicationConnectionExtensions.cs:LogicalReplicationConnectionExtensions.StartLogicalReplication.StartLogicalReplicationInternal", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/PgOutput/ReplicationValue.cs:ReplicationValue.GetAsyncCore", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/PgOutput/ReplicationValue.cs:ReplicationValue.GetCore", 2).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/PhysicalReplicationConnection.cs:PhysicalReplicationConnection.CreateReplicationSlot", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/PhysicalReplicationConnection.cs:PhysicalReplicationConnection.StartReplication", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/PhysicalReplicationConnection.cs:PhysicalReplicationConnection.StartReplication.StartPhysicalReplication", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:ReplicationConnection.CheckDisposed", 11).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:ReplicationConnection.CreateReplicationSlot", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:ReplicationConnection.DropReplicationSlot.DropReplicationSlotInternal", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:ReplicationConnection.ReadReplicationSlotInternal", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:ReplicationConnection.ReadSingleRow", 6).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:ReplicationConnection.SendFeedback", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/ReplicationConnection.cs:ReplicationConnection.Show.ShowInternal", 3).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/Replication/TestDecoding/TestDecodingData.cs:TestDecodingData.Populate", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/TypeMapping/UserTypeMapper.cs:UserTypeMapper.MapComposite", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/TypeMapping/UserTypeMapper.cs:UserTypeMapper.MapEnum", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/TypeMapping/UserTypeMapper.cs:UserTypeMapper.UnmapComposite", 1).
+pkg_via(nuget, "npgsql", "11.0.0", "src/Npgsql/TypeMapping/UserTypeMapper.cs:UserTypeMapper.UnmapEnum", 1).

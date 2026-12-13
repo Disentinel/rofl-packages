@@ -1,0 +1,217 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read opentelemetry 1.21.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "opentelemetry", "1.21.0", "https://github.com/open-telemetry/opentelemetry-dotnet 51c6db11dadde6ed5019af4f42332860f1a5d8da nuspec src/OpenTelemetry/OpenTelemetry.csproj", 194, 66, 20261213).
+pkg_type(nuget, "opentelemetry", "1.21.0", "Microsoft/Extensions/Logging", "OpenTelemetryLoggingExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "BaseExportProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "BaseExporter").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "BaseProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "Batch").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "BatchActivityExportProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "BatchExportProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "BatchExportProcessorOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "BatchLogRecordExportProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "CompositeProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "OpenTelemetryBuilderSdkExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "OpenTelemetrySdk").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "OpenTelemetrySdkExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "ProviderExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "ReadOnlyFilteredTagCollection").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "ReadOnlyTagCollection").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "Sdk").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "SimpleActivityExportProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "SimpleExportProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "SimpleLogRecordExportProcessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry", "SuppressInstrumentationScope").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Logs", "BatchExportLogRecordProcessorOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Logs", "LogRecord").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Logs", "LogRecordExportProcessorOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Logs", "LogRecordScope").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Logs", "LoggerProviderBuilderExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Logs", "LoggerProviderExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Logs", "OpenTelemetryLoggerOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Logs", "OpenTelemetryLoggerProvider").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "Base2ExponentialBucketHistogramConfiguration").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "BaseExportingMetricReader").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "Exemplar").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "ExemplarMeasurement").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "ExemplarReservoir").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "ExplicitBucketHistogramConfiguration").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "ExponentialHistogramBuckets").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "ExponentialHistogramData").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "ExportModesAttribute").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "FixedSizeExemplarReservoir").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "HistogramBucket").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "HistogramBuckets").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "HistogramConfiguration").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "MeterProviderBuilderBase").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "MeterProviderExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "Metric").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "MetricPoint").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "MetricPointsAccessor").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "MetricReader").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "MetricReaderOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "MetricStreamConfiguration").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "MetricTypeExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "PeriodicExportingMetricReader").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "PeriodicExportingMetricReaderOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Metrics", "ReadOnlyExemplarCollection").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Resources", "Resource").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Resources", "ResourceBuilder").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Resources", "ResourceBuilderExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/SelfDiagnostics", "SelfDiagnosticsOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "ActivityExportProcessorOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "AlwaysOffSampler").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "AlwaysOnSampler").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "AlwaysRecordSampler").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "BatchExportActivityProcessorOptions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "ParentBasedSampler").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "Sampler").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "SamplingParameters").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "SamplingResult").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "TraceIdRatioBasedSampler").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "TracerProviderBuilderBase").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "TracerProviderBuilderExtensions").
+pkg_type(nuget, "opentelemetry", "1.21.0", "OpenTelemetry/Trace", "TracerProviderExtensions").
+pkg_depends(nuget, "opentelemetry", "1.21.0", "microsoft.extensions.configuration.environmentvariables").
+pkg_depends(nuget, "opentelemetry", "1.21.0", "microsoft.extensions.diagnostics.abstractions").
+pkg_depends(nuget, "opentelemetry", "1.21.0", "microsoft.extensions.logging.configuration").
+pkg_depends(nuget, "opentelemetry", "1.21.0", "opentelemetry.api.providerbuilderextensions").
+pkg_derived_with(nuget, "opentelemetry", "1.21.0", "opentelemetry.api.providerbuilderextensions/1.21.0/effects.rofl").
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "ActivityTraceId", "CopyTo", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "ActivityTraceId", "ToHexString", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "Counter", "Add", 4).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "EnvironmentVariablesConfiguration", "Create", 3).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "GC", "SuppressFinalize", 3).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "GetType", "", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "Guard", "ThrowIfInvalidTimeout", 32).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "Guard", "ThrowIfNull", 45).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "Guard", "ThrowIfNullOrEmpty", 2).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "Guard", "ThrowIfOutOfRange", 2).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "IServiceProvider", "GetService", 2).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "Interlocked.Increment", "ToString", 4).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "LoggerProviderBuilder", "ConfigureBuilder", 4).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "LoggerProviderBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "MeterProviderServiceCollectionBuilder", "", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "RuntimeContextSlot", "Get", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "RuntimeContextSlot", "Set", 2).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "SchemaUrls", "Get", 2).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "SelfDiagnosticsLogDirectoryResolver", "Resolve", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "ServiceCollection", "", 2).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "ServiceCollection", "AddOpenTelemetrySharedProviderBuilderServices", 2).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "TracerProviderBuilder", "ConfigureBuilder", 6).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "TracerProviderBuilder", "ConfigureServices", 2).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "TracerProviderServiceCollectionBuilder", "", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "UInt32", "ToString", 4).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "UInt64", "ToString", 4).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "loggerProviderBuilderBase", "Build", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "loggerProviderBuilderSdk", "AddProcessor", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "loggerProviderBuilderSdk", "ConfigureResource", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "loggerProviderBuilderSdk", "SetResourceBuilder", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "loggerProviderSdk", "AddProcessor", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "loggerProviderSdk", "ForceFlush", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "loggerProviderSdk", "Shutdown", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "logging", "UseOpenTelemetry", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "meterProviderSdk", "OnForceFlush", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "meterProviderSdk", "OnShutdown", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "openTelemetryLoggerProvider", "GetResource", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "resolvingResourceDetector", "Resolve", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderBuilderBase", "InvokeBuild", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderBuilderSdk", "AddProcessor", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderBuilderSdk", "AddSamplerConfigurator", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderBuilderSdk", "ConfigureResource", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderBuilderSdk", "SetErrorStatusOnException", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderBuilderSdk", "SetResourceBuilder", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderBuilderSdk", "SetSampler", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderSdk", "AddProcessor", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderSdk", "OnForceFlush", 1).
+pkg_open_at(nuget, "opentelemetry", "1.21.0", "tracerProviderSdk", "OnShutdown", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/BaseExportProcessor.cs:77", 3).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/BaseExporter.cs:28", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/Builder/LoggerProviderBuilderExtensions.cs:105", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/Builder/LoggerProviderBuilderExtensions.cs:111", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/Builder/LoggerProviderBuilderExtensions.cs:153", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/ILogger/OpenTelemetryLoggerOptions.cs:107", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/ILogger/OpenTelemetryLoggerOptions.cs:123", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/ILogger/OpenTelemetryLoggerProvider.cs:45", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/ILogger/OpenTelemetryLoggerProvider.cs:51", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/ILogger/OpenTelemetryLoggerProvider.cs:56", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/ILogger/OpenTelemetryLoggerProvider.cs:61", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/LogRecord.cs:460", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/Processor/SimpleLogRecordExportProcessor.cs:55", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Builder/MeterProviderBuilderBase.cs:29", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Builder/MeterProviderBuilderBase.cs:84", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Builder/MeterProviderBuilderBase.cs:92", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Exemplar/FixedSizeExemplarReservoir.cs:65", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Reader/MetricReader.cs:13", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/OpenTelemetrySdk.cs:94", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilder.cs:53", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilder.cs:73", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilder.cs:92", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderBase.cs:100", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderBase.cs:29", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderBase.cs:84", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderBase.cs:92", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderExtensions.cs:102", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderExtensions.cs:263", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderExtensions.cs:269", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderExtensions.cs:307", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderExtensions.cs:96", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/AlwaysRecordSampler.cs:50", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/ParentBasedSampler.cs:105", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/ParentBasedSampler.cs:106", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/ParentBasedSampler.cs:111", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/ParentBasedSampler.cs:112", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/ParentBasedSampler.cs:98", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/SamplingResult.cs:118", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/SamplingResult.cs:119", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/SamplingResult.cs:120", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/SamplingResult.cs:130", 1).
+pkg_unplaced_at(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/TraceIdRatioBasedSampler.cs:32", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/BaseExporter.cs:BaseExporter.Dispose", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/BaseProcessor.cs:BaseProcessor.Dispose", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/BatchExportProcessor.cs:BatchExportProcessor.OnExport", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/BatchExportProcessor.cs:BatchExportProcessor.TryEnterOnEnd", 2).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/BatchExportProcessor.cs:BatchExportProcessor.TryExport", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/CompositeProcessor.cs:CompositeProcessor.AddProcessor", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Internal/OpenTelemetrySdkEventSource.cs:OpenTelemetrySdkEventSource.MeterProviderException", 2).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Internal/OpenTelemetrySdkEventSource.cs:OpenTelemetrySdkEventSource.ProcessorForceFlushInvoked", 9).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Internal/OpenTelemetrySdkEventSource.cs:OpenTelemetrySdkEventSource.SpanProcessorException", 20).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Internal/OpenTelemetrySdkEventSource.cs:OpenTelemetrySdkEventSource.TracerProviderException", 2).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/ILogger/OpenTelemetryLoggingExtensions.cs:OpenTelemetryLoggingExtensions.AddOpenTelemetryInternal", 2).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/LogRecord.cs:LogRecord.Buffer", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/LogRecord.cs:LogRecord.Copy", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Logs/Pool/LogRecordSharedPool.cs:LogRecordSharedPool.Return", 2).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Builder/MeterProviderBuilderBase.cs:MeterProviderBuilderBase.MeterProviderBuilderBase", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/IMetricsListener/OpenTelemetryMetricsBuilderExtensions.cs:OpenTelemetryMetricsBuilderExtensions.RegisterMetricsListener", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/PullMetricScope.cs:PullMetricScope.Begin", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Reader/MetricReader.cs:MetricReader.Collect", 4).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Reader/MetricReader.cs:MetricReader.Dispose", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Metrics/Reader/MetricReader.cs:MetricReader.Shutdown", 3).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/OpenTelemetryBuilderSdkExtensions.cs:OpenTelemetryBuilderSdkExtensions.ConfigureResource", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/OpenTelemetryBuilderSdkExtensions.cs:OpenTelemetryBuilderSdkExtensions.WithLogging", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/OpenTelemetryBuilderSdkExtensions.cs:OpenTelemetryBuilderSdkExtensions.WithMetrics", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/OpenTelemetryBuilderSdkExtensions.cs:OpenTelemetryBuilderSdkExtensions.WithTracing", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/ProviderExtensions.cs:ProviderExtensions.GetServiceProvider", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/Resource.cs:Resource.Merge", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/Resource.cs:Resource.MergeSchemaUrl", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/Resource.cs:Resource.Resource", 5).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilder.cs:ResourceBuilder.AddDetectorInternal", 3).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilder.cs:ResourceBuilder.AddResource", 7).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilder.cs:ResourceBuilder.Build", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilder.cs:ResourceBuilder.CreateDefault", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilderExtensions.cs:ResourceBuilderExtensions.AddEnvironmentVariableDetector", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilderExtensions.cs:ResourceBuilderExtensions.AddEnvironmentVariableDetector.GetConfiguration", 2).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Resources/ResourceBuilderExtensions.cs:ResourceBuilderExtensions.AddTelemetrySdk", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/SimpleExportProcessor.cs:SimpleExportProcessor.OnExport", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/SuppressInstrumentationScope.cs:SuppressInstrumentationScope.SuppressInstrumentationScope", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/ActivityListener/OpenTelemetryTracingListener.cs:OpenTelemetryTracingListener.RegisterTracingListener", 1).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Builder/TracerProviderBuilderBase.cs:TracerProviderBuilderBase.TracerProviderBuilderBase", 2).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/Sampler.cs:Sampler.ShutdownCore", 6).
+pkg_via(nuget, "opentelemetry", "1.21.0", "src/OpenTelemetry/Trace/Sampler/SamplingResult.cs:SamplingResult.Equals", 1).

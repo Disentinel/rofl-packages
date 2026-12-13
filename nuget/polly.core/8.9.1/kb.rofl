@@ -1,0 +1,208 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read polly.core 8.9.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "polly.core", "8.9.1", "https://github.com/App-vNext/Polly 8c62032728ca06347daea183d1b45792cbf47216 nuspec src/Polly.Core/Polly.Core.csproj", 122, 72, 20261213).
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "CircuitBreakerResiliencePipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ExecutionRejectedException").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "FallbackResiliencePipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "HedgingResiliencePipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "LegacySupport").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "Outcome").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "PredicateBuilder").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "PredicateResult").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResilienceContext").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResilienceContextCreationArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResilienceContextPool").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResiliencePipeline").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResiliencePipelineBuilder").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResiliencePipelineBuilderBase").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResiliencePipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResilienceProperties").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResiliencePropertyKey").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResilienceStrategy").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "ResilienceStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "RetryResiliencePipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "StrategyBuilderContext").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly", "TimeoutResiliencePipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "BreakDurationGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "BrokenCircuitException").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "CircuitBreakerManualControl").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "CircuitBreakerPredicateArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "CircuitBreakerStateProvider").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "CircuitBreakerStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "IsolatedCircuitException").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "OnCircuitClosedArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "OnCircuitHalfOpenedArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/CircuitBreaker", "OnCircuitOpenedArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Fallback", "FallbackActionArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Fallback", "FallbackPredicateArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Fallback", "FallbackStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Fallback", "OnFallbackArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Hedging", "HedgingActionGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Hedging", "HedgingDelayGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Hedging", "HedgingPredicateArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Hedging", "HedgingStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Hedging", "OnHedgingArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Registry", "ConfigureBuilderContext").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Registry", "ResiliencePipelineProvider").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Registry", "ResiliencePipelineRegistry").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Registry", "ResiliencePipelineRegistryOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Retry", "OnRetryArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Retry", "RetryDelayGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Retry", "RetryPredicateArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Retry", "RetryStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy", "ChaosBehaviorPipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy", "ChaosFaultPipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy", "ChaosLatencyPipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy", "ChaosOutcomePipelineBuilderExtensions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy", "ChaosStrategy").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy", "ChaosStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy", "EnabledGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy", "InjectionRateGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Behavior", "BehaviorGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Behavior", "ChaosBehaviorStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Behavior", "OnBehaviorInjectedArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Fault", "ChaosFaultStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Fault", "FaultGenerator").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Fault", "FaultGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Fault", "OnFaultInjectedArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Latency", "ChaosLatencyStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Latency", "LatencyGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Latency", "OnLatencyInjectedArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Outcomes", "ChaosOutcomeStrategyOptions").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Outcomes", "OnOutcomeInjectedArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Outcomes", "OutcomeGenerator").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Simmy/Outcomes", "OutcomeGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Telemetry", "ExecutionAttemptArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Telemetry", "PipelineExecutedArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Telemetry", "PipelineExecutingArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Telemetry", "ResilienceEvent").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Telemetry", "ResilienceStrategyTelemetry").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Telemetry", "ResilienceTelemetrySource").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Telemetry", "TelemetryEventArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Telemetry", "TelemetryListener").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Timeout", "OnTimeoutArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Timeout", "TimeoutGeneratorArguments").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Timeout", "TimeoutRejectedException").
+pkg_type(nuget, "polly.core", "8.9.1", "Polly/Timeout", "TimeoutStrategyOptions").
+pkg_depends(nuget, "polly.core", "8.9.1", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "polly.core", "8.9.1", "microsoft.bcl.timeprovider").
+pkg_depends(nuget, "polly.core", "8.9.1", "system.componentmodel.annotations").
+pkg_depends(nuget, "polly.core", "8.9.1", "system.threading.tasks.extensions").
+pkg_depends(nuget, "polly.core", "8.9.1", "system.valuetuple").
+pkg_open_at(nuget, "polly.core", "8.9.1", "ConcurrentDictionary", "", 1).
+pkg_open_at(nuget, "polly.core", "8.9.1", "ConcurrentDictionary", "GetOrAdd", 1).
+pkg_open_at(nuget, "polly.core", "8.9.1", "ConcurrentDictionary", "TryAdd", 1).
+pkg_open_at(nuget, "polly.core", "8.9.1", "ConcurrentDictionary", "TryGetValue", 2).
+pkg_open_at(nuget, "polly.core", "8.9.1", "Guard", "NotNull", 39).
+pkg_open_at(nuget, "polly.core", "8.9.1", "ReferenceEquals", "", 1).
+pkg_open_at(nuget, "polly.core", "8.9.1", "TException", "", 2).
+pkg_open_at(nuget, "polly.core", "8.9.1", "outcome", "TryGetResult", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/CircuitBreaker/BrokenCircuitException.cs:104", 2).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/CircuitBreaker/CircuitBreakerManualControl.cs:105", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/CircuitBreaker/CircuitBreakerManualControl.cs:116", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/CircuitBreaker/CircuitBreakerManualControl.cs:75", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/CircuitBreaker/CircuitBreakerManualControl.cs:86", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Outcome.TResult.cs:59", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Outcome.TResult.cs:86", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineProvider.cs:20", 2).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineProvider.cs:38", 2).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineRegistry.cs:130", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineRegistry.cs:257", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResilienceContextPool.cs:25", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResilienceContextPool.cs:37", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResilienceContextPool.cs:51", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResilienceContextPool.cs:64", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:108", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:114", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:118", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:139", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:148", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:155", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:159", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:27", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:36", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:42", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:61", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:70", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:76", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:99", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:102", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:108", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:132", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:141", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:147", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:151", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:173", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:182", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:188", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:192", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:35", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:58", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:67", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:73", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:93", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Sync.cs:103", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Sync.cs:135", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Sync.cs:163", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Sync.cs:72", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.SyncT.cs:121", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.SyncT.cs:153", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.SyncT.cs:67", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.SyncT.cs:93", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipelineBuilderExtensions.cs:31", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipelineBuilderExtensions.cs:79", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Fault/FaultGenerator.cs:36", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Fault/FaultGenerator.cs:51", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Fault/FaultGenerator.cs:65", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Outcomes/ChaosOutcomePipelineBuilderExtensions.cs:26", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Outcomes/OutcomeGenerator.cs:36", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Outcomes/OutcomeGenerator.cs:51", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Outcomes/OutcomeGenerator.cs:65", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Telemetry/ResilienceStrategyTelemetry.cs:55", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Telemetry/ResilienceStrategyTelemetry.cs:74", 1).
+pkg_unplaced_at(nuget, "polly.core", "8.9.1", "src/Polly.Core/Timeout/TimeoutRejectedException.cs:88", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Outcome.cs:Outcome.FromException", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Outcome.cs:Outcome.FromValueTask", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/PredicateBuilder.TResult.cs:PredicateBuilder.Handle", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/PredicateBuilder.TResult.cs:PredicateBuilder.HandleInner", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/PredicateBuilder.TResult.cs:PredicateBuilder.HandleInner.HandleInner", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/PredicateBuilder.TResult.cs:PredicateBuilder.HandleResult", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/RegistryPipelineComponentBuilder.cs:RegistryPipelineComponentBuilder.CreateComponent", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineRegistry.TResult.cs:ResiliencePipelineRegistry.GenericRegistry.GetOrAdd", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineRegistry.TResult.cs:ResiliencePipelineRegistry.GenericRegistry.TryAddBuilder", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineRegistry.TResult.cs:ResiliencePipelineRegistry.GenericRegistry.TryGet", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineRegistry.cs:ResiliencePipelineRegistry.DisposeAsync", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineRegistry.cs:ResiliencePipelineRegistry.GetGenericRegistry", 3).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Registry/ResiliencePipelineRegistry.cs:ResiliencePipelineRegistry.GetOrAddPipeline", 2).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResilienceContextPool.cs:ResilienceContextPool.Get", 3).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:ResiliencePipeline.ExecuteAsync", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:ResiliencePipeline.GetAsyncContext", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Async.cs:ResiliencePipeline.InitializeAsyncContext", 2).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:ResiliencePipeline.ExecuteAsync", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:ResiliencePipeline.ExecuteOutcomeAsync", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:ResiliencePipeline.GetAsyncContext", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.AsyncT.cs:ResiliencePipeline.InitializeAsyncContext", 2).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Sync.cs:ResiliencePipeline.Execute", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.Sync.cs:ResiliencePipeline.GetSyncContext", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.SyncT.cs:ResiliencePipeline.Execute", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.SyncT.cs:ResiliencePipeline.GetSyncContext", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipeline.SyncT.cs:ResiliencePipeline.InitializeSyncContext", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipelineBuilderBase.cs:ResiliencePipelineBuilderBase.AddPipelineComponent", 4).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipelineBuilderExtensions.cs:ResiliencePipelineBuilderExtensions.AddStrategy", 15).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipelineT.Async.cs:ResiliencePipeline.ExecuteAsync", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipelineT.Async.cs:ResiliencePipeline.ExecuteOutcomeAsync", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/ResiliencePipelineT.Sync.cs:ResiliencePipeline.Execute", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Behavior/ChaosBehaviorPipelineBuilderExtensions.cs:ChaosBehaviorPipelineBuilderExtensions.AddChaosBehavior", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Fault/ChaosFaultPipelineBuilderExtensions.cs:ChaosFaultPipelineBuilderExtensions.AddChaosFault", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Latency/ChaosLatencyPipelineBuilderExtensions.cs:ChaosLatencyPipelineBuilderExtensions.AddChaosLatency", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Simmy/Utils/GeneratorHelper.cs:GeneratorHelper.AddOutcome", 3).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Timeout/TimeoutResiliencePipelineBuilderExtensions.cs:TimeoutResiliencePipelineBuilderExtensions.AddTimeout", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Utils/Pipeline/PipelineComponent.cs:PipelineComponent.ExecuteCoreSync", 1).
+pkg_via(nuget, "polly.core", "8.9.1", "src/Polly.Core/Utils/Pipeline/ReloadableComponent.cs:ReloadableComponent.DisposeDiscardedComponentSafeAsync", 1).

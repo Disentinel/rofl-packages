@@ -1,0 +1,32 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of google.apis 1.79.0 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "FileDataStore", "", disk_meta).
+api_effect(csharp, "FileDataStore", "", disk_write).
+api_effect(csharp, "FileDataStore", "", env_read).
+api_effect(csharp, "FileDataStore", "ClearAsync", disk_delete).
+api_effect(csharp, "FileDataStore", "ClearAsync", disk_meta).
+api_effect(csharp, "FileDataStore", "ClearAsync", disk_write).
+api_effect(csharp, "FileDataStore", "DeleteAsync", disk_delete).
+api_effect(csharp, "FileDataStore", "DeleteAsync", disk_meta).
+api_effect(csharp, "VersionHeaderBuilder", "ToString", os_info).
+api_none(csharp, "BatchRequest", "").
+api_none(csharp, "BatchRequest", "Queue").
+api_none(csharp, "ClientServiceRequest", "").
+api_none(csharp, "ClientServiceRequest", "GetDefaultETagAction").
+api_none(csharp, "FileDataStore", "GenerateStoredKey").
+api_none(csharp, "MediaDownloader", "").
+api_none(csharp, "NullDataStore", "").
+api_none(csharp, "NullDataStore", "ClearAsync").
+api_none(csharp, "NullDataStore", "DeleteAsync").
+api_none(csharp, "NullDataStore", "GetAsync").
+api_none(csharp, "NullDataStore", "StoreAsync").
+api_none(csharp, "PageStreamer", "").
+api_none(csharp, "ResumableUpload", "GetProgress").
+api_none(csharp, "ResumableUploadOptions", "").
+api_none(csharp, "VersionHeaderBuilder", "").
+api_none(csharp, "VersionHeaderBuilder", "AppendDotNetEnvironment").
+api_none(csharp, "VersionHeaderBuilder", "AppendVersion").
+api_none(csharp, "VersionHeaderBuilder", "Clone").

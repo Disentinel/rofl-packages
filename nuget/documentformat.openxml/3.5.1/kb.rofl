@@ -1,0 +1,150 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read documentformat.openxml 3.5.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "documentformat.openxml", "3.5.1", "https://github.com/dotnet/Open-XML-SDK 3139fdfd27414548a41555f7848d5728f6e71a42 nuspec src/DocumentFormat.OpenXml/DocumentFormat.OpenXml.csproj", 107, 26, 20261213).
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml", "PresentationDocumentPartReader").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml", "SpreadsheetDocumentPartReader").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml", "WordprocessingDocumentPartReader").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/AdditionalCharacteristics", "AdditionalCharacteristicsInfo").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Bibliography", "Sources").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/InkML", "Ink").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Office/CustomUI", "CustomUI").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Office/Word", "MailMergeRecipients").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Office2021/PowerPoint/Comment", "CommentPropertiesExtension").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "AlternativeFormatImportPartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "CoreFilePropertiesPart").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "CustomPropertyPartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "CustomUIPart").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "CustomXmlPartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "EmbeddedControlPersistenceBinaryDataPartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "EmbeddedControlPersistencePartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "EmbeddedObjectPartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "EmbeddedPackagePartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "FontPartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "ImagePartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "MailMergeRecipientDataPart").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "MailMergeRecipientDataPartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "Model3DReferenceRelationshipPart").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "OpenXmlSupportedRelationshipExtensions").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "PresentationDocument").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "SpreadsheetDocument").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "SpreadsheetDocumentExtensions").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "StylesPart").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "ThumbnailPartType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Packaging", "WordprocessingDocument").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Spreadsheet", "CellType").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Spreadsheet", "CellValue").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "ConditionalFormatStyle").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "CustomXmlElement").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "Document").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "Indentation").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "Justification").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "Recipients").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "SdtElement").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "StylePaneSortMethods").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "Styles").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "TabStop").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "Table").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "TableJustification").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "TableLook").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "TableRow").
+pkg_type(nuget, "documentformat.openxml", "3.5.1", "DocumentFormat/OpenXml/Wordprocessing", "TextDirection").
+pkg_depends(nuget, "documentformat.openxml", "3.5.1", "documentformat.openxml.framework").
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "AlternativeFormatImportPart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "AttachedTemplate", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "CloneImp", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "CustomPropertyPart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "CustomXmlPart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "EmbeddedControlPersistenceBinaryDataPart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "EmbeddedControlPersistencePart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "EmbeddedObjectPart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "EmbeddedPackagePart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "FontPart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "IPackageBuilder", "Build", 9).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "IPackageBuilder", "Use", 3).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "IPackageBuilder", "UseSettings", 3).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "ImagePart", "", 1).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "InitPart", "", 30).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "LoadFromPart", "", 7).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "OpenSettings", "", 3).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "OpenXmlPackageException", "", 3).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "SaveToPart", "", 7).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "ThrowIfObjectDisposed", "", 3).
+pkg_open_at(nuget, "documentformat.openxml", "3.5.1", "ThumbnailPart", "", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/CoreFilePropertiesPart.cs:10", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/CoreFilePropertiesPart.cs:9", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/CustomUIPart.cs:11", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.FlatOpc.cs:105", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.FlatOpc.cs:118", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.FlatOpc.cs:23", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.FlatOpc.cs:37", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.FlatOpc.cs:51", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.FlatOpc.cs:64", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.FlatOpc.cs:77", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.FlatOpc.cs:91", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:121", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:140", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:159", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:181", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:232", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:249", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:265", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:278", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:354", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:359", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.FlatOpc.cs:102", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.FlatOpc.cs:115", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.FlatOpc.cs:20", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.FlatOpc.cs:34", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.FlatOpc.cs:48", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.FlatOpc.cs:61", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.FlatOpc.cs:74", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.FlatOpc.cs:88", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:121", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:140", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:159", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:181", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:198", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:215", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:231", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:278", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:299", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:304", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/StylesPart.cs:11", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.FlatOpc.cs:105", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.FlatOpc.cs:118", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.FlatOpc.cs:23", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.FlatOpc.cs:37", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.FlatOpc.cs:51", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.FlatOpc.cs:64", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.FlatOpc.cs:77", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.FlatOpc.cs:91", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:122", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:141", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:160", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:228", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:265", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:282", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:298", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:322", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:343", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:348", 1).
+pkg_unplaced_at(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Schema/Spreadsheet/CellType.cs:10", 1).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/OpenXmlSupportedRelationshipExtensions.cs:OpenXmlSupportedRelationshipExtensions.DoInitPart", 11).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/OpenXmlSupportedRelationshipExtensions.cs:OpenXmlSupportedRelationshipExtensions.InitPart", 11).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:PresentationDocument.Create", 1).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:PresentationDocument.CreateDefaultBuilder", 5).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/PresentationDocument.cs:PresentationDocument.Open", 1).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:SpreadsheetDocument.Create", 1).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:SpreadsheetDocument.CreateDefaultBuilder", 3).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/SpreadsheetDocument.cs:SpreadsheetDocument.Open", 1).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:WordprocessingDocument.Create", 1).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:WordprocessingDocument.CreateDefaultBuilder", 2).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:WordprocessingDocument.CreateFromTemplate", 1).
+pkg_via(nuget, "documentformat.openxml", "3.5.1", "src/DocumentFormat.OpenXml/Packaging/WordprocessingDocument.cs:WordprocessingDocument.Open", 1).

@@ -1,0 +1,262 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read restsharp 114.1.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "restsharp", "114.1.0", "https://github.com/restsharp/RestSharp e24f076f217c1397844a2b87e0ba6027804988bb nuspec src/RestSharp/RestSharp.csproj", 259, 99, 20261213).
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "BodyParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "BuildUriExtensions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "ContentType").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "DateFormat").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "DefaultParameters").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "DeserializationException").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "FileParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "FileParameterOptions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "GetOrPostParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "HeaderParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "JsonParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "KnownHeaders").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "NamedParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "Parameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "ParametersCollection").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "QueryParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "ReadOnlyRestClientOptions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RedirectOptions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RequestParameters").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RequestPropertyAttribute").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "ResponseThrowExtension").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestClient").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestClientExtensions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestClientOptions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestRequest").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestRequestExtensions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestResponse").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestResponseBase").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestResponseExtensions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "RestXmlRequest").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "UrlSegmentParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp", "XmlParameter").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators", "AuthenticatorBase").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators", "HttpBasicAuthenticator").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators", "JwtAuthenticator").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators", "OAuth1Authenticator").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2AuthorizationRequestHeaderAuthenticator").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2ClientCredentialsAuthenticator").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2EndpointAuthenticatorBase").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2RefreshTokenAuthenticator").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2Token").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2TokenAuthenticator").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2TokenRequest").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2TokenResponse").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Authenticators/OAuth2", "OAuth2UriQueryParameterAuthenticator").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Extensions", "ReflectionExtensions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Interceptors", "CompatibilityInterceptor").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Interceptors", "Interceptor").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers", "RestSerializers").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers", "SerializerConfig").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers", "SerializerConfigExtensions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers", "SerializerRecord").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers/Json", "RestClientExtensions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers/Json", "SystemTextJsonSerializer").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers/Xml", "DotNetXmlDeserializer").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers/Xml", "DotNetXmlSerializer").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers/Xml", "DotNetXmlSerializerClientExtensions").
+pkg_type(nuget, "restsharp", "114.1.0", "RestSharp/Serializers/Xml", "XmlRestSerializer").
+pkg_depends(nuget, "restsharp", "114.1.0", "system.text.json").
+pkg_open_at(nuget, "restsharp", "114.1.0", "Any", "", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "Attribute", "GetCustomAttribute", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "Cookie", "", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "Enum", "GetUnderlyingType", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "Enum", "GetValues", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "Enum", "IsDefined", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "Enum", "ToObject", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "GetType", "", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "JsonSerializer", "Serialize", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "ReferenceEquals", "", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "T", "", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "With", "", 2).
+pkg_open_at(nuget, "restsharp", "114.1.0", "XmlSerializer", "", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "XmlSerializer", "Deserialize", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "XmlSerializer", "Serialize", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "XmlSerializerNamespaces", "", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "XmlSerializerNamespaces", "Add", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "AddDefaultParameter", 5).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "AddParameter", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "BuildUriString", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "BuildUriWithoutQueryParameters", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "DeleteAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "ExecuteAsync", 19).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "ExecuteDeleteAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "ExecuteGetAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "ExecutePostAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "GetAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "GetRequestQuery", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "GetUrlSegmentParamsValues", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "HeadAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "OptionsAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "PatchAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "PostAsync", 2).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "PostJsonAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "PutAsync", 2).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client", "PutJsonAsync", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client.ExecuteAsync", "ConfigureAwait", 5).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client.ExecuteGetAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client.ExecutePostAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client.PostAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "client.PutAsync", "ConfigureAwait", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "object", "GetType", 2).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "Add", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddBodyParameter", 6).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddCookie", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddFile", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddHeader", 6).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddJsonBody", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddOrUpdateHeader", 6).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddOrUpdateParameter", 12).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddParameter", 24).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddParameters", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddQueryParameter", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddStringBody", 9).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddUrlSegment", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "AddXmlBody", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "FirstOrDefault", 2).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request", "RemoveParameter", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "request.RemoveParameter", "AddParameter", 3).
+pkg_open_at(nuget, "restsharp", "114.1.0", "response", "GetException", 2).
+pkg_open_at(nuget, "restsharp", "114.1.0", "serializerConfig", "UseSerializer", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "string", "IsEmpty", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "uri", "MergeBaseUrlAndResource", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "v", "ToString", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "v.ToString", "GetNameVariants", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "value", "GetSerializer", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "x", "AddParameter", 2).
+pkg_open_at(nuget, "restsharp", "114.1.0", "x", "GetQueryParameters", 1).
+pkg_open_at(nuget, "restsharp", "114.1.0", "x", "ToString", 4).
+pkg_open_at(nuget, "restsharp", "114.1.0", "xmlRequest", "IsNotEmpty", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Authenticators/AuthenticatorBase.cs:23", 5).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Authenticators/OAuth2/OAuth2EndpointAuthenticatorBase.cs:24", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/BuildUriExtensions.cs:41", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Extensions/ReflectionExtensions.cs:73", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Extensions/ReflectionExtensions.cs:76", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Interceptors/CompatibilityInterceptor.cs:28", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/DefaultParameters.cs:35", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/ObjectParser.cs:85", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/ParametersCollection.cs:20", 2).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/ParametersCollection.cs:32", 3).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Headers.cs:55", 3).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Headers.cs:77", 3).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Object.cs:27", 3).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Query.cs:45", 3).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Url.cs:45", 3).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.cs:59", 3).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.cs:81", 3).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Response/RestResponseExtensions.cs:26", 2).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Response/RestResponseExtensions.cs:34", 2).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Response/RestResponseExtensions.cs:46", 2).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Response/RestResponseExtensions.cs:54", 2).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Async.cs:34", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Async.cs:42", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Async.cs:52", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Async.cs:60", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:108", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:109", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:121", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:122", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:132", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:141", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:151", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:169", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:63", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:77", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:87", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Delete.cs:97", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:100", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:119", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:120", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:130", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:140", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:147", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:151", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:160", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:185", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:194", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:204", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:208", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:56", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:70", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:80", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Get.cs:90", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Head.cs:48", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Head.cs:58", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Head.cs:69", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Head.cs:70", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Head.cs:80", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Head.cs:90", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Options.cs:48", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Options.cs:58", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Options.cs:68", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Options.cs:87", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Options.cs:88", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Options.cs:98", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Patch.cs:33", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Patch.cs:42", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Patch.cs:67", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Patch.cs:68", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Patch.cs:79", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Patch.cs:89", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Post.cs:114", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Post.cs:127", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Post.cs:33", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Post.cs:42", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Post.cs:67", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Post.cs:68", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Post.cs:78", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Post.cs:88", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Put.cs:114", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Put.cs:127", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Put.cs:33", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Put.cs:42", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Put.cs:67", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Put.cs:68", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Put.cs:78", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Extensions.Put.cs:88", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/Json/SystemTextJsonSerializer.cs:37", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/RestSerializers.cs:86", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/RestSerializers.cs:92", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/Xml/DotNetXmlSerializer.cs:60", 1).
+pkg_unplaced_at(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/Xml/XmlRestSerializer.cs:40", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/AsyncHelpers.cs:AsyncHelpers.RunSync", 17).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Authenticators/JwtAuthenticator.cs:JwtAuthenticator.GetToken", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Authenticators/OAuth/OAuth1Authenticator.cs:OAuth1Authenticator.AddOAuthData", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Authenticators/OAuth2/OAuth2EndpointAuthenticatorBase.cs:OAuth2EndpointAuthenticatorBase.GetOrRefreshTokenAsync", 3).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/ContentType.cs:ContentType.Equals", 3).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Ensure.cs:Ensure.NotEmptyString", 13).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Extensions/StringExtensions.cs:StringExtensions.ToStringValue", 9).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/DefaultParameters.cs:DefaultParameters.AddParameter", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/FileParameter.cs:FileParameter.FromFile", 3).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/HeaderParameter.cs:HeaderParameter.HeaderParameter", 21).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/ObjectParser.cs:ObjectParser.GetProperties", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/Parameter.cs:Parameter.CreateParameter", 7).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Parameters/UrlSegmentParameter.cs:UrlSegmentParameter.UrlSegmentParameter", 14).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/PropertyCache.cs:PropertyCache.GetParameters", 3).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequest.cs:RestRequest.AddParameter", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequest.cs:RestRequest.RestRequest", 3).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequest.cs:RestRequest.RestRequest.ParseQuery", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Body.cs:RestRequestExtensions.AddJsonBody", 2).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Headers.cs:RestRequestExtensions.AddHeader", 3).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Headers.cs:RestRequestExtensions.CheckAndThrowsDuplicateKeys", 6).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.Query.cs:RestRequestExtensions.AddQueryParameter", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.cs:RestRequestExtensions.AddOrUpdateParameter", 9).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Request/RestRequestExtensions.cs:RestRequestExtensions.AddParameter", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Response/RestResponse.cs:RestResponse.FromHttpResponse", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Async.cs:RestClient.ExecuteRequestAsync", 2).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Async.cs:RestClient.GetErrorResponse", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/RestClient.Async.cs:RestClient.OnAfterRequest", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/Json/SystemTextJsonSerializer.cs:SystemTextJsonSerializer.Serialize", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/RestSerializers.cs:RestSerializers.GetContentDeserializer", 1).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/SerializerConfig.cs:SerializerConfig.UseSerializer", 4).
+pkg_via(nuget, "restsharp", "114.1.0", "src/RestSharp/Serializers/Xml/DotNetXmlSerializer.cs:DotNetXmlSerializer.GetXmlSerializer", 1).

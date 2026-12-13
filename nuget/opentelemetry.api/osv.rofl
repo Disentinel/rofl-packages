@@ -1,0 +1,11 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "opentelemetry.api", "1.21.0", 2, 20261213).
+advisory(nuget, "opentelemetry.api", "GHSA-8785-wc3w-h8q6", moderate, "OpenTelemetry .NET has Denial of Service (DoS) Vulnerability in API Package").
+advisory_alias("GHSA-8785-wc3w-h8q6", "CVE-2025-27513").
+advisory_range("GHSA-8785-wc3w-h8q6", "opentelemetry.api", "1.11.0", "1.11.2").
+advisory(nuget, "opentelemetry.api", "GHSA-g94r-2vxg-569j", moderate, "OpenTelemetry dotnet: Excessive memory allocation when parsing OpenTelemetry propagation headers").
+advisory_alias("GHSA-g94r-2vxg-569j", "CVE-2026-40894").
+advisory_range("GHSA-g94r-2vxg-569j", "opentelemetry.api", "0.5.0-beta.2", "1.15.3").

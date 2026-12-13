@@ -1,0 +1,770 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read newtonsoft.json 13.0.4:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "newtonsoft.json", "13.0.4", "https://github.com/JamesNK/Newtonsoft.Json 4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a nuspec Src/Newtonsoft.Json/Newtonsoft.Json.csproj", 696, 171, 20261213).
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "DefaultJsonNameTable").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "HAVE_ASYNC_DISPOSABLE").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonArrayAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonConstructorAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonContainerAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonConvert").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonConverterAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonConverterCollection").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonDictionaryAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonException").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonExtensionDataAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonIgnoreAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonNameTable").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonObjectAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonPropertyAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonReader").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonReaderException").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonRequiredAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonSerializationException").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonSerializer").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonSerializerSettings").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonTextReader").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonTextWriter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonValidatingReader").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonWriter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "JsonWriterException").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json", "SerializationBinder").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Bson", "BsonObjectId").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Bson", "BsonReader").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Bson", "BsonWriter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "BinaryConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "BsonObjectIdConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "CustomCreationConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "DataSetConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "DataTableConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "DateTimeConverterBase").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "DiscriminatedUnionConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "EntityKeyMemberConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "ExpandoObjectConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "IsoDateTimeConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "JavaScriptDateTimeConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "KeyValuePairConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "RegexConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "StringEnumConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "UnixDateTimeConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "VersionConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Converters", "XmlNodeConverter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "Extensions").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JArray").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JConstructor").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JContainer").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JEnumerable").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JObject").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JProperty").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JPropertyDescriptor").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JRaw").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JToken").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JTokenEqualityComparer").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JTokenReader").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JTokenWriter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JValue").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JsonCloneSettings").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JsonLoadSettings").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JsonMergeSettings").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Linq", "JsonSelectSettings").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Schema", "Extensions").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Schema", "JsonSchema").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Schema", "JsonSchemaException").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Schema", "JsonSchemaGenerator").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Schema", "JsonSchemaResolver").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Schema", "ValidationEventArgs").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "CamelCaseNamingStrategy").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "CamelCasePropertyNamesContractResolver").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "DefaultContractResolver").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "DefaultNamingStrategy").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "DefaultSerializationBinder").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "DiagnosticsTraceWriter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "DynamicValueProvider").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "ErrorContext").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "ErrorEventArgs").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "ExpressionValueProvider").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonArrayContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonContainerContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonDictionaryContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonDynamicContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonISerializableContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonLinqContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonObjectContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonPrimitiveContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonProperty").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonPropertyCollection").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "JsonStringContract").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "KebabCaseNamingStrategy").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "MemoryTraceWriter").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "NamingStrategy").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "OnErrorAttribute").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "ReflectionAttributeProvider").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "ReflectionValueProvider").
+pkg_type(nuget, "newtonsoft.json", "13.0.4", "Newtonsoft/Json/Serialization", "SnakeCaseNamingStrategy").
+pkg_depends(nuget, "newtonsoft.json", "13.0.4", "microsoft.csharp").
+pkg_depends(nuget, "newtonsoft.json", "13.0.4", "netstandard.library").
+pkg_depends(nuget, "newtonsoft.json", "13.0.4", "system.componentmodel.typeconverter").
+pkg_depends(nuget, "newtonsoft.json", "13.0.4", "system.runtime.serialization.formatters").
+pkg_depends(nuget, "newtonsoft.json", "13.0.4", "system.runtime.serialization.primitives").
+pkg_depends(nuget, "newtonsoft.json", "13.0.4", "system.xml.xmldocument").
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Add", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Close", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Contains", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Convert", "ToDateTime", 6).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Convert", "ToDecimal", 3).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Convert", "ToDouble", 9).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Convert", "ToInt32", 3).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Convert", "ToInt64", 6).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "DataSet", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "DataTable", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Enum", "GetType", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Enum", "ToObject", 8).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Enum", "ToString", 2).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Flush", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "GetType", "", 8).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "GetType", "GetHashCode", 5).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "IEnumerable", "AsJEnumerable", 5).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "IEnumerable", "GetHashCode", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "InternalWriteEndAsync", "", 3).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "NameTable", "", 2).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Read", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Read", "ToAsync", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ReadAsBoolean", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ReadAsBytes", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ReadAsDateTime", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ReadAsDateTimeOffset", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ReadAsDecimal", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ReadAsDouble", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ReadAsInt32", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ReadAsString", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "Remove", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "SqlBinary", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "TraceEventCache", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "TraceListener", "Flush", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "TraceListener", "TraceEvent", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteComment", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteEnd", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteEndArray", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteEndConstructor", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteEndInternalAsync", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteEndObject", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteNull", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WritePropertyName", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteRaw", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteRawValue", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteStartArray", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteStartConstructor", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteStartObject", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteUndefined", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteValue", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "WriteWhitespace", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "XDocument", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "XElement", "Remove", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "XmlDocument", "", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "XmlNamespaceManager", "", 2).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "bsonWriter", "WriteObjectId", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "byte", "ToString", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "c", "Children", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "d", "Properties", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "dateTime", "ToString", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "dateTime", "ToUniversalTime", 3).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "dateTimeOffset", "ToString", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "dateTimeOffset", "ToUniversalTime", 3).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "formattable", "ToString", 3).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "g1", "ToByteArray", 3).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "g2", "ToByteArray", 3).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "i", "ToByteArray", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "i", "ToString", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "j", "Ancestors", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "j", "AncestorsAndSelf", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "j", "Descendants", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "j", "DescendantsAndSelf", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "object", "GetType", 15).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "proxy", "SetupReader", 8).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "uint", "ToString", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ulong", "ToString", 1).
+pkg_open_at(nuget, "newtonsoft.json", "13.0.4", "ushort", "ToString", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonReader.cs:234", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonReader.cs:239", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonReader.cs:241", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:149", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:159", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:170", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:182", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:186", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:249", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:258", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:267", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:277", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:287", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:303", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:313", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:329", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:339", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:349", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:359", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:369", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:380", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:390", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:406", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:417", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:427", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:437", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:449", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:466", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:476", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:486", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:502", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/CustomCreationConverter.cs:67", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/CustomCreationConverter.cs:93", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/DataSetConverter.cs:106", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/DataSetConverter.cs:124", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/DataTableConverter.cs:252", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/DiscriminatedUnionConverter.cs:264", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/EntityKeyMemberConverter.cs:129", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/EntityKeyMemberConverter.cs:133", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/EntityKeyMemberConverter.cs:73", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/IsoDateTimeConverter.cs:163", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/JavaScriptDateTimeConverter.cs:89", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/KeyValuePairConverter.cs:112", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/KeyValuePairConverter.cs:113", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/StringEnumConverter.cs:234", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/XmlNodeConverter.cs:1498", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/XmlNodeConverter.cs:1515", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConstructorAttribute.cs:34", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:909", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConverter.cs:123", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConverter.cs:146", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConverter.cs:97", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonIgnoreAttribute.cs:36", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:111", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:124", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:157", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:170", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:183", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:209", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:222", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:38", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:66", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:545", 3).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:963", 5).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:970", 5).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonRequiredAttribute.cs:36", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:626", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:1427", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:1563", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:1706", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:1724", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:1742", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:1760", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:1778", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:1796", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:59", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:2603", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:2614", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:2616", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1005", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1019", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1033", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1051", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1064", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1082", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1112", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1133", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1152", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1166", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1185", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1199", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:120", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1217", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1248", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1262", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1280", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1300", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1312", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1324", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:1337", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:174", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:261", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:278", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:345", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:385", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:423", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:453", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:484", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:505", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:535", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:554", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:57", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:572", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:590", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:603", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:621", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:643", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:661", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:679", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:711", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:729", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:760", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:778", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:796", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:814", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:832", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:845", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:863", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:876", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:902", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:920", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:933", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:951", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:964", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.cs:186", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.cs:403", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonValidatingReader.cs:331", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonValidatingReader.cs:334", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonValidatingReader.cs:486", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:41", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:712", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:763", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:547", 3).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:584", 3).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:619", 3).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/Extensions.cs:118", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/Extensions.cs:162", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/Extensions.cs:181", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/Extensions.cs:229", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/Extensions.cs:243", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/Extensions.cs:311", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.Async.cs:49", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.Async.cs:53", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.Async.cs:56", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.Async.cs:83", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.Async.cs:89", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.Async.cs:97", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.Async.cs:99", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.cs:131", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.cs:181", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.cs:235", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.Async.cs:100", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.Async.cs:102", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.Async.cs:49", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.Async.cs:53", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.Async.cs:56", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.Async.cs:86", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.Async.cs:92", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.cs:176", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.cs:244", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:285", 4).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:744", 5).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:760", 5).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JEnumerable.cs:70", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:110", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:116", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:124", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:126", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:50", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:58", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:65", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:269", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:418", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:474", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:528", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.Async.cs:102", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.Async.cs:108", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.Async.cs:116", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.Async.cs:118", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.Async.cs:49", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.cs:355", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.cs:395", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JRaw.Async.cs:49", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:128", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:156", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:160", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:164", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:76", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:88", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:186", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:2202", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:2240", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:2244", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:2248", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:2279", 6).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:2528", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:2538", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:270", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:285", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:370", 7).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:401", 3).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:449", 4).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:488", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:509", 8).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenEqualityComparer.cs:33", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenEqualityComparer.cs:45", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenEqualityComparer.cs:61", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:104", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:112", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:148", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:159", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:181", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:187", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:236", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:245", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:246", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:254", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:255", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:264", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:274", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:275", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:290", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:300", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:311", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:321", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:332", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:342", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:352", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:362", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:372", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:383", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:393", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:409", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:420", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:430", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:440", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:452", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:463", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:473", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:483", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:493", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:101", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:106", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:111", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:114", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:116", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:118", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:122", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:125", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:127", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:129", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:131", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:133", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:59", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:67", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:69", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:71", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:73", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:77", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:82", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:87", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:93", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.Async.cs:97", 2).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/Extensions.cs:112", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/Extensions.cs:66", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/Extensions.cs:91", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/CamelCasePropertyNamesContractResolver.cs:72", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/DynamicValueProvider.cs:109", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/DynamicValueProvider.cs:71", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/ExpressionValueProvider.cs:110", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/ExpressionValueProvider.cs:72", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonArrayContract.cs:143", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonArrayContract.cs:147", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonArrayContract.cs:169", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonArrayContract.cs:191", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonArrayContract.cs:212", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonDictionaryContract.cs:128", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonDictionaryContract.cs:129", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonDictionaryContract.cs:155", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonDictionaryContract.cs:156", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonDictionaryContract.cs:192", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonPropertyCollection.cs:100", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonPropertyCollection.cs:101", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonPropertyCollection.cs:107", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonPropertyCollection.cs:108", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/MemoryTraceWriter.cs:49", 1).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/NamingStrategy.cs:65", 5).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/NamingStrategy.cs:80", 5).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/NamingStrategy.cs:95", 5).
+pkg_unplaced_at(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/OnErrorAttribute.cs:34", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonReader.cs:BsonReader.ReadCodeWScope", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonReader.cs:BsonReader.ReadNormal", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonReader.cs:BsonReader.ReadReference", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:BsonWriter.AddParent", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:BsonWriter.AddToken", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:BsonWriter.AddValue", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Bson/BsonWriter.cs:BsonWriter.WriteNull", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/BinaryConverter.cs:BinaryConverter.EnsureReflectionObject", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/BinaryConverter.cs:BinaryConverter.GetByteArray", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/BinaryConverter.cs:BinaryConverter.ReadByteArray", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/DataTableConverter.cs:DataTableConverter.CreateRow", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/DataTableConverter.cs:DataTableConverter.ReadJson", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/DataTableConverter.cs:DataTableConverter.WriteJson", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/EntityKeyMemberConverter.cs:EntityKeyMemberConverter.EnsureReflectionObject", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/EntityKeyMemberConverter.cs:EntityKeyMemberConverter.ReadAndAssertProperty", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/ExpandoObjectConverter.cs:ExpandoObjectConverter.ReadValue", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/RegexConverter.cs:RegexConverter.ReadRegexObject", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/RegexConverter.cs:RegexConverter.ReadRegexString", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/RegexConverter.cs:RegexConverter.WriteBson", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/RegexConverter.cs:RegexConverter.WriteJson", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/XmlNodeConverter.cs:XmlNodeConverter.DeserializeNode", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/XmlNodeConverter.cs:XmlNodeConverter.IsXObject", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/XmlNodeConverter.cs:XmlNodeConverter.IsXmlNode", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/XmlNodeConverter.cs:XmlNodeConverter.PushParentNamespaces", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/XmlNodeConverter.cs:XmlNodeConverter.ReadElement", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Converters/XmlNodeConverter.cs:XmlNodeConverter.SerializeNode", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.DeserializeObject", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.DeserializeXNode", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.DeserializeXmlNode", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.PopulateObject", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.SerializeObject", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.SerializeObjectInternal", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.SerializeXNode", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.SerializeXmlNode", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.ToString", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConvert.cs:JsonConvert.ToStringInternal", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConverter.cs:JsonConverter.ReadJson", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonConverter.cs:JsonConverter.WriteJson", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.Async.cs:HAVE_ASYNC_DISPOSABLE.ReadAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.GetContentToken", 24).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.MoveToContent", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAndAssert", 6).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAndMoveToContent", 8).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadArrayIntoByteArray", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAsBoolean", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAsBytes", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAsDateTime", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAsDateTimeOffset", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAsDecimal", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAsDouble", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAsInt32", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadAsString", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadBooleanString", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadDateTimeOffsetString", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadDateTimeString", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadDecimalString", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadDoubleString", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadForTypeAndAssert", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadInt32String", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReadIntoWrappedTypeObject", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.ReaderReadAndAssert", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.SetToken", 28).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReader.cs:JsonReader.Skip", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonReaderException.cs:JsonReaderException.Create", 52).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializationException.cs:JsonSerializationException.Create", 13).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.ApplySerializerSettings", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.Create", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.CreateDefault", 22).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.Deserialize", 12).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.DeserializeInternal", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.GetMatchingConverter", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.Populate", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.PopulateInternal", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.Serialize", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonSerializer.cs:JsonSerializer.SerializeInternal", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsBooleanAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsBytesAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsDateTimeAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsDateTimeOffsetAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsDecimalAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsDoubleAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsInt32Async", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsStringAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.Async.cs:JsonTextReader.DoReadAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.CreateUnexpectedCharacterException", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.EatWhitespace", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.EnsureBuffer", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.EnsureChars", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.HandleNull", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.JsonTextReader", 13).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.MatchValueWithTrailingSeparator", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ParseComment", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ParseNumber", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ParseObject", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ParsePostValue", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ParseString", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ParseValue", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ProcessCarriageReturn", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ProcessValueComma", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.Read", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ReadFinished", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ReadNullChar", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ReadNumberValue", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextReader.cs:JsonTextReader.ReadStringValue", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoCloseAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteCommentAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteNullAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWritePropertyNameAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteRawValueAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteStartArrayAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteStartConstructorAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteStartObjectAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteUndefinedAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteValueAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.DoWriteWhitespaceAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.WriteIntegerValueAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.WriteNullAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.WriteValueAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.WriteValueNonNullAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.Async.cs:JsonTextWriter.WriteValueNotNullAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.cs:JsonTextWriter.CloseBufferAndWriter", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.cs:JsonTextWriter.JsonTextWriter", 12).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.cs:JsonTextWriter.WriteEscapedString", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.cs:JsonTextWriter.WriteIntegerValue", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.cs:JsonTextWriter.WriteNull", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonTextWriter.cs:JsonTextWriter.WriteValueToBuffer", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonValidatingReader.cs:JsonValidatingReader.Read", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonValidatingReader.cs:JsonValidatingReader.ValidateCurrentToken", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteCommentAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteEndArrayAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteEndConstructorAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteEndObjectAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteNullAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WritePropertyNameAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteRawValueAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteStartArrayAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteStartConstructorAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteStartObjectAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteTokenAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteUndefinedAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.Async.cs:HAVE_ASYNC_DISPOSABLE.WriteValueAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.AutoComplete", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.AutoCompleteAll", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.CreateUnsupportedTypeException", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.InternalWriteComment", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.InternalWriteEnd", 12).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.InternalWritePropertyName", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.InternalWriteStart", 6).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.InternalWriteValue", 7).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.InternalWriteWhitespace", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.SetWriteState", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteComment", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteEnd", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteEndArray", 6).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteEndConstructor", 5).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteEndObject", 10).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteNull", 15).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WritePropertyName", 10).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteRawValue", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteStartArray", 6).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteStartConstructor", 5).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteStartObject", 10).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteToken", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteUndefined", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriter.cs:JsonWriter.WriteValue", 13).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/JsonWriterException.cs:JsonWriterException.Create", 6).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/Extensions.cs:Extensions.Children", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/Extensions.cs:Extensions.Values", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.Async.cs:JArray.LoadAsync", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.cs:JArray.FromObject", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.cs:JArray.IndexOfItem", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.cs:JArray.Load", 10).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JArray.cs:JArray.Parse", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.Async.cs:JConstructor.LoadAsync", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.cs:JConstructor.JConstructor", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JConstructor.cs:JConstructor.Load", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.Add", 6).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.ClearItems", 11).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.ContainsItem", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.CreateFromContent", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.GetDescendants", 10).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.InsertItem", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.ReadTokenFrom", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.Remove", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.RemoveItem", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.RemoveItemAt", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.ReplaceItem", 8).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.TryAddInternal", 24).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JContainer.cs:JContainer.ValidateContent", 5).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JEnumerable.cs:JEnumerable.GetEnumerator", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:JObject.LoadAsync", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.Async.cs:JObject.WriteToAsync.AwaitProperties", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:JObject.Add", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:JObject.FromObject", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:JObject.GetValue", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:JObject.JObject", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:JObject.Load", 10).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:JObject.Parse", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:JObject.Properties", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JObject.cs:JObject.Property", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.Async.cs:JProperty.LoadAsync", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.Async.cs:JProperty.WriteToAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.Async.cs:JProperty.WriteValueAsync", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.cs:JProperty.JProperty", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JProperty.cs:JProperty.Load", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JPropertyKeyedCollection.cs:JPropertyKeyedCollection.Contains", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JPropertyKeyedCollection.cs:JPropertyKeyedCollection.TryGetValue", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:JToken.LoadAsync", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:JToken.ReadFromAsync", 12).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.Async.cs:JToken.WriteToAsync", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.Children", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.DeepEquals", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.FromObjectInternal", 8).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.GetType", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.Load", 10).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.Parse", 6).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.ReadFrom", 13).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.SelectToken", 8).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.SelectTokens", 8).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.SetLineInfo", 20).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.ToBigInteger", 8).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.ToBigIntegerNullable", 8).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.ToObject", 9).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.ToString", 8).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JToken.cs:JToken.WriteTo", 13).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenReader.cs:JTokenReader.ReadInto", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenReader.cs:JTokenReader.ReadOver", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenReader.cs:JTokenReader.SetToken", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:JTokenWriter.AddJValue", 5).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:JTokenWriter.AddParent", 4).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:JTokenWriter.AddRawValue", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JTokenWriter.cs:JTokenWriter.WriteNull", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.cs:GetValueType", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JValue.cs:JValue.JValue", 18).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Linq/JsonPath/JPath.cs:JPath.Evaluate", 16).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/JsonSchema.cs:JsonSchema.Parse", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/JsonSchema.cs:JsonSchema.Read", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/JsonSchema.cs:JsonSchema.WriteTo", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/JsonSchemaBuilder.cs:JsonSchemaBuilder.Read", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/JsonSchemaGenerator.cs:JsonSchemaGenerator.Generate", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/JsonSchemaGenerator.cs:JsonSchemaGenerator.GenerateInternal", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Schema/JsonSchemaWriter.cs:JsonSchemaWriter.WriteSchema", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/DefaultContractResolver.cs:DefaultContractResolver.CreateContract", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/DefaultContractResolver.cs:DefaultContractResolver.GetResolvedPropertyName", 5).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/DefaultContractResolver.cs:DefaultContractResolver.ResolvePropertyName", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/DefaultSerializationBinder.cs:DefaultSerializationBinder.GetTypeByName", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonArrayContract.cs:JsonArrayContract.StoreFSharpListCreatorIfNecessary", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonSerializerInternalWriter.cs:JsonSerializerInternalWriter.TryConvertToString", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/JsonTypeReflector.cs:JsonTypeReflector.CreateNamingStrategyInstance", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Serialization/NamingStrategy.cs:NamingStrategy.Equals", 5).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/CollectionUtils.cs:CollectionUtils.ResolveEnumerableCollectionConstructor", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ConvertUtils.cs:ConvertUtils.ConvertOrCast", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ConvertUtils.cs:ConvertUtils.GetTypeCode", 12).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ConvertUtils.cs:ConvertUtils.TryConvertGuid", 3).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/DateTimeUtils.cs:DateTimeUtils.ConvertDateTimeToJavaScriptTicks", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/DateTimeUtils.cs:DateTimeUtils.WriteDateTimeOffsetString", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/DateTimeUtils.cs:DateTimeUtils.WriteDateTimeString", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/EnumUtils.cs:EnumUtils.ParseEnum", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/EnumUtils.cs:EnumUtils.TryToString", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/FSharpUtils.cs:FSharpUtils.CreateMap", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/FSharpUtils.cs:FSharpUtils.EnsureInitialized", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ImmutableCollectionsUtils.cs:ImmutableCollectionsUtils.TryBuildImmutableForArrayContract", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ImmutableCollectionsUtils.cs:ImmutableCollectionsUtils.TryBuildImmutableForDictionaryContract", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/JavaScriptUtils.cs:BufferUtils.ReturnBuffer", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/JavaScriptUtils.cs:JavaScriptUtils.ToEscapedJavaScriptString", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/JavaScriptUtils.cs:JavaScriptUtils.TryGetDateFromConstructorJson", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ReflectionUtils.cs:ReflectionUtils.GetAttributes", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ReflectionUtils.cs:ReflectionUtils.GetCollectionItemType", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ReflectionUtils.cs:ReflectionUtils.GetDictionaryKeyValueTypes", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ReflectionUtils.cs:ReflectionUtils.GetObjectType", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ReflectionUtils.cs:ReflectionUtils.InheritsGenericDefinition", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/StringBuffer.cs:StringBuffer.Clear", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/ThreadSafeStore.cs:ThreadSafeStore.Get", 5).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/TypeExtensions.cs:TypeExtensions.AssignableToTypeName", 2).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/TypeExtensions.cs:TypeExtensions.ImplementInterface", 1).
+pkg_via(nuget, "newtonsoft.json", "13.0.4", "Src/Newtonsoft.Json/Utilities/TypeExtensions.cs:TypeExtensions.IsInstanceOfType", 24).

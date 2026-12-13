@@ -1,0 +1,145 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read swashbuckle.aspnetcore.swaggergen 11.0.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "https://github.com/domaindrivendev/Swashbuckle.AspNetCore 5e0111cb0742acd1fea0cbbf32d2aa5e8b67a3cb nuspec src/Swashbuckle.AspNetCore.SwaggerGen/Swashbuckle.AspNetCore.SwaggerGen.csproj", 118, 80, 20261213).
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Microsoft/Extensions/DependencyInjection", "SwaggerGenOptionsExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Microsoft/Extensions/DependencyInjection", "SwaggerGenServiceCollectionExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/Annotations", "SwaggerIgnoreAttribute").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "ApiDescriptionExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "ApiParameterDescriptionExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "ApiResponseTypeExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "DataContract").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "DataProperty").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "DocumentFilterContext").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "FilterDescriptor").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "JsonSerializerDataContractResolver").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "MemberInfoExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "MethodInfoExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "OpenApiSchemaExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "OperationFilterContext").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "ParameterFilterContext").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "PropertyInfoExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "RequestBodyFilterContext").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SchemaFilterContext").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SchemaGenerator").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SchemaGeneratorOptions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SchemaRepository").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SwaggerApplicationConvention").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SwaggerGenOptions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SwaggerGenerator").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SwaggerGeneratorException").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "SwaggerGeneratorOptions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "TypeExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "XmlCommentsDocumentFilter").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "XmlCommentsNodeNameHelper").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "XmlCommentsOperationFilter").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "XmlCommentsParameterFilter").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "XmlCommentsRequestBodyFilter").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "XmlCommentsSchemaFilter").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Swashbuckle/AspNetCore/SwaggerGen", "XmlCommentsTextHelper").
+pkg_depends(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "swashbuckle.aspnetcore.swagger").
+pkg_derived_with(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "swashbuckle.aspnetcore.swagger/11.0.1/effects.rofl").
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "IServiceCollection", "Configure", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "IServiceCollection", "TryAddTransient", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "OpenApiSchemaReference", "", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "Options", "Create", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "XPathDocument", "", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "c", "Add", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "document", "Add", 2).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "document", "AddComponent", 2).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "group", "First", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "i", "GetGenericTypeDefinition", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "json", "Replace", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "json", "StartsWith", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "keyType", "GetEnumNames", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "keyType", "GetEnumValues", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "m", "GetParameters", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "methodInfo", "GetCustomAttributes", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "methodInfo.GetCustomAttributes", "Union", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "possibleBaseType", "IsAssignableFrom", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "possibleBaseTypes", "Any", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "possibleTypes", "Any", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "properties", "TryGetValue", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "typeNode", "SelectFirstChild", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/Annotations/SwaggerIgnoreAttribute.cs:13", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerApplicationConvention.cs:5", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenOptionsExtensions.cs:179", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenOptionsExtensions.cs:815", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenOptionsExtensions.cs:816", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenOptionsExtensions.cs:817", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenOptionsExtensions.cs:818", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenOptionsExtensions.cs:822", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenOptionsExtensions.cs:840", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenOptionsExtensions.cs:860", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:17", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:22", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:23", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:26", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:27", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:28", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:29", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:30", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:31", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:32", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:33", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:35", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:36", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:41", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/JsonSerializerDataContractResolver.cs:37", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/JsonSerializerDataContractResolver.cs:83", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/MemberInfoExtensions.cs:13", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/PropertyInfoExtensions.cs:10", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/ApiDescriptionExtensions.cs:20", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/SwaggerGenerator.cs:60", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/SwaggerGenerator.cs:65", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/SwaggerGenerator.cs:98", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsDocumentFilter.cs:20", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsRequestBodyFilter.cs:34", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsRequestBodyFilter.cs:42", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsRequestBodyFilter.cs:47", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsRequestBodyFilter.cs:56", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsTextHelper.cs:21", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/DependencyInjection/SwaggerGenServiceCollectionExtensions.cs:SwaggerGenServiceCollectionExtensions.ConfigureSwaggerGen", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/DataContract.cs:DataContract.DataContract", 5).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/DataContract.cs:DataContract.ForArray", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/DataContract.cs:DataContract.ForDictionary", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/DataContract.cs:DataContract.ForDynamic", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/DataContract.cs:DataContract.ForObject", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/DataContract.cs:DataContract.ForPrimitive", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/JsonSerializerDataContractResolver.cs:JsonSerializerDataContractResolver.GetDataPropertiesFor", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/JsonSerializerDataContractResolver.cs:JsonSerializerDataContractResolver.IsSupportedCollection", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/JsonSerializerDataContractResolver.cs:JsonSerializerDataContractResolver.IsSupportedDictionary", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/JsonSerializerDataContractResolver.cs:JsonSerializerDataContractResolver.JsonConverterFunc", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/JsonSerializerDataContractResolver.cs:JsonSerializerDataContractResolver.JsonSerializerDataContractResolver", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/MemberInfoExtensions.cs:MemberInfoExtensions.GetNullabilityInfo", 2).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/OpenApiSchemaExtensions.cs:OpenApiSchemaExtensions.ApplyRouteConstraints", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/OpenApiSchemaExtensions.cs:OpenApiSchemaExtensions.ApplyValidationAttributes", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/SchemaGenerator.cs:SchemaGenerator.GenerateSchemaForMember", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/SchemaGenerator.cs:SchemaGenerator.GenerateSchemaForParameter", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/SchemaGenerator.cs:SchemaGenerator.GenerateSchemaForType", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SchemaGenerator/TypeExtensions.cs:TypeExtensions.IsConstructedFrom", 2).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/ApiDescriptionExtensions.cs:ApiDescriptionExtensions.TryGetMethodInfo", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/ApiParameterDescriptionExtensions.cs:ApiParameterDescriptionExtensions.IsRequiredParameter.IsRequired", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/SwaggerGenerator.cs:SwaggerGenerator.GeneratePaths", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/SwaggerGenerator.cs:SwaggerGenerator.GeneratePathsAsync", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/SwaggerGenerator.cs:SwaggerGenerator.GetSecuritySchemesAsync", 2).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/SwaggerGenerator/SwaggerGenerator.cs:SwaggerGenerator.GetSwaggerDocumentWithoutPaths", 2).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/MethodInfoExtensions.cs:MethodInfoExtensions.GetUnderlyingGenericTypeMethod", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsDocumentHelper.cs:XmlCommentsDocumentHelper.CreateMemberDictionary", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsExampleHelper.cs:XmlCommentsExampleHelper.Create", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsOperationFilter.cs:XmlCommentsOperationFilter.ApplyControllerTags", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsOperationFilter.cs:XmlCommentsOperationFilter.ApplyMethodTags", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsParameterFilter.cs:XmlCommentsParameterFilter.ApplyParamTags", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsParameterFilter.cs:XmlCommentsParameterFilter.ApplyPropertyTags", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsRequestBodyFilter.cs:XmlCommentsRequestBodyFilter.ApplyParamTagsForBody", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsRequestBodyFilter.cs:XmlCommentsRequestBodyFilter.ApplyPropertyTagsForBody", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsRequestBodyFilter.cs:XmlCommentsRequestBodyFilter.GetParamTags", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsSchemaFilter.cs:XmlCommentsSchemaFilter.ApplyMemberTags", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsSchemaFilter.cs:XmlCommentsSchemaFilter.ApplyTypeTags", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggergen", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerGen/XmlComments/XmlCommentsTextHelper.cs:XmlCommentsTextHelper.Humanize", 2).

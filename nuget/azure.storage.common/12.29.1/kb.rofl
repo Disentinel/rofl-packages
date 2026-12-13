@@ -1,0 +1,50 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read azure.storage.common 12.29.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "azure.storage.common", "12.29.1", "https://github.com/Azure/azure-sdk-for-net fd3ac0bcb684a2d2ba153a5b0f237145240d46ab nuspec sdk/storage/Azure.Storage.Common/src/Azure.Storage.Common.csproj", 34, 20, 20261213).
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "ClientSideEncryptionOptions").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "DownloadTransferValidationOptions").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "Request100ContinueOptions").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "StorageCrc64HashAlgorithm").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "StorageExtensions").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "StorageSharedKeyCredential").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "StorageTransferOptions").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "TransferValidationOptions").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage", "UploadTransferValidationOptions").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage/Sas", "AccountSasBuilder").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage/Sas", "SasIPRange").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage/Sas", "SasQueryParameters").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage/Shared", "DecodedData").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage/Stress", "Metrics").
+pkg_type(nuget, "azure.storage.common", "12.29.1", "Azure/Storage/Stress", "TestScenarioBase").
+pkg_depends(nuget, "azure.storage.common", "12.29.1", "azure.core").
+pkg_depends(nuget, "azure.storage.common", "12.29.1", "system.io.hashing").
+pkg_derived_with(nuget, "azure.storage.common", "12.29.1", "azure.core/1.65.0/effects.rofl").
+pkg_open_at(nuget, "azure.storage.common", "12.29.1", "GC", "CollectionCount", 1).
+pkg_open_at(nuget, "azure.storage.common", "12.29.1", "HttpPipeline", "CreateHttpMessagePropertiesScope", 1).
+pkg_open_at(nuget, "azure.storage.common", "12.29.1", "IPAddress", "Equals", 1).
+pkg_open_at(nuget, "azure.storage.common", "12.29.1", "IPAddress", "Parse", 1).
+pkg_open_at(nuget, "azure.storage.common", "12.29.1", "IPAddress", "ToString", 1).
+pkg_open_at(nuget, "azure.storage.common", "12.29.1", "TelemetryClient", "", 1).
+pkg_open_at(nuget, "azure.storage.common", "12.29.1", "TelemetryClient", "GetMetric", 1).
+pkg_open_at(nuget, "azure.storage.common", "12.29.1", "TelemetryConfiguration", "CreateDefault", 1).
+pkg_unplaced_at(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Sas/AccountSasBuilder.cs:270", 1).
+pkg_unplaced_at(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Sas/AccountSasBuilder.cs:278", 1).
+pkg_unplaced_at(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Sas/AccountSasBuilder.cs:285", 1).
+pkg_unplaced_at(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Sas/SasIPRange.cs:92", 1).
+pkg_unplaced_at(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/StorageTransferOptions.cs:12", 1).
+pkg_unplaced_at(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/StorageTransferOptions.cs:74", 1).
+pkg_unplaced_at(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/StorageTransferOptions.cs:75", 1).
+pkg_unplaced_at(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/StorageTransferOptions.cs:76", 1).
+pkg_via(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Sas/AccountSasBuilder.cs:AccountSasBuilder.ToSasQueryParameters", 1).
+pkg_via(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Sas/AccountSasBuilder.cs:AccountSasBuilder.ToStringToSign", 1).
+pkg_via(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Sas/SasIPRange.cs:SasIPRange.Equals", 1).
+pkg_via(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Sas/SasQueryParameters.cs:SasQueryParameters.AppendProperties", 1).
+pkg_via(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/Shared/SasQueryParametersInternals.cs:SasQueryParametersInternals.Create", 1).
+pkg_via(nuget, "azure.storage.common", "12.29.1", "sdk/storage/Azure.Storage.Common/src/StorageSharedKeyCredential.cs:StorageSharedKeyCredential.ComputeHMACSHA256", 1).

@@ -1,0 +1,358 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of sharpziplib 1.4.2 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "DeflaterHuffman", "CompressBlock", stdout).
+api_effect(csharp, "DiskArchiveStorage", "ConvertTemporaryToFinal", disk_delete).
+api_effect(csharp, "DiskArchiveStorage", "ConvertTemporaryToFinal", disk_meta).
+api_effect(csharp, "DiskArchiveStorage", "ConvertTemporaryToFinal", disk_read).
+api_effect(csharp, "DiskArchiveStorage", "ConvertTemporaryToFinal", disk_write).
+api_effect(csharp, "DiskArchiveStorage", "ConvertTemporaryToFinal", os_info).
+api_effect(csharp, "DiskArchiveStorage", "ConvertTemporaryToFinal", random).
+api_effect(csharp, "DiskArchiveStorage", "GetTemporaryOutput", disk_meta).
+api_effect(csharp, "DiskArchiveStorage", "GetTemporaryOutput", disk_read).
+api_effect(csharp, "DiskArchiveStorage", "GetTemporaryOutput", disk_write).
+api_effect(csharp, "DiskArchiveStorage", "GetTemporaryOutput", os_info).
+api_effect(csharp, "DiskArchiveStorage", "GetTemporaryOutput", random).
+api_effect(csharp, "DiskArchiveStorage", "MakeTemporaryCopy", disk_meta).
+api_effect(csharp, "DiskArchiveStorage", "MakeTemporaryCopy", disk_read).
+api_effect(csharp, "DiskArchiveStorage", "MakeTemporaryCopy", disk_write).
+api_effect(csharp, "DiskArchiveStorage", "MakeTemporaryCopy", os_info).
+api_effect(csharp, "DiskArchiveStorage", "MakeTemporaryCopy", random).
+api_effect(csharp, "DiskArchiveStorage", "OpenForDirectUpdate", disk_read).
+api_effect(csharp, "DiskArchiveStorage", "OpenForDirectUpdate", disk_write).
+api_effect(csharp, "DynamicDiskDataSource", "GetSource", disk_read).
+api_effect(csharp, "DynamicDiskDataSource", "GetSource", disk_write).
+api_effect(csharp, "MemoryArchiveStorage", "MakeTemporaryCopy", clock).
+api_effect(csharp, "MemoryArchiveStorage", "MakeTemporaryCopy", os_info).
+api_effect(csharp, "MemoryArchiveStorage", "OpenForDirectUpdate", clock).
+api_effect(csharp, "MemoryArchiveStorage", "OpenForDirectUpdate", os_info).
+api_effect(csharp, "NTTaggedData", "IsValidValue", os_info).
+api_effect(csharp, "PathUtils", "GetTempFileName", disk_meta).
+api_effect(csharp, "PathUtils", "GetTempFileName", os_info).
+api_effect(csharp, "PathUtils", "GetTempFileName", random).
+api_effect(csharp, "StaticDiskDataSource", "GetSource", disk_read).
+api_effect(csharp, "StaticDiskDataSource", "GetSource", disk_write).
+api_effect(csharp, "StreamUtils", "Copy", clock).
+api_effect(csharp, "StreamUtils", "Copy", os_info).
+api_effect(csharp, "TarBuffer", "Close", clock).
+api_effect(csharp, "TarBuffer", "Close", os_info).
+api_effect(csharp, "TarBuffer", "Close", sleep).
+api_effect(csharp, "TarBuffer", "CloseAsync", clock).
+api_effect(csharp, "TarBuffer", "CloseAsync", os_info).
+api_effect(csharp, "TarBuffer", "CloseAsync", sleep).
+api_effect(csharp, "TarBuffer", "ReadBlock", clock).
+api_effect(csharp, "TarBuffer", "ReadBlock", os_info).
+api_effect(csharp, "TarBuffer", "ReadBlock", sleep).
+api_effect(csharp, "TarBuffer", "SkipBlock", clock).
+api_effect(csharp, "TarBuffer", "SkipBlock", os_info).
+api_effect(csharp, "TarBuffer", "SkipBlock", sleep).
+api_effect(csharp, "TarBuffer", "SkipBlockAsync", clock).
+api_effect(csharp, "TarBuffer", "SkipBlockAsync", os_info).
+api_effect(csharp, "TarBuffer", "SkipBlockAsync", sleep).
+api_effect(csharp, "TarBuffer", "WriteBlock", clock).
+api_effect(csharp, "TarBuffer", "WriteBlock", os_info).
+api_effect(csharp, "TarBuffer", "WriteBlock", sleep).
+api_effect(csharp, "TarBuffer", "WriteBlockAsync", clock).
+api_effect(csharp, "TarBuffer", "WriteBlockAsync", os_info).
+api_effect(csharp, "TarBuffer", "WriteBlockAsync", sleep).
+api_effect(csharp, "TarEntry", "NameTarHeader", clock).
+api_effect(csharp, "TarExtendedHeaderReader", "Read", os_info).
+api_effect(csharp, "TarHeader", "ParseBuffer", sleep).
+api_effect(csharp, "TarHeader", "ParseName", sleep).
+api_effect(csharp, "TarInputStream", "DisposeAsync", clock).
+api_effect(csharp, "TarInputStream", "DisposeAsync", os_info).
+api_effect(csharp, "TarInputStream", "DisposeAsync", sleep).
+api_effect(csharp, "TarOutputStream", "CloseEntry", clock).
+api_effect(csharp, "TarOutputStream", "CloseEntry", os_info).
+api_effect(csharp, "TarOutputStream", "CloseEntry", sleep).
+api_effect(csharp, "TarOutputStream", "CloseEntryAsync", clock).
+api_effect(csharp, "TarOutputStream", "CloseEntryAsync", os_info).
+api_effect(csharp, "TarOutputStream", "CloseEntryAsync", sleep).
+api_effect(csharp, "TarOutputStream", "Finish", clock).
+api_effect(csharp, "TarOutputStream", "Finish", os_info).
+api_effect(csharp, "TarOutputStream", "Finish", sleep).
+api_effect(csharp, "TarOutputStream", "FinishAsync", clock).
+api_effect(csharp, "TarOutputStream", "FinishAsync", os_info).
+api_effect(csharp, "TarOutputStream", "FinishAsync", sleep).
+api_effect(csharp, "TarOutputStream", "PutNextEntry", clock).
+api_effect(csharp, "TarOutputStream", "PutNextEntry", os_info).
+api_effect(csharp, "TarOutputStream", "PutNextEntry", sleep).
+api_effect(csharp, "TarOutputStream", "PutNextEntryAsync", clock).
+api_effect(csharp, "TarOutputStream", "PutNextEntryAsync", os_info).
+api_effect(csharp, "TarOutputStream", "PutNextEntryAsync", sleep).
+api_effect(csharp, "TarOutputStream", "ReadAsync", clock).
+api_effect(csharp, "TarOutputStream", "ReadAsync", os_info).
+api_effect(csharp, "TarOutputStream", "ReadAsync", sleep).
+api_effect(csharp, "ValueOutOfRangeException", "", os_info).
+api_effect(csharp, "ZipFile", "FindEntry", os_info).
+api_effect(csharp, "ZipNameTransform", "TransformDirectory", os_info).
+api_effect(csharp, "ZipNameTransform", "TransformFile", os_info).
+api_none(csharp, "Adler32", "").
+api_none(csharp, "Adler32", "Reset").
+api_none(csharp, "Adler32", "Update").
+api_none(csharp, "BZip2Crc", "").
+api_none(csharp, "BZip2Crc", "Reset").
+api_none(csharp, "BZip2Crc", "Update").
+api_none(csharp, "BZip2Exception", "").
+api_none(csharp, "BZip2InputStream", "Flush").
+api_none(csharp, "BZip2InputStream", "Seek").
+api_none(csharp, "BZip2InputStream", "SetLength").
+api_none(csharp, "BZip2InputStream", "Write").
+api_none(csharp, "BZip2InputStream", "WriteByte").
+api_none(csharp, "BZip2OutputStream", "Flush").
+api_none(csharp, "BZip2OutputStream", "Read").
+api_none(csharp, "BZip2OutputStream", "ReadByte").
+api_none(csharp, "BZip2OutputStream", "Seek").
+api_none(csharp, "BZip2OutputStream", "SetLength").
+api_none(csharp, "Crc32", "").
+api_none(csharp, "Crc32", "Reset").
+api_none(csharp, "Crc32", "Update").
+api_none(csharp, "Deflater", "Finish").
+api_none(csharp, "Deflater", "Flush").
+api_none(csharp, "Deflater", "GetLevel").
+api_none(csharp, "Deflater", "SetInput").
+api_none(csharp, "Deflater", "SetStrategy").
+api_none(csharp, "DeflaterEngine", "").
+api_none(csharp, "DeflaterEngine", "NeedsInput").
+api_none(csharp, "DeflaterEngine", "SetInput").
+api_none(csharp, "DeflaterHuffman", "").
+api_none(csharp, "DeflaterHuffman", "BitReverse").
+api_none(csharp, "DeflaterHuffman", "IsFull").
+api_none(csharp, "DeflaterHuffman", "Reset").
+api_none(csharp, "DeflaterHuffman", "SendAllTrees").
+api_none(csharp, "DeflaterHuffman", "TallyDist").
+api_none(csharp, "DeflaterHuffman", "TallyLit").
+api_none(csharp, "DeflaterOutputStream", "Read").
+api_none(csharp, "DeflaterOutputStream", "ReadByte").
+api_none(csharp, "DeflaterOutputStream", "Seek").
+api_none(csharp, "DeflaterOutputStream", "SetLength").
+api_none(csharp, "DeflaterPending", "").
+api_none(csharp, "DeflaterPending", "AlignToByte").
+api_none(csharp, "DeflaterPending", "Reset").
+api_none(csharp, "DeflaterPending", "WriteBits").
+api_none(csharp, "DeflaterPending", "WriteByte").
+api_none(csharp, "DeflaterPending", "WriteInt").
+api_none(csharp, "DeflaterPending", "WriteShort").
+api_none(csharp, "DeflaterPending", "WriteShortMSB").
+api_none(csharp, "DescriptorData", "").
+api_none(csharp, "DirectoryEventArgs", "").
+api_none(csharp, "DiskArchiveStorage", "").
+api_none(csharp, "DiskArchiveStorage", "Dispose").
+api_none(csharp, "DynamicDiskDataSource", "").
+api_none(csharp, "ExtendedPathFilter", "").
+api_none(csharp, "ExtendedUnixData", "").
+api_none(csharp, "ExtendedUnixData", "IsValidValue").
+api_none(csharp, "FastZip", "").
+api_none(csharp, "FastZipEvents", "").
+api_none(csharp, "FastZipEvents", "OnCompletedFile").
+api_none(csharp, "FastZipEvents", "OnDirectoryFailure").
+api_none(csharp, "FastZipEvents", "OnFileFailure").
+api_none(csharp, "FastZipEvents", "OnProcessDirectory").
+api_none(csharp, "FastZipEvents", "OnProcessFile").
+api_none(csharp, "GZipConstants", "").
+api_none(csharp, "GZipException", "").
+api_none(csharp, "GZipInputStream", "").
+api_none(csharp, "GZipInputStream", "Flush").
+api_none(csharp, "GZipInputStream", "GetFilename").
+api_none(csharp, "GZipInputStream", "Seek").
+api_none(csharp, "GZipInputStream", "SetLength").
+api_none(csharp, "GZipInputStream", "Skip").
+api_none(csharp, "GZipInputStream", "Write").
+api_none(csharp, "GZipInputStream", "WriteByte").
+api_none(csharp, "GZipOutputStream", "GetLevel").
+api_none(csharp, "GZipOutputStream", "Read").
+api_none(csharp, "GZipOutputStream", "ReadByte").
+api_none(csharp, "GZipOutputStream", "Seek").
+api_none(csharp, "GZipOutputStream", "SetLength").
+api_none(csharp, "GeneralBitFlagsExtensions", "Includes").
+api_none(csharp, "GenericBitFlagsExtensions", "HasAll").
+api_none(csharp, "GenericBitFlagsExtensions", "HasAny").
+api_none(csharp, "Inflater", "").
+api_none(csharp, "Inflater", "SetInput").
+api_none(csharp, "InflaterHuffmanTree", "").
+api_none(csharp, "InflaterHuffmanTree", "GetSymbol").
+api_none(csharp, "InflaterInputBuffer", "").
+api_none(csharp, "InflaterInputBuffer", "SetInflaterInput").
+api_none(csharp, "InflaterInputStream", "").
+api_none(csharp, "InflaterInputStream", "Flush").
+api_none(csharp, "InflaterInputStream", "Seek").
+api_none(csharp, "InflaterInputStream", "SetLength").
+api_none(csharp, "InflaterInputStream", "Skip").
+api_none(csharp, "InflaterInputStream", "Write").
+api_none(csharp, "InflaterInputStream", "WriteByte").
+api_none(csharp, "InvalidHeaderException", "").
+api_none(csharp, "InvalidNameException", "").
+api_none(csharp, "KeysRequiredEventArgs", "").
+api_none(csharp, "LzwException", "").
+api_none(csharp, "LzwInputStream", "").
+api_none(csharp, "LzwInputStream", "Flush").
+api_none(csharp, "LzwInputStream", "Read").
+api_none(csharp, "LzwInputStream", "ReadByte").
+api_none(csharp, "LzwInputStream", "Seek").
+api_none(csharp, "LzwInputStream", "SetLength").
+api_none(csharp, "LzwInputStream", "Write").
+api_none(csharp, "LzwInputStream", "WriteByte").
+api_none(csharp, "MemoryArchiveStorage", "").
+api_none(csharp, "MemoryArchiveStorage", "ConvertTemporaryToFinal").
+api_none(csharp, "MemoryArchiveStorage", "Dispose").
+api_none(csharp, "MemoryArchiveStorage", "GetTemporaryOutput").
+api_none(csharp, "NTTaggedData", "").
+api_none(csharp, "NameAndSizeFilter", "").
+api_none(csharp, "NameFilter", "IsExcluded").
+api_none(csharp, "NameFilter", "IsIncluded").
+api_none(csharp, "NameFilter", "IsMatch").
+api_none(csharp, "NameFilter", "SplitQuoted").
+api_none(csharp, "NameFilter", "ToString").
+api_none(csharp, "OutputWindow", "").
+api_none(csharp, "OutputWindow", "GetAvailable").
+api_none(csharp, "OutputWindow", "GetFreeSpace").
+api_none(csharp, "OutputWindow", "Reset").
+api_none(csharp, "OutputWindow", "Write").
+api_none(csharp, "PathFilter", "IsMatch").
+api_none(csharp, "PathTransformer", "").
+api_none(csharp, "PathTransformer", "TransformDirectory").
+api_none(csharp, "PathTransformer", "TransformFile").
+api_none(csharp, "PathUtils", "DropPathRoot").
+api_none(csharp, "PendingBuffer", "").
+api_none(csharp, "PendingBuffer", "AlignToByte").
+api_none(csharp, "PendingBuffer", "Reset").
+api_none(csharp, "PendingBuffer", "WriteBits").
+api_none(csharp, "PendingBuffer", "WriteByte").
+api_none(csharp, "PendingBuffer", "WriteInt").
+api_none(csharp, "PendingBuffer", "WriteShort").
+api_none(csharp, "PendingBuffer", "WriteShortMSB").
+api_none(csharp, "PkzipClassic", "GenerateKeys").
+api_none(csharp, "PkzipClassicManaged", "CreateDecryptor").
+api_none(csharp, "PkzipClassicManaged", "CreateEncryptor").
+api_none(csharp, "PkzipClassicManaged", "GenerateIV").
+api_none(csharp, "PkzipClassicManaged", "GenerateKeys").
+api_none(csharp, "ProgressEventArgs", "").
+api_none(csharp, "RawTaggedData", "").
+api_none(csharp, "RawTaggedData", "GetData").
+api_none(csharp, "RawTaggedData", "SetData").
+api_none(csharp, "ScanEventArgs", "").
+api_none(csharp, "ScanFailureEventArgs", "").
+api_none(csharp, "SharpZipBaseException", "").
+api_none(csharp, "StaticDiskDataSource", "").
+api_none(csharp, "StreamDecodingException", "").
+api_none(csharp, "StreamManipulator", "").
+api_none(csharp, "StreamManipulator", "DropBits").
+api_none(csharp, "StreamManipulator", "GetBits").
+api_none(csharp, "StreamManipulator", "PeekBits").
+api_none(csharp, "StreamManipulator", "Reset").
+api_none(csharp, "StreamManipulator", "SetInput").
+api_none(csharp, "StreamManipulator", "SkipToByteBoundary").
+api_none(csharp, "StreamManipulator", "TryGetBits").
+api_none(csharp, "StreamUnsupportedException", "").
+api_none(csharp, "StreamUtils", "ReadFully").
+api_none(csharp, "StreamUtils", "ReadRequestedBytes").
+api_none(csharp, "StringCodec", "FromCodePage").
+api_none(csharp, "StringCodec", "FromEncoding").
+api_none(csharp, "StringCodec", "WithForcedLegacyEncoding").
+api_none(csharp, "StringCodec", "WithStrictSpecEncoding").
+api_none(csharp, "StringCodec", "WithZipArchiveCommentEncoding").
+api_none(csharp, "StringCodec", "WithZipCryptoEncoding").
+api_none(csharp, "StringCodec", "ZipEncoding").
+api_none(csharp, "StringCodec", "ZipInputEncoding").
+api_none(csharp, "TarArchive", "CreateInputTarArchive").
+api_none(csharp, "TarArchive", "CreateOutputTarArchive").
+api_none(csharp, "TarArchive", "SetAsciiTranslation").
+api_none(csharp, "TarArchive", "SetKeepOldFiles").
+api_none(csharp, "TarArchive", "SetUserInfo").
+api_none(csharp, "TarBuffer", "CreateInputTarBuffer").
+api_none(csharp, "TarBuffer", "CreateOutputTarBuffer").
+api_none(csharp, "TarBuffer", "GetBlockFactor").
+api_none(csharp, "TarBuffer", "GetCurrentBlockNum").
+api_none(csharp, "TarBuffer", "GetCurrentRecordNum").
+api_none(csharp, "TarBuffer", "GetRecordSize").
+api_none(csharp, "TarBuffer", "IsEOFBlock").
+api_none(csharp, "TarBuffer", "IsEndOfArchiveBlock").
+api_none(csharp, "TarEntry", "AdjustEntryName").
+api_none(csharp, "TarEntry", "Equals").
+api_none(csharp, "TarEntry", "GetHashCode").
+api_none(csharp, "TarEntry", "IsDescendent").
+api_none(csharp, "TarEntry", "SetIds").
+api_none(csharp, "TarEntry", "SetNames").
+api_none(csharp, "TarEntry", "WriteEntryHeader").
+api_none(csharp, "TarException", "").
+api_none(csharp, "TarExtendedHeaderReader", "").
+api_none(csharp, "TarHeader", "").
+api_none(csharp, "TarHeader", "Equals").
+api_none(csharp, "TarHeader", "GetAsciiBytes").
+api_none(csharp, "TarHeader", "GetHashCode").
+api_none(csharp, "TarHeader", "GetName").
+api_none(csharp, "TarHeader", "GetNameBytes").
+api_none(csharp, "TarHeader", "GetOctalBytes").
+api_none(csharp, "TarHeader", "ParseOctal").
+api_none(csharp, "TarHeader", "WriteHeader").
+api_none(csharp, "TarInputStream", "").
+api_none(csharp, "TarInputStream", "Flush").
+api_none(csharp, "TarInputStream", "FlushAsync").
+api_none(csharp, "TarInputStream", "GetRecordSize").
+api_none(csharp, "TarInputStream", "Mark").
+api_none(csharp, "TarInputStream", "Reset").
+api_none(csharp, "TarInputStream", "Seek").
+api_none(csharp, "TarInputStream", "SetEntryFactory").
+api_none(csharp, "TarInputStream", "SetLength").
+api_none(csharp, "TarInputStream", "Write").
+api_none(csharp, "TarInputStream", "WriteByte").
+api_none(csharp, "TarOutputStream", "").
+api_none(csharp, "TarOutputStream", "Flush").
+api_none(csharp, "TarOutputStream", "FlushAsync").
+api_none(csharp, "TarOutputStream", "GetRecordSize").
+api_none(csharp, "TarOutputStream", "Read").
+api_none(csharp, "TarOutputStream", "ReadByte").
+api_none(csharp, "TarOutputStream", "Seek").
+api_none(csharp, "TarOutputStream", "SetLength").
+api_none(csharp, "TestStatus", "").
+api_none(csharp, "UnexpectedEndOfStreamException", "").
+api_none(csharp, "WindowsNameTransform", "").
+api_none(csharp, "ZipEntry", "").
+api_none(csharp, "ZipEntry", "CleanName").
+api_none(csharp, "ZipEntry", "ForceZip64").
+api_none(csharp, "ZipEntry", "HasFlag").
+api_none(csharp, "ZipEntry", "IsCompressionMethodSupported").
+api_none(csharp, "ZipEntry", "IsZip64Forced").
+api_none(csharp, "ZipEntry", "SetFlag").
+api_none(csharp, "ZipEntry", "ToString").
+api_none(csharp, "ZipEntryExtensions", "HasFlag").
+api_none(csharp, "ZipEntryExtensions", "SetFlag").
+api_none(csharp, "ZipEntryFactory", "").
+api_none(csharp, "ZipException", "").
+api_none(csharp, "ZipExtraData", "AddData").
+api_none(csharp, "ZipExtraData", "AddLeInt").
+api_none(csharp, "ZipExtraData", "AddLeLong").
+api_none(csharp, "ZipExtraData", "AddLeShort").
+api_none(csharp, "ZipExtraData", "Delete").
+api_none(csharp, "ZipExtraData", "Dispose").
+api_none(csharp, "ZipExtraData", "Find").
+api_none(csharp, "ZipExtraData", "GetStreamForTag").
+api_none(csharp, "ZipExtraData", "ReadByte").
+api_none(csharp, "ZipExtraData", "ReadInt").
+api_none(csharp, "ZipExtraData", "ReadLong").
+api_none(csharp, "ZipExtraData", "ReadShort").
+api_none(csharp, "ZipExtraData", "Skip").
+api_none(csharp, "ZipExtraData", "StartNewEntry").
+api_none(csharp, "ZipFile", "BeginUpdate").
+api_none(csharp, "ZipFile", "GetEnumerator").
+api_none(csharp, "ZipFile", "SetComment").
+api_none(csharp, "ZipInputStream", "Flush").
+api_none(csharp, "ZipInputStream", "Read").
+api_none(csharp, "ZipInputStream", "ReadByte").
+api_none(csharp, "ZipInputStream", "Seek").
+api_none(csharp, "ZipInputStream", "SetLength").
+api_none(csharp, "ZipInputStream", "Skip").
+api_none(csharp, "ZipInputStream", "Write").
+api_none(csharp, "ZipInputStream", "WriteByte").
+api_none(csharp, "ZipNameTransform", "").
+api_none(csharp, "ZipNameTransform", "IsValidName").
+api_none(csharp, "ZipOutputStream", "GetLevel").
+api_none(csharp, "ZipOutputStream", "Read").
+api_none(csharp, "ZipOutputStream", "ReadByte").
+api_none(csharp, "ZipOutputStream", "Seek").
+api_none(csharp, "ZipOutputStream", "SetComment").
+api_none(csharp, "ZipOutputStream", "SetLength").
+api_none(csharp, "ZipStrings", "ConvertToString").
+api_none(csharp, "ZipStrings", "GetStringCodec").

@@ -1,0 +1,281 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of hangfire.core 1.8.25 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "AwaitingState", "", clock).
+api_effect(csharp, "BackgroundProcessContext", "", random).
+api_effect(csharp, "CaptureCultureAttribute", "OnPerformed", os_info).
+api_effect(csharp, "DashboardContext", "GetRecurringJobManager", clock).
+api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", clock).
+api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", disk_read).
+api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", disk_write).
+api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", env_read).
+api_effect(csharp, "DefaultTimeZoneResolver", "GetTimeZoneById", os_info).
+api_effect(csharp, "DeletedState", "", clock).
+api_effect(csharp, "EnqueuedState", "", clock).
+api_effect(csharp, "EnqueuedState", "SerializeData", os_info).
+api_effect(csharp, "FailedState", "", clock).
+api_effect(csharp, "HtmlHelper", "FormatProperties", os_info).
+api_effect(csharp, "HtmlHelper", "HtmlEncode", os_info).
+api_effect(csharp, "HtmlHelper", "JobId", os_info).
+api_effect(csharp, "HtmlHelper", "JobIdLink", os_info).
+api_effect(csharp, "HtmlHelper", "LocalTime", os_info).
+api_effect(csharp, "HtmlHelper", "MomentTitle", os_info).
+api_effect(csharp, "HtmlHelper", "QueueLabel", os_info).
+api_effect(csharp, "HtmlHelper", "RelativeTime", os_info).
+api_effect(csharp, "HtmlHelper", "ServerId", os_info).
+api_effect(csharp, "HtmlHelper", "StateLabel", os_info).
+api_effect(csharp, "JobHelper", "DeserializeDateTime", clock).
+api_effect(csharp, "JobHelper", "DeserializeDateTime", os_info).
+api_effect(csharp, "JobHelper", "DeserializeNullableDateTime", clock).
+api_effect(csharp, "JobHelper", "DeserializeNullableDateTime", os_info).
+api_effect(csharp, "JobHelper", "SerializeDateTime", os_info).
+api_effect(csharp, "JobHistoryRenderer", "DefaultRenderer", os_info).
+api_effect(csharp, "Metric", "", os_info).
+api_effect(csharp, "OwinDashboardContext", "GetRecurringJobManager", clock).
+api_effect(csharp, "ProcessingState", "SerializeData", os_info).
+api_effect(csharp, "RecurringJobManager", "", clock).
+api_effect(csharp, "RecurringJobScheduler", "", clock).
+api_effect(csharp, "RouteCollection", "FindDispatcher", os_info).
+api_effect(csharp, "ScheduledState", "", clock).
+api_effect(csharp, "ScheduledState", "SerializeData", os_info).
+api_effect(csharp, "SucceededState", "", clock).
+api_none(csharp, "ApplyStateContext", "").
+api_none(csharp, "AutomaticRetryAttribute", "").
+api_none(csharp, "AwaitingJobDto", "").
+api_none(csharp, "BackgroundJob", "").
+api_none(csharp, "BackgroundJobClient", "").
+api_none(csharp, "BackgroundJobClientException", "").
+api_none(csharp, "BackgroundJobFactory", "").
+api_none(csharp, "BackgroundJobPerformer", "").
+api_none(csharp, "BackgroundJobServer", "Start").
+api_none(csharp, "BackgroundJobServerOptions", "").
+api_none(csharp, "BackgroundJobStateChanger", "").
+api_none(csharp, "BackgroundProcessExtensions", "UseThreadPool").
+api_none(csharp, "BackgroundProcessingServerOptions", "").
+api_none(csharp, "BackgroundServerContext", "").
+api_none(csharp, "BackgroundServerGoneException", "").
+api_none(csharp, "BackgroundTaskScheduler", "Dispose").
+api_none(csharp, "BaseTypeRequiredAttribute", "").
+api_none(csharp, "CancellationTokenExtentions", "GetCancellationEvent").
+api_none(csharp, "CaptureCultureAttribute", "").
+api_none(csharp, "CaptureCultureAttribute", "OnCreated").
+api_none(csharp, "ClientExceptionContext", "").
+api_none(csharp, "ColouredConsoleLogProvider", "").
+api_none(csharp, "ColouredConsoleLogProvider", "GetLogger").
+api_none(csharp, "ContinuationsSupportAttribute", "").
+api_none(csharp, "ContinuationsSupportAttribute", "OnStateApplied").
+api_none(csharp, "ContractAnnotationAttribute", "").
+api_none(csharp, "CreateContext", "").
+api_none(csharp, "CreateJobFailedException", "").
+api_none(csharp, "CreatedContext", "").
+api_none(csharp, "CreatedContext", "SetJobParameter").
+api_none(csharp, "CreatingContext", "").
+api_none(csharp, "CreatingContext", "SetJobParameter").
+api_none(csharp, "Cron", "Daily").
+api_none(csharp, "Cron", "DayInterval").
+api_none(csharp, "Cron", "HourInterval").
+api_none(csharp, "Cron", "Hourly").
+api_none(csharp, "Cron", "MinuteInterval").
+api_none(csharp, "Cron", "Minutely").
+api_none(csharp, "Cron", "MonthInterval").
+api_none(csharp, "Cron", "Monthly").
+api_none(csharp, "Cron", "Never").
+api_none(csharp, "Cron", "Weekly").
+api_none(csharp, "Cron", "Yearly").
+api_none(csharp, "DashboardContext", "GetBackgroundJobClient").
+api_none(csharp, "DashboardMetric", "").
+api_none(csharp, "DashboardMetrics", "AddMetric").
+api_none(csharp, "DashboardMetrics", "GetMetrics").
+api_none(csharp, "DashboardOptions", "").
+api_none(csharp, "DashboardRequest", "").
+api_none(csharp, "DashboardResponse", "").
+api_none(csharp, "DashboardRoutes", "AddJavaScript").
+api_none(csharp, "DashboardRoutes", "AddStylesheet").
+api_none(csharp, "DashboardRoutes", "AddStylesheetDarkMode").
+api_none(csharp, "DefaultTimeZoneResolver", "").
+api_none(csharp, "DelayedJobScheduler", "").
+api_none(csharp, "DeletedJobDto", "").
+api_none(csharp, "DisableConcurrentExecutionAttribute", "").
+api_none(csharp, "DisableConcurrentExecutionAttribute", "OnPerformed").
+api_none(csharp, "DistributedLockTimeoutException", "").
+api_none(csharp, "ElmahLogProvider", "GetLogger").
+api_none(csharp, "ElmahLogProvider", "IsLoggerAvailable").
+api_none(csharp, "EnqueuedJobDto", "").
+api_none(csharp, "EntLibLogProvider", "GetLogger").
+api_none(csharp, "EntLibLogProvider", "IsLoggerAvailable").
+api_none(csharp, "ExceptionInfo", "").
+api_none(csharp, "ExceptionInfo", "ToString").
+api_none(csharp, "FailedJobDto", "").
+api_none(csharp, "FetchedJobDto", "").
+api_none(csharp, "FromExceptionAttribute", "").
+api_none(csharp, "FromParameterAttribute", "").
+api_none(csharp, "FromResultAttribute", "").
+api_none(csharp, "GlobalConfigurationExtensions", "Use").
+api_none(csharp, "GlobalConfigurationExtensions", "UseDashboardJavaScript").
+api_none(csharp, "GlobalConfigurationExtensions", "UseDashboardMetric").
+api_none(csharp, "GlobalConfigurationExtensions", "UseDashboardMetrics").
+api_none(csharp, "GlobalConfigurationExtensions", "UseDashboardStylesheet").
+api_none(csharp, "GlobalConfigurationExtensions", "UseDashboardStylesheetDarkMode").
+api_none(csharp, "GlobalConfigurationExtensions", "UseJobDetailsRenderer").
+api_none(csharp, "GlobalConfigurationExtensions", "UseMaxArgumentSizeToRender").
+api_none(csharp, "GlobalConfigurationExtensions", "UseMaxLinesInExceptionDetails").
+api_none(csharp, "GlobalConfigurationExtensions", "UseSerializerSettings").
+api_none(csharp, "GlobalConfigurationExtensions", "UseTypeResolver").
+api_none(csharp, "GlobalConfigurationExtensions", "UseTypeSerializer").
+api_none(csharp, "GlobalConfigurationExtensions", "WithJobExpirationTimeout").
+api_none(csharp, "HtmlAttributeValueAttribute", "").
+api_none(csharp, "HtmlElementAttributesAttribute", "").
+api_none(csharp, "HtmlHelper", "").
+api_none(csharp, "HtmlHelper", "Raw").
+api_none(csharp, "IdempotentCompletionAttribute", "").
+api_none(csharp, "InvocationData", "").
+api_none(csharp, "InvocationData", "SetTypeResolver").
+api_none(csharp, "InvocationData", "SetTypeSerializer").
+api_none(csharp, "JobAbortedException", "").
+api_none(csharp, "JobActivator", "").
+api_none(csharp, "JobActivator", "ActivateJob").
+api_none(csharp, "JobActivator", "BeginScope").
+api_none(csharp, "JobActivatorContext", "").
+api_none(csharp, "JobActivatorScope", "DisposeScope").
+api_none(csharp, "JobCancellationToken", "").
+api_none(csharp, "JobCancellationToken", "IsAborted").
+api_none(csharp, "JobCancellationToken", "ThrowIfCancellationRequested").
+api_none(csharp, "JobData", "").
+api_none(csharp, "JobData", "EnsureLoaded").
+api_none(csharp, "JobDetailsDto", "").
+api_none(csharp, "JobDetailsRendererDto", "").
+api_none(csharp, "JobDisplayNameAttribute", "").
+api_none(csharp, "JobFilter", "").
+api_none(csharp, "JobFilterAttributeFilterProvider", "").
+api_none(csharp, "JobFilterCollection", "Add").
+api_none(csharp, "JobFilterCollection", "Clear").
+api_none(csharp, "JobFilterCollection", "Contains").
+api_none(csharp, "JobFilterCollection", "GetEnumerator").
+api_none(csharp, "JobFilterProviderCollection", "").
+api_none(csharp, "JobHelper", "FromMillisecondTimestamp").
+api_none(csharp, "JobHelper", "FromTimestamp").
+api_none(csharp, "JobHelper", "SetSerializerSettings").
+api_none(csharp, "JobHelper", "ToMillisecondTimestamp").
+api_none(csharp, "JobHelper", "ToTimestamp").
+api_none(csharp, "JobHistoryRenderer", "AddBackgroundStateColor").
+api_none(csharp, "JobHistoryRenderer", "AddForegroundStateColor").
+api_none(csharp, "JobHistoryRenderer", "AddStateCssSuffix").
+api_none(csharp, "JobHistoryRenderer", "Exists").
+api_none(csharp, "JobHistoryRenderer", "GetBackgroundStateColor").
+api_none(csharp, "JobHistoryRenderer", "GetForegroundStateColor").
+api_none(csharp, "JobHistoryRenderer", "GetStateCssSuffix").
+api_none(csharp, "JobHistoryRenderer", "NullRenderer").
+api_none(csharp, "JobHistoryRenderer", "Register").
+api_none(csharp, "JobList", "").
+api_none(csharp, "JobLoadException", "").
+api_none(csharp, "JobParameterInjectionFilter", "").
+api_none(csharp, "JobParameterInjectionFilter", "OnPerformed").
+api_none(csharp, "JobPerformanceException", "").
+api_none(csharp, "JobStorage", "").
+api_none(csharp, "JobStorage", "HasFeature").
+api_none(csharp, "JobStorage", "WriteOptionsToLog").
+api_none(csharp, "JobStorageConnection", "GetAllItemsFromList").
+api_none(csharp, "JobStorageConnection", "GetCounter").
+api_none(csharp, "JobStorageConnection", "GetFirstByLowestScoreFromSet").
+api_none(csharp, "JobStorageConnection", "GetHashCount").
+api_none(csharp, "JobStorageConnection", "GetHashTtl").
+api_none(csharp, "JobStorageConnection", "GetListCount").
+api_none(csharp, "JobStorageConnection", "GetListTtl").
+api_none(csharp, "JobStorageConnection", "GetRangeFromList").
+api_none(csharp, "JobStorageConnection", "GetRangeFromSet").
+api_none(csharp, "JobStorageConnection", "GetSetContains").
+api_none(csharp, "JobStorageConnection", "GetSetCount").
+api_none(csharp, "JobStorageConnection", "GetSetTtl").
+api_none(csharp, "JobStorageConnection", "GetUtcDateTime").
+api_none(csharp, "JobStorageConnection", "GetValueFromHash").
+api_none(csharp, "JobStorageFeatures", "GetNotSupportedException").
+api_none(csharp, "JobStorageMonitor", "").
+api_none(csharp, "JobStorageMonitor", "AwaitingCount").
+api_none(csharp, "JobStorageMonitor", "AwaitingJobs").
+api_none(csharp, "JobStorageMonitor", "DeletedByDatesCount").
+api_none(csharp, "JobStorageMonitor", "HourlyDeletedJobs").
+api_none(csharp, "JobStorageTransaction", "AcquireDistributedLock").
+api_none(csharp, "JobStorageTransaction", "AddRangeToSet").
+api_none(csharp, "JobStorageTransaction", "CreateJob").
+api_none(csharp, "JobStorageTransaction", "ExpireHash").
+api_none(csharp, "JobStorageTransaction", "ExpireList").
+api_none(csharp, "JobStorageTransaction", "ExpireSet").
+api_none(csharp, "JobStorageTransaction", "PersistHash").
+api_none(csharp, "JobStorageTransaction", "PersistList").
+api_none(csharp, "JobStorageTransaction", "PersistSet").
+api_none(csharp, "JobStorageTransaction", "RemoveSet").
+api_none(csharp, "JobStorageTransaction", "SetJobParameter").
+api_none(csharp, "LatencyTimeoutAttribute", "").
+api_none(csharp, "LayoutPage", "").
+api_none(csharp, "LayoutPage", "Assign").
+api_none(csharp, "LocalRequestsOnlyAuthorizationFilter", "").
+api_none(csharp, "LocalizationRequiredAttribute", "").
+api_none(csharp, "Log4NetLogProvider", "GetLogger").
+api_none(csharp, "Log4NetLogProvider", "IsLoggerAvailable").
+api_none(csharp, "LogProvider", "SetCurrentLogProvider").
+api_none(csharp, "LoupeLogProvider", "").
+api_none(csharp, "LoupeLogProvider", "GetLogger").
+api_none(csharp, "LoupeLogProvider", "IsLoggerAvailable").
+api_none(csharp, "MeansImplicitUseAttribute", "").
+api_none(csharp, "MenuItem", "").
+api_none(csharp, "MenuItem", "GetAllMetrics").
+api_none(csharp, "NLogLogProvider", "GetLogger").
+api_none(csharp, "NLogLogProvider", "IsLoggerAvailable").
+api_none(csharp, "NonEscapedString", "").
+api_none(csharp, "NonEscapedString", "ToString").
+api_none(csharp, "NotifyPropertyChangedInvocatorAttribute", "").
+api_none(csharp, "OwinDashboardContext", "").
+api_none(csharp, "OwinDashboardContext", "GetBackgroundJobClient").
+api_none(csharp, "OwinDashboardContextExtensions", "GetOwinEnvironment").
+api_none(csharp, "Pager", "").
+api_none(csharp, "Pager", "PageUrl").
+api_none(csharp, "Pager", "RecordsPerPageUrl").
+api_none(csharp, "PerformContext", "").
+api_none(csharp, "PerformedContext", "").
+api_none(csharp, "PerformingContext", "").
+api_none(csharp, "ProcessingJobDto", "").
+api_none(csharp, "PublicAPIAttribute", "").
+api_none(csharp, "QueueAttribute", "").
+api_none(csharp, "QueueAttribute", "OnStateElection").
+api_none(csharp, "QueueWithTopEnqueuedJobsDto", "").
+api_none(csharp, "RazorPage", "Assign").
+api_none(csharp, "RecurringJobDto", "").
+api_none(csharp, "RecurringJobOptions", "").
+api_none(csharp, "RequestDispatcherContext", "").
+api_none(csharp, "RequestDispatcherContext", "FromDashboardContext").
+api_none(csharp, "RequestDispatcherWrapper", "").
+api_none(csharp, "RouteCollection", "").
+api_none(csharp, "RouteCollection", "Add").
+api_none(csharp, "RouteCollectionExtensions", "AddBatchCommand").
+api_none(csharp, "RouteCollectionExtensions", "AddCommand").
+api_none(csharp, "RouteCollectionExtensions", "AddRazorPage").
+api_none(csharp, "ScheduledJobDto", "").
+api_none(csharp, "SerilogLogProvider", "GetLogger").
+api_none(csharp, "SerilogLogProvider", "IsLoggerAvailable").
+api_none(csharp, "ServerContext", "").
+api_none(csharp, "ServerDto", "").
+api_none(csharp, "ServerExceptionContext", "").
+api_none(csharp, "ServerWatchdogOptions", "").
+api_none(csharp, "StateChangeContext", "").
+api_none(csharp, "StateContext", "").
+api_none(csharp, "StateData", "").
+api_none(csharp, "StateHandlerCollection", "").
+api_none(csharp, "StateHistoryDto", "").
+api_none(csharp, "StateMachine", "").
+api_none(csharp, "StatisticsDto", "").
+api_none(csharp, "StatisticsHistoryAttribute", "").
+api_none(csharp, "StorageConnectionExtensions", "GetRecurringJobCount").
+api_none(csharp, "StorageConnectionExtensions", "GetRecurringJobIds").
+api_none(csharp, "StringFormatMethodAttribute", "").
+api_none(csharp, "SucceededJobDto", "").
+api_none(csharp, "TypeHelper", "").
+api_none(csharp, "TypeHelperSerializationBinder", "").
+api_none(csharp, "UrlHelper", "Home").
+api_none(csharp, "UrlHelper", "JobDetails").
+api_none(csharp, "UrlHelper", "LinkToQueues").
+api_none(csharp, "UrlHelper", "Queue").
+api_none(csharp, "UrlHelper", "To").
+api_none(csharp, "UsedImplicitlyAttribute", "").
+api_none(csharp, "Worker", "").

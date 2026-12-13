@@ -1,0 +1,11 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "mongodb.driver", "3.14.1", 2, 20261213).
+advisory(nuget, "mongodb.driver", "GHSA-7j9m-j397-g4wx", high, "MongoDB .NET/C# Driver vulnerable to Deserialization of Untrusted Data").
+advisory_alias("GHSA-7j9m-j397-g4wx", "CVE-2022-48282").
+advisory_range("GHSA-7j9m-j397-g4wx", "mongodb.driver", "0", "2.19.0").
+advisory(nuget, "mongodb.driver", "GHSA-p9rv-qgqw-jx2w", moderate, "MongoDB C# Driver Risk of Exposing Authentication Data via Command Listener").
+advisory_alias("GHSA-p9rv-qgqw-jx2w", "CVE-2021-20331").
+advisory_range("GHSA-p9rv-qgqw-jx2w", "mongodb.driver", "2.11.0", "2.12.2").

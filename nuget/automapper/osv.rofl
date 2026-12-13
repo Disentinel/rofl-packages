@@ -1,0 +1,17 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "automapper", "17.0.0", 3, 20261213).
+advisory(nuget, "automapper", "GHSA-6vhm-j9h7-f9gh", high, "AutoMapper: Uncontrolled Recursion with Constructor Parameters").
+advisory_alias("GHSA-6vhm-j9h7-f9gh", "CVE-2026-128082").
+advisory_range("GHSA-6vhm-j9h7-f9gh", "automapper", "16.0.0", "16.3.0").
+advisory_range("GHSA-6vhm-j9h7-f9gh", "automapper", "0", "15.1.4").
+advisory(nuget, "automapper", "GHSA-gpwp-5797-mjff", high, "AutoMapper: Denial of Service via uncontrolled recursion that bypasses MaxDepth").
+advisory_alias("GHSA-gpwp-5797-mjff", "CVE-2026-128081").
+advisory_range("GHSA-gpwp-5797-mjff", "automapper", "16.0.0", "16.3.0").
+advisory_range("GHSA-gpwp-5797-mjff", "automapper", "0", "15.1.4").
+advisory(nuget, "automapper", "GHSA-rvv3-g6hj-g44x", high, "AutoMapper Vulnerable to Denial of Service (DoS) via Uncontrolled Recursion").
+advisory_alias("GHSA-rvv3-g6hj-g44x", "CVE-2026-32933").
+advisory_range("GHSA-rvv3-g6hj-g44x", "automapper", "16.0.0", "16.1.1").
+advisory_range("GHSA-rvv3-g6hj-g44x", "automapper", "0", "15.1.1").

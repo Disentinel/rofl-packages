@@ -1,0 +1,17 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "microsoft.data.sqlclient", "8.0.0", 2, 20261213).
+advisory(nuget, "microsoft.data.sqlclient", "GHSA-8g2p-5pqh-5jmc", moderate, ".NET Information Disclosure Vulnerability").
+advisory_alias("GHSA-8g2p-5pqh-5jmc", "CVE-2022-41064").
+advisory_range("GHSA-8g2p-5pqh-5jmc", "microsoft.data.sqlclient", "0", "1.1.4").
+advisory_range("GHSA-8g2p-5pqh-5jmc", "microsoft.data.sqlclient", "2.0.0", "2.1.2").
+advisory(nuget, "microsoft.data.sqlclient", "GHSA-98g6-xh36-x2p7", high, "Microsoft.Data.SqlClient and System.Data.SqlClient vulnerable to SQL Data Provider Security Feature Bypass ").
+advisory_alias("GHSA-98g6-xh36-x2p7", "BIT-dotnet-2024-0056").
+advisory_alias("GHSA-98g6-xh36-x2p7", "BIT-dotnet-sdk-2024-0056").
+advisory_alias("GHSA-98g6-xh36-x2p7", "CVE-2024-0056").
+advisory_range("GHSA-98g6-xh36-x2p7", "microsoft.data.sqlclient", "0", "2.1.7").
+advisory_range("GHSA-98g6-xh36-x2p7", "microsoft.data.sqlclient", "3.0.0", "3.1.5").
+advisory_range("GHSA-98g6-xh36-x2p7", "microsoft.data.sqlclient", "4.0.0", "4.0.5").
+advisory_range("GHSA-98g6-xh36-x2p7", "microsoft.data.sqlclient", "5.0.0", "5.1.3").

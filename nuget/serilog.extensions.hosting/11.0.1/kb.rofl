@@ -1,0 +1,119 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read serilog.extensions.hosting 11.0.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "serilog.extensions.hosting", "11.0.1", "https://github.com/serilog/serilog 4591c03ab076027498ce064ed89b549e9979f0a6 nuspec src/Serilog.Extensions.Hosting/Serilog.Extensions.Hosting.csproj", 33, 8, 20261213).
+pkg_type(nuget, "serilog.extensions.hosting", "11.0.1", "Serilog", "LoggerConfigurationExtensions").
+pkg_type(nuget, "serilog.extensions.hosting", "11.0.1", "Serilog", "LoggerSettingsConfigurationExtensions").
+pkg_type(nuget, "serilog.extensions.hosting", "11.0.1", "Serilog", "SerilogHostBuilderExtensions").
+pkg_type(nuget, "serilog.extensions.hosting", "11.0.1", "Serilog", "SerilogServiceCollectionExtensions").
+pkg_type(nuget, "serilog.extensions.hosting", "11.0.1", "Serilog/Extensions/Hosting", "DiagnosticContext").
+pkg_type(nuget, "serilog.extensions.hosting", "11.0.1", "Serilog/Extensions/Hosting", "DiagnosticContextCollector").
+pkg_type(nuget, "serilog.extensions.hosting", "11.0.1", "Serilog/Extensions/Hosting", "LoggerBase").
+pkg_type(nuget, "serilog.extensions.hosting", "11.0.1", "Serilog/Extensions/Hosting", "ReloadableLogger").
+pkg_depends(nuget, "serilog.extensions.hosting", "11.0.1", "microsoft.extensions.dependencyinjection.abstractions").
+pkg_depends(nuget, "serilog.extensions.hosting", "11.0.1", "microsoft.extensions.hosting.abstractions").
+pkg_depends(nuget, "serilog.extensions.hosting", "11.0.1", "microsoft.extensions.logging.abstractions").
+pkg_depends(nuget, "serilog.extensions.hosting", "11.0.1", "serilog").
+pkg_depends(nuget, "serilog.extensions.hosting", "11.0.1", "serilog.extensions.logging").
+pkg_derived_with(nuget, "serilog.extensions.hosting", "11.0.1", "serilog/4.4.2/effects.rofl").
+pkg_derived_with(nuget, "serilog.extensions.hosting", "11.0.1", "serilog.extensions.logging/11.0.1/effects.rofl").
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "IHostBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "IServiceCollection", "AddSingleton", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "Interlocked", "MemoryBarrierProcessWide", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "Logger", "BindMessageTemplate", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "Logger", "BindProperty", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "Logger", "Dispose", 2).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "Logger", "ForContext", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "Logger", "Write", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "LoggerConfiguration", "CreateLogger", 2).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "LoggerProviderCollection", "", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "LoggerSettingsConfiguration", "Settings", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "SerilogLoggerFactory", "", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "SerilogLoggerFactory", "AddProvider", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "cfg", "Providers", 1).
+pkg_open_at(nuget, "serilog.extensions.hosting", "11.0.1", "p", "ForContext", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/DiagnosticContext.cs:54", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/DiagnosticContext.cs:64", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:148", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:160", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:173", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:187", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:211", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:224", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:238", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:254", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:267", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:278", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:290", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:303", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:317", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:341", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:354", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:368", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:384", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:397", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:408", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:420", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:433", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:447", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:471", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:484", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:498", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:514", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:527", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:538", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:550", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:563", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:577", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:601", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:614", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:628", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:644", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:657", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:668", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:680", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:693", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:707", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:731", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:744", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:758", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:774", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:787", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:798", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:810", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:823", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:837", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:861", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:874", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:888", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:904", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:917", 2).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/ReloadableLogger.cs:140", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/ReloadableLogger.cs:143", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogHostBuilderExtensions.cs:111", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogHostBuilderExtensions.cs:50", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:182", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:183", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:186", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:188", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:206", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:64", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:68", 1).
+pkg_unplaced_at(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:76", 1).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:LoggerBase.Debug", 2).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:LoggerBase.Error", 2).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:LoggerBase.Fatal", 2).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:LoggerBase.Information", 2).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:LoggerBase.Verbose", 2).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/LoggerBase.cs:LoggerBase.Warning", 2).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/ReloadableLogger.cs:ReloadableLogger.Freeze", 1).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/Extensions/Hosting/ReloadableLogger.cs:ReloadableLogger.Reload", 1).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogHostBuilderExtensions.cs:SerilogHostBuilderExtensions.UseSerilog", 1).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:SerilogServiceCollectionExtensions.AddSerilog", 1).
+pkg_via(nuget, "serilog.extensions.hosting", "11.0.1", "src/Serilog.Extensions.Hosting/SerilogServiceCollectionExtensions.cs:SerilogServiceCollectionExtensions.ConfigureDiagnosticContext", 1).

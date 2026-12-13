@@ -1,0 +1,14 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "bouncycastle.cryptography", "2.7.0", 3, 20261213).
+advisory(nuget, "bouncycastle.cryptography", "GHSA-8xfc-gm6g-vgpv", moderate, "Bouncy Castle certificate parsing issues cause high CPU usage during parameter evaluation.").
+advisory_alias("GHSA-8xfc-gm6g-vgpv", "CVE-2024-29857").
+advisory_range("GHSA-8xfc-gm6g-vgpv", "bouncycastle.cryptography", "0", "2.3.1").
+advisory(nuget, "bouncycastle.cryptography", "GHSA-m44j-cfrm-g8qc", moderate, "Bouncy Castle crafted signature and public key can be used to trigger an infinite loop").
+advisory_alias("GHSA-m44j-cfrm-g8qc", "CVE-2024-30172").
+advisory_range("GHSA-m44j-cfrm-g8qc", "bouncycastle.cryptography", "0", "2.3.1").
+advisory(nuget, "bouncycastle.cryptography", "GHSA-v435-xc8x-wvr9", moderate, "Bouncy Castle affected by timing side-channel for RSA key exchange (\"The Marvin Attack\")").
+advisory_alias("GHSA-v435-xc8x-wvr9", "CVE-2024-30171").
+advisory_range("GHSA-v435-xc8x-wvr9", "bouncycastle.cryptography", "0", "2.3.1").

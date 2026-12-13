@@ -1,0 +1,50 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read opentelemetry.api.providerbuilderextensions 1.21.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "https://github.com/open-telemetry/opentelemetry-dotnet 51c6db11dadde6ed5019af4f42332860f1a5d8da nuspec src/OpenTelemetry.Api.ProviderBuilderExtensions/OpenTelemetry.Api.ProviderBuilderExtensions.csproj", 9, 0, 20261213).
+pkg_type(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "OpenTelemetry/Logs", "OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions").
+pkg_type(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "OpenTelemetry/Logs", "OpenTelemetryDependencyInjectionLoggingServiceCollectionExtensions").
+pkg_type(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "OpenTelemetry/Metrics", "OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions").
+pkg_type(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "OpenTelemetry/Metrics", "OpenTelemetryDependencyInjectionMetricsServiceCollectionExtensions").
+pkg_type(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "OpenTelemetry/Trace", "OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions").
+pkg_type(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "OpenTelemetry/Trace", "OpenTelemetryDependencyInjectionTracingServiceCollectionExtensions").
+pkg_depends(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "microsoft.extensions.dependencyinjection.abstractions").
+pkg_depends(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "opentelemetry.api").
+pkg_derived_with(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "opentelemetry.api/1.21.0/effects.rofl").
+pkg_open_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "Guard", "ThrowIfNull", 6).
+pkg_open_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "iLoggerProviderBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "iMeterProviderBuilder", "ConfigureServices", 1).
+pkg_open_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "iTracerProviderBuilder", "ConfigureServices", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.cs:106", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.cs:35", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.cs:39", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.cs:59", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.cs:81", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/OpenTelemetryDependencyInjectionLoggingServiceCollectionExtensions.cs:85", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.cs:106", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.cs:35", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.cs:39", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.cs:59", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.cs:81", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/OpenTelemetryDependencyInjectionMetricsServiceCollectionExtensions.cs:85", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.cs:106", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.cs:35", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.cs:39", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.cs:59", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.cs:81", 1).
+pkg_unplaced_at(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/OpenTelemetryDependencyInjectionTracingServiceCollectionExtensions.cs:85", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/LoggerProviderServiceCollectionBuilder.cs:LoggerProviderServiceCollectionBuilder.LoggerProviderServiceCollectionBuilder", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.cs:OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.ConfigureBuilder", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Logs/OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.cs:OpenTelemetryDependencyInjectionLoggerProviderBuilderExtensions.ConfigureServices", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/MeterProviderServiceCollectionBuilder.cs:MeterProviderServiceCollectionBuilder.MeterProviderServiceCollectionBuilder", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.cs:OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.ConfigureBuilder", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Metrics/OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.cs:OpenTelemetryDependencyInjectionMeterProviderBuilderExtensions.ConfigureServices", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.cs:OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.ConfigureBuilder", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.cs:OpenTelemetryDependencyInjectionTracerProviderBuilderExtensions.ConfigureServices", 1).
+pkg_via(nuget, "opentelemetry.api.providerbuilderextensions", "1.21.0", "src/OpenTelemetry.Api.ProviderBuilderExtensions/Trace/TracerProviderServiceCollectionBuilder.cs:TracerProviderServiceCollectionBuilder.TracerProviderServiceCollectionBuilder", 1).

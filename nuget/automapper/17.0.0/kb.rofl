@@ -1,0 +1,547 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read automapper 17.0.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "automapper", "17.0.0", "https://github.com/LuckyPennySoftware/AutoMapper d14380da2e1a6f39395aa9816c73479ec6863162 nuspec src/AutoMapper/AutoMapper.csproj", 538, 264, 20261213).
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "AutoMapAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "AutoMapperConfigurationException").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "AutoMapperMappingException").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "ConstructorMap").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "ConstructorParameterMap").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "ContextCacheKey").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "DuplicateTypeMapConfigurationException").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "ExactMatchNamingConvention").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "IncludedMember").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "LowerUnderscoreNamingConvention").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "Mapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "MapperConfiguration").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "MapperConfigurationExpression").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "MappingOperationOptions").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "MemberMap").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "PascalCaseNamingConvention").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "PathMap").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "Profile").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "ProfileMap").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "PropertyMap").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "PropertyMapAction").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "ResolutionContext").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "TypeMap").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "ValueTransformerConfiguration").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper", "ValueTransformerConfigurationExtensions").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "ConditionParameters").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "ConfigurationValidator").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "CtorParamConfigurationExpression").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "MappingExpression").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "MappingExpressionBase").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "MemberConfigurationExpression").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "PathConfigurationExpression").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "SourceMappingExpression").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "SourceMemberConfig").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "TypeMapConfiguration").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration", "ValidationContext").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Annotations", "IgnoreAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Annotations", "MapAtRuntimeAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Annotations", "MappingOrderAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Annotations", "NullSubstituteAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Annotations", "SourceMemberAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Annotations", "UseExistingValueAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Annotations", "ValueConverterAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Annotations", "ValueResolverAttribute").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Conventions", "ConventionsNameSplitMember").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Conventions", "DefaultNameSplitMember").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Conventions", "MemberConfiguration").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Conventions", "MemberNameReplacer").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Conventions", "NameSplitMember").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Conventions", "PrePostfixName").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Configuration/Conventions", "ReplaceName").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ClassTypeConverter").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ClassValueResolver").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ConvertParameterReplaceVisitor").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ExpressionBuilder").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ExpressionResolver").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ExpressionTypeConverter").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "FuncResolver").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "LambdaTypeConverter").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "LambdaValueResolver").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "Member").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "MemberPathResolver").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ObjectFactory").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ParameterReplaceVisitor").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "PropertyDescription").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ProxyBase").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ProxyGenerator").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ReplaceVisitor").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ReplaceVisitorBase").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "TypeConverter").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "TypeDescription").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "TypeMapPlanBuilder").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ValueConverter").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Execution", "ValueResolverConfig").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Features", "FeatureExtensions").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Features", "Features").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "ConstructorParameters").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "InternalApi").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "LockingConcurrentDictionary").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "MapRequest").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "MemberPath").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "PrimitiveHelper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "ReflectionHelper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "TypeDetails").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "TypeExtensions").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal", "TypePair").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "AssignableMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "CollectionMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "ConstructorMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "ConversionOperatorMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "ConvertMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "EnumToEnumMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "FromDynamicMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "FromStringDictionaryMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "KeyValueMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "MultidimensionalArrayFiller").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "NullableDestinationMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "NullableSourceMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "ObjectMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "ParseStringMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "StringToEnumMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "ToDynamicMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "ToStringDictionaryMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "ToStringMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/Internal/Mappers", "UnderlyingTypeEnumMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions", "Extensions").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions", "MemberVisitor").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "AssignableProjectionMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "EnumProjectionMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "EnumerableProjectionMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "LetPropertyMaps").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "MemberProjection").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "NullableSourceProjectionMapper").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "ProjectionBuilder").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "ProjectionRequest").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "QueryExpressions").
+pkg_type(nuget, "automapper", "17.0.0", "AutoMapper/QueryableExtensions/Impl", "StringProjectionMapper").
+pkg_type(nuget, "automapper", "17.0.0", "Microsoft/Extensions/DependencyInjection", "ServiceCollectionExtensions").
+pkg_depends(nuget, "automapper", "17.0.0", "microsoft.bcl.hashcode").
+pkg_depends(nuget, "automapper", "17.0.0", "microsoft.extensions.logging.abstractions").
+pkg_depends(nuget, "automapper", "17.0.0", "microsoft.extensions.options").
+pkg_depends(nuget, "automapper", "17.0.0", "microsoft.identitymodel.jsonwebtokens").
+pkg_depends(nuget, "automapper", "17.0.0", "system.reflection.emit").
+pkg_open_at(nuget, "automapper", "17.0.0", "Array", "GetLength", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Assign", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Block", "", 5).
+pkg_open_at(nuget, "automapper", "17.0.0", "Break", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Call", "", 19).
+pkg_open_at(nuget, "automapper", "17.0.0", "Catch", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "CheckContext", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "ClassTypeConverter", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Coalesce", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "ConcurrentDictionary", "GetOrAdd", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Condition", "", 4).
+pkg_open_at(nuget, "automapper", "17.0.0", "Constant", "", 14).
+pkg_open_at(nuget, "automapper", "17.0.0", "ConstructorInfo", "FirstParameterType", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Convert", "", 6).
+pkg_open_at(nuget, "automapper", "17.0.0", "Default", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Enum", "GetUnderlyingType", 4).
+pkg_open_at(nuget, "automapper", "17.0.0", "Enum", "ToObject", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Equal", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "Call", 5).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "Default", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "Invoke", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "IsMemberPath", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "Lambda", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "NullCheck", 4).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "Property", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "ToObject", 4).
+pkg_open_at(nuget, "automapper", "17.0.0", "Expression", "Variable", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "ExpressionBuilder", "Property", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "ExpressionResolver", "", 4).
+pkg_open_at(nuget, "automapper", "17.0.0", "ExpressionTypeConverter", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Field", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "FuncResolver", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "GetElementType", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "GetMemberPath", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "GetMemberPath", "Lambda", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "HashCode", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "IQueryable", "ProjectTo", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "IfThen", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "IfThenElse", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Internal", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Internal", "BuildExecutionPlan", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Label", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Lambda", "", 8).
+pkg_open_at(nuget, "automapper", "17.0.0", "LambdaExpression", "GetMembersChain", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "LambdaExpression", "ReplaceParameters", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "List", "TryAdd", 14).
+pkg_open_at(nuget, "automapper", "17.0.0", "Loop", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "MapRequest", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "MemberAccessLambda", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "MemberInfo", "GetMemberType", 3).
+pkg_open_at(nuget, "automapper", "17.0.0", "MemberInfo", "Lambda", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "MemberPathResolver", "", 4).
+pkg_open_at(nuget, "automapper", "17.0.0", "MethodInfo", "FirstParameterType", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "New", "", 4).
+pkg_open_at(nuget, "automapper", "17.0.0", "NotEqual", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Parameter", "", 3).
+pkg_open_at(nuget, "automapper", "17.0.0", "ParameterInfo", "GetDefaultValue", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Property", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "PropertyOrField", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "ReadOnlyCollectionBuilder", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "ReadOnlyCollectionBuilder", "ToReadOnlyCollection", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "ReferenceEqual", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "ReflectionHelper", "FindProperty", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "ReflectionHelper", "GetMemberPath", 8).
+pkg_open_at(nuget, "automapper", "17.0.0", "RuntimeHelpers", "GetHashCode", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "ServiceLocator", "", 6).
+pkg_open_at(nuget, "automapper", "17.0.0", "Stack", "ToMemberInfos", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Switch", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "SwitchCase", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "TProfile", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Task", "StartNew", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "Throw", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "ToType", "", 11).
+pkg_open_at(nuget, "automapper", "17.0.0", "TryCatch", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Type", "CheckIsDerivedFrom", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Type", "GenericParametersCount", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Type", "GetFieldOrProperty", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Type", "GetGenericInterface", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "TypeDetails", "PossibleNames", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "TypeIs", "", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "TypeMapConfigErrors", "", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "Variable", "", 3).
+pkg_open_at(nuget, "automapper", "17.0.0", "cpm", "MapFrom", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "cpm", "SetResolver", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "field", "GetValue", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "field", "SetValue", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "g", "Count", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "g", "Select", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "g.Select", "ToArray", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "genericMethod", "Close", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "lambda", "GetMember", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "m", "GetDestinationExpression", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "m", "GetMember", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "m", "GetParameters", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "m", "GetSourceMemberName", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "m", "MapFrom", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "membersToExpand", "Select", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "options", "DoNotValidate", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "p", "IsPublic", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "pm", "AddValueTransformation", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "pm", "IgnorePaths", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "pm", "MapFrom", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "possibles", "Contains", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "profileAssemblyMarkerTypes", "Select", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "property", "GetValue", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "property", "SetValue", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "statements", "Add", 1).
+pkg_open_at(nuget, "automapper", "17.0.0", "t", "GetTypeInfo", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "tm", "AsProxy", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "tm", "ConstructUsingObjectConstructor", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "tm", "ConstructUsingServiceLocator", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "tm", "ITypeConverter", 2).
+pkg_open_at(nuget, "automapper", "17.0.0", "variables", "Add", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:52", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:57", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:62", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:67", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:72", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:77", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:8", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:82", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/AutoMapAttribute.cs:87", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/IgnoreAttribute.cs:10", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/IgnoreAttribute.cs:14", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/MapAtRuntimeAttribute.cs:11", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/MapAtRuntimeAttribute.cs:15", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/MappingOrderAttribute.cs:10", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/MappingOrderAttribute.cs:16", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/NullSubstituteAttribute.cs:10", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/NullSubstituteAttribute.cs:19", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/SourceMemberAttribute.cs:10", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/SourceMemberAttribute.cs:17", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/SourceMemberAttribute.cs:21", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/UseExistingValueAttribute.cs:10", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/UseExistingValueAttribute.cs:14", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/ValueConverterAttribute.cs:11", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/ValueConverterAttribute.cs:20", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/ValueConverterAttribute.cs:24", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/ValueConverterAttribute.cs:28", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/ValueResolverAttribute.cs:11", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/ValueResolverAttribute.cs:20", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/ValueResolverAttribute.cs:24", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Annotations/ValueResolverAttribute.cs:28", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/ConfigurationValidator.cs:10", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/ConfigurationValidator.cs:29", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:167", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:23", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:27", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:34", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:58", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:77", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfiguration.cs:103", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfiguration.cs:198", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfiguration.cs:204", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfiguration.cs:74", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfiguration.cs:96", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfigurationExpression.cs:98", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MappingExpression.cs:132", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MappingExpression.cs:9", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:259", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Profile.cs:184", 2).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Profile.cs:57", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:365", 2).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:47", 3).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:62", 3).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ConstructorMap.cs:102", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ConstructorMap.cs:58", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ConstructorMap.cs:91", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:101", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:102", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:107", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:113", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:116", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:122", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:125", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:134", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:140", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:145", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:221", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:234", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:238", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:255", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:279", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:293", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:297", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:371", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:373", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:375", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:403", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:451", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:455", 4).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:463", 2).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:468", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:477", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:67", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:69", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:71", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:73", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:75", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:85", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:94", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ObjectFactory.cs:15", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ObjectFactory.cs:9", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ProxyGenerator.cs:115", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ProxyGenerator.cs:117", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:43", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:590", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:593", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:619", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:634", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:635", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:641", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:695", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:74", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:747", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:773", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:797", 2).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:815", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Features.cs:59", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Features.cs:86", 2).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/MemberPath.cs:21", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/MemberPath.cs:37", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/PrimitiveHelper.cs:41", 2).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/PrimitiveHelper.cs:42", 2).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/PrimitiveHelper.cs:44", 2).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:10", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:15", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:56", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:64", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:70", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:77", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeDetails.cs:18", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeExtensions.cs:81", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypePair.cs:32", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypePair.cs:7", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mapper.cs:145", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mapper.cs:176", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/CollectionMapper.cs:19", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/CollectionMapper.cs:23", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/EnumToEnumMapper.cs:15", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/FromDynamicMapper.cs:35", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/KeyValueMapper.cs:14", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/KeyValueMapper.cs:15", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/KeyValueMapper.cs:16", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/NullableDestinationMapper.cs:5", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/NullableDestinationMapper.cs:7", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/NullableSourceMapper.cs:5", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/NullableSourceMapper.cs:7", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/StringToEnumMapper.cs:17", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/StringToEnumMapper.cs:60", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/StringToEnumMapper.cs:62", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/StringToEnumMapper.cs:66", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/ToDynamicMapper.cs:39", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/MemberMap.cs:51", 4).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:114", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:153", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:168", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:228", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:280", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:296", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:39", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:42", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:46", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:47", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:48", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/Extensions.cs:24", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/Extensions.cs:47", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/Extensions.cs:75", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/Extensions.cs:81", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:35", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:366", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:40", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:466", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionMappers/EnumProjectionMapper.cs:8", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionMappers/EnumerableProjectionMapper.cs:10", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionMappers/EnumerableProjectionMapper.cs:20", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionMappers/EnumerableProjectionMapper.cs:25", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionMappers/EnumerableProjectionMapper.cs:37", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionMappers/NullableSourceProjectionMapper.cs:8", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ServiceCollectionExtensions.cs:29", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ServiceCollectionExtensions.cs:32", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ServiceCollectionExtensions.cs:38", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ServiceCollectionExtensions.cs:44", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/ServiceCollectionExtensions.cs:51", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:132", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:136", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:154", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:157", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:162", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:165", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:167", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:169", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:212", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:265", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:308", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:35", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:41", 1).
+pkg_unplaced_at(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:48", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/ConfigurationValidator.cs:ConfigurationValidator.AssertConfigurationIsValid", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/ConfigurationValidator.cs:ConfigurationValidator.AssertConfigurationIsValid.DryRunTypeMap", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:DefaultNameSplitMember.IsMatch.Found", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:MemberConfiguration.GetSourceMember", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:MemberConfiguration.IsMatch", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:MemberConfiguration.Merge", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Conventions.cs:ReplaceName.PossibleNames", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfiguration.cs:MapperConfiguration.GetExecutionPlan", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfiguration.cs:MapperConfiguration.MapperConfiguration.Seal", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfigurationExpression.cs:MapperConfigurationExpression.AddMaps", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfigurationExpression.cs:MapperConfigurationExpression.AddMapsCore", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MapperConfigurationExpression.cs:MapperConfigurationExpression.AddProfile", 3).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MappingExpression.cs:MappingExpression.ForMember", 3).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MappingExpression.cs:MappingExpression.IgnoreDestinationMember", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MappingExpression.cs:MappingExpression.IncludeMembers", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.ConvertUsingCore", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.CreateConditionExpression", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.CreatePreConditionExpression", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.GetDestinationExpression", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.Ignore", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.MapFrom", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.MapFromCore", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.MapFromExpression", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/MemberConfigurationExpression.cs:MemberConfigurationExpression.MapFromFunc", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/PathConfigurationExpression.cs:PathConfigurationExpression.Create", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/PathConfigurationExpression.cs:PathConfigurationExpression.MapFromUntyped", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/Profile.cs:Profile.Profile", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:MappingExpressionBase.AfterMap", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:MappingExpressionBase.AfterMapCore", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:MappingExpressionBase.BeforeMap", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:MappingExpressionBase.BeforeMapCore", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:MappingExpressionBase.ConvertUsing", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:MappingExpressionBase.ConvertUsingCore", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:MappingExpressionBase.PropertiesWithAnInaccessibleSetter", 4).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.AddCtorParamConfigurations", 3).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.AddSourceMembersConfigurations", 3).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.ConfigureReverseMap", 3).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.ForSourceMemberCore", 4).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.IncludeBaseCore", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.IncludeCore", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.MapDestinationCtorToSource", 3).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.MapToSourceMembers", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Configuration/TypeMapConfiguration.cs:TypeMapConfiguration.ReverseMapCore", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.Call", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.ContextMap", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.ForEach.ForEachArrayItem", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.ForEach.Using", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.GetChain", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.IfNullElse", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.NullCheck.NullCheck", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.NullCheckSource.ClearDestinationCollection", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.NullCheckSource.DefaultDestination", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.Property", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ExpressionBuilder.ToType", 5).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ExpressionBuilder.cs:ReplaceVisitorBase.Replace", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ObjectFactory.cs:ObjectFactory.CallConstructor", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ObjectFactory.cs:ObjectFactory.CreateInstance", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ObjectFactory.cs:ObjectFactory.CreateInterfaceExpression", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ObjectFactory.cs:ObjectFactory.InvalidType", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/ProxyGenerator.cs:ProxyGenerator.GetProxyType", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:TypeMapPlanBuilder.CheckForCycles", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:TypeMapPlanBuilder.CreateAssignmentFunc", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:TypeMapPlanBuilder.CreateDestinationFunc", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:TypeMapPlanBuilder.CreateMapperFunc", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Execution/TypeMapPlanBuilder.cs:TypeMapPlanBuilder.IncludeMembers", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/PrimitiveHelper.cs:PrimitiveHelper.IsCollection", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/PrimitiveHelper.cs:PrimitiveHelper.IsEnumToUnderlyingType", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/PrimitiveHelper.cs:PrimitiveHelper.IsUnderlyingTypeToEnum", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:ReflectionHelper.GetEnumerableElementType", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:ReflectionHelper.GetIncludedTypeMaps", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:ReflectionHelper.GetMemberPath", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/ReflectionHelper.cs:ReflectionHelper.GetMemberValue", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeDetails.cs:TypeDetails.GetMember.SetNameToMember", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeExtensions.cs:TypeExtensions.GetBaseField", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeExtensions.cs:TypeExtensions.GetBaseMethod", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeExtensions.cs:TypeExtensions.GetBaseProperty", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeExtensions.cs:TypeExtensions.GetGenericInterface", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeExtensions.cs:TypeExtensions.GetIEnumerableType", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeExtensions.cs:TypeExtensions.GetInheritedField", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Internal/TypeExtensions.cs:TypeExtensions.GetInheritedProperty", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mapper.cs:Mapper.Map", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mapper.cs:Mapper.MapCore", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mapper.cs:Mapper.MapWithOptions", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mapper.cs:Mapper.Mapper", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/CollectionMapper.cs:CollectionMapper.ArrayMapper.MapToArray", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/CollectionMapper.cs:CollectionMapper.CreateNameValueCollection", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/CollectionMapper.cs:CollectionMapper.MapExpression.MapCollectionCore", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/CollectionMapper.cs:CollectionMapper.MapExpression.MapReadOnlyCollection", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/Mappers/StringToEnumMapper.cs:StringToEnumMapper.CheckEnumMember", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/MemberMap.cs:MemberMap.ApplyInheritedMap", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/MemberMap.cs:MemberMap.ChainSourceMembers", 5).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:IncludedMember.Chain", 3).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:ProfileMap.BuildTypeMap", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:ProfileMap.Configure", 2).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:ProfileMap.CreateTypeDetails", 3).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/ProfileMap.cs:ProfileMap.MapDestinationPropertyToSource", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/PropertyMap.cs:PropertyMap.ApplyInheritedPropertyMap", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/Extensions.cs:Extensions.ProjectTo", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/Extensions.cs:Extensions.ToCore", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:LetPropertyMaps.GetCurrentPath", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:LetPropertyMaps.New", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:ProjectionBuilder.CreateProjection", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:ProjectionBuilder.PolymorphicMaps", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/QueryableExtensions/ProjectionBuilder.cs:ProjectionRequest.InnerRequest", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/ResolutionContext.cs:ResolutionContext.Map", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/ServiceCollectionExtensions.cs:ServiceCollectionExtensions.AddAutoMapperClasses", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.CheckRecord", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.CloseGenerics", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.CreateMapperLambda", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.MakeGenericType", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.TypeMapDetails.AddAfterMapAction", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.TypeMapDetails.AddBeforeMapAction", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.TypeMapDetails.AddInheritedMap", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.TypeMapDetails.AddMemberMap", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.TypeMapDetails.IncludeBaseTypes", 1).
+pkg_via(nuget, "automapper", "17.0.0", "src/AutoMapper/TypeMap.cs:TypeMap.TypeMapDetails.IncludeDerivedTypes", 1).

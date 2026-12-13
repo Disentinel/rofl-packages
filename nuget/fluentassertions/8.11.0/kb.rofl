@@ -1,0 +1,1059 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read fluentassertions 8.11.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "fluentassertions", "8.11.0", "https://github.com/fluentassertions/fluentassertions 9ed9dc02c47e6ad6bb0b00401fe8ab21b6fd60eb nuspec Src/FluentAssertions/FluentAssertions.csproj", 1941, 490, 20261213).
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AggregateExceptionExtractor").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AndConstraint").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AndWhichConstraint").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AssertionConfiguration").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AssertionEngine").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AssertionExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AsyncAssertionsExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AtLeast").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "AtMost").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "CallerIdentifier").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "CustomAssertionAttribute").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "CustomAssertionsAssemblyAttribute").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "EnumAssertionsExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "Exactly").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "ExceptionAssertionsExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "FluentActions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "JsonAssertionExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "LessThan").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "License").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "MoreThan").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "NumericAssertionsExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "ObjectAssertionsExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "OccurrenceConstraint").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "SpanAssertionsExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "TypeEnumerableExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "TypeExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "Value").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "XmlAssertionExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Collections", "GenericCollectionAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Collections", "GenericDictionaryAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Collections", "SpanAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Collections", "StringCollectionAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Collections", "SubsequentOrderingAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Collections", "WhoseValueConstraint").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Common", "DateTimeExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Configuration", "GlobalConfiguration").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Configuration", "GlobalEquivalencyOptions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Configuration", "GlobalFormattingOptions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "Comparands").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "ConversionSelector").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "EquivalencyOptions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "EquivalencyPlan").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "EquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "EquivalencyValidationContext").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "MemberFactory").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "MemberSelectionContext").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "NestedExclusionOptionBuilder").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "OrderingRuleCollection").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "Pathway").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "SelfReferenceEquivalencyOptions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency", "SubjectInfoExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Inlining", "InlineEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "AssertionRuleEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "AutoConversionStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "DateAndTimeEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "DictionaryEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "EnumEqualityStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "EnumerableEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "EqualityComparerEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "GenericDictionaryEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "GenericEnumerableEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "JsonConversionStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "ReferenceEqualityEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "RunAllUserStepsEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "SimpleEqualityEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "StringEqualityEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "StructuralEqualityEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "TypeEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "ValueTypeEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "XAttributeEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "XDocumentEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Steps", "XElementEquivalencyStep").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Tracing", "StringBuilderTraceWriter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Equivalency/Tracing", "Tracer").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Events", "EventAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Events", "EventMetadata").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Events", "EventMonitorOptions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Events", "OccurredEvent").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Execution", "AssertionChain").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Execution", "AssertionFailedException").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Execution", "AssertionScope").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Execution", "Continuation").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Execution", "ContinuationOfGiven").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Execution", "FailReason").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Execution", "GivenSelector").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Execution", "Reason").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Extensibility", "AssertionEngineInitializerAttribute").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Extensions", "FluentDateTimeExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Extensions", "FluentTimeSpanExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Extensions", "OccurrenceConstraintExtensions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "AggregateExceptionValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "AttributeBasedFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "ByteValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "DateOnlyValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "DateTimeOffsetValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "DecimalValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "DefaultValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "DictionaryValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "DoubleValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "EnumValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "EnumerableValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "ExceptionValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "ExpressionValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "FormattedObjectGraph").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "Formatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "FormattingContext").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "FormattingOptions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "GuidValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "Int16ValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "Int32ValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "Int64ValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "JsonNodeFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "MaxLinesExceededException").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "MethodInfoFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "MultidimensionalArrayFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "NullValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "PredicateLambdaExpressionValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "PropertyInfoFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "SByteValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "SingleValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "StringValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "TaskFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "TimeOnlyValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "TimeSpanValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "UInt16ValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "UInt32ValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "UInt64ValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "ValueFormatterAttribute").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "XAttributeValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "XDocumentValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "XElementValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Formatting", "XmlReaderValueFormatter").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Numeric", "ComparableTypeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Numeric", "NullableNumericAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Numeric", "NumericAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Numeric", "NumericAssertionsBase").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "BooleanAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "DateOnlyAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "DateTimeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "DateTimeOffsetAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "DateTimeOffsetRangeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "DateTimeRangeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "EnumAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "GuidAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableBooleanAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableDateOnlyAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableDateTimeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableDateTimeOffsetAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableEnumAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableGuidAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableSimpleTimeSpanAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableTimeOnlyAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "NullableValueTypeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "ObjectAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "ReferenceTypeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "SimpleTimeSpanAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "StringAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "TimeOnlyAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "ValueTypeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Primitives", "ValueTypeAssertionsBase").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "ActionAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "AsyncFunctionAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "DelegateAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "DelegateAssertionsBase").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "ExceptionAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "ExecutionTime").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "ExecutionTimeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "FunctionAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "GenericAsyncFunctionAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "JsonNodeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "MemberExecutionTime").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "NonGenericAsyncFunctionAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "TaskCompletionSourceAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Specialized", "TaskCompletionSourceAssertionsBase").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Streams", "BufferedStreamAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Streams", "StreamAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "AllTypes").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "AssemblyAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "ConstructorInfoAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "MemberInfoAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "MethodBaseAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "MethodInfoAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "MethodInfoSelector").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "MethodInfoSelectorAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "PropertyInfoAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "PropertyInfoSelector").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "PropertyInfoSelectorAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "TypeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "TypeSelector").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Types", "TypeSelectorAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Xml", "XAttributeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Xml", "XDocumentAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Xml", "XElementAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Xml", "XmlElementAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Xml", "XmlNodeAssertions").
+pkg_type(nuget, "fluentassertions", "8.11.0", "FluentAssertions/Xml", "XmlNodeFormatter").
+pkg_depends(nuget, "fluentassertions", "8.11.0", "system.threading.tasks.extensions").
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "@event", "IsAffectingPropertyName", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Array", "GetLowerBound", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Convert", "ToDecimal", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "DataItem", "", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Enum", "IsDefined", 4).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Exception", "Should", 6).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Expression", "Compile", 78).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Expression", "ToString", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "FluentAssertions", "DetermineCallerIdentities", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "ICollection", "ConvertOrCastToSet", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "IEqualityComparer", "ToString", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "List", "JoinUsingWritingStyle", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "ReferenceEquals", "", 93).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Regex", "", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Regex", "ToString", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "TEqualityComparer", "", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "TStep", "", 3).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Task", "GetType", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "Type", "Should", 69).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "XAttribute", "ToString", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "XName", "ToString", 11).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "XNode", "DeepEquals", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "XmlNodeReader", "", 4).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "XmlReader", "Read", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "XmlReader", "ReadOuterXml", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "a", "", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "actualItems", "SequenceEqual", 4).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "argProviders", "Select", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "argProviders.Select", "ToArray", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "args", "Select", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "args.Select", "ToArray", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "byte", "ToString", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain", "BecauseOf", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain", "FailWith", 7).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain", "FailWithPreFormatted", 43).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain", "ForCondition", 138).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain", "Given", 81).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain.BecauseOf", "ForCondition", 3).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain.BecauseOf", "Given", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain.ForCondition", "BecauseOf", 3).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain.ForCondition", "FailWith", 135).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "chain.Given", "ForCondition", 81).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "collection", "Any", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "dateTime", "ToDateTimeOffset", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "e", "ToString", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "elements", "Any", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "equivalencyAssertion", "Execute", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "expected", "AsEnumerable", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "g", "Count", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "iType", "GetGenericTypeDefinition", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "ied", "GetGenericArguments", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "ied.GetGenericArguments", "Single", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "items", "ConvertOrCastToCollection", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "json", "TryGetValue", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "line", "ToString", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "message", "Should", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "message.Should", "MatchEquivalentOf", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "message.Should", "NotMatchEquivalentOf", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "method", "IsAsync", 4).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "method", "IsNonVirtual", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "mismatchingItems", "Any", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "obj", "TryGetPropertyValue", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "object", "GetType", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "object", "Should", 3).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "options", "Any", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "p", "Predicate", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "pi", "GetCSharpAccessModifier", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "r", "Evaluate", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "rule", "UseStrictTyping", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "sharedItems", "Any", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "string", "Should", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "stringValue", "EndsWith", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject", "All", 15).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject", "Any", 30).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject", "CompareTo", 15).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject", "ConvertOrCastToCollection", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject", "Count", 35).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject", "GetValueOrDefault", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject", "Intersect", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject", "Select", 20).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "subject.ConvertOrCastToCollection", "Where", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "t", "GetMethods", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "t", "GetProperties", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "t", "IsCSharpAbstract", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "t", "IsCSharpStatic", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "t", "IsUnderNamespace", 4).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "t.GetMethods", "Where", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "type", "GetGenericArguments", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "type", "GetGenericTypeDefinition", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "type", "IsCSharpSealed", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "type", "IsDecoratedWith", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "type", "IsDecoratedWithOrInherit", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "type", "IsSubclassOf", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "type.GetGenericArguments", "Single", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "uint", "ToString", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "ulong", "ToString", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "ushort", "ToString", 1).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "value", "CompareTo", 15).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "value", "IsNumeric", 2).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "value", "TryGetValue", 5).
+pkg_open_at(nuget, "fluentassertions", "8.11.0", "x", "IndentLines", 38).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/AggregateExceptionExtractor.cs:16", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/AsyncAssertionsExtensions.cs:34", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/AsyncAssertionsExtensions.cs:57", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:73", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:75", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:89", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1043", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1051", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1122", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:118", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1191", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1241", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1245", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1287", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1291", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1320", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1382", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1481", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1492", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1504", 4).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1553", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1695", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1723", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1751", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1779", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1822", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1856", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1868", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1893", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1905", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1931", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:199", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:1997", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:231", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2361", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:238", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2397", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2432", 4).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2471", 4).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2613", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2624", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:263", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2725", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2797", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2860", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:289", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2894", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:293", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2944", 4).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2952", 4).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:2996", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:3111", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:3150", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:3201", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:3253", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:3329", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:3533", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:363", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:367", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:651", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:786", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:842", 4).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:86", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:899", 4).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:93", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:147", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:223", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:226", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:709", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:788", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:863", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:93", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:942", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:139", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:142", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:211", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:62", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:74", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CustomAssertionAttribute.cs:13", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CustomAssertionsAssemblyAttribute.cs:12", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyOptions.cs:123", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyOptions.cs:124", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyOptions.cs:168", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyOptions.cs:169", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyOptions.cs:76", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyOptions.cs:88", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyPlan.cs:16", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyStep.cs:19", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyValidationContext.cs:50", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyValidationContext.cs:60", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyValidationContext.cs:84", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Inlining/InlineEquivalencyStep.cs:26", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/AssertionRuleEquivalencyStep.cs:45", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/DateAndTimeEquivalencyStep.cs:24", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/DateAndTimeEquivalencyStep.cs:28", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumEqualityStep.cs:23", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumEqualityStep.cs:25", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumEqualityStep.cs:26", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumerableEquivalencyStep.cs:21", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EqualityComparerEquivalencyStep.cs:35", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericDictionaryEquivalencyStep.cs:43", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericEnumerableEquivalencyStep.cs:38", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericEnumerableEquivalencyStep.cs:40", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericEnumerableEquivalencyStep.cs:66", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/RunAllUserStepsEquivalencyStep.cs:17", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/SimpleEqualityEquivalencyStep.cs:14", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/SimpleEqualityEquivalencyStep.cs:18", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StringEqualityEquivalencyStep.cs:20", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StringEqualityEquivalencyStep.cs:34", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StringEqualityEquivalencyStep.cs:35", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StructuralEqualityEquivalencyStep.cs:20", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StructuralEqualityEquivalencyStep.cs:24", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StructuralEqualityEquivalencyStep.cs:32", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/TypeEquivalencyStep.cs:55", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/ValueTypeEquivalencyStep.cs:21", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Tracing/Tracer.cs:28", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Tracing/Tracer.cs:42", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Tracing/Tracer.cs:48", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:106", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:108", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:119", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:120", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:126", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:151", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:153", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:48", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Events/EventAssertions.cs:75", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ExceptionAssertionsExtensions.cs:106", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ExceptionAssertionsExtensions.cs:128", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ExceptionAssertionsExtensions.cs:151", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ExceptionAssertionsExtensions.cs:173", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ExceptionAssertionsExtensions.cs:223", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ExceptionAssertionsExtensions.cs:36", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ExceptionAssertionsExtensions.cs:60", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ExceptionAssertionsExtensions.cs:83", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:155", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:237", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:333", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:342", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:350", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionScope.cs:164", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionScope.cs:205", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionScope.cs:222", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionScope.cs:240", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelector.cs:59", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelectorExtensions.cs:71", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelectorExtensions.cs:73", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelectorExtensions.cs:75", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelectorExtensions.cs:76", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Extensions/FluentDateTimeExtensions.cs:248", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Extensions/FluentDateTimeExtensions.cs:256", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Extensions/FluentDateTimeExtensions.cs:280", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Extensions/FluentDateTimeExtensions.cs:288", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Extensions/FluentTimeSpanExtensions.cs:105", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Extensions/FluentTimeSpanExtensions.cs:113", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/EnumerableValueFormatter.cs:32", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/EnumerableValueFormatter.cs:53", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/ValueFormatterAttribute.cs:10", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/JsonAssertionExtensions.cs:37", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/ComparableTypeAssertions.cs:114", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/ComparableTypeAssertions.cs:117", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NullableNumericAssertions.cs:132", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NumericAssertionsBase.cs:391", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NumericAssertionsBase.cs:395", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NumericAssertionsBase.cs:399", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NumericAssertionsBase.cs:430", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NumericAssertionsBase.cs:456", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:1100", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:1186", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:1233", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:1317", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:1365", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:1497", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:775", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:822", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:960", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:248", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:252", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:362", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:365", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:90", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:93", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/BooleanAssertions.cs:150", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:312", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:364", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:390", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:416", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:442", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:471", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:490", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:176", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:181", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:411", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:463", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:489", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:515", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:541", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:567", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:593", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:619", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:645", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:671", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:697", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:723", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:749", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:844", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:873", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:902", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:921", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:966", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:994", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:1029", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:1058", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:107", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:1087", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:1106", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:181", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:217", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:244", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:306", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:311", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:541", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:567", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:593", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:619", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:645", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:671", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:697", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:71", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:723", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:749", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:776", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:802", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:829", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:855", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:882", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:908", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:934", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:110", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:154", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:179", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:347", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:369", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:395", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:64", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableValueTypeAssertions.cs:117", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ObjectAssertions.cs:149", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ObjectAssertions.cs:201", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ObjectAssertions.cs:292", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ObjectAssertions.cs:294", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:170", 33).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:174", 33).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:178", 33).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:231", 33).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:235", 33).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:239", 33).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:273", 32).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:310", 32).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:311", 32).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:319", 32).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:370", 32).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:371", 32).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:377", 32).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:421", 32).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:451", 28).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1028", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1066", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1127", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1188", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1223", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1261", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1329", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1425", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:153", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1639", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1666", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1754", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:1795", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:228", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:479", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:604", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:932", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:993", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:167", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:171", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:212", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:216", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:398", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:450", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:476", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:502", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:528", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:554", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:581", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:610", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:629", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ValueTypeAssertionsBase.cs:154", 2).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/ActionAssertions.cs:107", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/ActionAssertions.cs:96", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/AsyncFunctionAssertions.cs:106", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/DelegateAssertions.cs:144", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/ExceptionAssertions.cs:189", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/ExceptionAssertions.cs:229", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:105", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:147", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:211", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:232", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:233", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:256", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:277", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:278", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:322", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:366", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:434", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:436", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/MemberExecutionTime.cs:19", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/TypeEnumerableExtensions.cs:19", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/TypeEnumerableExtensions.cs:28", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/TypeEnumerableExtensions.cs:37", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/TypeEnumerableExtensions.cs:46", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/TypeEnumerableExtensions.cs:70", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/TypeEnumerableExtensions.cs:78", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/AssemblyAssertions.cs:168", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/AssemblyAssertions.cs:200", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/AssemblyAssertions.cs:205", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/AssemblyAssertions.cs:56", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/AssemblyAssertions.cs:95", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MemberInfoAssertions.cs:141", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MemberInfoAssertions.cs:97", 5).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodBaseAssertions.cs:107", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodBaseAssertions.cs:54", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodBaseAssertions.cs:63", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodBaseAssertions.cs:98", 3).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoAssertions.cs:100", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoAssertions.cs:128", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoAssertions.cs:44", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoAssertions.cs:72", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelector.cs:105", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelector.cs:115", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelector.cs:125", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelector.cs:135", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:113", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:141", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:157", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:187", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:219", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:247", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:263", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:293", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:43", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:49", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:75", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:81", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelector.cs:139", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelector.cs:149", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelector.cs:159", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelector.cs:169", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1027", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:107", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1094", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1165", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1238", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1311", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1356", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1403", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1448", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1491", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1549", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:155", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1610", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1649", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1712", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1773", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1836", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:1897", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:248", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:283", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:309", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:344", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:372", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:403", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:428", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:460", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:547", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:593", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:598", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:644", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:649", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:703", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:736", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:769", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:802", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:835", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:868", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:908", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:977", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:106", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:119", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:132", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:93", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelectorAssertions.cs:122", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelectorAssertions.cs:188", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelectorAssertions.cs:255", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelectorAssertions.cs:55", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:118", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:119", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:276", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:393", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:456", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:528", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:93", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:94", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:122", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:123", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:206", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:213", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:264", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:270", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:333", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:341", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:399", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:406", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:461", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:467", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:474", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:671", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:677", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:746", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:96", 1).
+pkg_unplaced_at(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:97", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/AggregateExceptionExtractor.cs:AggregateExceptionExtractor.GetExtractedExceptions", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/AndWhichConstraint.cs:AndWhichConstraint.AndWhichConstraint", 134).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/AndWhichConstraint.cs:AndWhichConstraint.Single", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/AssertionEngine.cs:AssertionEngine.EnsureInitialized", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.DetermineCallerIdentities", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.DetermineCallerIdentity", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.ExtractCallersFrom", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.GetFrames", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.IsCurrentAssembly", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.IsCustomAssertion", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.IsDotNet", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.IsDynamic", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/CallerIdentifier.cs:CallerIdentifier.OverrideStackSearchUsingCurrentScope", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.AllBeEquivalentTo", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.AssertCollectionEndsWith", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.AssertCollectionStartsWith", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.AssertContainment", 14).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.AssertSubjectEquality", 7).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.AssertSubsetOf", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.BeEquivalentTo", 13).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.BeInAscendingOrder", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.BeInDescendingOrder", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.BeInOrder", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.BeOrderedBy", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.CollectFailuresFromInspectors", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.ConsecutiveItemCount", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.ContainEquivalentOf", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.ContainInConsecutiveOrder", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.ContainInOrder", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.EndWith", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.Equal", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.GetType", 20).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.HasPredecessor", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.HasSuccessor", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.IndexOf", 20).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotBeEquivalentTo", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotBeInAscendingOrder", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotBeInDescendingOrder", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotBeInOrder", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotBeOrderedBy", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotContainEquivalentOf", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotContainInConsecutiveOrder", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotContainInOrder", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotContainItemsAssignableTo", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.NotEqual", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.PredecessorOf", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.Satisfy", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.SatisfyRespectively", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.StartWith", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericCollectionAssertions.cs:GenericCollectionAssertions.SuccessorOf", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.BeEquivalentTo", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.Contain", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.ContainKeys", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.ContainValues", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.ContainsKey", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.GetKeys", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.GetValue", 4).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.GetValues", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.NotContain", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.NotContainKeys", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.NotContainValues", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/GenericDictionaryAssertions.cs:GenericDictionaryAssertions.TryGetValue", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:StringCollectionAssertions.AllBe", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:StringCollectionAssertions.AllThatMatch", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:StringCollectionAssertions.BeEquivalentTo", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/StringCollectionAssertions.cs:StringCollectionAssertions.NotContainsMatch", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/SubsequentOrderingAssertions.cs:SubsequentOrderingAssertions.ThenBeInAscendingOrder", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/SubsequentOrderingAssertions.cs:SubsequentOrderingAssertions.ThenBeInDescendingOrder", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Collections/SubsequentOrderingAssertions.cs:SubsequentOrderingAssertions.ThenBeOrderedBy", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Common/ExpressionExtensions.cs:ExpressionExtensions.GetMemberPath", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Common/ExpressionExtensions.cs:ExpressionExtensions.GetMemberPaths", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Common/Guard.cs:Guard.ThrowIfArgumentIsOutOfRange", 10).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Common/StringExtensions.cs:StringExtensions.EscapePlaceholders", 7).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/ConversionSelector.cs:ConversionSelector.Exclude", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/ConversionSelector.cs:ConversionSelector.Include", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/ConversionSelector.cs:ConversionSelector.RequiresConversion", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EqualityStrategyProvider.cs:EqualityStrategyProvider.AddReferenceType", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EqualityStrategyProvider.cs:EqualityStrategyProvider.AddValueType", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyOptions.cs:EquivalencyOptions.WithMapping", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyPlan.cs:EquivalencyPlan.InsertBefore", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/EquivalencyValidator.cs:EquivalencyValidator.AssertEquality", 18).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Execution/ObjectReference.cs:ObjectReference.ObjectReference", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/SelfReferenceEquivalencyOptions.cs:SelfReferenceEquivalencyOptions.ComparingByMembers", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/SelfReferenceEquivalencyOptions.cs:SelfReferenceEquivalencyOptions.ComparingByValue", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/SelfReferenceEquivalencyOptions.cs:SelfReferenceEquivalencyOptions.Using", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/AssertionRuleEquivalencyStep.cs:AssertionRuleEquivalencyStep.ExecuteAssertion", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/AutoConversionStep.cs:AutoConversionStep.Handle", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/AutoConversionStep.cs:AutoConversionStep.TryChangeType", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/DictionaryInterfaceInfo.cs:DictionaryInterfaceInfo.FindFrom", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumEqualityStep.cs:EnumEqualityStep.ExtractDecimal", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumEqualityStep.cs:EnumEqualityStep.GetDisplayNameForEnumComparison", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumEqualityStep.cs:EnumEqualityStep.HandleByName", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumEqualityStep.cs:EnumEqualityStep.HandleByValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumerableEquivalencyStep.cs:EnumerableEquivalencyStep.AssertSubjectIsCollection", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumerableEquivalencyStep.cs:EnumerableEquivalencyStep.ToArray", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/EnumerableEquivalencyValidator.cs:EnumerableEquivalencyValidator.Execute", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericDictionaryEquivalencyStep.cs:GenericDictionaryEquivalencyStep.AssertDictionaryEquivalence", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericDictionaryEquivalencyStep.cs:GenericDictionaryEquivalencyStep.EnsureSubjectIsOfTheExpectedDictionaryType", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericDictionaryEquivalencyStep.cs:GenericDictionaryEquivalencyStep.IsNonGenericDictionary", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericDictionaryEquivalencyStep.cs:GenericDictionaryEquivalencyStep.IsNotNull", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericEnumerableEquivalencyStep.cs:GenericEnumerableEquivalencyStep.AssertSubjectIsCollection", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericEnumerableEquivalencyStep.cs:GenericEnumerableEquivalencyStep.GetIEnumerableInterfaces", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericEnumerableEquivalencyStep.cs:GenericEnumerableEquivalencyStep.GetTypeOfEnumeration", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/GenericEnumerableEquivalencyStep.cs:GenericEnumerableEquivalencyStep.IsGenericCollection", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StringEqualityEquivalencyStep.cs:StringEqualityEquivalencyStep.CreateOptions", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StringEqualityEquivalencyStep.cs:StringEqualityEquivalencyStep.ValidateAgainstNulls", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StringEqualityEquivalencyStep.cs:StringEqualityEquivalencyStep.ValidateSubjectIsString", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StructuralEqualityEquivalencyStep.cs:StructuralEqualityEquivalencyStep.AssertMemberEquality", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/StructuralEqualityEquivalencyStep.cs:StructuralEqualityEquivalencyStep.GetMembersFromExpectation", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/ValueTypeEquivalencyStep.cs:ValueTypeEquivalencyStep.ApplyValueSemantics", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Steps/ValueTypeEquivalencyStep.cs:ValueTypeEquivalencyStep.ReportConflictIfAny", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Tracing/StringBuilderTraceWriter.cs:StringBuilderTraceWriter.WriteLine", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Equivalency/Tracing/Tracer.cs:Tracer.WriteLine", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:AssertionChain.AddReportable", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:AssertionChain.FailWith", 892).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:AssertionChain.ForConstraint", 4).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:AssertionChain.GetOrCreate", 16).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:AssertionChain.WithExpectation", 253).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionChain.cs:AssertionChain.WithReportable", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionScope.cs:AssertionScope.AssertionScope", 52).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/AssertionScope.cs:AssertionScope.Discard", 52).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/ContextDataDictionary.cs:ContextDataDictionary.Add", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/FailureMessageFormatter.cs:FailureMessageFormatter.Format", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/FailureMessageFormatter.cs:FailureMessageFormatter.WithReason", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelector.cs:GivenSelector.FailWith", 29).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelectorExtensions.cs:GivenSelectorExtensions.AssertCollectionHasEnoughItems", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelectorExtensions.cs:GivenSelectorExtensions.AssertCollectionHasNotTooManyItems", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/GivenSelectorExtensions.cs:GivenSelectorExtensions.AssertEitherCollectionIsNotEmpty", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/SubjectIdentificationBuilder.cs:SubjectIdentificationBuilder.UsePostfix", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Execution/SubjectIdentificationBuilder.cs:SubjectIdentificationBuilder.UsePrefix", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Extensions/FluentTimeSpanExtensions.cs:FluentTimeSpanExtensions.Microseconds", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/Anchor.cs:Anchor.AddLineOrFragment", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/Anchor.cs:Anchor.InsertLineOrFragment", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/AttributeBasedFormatter.cs:AttributeBasedFormatter.GetFormatter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/DefaultValueFormatter.cs:DefaultValueFormatter.HasCompilerGeneratedToStringImplementation", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/DefaultValueFormatter.cs:DefaultValueFormatter.WriteTypeAndMemberValues", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/DictionaryValueFormatter.cs:DictionaryValueFormatter.AddLineOrFragment", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/DoubleValueFormatter.cs:DoubleValueFormatter.Format", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/FormattedObjectGraph.cs:FormattedObjectGraph.AddFragment", 36).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/FormattedObjectGraph.cs:FormattedObjectGraph.AddFragmentOnNewLine", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/FormattedObjectGraph.cs:FormattedObjectGraph.AddLine", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/FormattedObjectGraph.cs:FormattedObjectGraph.AddLineOrFragment", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/FormattedObjectGraph.cs:FormattedObjectGraph.FlushCurrentLine", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/FormattedObjectGraph.cs:FormattedObjectGraph.GetCurrentLine", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/FormattedObjectGraph.cs:FormattedObjectGraph.ToString", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/Formatter.cs:Formatter.Format", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/Formatter.cs:Formatter.FormatChild", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/Formatter.cs:Formatter.ToString", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/Line.cs:Line.Append", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/MultidimensionalArrayFormatter.cs:MultidimensionalArrayFormatter.IsFirstIteration", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/MultidimensionalArrayFormatter.cs:MultidimensionalArrayFormatter.IsLastIteration", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/PredicateLambdaExpressionValueFormatter.cs:PredicateLambdaExpressionValueFormatter.ReduceConstantSubExpressions", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/TimeSpanValueFormatter.cs:TimeSpanValueFormatter.GetNonZeroFragments", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/XElementValueFormatter.cs:XElementValueFormatter.FormatElementWithChildren", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Formatting/XElementValueFormatter.cs:XElementValueFormatter.FormatElementWithoutChildren", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/ComparableTypeAssertions.cs:ComparableTypeAssertions.BeEquivalentTo", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/ComparableTypeAssertions.cs:ComparableTypeAssertions.BeOneOf", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NullableNumericAssertions.cs:NullableNumericAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NullableNumericAssertions.cs:NullableNumericAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Numeric/NumericAssertionsBase.cs:NumericAssertionsBase.BeOneOf", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:NumericAssertionsExtensions.BeApproximately", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:NumericAssertionsExtensions.FailIfDifferenceOutsidePrecision", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:NumericAssertionsExtensions.FailIfDifferenceWithinPrecision", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:NumericAssertionsExtensions.FailIfValueInsideBounds", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:NumericAssertionsExtensions.FailIfValueOutsideBounds", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/NumericAssertionsExtensions.cs:NumericAssertionsExtensions.NotBeApproximately", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:ObjectAssertionsExtensions.BeDataContractSerializable", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:ObjectAssertionsExtensions.BeJsonSerializable", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:ObjectAssertionsExtensions.BeXmlSerializable", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:ObjectAssertionsExtensions.CreateCloneUsingDataContractSerializer", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:ObjectAssertionsExtensions.CreateCloneUsingJsonSerializer", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:ObjectAssertionsExtensions.CreateCloneUsingXmlSerializer", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/ObjectAssertionsExtensions.cs:ObjectAssertionsExtensions.MemberIsIgnoredByJsonSerialization", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:DateOnlyAssertions.BeAfter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:DateOnlyAssertions.BeBefore", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:DateOnlyAssertions.BeOnOrAfter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:DateOnlyAssertions.BeOnOrBefore", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateOnlyAssertions.cs:DateOnlyAssertions.BeOneOf", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:DateTimeAssertions.BeAfter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:DateTimeAssertions.BeBefore", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:DateTimeAssertions.BeOnOrAfter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:DateTimeAssertions.BeOnOrBefore", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeAssertions.cs:DateTimeAssertions.BeOneOf", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:DateTimeOffsetAssertions.BeAfter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:DateTimeOffsetAssertions.BeBefore", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:DateTimeOffsetAssertions.BeOnOrAfter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:DateTimeOffsetAssertions.BeOnOrBefore", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/DateTimeOffsetAssertions.cs:DateTimeOffsetAssertions.BeOneOf", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:EnumAssertions.BeOneOf", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:EnumAssertions.GetName", 4).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/EnumAssertions.cs:EnumAssertions.GetValue", 6).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/GuidAssertions.cs:GuidAssertions.Be", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/GuidAssertions.cs:GuidAssertions.NotBe", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableBooleanAssertions.cs:NullableBooleanAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableBooleanAssertions.cs:NullableBooleanAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableDateOnlyAssertions.cs:NullableDateOnlyAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableDateOnlyAssertions.cs:NullableDateOnlyAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableDateTimeAssertions.cs:NullableDateTimeAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableDateTimeAssertions.cs:NullableDateTimeAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableDateTimeOffsetAssertions.cs:NullableDateTimeOffsetAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableDateTimeOffsetAssertions.cs:NullableDateTimeOffsetAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableEnumAssertions.cs:NullableEnumAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableEnumAssertions.cs:NullableEnumAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableGuidAssertions.cs:NullableGuidAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableGuidAssertions.cs:NullableGuidAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableSimpleTimeSpanAssertions.cs:NullableSimpleTimeSpanAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableSimpleTimeSpanAssertions.cs:NullableSimpleTimeSpanAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableTimeOnlyAssertions.cs:NullableTimeOnlyAssertions.HaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableTimeOnlyAssertions.cs:NullableTimeOnlyAssertions.NotHaveValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableValueTypeAssertions.cs:NullableValueTypeAssertions.BeNull", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/NullableValueTypeAssertions.cs:NullableValueTypeAssertions.NotBeNull", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ObjectAssertions.cs:ObjectAssertions.BeEquivalentTo", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ObjectAssertions.cs:ObjectAssertions.BeOneOf", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ObjectAssertions.cs:ObjectAssertions.NotBeEquivalentTo", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:ReferenceTypeAssertions.BeOfType", 33).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:ReferenceTypeAssertions.Match", 32).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:ReferenceTypeAssertions.NotBeAssignableTo", 32).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:ReferenceTypeAssertions.NotBeNull", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/ReferenceTypeAssertions.cs:ReferenceTypeAssertions.NotBeOfType", 33).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.ApplyStringSettings", 6).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.BeEquivalentTo", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.BeOneOf", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.ContainAll", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.ContainAny", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.ContainEquivalentOf", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.Contains", 6).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.MatchRegex", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.NotContainAll", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.NotContainAny", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringAssertions.cs:StringAssertions.NotMatchRegex", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringValidator.cs:StringValidator.Validate", 11).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/StringValidatorSupportingNull.cs:StringValidatorSupportingNull.Validate", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:TimeOnlyAssertions.BeAfter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:TimeOnlyAssertions.BeBefore", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:TimeOnlyAssertions.BeOnOrAfter", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:TimeOnlyAssertions.BeOnOrBefore", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Primitives/TimeOnlyAssertions.cs:TimeOnlyAssertions.BeOneOf", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/AsyncFunctionAssertions.cs:AsyncFunctionAssertions.AssertThrows", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/AsyncFunctionAssertions.cs:AsyncFunctionAssertions.CompletesWithinTimeoutAsync", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/AsyncFunctionAssertions.cs:AsyncFunctionAssertions.InvokeWithInterceptionAsync", 9).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/AsyncFunctionAssertions.cs:AsyncFunctionAssertions.InvokeWithTimer", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/AsyncFunctionAssertions.cs:AsyncFunctionAssertions.ThrowAsync", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/AsyncFunctionAssertions.cs:AsyncFunctionAssertions.ThrowWithinAsync", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/DelegateAssertions.cs:DelegateAssertions.FailIfSubjectIsAsyncVoid", 9).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/DelegateAssertions.cs:DelegateAssertions.InvokeSubjectWithInterception", 9).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/DelegateAssertions.cs:DelegateAssertions.Throw", 3).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/DelegateAssertionsBase.cs:DelegateAssertionsBase.NotThrowInternal", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/DelegateAssertionsBase.cs:DelegateAssertionsBase.ThrowInternal", 6).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/ExceptionAssertions.cs:ExceptionAssertions.AssertExceptionMessage", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/ExceptionAssertions.cs:ExceptionAssertions.AssertInnerExceptionExactly", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/ExceptionAssertions.cs:ExceptionAssertions.AssertInnerExceptions", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/FunctionAssertions.cs:FunctionAssertions.NotThrowAfter", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/GenericAsyncFunctionAssertions.cs:GenericAsyncFunctionAssertions.NotThrowAfterAsync.AssertionTaskAsync", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:JsonNodeAssertions.BeEquivalentTo", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/JsonNodeAssertions.cs:JsonNodeAssertions.NotBeEquivalentTo", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/MemberExecutionTime.cs:MemberExecutionTime.MemberExecutionTime", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/NonGenericAsyncFunctionAssertions.cs:NonGenericAsyncFunctionAssertions.NotThrowAfterAsync.AssertionTaskAsync", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Specialized/TaskCompletionSourceAssertionsBase.cs:TaskCompletionSourceAssertionsBase.CompletesWithinTimeoutAsync", 2).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MemberInfoAssertions.cs:MemberInfoAssertions.BeDecoratedWith", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MemberInfoAssertions.cs:MemberInfoAssertions.NotBeDecoratedWith", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoAssertions.cs:MethodInfoAssertions.NotReturn", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoAssertions.cs:MethodInfoAssertions.Return", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelector.cs:MethodInfoSelector.MethodInfoSelector", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelectorAssertions.cs:MethodInfoSelectorAssertions.BeDecoratedWith", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelectorAssertions.cs:MethodInfoSelectorAssertions.GetAllNonVirtualMethodsFromSelection", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelectorAssertions.cs:MethodInfoSelectorAssertions.GetAllVirtualMethodsFromSelection", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelectorAssertions.cs:MethodInfoSelectorAssertions.GetMethodsWith", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelectorAssertions.cs:MethodInfoSelectorAssertions.GetMethodsWithout", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/MethodInfoSelectorAssertions.cs:MethodInfoSelectorAssertions.NotBeDecoratedWith", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:PropertyInfoAssertions.NotReturn", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoAssertions.cs:PropertyInfoAssertions.Return", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelector.cs:PropertyInfoSelector.PropertyInfoSelector", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelectorAssertions.cs:PropertyInfoSelectorAssertions.GetAllNonVirtualPropertiesFromSelection", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelectorAssertions.cs:PropertyInfoSelectorAssertions.GetAllVirtualPropertiesFromSelection", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelectorAssertions.cs:PropertyInfoSelectorAssertions.GetDescriptionsFor", 6).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelectorAssertions.cs:PropertyInfoSelectorAssertions.GetPropertiesWith", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/PropertyInfoSelectorAssertions.cs:PropertyInfoSelectorAssertions.GetPropertiesWithout", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.AssertSubjectImplements", 5).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.Be", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.BeAssignableTo", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.BeDecoratedWith", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.BeDecoratedWithOrInherit", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.BeDerivedFrom", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.HaveConstructor", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.HaveExplicitConversionOperator", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.HaveExplicitMethod", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.HaveExplicitProperty", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.HaveImplicitConversionOperator", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.HaveProperty", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.Implement", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotBe", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotBeAssignableTo", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotBeDerivedFrom", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotHaveConstructor", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotHaveExplicitConversionOperator", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotHaveExplicitMethod", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotHaveExplicitProperty", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotHaveImplicitConversionOperator", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeAssertions.cs:TypeAssertions.NotImplement", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:TypeSelector.ThatAreNotStatic", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:TypeSelector.ThatAreStatic", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:TypeSelector.ThatAreUnderNamespace", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:TypeSelector.UnwrapEnumerableTypes", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Types/TypeSelector.cs:TypeSelector.UnwrapTaskTypes", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/Equivalency/XmlReaderValidator.cs:XmlReaderValidator.AssertThatIsNotEquivalent", 4).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/Equivalency/XmlReaderValidator.cs:XmlReaderValidator.AssertThatItIsEquivalent", 4).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:XDocumentAssertions.HaveElement", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:XDocumentAssertions.HaveElementWithValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:XDocumentAssertions.HaveRoot", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:XDocumentAssertions.NotHaveElement", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XDocumentAssertions.cs:XDocumentAssertions.NotHaveElementWithValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:XElementAssertions.HaveAttribute", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:XElementAssertions.HaveAttributeWithValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:XElementAssertions.HaveElement", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:XElementAssertions.HaveElementWithValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:XElementAssertions.NotHaveAttribute", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:XElementAssertions.NotHaveAttributeWithValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:XElementAssertions.NotHaveElement", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XElementAssertions.cs:XElementAssertions.NotHaveElementWithValue", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XmlElementAssertions.cs:XmlElementAssertions.HaveAttributeWithNamespace", 1).
+pkg_via(nuget, "fluentassertions", "8.11.0", "Src/FluentAssertions/Xml/XmlElementAssertions.cs:XmlElementAssertions.HaveElementWithNamespace", 1).

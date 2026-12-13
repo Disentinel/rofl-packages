@@ -1,0 +1,10 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "azure.storage.queues", "12.28.2", 1, 20261213).
+advisory(nuget, "azure.storage.queues", "GHSA-64x4-9hc6-r2h6", moderate, "Microsoft: CBC Padding Oracle in Azure Blob Storage Encryption Library").
+advisory_alias("GHSA-64x4-9hc6-r2h6", "CVE-2022-30187").
+advisory_alias("GHSA-64x4-9hc6-r2h6", "PYSEC-2026-2388").
+advisory_alias("GHSA-64x4-9hc6-r2h6", "PYSEC-2026-784").
+advisory_range("GHSA-64x4-9hc6-r2h6", "azure.storage.queues", "0", "12.11.0").

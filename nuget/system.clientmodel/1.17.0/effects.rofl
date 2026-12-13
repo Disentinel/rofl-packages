@@ -1,0 +1,70 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of system.clientmodel 1.17.0 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "ClientConnection", "TryGetLocatorAsUri", os_info).
+api_effect(csharp, "MultiPartFormContent", "WriteTo", clock).
+api_effect(csharp, "MultiPartFormContent", "WriteTo", os_info).
+api_effect(csharp, "MultiPartFormContent", "WriteTo", sleep).
+api_effect(csharp, "MultiPartFormContent", "WriteToAsync", clock).
+api_effect(csharp, "MultiPartFormContent", "WriteToAsync", os_info).
+api_effect(csharp, "MultiPartFormContent", "WriteToAsync", sleep).
+api_none(csharp, "ApiKeyAuthenticationPolicy", "CreateBasicAuthorizationPolicy").
+api_none(csharp, "ApiKeyAuthenticationPolicy", "CreateBearerAuthorizationPolicy").
+api_none(csharp, "ApiKeyAuthenticationPolicy", "CreateHeaderApiKeyPolicy").
+api_none(csharp, "ApiKeyCredential", "").
+api_none(csharp, "ApiKeyCredential", "Deconstruct").
+api_none(csharp, "ApiKeyCredential", "Update").
+api_none(csharp, "AsyncCollectionResult", "FromPages").
+api_none(csharp, "AsyncStreamingResult", "Create").
+api_none(csharp, "AuthenticationPolicy", "").
+api_none(csharp, "AuthenticationToken", "").
+api_none(csharp, "AuthenticationTokenProvider", "").
+api_none(csharp, "ClientCache", "").
+api_none(csharp, "ClientConnection", "").
+api_none(csharp, "ClientConnection", "ToString").
+api_none(csharp, "ClientLoggingOptions", "").
+api_none(csharp, "ClientLoggingOptions", "Freeze").
+api_none(csharp, "ClientPipelineOptions", "").
+api_none(csharp, "ClientResult", "FromOptionalValue").
+api_none(csharp, "ClientResult", "FromResponse").
+api_none(csharp, "ClientResult", "FromValue").
+api_none(csharp, "ClientResult", "GetRawResponse").
+api_none(csharp, "ClientResultException", "GetRawResponse").
+api_none(csharp, "ClientSettings", "").
+api_none(csharp, "ClientSettings", "PostConfigure").
+api_none(csharp, "CollectionResult", "FromPages").
+api_none(csharp, "ContinuationToken", "FromBytes").
+api_none(csharp, "ContinuationToken", "ToBytes").
+api_none(csharp, "CredentialResolver", "").
+api_none(csharp, "Enumerable", "").
+api_none(csharp, "Enumerator", "").
+api_none(csharp, "GetTokenOptions", "").
+api_none(csharp, "HttpClientPipelineTransport", "").
+api_none(csharp, "JsonModel", "").
+api_none(csharp, "JsonModelConverter", "").
+api_none(csharp, "JsonPatch", "").
+api_none(csharp, "JsonPatch", "SetPropagators").
+api_none(csharp, "ModelReaderWriterBuildableAttribute", "").
+api_none(csharp, "ModelReaderWriterContext", "").
+api_none(csharp, "ModelReaderWriterContext", "TryGetTypeBuilder").
+api_none(csharp, "ModelReaderWriterContextTypeAttribute", "").
+api_none(csharp, "ModelReaderWriterOptions", "").
+api_none(csharp, "ModelReaderWriterTypeBuilder", "").
+api_none(csharp, "MultiPartFormContent", "Dispose").
+api_none(csharp, "MultiPartFormContent", "TryComputeLength").
+api_none(csharp, "OperationResult", "GetRawResponse").
+api_none(csharp, "PersistableModelProxyAttribute", "").
+api_none(csharp, "PipelineMessage", "ExtractResponse").
+api_none(csharp, "PipelineMessageClassifier", "").
+api_none(csharp, "PipelineMessageClassifier", "Create").
+api_none(csharp, "PipelinePolicy", "").
+api_none(csharp, "RequestOptions", "").
+api_none(csharp, "RequestOptions", "Freeze").
+api_none(csharp, "WithCancellationTaskAwaitable", "").
+api_none(csharp, "WithCancellationTaskAwaitable", "GetAwaiter").
+api_none(csharp, "WithCancellationTaskAwaiter", "").
+api_none(csharp, "WithCancellationValueTaskAwaitable", "").
+api_none(csharp, "WithCancellationValueTaskAwaitable", "GetAwaiter").
+api_none(csharp, "WithCancellationValueTaskAwaiter", "").

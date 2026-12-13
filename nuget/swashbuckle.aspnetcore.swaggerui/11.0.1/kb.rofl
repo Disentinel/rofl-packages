@@ -1,0 +1,26 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read swashbuckle.aspnetcore.swaggerui 11.0.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "https://github.com/domaindrivendev/Swashbuckle.AspNetCore 5e0111cb0742acd1fea0cbbf32d2aa5e8b67a3cb nuspec src/Swashbuckle.AspNetCore.SwaggerUI/Swashbuckle.AspNetCore.SwaggerUI.csproj", 39, 37, 20261213).
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "Microsoft/AspNetCore/Builder", "SwaggerUIBuilderExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "Microsoft/AspNetCore/Builder", "SwaggerUIOptionsExtensions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "Swashbuckle/AspNetCore/SwaggerUI", "ConfigObject").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "Swashbuckle/AspNetCore/SwaggerUI", "InterceptorFunctions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "Swashbuckle/AspNetCore/SwaggerUI", "OAuthConfigObject").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "Swashbuckle/AspNetCore/SwaggerUI", "SwaggerUIOptions").
+pkg_type(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "Swashbuckle/AspNetCore/SwaggerUI", "UrlDescriptor").
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "IEndpointRouteBuilder", "CreateApplicationBuilder", 1).
+pkg_open_at(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "IEndpointRouteBuilder", "Map", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerUI/SwaggerUIBuilderExtensions.cs:16", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerUI/SwaggerUIBuilderExtensions.cs:26", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerUI/SwaggerUIBuilderExtensions.cs:56", 1).
+pkg_unplaced_at(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerUI/SwaggerUIBuilderExtensions.cs:60", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerUI/SwaggerUIBuilderExtensions.cs:SwaggerUIBuilderExtensions.GetRoutePattern", 1).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerUI/SwaggerUIBuilderExtensions.cs:SwaggerUIBuilderExtensions.ResolveOptions", 2).
+pkg_via(nuget, "swashbuckle.aspnetcore.swaggerui", "11.0.1", "src/Swashbuckle.AspNetCore.SwaggerUI/SwaggerUIBuilderExtensions.cs:SwaggerUIBuilderExtensions.UseSwaggerUI", 1).

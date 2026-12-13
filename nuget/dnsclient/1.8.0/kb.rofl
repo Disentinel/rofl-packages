@@ -1,0 +1,191 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read dnsclient 1.8.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "dnsclient", "1.8.0", "https://github.com/MichaCo/DnsClient.NET f1e7ca33d713dc3bc70e7b3664aa3a2b6c090d5d nuspec src/DnsClient/DnsClient.csproj", 177, 65, 20261213).
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsDatagramReader").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQueryAndServerOptions").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQueryAndServerSettings").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQueryExtensions").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQueryOptions").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQueryResponse").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQuerySettings").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsQuestion").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsResponseException").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsResponseHeader").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsResponseParseException").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsString").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "DnsXidMismatchException").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "Logging").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "LookupClient").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "LookupClientOptions").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "LookupClientSettings").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "ServiceHostEntry").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient", "Tracing").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Internal", "Base32Hex").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Internal", "LoggerExtensions").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Internal", "PooledBytes").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Internal", "StringBuilderObjectPool").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "ARecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "AaaaRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "AddressRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "AfsDbRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "CNameRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "CaaRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "CertRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "DnsKeyRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "DnsResourceRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "DsRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "EmptyRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "HInfoRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "MInfoRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "MbRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "MgRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "MrRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "MxRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "NAPtrRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "NSec3ParamRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "NSec3Record").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "NSecRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "NsRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "NullRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "PtrRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "RRSigRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "ResourceRecordInfo").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "RpRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "SoaRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "SrvRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "SshfpRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "TlsaRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "TxtRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "UnknownRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "UriRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol", "WksRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "DnsClient/Protocol/Options", "OptRecord").
+pkg_type(nuget, "dnsclient", "1.8.0", "System/Linq", "RecordCollectionExtension").
+pkg_type(nuget, "dnsclient", "1.8.0", "System/Net", "IpAddressExtensions").
+pkg_depends(nuget, "dnsclient", "1.8.0", "microsoft.win32.registry").
+pkg_depends(nuget, "dnsclient", "1.8.0", "system.buffers").
+pkg_open_at(nuget, "dnsclient", "1.8.0", "IPAddress", "", 2).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "IPAddress", "GetAddressBytes", 1).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "IPAddress", "TryParse", 4).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "IReadOnlyList", "SrvRecords", 1).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "NameServer", "", 1).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "NameServer", "Convert", 4).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "NameServer", "ValidateNameServers", 2).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "ProtocolType", "ToString", 4).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "ReferenceEquals", "", 3).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "System", "BlockCopy", 1).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "b", "ToString", 4).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "byte", "ToString", 1).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "nameServers", "ToList", 1).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "p", "Equals", 1).
+pkg_open_at(nuget, "dnsclient", "1.8.0", "response", "ToString", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsDatagramReader.cs:220", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:438", 2).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:464", 2).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:582", 2).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:614", 2).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:654", 2).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:687", 2).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:721", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:726", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:750", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:298", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:308", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:745", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:754", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:787", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:897", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryResponse.cs:168", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryResponse.cs:170", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:100", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:110", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:120", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:130", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:140", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:150", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:160", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:170", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:180", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:190", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:20", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:200", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:210", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:220", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:230", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:240", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:250", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:260", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:270", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:280", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:30", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:40", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:50", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:60", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:70", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:80", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:90", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/StringBuilderObjectPool.cs:28", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/StringBuilderObjectPool.cs:33", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/IpAddressExtensions.cs:43", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/Protocol/DnsResourceRecord.cs:55", 35).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:104", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:114", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:124", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:134", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:146", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:156", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:166", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:176", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:186", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:198", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:208", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:218", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:22", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:229", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:239", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:249", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:259", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:32", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:42", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:52", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:64", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:74", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:84", 1).
+pkg_unplaced_at(nuget, "dnsclient", "1.8.0", "src/DnsClient/ResourceRecordCollectionExtensions.cs:94", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.GetHostEntry", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.GetHostEntryAsync", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.GetHostEntryFromName", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.GetHostEntryFromNameAsync", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.GetHostName", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.GetHostNameAsync", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.GetHostNameAsyncProcessResult", 4).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.ResolveService", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.ResolveServiceAsync", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryExtensions.cs:DnsQueryExtensions.ResolveServiceProcessResult", 4).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:DnsQueryAndServerSettings.Equals", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:DnsQuerySettings.Equals", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/DnsQueryOptions.cs:LookupClientSettings.Equals", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/LoggerExtensions.cs:LoggerExtensions.Log", 7).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/StringBuilderObjectPool.cs:ObjectPoolProviderExtensions.CreateStringBuilderPool", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/StringBuilderObjectPool.cs:StringBuilderObjectPool.Get", 3).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/Internal/StringBuilderObjectPool.cs:StringBuilderObjectPool.Return", 3).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/IpAddressExtensions.cs:IpAddressExtensions.GetArpaName", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.GetReverseQuestion", 4).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.GetSettings", 3).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.Query", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.QueryAsync", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.QueryCache", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.QueryInternal", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.QueryInternalAsync", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.QueryServer", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.QueryServerAsync", 2).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.QueryServerReverse", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/LookupClient.cs:LookupClient.QueryServerReverseAsync", 1).
+pkg_via(nuget, "dnsclient", "1.8.0", "src/DnsClient/Protocol/DnsResourceRecord.cs:DnsResourceRecord.ToString", 35).

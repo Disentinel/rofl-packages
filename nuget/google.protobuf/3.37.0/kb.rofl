@@ -1,0 +1,401 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read google.protobuf 3.37.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "google.protobuf", "3.37.0", "https://github.com/protocolbuffers/protobuf 0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3 nuspec csharp/src/Google.Protobuf/Google.Protobuf.csproj", 401, 147, 20261213).
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf)", "JsonEnumValueOptions").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf)", "JsonEnumvalueOptionsExtensions").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf)", "JsonEnumvalueOptionsReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/Reflection)", "CSharpFeatures").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/Reflection)", "CSharpFeaturesExtensions").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/Reflection)", "CSharpFeaturesReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "Any").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "AnyReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "Duration").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "DurationReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "Empty").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "EmptyReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "FieldMask").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "FieldMaskReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "SourceContext").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "SourceContextReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "Timestamp").
+pkg_type(nuget, "google.protobuf", "3.37.0", "(global csharp/src/Google.Protobuf/WellKnownTypes)", "TimestampReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "ByteString").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "CodedInputStream").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "CodedOutputStream").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "Extension").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "ExtensionRegistry").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "ExtensionSet").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "FieldCodec").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "InvalidJsonException").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "InvalidProtocolBufferException").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "JsonFormatter").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "JsonParser").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "MessageExtensions").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "MessageParser").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "ParseContext").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "ProtoPreconditions").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "RepeatedExtension").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "RepeatedFieldExtensions").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "UnknownFieldSet").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "UnsafeByteOperations").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "UnsafeCollectionOperations").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "WireFormat").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf", "WriteContext").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Collections", "Lists").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Collections", "MapField").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Collections", "ProtobufEqualityComparers").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Collections", "RepeatedField").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Compiler", "CodeGeneratorRequest").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Compiler", "CodeGeneratorResponse").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Compiler", "File").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Compiler", "PluginReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Compiler", "Version").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "CustomOptions").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "DescriptorBase").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "DescriptorDeclaration").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "DescriptorValidationException").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "EnumDescriptor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "EnumValueDescriptor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "ExtensionCollection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "FieldDescriptor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "FileDescriptor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "GeneratedClrTypeInfo").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "MessageDescriptor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "MethodDescriptor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "OneofAccessor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "OneofDescriptor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "OriginalNameAttribute").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "ServiceDescriptor").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/Reflection", "TypeRegistry").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Any").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Api").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "ApiReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "BoolValue").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "BytesValue").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "DoubleValue").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Duration").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Enum").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "EnumValue").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Field").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "FieldMask").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "FloatValue").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Int32Value").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Int64Value").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "ListValue").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Method").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Mixin").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Option").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "StringValue").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Struct").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "StructReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "TimeExtensions").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Timestamp").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Type").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "TypeReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Types").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "UInt32Value").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "UInt64Value").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "Value").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Google/Protobuf/WellKnownTypes", "WrappersReflection").
+pkg_type(nuget, "google.protobuf", "3.37.0", "Pb", "JsonOptionsReflection").
+pkg_depends(nuget, "google.protobuf", "3.37.0", "system.memory").
+pkg_depends(nuget, "google.protobuf", "3.37.0", "system.runtime.compilerservices.unsafe").
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "FileDescriptorProto", "WithExtensionRegistry", 2).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "FileDescriptorProto.WithExtensionRegistry", "ParseFrom", 2).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "ReadOnlyMemory", "Clone", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "ReferenceEquals", "", 3).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "T", "", 4).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "T", "MergeFrom", 2).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "byteString", "ToBase64", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "c", "Clone", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "collection", "CopyTo", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "extension", "CreateValue", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "extensionValue", "GetValue", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "extensionValue", "MergeFrom", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "f", "GetValue", 4).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "f", "HasValue", 4).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "handle", "Free", 2).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "node", "Remove", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "object", "GetType", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "repeated", "GetValue", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "repeated.GetValue", "Select", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "single", "GetValue", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "single.GetValue", "ToByteString", 1).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "span", "Slice", 2).
+pkg_open_at(nuget, "google.protobuf", "3.37.0", "v", "ToByteString", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedInputStream.cs:412", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedOutputStream.ComputeSize.cs:122", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedOutputStream.ComputeSize.cs:131", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/Lists.cs:60", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/MapField.cs:49", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/MapField.cs:68", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/MapField.cs:72", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:36", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:547", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:61", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:66", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionRegistry.cs:136", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:155", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:163", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:244", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:272", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:276", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:295", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:318", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:322", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:348", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:364", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:394", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:62", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:151", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:162", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:173", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:184", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:195", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:206", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:217", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:228", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:239", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:250", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:261", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:272", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:283", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:294", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:305", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:322", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:323", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:339", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:342", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:350", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:360", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:364", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:384", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:387", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:395", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:405", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:409", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:421", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:423", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:424", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:425", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:427", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:438", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:440", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:441", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:442", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:444", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/IMessage.cs:55", 3).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:114", 4).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:128", 4).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:129", 4).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:176", 4).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:224", 4).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:234", 4).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:97", 4).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:99", 4).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:103", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:116", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:262", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:276", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:288", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:300", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:313", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:326", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:342", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:52", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:66", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:78", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:90", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/CustomOptions.cs:219", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/CustomOptions.cs:228", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumDescriptor.cs:110", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumDescriptor.cs:127", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumDescriptor.cs:128", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumDescriptor.cs:137", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumDescriptor.cs:49", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumValueDescriptor.cs:38", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumValueDescriptor.cs:69", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumValueDescriptor.cs:86", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumValueDescriptor.cs:87", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/EnumValueDescriptor.cs:96", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FieldDescriptor.cs:342", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FieldDescriptor.cs:359", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FieldDescriptor.cs:360", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FieldDescriptor.cs:369", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FieldDescriptor.cs:77", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:285", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:398", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:664", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:681", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:682", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:691", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:705", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MessageDescriptor.cs:134", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MessageDescriptor.cs:259", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MessageDescriptor.cs:275", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MessageDescriptor.cs:291", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MessageDescriptor.cs:308", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MessageDescriptor.cs:309", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MessageDescriptor.cs:318", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MethodDescriptor.cs:106", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MethodDescriptor.cs:59", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MethodDescriptor.cs:76", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MethodDescriptor.cs:86", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/OneofDescriptor.cs:118", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/OneofDescriptor.cs:135", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/OneofDescriptor.cs:136", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/OneofDescriptor.cs:145", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/OneofDescriptor.cs:58", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/ServiceDescriptor.cs:107", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/ServiceDescriptor.cs:51", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/ServiceDescriptor.cs:64", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/ServiceDescriptor.cs:80", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/ServiceDescriptor.cs:97", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/ServiceDescriptor.cs:98", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/UnknownFieldSet.cs:110", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/UnknownFieldSet.cs:127", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/UnknownFieldSet.cs:72", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/UnknownFieldSet.cs:84", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/AnyPartial.cs:116", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/DurationPartial.cs:18", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:117", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:138", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:143", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:149", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:186", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:213", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:231", 1).
+pkg_unplaced_at(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/TimestampPartial.cs:16", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ByteString.cs:ByteString.CopyFrom", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedInputStream.cs:CodedInputStream.CodedInputStream", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedInputStream.cs:CodedInputStream.ReadRawLittleEndian32", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedInputStream.cs:CodedInputStream.ReadRawLittleEndian64", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedInputStream.cs:CodedInputStream.ReadRawVarint32", 4).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedInputStream.cs:CodedInputStream.ReadRawVarint64", 4).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedOutputStream.ComputeSize.cs:CodedOutputStream.ComputeGroupSize", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedOutputStream.ComputeSize.cs:CodedOutputStream.ComputeMessageSize", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedOutputStream.cs:CodedOutputStream.Flush", 9).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/CodedOutputStream.cs:CodedOutputStream.WriteLength", 4).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/MapField.cs:MapField.AddEntriesFrom", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/MapField.cs:MapField.GetSortedListCopy", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/MapField.cs:MapField.WriteTo", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.Add", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.AddEntriesFrom", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.AddRange", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.AddRangeSpan", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.AsSpan", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.Equals", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.SetCount", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.TryGetArrayAsSpanPinnedUnsafe", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Collections/RepeatedField.cs:RepeatedField.WriteTo", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:ExtensionSet.TryMergeFieldFrom", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ExtensionSet.cs:ExtensionSet.WriteTo", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForBool", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForBytes", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForDouble", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForEnum", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForFixed32", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForFixed64", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForFloat", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForInt32", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForInt64", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForSFixed32", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForSFixed64", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForSInt32", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForSInt64", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForString", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForUInt32", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.ForUInt64", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldCodec.cs:FieldCodec.WriteTagAndValue", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldMaskTree.cs:FieldMaskTree.Merge", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/FieldMaskTree.cs:FieldMaskTree.ToFieldMask", 3).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonFormatter.cs:JsonFormatter.Format", 3).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonFormatter.cs:JsonFormatter.OriginalEnumValueHelper.GetOriginalName", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonFormatter.cs:JsonFormatter.WriteDictionary", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonFormatter.cs:JsonFormatter.WriteList", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonFormatter.cs:JsonFormatter.WriteMessage", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonFormatter.cs:JsonFormatter.WriteValue", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonFormatter.cs:JsonFormatter.WriteWellKnownTypeValue", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonParser.cs:JsonParser.Merge", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/JsonParser.cs:JsonParser.Parse", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:MessageExtensions.IsInitialized", 4).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:MessageExtensions.MergeDelimitedFrom", 5).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:MessageExtensions.MergeFrom", 6).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:MessageExtensions.ToByteArray", 4).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:MessageExtensions.ToByteString", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageExtensions.cs:MessageExtensions.WriteTo", 12).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/MessageParser.cs:MessageParser.MergeFrom", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParseContext.cs:ParseContext.Initialize", 8).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParseContext.cs:ParseContext.ReadLength", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.MaybeConsumeTag", 3).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ParseDouble", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ParseFloat", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ParseLength", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ParseRawLittleEndian32", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ParseRawLittleEndian64", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ParseRawVarint32", 5).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ParseRawVarint64", 4).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ParseTag", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.PeekTag", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ReadBytes", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ReadPackedFieldLittleEndian", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitives.cs:ParsingPrimitives.ReadString", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitivesMessages.cs:ParsingPrimitivesMessages.ReadGroup", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitivesMessages.cs:ParsingPrimitivesMessages.ReadMapEntry", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitivesMessages.cs:ParsingPrimitivesMessages.ReadMessage", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitivesMessages.cs:ParsingPrimitivesMessages.ReadRawMessage", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/ParsingPrimitivesMessages.cs:ParsingPrimitivesMessages.SkipLastField", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/CustomOptions.cs:CustomOptions.TryGetInt32", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/CustomOptions.cs:CustomOptions.TryGetInt64", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/CustomOptions.cs:CustomOptions.TryGetPrimitiveValue", 11).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/CustomOptions.cs:CustomOptions.TryGetUInt32", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/CustomOptions.cs:CustomOptions.TryGetUInt64", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:FileDescriptor.BuildFrom", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:FileDescriptor.BuildFromByteStrings", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:FileDescriptor.CrossLink", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/FileDescriptor.cs:FileDescriptor.FileDescriptor", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/Reflection/MessageDescriptor.cs:MessageDescriptor.IsExtensionsInitialized", 4).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/UnknownFieldSet.cs:UnknownFieldSet.MergeFieldFrom", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/UnknownFieldSet.cs:UnknownFieldSet.WriteTo", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/AnyPartial.cs:Any.Pack", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/DurationPartial.cs:Duration.ToJson", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:FieldMask.FromFieldNumbers", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:FieldMask.FromStringEnumerable", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:FieldMask.IsValid", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:FieldMask.Merge", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/FieldMaskPartial.cs:FieldMask.ToJson", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WellKnownTypes/TimestampPartial.cs:Timestamp.ToJson", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WriteBufferHelper.cs:WriteBufferHelper.Flush", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WriteContext.cs:WriteContext.Flush", 8).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WriteContext.cs:WriteContext.WriteLength", 5).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WriteContext.cs:WriteContext.WriteTag", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteBool", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteBytes", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteDouble", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteEnum", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteFixed32", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteFixed64", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteFloat", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteInt32", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteInt64", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteLength", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteRawBytes", 1).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteRawTag", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteSFixed32", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteSFixed64", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteSInt32", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteSInt64", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteString", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteTag", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteUInt32", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitives.cs:WritingPrimitives.WriteUInt64", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitivesMessages.cs:WritingPrimitivesMessages.WriteGroup", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitivesMessages.cs:WritingPrimitivesMessages.WriteMessage", 2).
+pkg_via(nuget, "google.protobuf", "3.37.0", "csharp/src/Google.Protobuf/WritingPrimitivesMessages.cs:WritingPrimitivesMessages.WriteRawMessage", 9).

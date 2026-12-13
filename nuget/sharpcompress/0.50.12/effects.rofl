@@ -1,0 +1,768 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of sharpcompress 0.50.12 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "ADCBase", "DecompressAsync", clock).
+api_effect(csharp, "ADCBase", "DecompressAsync", os_info).
+api_effect(csharp, "ADCBase", "DecompressAsync", sleep).
+api_effect(csharp, "BZip2Stream", "IsBZip2Async", clock).
+api_effect(csharp, "BZip2Stream", "IsBZip2Async", os_info).
+api_effect(csharp, "BZip2Stream", "IsBZip2Async", sleep).
+api_effect(csharp, "BZip2Stream", "ReadAsync", clock).
+api_effect(csharp, "BZip2Stream", "ReadAsync", os_info).
+api_effect(csharp, "BZip2Stream", "ReadAsync", sleep).
+api_effect(csharp, "BZip2Stream", "WriteAsync", clock).
+api_effect(csharp, "BZip2Stream", "WriteAsync", os_info).
+api_effect(csharp, "BZip2Stream", "WriteAsync", sleep).
+api_effect(csharp, "BitReader", "ReadBitAsync", clock).
+api_effect(csharp, "BitReader", "ReadBitAsync", os_info).
+api_effect(csharp, "BitReader", "ReadBitAsync", sleep).
+api_effect(csharp, "BitReader", "ReadBitsAsync", clock).
+api_effect(csharp, "BitReader", "ReadBitsAsync", os_info).
+api_effect(csharp, "BitReader", "ReadBitsAsync", sleep).
+api_effect(csharp, "Crc32Stream", "WriteAsync", clock).
+api_effect(csharp, "Crc32Stream", "WriteAsync", os_info).
+api_effect(csharp, "Crc32Stream", "WriteAsync", sleep).
+api_effect(csharp, "Decoder", "DisposeAsync", clock).
+api_effect(csharp, "Decoder", "DisposeAsync", os_info).
+api_effect(csharp, "Decoder", "DisposeAsync", sleep).
+api_effect(csharp, "DosDateTime", "ToString", os_info).
+api_effect(csharp, "EntryStream", "ReadAsync", clock).
+api_effect(csharp, "EntryStream", "ReadAsync", os_info).
+api_effect(csharp, "EntryStream", "ReadAsync", sleep).
+api_effect(csharp, "ExplodeCompressionProvider", "CreateDecompressStreamAsync", clock).
+api_effect(csharp, "ExplodeCompressionProvider", "CreateDecompressStreamAsync", os_info).
+api_effect(csharp, "ExplodeCompressionProvider", "CreateDecompressStreamAsync", sleep).
+api_effect(csharp, "GZipVolume", "", disk_read).
+api_effect(csharp, "HuffTree", "ReadEntryAsync", clock).
+api_effect(csharp, "HuffTree", "ReadEntryAsync", os_info).
+api_effect(csharp, "HuffTree", "ReadEntryAsync", sleep).
+api_effect(csharp, "LHDecoderStream", "ReadAsync", clock).
+api_effect(csharp, "LHDecoderStream", "ReadAsync", os_info).
+api_effect(csharp, "LHDecoderStream", "ReadAsync", sleep).
+api_effect(csharp, "LZipStream", "WriteAsync", clock).
+api_effect(csharp, "LZipStream", "WriteAsync", os_info).
+api_effect(csharp, "LZipStream", "WriteAsync", sleep).
+api_effect(csharp, "LzwFactory", "IsArchiveAsync", clock).
+api_effect(csharp, "LzwFactory", "IsArchiveAsync", os_info).
+api_effect(csharp, "LzwFactory", "IsArchiveAsync", sleep).
+api_effect(csharp, "LzwStream", "IsLzwStreamAsync", clock).
+api_effect(csharp, "LzwStream", "IsLzwStreamAsync", os_info).
+api_effect(csharp, "LzwStream", "IsLzwStreamAsync", sleep).
+api_effect(csharp, "LzwVolume", "", disk_read).
+api_effect(csharp, "NET8_0_OR_GREATER", "IsRarFile", disk_read).
+api_effect(csharp, "NET8_0_OR_GREATER", "IsRarFileAsync", clock).
+api_effect(csharp, "NET8_0_OR_GREATER", "IsRarFileAsync", os_info).
+api_effect(csharp, "NET8_0_OR_GREATER", "IsRarFileAsync", sleep).
+api_effect(csharp, "Reduce1CompressionProvider", "CreateDecompressStreamAsync", clock).
+api_effect(csharp, "Reduce1CompressionProvider", "CreateDecompressStreamAsync", os_info).
+api_effect(csharp, "Reduce1CompressionProvider", "CreateDecompressStreamAsync", sleep).
+api_effect(csharp, "Reduce2CompressionProvider", "CreateDecompressStreamAsync", clock).
+api_effect(csharp, "Reduce2CompressionProvider", "CreateDecompressStreamAsync", os_info).
+api_effect(csharp, "Reduce2CompressionProvider", "CreateDecompressStreamAsync", sleep).
+api_effect(csharp, "Reduce3CompressionProvider", "CreateDecompressStreamAsync", clock).
+api_effect(csharp, "Reduce3CompressionProvider", "CreateDecompressStreamAsync", os_info).
+api_effect(csharp, "Reduce3CompressionProvider", "CreateDecompressStreamAsync", sleep).
+api_effect(csharp, "Reduce4CompressionProvider", "CreateDecompressStreamAsync", clock).
+api_effect(csharp, "Reduce4CompressionProvider", "CreateDecompressStreamAsync", os_info).
+api_effect(csharp, "Reduce4CompressionProvider", "CreateDecompressStreamAsync", sleep).
+api_effect(csharp, "ReduceCompressionProviderBase", "CreateDecompressStreamAsync", clock).
+api_effect(csharp, "ReduceCompressionProviderBase", "CreateDecompressStreamAsync", os_info).
+api_effect(csharp, "ReduceCompressionProviderBase", "CreateDecompressStreamAsync", sleep).
+api_effect(csharp, "ReduceStream", "CreateAsync", clock).
+api_effect(csharp, "ReduceStream", "CreateAsync", os_info).
+api_effect(csharp, "ReduceStream", "CreateAsync", sleep).
+api_effect(csharp, "SharpCompressStream", "WriteAsync", clock).
+api_effect(csharp, "SharpCompressStream", "WriteAsync", os_info).
+api_effect(csharp, "SharpCompressStream", "WriteAsync", sleep).
+api_effect(csharp, "SqueezeStream", "ReadAsync", clock).
+api_effect(csharp, "SqueezeStream", "ReadAsync", os_info).
+api_effect(csharp, "SqueezeStream", "ReadAsync", sleep).
+api_none(csharp, "ADCBase", "Decompress").
+api_none(csharp, "ADCStream", "").
+api_none(csharp, "ADCStream", "Flush").
+api_none(csharp, "ADCStream", "Seek").
+api_none(csharp, "ADCStream", "SetLength").
+api_none(csharp, "ADCStream", "Write").
+api_none(csharp, "AbstractArchive", "IsEncryptedAsync").
+api_none(csharp, "AbstractArchive", "IsSolidAsync").
+api_none(csharp, "AbstractArchive", "TotalSizeAsync").
+api_none(csharp, "AbstractArchive", "TotalUncompressedSizeAsync").
+api_none(csharp, "AbstractReader", "Cancel").
+api_none(csharp, "AbstractWritableArchive", "IsEncryptedAsync").
+api_none(csharp, "AbstractWritableArchive", "IsSolidAsync").
+api_none(csharp, "AbstractWritableArchive", "PauseEntryRebuilding").
+api_none(csharp, "AbstractWritableArchive", "RemoveEntry").
+api_none(csharp, "AbstractWritableArchive", "RemoveEntryAsync").
+api_none(csharp, "AbstractWritableArchive", "TotalSizeAsync").
+api_none(csharp, "AbstractWritableArchive", "TotalUncompressedSizeAsync").
+api_none(csharp, "AceCrc", "").
+api_none(csharp, "AceCrc", "AceCrc16").
+api_none(csharp, "AceCrc", "AceCrc32").
+api_none(csharp, "AceEntry", "ToString").
+api_none(csharp, "AceFactory", "GetFilePart").
+api_none(csharp, "AceFactory", "GetSupportedExtensions").
+api_none(csharp, "AceFileHeader", "").
+api_none(csharp, "AceFileHeader", "GetCompressionQuality").
+api_none(csharp, "AceFileHeader", "GetCompressionType").
+api_none(csharp, "AceHeader", "").
+api_none(csharp, "AceMainHeader", "").
+api_none(csharp, "AceReader", "Cancel").
+api_none(csharp, "AceVolume", "").
+api_none(csharp, "AdcDecompressResult", "").
+api_none(csharp, "ArcEntry", "ToString").
+api_none(csharp, "ArcEntryHeader", "").
+api_none(csharp, "ArcEntryHeader", "ConvertToDateTime").
+api_none(csharp, "ArcEntryHeader", "LoadFrom").
+api_none(csharp, "ArcFactory", "GetFilePart").
+api_none(csharp, "ArcFactory", "GetSupportedExtensions").
+api_none(csharp, "ArcLzwStream", "").
+api_none(csharp, "ArcLzwStream", "Flush").
+api_none(csharp, "ArcLzwStream", "Seek").
+api_none(csharp, "ArcLzwStream", "SetLength").
+api_none(csharp, "ArcLzwStream", "Write").
+api_none(csharp, "ArcReader", "Cancel").
+api_none(csharp, "ArcVolume", "").
+api_none(csharp, "ArchiveEncoding", "").
+api_none(csharp, "ArchiveEncoding", "GetEncoding").
+api_none(csharp, "ArchiveEncodingExtensions", "GetEncoding").
+api_none(csharp, "ArchiveException", "").
+api_none(csharp, "ArchiveInformation", "").
+api_none(csharp, "ArchiveOperationException", "").
+api_none(csharp, "ArjEntry", "ToString").
+api_none(csharp, "ArjFactory", "GetFilePart").
+api_none(csharp, "ArjFactory", "GetSupportedExtensions").
+api_none(csharp, "ArjHeader", "").
+api_none(csharp, "ArjLocalHeader", "").
+api_none(csharp, "ArjLocalHeader", "CompressionMethodFromByte").
+api_none(csharp, "ArjMainHeader", "").
+api_none(csharp, "ArjReader", "Cancel").
+api_none(csharp, "ArjVolume", "").
+api_none(csharp, "ArmFilter", "Flush").
+api_none(csharp, "ArmFilter", "Init").
+api_none(csharp, "ArmFilter", "Read").
+api_none(csharp, "ArmFilter", "Seek").
+api_none(csharp, "ArmFilter", "SetBaseStream").
+api_none(csharp, "ArmFilter", "SetLength").
+api_none(csharp, "ArmFilter", "ValidateFilter").
+api_none(csharp, "ArmFilter", "Write").
+api_none(csharp, "ArmThumbFilter", "Flush").
+api_none(csharp, "ArmThumbFilter", "Init").
+api_none(csharp, "ArmThumbFilter", "Read").
+api_none(csharp, "ArmThumbFilter", "Seek").
+api_none(csharp, "ArmThumbFilter", "SetBaseStream").
+api_none(csharp, "ArmThumbFilter", "SetLength").
+api_none(csharp, "ArmThumbFilter", "ValidateFilter").
+api_none(csharp, "ArmThumbFilter", "Write").
+api_none(csharp, "AsyncEnumerableEx", "Empty").
+api_none(csharp, "AsyncEnumerableExtensions", "AggregateAsync").
+api_none(csharp, "BIT_CStream_t", "").
+api_none(csharp, "BIT_DStream_t", "").
+api_none(csharp, "BZip2CompressionProvider", "").
+api_none(csharp, "BZip2Stream", "Flush").
+api_none(csharp, "BZip2Stream", "IsBZip2").
+api_none(csharp, "BZip2Stream", "ReadByte").
+api_none(csharp, "BZip2Stream", "Seek").
+api_none(csharp, "BZip2Stream", "SetLength").
+api_none(csharp, "BZip2Stream", "WriteByte").
+api_none(csharp, "BinaryUtils", "ToLittleEndianBytes").
+api_none(csharp, "BitOperations", "LeadingZeroCount").
+api_none(csharp, "BitOperations", "Log2").
+api_none(csharp, "BitOperations", "RotateLeft").
+api_none(csharp, "BitOperations", "RotateRight").
+api_none(csharp, "BitOperations", "TrailingZeroCount").
+api_none(csharp, "BitReader", "").
+api_none(csharp, "BitReader", "AlignToByte").
+api_none(csharp, "BitReader", "ReadBit").
+api_none(csharp, "BitReader", "ReadBits").
+api_none(csharp, "BlockFilter", "Flush").
+api_none(csharp, "BlockFilter", "Seek").
+api_none(csharp, "BlockFilter", "SetLength").
+api_none(csharp, "BlockFilter", "Write").
+api_none(csharp, "BlockSummary", "").
+api_none(csharp, "BranchExecFilter", "").
+api_none(csharp, "BranchExecFilter", "ARMConverter").
+api_none(csharp, "BranchExecFilter", "ARMTConverter").
+api_none(csharp, "BranchExecFilter", "IA64Converter").
+api_none(csharp, "BranchExecFilter", "PowerPCConverter").
+api_none(csharp, "BranchExecFilter", "SPARCConverter").
+api_none(csharp, "BranchExecFilter", "X86Converter").
+api_none(csharp, "COVER_best_s", "").
+api_none(csharp, "COVER_ctx_t", "").
+api_none(csharp, "COVER_dictSelection", "").
+api_none(csharp, "COVER_epoch_info_t", "").
+api_none(csharp, "COVER_map_pair_t_s", "").
+api_none(csharp, "COVER_map_s", "").
+api_none(csharp, "COVER_segment_t", "").
+api_none(csharp, "COVER_tryParameters_data_s", "").
+api_none(csharp, "CRC32", "Combine").
+api_none(csharp, "CRC32", "ComputeCrc32").
+api_none(csharp, "CRC32", "SlurpBlock").
+api_none(csharp, "CompressionContext", "").
+api_none(csharp, "CompressionContext", "FromStream").
+api_none(csharp, "CompressionContext", "WithReaderOptions").
+api_none(csharp, "CompressionProviderBase", "").
+api_none(csharp, "CompressionProviderRegistry", "GetCompressingProvider").
+api_none(csharp, "CompressionProviderRegistry", "GetProvider").
+api_none(csharp, "CompressionProviderRegistry", "With").
+api_none(csharp, "ContextRequiredDecompressionProviderBase", "").
+api_none(csharp, "ContextRequiredDecompressionProviderBase", "CreateCompressStream").
+api_none(csharp, "ContextRequiredDecompressionProviderBase", "CreateDecompressStream").
+api_none(csharp, "ContextRequiredDecompressionProviderBase", "CreateDecompressStreamAsync").
+api_none(csharp, "Crc32", "Compute").
+api_none(csharp, "Crc32", "Update").
+api_none(csharp, "Crc32Stream", "").
+api_none(csharp, "Crc32Stream", "Compute").
+api_none(csharp, "Crc32Stream", "Flush").
+api_none(csharp, "Crc32Stream", "FlushAsync").
+api_none(csharp, "Crc32Stream", "Read").
+api_none(csharp, "Crc32Stream", "ReadAsync").
+api_none(csharp, "Crc32Stream", "Seek").
+api_none(csharp, "Crc32Stream", "SetLength").
+api_none(csharp, "Crc32Stream", "WriteByte").
+api_none(csharp, "Crc64", "CalculateHash").
+api_none(csharp, "Crc64", "Compute").
+api_none(csharp, "Crc64", "ComputeXz").
+api_none(csharp, "Crc64", "CreateTable").
+api_none(csharp, "Crc64", "UpdateXz").
+api_none(csharp, "CrcCheckStream", "").
+api_none(csharp, "CrcCheckStream", "Flush").
+api_none(csharp, "CrcCheckStream", "Read").
+api_none(csharp, "CrcCheckStream", "Seek").
+api_none(csharp, "CrcCheckStream", "SetLength").
+api_none(csharp, "CrcCheckStream", "Write").
+api_none(csharp, "CrcCheckStream", "WriteAsync").
+api_none(csharp, "CryptographicException", "").
+api_none(csharp, "DTableDesc", "").
+api_none(csharp, "DataDescriptorStream", "").
+api_none(csharp, "DataDescriptorStream", "Flush").
+api_none(csharp, "DataDescriptorStream", "Read").
+api_none(csharp, "DataDescriptorStream", "Seek").
+api_none(csharp, "DataDescriptorStream", "SetLength").
+api_none(csharp, "DataDescriptorStream", "Write").
+api_none(csharp, "Decoder", "").
+api_none(csharp, "DecompressionOnlyProviderBase", "").
+api_none(csharp, "DecompressionOnlyProviderBase", "CreateCompressStream").
+api_none(csharp, "DecompressionStream", "Flush").
+api_none(csharp, "DecompressionStream", "Seek").
+api_none(csharp, "DecompressionStream", "SetLength").
+api_none(csharp, "DecompressionStream", "Write").
+api_none(csharp, "Deflate64CompressionProvider", "").
+api_none(csharp, "Deflate64CompressionProvider", "CreateCompressStream").
+api_none(csharp, "Deflate64CompressionProvider", "CreateDecompressStream").
+api_none(csharp, "Deflate64Stream", "").
+api_none(csharp, "Deflate64Stream", "Flush").
+api_none(csharp, "Deflate64Stream", "Read").
+api_none(csharp, "Deflate64Stream", "Seek").
+api_none(csharp, "Deflate64Stream", "SetLength").
+api_none(csharp, "Deflate64Stream", "Write").
+api_none(csharp, "DeflateCompressionProvider", "").
+api_none(csharp, "DeflateCompressionProvider", "CreateCompressStream").
+api_none(csharp, "DeflateCompressionProvider", "CreateDecompressStream").
+api_none(csharp, "DeflateStream", "").
+api_none(csharp, "DeflateStream", "Seek").
+api_none(csharp, "DeflateStream", "SetLength").
+api_none(csharp, "DosDateTime", "").
+api_none(csharp, "EStats_ress_t", "").
+api_none(csharp, "Entry", "ToString").
+api_none(csharp, "EntryStream", "Flush").
+api_none(csharp, "EntryStream", "FlushAsync").
+api_none(csharp, "EntryStream", "Read").
+api_none(csharp, "EntryStream", "ReadByte").
+api_none(csharp, "EntryStream", "Seek").
+api_none(csharp, "EntryStream", "SetLength").
+api_none(csharp, "EntryStream", "Write").
+api_none(csharp, "EntryStream", "WriteAsync").
+api_none(csharp, "EnumerableExtensions", "ToAsyncEnumerable").
+api_none(csharp, "EstimatedBlockSize", "").
+api_none(csharp, "ExplodeCompressionProvider", "").
+api_none(csharp, "ExplodeCompressionProvider", "CreateCompressStream").
+api_none(csharp, "ExplodeCompressionProvider", "CreateDecompressStream").
+api_none(csharp, "ExplodeStream", "Flush").
+api_none(csharp, "ExplodeStream", "Read").
+api_none(csharp, "ExplodeStream", "Seek").
+api_none(csharp, "ExplodeStream", "SetLength").
+api_none(csharp, "ExplodeStream", "Write").
+api_none(csharp, "ExtractionException", "").
+api_none(csharp, "ExtractionOptions", "").
+api_none(csharp, "FASTCOVER_accel_t", "").
+api_none(csharp, "FASTCOVER_ctx_t", "").
+api_none(csharp, "FASTCOVER_tryParameters_data_s", "").
+api_none(csharp, "FPStats", "").
+api_none(csharp, "FSE_CState_t", "").
+api_none(csharp, "FSE_DState_t", "").
+api_none(csharp, "FSE_DTableHeader", "").
+api_none(csharp, "FSE_DecompressWksp", "").
+api_none(csharp, "FSE_decode_t", "").
+api_none(csharp, "FSE_symbolCompressionTransform", "").
+api_none(csharp, "Factory", "GetFilePart").
+api_none(csharp, "Fingerprint", "").
+api_none(csharp, "GZipArchive", "IsEncryptedAsync").
+api_none(csharp, "GZipArchive", "IsSolidAsync").
+api_none(csharp, "GZipArchive", "PauseEntryRebuilding").
+api_none(csharp, "GZipArchive", "RemoveEntry").
+api_none(csharp, "GZipArchive", "RemoveEntryAsync").
+api_none(csharp, "GZipArchive", "TotalSizeAsync").
+api_none(csharp, "GZipArchive", "TotalUncompressedSizeAsync").
+api_none(csharp, "GZipArchiveEntry", "ToString").
+api_none(csharp, "GZipCompressionProvider", "").
+api_none(csharp, "GZipCompressionProvider", "CreateCompressStream").
+api_none(csharp, "GZipEntry", "ToString").
+api_none(csharp, "GZipFactory", "GetFilePart").
+api_none(csharp, "GZipFactory", "GetSupportedExtensions").
+api_none(csharp, "GZipReader", "Cancel").
+api_none(csharp, "GZipWriter", "WriteDirectory").
+api_none(csharp, "GZipWriter", "WriteDirectoryAsync").
+api_none(csharp, "GZipWriterOptions", "").
+api_none(csharp, "HUF_CStream_t", "").
+api_none(csharp, "HUF_CTableHeader", "").
+api_none(csharp, "HUF_CompressWeightsWksp", "").
+api_none(csharp, "HUF_DEltX1", "").
+api_none(csharp, "HUF_DEltX2", "").
+api_none(csharp, "HUF_DecompressFastArgs", "").
+api_none(csharp, "HUF_ReadDTableX1_Workspace", "").
+api_none(csharp, "HUF_ReadDTableX2_Workspace", "").
+api_none(csharp, "HUF_WriteCTableWksp", "").
+api_none(csharp, "HUF_buildCTable_wksp_tables", "").
+api_none(csharp, "HUF_compress_tables_t", "").
+api_none(csharp, "HistoryIterator", "").
+api_none(csharp, "HistoryIterator", "Dispose").
+api_none(csharp, "HistoryIterator", "Reset").
+api_none(csharp, "HuffTree", "").
+api_none(csharp, "HuffTree", "BuildTree").
+api_none(csharp, "HuffTree", "ReadEntry").
+api_none(csharp, "HuffTree", "SetSingle").
+api_none(csharp, "HuftTree", "huftbuid").
+api_none(csharp, "HwUnshrink", "").
+api_none(csharp, "IA64Filter", "Flush").
+api_none(csharp, "IA64Filter", "Init").
+api_none(csharp, "IA64Filter", "Read").
+api_none(csharp, "IA64Filter", "Seek").
+api_none(csharp, "IA64Filter", "SetBaseStream").
+api_none(csharp, "IA64Filter", "SetLength").
+api_none(csharp, "IA64Filter", "ValidateFilter").
+api_none(csharp, "IA64Filter", "Write").
+api_none(csharp, "InBuff_t", "").
+api_none(csharp, "IncompleteArchiveException", "").
+api_none(csharp, "InvalidFormatException", "").
+api_none(csharp, "LHDecoderStream", "").
+api_none(csharp, "LHDecoderStream", "Flush").
+api_none(csharp, "LHDecoderStream", "Read").
+api_none(csharp, "LHDecoderStream", "Seek").
+api_none(csharp, "LHDecoderStream", "SetLength").
+api_none(csharp, "LHDecoderStream", "Write").
+api_none(csharp, "LZipCompressionProvider", "").
+api_none(csharp, "LZipStream", "Flush").
+api_none(csharp, "LZipStream", "Seek").
+api_none(csharp, "LZipStream", "SetLength").
+api_none(csharp, "LZipStream", "WriteByte").
+api_none(csharp, "LZipStream", "WriteHeaderSize").
+api_none(csharp, "Lh5DecoderCfg", "").
+api_none(csharp, "Lh7DecoderCfg", "").
+api_none(csharp, "LhaStream", "").
+api_none(csharp, "LhaStream", "Flush").
+api_none(csharp, "LhaStream", "Seek").
+api_none(csharp, "LhaStream", "SetLength").
+api_none(csharp, "LhaStream", "Write").
+api_none(csharp, "Lzma2Filter", "Flush").
+api_none(csharp, "Lzma2Filter", "Init").
+api_none(csharp, "Lzma2Filter", "Read").
+api_none(csharp, "Lzma2Filter", "ReadByte").
+api_none(csharp, "Lzma2Filter", "Seek").
+api_none(csharp, "Lzma2Filter", "SetLength").
+api_none(csharp, "Lzma2Filter", "ValidateFilter").
+api_none(csharp, "Lzma2Filter", "Write").
+api_none(csharp, "LzmaCompressingProvider", "").
+api_none(csharp, "LzmaCompressingProvider", "GetCompressionProperties").
+api_none(csharp, "LzmaCompressingProvider", "GetPostCompressionData").
+api_none(csharp, "LzmaCompressingProvider", "GetPreCompressionData").
+api_none(csharp, "LzmaEncoderProperties", "").
+api_none(csharp, "LzmaStream", "Flush").
+api_none(csharp, "LzmaStream", "Seek").
+api_none(csharp, "LzmaStream", "SetLength").
+api_none(csharp, "LzwCompressionProvider", "").
+api_none(csharp, "LzwCompressionProvider", "CreateCompressStream").
+api_none(csharp, "LzwCompressionProvider", "CreateDecompressStream").
+api_none(csharp, "LzwEntry", "ToString").
+api_none(csharp, "LzwFactory", "GetFilePart").
+api_none(csharp, "LzwFactory", "GetSupportedExtensions").
+api_none(csharp, "LzwFactory", "IsArchive").
+api_none(csharp, "LzwReader", "Cancel").
+api_none(csharp, "LzwStream", "").
+api_none(csharp, "LzwStream", "Flush").
+api_none(csharp, "LzwStream", "IsLzwStream").
+api_none(csharp, "LzwStream", "Read").
+api_none(csharp, "LzwStream", "ReadByte").
+api_none(csharp, "LzwStream", "Seek").
+api_none(csharp, "LzwStream", "SetLength").
+api_none(csharp, "LzwStream", "Write").
+api_none(csharp, "LzwStream", "WriteByte").
+api_none(csharp, "Methods", "ZDICT_getErrorName").
+api_none(csharp, "Methods", "ZDICT_isError").
+api_none(csharp, "Methods", "ZSTD_CCtxParams_init").
+api_none(csharp, "Methods", "ZSTD_CCtxParams_reset").
+api_none(csharp, "Methods", "ZSTD_CCtx_refThreadPool").
+api_none(csharp, "Methods", "ZSTD_CCtx_setParametersUsingCCtxParams").
+api_none(csharp, "Methods", "ZSTD_CCtx_setPledgedSrcSize").
+api_none(csharp, "Methods", "ZSTD_CStreamInSize").
+api_none(csharp, "Methods", "ZSTD_CStreamOutSize").
+api_none(csharp, "Methods", "ZSTD_DCtx_setFormat").
+api_none(csharp, "Methods", "ZSTD_DCtx_setMaxWindowSize").
+api_none(csharp, "Methods", "ZSTD_DCtx_setParameter").
+api_none(csharp, "Methods", "ZSTD_DStreamInSize").
+api_none(csharp, "Methods", "ZSTD_DStreamOutSize").
+api_none(csharp, "Methods", "ZSTD_cParam_getBounds").
+api_none(csharp, "Methods", "ZSTD_checkCParams").
+api_none(csharp, "Methods", "ZSTD_compressBound").
+api_none(csharp, "Methods", "ZSTD_createThreadPool").
+api_none(csharp, "Methods", "ZSTD_dParam_getBounds").
+api_none(csharp, "Methods", "ZSTD_decodingBufferSize_min").
+api_none(csharp, "Methods", "ZSTD_defaultCLevel").
+api_none(csharp, "Methods", "ZSTD_estimateDCtxSize").
+api_none(csharp, "Methods", "ZSTD_estimateDDictSize").
+api_none(csharp, "Methods", "ZSTD_estimateDStreamSize").
+api_none(csharp, "Methods", "ZSTD_getDictID_fromCDict").
+api_none(csharp, "Methods", "ZSTD_getDictID_fromDDict").
+api_none(csharp, "Methods", "ZSTD_getErrorCode").
+api_none(csharp, "Methods", "ZSTD_getErrorName").
+api_none(csharp, "Methods", "ZSTD_getErrorString").
+api_none(csharp, "Methods", "ZSTD_insertBlock").
+api_none(csharp, "Methods", "ZSTD_isError").
+api_none(csharp, "Methods", "ZSTD_maxCLevel").
+api_none(csharp, "Methods", "ZSTD_mergeBlockDelimiters").
+api_none(csharp, "Methods", "ZSTD_minCLevel").
+api_none(csharp, "Methods", "ZSTD_nextSrcSizeToDecompress").
+api_none(csharp, "Methods", "ZSTD_sequenceBound").
+api_none(csharp, "Methods", "ZSTD_sizeof_CDict").
+api_none(csharp, "Methods", "ZSTD_sizeof_DCtx").
+api_none(csharp, "Methods", "ZSTD_sizeof_DDict").
+api_none(csharp, "Methods", "ZSTD_sizeof_DStream").
+api_none(csharp, "Methods", "ZSTD_versionNumber").
+api_none(csharp, "Methods", "ZSTD_versionString").
+api_none(csharp, "MultiVolumeExtractionException", "").
+api_none(csharp, "MultipartStreamRequiredException", "").
+api_none(csharp, "NET8_0_OR_GREATER", "").
+api_none(csharp, "NET8_0_OR_GREATER", "CreateArchive").
+api_none(csharp, "NET8_0_OR_GREATER", "CreateAsyncArchive").
+api_none(csharp, "PooledMemoryStream", "Flush").
+api_none(csharp, "PooledMemoryStream", "GetBuffer").
+api_none(csharp, "PooledMemoryStream", "ReadByte").
+api_none(csharp, "PooledMemoryStream", "Seek").
+api_none(csharp, "PooledMemoryStream", "TryGetBuffer").
+api_none(csharp, "PooledMemoryStream", "WriteTo").
+api_none(csharp, "PowerPCFilter", "Flush").
+api_none(csharp, "PowerPCFilter", "Init").
+api_none(csharp, "PowerPCFilter", "Read").
+api_none(csharp, "PowerPCFilter", "Seek").
+api_none(csharp, "PowerPCFilter", "SetBaseStream").
+api_none(csharp, "PowerPCFilter", "SetLength").
+api_none(csharp, "PowerPCFilter", "ValidateFilter").
+api_none(csharp, "PowerPCFilter", "Write").
+api_none(csharp, "PpmdCompressingProvider", "").
+api_none(csharp, "PpmdCompressingProvider", "GetCompressionProperties").
+api_none(csharp, "PpmdCompressingProvider", "GetPostCompressionData").
+api_none(csharp, "PpmdCompressingProvider", "GetPreCompressionData").
+api_none(csharp, "PpmdProperties", "").
+api_none(csharp, "PpmdStream", "Flush").
+api_none(csharp, "PpmdStream", "Seek").
+api_none(csharp, "PpmdStream", "SetLength").
+api_none(csharp, "ProgressReport", "").
+api_none(csharp, "RLE", "UnpackRLE").
+api_none(csharp, "RSyncState_t", "").
+api_none(csharp, "Range", "").
+api_none(csharp, "RarArchive", "IsEncryptedAsync").
+api_none(csharp, "RarArchive", "TotalSizeAsync").
+api_none(csharp, "RarArchive", "TotalUncompressedSizeAsync").
+api_none(csharp, "RarArchiveEntry", "ToString").
+api_none(csharp, "RarEntry", "ToString").
+api_none(csharp, "RarFactory", "GetSupportedExtensions").
+api_none(csharp, "RarHeaderFactory", "").
+api_none(csharp, "RarReader", "Cancel").
+api_none(csharp, "RarReaderEntry", "ToString").
+api_none(csharp, "RawSeqStore_t", "").
+api_none(csharp, "ReadOnlyStream", "Flush").
+api_none(csharp, "ReadOnlyStream", "Seek").
+api_none(csharp, "ReadOnlyStream", "SetLength").
+api_none(csharp, "ReadOnlyStream", "Write").
+api_none(csharp, "ReaderCancelledException", "").
+api_none(csharp, "ReaderOptions", "").
+api_none(csharp, "ReaderOptions", "ForEncoding").
+api_none(csharp, "ReaderOptions", "ForEncryptedArchive").
+api_none(csharp, "ReaderOptions", "ForSelfExtractingArchive").
+api_none(csharp, "ReaderOptions", "WithArchiveEncoding").
+api_none(csharp, "ReaderOptions", "WithBufferSize").
+api_none(csharp, "ReaderOptions", "WithDisableCheckIncomplete").
+api_none(csharp, "ReaderOptions", "WithExtensionHint").
+api_none(csharp, "ReaderOptions", "WithLeaveStreamOpen").
+api_none(csharp, "ReaderOptions", "WithLookForHeader").
+api_none(csharp, "ReaderOptions", "WithPassword").
+api_none(csharp, "ReaderOptions", "WithProgress").
+api_none(csharp, "ReaderOptions", "WithProviders").
+api_none(csharp, "ReaderOptions", "WithRewindableBufferSize").
+api_none(csharp, "ReaderOptionsExtensions", "WithArchiveEncoding").
+api_none(csharp, "ReaderOptionsExtensions", "WithBufferSize").
+api_none(csharp, "ReaderOptionsExtensions", "WithDisableCheckIncomplete").
+api_none(csharp, "ReaderOptionsExtensions", "WithExtensionHint").
+api_none(csharp, "ReaderOptionsExtensions", "WithLeaveStreamOpen").
+api_none(csharp, "ReaderOptionsExtensions", "WithLookForHeader").
+api_none(csharp, "ReaderOptionsExtensions", "WithPassword").
+api_none(csharp, "ReaderOptionsExtensions", "WithProgress").
+api_none(csharp, "ReaderOptionsExtensions", "WithProviders").
+api_none(csharp, "ReaderOptionsExtensions", "WithRewindableBufferSize").
+api_none(csharp, "Reduce1CompressionProvider", "").
+api_none(csharp, "Reduce1CompressionProvider", "CreateCompressStream").
+api_none(csharp, "Reduce1CompressionProvider", "CreateDecompressStream").
+api_none(csharp, "Reduce2CompressionProvider", "").
+api_none(csharp, "Reduce2CompressionProvider", "CreateCompressStream").
+api_none(csharp, "Reduce2CompressionProvider", "CreateDecompressStream").
+api_none(csharp, "Reduce3CompressionProvider", "").
+api_none(csharp, "Reduce3CompressionProvider", "CreateCompressStream").
+api_none(csharp, "Reduce3CompressionProvider", "CreateDecompressStream").
+api_none(csharp, "Reduce4CompressionProvider", "").
+api_none(csharp, "Reduce4CompressionProvider", "CreateCompressStream").
+api_none(csharp, "Reduce4CompressionProvider", "CreateDecompressStream").
+api_none(csharp, "ReduceCompressionProviderBase", "").
+api_none(csharp, "ReduceCompressionProviderBase", "CreateCompressStream").
+api_none(csharp, "ReduceCompressionProviderBase", "CreateDecompressStream").
+api_none(csharp, "ReduceStream", "Create").
+api_none(csharp, "ReduceStream", "Flush").
+api_none(csharp, "ReduceStream", "Read").
+api_none(csharp, "ReduceStream", "Seek").
+api_none(csharp, "ReduceStream", "SetLength").
+api_none(csharp, "ReduceStream", "Write").
+api_none(csharp, "RingBuffer", "").
+api_none(csharp, "RingBuffer", "IterFromOffset").
+api_none(csharp, "RingBuffer", "IterFromPos").
+api_none(csharp, "RingBuffer", "Push").
+api_none(csharp, "RingBuffer", "SetCursor").
+api_none(csharp, "RoundBuff_t", "").
+api_none(csharp, "RunLength90Stream", "").
+api_none(csharp, "RunLength90Stream", "Flush").
+api_none(csharp, "RunLength90Stream", "Read").
+api_none(csharp, "RunLength90Stream", "Seek").
+api_none(csharp, "RunLength90Stream", "SetLength").
+api_none(csharp, "RunLength90Stream", "Write").
+api_none(csharp, "SeqCollector", "").
+api_none(csharp, "SeqDef_s", "").
+api_none(csharp, "SeqStore_t", "").
+api_none(csharp, "SerialState", "").
+api_none(csharp, "SevenZipArchive", "IsEncryptedAsync").
+api_none(csharp, "SevenZipArchive", "TotalSizeAsync").
+api_none(csharp, "SevenZipArchive", "TotalUncompressedSizeAsync").
+api_none(csharp, "SevenZipArchiveEntry", "ToString").
+api_none(csharp, "SevenZipEntry", "ToString").
+api_none(csharp, "SevenZipFactory", "").
+api_none(csharp, "SevenZipFactory", "GetFilePart").
+api_none(csharp, "SevenZipFactory", "GetSupportedExtensions").
+api_none(csharp, "SevenZipFactory", "OpenAsyncWriter").
+api_none(csharp, "SevenZipFactory", "OpenWriter").
+api_none(csharp, "SevenZipVolume", "").
+api_none(csharp, "SevenZipWriter", "").
+api_none(csharp, "SevenZipWriter", "WriteDirectory").
+api_none(csharp, "SevenZipWriter", "WriteDirectoryAsync").
+api_none(csharp, "SevenZipWriterOptions", "").
+api_none(csharp, "SharpCompressException", "").
+api_none(csharp, "SharpCompressStream", "").
+api_none(csharp, "SharpCompressStream", "BaseStream").
+api_none(csharp, "SharpCompressStream", "Create").
+api_none(csharp, "SharpCompressStream", "CreateNonDisposing").
+api_none(csharp, "SharpCompressStream", "Flush").
+api_none(csharp, "SharpCompressStream", "FlushAsync").
+api_none(csharp, "SharpCompressStream", "Rewind").
+api_none(csharp, "SharpCompressStream", "Seek").
+api_none(csharp, "SharpCompressStream", "SetLength").
+api_none(csharp, "SharpCompressStream", "StartRecording").
+api_none(csharp, "SharpCompressStream", "StopRecording").
+api_none(csharp, "ShrinkCompressionProvider", "").
+api_none(csharp, "ShrinkCompressionProvider", "CreateCompressStream").
+api_none(csharp, "ShrinkCompressionProvider", "CreateDecompressStream").
+api_none(csharp, "SourceStream", "").
+api_none(csharp, "SourceStream", "Flush").
+api_none(csharp, "SourceStream", "SetLength").
+api_none(csharp, "SourceStream", "Write").
+api_none(csharp, "SparcFilter", "Flush").
+api_none(csharp, "SparcFilter", "Init").
+api_none(csharp, "SparcFilter", "Read").
+api_none(csharp, "SparcFilter", "Seek").
+api_none(csharp, "SparcFilter", "SetBaseStream").
+api_none(csharp, "SparcFilter", "SetLength").
+api_none(csharp, "SparcFilter", "ValidateFilter").
+api_none(csharp, "SparcFilter", "Write").
+api_none(csharp, "SqueezeStream", "Flush").
+api_none(csharp, "SqueezeStream", "Read").
+api_none(csharp, "SqueezeStream", "Seek").
+api_none(csharp, "SqueezeStream", "SetLength").
+api_none(csharp, "SqueezeStream", "Write").
+api_none(csharp, "SyncPoint", "").
+api_none(csharp, "SystemDeflateCompressionProvider", "").
+api_none(csharp, "SystemGZipCompressionProvider", "").
+api_none(csharp, "TarArchive", "IsEncryptedAsync").
+api_none(csharp, "TarArchive", "IsSolidAsync").
+api_none(csharp, "TarArchive", "PauseEntryRebuilding").
+api_none(csharp, "TarArchive", "RemoveEntry").
+api_none(csharp, "TarArchive", "RemoveEntryAsync").
+api_none(csharp, "TarArchive", "TotalSizeAsync").
+api_none(csharp, "TarArchive", "TotalUncompressedSizeAsync").
+api_none(csharp, "TarArchiveEntry", "ToString").
+api_none(csharp, "TarEntry", "ToString").
+api_none(csharp, "TarFactory", "GetFilePart").
+api_none(csharp, "TarFactory", "GetSupportedExtensions").
+api_none(csharp, "TarReader", "Cancel").
+api_none(csharp, "TarVolume", "").
+api_none(csharp, "TarWrapper", "").
+api_none(csharp, "TarWriterOptions", "").
+api_none(csharp, "ThrowHelper", "EnsureContentSizeOk").
+api_none(csharp, "TreeEntry", "Branch").
+api_none(csharp, "TreeEntry", "Leaf").
+api_none(csharp, "UnsafeHelper", "assert").
+api_none(csharp, "UnsafeHelper", "free").
+api_none(csharp, "UnsafeHelper", "malloc").
+api_none(csharp, "UnsafeHelper", "memcmp").
+api_none(csharp, "UnsafeHelper", "memmove").
+api_none(csharp, "WriterOptions", "").
+api_none(csharp, "WriterOptions", "ForGZip").
+api_none(csharp, "WriterOptions", "ForTar").
+api_none(csharp, "WriterOptions", "ForZip").
+api_none(csharp, "WriterOptions", "WithArchiveEncoding").
+api_none(csharp, "WriterOptions", "WithBufferSize").
+api_none(csharp, "WriterOptions", "WithCompressionLevel").
+api_none(csharp, "WriterOptions", "WithLeaveStreamOpen").
+api_none(csharp, "WriterOptions", "WithProgress").
+api_none(csharp, "WriterOptions", "WithProviders").
+api_none(csharp, "WriterOptionsExtensions", "WithArchiveEncoding").
+api_none(csharp, "WriterOptionsExtensions", "WithBufferSize").
+api_none(csharp, "WriterOptionsExtensions", "WithCompressionLevel").
+api_none(csharp, "WriterOptionsExtensions", "WithLeaveStreamOpen").
+api_none(csharp, "WriterOptionsExtensions", "WithProgress").
+api_none(csharp, "WriterOptionsExtensions", "WithProviders").
+api_none(csharp, "X86Filter", "Flush").
+api_none(csharp, "X86Filter", "Init").
+api_none(csharp, "X86Filter", "Read").
+api_none(csharp, "X86Filter", "Seek").
+api_none(csharp, "X86Filter", "SetBaseStream").
+api_none(csharp, "X86Filter", "SetLength").
+api_none(csharp, "X86Filter", "ValidateFilter").
+api_none(csharp, "X86Filter", "Write").
+api_none(csharp, "XXH32_canonical_t", "").
+api_none(csharp, "XXH32_state_s", "").
+api_none(csharp, "XXH64_canonical_t", "").
+api_none(csharp, "XXH64_state_s", "").
+api_none(csharp, "XZBlock", "Flush").
+api_none(csharp, "XZBlock", "Seek").
+api_none(csharp, "XZBlock", "SetLength").
+api_none(csharp, "XZBlock", "Write").
+api_none(csharp, "XZFooter", "").
+api_none(csharp, "XZHeader", "").
+api_none(csharp, "XZIndex", "").
+api_none(csharp, "XZIndexMarkerReachedException", "").
+api_none(csharp, "XZIndexRecord", "FromBinaryReader").
+api_none(csharp, "XZReadOnlyStream", "").
+api_none(csharp, "XZReadOnlyStream", "Flush").
+api_none(csharp, "XZReadOnlyStream", "Seek").
+api_none(csharp, "XZReadOnlyStream", "SetLength").
+api_none(csharp, "XZReadOnlyStream", "Write").
+api_none(csharp, "XZStream", "").
+api_none(csharp, "XZStream", "Flush").
+api_none(csharp, "XZStream", "Seek").
+api_none(csharp, "XZStream", "SetLength").
+api_none(csharp, "XZStream", "Write").
+api_none(csharp, "XzCompressionProvider", "").
+api_none(csharp, "XzCompressionProvider", "CreateCompressStream").
+api_none(csharp, "XzCompressionProvider", "CreateDecompressStream").
+api_none(csharp, "ZDICT_cover_params_t", "").
+api_none(csharp, "ZDICT_fastCover_params_t", "").
+api_none(csharp, "ZDICT_legacy_params_t", "").
+api_none(csharp, "ZDICT_params_t", "").
+api_none(csharp, "ZSTDMT_CCtxPool", "").
+api_none(csharp, "ZSTDMT_CCtx_s", "").
+api_none(csharp, "ZSTDMT_bufferPool_s", "").
+api_none(csharp, "ZSTDMT_jobDescription", "").
+api_none(csharp, "ZSTD_BuildCTableWksp", "").
+api_none(csharp, "ZSTD_CCtx_params_s", "").
+api_none(csharp, "ZSTD_CCtx_s", "").
+api_none(csharp, "ZSTD_CDict_s", "").
+api_none(csharp, "ZSTD_DCtx_s", "").
+api_none(csharp, "ZSTD_DDictHashSet", "").
+api_none(csharp, "ZSTD_DDict_s", "").
+api_none(csharp, "ZSTD_MatchState_t", "").
+api_none(csharp, "ZSTD_OffsetInfo", "").
+api_none(csharp, "ZSTD_Sequence", "").
+api_none(csharp, "ZSTD_SequenceLength", "").
+api_none(csharp, "ZSTD_SequencePosition", "").
+api_none(csharp, "ZSTD_blockSplitCtx", "").
+api_none(csharp, "ZSTD_blockState_t", "").
+api_none(csharp, "ZSTD_bounds", "").
+api_none(csharp, "ZSTD_compressedBlockState_t", "").
+api_none(csharp, "ZSTD_compressionParameters", "").
+api_none(csharp, "ZSTD_customMem", "").
+api_none(csharp, "ZSTD_cwksp", "").
+api_none(csharp, "ZSTD_entropyCTablesMetadata_t", "").
+api_none(csharp, "ZSTD_entropyCTables_t", "").
+api_none(csharp, "ZSTD_entropyDTables_t", "").
+api_none(csharp, "ZSTD_frameHeader", "").
+api_none(csharp, "ZSTD_frameParameters", "").
+api_none(csharp, "ZSTD_frameProgression", "").
+api_none(csharp, "ZSTD_frameSizeInfo", "").
+api_none(csharp, "ZSTD_fseCTablesMetadata_t", "").
+api_none(csharp, "ZSTD_fseCTables_t", "").
+api_none(csharp, "ZSTD_fseState", "").
+api_none(csharp, "ZSTD_hufCTablesMetadata_t", "").
+api_none(csharp, "ZSTD_hufCTables_t", "").
+api_none(csharp, "ZSTD_inBuffer_s", "").
+api_none(csharp, "ZSTD_localDict", "").
+api_none(csharp, "ZSTD_match_t", "").
+api_none(csharp, "ZSTD_optLdm_t", "").
+api_none(csharp, "ZSTD_optimal_t", "").
+api_none(csharp, "ZSTD_outBuffer_s", "").
+api_none(csharp, "ZSTD_parameters", "").
+api_none(csharp, "ZSTD_prefixDict_s", "").
+api_none(csharp, "ZSTD_seqSymbol", "").
+api_none(csharp, "ZSTD_seqSymbol_header", "").
+api_none(csharp, "ZSTD_symbolEncodingTypeStats_t", "").
+api_none(csharp, "ZSTD_window_t", "").
+api_none(csharp, "ZStandardCompressionProvider", "").
+api_none(csharp, "ZipArchive", "IsEncryptedAsync").
+api_none(csharp, "ZipArchive", "IsSolidAsync").
+api_none(csharp, "ZipArchive", "PauseEntryRebuilding").
+api_none(csharp, "ZipArchive", "RemoveEntry").
+api_none(csharp, "ZipArchive", "RemoveEntryAsync").
+api_none(csharp, "ZipArchive", "TotalSizeAsync").
+api_none(csharp, "ZipArchive", "TotalUncompressedSizeAsync").
+api_none(csharp, "ZipArchiveEntry", "ToString").
+api_none(csharp, "ZipEntry", "ToString").
+api_none(csharp, "ZipFactory", "GetSupportedExtensions").
+api_none(csharp, "ZipFactory", "OpenAsyncWriter").
+api_none(csharp, "ZipFactory", "OpenWriter").
+api_none(csharp, "ZipReader", "Cancel").
+api_none(csharp, "ZipVolume", "").
+api_none(csharp, "ZipWriter", "").
+api_none(csharp, "ZipWriterEntryOptions", "").
+api_none(csharp, "ZipWriterOptions", "").
+api_none(csharp, "ZlibException", "").
+api_none(csharp, "ZlibStream", "").
+api_none(csharp, "ZlibStream", "Seek").
+api_none(csharp, "ZlibStream", "SetLength").
+api_none(csharp, "ZstdException", "").
+api_none(csharp, "_wksps_e__Union", "").
+api_none(csharp, "algo_time_t", "").
+api_none(csharp, "blockProperties_t", "").
+api_none(csharp, "buffer_s", "").
+api_none(csharp, "dictItem", "").
+api_none(csharp, "huftNode", "").
+api_none(csharp, "ldmEntry_t", "").
+api_none(csharp, "ldmMatchCandidate_t", "").
+api_none(csharp, "ldmParams_t", "").
+api_none(csharp, "ldmRollingHashState_t", "").
+api_none(csharp, "ldmState_t", "").
+api_none(csharp, "nodeElt_s", "").
+api_none(csharp, "offsetCount_t", "").
+api_none(csharp, "optState_t", "").
+api_none(csharp, "rankPos", "").
+api_none(csharp, "rankValCol_t", "").
+api_none(csharp, "rawSeq", "").
+api_none(csharp, "repcodes_s", "").
+api_none(csharp, "seqState_t", "").
+api_none(csharp, "seqStoreSplits", "").
+api_none(csharp, "seq_t", "").
+api_none(csharp, "sortedSymbol_t", "").

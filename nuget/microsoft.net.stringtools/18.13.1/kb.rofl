@@ -1,0 +1,18 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read microsoft.net.stringtools 18.13.1:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "microsoft.net.stringtools", "18.13.1", "https://github.com/dotnet/msbuild ed0dd0e9b4b0182110d0485ca119f8c04f41453f nuspec src/StringTools/StringTools.csproj", 10, 7, 20261213).
+pkg_type(nuget, "microsoft.net.stringtools", "18.13.1", "Microsoft/NET/StringTools", "FowlerNollVo1aHash").
+pkg_type(nuget, "microsoft.net.stringtools", "18.13.1", "Microsoft/NET/StringTools", "Strings").
+pkg_depends(nuget, "microsoft.net.stringtools", "18.13.1", "system.memory").
+pkg_depends(nuget, "microsoft.net.stringtools", "18.13.1", "system.runtime.compilerservices.unsafe").
+pkg_open_at(nuget, "microsoft.net.stringtools", "18.13.1", "InternableString", "", 1).
+pkg_open_at(nuget, "microsoft.net.stringtools", "18.13.1", "SpanBasedStringBuilder", "", 1).
+pkg_via(nuget, "microsoft.net.stringtools", "18.13.1", "src/StringTools/WeakStringCacheInterner.cs:WeakStringCacheInterner.Dispose", 1).
+pkg_via(nuget, "microsoft.net.stringtools", "18.13.1", "src/StringTools/WeakStringCacheInterner.cs:WeakStringCacheInterner.InternableToString", 1).

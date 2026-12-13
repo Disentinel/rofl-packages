@@ -1,0 +1,158 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. What the members of autofac 9.3.5 do outside the
+-- program, read by @csharp from the package's own source (rofl: domains/cs/software/code/csharp/packages/derive.rofl):
+-- api_effect where a member's function reaches the effect, api_none where every call it reaches is placed and none
+-- has an effect. A member with no row is open (kb.rofl says why). Keyed as @graph keys C#: the type's name as the
+-- program writes it, (Type, Method), (Type, "") its construction.
+api_effect(csharp, "ComponentNotRegisteredException", "", os_info).
+api_effect(csharp, "ContainerBuilder", "RegisterCallback", random).
+api_effect(csharp, "DeferredCallback", "", random).
+api_effect(csharp, "MatchingSignatureConstructorSelector", "SelectConstructorBinder", os_info).
+api_effect(csharp, "MatchingSignatureConstructorSelector", "SelectConstructorBinding", os_info).
+api_effect(csharp, "MetadataConfiguration", "For", os_info).
+api_effect(csharp, "MostParametersConstructorSelector", "SelectConstructorBinding", os_info).
+api_effect(csharp, "NamedParameter", "", os_info).
+api_effect(csharp, "OpenGenericDecoratorActivatorData", "", os_info).
+api_effect(csharp, "RegistrationData", "", clock).
+api_effect(csharp, "UniqueService", "", random).
+api_none(csharp, "ActivatedEventArgs", "").
+api_none(csharp, "ActivatingEventArgs", "").
+api_none(csharp, "ActivatingEventArgs", "ReplaceInstance").
+api_none(csharp, "AnyConcreteTypeNotAlreadyRegisteredSource", "").
+api_none(csharp, "AnyConcreteTypeNotAlreadyRegisteredSource", "ToString").
+api_none(csharp, "AnyConcreteTypeNotAlreadyRegisteredSource", "WithRegistrationsAs").
+api_none(csharp, "AnyConcreteTypeNotAlreadyRegisteredSourceExtensions", "WithRegistrationsAs").
+api_none(csharp, "AutowiringParameter", "").
+api_none(csharp, "BoundConstructor", "ForBindFailure").
+api_none(csharp, "BoundConstructor", "ForBindSuccess").
+api_none(csharp, "BoundConstructor", "ToString").
+api_none(csharp, "ComponentPipelineBuildingArgs", "").
+api_none(csharp, "ComponentRegisteredEventArgs", "").
+api_none(csharp, "ComponentRegistration", "ConfigurePipeline").
+api_none(csharp, "ComponentRegistrationExtensions", "ConfigurePipeline").
+api_none(csharp, "ConcreteReflectionActivatorData", "").
+api_none(csharp, "ConstantParameter", "CanSupplyValue").
+api_none(csharp, "ContainerBuilder", "").
+api_none(csharp, "ContravariantRegistrationSource", "").
+api_none(csharp, "CoreEventMiddleware", "Execute").
+api_none(csharp, "CurrentScopeLifetime", "").
+api_none(csharp, "CurrentScopeLifetime", "FindScope").
+api_none(csharp, "DecoratorService", "").
+api_none(csharp, "DecoratorService", "ChangeType").
+api_none(csharp, "DecoratorService", "ToString").
+api_none(csharp, "DefaultConstructorFinder", "").
+api_none(csharp, "DefaultConstructorFinder", "FindConstructors").
+api_none(csharp, "DefaultDiagnosticTracer", "").
+api_none(csharp, "DefaultDiagnosticTracer", "Disable").
+api_none(csharp, "DefaultDiagnosticTracer", "Enable").
+api_none(csharp, "DefaultDiagnosticTracer", "EnableAll").
+api_none(csharp, "DefaultDiagnosticTracer", "IsEnabled").
+api_none(csharp, "DefaultPropertySelector", "").
+api_none(csharp, "DefaultValueParameter", "").
+api_none(csharp, "DefaultValueParameter", "CanSupplyValue").
+api_none(csharp, "DelegateActivator", "").
+api_none(csharp, "DelegatePropertySelector", "").
+api_none(csharp, "DelegatePropertySelector", "InjectProperty").
+api_none(csharp, "DependencyResolutionException", "").
+api_none(csharp, "DiagnosticTracerBase", "Disable").
+api_none(csharp, "DiagnosticTracerBase", "Enable").
+api_none(csharp, "DiagnosticTracerBase", "EnableAll").
+api_none(csharp, "DiagnosticTracerBase", "IsEnabled").
+api_none(csharp, "DynamicRegistrationStyle", "").
+api_none(csharp, "GeneratedFactoryActivatorData", "").
+api_none(csharp, "ImplicitRegistrationSource", "ToString").
+api_none(csharp, "KeyFilterAttribute", "").
+api_none(csharp, "KeyedService", "").
+api_none(csharp, "KeyedService", "ChangeType").
+api_none(csharp, "KeyedService", "Equals").
+api_none(csharp, "KeyedService", "GetHashCode").
+api_none(csharp, "KeyedService", "ToString").
+api_none(csharp, "LifetimeScopeBeginningEventArgs", "").
+api_none(csharp, "LifetimeScopeEndingEventArgs", "").
+api_none(csharp, "LightweightAdapterActivatorData", "").
+api_none(csharp, "MatchingScopeLifetime", "").
+api_none(csharp, "MatchingSignatureConstructorSelector", "").
+api_none(csharp, "Meta", "").
+api_none(csharp, "MetadataConfiguration", "").
+api_none(csharp, "MetadataFilterAttribute", "").
+api_none(csharp, "MetadataFilterAttribute", "CanResolveParameter").
+api_none(csharp, "MetadataFilterAttribute", "ResolveParameter").
+api_none(csharp, "MiddlewareDiagnosticData", "").
+api_none(csharp, "Module", "").
+api_none(csharp, "ModuleRegistrarData", "").
+api_none(csharp, "ModuleRegistrationExtensions", "OnlyIf").
+api_none(csharp, "MostParametersConstructorSelector", "").
+api_none(csharp, "NamedParameter", "CanSupplyValue").
+api_none(csharp, "NamedPropertyParameter", "CanSupplyValue").
+api_none(csharp, "OpenGenericDelegateActivatorData", "").
+api_none(csharp, "OpenGenericScanningActivatorData", "").
+api_none(csharp, "OperationDiagnosticTracerBase", "Disable").
+api_none(csharp, "OperationDiagnosticTracerBase", "Enable").
+api_none(csharp, "OperationDiagnosticTracerBase", "EnableAll").
+api_none(csharp, "OperationDiagnosticTracerBase", "IsEnabled").
+api_none(csharp, "OperationFailureDiagnosticData", "").
+api_none(csharp, "OperationStartDiagnosticData", "").
+api_none(csharp, "OperationSuccessDiagnosticData", "").
+api_none(csharp, "OperationTraceCompletedArgs", "").
+api_none(csharp, "Owned", "").
+api_none(csharp, "Parameter", "").
+api_none(csharp, "ParameterExtensions", "KeyedServiceKey").
+api_none(csharp, "ParameterExtensions", "TryGetKeyedServiceKey").
+api_none(csharp, "PositionalParameter", "").
+api_none(csharp, "PositionalParameter", "CanSupplyValue").
+api_none(csharp, "PreparingEventArgs", "").
+api_none(csharp, "ReflectionActivatorData", "").
+api_none(csharp, "ReflectionCacheSet", "").
+api_none(csharp, "ReflectionCacheSet", "RegisterExternalCache").
+api_none(csharp, "RegistrationBuilder", "ForDelegate").
+api_none(csharp, "RegistrationExtensions", "GetRegistrationId").
+api_none(csharp, "RegistrationExtensions", "NamedParameterMapping").
+api_none(csharp, "RegistrationExtensions", "OnlyIf").
+api_none(csharp, "RegistrationExtensions", "PositionalParameterMapping").
+api_none(csharp, "RegistrationExtensions", "Targeting").
+api_none(csharp, "RegistrationExtensions", "TypedParameterMapping").
+api_none(csharp, "RegistrationOptionsExtensions", "HasOption").
+api_none(csharp, "RegistrationSourceAddedEventArgs", "").
+api_none(csharp, "RequestDiagnosticData", "").
+api_none(csharp, "RequestFailureDiagnosticData", "").
+api_none(csharp, "ResolveOperationBeginningEventArgs", "").
+api_none(csharp, "ResolveOperationEndingEventArgs", "").
+api_none(csharp, "ResolveRequest", "").
+api_none(csharp, "ResolveRequest", "Equals").
+api_none(csharp, "ResolveRequestBeginningEventArgs", "").
+api_none(csharp, "ResolveRequestCompletingEventArgs", "").
+api_none(csharp, "ResolveRequestContext", "").
+api_none(csharp, "ResolvedParameter", "").
+api_none(csharp, "ResolvedParameter", "CanSupplyValue").
+api_none(csharp, "RootScopeLifetime", "").
+api_none(csharp, "RootScopeLifetime", "FindScope").
+api_none(csharp, "ScanningActivatorData", "").
+api_none(csharp, "SegmentedStack", "EnterSegment").
+api_none(csharp, "SegmentedStack", "GetEnumerator").
+api_none(csharp, "SegmentedStack", "Push").
+api_none(csharp, "Service", "").
+api_none(csharp, "Service", "Equals").
+api_none(csharp, "Service", "GetHashCode").
+api_none(csharp, "Service", "ToString").
+api_none(csharp, "ServicePipelines", "IsDefaultMiddleware").
+api_none(csharp, "ServiceRegistration", "").
+api_none(csharp, "ServiceRegistration", "Equals").
+api_none(csharp, "SimpleActivatorData", "").
+api_none(csharp, "SingleRegistrationStyle", "").
+api_none(csharp, "TypeExtensions", "GetDeclaredConstructors").
+api_none(csharp, "TypeExtensions", "GetDeclaredMethod").
+api_none(csharp, "TypeExtensions", "GetDeclaredProperty").
+api_none(csharp, "TypeExtensions", "GetDeclaredPublicConstructors").
+api_none(csharp, "TypeExtensions", "IsAssignableTo").
+api_none(csharp, "TypeExtensions", "IsInNamespace").
+api_none(csharp, "TypeExtensions", "IsInNamespaceOf").
+api_none(csharp, "TypedParameter", "").
+api_none(csharp, "TypedParameter", "CanSupplyValue").
+api_none(csharp, "TypedParameter", "From").
+api_none(csharp, "TypedService", "").
+api_none(csharp, "TypedService", "ChangeType").
+api_none(csharp, "TypedService", "Equals").
+api_none(csharp, "TypedService", "GetHashCode").
+api_none(csharp, "TypedService", "ToString").
+api_none(csharp, "UniqueService", "Equals").
+api_none(csharp, "UniqueService", "GetHashCode").
+api_none(csharp, "UniqueService", "ToString").

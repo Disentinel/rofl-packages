@@ -1,0 +1,431 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read azure.core 1.65.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "azure.core", "1.65.0", "https://github.com/Azure/azure-sdk-for-net 8523f10892616eea21961bae699420ddd2366b6a nuspec sdk/core/Azure.Core/src/Azure.Core.csproj", 490, 173, 20261213).
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "AsyncPageable").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "AzureCoreExtensions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "AzureKeyCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "AzureNamedKeyCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "AzureSasCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "ETag").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "HttpAuthorization").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "HttpRange").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "JsonPatchDocument").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "MatchConditions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "NullableResponse").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "Operation").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "Page").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "Pageable").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "PageableOperation").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "RequestConditions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "RequestContext").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "RequestFailedException").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "Response").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "ResponseError").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure", "SyncAsyncEventArgs").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "AccessToken").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "AzureCoreContext").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "AzureLocation").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "ClientOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "ContentType").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "DelayStrategy").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "DelegatedTokenCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "DiagnosticsOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "HttpHeader").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "HttpMessage").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "LockOrValue").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "MessageProcessingContext").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "MultipartResponse").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "RehydrationToken").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "Request").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "RequestContent").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "RequestFailedDetailsParser").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "RequestHeaders").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "RequestMethod").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "RequestUriBuilder").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "ResourceIdentifier").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "ResourceType").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "ResponseClassificationHandler").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "ResponseClassifier").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "ResponseHeaders").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "RetryOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "StatusCodeClassifier").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "TelemetryDetails").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "TokenCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core", "TokenRequestContext").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Diagnostics", "AzureEventSourceListener").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoArray").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoBoundingBox").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoCollection").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoLineString").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoLineStringCollection").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoLinearRing").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoObject").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoPoint").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoPointCollection").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoPolygon").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoPolygonCollection").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/GeoJson", "GeoPosition").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "DisposableHttpPipeline").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "Enumerable").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "Enumerator").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "HttpClientTransport").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "HttpPipeline").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "HttpPipelineBuilder").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "HttpPipelineOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "HttpPipelinePolicy").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "HttpPipelineSynchronousPolicy").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "HttpPipelineTransport").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "HttpPipelineTransportOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "RedirectPolicy").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "ServerCertificateCustomValidationArgs").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "WithCancellationTaskAwaitable").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "WithCancellationTaskAwaiter").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "WithCancellationValueTaskAwaitable").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Pipeline", "WithCancellationValueTaskAwaiter").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Serialization", "DynamicData").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Serialization", "JsonObjectSerializer").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Core/Serialization", "ObjectSerializer").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AuthenticationFailedException").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AuthenticationRecord").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AuthenticationRequiredException").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AuthorizationCodeCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AuthorizationCodeCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzureAuthorityHosts").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzureCliCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzureCliCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzureCredentialResolver").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzureDeveloperCliCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzureDeveloperCliCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzurePipelinesCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzurePipelinesCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "AzurePowerShellCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "BrowserCustomizationOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ChainedTokenCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ClientAssertionCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ClientAssertionCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ClientCertificateCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ClientCertificateCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ClientSecretCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ClientSecretCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ConfigurationExtensions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "CredentialUnavailableException").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "DefaultAzureCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "DefaultAzureCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "DeviceCodeCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "DeviceCodeInfo").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "EnvironmentCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "EnvironmentCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "IdentityModelFactory").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "InteractiveBrowserCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ManagedIdentityCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ManagedIdentityCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "ManagedIdentityId").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "OnBehalfOfCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "OnBehalfOfCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "SharedTokenCacheCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "SharedTokenCacheCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "TokenCacheData").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "TokenCachePersistenceOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "TokenCacheRefreshArgs").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "TokenCacheUpdatedArgs").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "TokenCredentialDiagnosticsOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "TokenCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "TokenRequestCallbackContext").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "UnsafeTokenCacheOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "UsernamePasswordCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "UsernamePasswordCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "VisualStudioCodeCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "VisualStudioCodeCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "VisualStudioCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "WorkloadIdentityCredential").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Identity", "WorkloadIdentityCredentialOptions").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Messaging", "CloudEvent").
+pkg_type(nuget, "azure.core", "1.65.0", "Azure/Messaging", "MessageContent").
+pkg_depends(nuget, "azure.core", "1.65.0", "microsoft.bcl.asyncinterfaces").
+pkg_depends(nuget, "azure.core", "1.65.0", "microsoft.extensions.configuration.abstractions").
+pkg_depends(nuget, "azure.core", "1.65.0", "microsoft.extensions.hosting.abstractions").
+pkg_depends(nuget, "azure.core", "1.65.0", "microsoft.identity.client").
+pkg_depends(nuget, "azure.core", "1.65.0", "microsoft.identity.client.extensions.msal").
+pkg_depends(nuget, "azure.core", "1.65.0", "system.clientmodel").
+pkg_depends(nuget, "azure.core", "1.65.0", "system.diagnostics.diagnosticsource").
+pkg_depends(nuget, "azure.core", "1.65.0", "system.memory").
+pkg_depends(nuget, "azure.core", "1.65.0", "system.memory.data").
+pkg_depends(nuget, "azure.core", "1.65.0", "system.numerics.vectors").
+pkg_depends(nuget, "azure.core", "1.65.0", "system.text.encodings.web").
+pkg_depends(nuget, "azure.core", "1.65.0", "system.text.json").
+pkg_depends(nuget, "azure.core", "1.65.0", "system.threading.tasks.extensions").
+pkg_derived_with(nuget, "azure.core", "1.65.0", "microsoft.identity.client/4.93.0/effects.rofl").
+pkg_derived_with(nuget, "azure.core", "1.65.0", "microsoft.identity.client.extensions.msal/4.93.0/effects.rofl").
+pkg_derived_with(nuget, "azure.core", "1.65.0", "system.clientmodel/1.17.0/effects.rofl").
+pkg_open_at(nuget, "azure.core", "1.65.0", "Argument", "AssertInRange", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "Argument", "AssertNotNull", 24).
+pkg_open_at(nuget, "azure.core", "1.65.0", "Argument", "AssertNotNullOrEmpty", 2).
+pkg_open_at(nuget, "azure.core", "1.65.0", "Argument", "AssertNotNullOrWhiteSpace", 4).
+pkg_open_at(nuget, "azure.core", "1.65.0", "BinaryData", "", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "BinaryData", "ToArray", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "BinaryData", "ToMemory", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "BinaryData", "ToStream", 2).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ConcurrentDictionary", "", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ConfiguredCancelableAsyncEnumerable", "WithCancellation", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ConfiguredTaskAwaiter", "GetResult", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ConfiguredTaskAwaiter", "OnCompleted", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ConfiguredTaskAwaiter", "UnsafeOnCompleted", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ConfiguredValueTaskAwaiter", "GetResult", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ConfiguredValueTaskAwaiter", "OnCompleted", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ConfiguredValueTaskAwaiter", "UnsafeOnCompleted", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "GetType", "", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "IAsyncEnumerable", "GetAsyncEnumerator", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "IAsyncEnumerator", "DisposeAsync", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "IAsyncEnumerator", "GetType", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "IConfiguration", "GetCredentialSettings", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "IServiceCollection", "TryAddEnumerable", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "JsonDocument", "Parse", 10).
+pkg_open_at(nuget, "azure.core", "1.65.0", "JsonElement", "GetObject", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "JsonSerializer", "Deserialize", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "JsonSerializer", "DeserializeAsync", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "JsonSerializer", "SerializeAsync", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "JsonSerializer", "SerializeToUtf8Bytes", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ManagedIdentityClient", "", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "NextLinkOperationImplementation", "Create", 4).
+pkg_open_at(nuget, "azure.core", "1.65.0", "NextLinkOperationImplementation", "UpdateStateAsync", 4).
+pkg_open_at(nuget, "azure.core", "1.65.0", "NextLinkOperationImplementation.Create", "UpdateStateAsync", 4).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ReferenceEquals", "", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "Trace", "WriteLine", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "ValueTask", "EnsureCompleted", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "XmlConvert", "ToTimeSpan", 1).
+pkg_open_at(nuget, "azure.core", "1.65.0", "str", "Equals", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/AsyncPageable.cs:103", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/AsyncPageable.cs:131", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/AsyncPageable.cs:139", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/AsyncPageable.cs:146", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/AzureLocation.cs:496", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ClientOptions.cs:156", 21).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ClientOptions.cs:163", 21).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ClientOptions.cs:167", 21).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ClientOptions.cs:171", 21).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ContentType.cs:72", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DelayStrategy.cs:79", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/DynamicData.cs:429", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/DynamicData.cs:475", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/HttpMessage.cs:217", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/HttpMessage.cs:224", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:109", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:172", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:189", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:244", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:260", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:276", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:294", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:37", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:60", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:90", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/AzurePipelinesCredential.cs:76", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientAssertionCredential.cs:134", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientAssertionCredential.cs:150", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientAssertionCredential.cs:187", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientAssertionCredential.cs:59", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientCertificateCredential.cs:253", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientCertificateCredential.cs:281", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientSecretCredential.cs:129", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientSecretCredential.cs:156", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/WorkloadIdentityCredential.cs:50", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Messaging/CloudEvent.cs:177", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Messaging/CloudEvent.cs:179", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Messaging/CloudEvent.cs:184", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Messaging/CloudEvent.cs:214", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Messaging/CloudEvent.cs:222", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Messaging/CloudEvent.cs:39", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/NullableResponseOfT.cs:36", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/NullableResponseOfT.cs:40", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/NullableResponseOfT.cs:43", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Operation.cs:269", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Operation.cs:273", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Operation.cs:277", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Operation.cs:39", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Operation.cs:56", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Operation.cs:77", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Operation.cs:94", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/OperationOfT.cs:142", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/OperationOfT.cs:147", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Page.cs:62", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Page.cs:70", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Page.cs:77", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pageable.cs:109", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pageable.cs:116", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pageable.cs:70", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pageable.cs:82", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/DisposableHttpPipeline.cs:46", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpClientTransport.Request.cs:21", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:110", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:167", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:176", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:235", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:244", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:260", 2).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:55", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:60", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipelineBuilder.cs:26", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Request.cs:16", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestContent.cs:110", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestContent.cs:130", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestContent.cs:22", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestContext.cs:61", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestFailedException.cs:153", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:108", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:28", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:46", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:56", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:67", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:78", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:88", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Response.cs:16", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResponseHeaders.cs:117", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResponseHeaders.cs:137", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResponseHeaders.cs:148", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResponseHeaders.cs:158", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResponseOfT.cs:43", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResponseOfT.cs:47", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/AzureCoreExtensions.cs:32", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/AzureCoreExtensions.cs:46", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/AzureCoreExtensions.cs:61", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/AsyncLockWithValue.cs:249", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/AsyncLockWithValue.cs:257", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/TaskExtensions.cs:142", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/StatusCodeClassifier.cs:55", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/TokenCredential.cs:46", 1).
+pkg_unplaced_at(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/TokenCredential.cs:55", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/AzureNamedKeyCredential.cs:AzureNamedKeyCredential.Update", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ContentType.cs:ContentType.Equals", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Diagnostics/AzureCoreEventSource.cs:AzureCoreEventSource.TokenBinding", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Diagnostics/AzureEventSourceListener.cs:AzureEventSourceListener.AzureEventSourceListener", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Diagnostics/AzureEventSourceListener.cs:AzureEventSourceListener.OnEventSourceCreated", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DiagnosticsOptions.cs:DiagnosticsOptions.DiagnosticsOptions", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/DynamicData.cs:DynamicData.Equals", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/DynamicDataOptions.cs:DynamicDataOptions.ToSerializerOptions", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.GetBoolean", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.GetString", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.ToString", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetByte", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetDecimal", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetDouble", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetInt16", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetInt32", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetInt64", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetSByte", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetSingle", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetUInt16", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetUInt32", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/DynamicData/MutableJsonElement.cs:MutableJsonElement.TryGetUInt64", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/GeoJson/GeoJsonConverter.cs:GeoJsonConverter.Read", 8).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/GeoJson/GeoJsonConverter.cs:GeoJsonConverter.Write", 8).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/GeoJson/GeoLinearRing.cs:GeoLinearRing.GeoLinearRing", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/HttpMessage.cs:HttpMessage.ApplyRequestContext", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/HttpMessage.cs:HttpMessage.HttpMessage", 6).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/HttpMessage.cs:HttpMessage.SetProperty", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/AuthenticationRecord.cs:AuthenticationRecord.DeserializeAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/AuthenticationRecord.cs:AuthenticationRecord.SerializeAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/AzureCredentialResolver.cs:AzureCredentialResolver.TryResolveInternal", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:ConfigurationExtensions.AddAzureClientCore", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:ConfigurationExtensions.ApplyAzureOpenAIDefaultScopeIfNeeded", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/ConfigurationExtensions.cs:ConfigurationExtensions.GetAzureCredentialSettings", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/CredentialDiagnosticScope.cs:CredentialDiagnosticScope.FailWrapAndThrow", 6).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/CredentialDiagnosticScope.cs:CredentialDiagnosticScope.Succeeded", 6).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/CredentialPipeline.cs:CredentialPipeline.GetInstance", 7).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/CredentialPipeline.cs:CredentialPipeline.StartGetTokenScope", 6).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/AuthorizationCodeCredential.cs:AuthorizationCodeCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/AzureCliCredential.cs:AzureCliCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/AzureDeveloperCliCredential.cs:AzureDeveloperCliCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/AzurePipelinesCredential.cs:AzurePipelinesCredential.CreateOidcRequestMessage", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/AzurePipelinesCredential.cs:AzurePipelinesCredential.GetOidcTokenResponse", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/AzurePipelinesCredential.cs:AzurePipelinesCredential.GetTokenCoreAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ChainedTokenCredential.cs:ChainedTokenCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ClientAssertionCredential.cs:ClientAssertionCredential.ClientAssertionCredential", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/CredentialOptionsMapper.cs:CredentialOptionsMapper.CreateFallbackOptions", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/CredentialOptionsMapper.cs:CredentialOptionsMapper.GetBrokerOptions", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/DefaultAzureCredential.cs:DefaultAzureCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/DefaultAzureCredentialOptions.cs:DefaultAzureCredentialOptions.DefaultAzureCredentialOptions", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/EnvironmentCredential.cs:EnvironmentCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/ManagedIdentityCredential.cs:ManagedIdentityCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/OnBehalfOfCredential.cs:OnBehalfOfCredential.GetTokenInternalAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/SharedTokenCacheCredential.cs:SharedTokenCacheCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/UsernamePasswordCredential.cs:UsernamePasswordCredential.Authenticate", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/UsernamePasswordCredential.cs:UsernamePasswordCredential.AuthenticateAsync", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/UsernamePasswordCredential.cs:UsernamePasswordCredential.AuthenticateImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/UsernamePasswordCredential.cs:UsernamePasswordCredential.GetTokenImplAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/VisualStudioCodeCredential.cs:VisualStudioCodeCredential.GetTokenImpl", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/Credentials/WorkloadIdentityCredential.cs:WorkloadIdentityCredential.GetTokenCoreAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/KubernetesProxyHttpHandler.cs:KubernetesProxyHttpHandler.KubernetesProxyHttpHandler", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/TenantIdResolver.cs:TenantIdResolver.Resolve", 6).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Identity/TenantIdResolver.cs:TenantIdResolver.ResolveAddionallyAllowedTenantIds", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Internal/ArrayBackedPropertyBag.cs:ArrayBackedPropertyBag.Set", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Internal/ArrayBackedPropertyBag.cs:ArrayBackedPropertyBag.TryGetValue", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/JsonPatchDocument.cs:JsonPatchDocument.Serialize", 3).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/JsonPatchDocument.cs:JsonPatchDocument.ToBytes", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/JsonPatchDocument.cs:JsonPatchDocument.WriteTo", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Messaging/CloudEventConverter.cs:CloudEventConverter.DeserializeCloudEvent", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/OperationOfT.cs:Operation.WaitForCompletionAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:HttpPipeline.AddHttpMessageProperties", 4).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:HttpPipeline.CompleteSseSendAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:HttpPipeline.CreateHttpMessagePropertiesScope", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:HttpPipeline.CreateMessage", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:HttpPipeline.CreateRequest", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:HttpPipeline.HttpPipeline", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:HttpPipeline.Send", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipeline.cs:HttpPipeline.SendAsync", 5).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipelineBuilder.cs:HttpPipelineBuilder.Build", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipelineBuilder.cs:HttpPipelineBuilder.BuildInternal", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipelineOptions.cs:HttpPipelineOptions.HttpPipelineOptions", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipelinePolicy.cs:HttpPipelinePolicy.ProcessNext", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipelinePolicy.cs:HttpPipelinePolicy.ProcessNextAsync", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/HttpPipelineSynchronousPolicy.cs:HttpPipelineSynchronousPolicy.InnerProcessAsync", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/Internal/SseHttpPipelineResponseHandler.cs:SseHttpPipelineResponseHandler.TryCreate", 4).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/Internal/SseHttpPipelineResponseHandler.cs:SseHttpPipelineResponseHandler.WrapInitialResponse", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Pipeline/MultipartResponse.cs:MultipartResponse.ParseAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Request.cs:Request.SetHeader", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestContent.cs:RequestContent.Create", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestFailedException.cs:RequestFailedException.CreateExceptionDetails", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:RequestHeaders.Add", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestHeaders.cs:RequestHeaders.SetValue", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestMethod.cs:RequestMethod.RequestMethod", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestUriBuilder.cs:RequestUriBuilder.AppendPath", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/RequestUriBuilder.cs:RequestUriBuilder.AppendQuery", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResourceIdentifier.cs:ResourceIdentifier.ChooseResourceType", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResourceIdentifier.cs:ResourceIdentifier.Equals", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResourceIdentifier.cs:ResourceIdentifier.Parse", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResourceIdentifier.cs:ResourceIdentifier.ResourceIdentifier", 5).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResourceIdentifier.cs:ResourceIdentifier.ValidateChildResourceParameters", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResourceIdentifier.cs:ResourceIdentifier.ValidateProviderResourceParameters", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResponseError.cs:ResponseError.Append", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/ResponseHeaders.cs:ResponseHeaders.TryGetValue", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/AzureCoreExtensions.cs:AzureCoreExtensions.ToDynamicFromJson", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/JsonObjectSerializer.cs:JsonObjectSerializer.JsonObjectSerializer", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/JsonObjectSerializer.cs:JsonObjectSerializer.Serialize", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/JsonObjectSerializer.cs:JsonObjectSerializer.SerializeToBinaryDataInternal", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/ObjectSerializer.cs:ObjectSerializer.Serialize", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Serialization/ObjectSerializer.cs:ObjectSerializer.SerializeToBinaryDataInternalAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/ClientDiagnostics.cs:ClientDiagnostics.CreateMessageSanitizer", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/EventSourceEventFormatting.cs:EventSourceEventFormatting.Format", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/HashCodeBuilder.cs:HashCodeBuilder.Add", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/HashCodeBuilder.cs:HashCodeBuilder.Combine", 4).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/OperationPoller.cs:OperationPoller.WaitForCompletion", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/OperationPoller.cs:OperationPoller.WaitForCompletionAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/OperationPoller.cs:OperationPoller.WaitForCompletionResponse", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/OperationPoller.cs:OperationPoller.WaitForCompletionResponseAsync", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/RequestHeaderExtensions.cs:RequestHeaderExtensions.Add", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/RequestUriBuilderExtensions.cs:RequestUriBuilderExtensions.AppendPath", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/RequestUriBuilderExtensions.cs:RequestUriBuilderExtensions.AppendQuery", 2).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/ResponseHeadersExtensions.cs:ResponseHeadersExtensions.TryGetValue", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/TaskExtensions.cs:TaskExtensions.EnsureCompleted", 21).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/TypeFormatters.cs:TypeFormatters.ConvertToString", 5).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/Shared/TypeFormatters.cs:TypeFormatters.ToString", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/StatusCodeClassifier.cs:StatusCodeClassifier.AddClassifier", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/TokenCredential.cs:TokenCredential.GetToken", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/TokenCredential.cs:TokenCredential.GetTokenAsync", 1).
+pkg_via(nuget, "azure.core", "1.65.0", "sdk/core/Azure.Core/src/TokenRequestContext.cs:TokenRequestContext.FromGetTokenOptions", 2).

@@ -1,0 +1,14 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "opentelemetry.exporter.opentelemetryprotocol", "1.21.0", 3, 20261213).
+advisory(nuget, "opentelemetry.exporter.opentelemetryprotocol", "GHSA-4625-4j76-fww9", moderate, "OpenTelemetry's disk retry default temp path enables local blob injection via OTLP Exporter").
+advisory_alias("GHSA-4625-4j76-fww9", "CVE-2026-42191").
+advisory_range("GHSA-4625-4j76-fww9", "opentelemetry.exporter.opentelemetryprotocol", "1.8.0", "1.15.3").
+advisory(nuget, "opentelemetry.exporter.opentelemetryprotocol", "GHSA-mr8r-92fq-pj8p", moderate, "OpenTelemetry dotnet: Unbounded `grpc-status-details-bin` parsing in OTLP/gRPC retry handling").
+advisory_alias("GHSA-mr8r-92fq-pj8p", "CVE-2026-40891").
+advisory_range("GHSA-mr8r-92fq-pj8p", "opentelemetry.exporter.opentelemetryprotocol", "1.13.1", "1.15.3").
+advisory(nuget, "opentelemetry.exporter.opentelemetryprotocol", "GHSA-q834-8qmm-v933", moderate, "OpenTelemetry dotnet: OTLP exporter reads unbounded HTTP response bodies").
+advisory_alias("GHSA-q834-8qmm-v933", "CVE-2026-40182").
+advisory_range("GHSA-q834-8qmm-v933", "opentelemetry.exporter.opentelemetryprotocol", "1.13.1", "1.15.2").

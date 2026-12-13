@@ -1,0 +1,83 @@
+-- written by rofl/scanners/nuget_kb.py derive; do not edit. How far @csharp read google.apis 1.79.0:
+-- pkg_derived(nuget, Name, Version, From, Members, Closed, Day): From the source read (repository, commit, how it
+-- was found, the project), a member a public method or constructor of a public type of the package;
+-- pkg_type(nuget, Name, Version, Namespace, Type): a public type it declares, by which a root is known as the
+-- package's; pkg_depends: the packages its nuspec names; pkg_derived_with: the rows of other packages it was read
+-- with. Why the open members are open, counted: pkg_open_at(nuget, Name, Version, Root, Key, N): N members call
+-- Key of Root, which no row says; pkg_unplaced_at(nuget, Name, Version, "File:Line", N): N members make the call
+-- there the model could not place; pkg_via(nuget, Name, Version, Fn, N): N members call the package's function Fn,
+-- which is open; pkg_no_source: no C# found, and why; pkg_wall: the evaluation stopped.
+pkg_derived(nuget, "google.apis", "1.79.0", "https://github.com/googleapis/google-api-dotnet-client bd83c50e3c8ad0cbd3fd737b047b9ab6a83ad714 nuspec Src/Support/Google.Apis/Google.Apis.csproj", 53, 22, 20261213).
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Download", "DownloadProgress").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Download", "MediaDownloader").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Requests", "BatchRequest").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Requests", "ClientServiceRequest").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Requests", "ClientServiceRequestExtensions").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Requests", "PageStreamer").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Requests", "VersionHeaderBuilder").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Responses", "HttpResponseMessageExtensions").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Services", "BaseClientService").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Upload", "ResumableUpload").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Upload", "ResumableUploadOptions").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Upload", "UploadProgress").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Util/Store", "FileDataStore").
+pkg_type(nuget, "google.apis", "1.79.0", "Google/Apis/Util/Store", "NullDataStore").
+pkg_depends(nuget, "google.apis", "1.79.0", "google.apis.core").
+pkg_derived_with(nuget, "google.apis", "1.79.0", "google.apis.core/1.79.0/effects.rofl").
+pkg_open_at(nuget, "google.apis", "1.79.0", "Action", "ThrowIfNull", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "ConfigurableHttpClient", "Dispose", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "ConfigurableHttpClient", "PostAsync", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "ConfigurableHttpClient", "SendAsync", 2).
+pkg_open_at(nuget, "google.apis", "1.79.0", "GoogleApiException", "", 2).
+pkg_open_at(nuget, "google.apis", "1.79.0", "HttpRequestMessage", "SetEmptyContent", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "IHttpExceptionHandler", "ThrowIfNull", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "IHttpExecuteInterceptor", "ThrowIfNull", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "IHttpUnsuccessfulResponseHandler", "ThrowIfNull", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "ILogger", "Debug", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "ILogger", "Error", 2).
+pkg_open_at(nuget, "google.apis", "1.79.0", "ILogger", "Info", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "ISerializer", "Deserialize", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "ISerializer", "Serialize", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "NewtonsoftJsonSerializer", "Serialize", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "RequestBuilder", "CreateRequest", 2).
+pkg_open_at(nuget, "google.apis", "1.79.0", "Uri", "ThrowIfNull", 1).
+pkg_open_at(nuget, "google.apis", "1.79.0", "edi", "Throw", 2).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/BatchRequest.cs:236", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/BatchRequest.cs:244", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/BatchRequest.cs:251", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:279", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:285", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:289", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:293", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:297", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:304", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/PageStreamer.cs:117", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/PageStreamer.cs:151", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Responses/HttpResponseMessageExtensions.cs:64", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Services/BaseClientService.cs:398", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Services/BaseClientService.cs:425", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:1147", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:424", 1).
+pkg_unplaced_at(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Util/Store/FileDataStore.cs:147", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Download/MediaDownloader.cs:MediaDownloader.DownloadAsync", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Download/MediaDownloader.cs:MediaDownloader.DownloadCoreAsync", 2).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/BatchRequest.cs:BatchRequest.CreateOuterRequestContent", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/BatchRequest.cs:BatchRequest.EnsureSuccessAsync", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/BatchRequest.cs:BatchRequest.ExecuteAsync", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:ClientServiceRequest.CreateBuilder", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:ClientServiceRequest.ExecuteAsStreamAsync", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:ClientServiceRequest.ExecuteAsync", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:ClientServiceRequest.ExecuteUnparsedAsync", 4).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/ClientServiceRequest.cs:ClientServiceRequest.ParseResponse", 2).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/HttpRequestMessageExtenstions.cs:HttpRequestMessageExtenstions.SetRequestSerailizedContent", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Requests/VersionHeaderBuilder.cs:VersionHeaderBuilder.FormatAssemblyVersion", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Responses/HttpResponseMessageExtensions.cs:HttpResponseMessageExtensions.DeserializeErrorAsync", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Services/BaseClientService.cs:BaseClientService.HasFeature", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:ResumableUpload.CreateInitializeRequest", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:ResumableUpload.ExceptionForResponseAsync", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:ResumableUpload.HandleResponse", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:ResumableUpload.ResumeAsync", 2).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:ResumableUpload.SendUploadSessionData", 1).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:ResumableUpload.UpdateProgress", 2).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:ResumableUpload.UploadAsync", 3).
+pkg_via(nuget, "google.apis", "1.79.0", "Src/Support/Google.Apis/Upload/ResumableUpload.cs:ResumableUpload.UploadCoreAsync", 2).

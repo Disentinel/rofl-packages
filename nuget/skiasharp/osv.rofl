@@ -1,0 +1,14 @@
+-- written by rofl/scanners/nuget_kb.py osv; do not edit. What OSV (api.osv.dev, ecosystem NuGet) says of
+-- this package: osv_checked(nuget, Name, LatestVersion, Advisories, Day), advisory(nuget, Name, Id, Severity,
+-- Summary), advisory_alias(Id, Alias), advisory_range(Id, Name, Introduced, Fixed) ("" not fixed, "<=V" last
+-- affected), affects_latest(nuget, Name, Version, Id).
+osv_checked(nuget, "skiasharp", "4.159.0", 1, 20261213).
+advisory(nuget, "skiasharp", "GHSA-j7hp-h8jx-5ppr", high, "libwebp: OOB write in BuildHuffmanTable").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "A-299477569").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "ASB-A-299477569").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "CVE-2023-4863").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "CVE-2023-5129").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "PYSEC-2026-1794").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "RUSTSEC-2023-0060").
+advisory_alias("GHSA-j7hp-h8jx-5ppr", "RUSTSEC-2023-0061").
+advisory_range("GHSA-j7hp-h8jx-5ppr", "skiasharp", "2.0.0", "2.88.6").
